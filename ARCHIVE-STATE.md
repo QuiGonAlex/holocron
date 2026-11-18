@@ -170,11 +170,37 @@ then:
 - **`RECOVERY.md` rewritten** with current counts and the new first rule:
   every session ends by updating the Project backups.
 
+## Audit-25: the gazetteer's second half (2026-11-18)
+
+Every record from Kiros to Zygerria (305) had one adversarial pass, so all
+621 records have now been checked once. Batches 07-08 were done by hand;
+09-13 were fanned out to five research agents working from
+`data/audit-25/BRIEF.md`, and every finding was reviewed by hand
+(`review.js`) and merged with overrules (`adjudicate.js`) before
+`prose-apply --revisit`. Everything is in `data/audit-25/`.
+
+- **About 90 records repaired.** The commonest defect by far: Legends-only
+  facts sitting unlabelled on `cont:"both"` records (about 40). Then
+  mention-only citations (now annotated), and outright errors (Otor's Hub
+  is a station, Ord Mantell's line is not in the medbay, Uba, Thustra,
+  Teth, Wayland's storehouse, Virgillia's canon-only civil war...).
+- **Five reviewers overruled** (Nacon, Rendili, Virgillia, Ukio, Tibrin).
+  Agents were right far more often than not,
+  but they still need adjudicating: one called a catalogue row "not a
+  real title", one trusted a single source that cites its own rebuttal.
+- `data/weak-claims.json` now holds **132** weak records and says the
+  whole file has been covered once.
+- **Catalogue gap found:** no row for IDW *Star Wars Adventures* (2017),
+  so Tibrin and Marquinn cannot cite their only canon appearances.
+- **New lesson:** annotating a citation that resolves through an alias
+  breaks it, because aliases match exact text. Add an alias for the
+  annotated form (aliases 91 -> 94).
+- **Not done:** the 132 weak records are unconfirmed, not refuted. A
+  second pass when Wookieepedia answers reliably would settle many.
+
 ## Next, in priority order
 
-1. **Gazetteer records after Kiros** — 315 still unaudited. This is the
-   single biggest open item; wave 1 covered the alphabet only to Kirdo III.
-2. **Sourcebooks full pass** — 229 records, only 15 ever sampled, and that
+1. **Sourcebooks full pass** — 229 records, only 15 ever sampled, and that
    sample found a wrong publication year.
 3. **Quiz factual pass at scale** — a 30-question sample found 3 defects
    (~10%) across 3,540 questions.

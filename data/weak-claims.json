@@ -1,6 +1,6 @@
 {
- "generated": "2026-09-08 (audit-24, wave 1); extended 2026-11-18 onward (audit-25, wave 2)",
- "what": "Gazetteer records that nothing refuted but whose footing is thin. This file REPLACES data/weak-claims.json, which was lost with the container in reclaim #9; it is regenerated evidence, not the old list recovered. Coverage is the 306 records audited in wave 1 (batches 01-06, alphabetical Aakaash..Kirdo III) plus the 20 sampled at audit-23. Audit-25 wave 2 extends coverage from Kiros onward batch by batch; records not yet reached by wave 2 are NOT yet covered.",
+ "generated": "2026-09-08 (audit-24, wave 1); completed 2026-11-18 (audit-25, wave 2)",
+ "what": "Gazetteer records that nothing refuted but whose footing is thin. This file REPLACES data/weak-claims.json, which was lost with the container in reclaim #9; it is regenerated evidence, not the old list recovered. Coverage is the 306 records audited in wave 1 (batches 01-06, alphabetical Aakaash..Kirdo III) plus the 20 sampled at audit-23. Audit-25 wave 2 (2026-11-18) covered every record from Kiros to the end of the alphabet, so all 621 records as of that date have now had one adversarial pass. Records added after audit-25 are NOT yet covered.",
  "how": "Six independent reviewers briefed to refute, adjudicated by hand. WEAK means: nothing in the record was shown false, but it rests on a bare index line, a one-line stub, or a cited work whose appearance could not be confirmed because Wookieepedia 402d and no other authority carried the list. WEAK is NOT a defect and must not be treated as one.",
  "adjudicated_overrules": [
   {
