@@ -5573,7 +5573,7 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Loronar",
-   "note": "Not to be confused with the Loronar Corporation, a separate weapons manufacturer",
+   "note": "Colonies world on the Corellian Run, where Rebel Intelligence once detected transmitter activity and found several Torpedo Spheres operational. Not to be confused with the Loronar Corporation.",
    "works": [
     "Disciples of Harmony"
    ],
@@ -5591,7 +5591,7 @@ window.SWPLACES = {
    "sec": "Kanz",
    "note": "Homeworld of the Lorrdians, whose kinetic body-language communication arose under Argazdan enslavement in the Kanz Disorders; represented in the Senate by Nee Alavar.",
    "works": [
-    "Episode III - Revenge of the Sith"
+    "Episode III - Revenge of the Sith (background)"
    ],
    "v": 1,
    "idxok": 1
@@ -5604,7 +5604,7 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "both",
    "src": "https://starwars.archivum.wiki/article/Lorta",
-   "note": "Mid Rim world on the Cerean Reach and homeworld of the warlike Lortans, whose Reslian Purge devastated neighboring systems about a decade before the Battle of Yavin.",
+   "note": "Mid Rim world on the Cerean Reach; in Legends, home of the warlike Lortans, whose Reslian Purge devastated neighbouring Mid Rim systems from about 10 to 6 BBY until the Empire crushed them.",
    "works": [
     "The High Republic: Convergence"
    ],
@@ -5621,7 +5621,7 @@ window.SWPLACES = {
    "cont": "canon",
    "src": "https://www.jedipedia.net/wiki/Lothal",
    "sec": "Lothal",
-   "note": "Imperial-occupied agricultural world; homeworld of the Spectres rebel cell.",
+   "note": "Poor agricultural Outer Rim world whose Imperial occupiers seized land, raised taxes and strip-mined it, polluting it heavily; home of Ezra Bridger and ground zero for the Spectres' rebellion.",
    "works": [
     "Star Wars Rebels",
     "Ahsoka",
@@ -5690,7 +5690,7 @@ window.SWPLACES = {
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/Makeb",
    "sec": "Aida",
-   "note": "Energy-rich world contested by the Hutt Cartel and the Republic; first planet added to The Old Republic via Rise of the Hutt Cartel.",
+   "note": "Mid Rim world at the edge of Hutt Space and the only known source of the rare mineral isotope-5; invaded by the Hutt Cartel during the Galactic War, it is the setting of Rise of the Hutt Cartel, The Old Republic's first digital expansion.",
    "works": [
     "Star Wars: The Old Republic - Rise of the Hutt Cartel"
    ],
@@ -5745,7 +5745,7 @@ window.SWPLACES = {
    "sec": "Dustig",
    "note": "Dug homeworld and podracing world; the champion podracer Sebulba was born in the city of Pixelito here, while Gran colonists held its Senate seat.",
    "works": [
-    "Episode I - The Phantom Menace",
+    "Episode I - The Phantom Menace (mentioned)",
     "The Clone Wars"
    ],
    "mapok": 1,
