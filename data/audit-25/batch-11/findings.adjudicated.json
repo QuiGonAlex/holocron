@@ -1,0 +1,403 @@
+[
+ {
+  "n": "Queyta",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Lava-and-mountain world that housed a Separatist chemical-weapons base, destroyed by a Jedi strike team during the Clone Wars.",
+  "finding": "Audit-25: Jedipedia confirms \"Lavaflüsse, Gebirge\"; archivum Separatist_Queyta_base and Queyta describe a Separatist chemical production facility making swamp gas, destroyed c. 21.7 BBY by five Jedi Masters including Obi-Wan. Neither source calls Queyta a fortified stronghold. Republic 53 shows it (in flashback), so the works citation stands.",
+  "source": "https://www.jedipedia.net/wiki/Queyta"
+ },
+ {
+  "n": "Radnor",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Mid Rim world on the Corellian Run; in Legends a sea-covered world whose single small landmass holds its twin capitals, Aubendo and Tacto.",
+  "finding": "Audit-25: archivum (canon) confirms Mid Rim, Corellian Run, but says nothing of oceans or cities. Fandom Radnor/Legends gives \"sea-covered planet with one small main landmass\" and \"Twin Cities of Aubendo and Tacto\", so those are Legends-only facts on a cont:both record and are now labelled.",
+  "source": "https://starwars.archivum.wiki/article/Radnor"
+ },
+ {
+  "n": "Raithal",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Raithal"
+ },
+ {
+  "n": "Rakata Prime (Lehon)",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lehon"
+ },
+ {
+  "n": "Ralltiir",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Core World whose brutal Imperial occupation and blockade under Lord Tion feature in the second episode of the 1981 NPR radio dramatization of A New Hope (in Legends), where Leia arrives on a relief mission.",
+  "finding": "Audit-25: archivum Points_of_Origin says the Ralltiir/Tion story is in \"Points of Origin\", the second episode, which follows \"A Wind to Shake the Stars\"; so it does not open the drama. Leia arrives \"on a humanitarian mission\". The radio drama is Legends, so the fact is labelled on this cont:both record.",
+  "source": "https://starwars.archivum.wiki/article/Points_of_Origin"
+ },
+ {
+  "n": "Rattatak",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "War-torn world where Asajj Ventress grew up and later fought in gladiatorial death matches until Count Dooku found her.",
+  "finding": "Audit-25: fandom Rattatak/Legends says she was raised there as foster daughter of warlords, and Dooku later found her \"winning gladiatorial death matches at The Cauldron\"; she was not raised as a gladiator. Archivum clone_wars_chapter_6 confirms the micro-series is set on Rattatak.",
+  "source": "https://starwars.fandom.com/wiki/Rattatak/Legends"
+ },
+ {
+  "n": "Raxus Prime",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Raxus_Prime/Legends"
+ },
+ {
+  "n": "Recluse's Nebula",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "PARTLY",
+  "newWorks": [
+   "Aftermath: Life Debt (mentioned)"
+  ],
+  "finding": "Audit-25: note confirmed (sheltered part of the Imperial fleet after Endor). Archivum lists Aftermath: Life Debt as \"(First appearance) (Appears in hologram)\": it is only displayed in a hologram, which per the brief does not count as documenting the place, so it is annotated.",
+  "source": "https://starwars.archivum.wiki/article/Recluse%27s_Nebula"
+ },
+ {
+  "n": "Red Nebula",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://apis.emri.workers.dev/https-starwars.fandom.com/wiki/Red_Nebula"
+ },
+ {
+  "n": "Reena",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Reena"
+ },
+ {
+  "n": "Rehemsa",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Rehemsa"
+ },
+ {
+  "n": "Rendili",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Core World shipyard, home of Rendili StarDrive; when its government joined the Separatists during the Clone Wars, a Republic fleet under Saesee Tiin, with Plo Koon among the negotiators, won back its Dreadnaught Home Defense Fleet.",
+  "finding": "Audit-25: the Home Defense Fleet did not simply defect: Rendili's government joined the Separatists, mutinous officers arrested Captain Dallin, and the Republic fleet that won it back was commanded by Saesee Tiin with Plo Koon among the negotiators. The old note's 'late in the Clone Wars' is dropped rather than replaced: archivum dates the battle 22 BBY, but this is a Legends record and the Legends article gives 20 BBY, so the timing is left out until the two agree.",
+  "source": "https://starwars.archivum.wiki/article/battle_of_rendili"
+ },
+ {
+  "n": "Rhen Var",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Rhen_Var/Legends"
+ },
+ {
+  "n": "Rhinnal",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "PARTLY",
+  "newNote": "Core World renowned for the Rhinnal State Medical Academy; in Legends it stayed under an Imperial governor until 7 ABY, then joined the New Republic and supplied medical aid during the Krytos virus and Death Seed outbreaks.",
+  "newWorks": [
+   "Coruscant and the Core Worlds",
+   "The High Republic: The Rising Storm (mentioned)"
+  ],
+  "finding": "Audit-25: fandom Rhinnal/Legends confirms academy, Imperial governor Phadreas Kole overthrown in 7 ABY, New Republic membership, Krytos and Death Seed aid; archivum (canon) has none of this, so it is labelled Legends. Archivum lists The Rising Storm as \"(First mentioned)\".",
+  "source": "https://starwars.fandom.com/wiki/Rhinnal/Legends"
+ },
+ {
+  "n": "Rhommamool",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Rhommamool"
+ },
+ {
+  "n": "Riflor",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Riflor"
+ },
+ {
+  "n": "Ringo Vinda",
+  "cont": "canon",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Mid Rim planet encircled by a colossal civilian graving dock, seized by the Separatists and attacked by the Republic in 19 BBY, during which clone trooper Tup's failing inhibitor chip made him murder Jedi Master Tiplar.",
+  "finding": "Audit-25: archivum says the Confederacy seized it and the Republic campaigned to reclaim it in 19 BBY, but Republic forces \"were forced to retreat\" after the Tup incident, so it was not held only \"until\" the assault. Graving dock and Tup/Tiplar confirmed.",
+  "source": "https://starwars.archivum.wiki/article/Ringo_Vinda"
+ },
+ {
+  "n": "Rior",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Rior"
+ },
+ {
+  "n": "Rishi Moon",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Rishi_Moon"
+ },
+ {
+  "n": "Rodia",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Rodia"
+ },
+ {
+  "n": "Roon",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/the_roon_games"
+ },
+ {
+  "n": "Rori",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Swampy, jungle-covered moon of Naboo; in Legends, Imperial-held Narmle and Restuss had Rebel bases outside them, and Restuss was devastated in battle around 1 ABY.",
+  "finding": "Audit-25: archivum Battle_of_Restuss (Star Wars Galaxies) confirms 1 ABY, the city reduced to \"charred ruins\", and a Rebel base north of the city; Rebel_Base_(Rori) calls Rori swampy. Canon archivum Rori has none of this, so the Galaxies facts are labelled Legends on this cont:both record.",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Restuss"
+ },
+ {
+  "n": "Rugosa",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Rugosa"
+ },
+ {
+  "n": "Rutan",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Outer Rim world on the Hydian Way; in Legends a monarchy whose child-exchange peace with its moon Senali nearly broke in 44 BBY when Prince Leed refused to come home, until Qui-Gon Jinn and Obi-Wan Kenobi defused it.",
+  "finding": "Audit-25: archivum (canon) Rutan only confirms Outer Rim and Hydian Way (mentioned in Skeleton Crew). The child exchange, Leed and the Jedi mission come from fandom Rutan/Legends (Jedi Apprentice: The Shattered Peace), so they are labelled Legends.",
+  "source": "https://starwars.fandom.com/wiki/Rutan/Legends"
+ },
+ {
+  "n": "Ruuria",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Outer Rim world on the Hydian Way, homeworld of the insectoid Ruurians; in Legends a tropical world of jungles, factories and universities whose people live in 143 colonies.",
+  "finding": "Audit-25: archivum (canon) confirms Outer Rim, Hydian Way and Ruurian homeworld but mentions no jungles or colonies; fandom Ruuria/Legends gives tropical jungles, manufacturing centers, universities and 143 colonies, so these are labelled Legends.",
+  "source": "https://starwars.archivum.wiki/article/Ruuria"
+ },
+ {
+  "n": "Ruusan",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Ruusan"
+ },
+ {
+  "n": "Rydonni Prime",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Rydonni-Prime-System"
+ },
+ {
+  "n": "Ryloth",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ryloth"
+ },
+ {
+  "n": "Sacorria",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Sacorria_(Planet)"
+ },
+ {
+  "n": "Saleucami",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Saleucami"
+ },
+ {
+  "n": "Salient",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Salient_system"
+ },
+ {
+  "n": "Salliche",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Core Worlds agriworld, the region's primary source of agriculture and a crop supplier to Coruscant; home of the Sallichen and, in Legends, of the Salliche Agricultural Corporation.",
+  "finding": "Audit-25: archivum (canon) confirms Core Worlds agriworld, Sallichen and crops to Coruscant but \"doesn't mention the Salliche Agricultural Corporation\"; fandom Salliche/Legends names it as headquartered there, so it is labelled Legends.",
+  "source": "https://starwars.archivum.wiki/article/Salliche"
+ },
+ {
+  "n": "Sarrassia",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Outer Rim world with valuable Sarrassian iron deposits; in Legends long split between the warring Grumani Hierophants and Spumani Crusaders, and invaded in 1032 BBY by Odion's forces under General Beld Yulan.",
+  "finding": "Audit-25: archivum Invasion_of_Sarrassia confirms 1032 BBY, Odionate forces under Beld Yulan, Grumani Hierophants vs Spumani Crusaders. These are Knight Errant (Legends) facts, so they are labelled on this cont:both record.",
+  "source": "https://starwars.archivum.wiki/article/Invasion_of_Sarrassia"
+ },
+ {
+  "n": "Sason",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Sason"
+ },
+ {
+  "n": "Scarif",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Scarif"
+ },
+ {
+  "n": "Scipio",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Icy world that served as headquarters of the InterGalactic Banking Clan; in canon also the original Muun homeworld.",
+  "finding": "Audit-25: archivum Scipio says it was the Clan's \"central base of operations and headquarters\" and the original Muun homeworld, \"blanketed in ice\"; it is not the Clan's homeworld as such.",
+  "source": "https://starwars.archivum.wiki/article/Scipio"
+ },
+ {
+  "n": "Sedratis",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Sedratis_system"
+ },
+ {
+  "n": "Selonia",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Selonia/Legends"
+ },
+ {
+  "n": "Serenno",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Serenno"
+ },
+ {
+  "n": "Sernpidal",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Sernpidal"
+ },
+ {
+  "n": "Serroco",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Serroco"
+ },
+ {
+  "n": "Shaum Hii",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Kian%27thar"
+ },
+ {
+  "n": "Shili",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Shili_system"
+ },
+ {
+  "n": "Shu-Torun",
+  "cont": "canon",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Volcanic ore-mining kingdom where Darth Vader had the treacherous king killed, crowned Princess Trios as queen, and then crushed a revolt of the ore-dukes against her rule.",
+  "finding": "Audit-25: fandom Shu-Torun says \"Vader's assassin droids killed him\", not Vader personally. Archivum War_on_Shu-Torun describes the ore-dukes' revolt against Queen Trios, crushed by Vader; it \"doesn't mention raised quotas\".",
+  "source": "https://starwars.fandom.com/wiki/Shu-Torun"
+ },
+ {
+  "n": "Shumavar",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Shumavar_system"
+ },
+ {
+  "n": "Shuxl",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Shuxl-System"
+ },
+ {
+  "n": "Sibensko",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Sibensko"
+ },
+ {
+  "n": "Skako",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "PARTLY",
+  "newWorks": [
+   "Alphabet Squadron: Shadow Fall (mentioned)"
+  ],
+  "finding": "Audit-25: note confirmed (ecumenopolis, Skakoan homeworld, Techno Union). Archivum lists \"Shadow Fall (and audiobook) (Mentioned only)\", so the citation is annotated.",
+  "source": "https://starwars.archivum.wiki/article/Skako"
+ },
+ {
+  "n": "Skako Minor",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Skako_Minor"
+ },
+ {
+  "n": "Skye",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Outer Rim world; in Legends the homeworld of the S'kytri, also called Marat V, which Luke Skywalker liberated from Imperial rule in 0 ABY after defeating the Majestrix Kharys.",
+  "finding": "Audit-25: archivum Skye (canon) has no S'kytri, Kharys or Luke and says the Marat V name is Legends; archivum Star Wars Annual (1977) 1 and fandom Kharys confirm Luke killed \"the Majestrix of Skye\", \"liberating Skye from Imperial control\". Labelled Legends.",
+  "source": "https://starwars.archivum.wiki/article/star_wars_annual_(1977)_1"
+ },
+ {
+  "n": "Sluis Van",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Shipyard world where Grand Admiral Thrawn struck the New Republic warships docked there in an attempt to steal them.",
+  "finding": "Audit-25: fandom Sluis_Van/Legends describes \"an attack aimed at capturing ships\" against 112 stripped-down warships docked over Sluis Van; not an ambush of a fleet. Heir to the Empire is the cited source.",
+  "source": "https://starwars.fandom.com/wiki/Sluis_Van/Legends"
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "n": "Radnor",
+  "cont": "both",
+  "why": "Mid Rim/Corellian Run confirmed (archivum); sea, landmass and twin cities confirmed in Legends (fandom Radnor/Legends). Could not confirm The Essential Atlas as a source: the Legends page fetched showed an empty reference list, and archivum lists only Thrawn: Treason (mentioned).",
+  "source": "https://starwars.fandom.com/wiki/Radnor/Legends"
+ },
+ {
+  "n": "Raithal",
+  "cont": "both",
+  "why": "Imperial academy confirmed in canon (archivum) and Legends (fandom Raithal/Legends: Raithal Academy). The Essential Atlas is cited in fandom Legends notes only for location; whether it describes the world beyond map placement could not be confirmed.",
+  "source": "https://starwars.fandom.com/wiki/Raithal/Legends"
+ },
+ {
+  "n": "Rakata Prime (Lehon)",
+  "cont": "legends",
+  "why": "Fandom Lehon confirms Rakata homeworld, Star Forge in its orbit, \"remote Tempered Wastes\", and the Knights of the Old Republic origin. The fetched text did not state \"Unknown Regions\" explicitly, so the region wording is unconfirmed.",
+  "source": "https://starwars.fandom.com/wiki/Lehon"
+ },
+ {
+  "n": "Rehemsa",
+  "cont": "legends",
+  "why": "Jedipedia confirms Kernwelten, the Aven's Rest refugee camp in the Great Galactic War, and The Essential Atlas in Quellen. The trade route is given as \"Corellianische Schnellstraße\"; I could not confirm this is the same as the Corellian Run.",
+  "source": "https://www.jedipedia.net/wiki/Rehemsa"
+ },
+ {
+  "n": "Rhinnal",
+  "cont": "both",
+  "why": "Fandom notes Coruscant and the Core Worlds mistakenly used Rhinnal's picture for Ralltiir; whether it also has a proper Rhinnal entry could not be confirmed. Medical academy not confirmed for canon.",
+  "source": "https://starwars.fandom.com/wiki/Rhinnal/Legends"
+ },
+ {
+  "n": "Rhommamool",
+  "cont": "legends",
+  "why": "Jedipedia confirms desert landscape, the Osarian conflict and Nom Anor engineering it before the Vong invasion, with Vector Prime (German \"Die Abtrünnigen\") in Quellen. Appearance type in Vector Prime not annotated on the page; not \"nur erwähnt\", so likely OK but unconfirmed.",
+  "source": "https://www.jedipedia.net/wiki/Rhommamool"
+ },
+ {
+  "n": "Riflor",
+  "cont": "both",
+  "why": "Archivum confirms volcanic Mid Rim world, links to Cerea and Lorta, Advozse homeworld, eruptions destroying settlements. Fandom Riflor/Legends cites The Essential Atlas. Ultimate Alien Anthology was not mentioned on either page reached.",
+  "source": "https://starwars.fandom.com/wiki/Riflor/Legends"
+ },
+ {
+  "n": "Roon",
+  "cont": "legends",
+  "why": "Archivum The_Roon_Games confirms C-3PO and R2-D2 crash on and travel across Roon in Droids. \"Frontier world\" could not be confirmed; fandom Roon only says Outer Rim.",
+  "source": "https://starwars.archivum.wiki/article/the_roon_games"
+ },
+ {
+  "n": "Rori",
+  "cont": "both",
+  "why": "Not confirmed: that Narmle and Restuss were Imperial-held (archivum says Restuss control shifted) and a Rebel base outside Narmle specifically. Jedipedia gives forests, mountains and grass plains rather than jungle.",
+  "source": "https://starwars.archivum.wiki/article/Rebel_Base_(Rori)"
+ },
+ {
+  "n": "Rutan",
+  "cont": "both",
+  "why": "The 44 BBY date and Senali being a moon were not stated in the fandom text fetched. The Essential Atlas not confirmed as a source.",
+  "source": "https://starwars.fandom.com/wiki/Rutan/Legends"
+ },
+ {
+  "n": "Ruusan",
+  "cont": "legends",
+  "why": "Jedipedia lists \"Darth Bane – Schöpfer der Dunkelheit\" (Path of Destruction) in Quellen, not marked nur erwähnt; fandom confirms the seven battles. Thought bomb and Rule of Two were not stated on the pages fetched.",
+  "source": "https://www.jedipedia.net/wiki/Ruusan"
+ },
+ {
+  "n": "Salliche",
+  "cont": "both",
+  "why": "\"Primary source of agriculture\" for the region not stated on either page. The Force Unleashed Campaign Guide and The Essential Atlas not confirmed as sources (Legends page fetched was a stub without its reference list).",
+  "source": "https://starwars.fandom.com/wiki/Salliche/Legends"
+ },
+ {
+  "n": "Sarrassia",
+  "cont": "both",
+  "why": "The invasion's first appearance is listed as Knight Errant: Escape 2 (comic); archivum Sarrassia says the Knight Errant novel revealed its location and iron. Whether the novel depicts the world or only mentions it could not be confirmed; Knight Errant: Escape may be the better citation.",
+  "source": "https://starwars.archivum.wiki/article/Sarrassia"
+ },
+ {
+  "n": "Selonia",
+  "cont": "legends",
+  "why": "Fandom confirms one of the Five Brothers and islands in a global ocean; Jedipedia confirms underground nests. The per-book appearance status of Ambush at Corellia, Assault at Selonia and Showdown at Centerpoint could not be confirmed (no appearances list reached).",
+  "source": "https://starwars.fandom.com/wiki/Selonia/Legends"
+ },
+ {
+  "n": "Shumavar",
+  "cont": "both",
+  "why": "Archivum confirms Outer Rim, Atravis sector, CIS affiliation, Essential Atlas as source; fandom Legends confirms Nagai invaders attacked in 4 ABY. Neither names the Alliance of Free Planets or says the Nagai won.",
+  "source": "https://starwars.fandom.com/wiki/Shumavar/Legends"
+ },
+ {
+  "n": "Sibensko",
+  "cont": "canon",
+  "why": "Archivum confirms water world, Expansion Region, a Sibensko complex, and one of Rinnrivin Di's cartel bases; Bloodline is first appearance. It does not say the complex is undersea or that the Amaxine warriors were based there.",
+  "source": "https://starwars.archivum.wiki/article/Sibensko"
+ },
+ {
+  "n": "Skako Minor",
+  "cont": "canon",
+  "why": "Archivum confirms misty, Core Worlds, Poletec, Techno Union Purkoll facility, Bad Batch rescuing Echo. It does not name Rex as a rescuer or Wat Tambor as running the facility.",
+  "source": "https://starwars.archivum.wiki/article/Skako_Minor"
+ },
+ {
+  "n": "Skye",
+  "cont": "both",
+  "why": "\"Designated by the Galactic Republic\" and the exact year 0 ABY were not confirmed (fandom Kharys says \"a short time after the Battle of Yavin\").",
+  "source": "https://starwars.fandom.com/wiki/Kharys"
+ }
+]

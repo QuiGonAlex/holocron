@@ -1,0 +1,665 @@
+[
+ {
+  "n": "Queyta",
+  "cont": "legends",
+  "g": "M-19",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Danjar",
+  "src": "https://www.jedipedia.net/wiki/Queyta",
+  "note": "Lava-and-mountain world fortified as a Separatist stronghold during the Clone Wars.",
+  "works": [
+   "Star Wars: Republic"
+  ]
+ },
+ {
+  "n": "Radnor",
+  "cont": "both",
+  "g": "Q-16",
+  "r": "Mid Rim",
+  "k": "planet",
+  "src": "https://jedipedia.net/wiki/Radnor",
+  "note": "Mid Rim ocean world on the Corellian Run whose single continent holds its only two cities, Aubendo and Tacto.",
+  "works": [
+   "The Way of the Apprentice",
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Raithal",
+  "cont": "both",
+  "g": "M-9",
+  "r": "Colonies",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Raithal",
+  "note": "Site of an Imperial cadet training academy.",
+  "works": [
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Rakata Prime (Lehon)",
+  "cont": "legends",
+  "g": "G-11",
+  "r": "Unknown Regions",
+  "k": "planet",
+  "src": "https://www.jedipedia.net/wiki/Lehon",
+  "note": "Hidden Unknown Regions homeworld of the ancient Rakata and the Star Forge.",
+  "works": [
+   "Star Wars: Knights of the Old Republic"
+  ]
+ },
+ {
+  "n": "Ralltiir",
+  "cont": "both",
+  "g": "L-9",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Darpa",
+  "src": "https://www.jedipedia.net/wiki/Ralltiir",
+  "note": "Core World whose brutal Imperial occupation and blockade under Lord Tion open the 1981 NPR radio dramatization of A New Hope, where Leia runs relief supplies to its survivors.",
+  "works": [
+   "Star Wars (1981 NPR radio drama)"
+  ]
+ },
+ {
+  "n": "Rattatak",
+  "cont": "legends",
+  "g": "H-16",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Trilon",
+  "src": "https://www.jedipedia.net/wiki/Rattatak",
+  "note": "War-torn world where Asajj Ventress was raised as a gladiator.",
+  "works": [
+   "Star Wars: Clone Wars (2003 micro-series)"
+  ]
+ },
+ {
+  "n": "Raxus Prime",
+  "cont": "legends",
+  "g": "S-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Tion Hegemony",
+  "src": "https://www.jedipedia.net/wiki/Raxus_Prime",
+  "note": "A galaxy-wide droid graveyard and junk world.",
+  "works": [
+   "Star Wars: The Clone Wars (2002 video game)",
+   "Star Wars: The Force Unleashed"
+  ]
+ },
+ {
+  "n": "Recluse's Nebula",
+  "cont": "canon",
+  "g": "K-6",
+  "r": "Mid Rim",
+  "k": "nebula",
+  "sec": "Irishi",
+  "src": "https://starwars.archivum.wiki/article/Recluse%27s_Nebula",
+  "note": "hid an Imperial remnant fleet after the Battle of Endor",
+  "works": [
+   "Aftermath: Life Debt"
+  ],
+  "map": "Recluse's Neb."
+ },
+ {
+  "n": "Red Nebula",
+  "cont": "canon",
+  "g": "G-21",
+  "r": "Wild Space",
+  "k": "nebula",
+  "src": "https://starwars.fandom.com/wiki/Red_Nebula",
+  "note": "Nebula in Wild Space, documented only as a point on galactic star charts.",
+  "works": [],
+  "map": "Red Neb."
+ },
+ {
+  "n": "Reena",
+  "cont": "both",
+  "g": "L-13",
+  "r": "Colonies",
+  "k": "planet",
+  "sec": "Tapani",
+  "src": "https://starwars.fandom.com/wiki/Reena",
+  "note": "Colonies world of coastal cities and green islands, site of Reena University and the annual Queen's Bloom Festival.",
+  "works": [
+   "The High Republic: Tales of Light and Life",
+   "The Princess and the Scoundrel"
+  ]
+ },
+ {
+  "n": "Rehemsa",
+  "cont": "legends",
+  "g": "M-11",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://jedipedia.net/wiki/Rehemsa",
+  "note": "Core Worlds planet on the Corellian Run; during the Great Galactic War it held the refugee camp known as Aven's Rest.",
+  "works": [
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Rendili",
+  "cont": "legends",
+  "g": "M-11",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://www.jedipedia.net/wiki/Rendili",
+  "note": "Core World shipyard, home of Rendili StarDrive; its own Dreadnaught-armed Home Defense Fleet went over to the Separatists late in the Clone Wars, forcing a Republic intervention under Plo Koon and Saesee Tiin.",
+  "works": [
+   "Star Wars: Republic – Dreadnaughts of Rendili (comics)"
+  ]
+ },
+ {
+  "n": "Rhen Var",
+  "cont": "legends",
+  "g": "R-6",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Thanium",
+  "src": "https://www.jedipedia.net/wiki/Rhen_Var",
+  "note": "Glacier-covered world of ancient citadels and Jedi tombs, including Ulic Qel-Droma's grave, fought over by the Republic and the Separatists during the Clone Wars.",
+  "works": [
+   "Tales of the Jedi: Redemption",
+   "Star Wars: The Clone Wars (2002 video game)",
+   "Star Wars: Battlefront",
+   "The Old Republic: Lost Suns"
+  ]
+ },
+ {
+  "n": "Rhinnal",
+  "cont": "both",
+  "g": "L-9",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Darpa",
+  "src": "https://starwars.fandom.com/wiki/Rhinnal",
+  "note": "Core World renowned for the Rhinnal State Medical Academy; it stayed under an Imperial governor until 7 ABY, then joined the New Republic and supplied medical aid during the Krytos virus and Death Seed outbreaks.",
+  "works": [
+   "Coruscant and the Core Worlds",
+   "The High Republic: The Rising Storm"
+  ]
+ },
+ {
+  "n": "Rhommamool",
+  "cont": "legends",
+  "g": "N-13",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Merthian",
+  "src": "https://www.jedipedia.net/wiki/Rhommamool",
+  "note": "Desert world whose feud with neighboring Osarian was manipulated by Nom Anor ahead of the Yuuzhan Vong invasion.",
+  "works": [
+   "The New Jedi Order: Vector Prime"
+  ]
+ },
+ {
+  "n": "Riflor",
+  "cont": "both",
+  "g": "J-16",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Narrant",
+  "src": "https://starwars.archivum.wiki/article/Riflor",
+  "note": "Volcanic Mid Rim world linked by hyperlane to Cerea and Lorta; homeworld of the Advozse, whose settlements its eruptions repeatedly destroyed.",
+  "works": [
+   "The Essential Atlas",
+   "Ultimate Alien Anthology"
+  ]
+ },
+ {
+  "n": "Ringo Vinda",
+  "cont": "canon",
+  "g": "R-7",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Eucer",
+  "src": "https://starwars.fandom.com/wiki/Ringo_Vinda_system",
+  "note": "Mid Rim planet encircled by a colossal civilian graving dock, held by the Separatists until a Republic assault during which clone trooper Tup's failing inhibitor chip made him murder Jedi Master Tiplar.",
+  "works": [
+   "Star Wars: The Clone Wars (Season 6)"
+  ]
+ },
+ {
+  "n": "Rior",
+  "cont": "canon",
+  "g": "N-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Tamarin",
+  "src": "https://starwars.archivum.wiki/article/Rior",
+  "note": "Outer Rim planet on the hyperlane linking Kabal and Sevarcos; homeworld of Loje Nella, a Riorian in Jabba the Hutt's court.",
+  "works": []
+ },
+ {
+  "n": "Rishi Moon",
+  "cont": "canon",
+  "g": "S-15",
+  "r": "Outer Rim",
+  "k": "moon",
+  "sec": "Abrion sector",
+  "src": "https://www.jedipedia.net/wiki/Rishi",
+  "note": "Remote cratered moon hosting Rishi Station, the Republic listening post where the rookies of Domino Squad were posted and Hevy died destroying the outpost to warn of a Separatist strike on Kamino.",
+  "works": [
+   "Star Wars: The Clone Wars"
+  ]
+ },
+ {
+  "n": "Rodia",
+  "cont": "both",
+  "g": "R-16",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Savareen",
+  "src": "https://starwars.fandom.com/wiki/Rodia",
+  "note": "Jungle homeworld of the Rodians (Greedo's people); border of the Mid Rim and Outer Rim.",
+  "works": [
+   "Star Wars: The Clone Wars"
+  ]
+ },
+ {
+  "n": "Roon",
+  "cont": "legends",
+  "g": "S-15",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Abrion",
+  "src": "https://www.jedipedia.net/wiki/Roon",
+  "note": "Frontier world visited by See-Threepio and Artoo-Detoo.",
+  "works": [
+   "Star Wars: Droids (1985)"
+  ]
+ },
+ {
+  "n": "Rori",
+  "cont": "both",
+  "g": "O-17",
+  "r": "Mid Rim",
+  "k": "moon",
+  "sec": "Chommell sector",
+  "src": "https://www.jedipedia.net/wiki/Rori",
+  "note": "Swampy, jungle-covered moon of Naboo; Imperial-held Narmle and Restuss had Rebel bases outside them, and Restuss was devastated in battle around 1 ABY.",
+  "works": [
+   "Star Wars Galaxies"
+  ]
+ },
+ {
+  "n": "Rugosa",
+  "cont": "canon",
+  "g": "O-17",
+  "r": "Outer Rim",
+  "k": "moon",
+  "sec": "Sanbra",
+  "src": "https://www.jedipedia.net/wiki/Rugosa",
+  "note": "Coral moon where Yoda and three clone troopers fought through Asajj Ventress's droids to win King Katuunko of Toydaria over to the Republic.",
+  "works": [
+   "Star Wars: The Clone Wars"
+  ]
+ },
+ {
+  "n": "Rutan",
+  "cont": "both",
+  "g": "L-20",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Atravis",
+  "src": "https://www.jedipedia.net/wiki/Rutan",
+  "note": "Outer Rim monarchy on the Hydian Way whose child-exchange peace with its moon Senali nearly broke in 44 BBY when Prince Leed refused to come home; Qui-Gon Jinn and Obi-Wan Kenobi defused it.",
+  "works": [
+   "The Shattered Peace",
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Ruuria",
+  "cont": "both",
+  "g": "Q-3",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Xappyh",
+  "src": "https://starwars.fandom.com/wiki/Ruuria/Legends",
+  "note": "Tropical Outer Rim world of jungles, factories and universities on the Hydian Way, homeworld of the insectoid Ruurians, who live in 143 colonies.",
+  "works": []
+ },
+ {
+  "n": "Ruusan",
+  "cont": "legends",
+  "g": "P-11",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Teraab",
+  "src": "https://www.jedipedia.net/wiki/Ruusan",
+  "note": "Site of the Seven Battles of Ruusan and Bane's Thought Bomb, which birthed the Rule of Two.",
+  "works": [
+   "Darth Bane: Path of Destruction"
+  ]
+ },
+ {
+  "n": "Rydonni Prime",
+  "cont": "legends",
+  "g": "M-11",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://www.jedipedia.net/wiki/Rydonni-Prime-System",
+  "note": "Only habitable world of the Namaryne system in the Core Worlds, and the sector capital under Moff Caerbellak during the Empire.",
+  "works": []
+ },
+ {
+  "n": "Ryloth",
+  "cont": "both",
+  "g": "R-17",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Gaulus (Ryloth)",
+  "src": "https://www.jedipedia.net/wiki/Ryloth",
+  "note": "Twi'lek homeworld; major Clone Wars campaign and Rebellion-era setting.",
+  "works": [
+   "Star Wars: The Clone Wars",
+   "Star Wars Rebels"
+  ]
+ },
+ {
+  "n": "Sacorria",
+  "cont": "legends",
+  "g": "M-11",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Corellian",
+  "src": "https://www.jedipedia.net/wiki/Sacorria_(Planet)",
+  "note": "Corellian sector world in its own Sacorria system, secretly ruled by the Sacorrian Triad, which engineered the Corellian Crisis to force the New Republic to grant the sector independence.",
+  "works": [
+   "The Corellian Trilogy"
+  ]
+ },
+ {
+  "n": "Saleucami",
+  "cont": "both",
+  "g": "S-8",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Suolriep",
+  "src": "https://www.jedipedia.net/wiki/Saleucami",
+  "note": "Clone Wars battleground where Order 66 was carried out against Jedi General Stass Allie.",
+  "works": [
+   "Star Wars: Episode III Revenge of the Sith",
+   "Star Wars: The Clone Wars"
+  ]
+ },
+ {
+  "n": "Salient",
+  "cont": "canon",
+  "g": "R-3",
+  "r": "Outer Rim",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Salient_system",
+  "note": "Corporate Sector world on the Hydian Way that stayed neutral through the Clone Wars while Zerpen Industries armed both sides; the Empire later seized it despite Saw Gerrera's mercenaries.",
+  "works": [
+   "Catalyst"
+  ]
+ },
+ {
+  "n": "Salliche",
+  "cont": "both",
+  "g": "K-10",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Salliche",
+  "note": "Core Worlds agriworld, the region's primary source of agriculture and a crop supplier to Coruscant; home of the Sallichen and the Salliche Agricultural Corporation.",
+  "works": [
+   "The Force Unleashed Campaign Guide",
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Sarrassia",
+  "cont": "both",
+  "g": "N-17",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Grumani",
+  "src": "https://starwars.archivum.wiki/article/Sarrassia",
+  "note": "Outer Rim world with valuable Sarrassian iron deposits, long split between the warring Grumani Hierophants and Spumani Crusaders; invaded in 1032 BBY by Odion's forces under General Beld Yulan.",
+  "works": [
+   "Knight Errant"
+  ]
+ },
+ {
+  "n": "Sason",
+  "cont": "canon",
+  "g": "K-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Cassander (Tadrin)",
+  "src": "https://starwars.archivum.wiki/article/Sason",
+  "note": "obscure gas giant hiding the Sason Temple, a secret Jedi prison",
+  "works": [
+   "Doctor Aphra"
+  ]
+ },
+ {
+  "n": "Scarif",
+  "cont": "canon",
+  "g": "S-15",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Abrion",
+  "src": "https://starwars.fandom.com/wiki/Scarif_system",
+  "note": "The Imperial data vault; Rogue One's last stand.",
+  "works": [
+   "Rogue One: A Star Wars Story"
+  ]
+ },
+ {
+  "n": "Scipio",
+  "cont": "both",
+  "g": "K-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Albarrio",
+  "src": "https://www.jedipedia.net/wiki/Scipio_(Planet)",
+  "note": "Icy homeworld of the InterGalactic Banking Clan.",
+  "works": [
+   "Star Wars: The Clone Wars"
+  ]
+ },
+ {
+  "n": "Sedratis",
+  "cont": "legends",
+  "g": "M-11",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Sedratis_system",
+  "note": "Core Worlds system on the Corellian Run in the Arrowhead; its main world holds Sedratis City and the Sedratis Coliseum.",
+  "works": [
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Selonia",
+  "cont": "legends",
+  "g": "M-11",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Corellian sector",
+  "src": "https://www.jedipedia.net/wiki/Selonia_(Planet)",
+  "note": "Ocean world of island archipelagos and tunnel-dwelling Selonians, one of the Corellian system's Five Brothers.",
+  "works": [
+   "Ambush at Corellia",
+   "Assault at Selonia",
+   "Showdown at Centerpoint"
+  ]
+ },
+ {
+  "n": "Serenno",
+  "cont": "both",
+  "g": "P-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "D'Astan",
+  "src": "https://www.jedipedia.net/wiki/Serenno",
+  "note": "Outer Rim homeworld of Count Dooku, ruled by a Count over its great houses and held through the Clone Wars as a Confederate stronghold behind a cordon of warships.",
+  "works": [
+   "The Clone Wars",
+   "Dooku: Jedi Lost",
+   "Dark Disciple",
+   "The Bad Batch"
+  ]
+ },
+ {
+  "n": "Sernpidal",
+  "cont": "legends",
+  "g": "L-3",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Dalonbian",
+  "src": "https://www.jedipedia.net/wiki/Sernpidal",
+  "note": "Doomed world whose moon-collapse killed Chewbacca.",
+  "works": [
+   "The New Jedi Order: Vector Prime"
+  ]
+ },
+ {
+  "n": "Serroco",
+  "cont": "legends",
+  "g": "N-7",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Ploo",
+  "src": "https://www.jedipedia.net/wiki/Serroco",
+  "note": "Stereb world whose cities were glassed by Mandalorian nuclear bombardment in 3963 BBY, one of the defining atrocities of the Mandalorian Wars.",
+  "works": [
+   "Star Wars: Knights of the Old Republic (comics)"
+  ]
+ },
+ {
+  "n": "Shaum Hii",
+  "cont": "legends",
+  "g": "N-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Tragan Cluster",
+  "src": "https://jedipedia.net/wiki/Shaum_Hii",
+  "note": "Outer Rim world of the Tragan Cluster and homeworld of the empathic Kian'thar, who ride bentails and herd derlacs.",
+  "works": []
+ },
+ {
+  "n": "Shili",
+  "cont": "canon",
+  "g": "L-8",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Ehosiq",
+  "src": "https://www.jedipedia.net/wiki/Shili",
+  "note": "Togruta homeworld; Ahsoka Tano's birthplace.",
+  "works": [
+   "Star Wars: Tales of the Jedi",
+   "Star Wars: The Clone Wars"
+  ]
+ },
+ {
+  "n": "Shu-Torun",
+  "cont": "canon",
+  "g": "J-7",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Chaama",
+  "src": "https://starwars.fandom.com/wiki/Shu-Torun",
+  "note": "Volcanic ore-mining kingdom where Darth Vader killed the treacherous king, crowned Queen Trios, and then crushed a revolt of the ore-dukes against the Empire's raised ore quotas.",
+  "works": [
+   "Darth Vader (2015) Annual #1",
+   "Darth Vader: The Shu-Torun War"
+  ]
+ },
+ {
+  "n": "Shumavar",
+  "cont": "both",
+  "g": "L-19",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Atravis",
+  "src": "https://starwars.archivum.wiki/article/Shumavar_system",
+  "note": "Outer Rim world of the Atravis sector, inside Separatist space during the Clone Wars; in 4 ABY the Nagai beat an Alliance of Free Planets force in its system.",
+  "works": [
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Shuxl",
+  "cont": "legends",
+  "g": "K-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Javin (Yarith)",
+  "src": "https://jedipedia.net/wiki/Shuxl-System",
+  "note": "System and world of the Yarith sector, on the Corellian Trade Spine inside the Ivax Nebula between Anantapar and Ertegas.",
+  "works": [
+   "The Essential Atlas",
+   "Galactic Gazetteer: Hoth and the Greater Javin"
+  ]
+ },
+ {
+  "n": "Sibensko",
+  "cont": "canon",
+  "g": "L-15",
+  "r": "Expansion Region",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Sibensko",
+  "note": "Water world in the Expansion Region whose undersea complex served as the base of Rinnrivin Di's cartel and of the Amaxine warriors.",
+  "works": [
+   "Bloodline"
+  ]
+ },
+ {
+  "n": "Skako",
+  "cont": "canon",
+  "g": "L-9",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Skako",
+  "note": "Ecumenopolis homeworld of the Skakoans and the Techno Union.",
+  "works": [
+   "Alphabet Squadron: Shadow Fall"
+  ]
+ },
+ {
+  "n": "Skako Minor",
+  "cont": "canon",
+  "g": "L-9",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Skako_Minor",
+  "note": "Misty Core Worlds planet of the Poletec, held by the Techno Union, where the Bad Batch and Captain Rex rescued the ARC trooper Echo from Wat Tambor's facility at Purkoll.",
+  "works": [
+   "Star Wars: The Clone Wars (Season 7)"
+  ]
+ },
+ {
+  "n": "Skye",
+  "cont": "both",
+  "g": "H-19",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Varada",
+  "src": "https://starwars.archivum.wiki/article/Skye",
+  "note": "Outer Rim homeworld of the S'kytri, designated Marat V by the Galactic Republic; Luke Skywalker liberated it from Imperial rule in 0 ABY after defeating the Majestrix Kharys.",
+  "works": [
+   "Star Wars (Marvel 1977–86)",
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Sluis Van",
+  "cont": "legends",
+  "g": "M-19",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Sluis",
+  "src": "https://www.jedipedia.net/wiki/Sluis_Van",
+  "note": "Shipyard world where Grand Admiral Thrawn ambushed the New Republic fleet.",
+  "works": [
+   "Heir to the Empire"
+  ]
+ }
+]
