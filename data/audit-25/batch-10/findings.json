@@ -1,0 +1,400 @@
+[
+ {
+  "n": "Oetchi",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/oetchi_system"
+ },
+ {
+  "n": "Ojom",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Deep Core world, original homeworld of the Besalisks and in Legends a frozen ocean world; Jedi Master Pong Krell and the chef Dexter Jettster were natives.",
+  "finding": "Audit-25: Deep Core, Besalisk homeworld and natives Dexter Jettster and Pong Krell are confirmed by the canon page, which says nothing on climate. The frozen ocean comes from Legends (\"frozen ocean world\", \"zugefrorene Meere\"), so it is labelled. Jedipedia Quellen list the Complete Encyclopedia, Essential Atlas, NEGAS and Ultimate Alien Anthology.",
+  "source": "https://www.jedipedia.net/wiki/Ojom"
+ },
+ {
+  "n": "Olega",
+  "cont": "canon",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "World with its own Jedi temple, where Master Torbin kept the Barash Vow until the assassin Mae brought him poison, which he drank willingly, in the High Republic era.",
+  "finding": "Audit-25: Mae did not administer the poison. The databank says \"When she returned a second time with a vial of poison, Torbin took the elixir willingly and ended his life.\" Archivum confirms the Olega Jedi temple, Torbin's Barash Vow there, and The Acolyte as first appearance.",
+  "source": "https://www.starwars.com/databank/torbin"
+ },
+ {
+  "n": "Onderon",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Onderon"
+ },
+ {
+  "n": "Ord Cestus",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/mission_to_ord_cestus"
+ },
+ {
+  "n": "Ord Mantell",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "PARTLY",
+  "newNote": "Bounty-hunter haunt name-checked by Han Solo in an Echo Base corridor on Hoth; in canon, Clone Force 99 rescued Muchi from the ruins of Old Ord Mantell City.",
+  "newWorks": [
+   "The Empire Strikes Back (mentioned)",
+   "Star Wars: The Bad Batch"
+  ],
+  "finding": "Audit-25: Han's line \"the bounty hunter we ran into on Ord Mantell\" is under the script heading \"INT. HOTH - REBEL BASE - ICE CORRIDOR\", not the medbay. Archivum marks Empire Strikes Back \"First mentioned\" (mention only) and describes Ord Mantell as a temperate mountainous world with junkyards only on its outskirts, not a scrapyard world; Clone Force 99 rescued Muchi from Old Ord Mantell City (https://starwars.archivum.wiki/article/Ord_Mantell).",
+  "source": "https://imsdb.com/scripts/Star-Wars-The-Empire-Strikes-Back.html"
+ },
+ {
+  "n": "Ord Trasi",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://www.jedipedia.net/wiki/Ord_Trasi"
+ },
+ {
+  "n": "Orinda",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://www.jedipedia.net/wiki/Orinda"
+ },
+ {
+  "n": "Orish",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Orishen"
+ },
+ {
+  "n": "Orn Kios",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://www.jedipedia.net/wiki/Orn_Kios"
+ },
+ {
+  "n": "Orron III",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Orron_III"
+ },
+ {
+  "n": "Orto Plutonia",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Orto_Plutonia"
+ },
+ {
+  "n": "Ossus",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Ancient Jedi library world; in canon Luke Skywalker later built his Jedi temple and school there, and in Legends Kam and Tionne Solusar founded a Jedi academy there.",
+  "finding": "Audit-25: Neither continuity calls it a branch of Luke's second academy. Canon archivum: Luke \"built a new temple and school on Ossus\", the one Ben Solo destroyed in 28 ABY. Jedipedia: Kam and Tionne Solusar founded a New Jedi Order academy on Ossus. The Great Jedi Library of Odan-Urr is in both. The Book of Boba Fett ch. 6 shows the planet unnamed (confirmed as Ossus) and The Rise of Kylo Ren is listed (issue 3 in flashback).",
+  "source": "https://starwars.archivum.wiki/article/Ossus"
+ },
+ {
+  "n": "Otor's Hub",
+  "cont": "canon",
+  "noteVerdict": "FALSE",
+  "worksVerdict": "OK",
+  "newNote": "Outer Rim space station and black-market meeting point whose sites include Docking Bay 32 and an antique store; the poster misreads the name as \"Utor's Hub\".",
+  "finding": "Audit-25: Otor's Hub is a space station, not a docking bay and antique shop. Archivum lists \"Docking Bay 32 and Rudaga's antique store\" as its points of interest and describes it as a meeting point for traders tied to the black market. Dark Disciple is its first appearance. The poster remark was not checked.",
+  "source": "https://starwars.archivum.wiki/article/Otor's_Hub"
+ },
+ {
+  "n": "Ozu",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Outer Rim world on the Corellian Trade Spine; in Legends it lay in the Anoat sector and was given over to small farms and refueling stations for passing starships.",
+  "finding": "Audit-25: Canon archivum confirms Outer Rim and the Corellian Trade Spine but has no Anoat sector, farms or refueling stations (it puts Ozu in the Greater Javin). Those details come from the Legends Essential Atlas (Jedipedia: \"Anoat-Sektor\", small farms and refueling stations), so they are labelled Legends.",
+  "source": "https://www.jedipedia.net/wiki/Ozu"
+ },
+ {
+  "n": "Pabu",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Pabu"
+ },
+ {
+  "n": "Pacara",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Pacara"
+ },
+ {
+  "n": "Palanhi",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "UNVERIFIED",
+  "newNote": "Colonies world; in Legends it lay in the Fakir sector, was known for banking, and the Empire routed credits through its central bank into Admiral Ackbar's account to frame him for treason.",
+  "finding": "Audit-25: Canon archivum only places Palanhi in the Colonies near the Shwuy Exchange. Fakir sector, banking and the Ackbar frame are Legends (Jedipedia: the Empire used the local central bank to move a sum into Ackbar's account, from Dark Force Rising), so they are labelled. Jedipedia's Quellen list only Dark Force Rising and the Atlas Appendix, so the six cited works could not be confirmed.",
+  "source": "https://www.jedipedia.net/wiki/Palanhi"
+ },
+ {
+  "n": "Pam'ba",
+  "cont": "canon",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Warm world of marshes, sandy savannas and a lush green equatorial belt, visited in the novel Force Collector.",
+  "finding": "Audit-25: Archivum confirms warm, marshy, sandy savannas and first appearance in Force Collector, where Karr Nuq Sin, Maize Raynshi and RZ-7 fly there. The equatorial jungle is only an orbital impression (green colour \"indicative of jungles or rainforests\"), so it is softened.",
+  "source": "https://starwars.archivum.wiki/article/Pam'ba"
+ },
+ {
+  "n": "Pamarthe",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Pamarthe"
+ },
+ {
+  "n": "Panatha",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Panatha"
+ },
+ {
+  "n": "Pantolomin",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Core Worlds vacation world; in Legends its submersible casino cruiser Coral Vanda was where Han Solo and Lando Calrissian sought data on the lost Katana fleet.",
+  "finding": "Audit-25: Canon archivum has only map data (Core Worlds, no appearances). The Coral Vanda episode is Legends and labelled: archivum's Coral Vanda article calls it a \"high-end submersible cruiser\" with casinos, and says Han and Lando visited it \"seeking data concerning the legendary Katana fleet\". Jedipedia Quellen confirm Dark Force Rising, Rebellion, Essential Atlas and Complete Encyclopedia.",
+  "source": "https://starwars.archivum.wiki/article/Coral_Vanda"
+ },
+ {
+  "n": "Pantora",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Pantora"
+ },
+ {
+  "n": "Parnassos",
+  "cont": "canon",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Ruined world of purple sand and black rock spires, poisoned by a reactor disaster at Calliope Station; Phasma grew up there, co-led the Scyre clan and left with Brendol Hux.",
+  "finding": "Audit-25: Archivum says Phasma and her brother Keldo became co-leaders of the Scyre (she was the military leader), calls Parnassos her \"original home\" without stating her birth, and says she left with General Brendol Hux. Its history section ties the disaster to an unidentified Con Star facility while the overview says Calliope Station.",
+  "source": "https://starwars.archivum.wiki/article/Parnassos"
+ },
+ {
+  "n": "Pax",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Pax"
+ },
+ {
+  "n": "Perlemia",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Perlemia"
+ },
+ {
+  "n": "Perma",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Perma"
+ },
+ {
+  "n": "Persis IX",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Persis_IX"
+ },
+ {
+  "n": "Pheryon",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Pheryon"
+ },
+ {
+  "n": "Phindar",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Jedi_Apprentice:_The_Hidden_Past"
+ },
+ {
+  "n": "Pho Ph'eah",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://sivegame.netlify.app/host-https-starwars.fandom.com/wiki/Pho_Ph%27eah/Legends"
+ },
+ {
+  "n": "Pijal",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Pijal"
+ },
+ {
+  "n": "Pipada",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Pipada"
+ },
+ {
+  "n": "Pkori",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Pkori"
+ },
+ {
+  "n": "Plazir-15",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Helgait"
+ },
+ {
+  "n": "Ploo",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/ploo_system"
+ },
+ {
+  "n": "Polis Massa",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Polis_Massa"
+ },
+ {
+  "n": "Poln Major",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Choices_of_One"
+ },
+ {
+  "n": "Poln Minor",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Poln_Minor"
+ },
+ {
+  "n": "Polyneus",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "PARTLY",
+  "newWorks": [
+   "Star Wars: Alphabet Squadron (mentioned)",
+   "Star Wars: Shadow Fall (mentioned)",
+   "Star Wars: Victory's Price"
+  ],
+  "finding": "Audit-25: Note confirmed (Inner Rim isolationist jungle and mountain world, Wyl Lark, sur-avka riders of the Hundred and Twenty, Imperial weapons platform contaminating the biosphere). Archivum marks Alphabet Squadron \"First mentioned\" and Shadow Fall \"Mentioned only\"; Victory's Price is the \"First appearance\".",
+  "source": "https://starwars.archivum.wiki/article/Polyneus"
+ },
+ {
+  "n": "Ponemah Terminal",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ponemah_Terminal"
+ },
+ {
+  "n": "Praesitlyn",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Trial"
+ },
+ {
+  "n": "Prakith",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Prakith"
+ },
+ {
+  "n": "Pressylla",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/pressylla_system"
+ },
+ {
+  "n": "Qat Chrystac",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Qat_Chrystac"
+ },
+ {
+  "n": "Qiilura",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Qiilura"
+ },
+ {
+  "n": "Quarzite",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Quarzite"
+ },
+ {
+  "n": "Quellor",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "PARTLY",
+  "newWorks": [
+   "Victory's Price (mentioned)"
+  ],
+  "finding": "Audit-25: Archivum confirms Quellor is \"a planetoid\", but marks Victory's Price \"(Mentioned only)\", so the citation is annotated.",
+  "source": "https://starwars.archivum.wiki/article/Quellor"
+ },
+ {
+  "n": "Queluhan Nebula",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "PARTLY",
+  "newWorks": [
+   "Aftermath: Life Debt (mentioned)",
+   "Lost Stars"
+  ],
+  "finding": "Audit-25: Archivum confirms the remnant fleet hid there because the \"ionized gases\" made it \"impossible for the New Republic's sensors to detect them\". Lost Stars is the first appearance, but Aftermath: Life Debt only \"Appears in hologram\", a screen showing, so it is annotated as mentioned.",
+  "source": "https://starwars.archivum.wiki/article/Queluhan_Nebula"
+ },
+ {
+  "n": "Quermia",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Green world of landmasses and vast oceans, homeworld of the Quermians; in Legends, Arkanian colonists who found it around 20,000 BBY turned its barren wasteland into a paradise.",
+  "finding": "Audit-25: Canon archivum describes \"green landmasses and vast ocean expanses\" (not ocean-covered) and says only that Arkanian scientists populated it long ago, with no terraforming or date. The terraforming is Legends: Jedipedia says Arkanians found a bleak world around 20,000 BBY and finished reshaping it by 17,000 BBY, citing the Complete Star Wars Encyclopedia (vol. III p. 62). Labelled accordingly.",
+  "source": "https://www.jedipedia.net/wiki/Quermia"
+ },
+ {
+  "n": "Quesh",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.swtor.com/holonet/planets/quesh"
+ }
+]

@@ -1,0 +1,671 @@
+[
+ {
+  "n": "Oetchi",
+  "cont": "canon",
+  "g": "N-17",
+  "r": "Outer Rim",
+  "k": "system",
+  "sec": "Bon'nyuw-Luq",
+  "src": "https://starwars.archivum.wiki/article/Oetchi_system",
+  "note": "Outer Rim system where the Resistance fleet regrouped after evacuating D'Qar, and where the First Order caught and attacked it.",
+  "works": [
+   "Episode VIII — The Last Jedi",
+   "The Last Jedi (novelization)"
+  ]
+ },
+ {
+  "n": "Ojom",
+  "cont": "both",
+  "g": "M-11",
+  "r": "Deep Core",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Ojom",
+  "note": "Frozen ocean world in the Deep Core, original homeworld of the Besalisks; Jedi Master Pong Krell and the chef Dexter Jettster were natives.",
+  "works": [
+   "The Essential Atlas",
+   "The Complete Star Wars Encyclopedia",
+   "The New Essential Guide to Alien Species",
+   "Ultimate Alien Anthology",
+   "Ultimate Star Wars & the encyclopedic guides"
+  ]
+ },
+ {
+  "n": "Olega",
+  "cont": "canon",
+  "g": "P-7",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Esuain",
+  "src": "https://www.jedipedia.net/wiki/Olega",
+  "note": "World with its own Jedi temple, where Master Torbin kept the Barash Vow until the assassin Mae poisoned him during the High Republic era.",
+  "works": [
+   "The Acolyte"
+  ]
+ },
+ {
+  "n": "Onderon",
+  "cont": "both",
+  "g": "O-9",
+  "r": "Inner Rim",
+  "k": "planet",
+  "sec": "Japrael",
+  "src": "https://www.jedipedia.net/wiki/Onderon",
+  "note": "Jungle world of walled cities and beast-riders; Saw Gerrera's rebellion against Separatist occupation.",
+  "works": [
+   "Star Wars: The Clone Wars",
+   "Star Wars: Knights of the Old Republic II — The Sith Lords"
+  ]
+ },
+ {
+  "n": "Ord Cestus",
+  "cont": "legends",
+  "g": "O-6",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "D'Astan",
+  "src": "https://www.jedipedia.net/wiki/Ord_Cestus",
+  "note": "Manufacturing world where Cestus Cybernetics built JK Jedi-killer bio-droids for the Separatists, prompting a Republic mission by Obi-Wan Kenobi and Kit Fisto.",
+  "works": [
+   "The Cestus Deception"
+  ]
+ },
+ {
+  "n": "Ord Mantell",
+  "cont": "both",
+  "g": "L-7",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Bright Jewel",
+  "src": "https://www.jedipedia.net/wiki/Ord_Mantell",
+  "note": "Bounty-hunter haunt name-checked by Han Solo in the Hoth medbay; scrapyard world revisited by Clone Force 99.",
+  "works": [
+   "The Empire Strikes Back",
+   "Star Wars: The Bad Batch"
+  ]
+ },
+ {
+  "n": "Ord Trasi",
+  "cont": "both",
+  "g": "L-4",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Relgim",
+  "src": "https://www.jedipedia.net/wiki/Ord_Trasi",
+  "note": "Major shipbuilding world in the Relgim sector of the Outer Rim; site of a Clone Wars battle, and its yards later built Star Destroyers for Grand Admiral Thrawn.",
+  "works": [
+   "Star Wars: Rebellion",
+   "Vision of the Future",
+   "The Complete Star Wars Encyclopedia",
+   "The Thrawn Trilogy Sourcebook",
+   "The Essential Guide to Warfare"
+  ]
+ },
+ {
+  "n": "Orinda",
+  "cont": "legends",
+  "g": "K-6",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Irishi",
+  "src": "https://www.jedipedia.net/wiki/Orinda",
+  "note": "Mid Rim trade world on the Entralla Route that became the Imperial Remnant's seat of power after Coruscant fell, and the site of the Second Battle of Orinda.",
+  "works": [
+   "Crimson Empire III: Empire Lost"
+  ]
+ },
+ {
+  "n": "Orish",
+  "cont": "canon",
+  "g": "M-17",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Brema",
+  "src": "https://starwars.archivum.wiki/article/Orish",
+  "note": "Fertile world of the agrarian Orishen, enslaved and strip-mined by the Empire; the slaves' improvised chemical weapon destroyed the occupation but poisoned the planet.",
+  "works": []
+ },
+ {
+  "n": "Orn Kios",
+  "cont": "legends",
+  "g": "K-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Javin (Yarith)",
+  "src": "https://jedipedia.net/wiki/Orn-Kios-System",
+  "note": "World of the Yarith sector in the Greater Javin, on the Corellian Trade Spine between Darlyn Boda and Ozu.",
+  "works": [
+   "The Essential Atlas",
+   "Galactic Gazetteer: Hoth and the Greater Javin"
+  ]
+ },
+ {
+  "n": "Orron III",
+  "cont": "legends",
+  "g": "S-4",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Corporate Sector",
+  "src": "https://www.jedipedia.net/wiki/Orron_III",
+  "note": "Corporate Sector agricultural world whose Authority Data Center Han Solo and Chewbacca sliced while searching for the prison Stars' End.",
+  "works": [
+   "Han Solo at Stars' End"
+  ]
+ },
+ {
+  "n": "Orto Plutonia",
+  "cont": "both",
+  "g": "P-19",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Sujimis sector",
+  "src": "https://www.jedipedia.net/wiki/Orto_Plutonia",
+  "note": "Frozen world of the native Talz, whose sovereignty crisis with neighboring Pantora drew in the Republic.",
+  "works": [
+   "Star Wars: The Clone Wars"
+  ]
+ },
+ {
+  "n": "Ossus",
+  "cont": "both",
+  "g": "R-6",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Auril",
+  "src": "https://www.jedipedia.net/wiki/Ossus",
+  "note": "Ancient Jedi library world, later home to a branch of Luke Skywalker's second Jedi Academy.",
+  "works": [
+   "Tales of the Jedi: The Sith War",
+   "Dark Empire II",
+   "The Book of Boba Fett",
+   "Star Wars: The Rise of Kylo Ren"
+  ]
+ },
+ {
+  "n": "Otor's Hub",
+  "cont": "canon",
+  "g": "N-7",
+  "r": "Outer Rim",
+  "k": "station",
+  "sec": "Ojoster",
+  "src": "https://starwars.archivum.wiki/article/Otor%27s_Hub",
+  "note": "Docking bay and antique shop; the poster misreads the name as \"Utor's Hub\".",
+  "works": [
+   "Dark Disciple"
+  ],
+  "map": "Utor's Hub"
+ },
+ {
+  "n": "Ozu",
+  "cont": "both",
+  "g": "K-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Javin (Anoat)",
+  "src": "https://jedipedia.net/wiki/Ozu",
+  "note": "Outer Rim world in the Anoat sector on the Corellian Trade Spine, given over to small farms and refueling stations for passing starships.",
+  "works": [
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Pabu",
+  "cont": "canon",
+  "g": "L-3",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Chopani",
+  "src": "https://starwars.archivum.wiki/article/Pabu",
+  "note": "Island sanctuary settled by the Bad Batch",
+  "works": [
+   "The Bad Batch"
+  ]
+ },
+ {
+  "n": "Pacara",
+  "cont": "canon",
+  "g": "J-15",
+  "r": "Mid Rim",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Pacara",
+  "note": "Mid Rim world hosting a clandestine Resistance base; in 34 ABY the First Order intercepted a transport of new recruits flying from Batuu to Pacara.",
+  "works": []
+ },
+ {
+  "n": "Palanhi",
+  "cont": "both",
+  "g": "K-9",
+  "r": "Colonies",
+  "k": "planet",
+  "sec": "Fakir",
+  "src": "https://starwars.archivum.wiki/article/Palanhi",
+  "note": "Colonies world in the Fakir sector known for banking; the Empire routed credits through a Palanhi bank to frame Admiral Ackbar for treason.",
+  "works": [
+   "Star Wars: Rebellion",
+   "The Complete Star Wars Encyclopedia",
+   "The Essential Guide to Warfare",
+   "The New Essential Guide to Droids",
+   "Star Wars: Edge of the Empire Core Rulebook",
+   "Star Wars: Age of Rebellion Core Rulebook"
+  ]
+ },
+ {
+  "n": "Pam'ba",
+  "cont": "canon",
+  "g": "H-15",
+  "r": "Mid Rim",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Pam%27ba",
+  "note": "Warm world of marshes, sandy savannas and equatorial jungle, visited in the novel Force Collector.",
+  "works": [
+   "Force Collector"
+  ]
+ },
+ {
+  "n": "Pamarthe",
+  "cont": "canon",
+  "g": "N-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Mayagil",
+  "src": "https://starwars.archivum.wiki/article/Pamarthe",
+  "note": "Outer Rim ocean world whose craggy islands are joined by stone and rope bridges; its Pamarthens are renowned as fearless pilots.",
+  "works": [
+   "Bloodline"
+  ]
+ },
+ {
+  "n": "Panatha",
+  "cont": "legends",
+  "g": "H-16",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Pacanth Reach",
+  "src": "https://www.jedipedia.net/wiki/Panatha",
+  "note": "Jungle homeworld of the near-human Epicanthix, whose mountain warrior clans were united by Warlord Canthar.",
+  "works": [
+   "Alien Encounters",
+   "Shadows of the Empire Sourcebook",
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Pantolomin",
+  "cont": "both",
+  "g": "K-9",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Dolomar",
+  "src": "https://starwars.archivum.wiki/article/Pantolomin",
+  "note": "Core Worlds vacation world whose subocean luxury liner Coral Vanda was where Han Solo and Lando Calrissian chased the lost Katana fleet.",
+  "works": [
+   "Dark Force Rising",
+   "Star Wars: Rebellion",
+   "The Essential Atlas",
+   "The Complete Star Wars Encyclopedia"
+  ]
+ },
+ {
+  "n": "Pantora",
+  "cont": "both",
+  "g": "P-19",
+  "r": "Outer Rim",
+  "k": "moon",
+  "sec": "Sujimis",
+  "src": "https://www.jedipedia.net/wiki/Pantora",
+  "note": "Marshy moon orbiting the ice planet Orto Plutonia; homeworld of the Pantorans and Senator Riyo Chuchi.",
+  "works": [
+   "Star Wars: The Clone Wars"
+  ]
+ },
+ {
+  "n": "Parnassos",
+  "cont": "canon",
+  "g": "H-6",
+  "r": "Unknown Regions",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Parnassos",
+  "note": "Ruined world of purple sand and black rock spires, poisoned by a reactor disaster at Calliope Station; Phasma was born there and led the Scyre clan before escaping with Hux.",
+  "works": [
+   "Phasma"
+  ]
+ },
+ {
+  "n": "Pax",
+  "cont": "both",
+  "g": "N-16",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Kira",
+  "src": "https://starwars.archivum.wiki/article/Pax",
+  "note": "Expansion Region world on the Hydian Way, joined by hyperlanes to the Chardaan system, ZeHeth, Kira and Vondarc.",
+  "works": []
+ },
+ {
+  "n": "Perlemia",
+  "cont": "legends",
+  "g": "L-9",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Perlemia",
+  "note": "Core Worlds industrial world whose shipwrights built the scout ships that charted the Perlemian Trade Route; Tionese pressure bombs wrecked its shipyards.",
+  "works": []
+ },
+ {
+  "n": "Perma",
+  "cont": "legends",
+  "g": "M-11",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Perma_system",
+  "note": "Core Worlds planet in the Perma system, a Galactic Republic world on the Corellian Run trade route.",
+  "works": [
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Persis IX",
+  "cont": "canon",
+  "g": "L-15",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Bes Ber Bikade",
+  "src": "https://starwars.archivum.wiki/article/Persis_IX",
+  "note": "Dim, cloud-shrouded Expansion Region world, ninth planet of its system, and homeworld of the worm-like Grindalid species.",
+  "works": [],
+  "map": "Persis"
+ },
+ {
+  "n": "Pheryon",
+  "cont": "canon",
+  "g": "J-8",
+  "r": "Inner Rim",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/pheryon",
+  "note": "Gas giant of violet lightning storms whose floating platforms host stormsail races down into the stormsea, which half the racers never come out of.",
+  "works": [
+   "Poe Dameron"
+  ]
+ },
+ {
+  "n": "Phindar",
+  "cont": "legends",
+  "g": "P-6",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Demetras",
+  "src": "https://www.jedipedia.net/wiki/Phindar",
+  "note": "World of the Phindians, ruled by the memory-wiping criminal Syndicat until Qui-Gon Jinn and the young Obi-Wan Kenobi helped overthrow it in 44 BBY, twelve years before The Phantom Menace.",
+  "works": [
+   "Jedi Apprentice: The Hidden Past"
+  ]
+ },
+ {
+  "n": "Pho Ph'eah",
+  "cont": "legends",
+  "g": "P-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Kalamith",
+  "src": "https://www.jedipedia.net/wiki/Pho-Ph%E2%80%99eah-System",
+  "note": "Cool, mountainous Outer Rim world on the Hydian Way near Toprawa; homeworld of the blue-furred, four-armed Pho Ph'eahians, exporters of hyperdrives and farm technology.",
+  "works": [
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Pijal",
+  "cont": "canon",
+  "g": "L-8",
+  "r": "Inner Rim",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Pijal",
+  "note": "Temperate Inner Rim world where Jedi Rael Averross served as regent; a 40 BBY coronation crisis replaced its monarchy with an Assembly that voided Czerka's contracts.",
+  "works": [
+   "Master & Apprentice"
+  ]
+ },
+ {
+  "n": "Pipada",
+  "cont": "canon",
+  "g": "M-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Videnda",
+  "src": "https://starwars.archivum.wiki/article/Pipada",
+  "note": "Warm, swampy Outer Rim world of marshes and bogs, homeworld of the amphibious Drabatans.",
+  "works": [
+   "Star Wars: Rogue One: The Ultimate Visual Guide"
+  ]
+ },
+ {
+  "n": "Pkori",
+  "cont": "canon",
+  "g": "J-5",
+  "r": "Wild Space",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Pkori",
+  "note": "Wild Space world of makani trees, cattle and cochukka sheep; the original homeworld of the Pkorian species.",
+  "works": [
+   "Inquisitor: Rise of the Red Blade"
+  ]
+ },
+ {
+  "n": "Plazir-15",
+  "cont": "canon",
+  "g": "N-2",
+  "r": "Outer Rim",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Plazir-15",
+  "note": "Outer Rim garden world of domed cities run as an elective monarchy with direct democracy; Din Djarin and Bo-Katan Kryze ended the sabotage of its droids.",
+  "works": [
+   "The Mandalorian"
+  ],
+  "map": "Plazir"
+ },
+ {
+  "n": "Ploo",
+  "cont": "legends",
+  "g": "N-7",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Ploo",
+  "src": "https://starwars.archivum.wiki/article/Ploo_system",
+  "note": "system namesake; its documented worlds are Ploo II and Ploo IV",
+  "works": [
+   "Jedi Apprentice Special Edition: The Followers"
+  ]
+ },
+ {
+  "n": "Polis Massa",
+  "cont": "both",
+  "g": "K-20",
+  "r": "Outer Rim",
+  "k": "cluster",
+  "sec": "Subterrel",
+  "src": "https://www.jedipedia.net/wiki/Polis_Massa",
+  "note": "Remote asteroid field where the Kallidahin ran an archaeological dig and a medical base; Padme Amidala gave birth to Luke and Leia there.",
+  "works": [
+   "Episode III — Revenge of the Sith"
+  ]
+ },
+ {
+  "n": "Poln Major",
+  "cont": "legends",
+  "g": "J-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Candoras sector",
+  "src": "https://www.jedipedia.net/wiki/Poln_Major",
+  "note": "Capital world of the Candoras sector and setting of the Hand of Judgment's entanglement there about eight months after the Battle of Yavin.",
+  "works": [
+   "Choices of One"
+  ]
+ },
+ {
+  "n": "Poln Minor",
+  "cont": "legends",
+  "g": "J-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Candoras sector",
+  "src": "https://www.jedipedia.net/wiki/Poln_Minor",
+  "note": "Poln Major's neighbour world; its Quartzedge spaceport figures in the same events.",
+  "works": [
+   "Choices of One"
+  ]
+ },
+ {
+  "n": "Polyneus",
+  "cont": "canon",
+  "g": "J-14",
+  "r": "Inner Rim",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Polyneus",
+  "note": "Isolationist jungle and mountain world, homeworld of New Republic pilot Wyl Lark; its sur-avka riders joined the Rebellion after an Imperial weapons platform poisoned the biosphere.",
+  "works": [
+   "Star Wars: Alphabet Squadron",
+   "Star Wars: Shadow Fall",
+   "Star Wars: Victory's Price"
+  ]
+ },
+ {
+  "n": "Ponemah Terminal",
+  "cont": "canon",
+  "g": "H-16",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Zuma (Spar)",
+  "src": "https://www.jedipedia.net/wiki/Ponemah_Terminal",
+  "note": "Desert world at one end of the Burke's Trailing smuggler's run to Jakku; its southern Sea of Sand holds sandworms over ninety meters long.",
+  "works": [],
+  "map": "Ponemah"
+ },
+ {
+  "n": "Praesitlyn",
+  "cont": "legends",
+  "g": "M-19",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Sluis",
+  "src": "https://www.jedipedia.net/wiki/Praesitlyn",
+  "note": "Communications-relay hub whose Intergalactic Communications Center was fought over in the Clone Wars — the battle that earned Anakin Skywalker his Jedi Knighthood.",
+  "works": [
+   "Jedi Trial"
+  ]
+ },
+ {
+  "n": "Prakith",
+  "cont": "legends",
+  "g": "K-10",
+  "r": "Deep Core",
+  "k": "planet",
+  "sec": "Sector One",
+  "src": "https://www.jedipedia.net/wiki/Prakith",
+  "note": "Deep Core fortress world holding Darth Andeddu's hidden tomb inside Andeddu's Keep and, separately, the Citadel Inquisitorius that Palpatine made the Inquisitorius headquarters.",
+  "works": [
+   "Sword of the Empire",
+   "Darth Bane: Dynasty of Evil",
+   "The Black Fleet Crisis"
+  ]
+ },
+ {
+  "n": "Pressylla",
+  "cont": "canon",
+  "g": "M-6",
+  "r": "Outer Rim",
+  "k": "system",
+  "src": "https://starwars.fandom.com/wiki/Pressylla_system",
+  "note": "Outer Rim system of a red dwarf and three inhospitable planets, holding Pressy's Tumble, an artificial asteroid field mined by the First Order.",
+  "works": []
+ },
+ {
+  "n": "Qat Chrystac",
+  "cont": "legends",
+  "g": "L-16",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Parnabe",
+  "src": "https://www.jedipedia.net/wiki/Qat_Chrystac",
+  "note": "Volcanic, high-gravity Expansion Region world hiding a Rebel base; Garm Bel Iblis and Rogue Squadron fought Thrawn's cloned pilots there in 9 ABY.",
+  "works": [
+   "The Last Command"
+  ]
+ },
+ {
+  "n": "Qiilura",
+  "cont": "legends",
+  "g": "L-7",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Qiilura",
+  "src": "https://www.jedipedia.net/wiki/Qiilura",
+  "note": "Rural Mid Rim farming world where Omega Squad destroyed a Separatist nanovirus lab and captured its scientist Ovolot Qail Uthan in 22 BBY, early in the Clone Wars.",
+  "works": [
+   "Republic Commando: Hard Contact"
+  ]
+ },
+ {
+  "n": "Quarzite",
+  "cont": "canon",
+  "g": "M-13",
+  "r": "Inner Rim",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Quarzite",
+  "note": "Subterranean world of crystal caverns under a storm-lashed surface, where hired bounty hunters guarded a subtram carrying the abducted Kage girl Pluma Sodi to Lord Otua Blank.",
+  "works": [
+   "Star Wars: The Clone Wars - Bounty"
+  ]
+ },
+ {
+  "n": "Quellor",
+  "cont": "both",
+  "g": "N-12",
+  "r": "Colonies",
+  "k": "planet",
+  "sec": "Quellor",
+  "src": "https://starwars.archivum.wiki/article/Quellor",
+  "note": "Technically a planetoid rather than a full planet",
+  "works": [
+   "Victory's Price"
+  ]
+ },
+ {
+  "n": "Queluhan Nebula",
+  "cont": "canon",
+  "g": "H-12",
+  "r": "Wild Space",
+  "k": "nebula",
+  "src": "https://starwars.fandom.com/wiki/Queluhan_Nebula",
+  "note": "Ionized gases shielded an Imperial remnant fleet from New Republic detection after Jakku",
+  "works": [
+   "Aftermath: Life Debt",
+   "Lost Stars"
+  ],
+  "map": "Queluhan Neb."
+ },
+ {
+  "n": "Quermia",
+  "cont": "both",
+  "g": "S-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Nilgaard",
+  "src": "https://jedipedia.net/wiki/Quermia",
+  "note": "Green, ocean-covered homeworld of the Quermians, terraformed from wasteland by Arkanian colonists some 20,000 years ago.",
+  "works": [
+   "The Complete Star Wars Encyclopedia"
+  ]
+ },
+ {
+  "n": "Quesh",
+  "cont": "legends",
+  "g": "S-10",
+  "r": "Hutt Space",
+  "k": "planet",
+  "src": "https://www.jedipedia.net/wiki/Quesh",
+  "note": "Toxic gas-shrouded warzone fought over by the Republic and Empire for its adrenal-producing atmosphere.",
+  "works": [
+   "Star Wars: The Old Republic"
+  ]
+ }
+]

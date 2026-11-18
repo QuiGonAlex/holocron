@@ -502,6 +502,97 @@
    "why": "Jedipedia confirms Core Worlds, the Nubus system, Nubia Star Drives and Industrial Automaton originating there, with Essential Atlas p.87 and Essential Guide to Warfare p.116 as sources; archivum confirms the shipyards and IA droid factories. \"Small\" (10,490 km diameter) and \"temperate\" are not stated.",
    "source": "https://www.jedipedia.net/wiki/Nubia",
    "batch": 9
+  },
+  {
+   "n": "Ord Cestus",
+   "cont": "legends",
+   "why": "Archivum confirms JK-13 droids \"intended for sale to the CIS\" and the Kenobi/Fisto mission, and mentions Cestus Cybernetics' factory complex, but no fetched page names Cestus Cybernetics as the maker outright (inferred). Fandom failed.",
+   "source": "https://starwars.archivum.wiki/article/mission_to_ord_cestus",
+   "batch": 10
+  },
+  {
+   "n": "Ord Trasi",
+   "cont": "both",
+   "why": "Jedipedia confirms Outer Rim, Relgim sector, major shipyards and three Star Destroyers being completed there in 9 ABY during the Thrawn campaign. No source reached mentions a Clone Wars battle. The canon archivum page is a placeholder and fandom/shoutwiki were blocked, so the canon side (cont both) and the Legends-only labelling could not be checked. Jedipedia's Quellen include Vision of the Future and The Last Command Sourcebook, but not Star Wars: Rebellion, the Complete Encyclopedia or the Essential Guide to Warfare.",
+   "source": "https://www.jedipedia.net/wiki/Ord_Trasi",
+   "batch": 10
+  },
+  {
+   "n": "Orinda",
+   "cont": "legends",
+   "why": "Jedipedia confirms Mid Rim trade world, Ars Dangor setting up the Imperial ruling council there after Coruscant fell, and the Second Battle of Orinda. Entralla Route is implied only (Yuuzhan Vong followed it to Orinda). Jedipedia's Quellen list The Essential Atlas and The Essential Guide to Warfare but not Crimson Empire III: Empire Lost, and a web search found nothing tying that comic to Orinda.",
+   "source": "https://www.jedipedia.net/wiki/Orinda",
+   "batch": 10
+  },
+  {
+   "n": "Orn Kios",
+   "cont": "legends",
+   "why": "Jedipedia confirms Outer Rim, Yarith sector, and the Corellian Trade Spine near Darlyn Boda and Ozu, cited to The Essential Atlas. Greater Javin is not mentioned, and the citation \"Galactic Gazetteer: Hoth and the Greater Javin\" could not be confirmed as a real work covering Orn Kios.",
+   "source": "https://www.jedipedia.net/wiki/Orn_Kios",
+   "batch": 10
+  },
+  {
+   "n": "Orron III",
+   "cont": "legends",
+   "why": "Jedipedia confirms Corporate Sector agricultural world, Authority data center, and Han and Chewbacca infiltrating it in Han Solo at Stars' End. The page does not say they were searching for Stars' End there.",
+   "source": "https://www.jedipedia.net/wiki/Orron_III",
+   "batch": 10
+  },
+  {
+   "n": "Perma",
+   "cont": "legends",
+   "why": "Archivum confirms Core Worlds, Perma system, Republic and Corellian Run. The only listed appearance is The Clone Wars \"Blue Shadow Virus\" (first mentioned). The Essential Atlas citation is plausible but not shown on any page reached.",
+   "source": "https://starwars.archivum.wiki/article/Perma",
+   "batch": 10
+  },
+  {
+   "n": "Pho Ph'eah",
+   "cont": "legends",
+   "why": "Fandom Legends mirror confirms mountainous Outer Rim world on the Hydian Way, four-armed natives, hyperdrive exports; the species page confirms blue fur, a cool environment and agricultural-technique exports. \"Near Toprawa\" is not on any page reached.",
+   "source": "https://starwars.archivum.wiki/article/pho_ph'eahian",
+   "batch": 10
+  },
+  {
+   "n": "Ploo",
+   "cont": "legends",
+   "why": "Archivum's Ploo system page (Wookieepedia) lists Ploo II and Ploo IV as its worlds and The Followers as first appearance, matching the note. Jedipedia instead calls Ploo a planet whose moons are Ploo I to IV, and does not list The Followers.",
+   "source": "https://starwars.archivum.wiki/article/ploo_system",
+   "batch": 10
+  },
+  {
+   "n": "Polis Massa",
+   "cont": "both",
+   "why": "Archivum confirms the asteroid field, the Kallidahin archaeological base and the twins' birth at the medical center, but says the medical center was a separate facility and does not say the Kallidahin ran it.",
+   "source": "https://starwars.archivum.wiki/article/Polis_Massa",
+   "batch": 10
+  },
+  {
+   "n": "Poln Minor",
+   "cont": "legends",
+   "why": "Choices of One confirms Poln Minor's role (Han and Chewbacca search its abandoned mines). Archivum lists Quartzedge Port as a major city but does not call it a spaceport or describe Poln Minor as Poln Major's neighbour.",
+   "source": "https://starwars.archivum.wiki/article/Poln_Minor",
+   "batch": 10
+  },
+  {
+   "n": "Qat Chrystac",
+   "cont": "legends",
+   "why": "Archivum confirms the volcanic 1.4-g Expansion Region world, the hidden Rebel outpost, and Bel Iblis fighting there. It describes Rogue Squadron's fight with Thrawn's cloned pilots as an Imperial attempt on \"the system\" weeks before Bilbringi, but does not clearly place it at Qat Chrystac or give the 9 ABY date.",
+   "source": "https://starwars.archivum.wiki/article/Qat_Chrystac",
+   "batch": 10
+  },
+  {
+   "n": "Qiilura",
+   "cont": "legends",
+   "why": "Jedipedia confirms Mid Rim farming world and Omega Squad destroying the Separatist nanovirus facility (Hard Contact). The capture of Ovolot Qail Uthan and the 22 BBY date are not on the page.",
+   "source": "https://www.jedipedia.net/wiki/Qiilura",
+   "batch": 10
+  },
+  {
+   "n": "Quellor",
+   "cont": "both",
+   "why": "Archivum confirms the planetoid description and both continuities. It is not clear whether the planetoid detail is canon-only, which would need an \"in canon\" label on this cont:both record.",
+   "source": "https://starwars.archivum.wiki/article/Quellor",
+   "batch": 10
   }
  ]
 }
