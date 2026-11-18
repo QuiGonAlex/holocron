@@ -5887,7 +5887,7 @@ window.SWPLACES = {
    "cont": "both",
    "src": "https://jedipedia.net/wiki/Mataou",
    "sec": "Javin (Anoat)",
-   "note": "Hot desert world in the Anoat sector, a refuelling stop between hyperlanes whose settlers export venom from the native Ro hypa snake.",
+   "note": "Hot desert world in the Anoat sector; in Legends a refuelling stop at the head of the Ison Corridor whose settlers export venom from the native Ro hypa snake.",
    "works": [
     "The Essential Atlas",
     "Galactic Gazetteer: Hoth and the Greater Javin",
@@ -5903,7 +5903,7 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "both",
    "src": "https://starwars.archivum.wiki/article/Mechis_system",
-   "note": "Inner Rim system whose third planet, Mechis III, was a volcanic droid-foundry world seized by the IG-88 assassin droids.",
+   "note": "Inner Rim system whose third planet, Mechis III, was in Legends a volcanic droid-foundry world seized by the IG-88 assassin droids; canon shows it in Dark Droids.",
    "works": [
     "Tales of the Bounty Hunters",
     "Dark Droids"
@@ -5953,7 +5953,7 @@ window.SWPLACES = {
    "cont": "both",
    "src": "https://jedipedia.net/wiki/Mexeluine",
    "sec": "Javin (Anoat)",
-   "note": "Trade world in the Anoat sector on the Corellian Trade Spine, living on traffic it wins by undercutting neighboring Gerrenthum's spaceport fees.",
+   "note": "Trade world in the Anoat sector on the Corellian Trade Spine; in Legends it lives on traffic it wins by undercutting neighboring Gerrenthum's spaceport fees.",
    "works": [
     "The Essential Atlas",
     "Galactic Gazetteer: Hoth and the Greater Javin"
@@ -5985,7 +5985,7 @@ window.SWPLACES = {
    "cont": "both",
    "src": "https://starwars.fandom.com/wiki/Milagro/Legends",
    "sec": "Chaykin",
-   "note": "Expansion Region trade and manufacturing world whose surface the Empire destroyed in 5 ABY rather than let it fall to the New Republic.",
+   "note": "Expansion Region world on the Corellian Run; in Legends a trade and manufacturing world whose surface the Empire destroyed in 5 ABY rather than let it fall to the New Republic.",
    "v": 1
   },
   {
@@ -6107,7 +6107,7 @@ window.SWPLACES = {
    "cont": "both",
    "src": "https://www.jedipedia.net/wiki/Mon_Gazza",
    "sec": "Lambda",
-   "note": "Desert spice-mining world on the Corellian Run whose mine shafts and city lanes double as podracing circuits.",
+   "note": "Spice-mining world on the Corellian Run; in Legends a dry desert planet whose mines and cities double as podracing circuits.",
    "works": [
     "Star Wars: Episode I Racer",
     "The Essential Atlas",
@@ -6140,7 +6140,7 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "both",
    "src": "https://starwars.fandom.com/wiki/Mugaar/Legends",
-   "note": "Homeworld of the Mugaari, who controlled eleven worlds of the future Greater Javin and enslaved the Ugnaughts of Gentes until the Republic ended it after 1000 BBY.",
+   "note": "In Legends, homeworld of the Mugaari, who controlled eleven worlds of the future Greater Javin and enslaved the Ugnaughts of Gentes until the Republic ended it after 1000 BBY.",
    "works": [
     "Star Wars: The Old Republic (SWTOR)",
     "Galactic Gazetteer: Hoth and the Greater Javin",
@@ -6301,7 +6301,8 @@ window.SWPLACES = {
    "idxok": 1,
    "note": "Deep Core planet with an ammonia-rich atmosphere and original homeworld of the Elnacon; linked by the Koros Trunk Line to Coruscant.",
    "works": [
-    "Ultimate Star Wars & the encyclopedic guides"
+    "Ultimate Star Wars & the encyclopedic guides",
+    "Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy"
    ],
    "v": 1
   },
@@ -6697,7 +6698,7 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "both",
    "src": "https://starwars.archivum.wiki/article/Obroa-skai",
-   "note": "Inner Rim world renowned for its vast libraries and medcenters; Grand Admiral Thrawn raided its information archives in 9 ABY while hunting for Wayland.",
+   "note": "Inner Rim world renowned for its vast libraries and medcenters; in Legends, Grand Admiral Thrawn raided its library archives in 9 ABY while hunting for Wayland.",
    "idxok": 1,
    "works": [
     "Heir to the Empire",

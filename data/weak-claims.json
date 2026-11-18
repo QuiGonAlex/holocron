@@ -383,6 +383,125 @@
    "batch": 8,
    "why": "Wookieepedia's canon stub confirms the Swokes Swokes homeworld on the Perlemian Trade Route. The arid oceanless desert, the Tract of Makem Te covering seven percent of the surface, and all five citations come from Legends material no fetched page reached. Nothing refuted.",
    "source": "https://starwars.fandom.com/wiki/Makem_Te"
+  },
+  {
+   "n": "Metellos",
+   "cont": "legends",
+   "why": "Jedipedia (Dark Empire Sourcebook, Coruscant and the Core Worlds) confirms a Core World by Coruscant, the Metellos Trade Route and Delvardus's bombardment six years after Endor (10 ABY). The archivum battle page gives \"over five billion civilian deaths\", but Jedipedia says \"mehr als fünf Millionen\" (five million), so the sources disagree on the toll. The nickname \"the Coruscant that wasn't\" was on neither page.",
+   "source": "https://starwars.archivum.wiki/article/Battle_of_Metellos_(Galactic_Civil_War)",
+   "batch": 9
+  },
+  {
+   "n": "Milvayne",
+   "cont": "both",
+   "why": "Archivum confirms the model Imperial world, propaganda across 700 Imperial-occupied worlds (note says \"systems\"), Aphra's hunt for the cyberneticist Rajam Nuss and the riots; Doctor Aphra (2016) 26 is the first appearance. The \"Coalition for Progress\" label and the Rogue One: The Ultimate Visual Guide citation could not be confirmed: the page has no Sources list and the guide is not among Appearances.",
+   "source": "https://starwars.archivum.wiki/article/Milvayne",
+   "batch": 9
+  },
+  {
+   "n": "Mimban",
+   "cont": "both",
+   "why": "Archivum confirms the swamp world, the name Circarpous V, and the battlefield in Solo (first appearance). Splinter of the Mind's Eye is confirmed only as the first appearance in Legends (Development section); I could not confirm that Mimban is depicted as a \"battlefield\" in that novel.",
+   "source": "https://starwars.archivum.wiki/article/Mimban",
+   "batch": 9
+  },
+  {
+   "n": "Mokivj",
+   "cont": "canon",
+   "why": "Archivum confirms Outer Rim, the Separatist cortosis mine, Padme's search via Batuu, Anakin, and the Chiss officer (Mitth'raw'nuruodo) tracking him; Thrawn: Alliances is the first appearance. The page never mentions Cermau, so \"on the hyperlane between Batuu and Cermau\" is unconfirmed.",
+   "source": "https://starwars.archivum.wiki/article/Mokivj",
+   "batch": 9
+  },
+  {
+   "n": "Monsua Nebula",
+   "cont": "both",
+   "why": "Archivum confirms the Moddell sector (Outer Rim), space worms, an unidentified planet and Han Solo's hiding place, with Star Wars (2015) 5 first appearance and 6, 8-10 as appearances. \"Violent\" and pursuit specifically by Imperials are not stated on the page. No Legends content was found despite cont \"both\".",
+   "source": "https://starwars.archivum.wiki/article/Monsua_Nebula",
+   "batch": 9
+  },
+  {
+   "n": "Mugaar",
+   "cont": "both",
+   "why": "Fandom Legends confirms Mugaar as the Mugaari homeworld (SWTOR first appearance; Galactic Gazetteer, Essential Atlas, Coruscant and the Core Worlds and both FFG rulebooks among Sources). The eleven controlled worlds, the enslavement of Gentes' Ugnaughts and its end after 1000 BBY were not in the fetched text; Jedipedia failed with a client error.",
+   "source": "https://starwars.fandom.com/wiki/Mugaar/Legends",
+   "batch": 9
+  },
+  {
+   "n": "Naboo",
+   "cont": "both",
+   "why": "Jedipedia confirms the Trade Federation blockade (32 BBY) and Padme Amidala's homeworld and places Naboo in the Chommell sector, but does not call it the sector capital. Archivum Naboo was a placeholder.",
+   "source": "https://www.jedipedia.net/wiki/Naboo",
+   "batch": 9
+  },
+  {
+   "n": "Nakadia",
+   "cont": "canon",
+   "why": "Fandom confirms an agricultural world and that after the attack on Chandrila in 5 ABY the New Republic moved its capital to Nakadia for one year cycle; Battlefront: Twilight Company is the first appearance. Aftermath: Empire's End was not named on the fetched page and archivum was a placeholder, so that citation is unconfirmed.",
+   "source": "https://starwars.fandom.com/wiki/Nakadia",
+   "batch": 9
+  },
+  {
+   "n": "Nam Chorios",
+   "cont": "legends",
+   "why": "Archivum Tsil confirms sentient mineral tsils that amplify the Force and the droch \"Death Seed plague\"; Jedipedia (Planet of Twilight) confirms a prison colony, Hweg Shul, Seti Ashgad abducting Leia and Luke coming there. Jedipedia calls the desert \"trocken\" (dry); \"cold\" could not be confirmed.",
+   "source": "https://www.jedipedia.net/wiki/Nam_Chorios",
+   "batch": 9
+  },
+  {
+   "n": "Namadii",
+   "cont": "both",
+   "why": "Archivum confirms Mid Rim, a hyperspace route to Ansion and the Namadii Corridor named for it, from canon reference sources. The Essential Atlas and Age of Rebellion Core Rulebook citations could not be checked: the Legends page was not fetched.",
+   "source": "https://starwars.archivum.wiki/article/Namadii",
+   "batch": 9
+  },
+  {
+   "n": "Nathema",
+   "cont": "legends",
+   "why": "Jedipedia (Revan) confirms Vitiate's dark side ritual drained the planet of all life; search results show SWTOR content set there (Nathema Conspiracy flashpoint, Mission to Nathema). \"Ash-grey\" appearance and \"ancient\" phrasing were not stated on the page.",
+   "source": "https://www.jedipedia.net/wiki/Nathema",
+   "batch": 9
+  },
+  {
+   "n": "Nelvaan",
+   "cont": "legends",
+   "why": "Jedipedia confirms a cold world of ice deserts with caves bearing cave paintings, and that Anakin and Obi-Wan went there in the Clone Wars (Clone Wars listed in Quellen). It does not describe a dark-side vision quest or \"totem\" carvings, so those details are unconfirmed.",
+   "source": "https://www.jedipedia.net/wiki/Nelvaan",
+   "batch": 9
+  },
+  {
+   "n": "Nevarro",
+   "cont": "canon",
+   "why": "Archivum confirms the volcanic world, Greef Karga and the Guild, and the Mandalorian covert in the city sewers. It describes the Imperial base as still active (destroyed by Karga, Dune and Djarin), not \"abandoned\"; not a clear refutation, but the word is unsupported.",
+   "source": "https://starwars.archivum.wiki/article/Nevarro",
+   "batch": 9
+  },
+  {
+   "n": "New Cov",
+   "cont": "legends",
+   "why": "Jedipedia (Dark Force Rising) confirms a Mid Rim forest world with eight walled corporate cities including Ilic, and that Han and Lando went there and were aided by Bel Iblis's forces. It does not say they \"uncovered\" his base, nor where the base was.",
+   "source": "https://www.jedipedia.net/wiki/New_Cov",
+   "batch": 9
+  },
+  {
+   "n": "Nirauan",
+   "cont": "legends",
+   "why": "Jedipedia confirms Wild Space and the Chiss-inhabited Hand of Thrawn fortress (Specter of the Past, Vision of the Future). It does not mention Mount Tantiss, so the \"backup base after Mount Tantiss\" framing is unconfirmed.",
+   "source": "https://www.jedipedia.net/wiki/Nirauan",
+   "batch": 9
+  },
+  {
+   "n": "Nouane",
+   "cont": "both",
+   "why": "Archivum confirms an Inner Rim celestial body naming the Nouane system and sector (canon: Force Awakens Beginner Game). The Essential Atlas citation (Legends) could not be checked.",
+   "source": "https://starwars.archivum.wiki/article/Nouane",
+   "batch": 9
+  },
+  {
+   "n": "Nubia",
+   "cont": "both",
+   "why": "Jedipedia confirms Core Worlds, the Nubus system, Nubia Star Drives and Industrial Automaton originating there, with Essential Atlas p.87 and Essential Guide to Warfare p.116 as sources; archivum confirms the shipyards and IA droid factories. \"Small\" (10,490 km diameter) and \"temperate\" are not stated.",
+   "source": "https://www.jedipedia.net/wiki/Nubia",
+   "batch": 9
   }
  ]
 }

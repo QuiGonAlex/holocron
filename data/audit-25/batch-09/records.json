@@ -1,0 +1,683 @@
+[
+ {
+  "n": "Mataou",
+  "cont": "both",
+  "g": "K-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Javin (Anoat)",
+  "src": "https://jedipedia.net/wiki/Mataou",
+  "note": "Hot desert world in the Anoat sector, a refuelling stop between hyperlanes whose settlers export venom from the native Ro hypa snake.",
+  "works": [
+   "The Essential Atlas",
+   "Galactic Gazetteer: Hoth and the Greater Javin",
+   "Uprising"
+  ]
+ },
+ {
+  "n": "Mechis",
+  "cont": "both",
+  "g": "L-14",
+  "r": "Inner Rim",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Mechis_system",
+  "note": "Inner Rim system whose third planet, Mechis III, was a volcanic droid-foundry world seized by the IG-88 assassin droids.",
+  "works": [
+   "Tales of the Bounty Hunters",
+   "Dark Droids"
+  ]
+ },
+ {
+  "n": "Merokia",
+  "cont": "canon",
+  "g": "J-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Koradin",
+  "src": "https://starwars.archivum.wiki/article/Merokia",
+  "note": "Desert world in the Outer Rim near the Unknown Regions; homeworld of the Force-sensitive human Karr Nuq Sin.",
+  "works": [
+   "Force Collector"
+  ]
+ },
+ {
+  "n": "Metellos",
+  "cont": "legends",
+  "g": "K-10",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Corusca",
+  "src": "https://www.jedipedia.net/wiki/Metellos",
+  "note": "Densely settled Core World a hyperspace jump beyond Coruscant on the Metellos Trade Route, nicknamed the Coruscant that wasn't; Superior General Delvardus bombarded it in 10 ABY, killing over five billion.",
+  "works": [
+   "Dark Empire Sourcebook",
+   "Coruscant and the Core Worlds",
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Mexeluine",
+  "cont": "both",
+  "g": "K-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Javin (Anoat)",
+  "src": "https://jedipedia.net/wiki/Mexeluine",
+  "note": "Trade world in the Anoat sector on the Corellian Trade Spine, living on traffic it wins by undercutting neighboring Gerrenthum's spaceport fees.",
+  "works": [
+   "The Essential Atlas",
+   "Galactic Gazetteer: Hoth and the Greater Javin"
+  ]
+ },
+ {
+  "n": "Mikkia",
+  "cont": "canon",
+  "g": "M-7",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Greater Plooriod",
+  "src": "https://starwars.archivum.wiki/article/Mikkia",
+  "note": "High Republic-era homeworld of the Mikkian species",
+  "works": [
+   "The High Republic: Tales of Light and Life"
+  ]
+ },
+ {
+  "n": "Milagro",
+  "cont": "both",
+  "g": "O-14",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Chaykin",
+  "src": "https://starwars.fandom.com/wiki/Milagro/Legends",
+  "note": "Expansion Region trade and manufacturing world whose surface the Empire destroyed in 5 ABY rather than let it fall to the New Republic.",
+  "works": []
+ },
+ {
+  "n": "Milvayne",
+  "cont": "both",
+  "g": "L-8",
+  "r": "Inner Rim",
+  "k": "planet",
+  "src": "https://www.jedipedia.net/wiki/Milvayne",
+  "note": "Model Imperial world paraded by the Coalition for Progress as propaganda across 700 occupied systems; later the setting of Doctor Aphra's forced hunt for a cyberneticist and the riots that followed.",
+  "works": [
+   "Doctor Aphra (2016) #26",
+   "Rogue One: The Ultimate Visual Guide"
+  ]
+ },
+ {
+  "n": "Mimban",
+  "cont": "both",
+  "g": "O-12",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Circarpous sector",
+  "src": "https://starwars.fandom.com/wiki/Mimban",
+  "note": "Swamp world also called Circarpous V; muddy battlefield in Solo and in Splinter of the Mind's Eye.",
+  "works": [
+   "Solo: A Star Wars Story",
+   "Splinter of the Mind's Eye"
+  ]
+ },
+ {
+  "n": "Mindor",
+  "cont": "legends",
+  "g": "M-8",
+  "r": "Inner Rim",
+  "k": "planet",
+  "src": "https://jedipedia.net/wiki/Mindor",
+  "note": "Meteor-blasted Inner Rim world in the Taspan system, once a resort, where Luke Skywalker destroyed Lord Shadowspawn's base in 5 ABY.",
+  "works": [
+   "Luke Skywalker and the Shadows of Mindor",
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Minfar",
+  "cont": "canon",
+  "g": "I-13",
+  "r": "Inner Rim",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Minfar",
+  "note": "Jungle-and-mountain world introduced in a Poe Dameron era junior novel.",
+  "works": [
+   "Spark of the Resistance"
+  ]
+ },
+ {
+  "n": "Mirrin Prime",
+  "cont": "canon",
+  "g": "P-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Mirrin",
+  "src": "https://starwars.archivum.wiki/article/Mirrin_Prime",
+  "note": "Outer Rim world on the Hydian Way that became a New Republic military hub, home base of Rapier Squadron before it transferred to the Resistance.",
+  "works": []
+ },
+ {
+  "n": "Mokivj",
+  "cont": "canon",
+  "g": "G-16",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Pacanth Reach",
+  "src": "https://starwars.archivum.wiki/article/Mokivj",
+  "note": "Outer Rim world whose Separatist cortosis works drew Padme Amidala, then Anakin Skywalker and the Chiss officer Thrawn; it lies on the hyperlane between Batuu and Cermau.",
+  "works": [
+   "Star Wars: Thrawn: Alliances"
+  ]
+ },
+ {
+  "n": "Mon Cala",
+  "cont": "both",
+  "g": "U-6",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Calamari",
+  "src": "https://www.jedipedia.net/wiki/Mon_Cala",
+  "note": "Aquatic homeworld of the Mon Calamari and Quarren, also called Dac.",
+  "works": [
+   "The Clone Wars"
+  ]
+ },
+ {
+  "n": "Mon Gazza",
+  "cont": "both",
+  "g": "Q-16",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Lambda",
+  "src": "https://www.jedipedia.net/wiki/Mon_Gazza",
+  "note": "Desert spice-mining world on the Corellian Run whose mine shafts and city lanes double as podracing circuits.",
+  "works": [
+   "Star Wars: Episode I Racer",
+   "The Essential Atlas",
+   "Alphabet Squadron: Shadow Fall"
+  ]
+ },
+ {
+  "n": "Monsua Nebula",
+  "cont": "both",
+  "g": "H-16",
+  "r": "Outer Rim",
+  "k": "nebula",
+  "sec": "Zuma (Moddell)",
+  "src": "https://starwars.archivum.wiki/article/Monsua_Nebula",
+  "note": "Violent nebula in the Moddell sector, home to space worms and an uncharted planet, used by Han Solo as a hiding place from Imperial pursuit.",
+  "works": [
+   "Star Wars (2015) #5-6, #8-10"
+  ],
+  "map": "Monsua Neb."
+ },
+ {
+  "n": "Mugaar",
+  "cont": "both",
+  "g": "K-18",
+  "r": "Mid Rim",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Mugaar/Legends",
+  "note": "Homeworld of the Mugaari, who controlled eleven worlds of the future Greater Javin and enslaved the Ugnaughts of Gentes until the Republic ended it after 1000 BBY.",
+  "works": [
+   "Star Wars: The Old Republic (SWTOR)",
+   "Galactic Gazetteer: Hoth and the Greater Javin",
+   "The Essential Atlas",
+   "Coruscant and the Core Worlds",
+   "Star Wars: Edge of the Empire Core Rulebook",
+   "Star Wars: Age of Rebellion Core Rulebook"
+  ]
+ },
+ {
+  "n": "Mulita",
+  "cont": "canon",
+  "g": "H-19",
+  "r": "Wild Space",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Mulita",
+  "note": "Forest world in Wild Space's Occlusion Zone; homeworld of the carnivorous Drengir and of their Great Progenitor.",
+  "works": [
+   "The High Republic: Into the Dark",
+   "The High Republic"
+  ]
+ },
+ {
+  "n": "Munto Codru",
+  "cont": "legends",
+  "g": "T-6",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Pakuuni",
+  "src": "https://www.jedipedia.net/wiki/Munto_Codru",
+  "note": "Codru-Ji homeworld of feuding clan holdings; Leia Organa Solo's children were abducted here by a Dark Jedi during a diplomatic visit in 14 ABY.",
+  "works": [
+   "The Crystal Star",
+   "Star Wars: Legacy"
+  ]
+ },
+ {
+  "n": "Murkhana",
+  "cont": "legends",
+  "g": "S-6",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Auril",
+  "src": "https://www.jedipedia.net/wiki/Murkhana",
+  "note": "Late-Clone Wars battleground during the fall of the Republic.",
+  "works": [
+   "Dark Lord: The Rise of Darth Vader"
+  ]
+ },
+ {
+  "n": "Mustafar",
+  "cont": "both",
+  "g": "L-19",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Atravis",
+  "src": "https://www.jedipedia.net/wiki/Mustafar",
+  "note": "Volcanic mining world; site of Anakin and Obi-Wan's duel, later Vader's fortress.",
+  "works": [
+   "Episode III - Revenge of the Sith",
+   "Obi-Wan Kenobi",
+   "Rogue One"
+  ]
+ },
+ {
+  "n": "Muunilinst",
+  "cont": "both",
+  "g": "K-4",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Obtrexta",
+  "src": "https://www.jedipedia.net/wiki/Muunilinst",
+  "note": "InterGalactic Banking Clan homeworld of the Muun; major Clone Wars battle.",
+  "works": [
+   "Star Wars: Clone Wars (2003 micro-series)",
+   "Darth Plagueis",
+   "Specter of the Past"
+  ]
+ },
+ {
+  "n": "Mygeeto",
+  "cont": "both",
+  "g": "K-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Albarrio",
+  "src": "https://starwars.fandom.com/wiki/Mygeeto",
+  "note": "Crystalline banking-clan world; Order 66 executed here against Ki-Adi-Mundi.",
+  "works": [
+   "Episode III - Revenge of the Sith",
+   "Kanan"
+  ]
+ },
+ {
+  "n": "Myrkr",
+  "cont": "legends",
+  "g": "N-7",
+  "r": "Inner Rim",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Myrkr",
+  "note": "Ysalamiri forest world whose native creatures null the Force; Talon Karrde's smuggling base.",
+  "works": [
+   "Heir to the Empire"
+  ]
+ },
+ {
+  "n": "Naboo",
+  "cont": "both",
+  "g": "O-17",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Chommell",
+  "src": "https://www.jedipedia.net/wiki/Naboo",
+  "note": "Trade Federation blockade world; Padmé Amidala's homeworld, capital of the Chommell sector.",
+  "works": [
+   "Episode I — The Phantom Menace",
+   "Episode II — Attack of the Clones",
+   "Episode III — Revenge of the Sith",
+   "Queen's Shadow"
+  ]
+ },
+ {
+  "n": "Nacon",
+  "cont": "canon",
+  "g": "L-10",
+  "r": "Deep Core",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Nacon",
+  "note": "Deep Core planet with an ammonia-rich atmosphere and original homeworld of the Elnacon; linked by the Koros Trunk Line to Coruscant.",
+  "works": [
+   "Ultimate Star Wars & the encyclopedic guides"
+  ]
+ },
+ {
+  "n": "Najan-Rovi",
+  "cont": "canon",
+  "g": "M-17",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Brema",
+  "src": "https://starwars.archivum.wiki/article/Najan-Rovi",
+  "note": "Gas giant on the Rimma Trade Route whose Imperial dockyards were captured and burned by the Rebel Alliance's 61st Mobile Infantry during Operation Ringbreaker.",
+  "works": [
+   "Battlefront: Twilight Company"
+  ]
+ },
+ {
+  "n": "Nak Shimor",
+  "cont": "legends",
+  "g": "M-9",
+  "r": "Colonies",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Nak_Shimor",
+  "note": "World in the Colonies on the Perlemian Trade Route, settled by Vultans and humans, where Andur Sunrider bought the Lightside Explorer.",
+  "works": [
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Nakadia",
+  "cont": "canon",
+  "g": "M-15",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Tregillis",
+  "src": "https://starwars.fandom.com/wiki/Nakadia",
+  "note": "Agriworld; briefly a rotating New Republic capital after 5 ABY",
+  "works": [
+   "Battlefront: Twilight Company",
+   "Aftermath: Empire's End"
+  ]
+ },
+ {
+  "n": "Nal Hutta",
+  "cont": "both",
+  "g": "S-12",
+  "r": "Hutt Space",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Nal_Hutta",
+  "note": "Hutt homeworld deep in Hutt Space; swampy, rain-soaked, and criminal to its core.",
+  "works": [
+   "Star Wars: The Old Republic",
+   "The Clone Wars"
+  ]
+ },
+ {
+  "n": "Nam Chorios",
+  "cont": "legends",
+  "g": "R-6",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Meridian",
+  "src": "https://www.jedipedia.net/wiki/Nam_Chorios",
+  "note": "Cold desert prison world of living tsil crystals that magnify the Force rather than block it, centered on the settlement of Hweg Shul; Seti Ashgad's droch plague scheme drew Luke and Leia here.",
+  "works": [
+   "Planet of Twilight"
+  ]
+ },
+ {
+  "n": "Namadii",
+  "cont": "both",
+  "g": "I-6",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Churnis",
+  "src": "https://starwars.fandom.com/wiki/Namadii/Legends",
+  "note": "Mid Rim celestial body connected by hyperspace route to Ansion, and namesake of the Namadii Corridor spacelane.",
+  "works": [
+   "The Essential Atlas",
+   "Star Wars: Age of Rebellion Core Rulebook"
+  ]
+ },
+ {
+  "n": "Nantoon",
+  "cont": "canon",
+  "g": "M-13",
+  "r": "Colonies",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Nantoon",
+  "note": "Site of Maz Kanata's hidden treasure vault",
+  "works": []
+ },
+ {
+  "n": "Naos",
+  "cont": "both",
+  "g": "S-18",
+  "r": "Wild Space",
+  "k": "system",
+  "src": "https://jedipedia.net/wiki/Naos",
+  "note": "Wild Space system near the Corellian Run whose frozen moon Naos III is a bleak world of ice, mountains and volcanic caves.",
+  "works": [
+   "Labyrinth of Evil"
+  ]
+ },
+ {
+  "n": "Nar Shaddaa",
+  "cont": "both",
+  "g": "S-12",
+  "r": "Hutt Space",
+  "k": "moon",
+  "src": "https://starwars.fandom.com/wiki/Nar_Shaddaa",
+  "note": "The 'Smuggler's Moon' orbiting Nal Hutta; an ecumenopolis underworld hub for bounty hunters and crime lords.",
+  "works": [
+   "Star Wars: The Old Republic",
+   "Knights of the Old Republic II: The Sith Lords",
+   "The Hutt Gambit",
+   "Aftermath: Life Debt"
+  ]
+ },
+ {
+  "n": "Nathema",
+  "cont": "legends",
+  "g": "S-4",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Chorlian",
+  "src": "https://www.jedipedia.net/wiki/Nathema",
+  "note": "Ash-grey world drained of the Force by an ancient Sith ritual that killed all life on it.",
+  "works": [
+   "Revan",
+   "Star Wars: The Old Republic"
+  ]
+ },
+ {
+  "n": "Neimoidia",
+  "cont": "both",
+  "g": "M-10",
+  "r": "Colonies",
+  "k": "planet",
+  "sec": "Quellor",
+  "src": "https://starwars.fandom.com/wiki/Neimoidia",
+  "note": "Rainforest homeworld of the Neimoidian species in the Colonies, whose natives ran the Trade Federation, among them Viceroy Nute Gunray.",
+  "works": [
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Nelvaan",
+  "cont": "legends",
+  "g": "Q-16",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Savareen",
+  "src": "https://www.jedipedia.net/wiki/Nelvaan",
+  "note": "Frozen, totem-carved world where Anakin Skywalker underwent a dark-side vision quest.",
+  "works": [
+   "Star Wars: Clone Wars (2003 micro-series)"
+  ]
+ },
+ {
+  "n": "Nevarro",
+  "cont": "canon",
+  "g": "K-20",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Dalicron",
+  "src": "https://www.jedipedia.net/wiki/Nevarro",
+  "note": "Volcanic world where Greef Karga ran the Bounty Hunters' Guild; site of a hidden Mandalorian covert beneath the city and an abandoned Imperial base.",
+  "works": [
+   "The Mandalorian"
+  ]
+ },
+ {
+  "n": "New Alderaan",
+  "cont": "legends",
+  "g": "T-6",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Ash Worlds",
+  "src": "https://www.jedipedia.net/wiki/Neu_Alderaan",
+  "note": "Hidden resettlement world where most survivors of Alderaan made a new home; assaulted by the reborn Emperor's forces, an attack in which Jem Ysanna was killed and Luke Skywalker badly hurt.",
+  "works": [
+   "Dark Empire II"
+  ]
+ },
+ {
+  "n": "New Cov",
+  "cont": "legends",
+  "g": "P-14",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Churba",
+  "src": "https://www.jedipedia.net/wiki/New_Cov",
+  "note": "Mid Rim forest world of walled corporate cities, including Ilic, where Han Solo and Lando Calrissian uncovered Garm Bel Iblis's covert resistance base.",
+  "works": [
+   "Dark Force Rising"
+  ]
+ },
+ {
+  "n": "New Plympto",
+  "cont": "legends",
+  "g": "M-11",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Corellian",
+  "src": "https://www.jedipedia.net/wiki/New_Plympto",
+  "note": "Core Worlds homeworld of the Nosaurians, who sided with the Separatists and were crushed and enslaved by the Empire's 501st Legion in the Cleansing of New Plympto.",
+  "works": [
+   "Star Wars: Republic: Into the Unknown",
+   "Star Wars: Dark Times: The Path to Nowhere"
+  ]
+ },
+ {
+  "n": "Nirauan",
+  "cont": "legends",
+  "g": "I-5",
+  "r": "Wild Space",
+  "k": "planet",
+  "sec": "Gradilis sector",
+  "src": "https://www.jedipedia.net/wiki/Nirauan",
+  "note": "Chiss-adjacent world hidden in Wild Space, housing the Hand of Thrawn's backup base after Mount Tantiss.",
+  "works": [
+   "Specter of the Past",
+   "Vision of the Future"
+  ]
+ },
+ {
+  "n": "Nkllon",
+  "cont": "legends",
+  "g": "L-16",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Alchenaut",
+  "src": "https://www.jedipedia.net/wiki/Nkllon",
+  "note": "Scorching world hugging its sun; Lando Calrissian mined hfredium there from the mobile fortress Nomad City, using shield ships to reach the surface.",
+  "works": [
+   "Heir to the Empire"
+  ]
+ },
+ {
+  "n": "Noquivzor",
+  "cont": "legends",
+  "g": "K-9",
+  "r": "Colonies",
+  "k": "planet",
+  "src": "https://www.jedipedia.net/wiki/Noquivzor",
+  "note": "Hidden early base for Rogue Squadron in the years after the Battle of Endor.",
+  "works": [
+   "X-wing: Rogue Squadron"
+  ]
+ },
+ {
+  "n": "Nora",
+  "cont": "canon",
+  "g": "J-7",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Belshar",
+  "src": "https://starwars.archivum.wiki/article/Nora",
+  "note": "Mid Rim planet whose namesake Cytocaves of Nora were associated with the genetic engineering of sentient beings around 9 ABY.",
+  "works": []
+ },
+ {
+  "n": "Nouane",
+  "cont": "both",
+  "g": "N-8",
+  "r": "Inner Rim",
+  "k": "planet",
+  "sec": "Nouane",
+  "src": "https://starwars.archivum.wiki/article/Nouane",
+  "note": "An Inner Rim celestial body that gives its name to the Nouane system and the surrounding Nouane sector.",
+  "works": [
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Nubia",
+  "cont": "both",
+  "g": "M-11",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Corellian",
+  "src": "https://starwars.fandom.com/wiki/Nubia/Legends",
+  "note": "Small temperate Core Worlds planet in the Nubus system, site of the Nubia Star Drives, Inc. shipyards and of Industrial Automaton droid factories.",
+  "works": [
+   "The Essential Atlas",
+   "The Essential Guide to Warfare"
+  ]
+ },
+ {
+  "n": "Numidian Prime",
+  "cont": "canon",
+  "g": "L-7",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Bright Jewel",
+  "src": "https://starwars.archivum.wiki/article/Numidian_Prime",
+  "note": "Han won the Millennium Falcon from Lando here",
+  "works": [
+   "Solo: A Star Wars Story"
+  ],
+  "map": "Numidian Pr."
+ },
+ {
+  "n": "Oanne",
+  "cont": "canon",
+  "g": "N-17",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Bon'nyuw-Luq",
+  "src": "https://www.jedipedia.net/wiki/Oanne",
+  "note": "Forest world in the Outer Rim, home to the Elia-An, who live in symbiosis with the planet's native home trees.",
+  "works": [
+   "The High Republic: Temptation of the Force"
+  ]
+ },
+ {
+  "n": "Obroa-skai",
+  "cont": "both",
+  "g": "N-8",
+  "r": "Inner Rim",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Obroa-skai",
+  "note": "Inner Rim world renowned for its vast libraries and medcenters; Grand Admiral Thrawn raided its information archives in 9 ABY while hunting for Wayland.",
+  "works": [
+   "Heir to the Empire",
+   "Heir to the Empire Sourcebook",
+   "The Essential Atlas",
+   "Tarkin"
+  ]
+ }
+]

@@ -1,0 +1,378 @@
+[
+ {
+  "n": "Mataou",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Hot desert world in the Anoat sector; in Legends a refuelling stop at the head of the Ison Corridor whose settlers export venom from the native Ro hypa snake.",
+  "finding": "Audit-25: Canon page confirms a hot desert world in the Anoat sector by the Corellian Trade Spine and Ison Trade Corridor, with Ro hypa only \"tended\" by farmers; the refuelling station and venom export come only from Jedipedia (Legends: Essential Atlas, Galactic Gazetteer), so labelled \"in Legends\". Uprising is the canon first appearance.",
+  "source": "https://www.jedipedia.net/wiki/Mataou"
+ },
+ {
+  "n": "Mechis",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Inner Rim system whose third planet, Mechis III, was in Legends a volcanic droid-foundry world seized by the IG-88 assassin droids; canon shows it in Dark Droids.",
+  "finding": "Audit-25: Canon pages place Mechis in the Inner Rim but say nothing of volcanism or IG-88 (canon Mechis III is only a \"terrestrial planet\" in Dark Droids). The volcanic, droid-factory world taken over by IG-88A is Legends (Fandom Legends Mechis III; archivum Mechis III Uprising cites Tales of the Bounty Hunters), so labelled \"in Legends\".",
+  "source": "https://starwars.fandom.com/wiki/Mechis_III/Legends"
+ },
+ {
+  "n": "Merokia",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Merokia"
+ },
+ {
+  "n": "Metellos",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Metellos_(Galactic_Civil_War)"
+ },
+ {
+  "n": "Mexeluine",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Trade world in the Anoat sector on the Corellian Trade Spine; in Legends it lives on traffic it wins by undercutting neighboring Gerrenthum's spaceport fees.",
+  "finding": "Audit-25: Canon page (Uprising) confirms Anoat sector, Corellian Trade Spine and mercantile guilds but says nothing of Gerrenthum; the spaceport-fee rivalry comes from Jedipedia citing Essential Atlas and Galactic Gazetteer (Legends), so labelled \"in Legends\".",
+  "source": "https://www.jedipedia.net/wiki/Mexeluine"
+ },
+ {
+  "n": "Mikkia",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Mikkia"
+ },
+ {
+  "n": "Milagro",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Expansion Region world on the Corellian Run; in Legends a trade and manufacturing world whose surface the Empire destroyed in 5 ABY rather than let it fall to the New Republic.",
+  "finding": "Audit-25: Canon page gives only Expansion Region and the Corellian Run; Fandom Legends says Milagro was \"known for both trade and manufacturing\" and the Empire bombarded it to slag in a Base Delta Zero rather than let it fall to the New Republic. That part is Legends-only, so labelled.",
+  "source": "https://starwars.fandom.com/wiki/Milagro/Legends"
+ },
+ {
+  "n": "Milvayne",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Milvayne"
+ },
+ {
+  "n": "Mimban",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Mimban"
+ },
+ {
+  "n": "Mindor",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Mindor"
+ },
+ {
+  "n": "Minfar",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Minfar"
+ },
+ {
+  "n": "Mirrin Prime",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Mirrin_Prime"
+ },
+ {
+  "n": "Mokivj",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Mokivj"
+ },
+ {
+  "n": "Mon Cala",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Mon_Cala"
+ },
+ {
+  "n": "Mon Gazza",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Spice-mining world on the Corellian Run; in Legends a dry desert planet whose mines and cities double as podracing circuits.",
+  "finding": "Audit-25: Canon page confirms spice mines and the Corellian Run but calls it only a land-based planet and names the Zugga Challenge circuit without describing it. Jedipedia (Legends: Episode I Racer, Essential Atlas) gives the desert terrain and podracers racing \"through the mines and cities\", so those parts are labelled \"in Legends\". Shadow Fall is the canon first appearance.",
+  "source": "https://www.jedipedia.net/wiki/Mon_Gazza"
+ },
+ {
+  "n": "Monsua Nebula",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Monsua_Nebula"
+ },
+ {
+  "n": "Mugaar",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "In Legends, homeworld of the Mugaari, who controlled eleven worlds of the future Greater Javin and enslaved the Ugnaughts of Gentes until the Republic ended it after 1000 BBY.",
+  "finding": "Audit-25: The canon page calls Mugaar only a celestial body in the Javin sector, mentioned in reference works; it does not call it the Mugaari homeworld. Fandom Legends gives the homeworld (first appearance SWTOR), so the whole note is labelled \"in Legends\".",
+  "source": "https://starwars.fandom.com/wiki/Mugaar/Legends"
+ },
+ {
+  "n": "Mulita",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Mulita"
+ },
+ {
+  "n": "Munto Codru",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Munto_Codru"
+ },
+ {
+  "n": "Murkhana",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Murkhana"
+ },
+ {
+  "n": "Mustafar",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fortress_Vader"
+ },
+ {
+  "n": "Muunilinst",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Muunilinst"
+ },
+ {
+  "n": "Mygeeto",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Mygeeto"
+ },
+ {
+  "n": "Myrkr",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Myrkr"
+ },
+ {
+  "n": "Naboo",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Naboo"
+ },
+ {
+  "n": "Nacon",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "PARTLY",
+  "newWorks": [
+   "Ultimate Star Wars, New Edition",
+   "Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy"
+  ],
+  "finding": "Audit-25: Note confirmed (Deep Core, ammonia-rich, original Elnacon homeworld, Koros Trunk Line to Coruscant). The citation \"Ultimate Star Wars & the encyclopedic guides\" is not a work title; the archivum Sources list \"Ultimate Star Wars, New Edition (First identified as Nacon)\" and \"Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy\", so those exact titles replace it.",
+  "source": "https://starwars.archivum.wiki/article/Nacon"
+ },
+ {
+  "n": "Najan-Rovi",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Najan-Rovi"
+ },
+ {
+  "n": "Nak Shimor",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Nak_Shimor"
+ },
+ {
+  "n": "Nakadia",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Nakadia"
+ },
+ {
+  "n": "Nal Hutta",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Nal_Hutta"
+ },
+ {
+  "n": "Nam Chorios",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Tsil"
+ },
+ {
+  "n": "Namadii",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Namadii"
+ },
+ {
+  "n": "Nantoon",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Nantoon"
+ },
+ {
+  "n": "Naos",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Naos_III"
+ },
+ {
+  "n": "Nar Shaddaa",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Nar_Shaddaa"
+ },
+ {
+  "n": "Nathema",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Nathema"
+ },
+ {
+  "n": "Neimoidia",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Neimoidia"
+ },
+ {
+  "n": "Nelvaan",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Nelvaan"
+ },
+ {
+  "n": "Nevarro",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Nevarro"
+ },
+ {
+  "n": "New Alderaan",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Neu_Alderaan"
+ },
+ {
+  "n": "New Cov",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/New_Cov"
+ },
+ {
+  "n": "New Plympto",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Cleansing_of_New_Plympto"
+ },
+ {
+  "n": "Nirauan",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Nirauan"
+ },
+ {
+  "n": "Nkllon",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Nkllon"
+ },
+ {
+  "n": "Noquivzor",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Noquivzor"
+ },
+ {
+  "n": "Nora",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Nora"
+ },
+ {
+  "n": "Nouane",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Nouane"
+ },
+ {
+  "n": "Nubia",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Nubia"
+ },
+ {
+  "n": "Numidian Prime",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Numidian_Prime"
+ },
+ {
+  "n": "Oanne",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Oanne"
+ },
+ {
+  "n": "Obroa-skai",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Inner Rim world renowned for its vast libraries and medcenters; in Legends, Grand Admiral Thrawn raided its library archives in 9 ABY while hunting for Wayland.",
+  "finding": "Audit-25: Canon page (Tarkin first appearance) confirms the Inner Rim, libraries and medcenters but has nothing on Thrawn. Jedipedia (Heir to the Empire) has Thrawn's scouts tapping the central library in 9 ABY for the location of Wayland, so the raid is labelled \"in Legends\".",
+  "source": "https://www.jedipedia.net/wiki/Obroa-skai"
+ }
+]
