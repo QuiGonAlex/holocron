@@ -838,6 +838,104 @@
    "why": "Fandom Legends confirms an \"opulent world\" of hedonism and \"empathetic Zeltrons\"; Jedipedia confirms homeworld and lists Legacy Era Campaign Guide. Pink skin is not stated on either. Archivum says the planet was \"initially referenced\" in Star Wars (1977) 73, but whether the Marvel run shows or describes Zeltros (rather than mentions it) was not confirmed.",
    "source": "https://www.jedipedia.net/wiki/Zeltros",
    "batch": 13
+  },
+  {
+   "n": "Smuggler's Run",
+   "cont": "both",
+   "why": "Location near Wrea is confirmed in both continuities. Rebel Rising is confirmed as the canon first appearance. The New Rebellion could not be confirmed as a citation: the fandom Legends page I reached has empty Appearances and Sources sections, though its prose describes the Kueller and Nandreeson events.",
+   "source": "https://starwars.fandom.com/wiki/Smuggler%27s_Run/Legends",
+   "batch": 12
+  },
+  {
+   "n": "Socorro",
+   "cont": "canon",
+   "why": "Confirmed: Lando's original homeworld, Outer Rim, and identified as a 'shadowport' on Maz Kanata's map in the Smuggler's Guide. Not confirmed: 'mining world'. The page says only that nearby asteroid belts are rich in doonium ore and describes deserts, not mining on the planet.",
+   "source": "https://starwars.archivum.wiki/article/Socorro",
+   "batch": 12
+  },
+  {
+   "n": "Sriluur",
+   "cont": "legends",
+   "why": "Confirmed: Weequay homeworld, climate 'temperate to arid' with deserts, and both works in Jedipedia's Quellen. Not confirmed: 'on the edge of Hutt Space'. Jedipedia places it on the edge of the Outer Rim in the Tharin sector and gives no position relative to Hutt Space; canon archivum puts it within Hutt Space.",
+   "source": "https://www.jedipedia.net/wiki/Sriluur",
+   "batch": 12
+  },
+  {
+   "n": "Stobar",
+   "cont": "both",
+   "why": "Confirmed: Expansion Region, Savage Opress searching for Maul attacked the waitress Sassi at Plop Dribble's, in 'Brothers'. Not confirmed: the year 20 BBY. Neither the Stobar nor the Plop Dribble's archivum page gives a year.",
+   "source": "https://starwars.archivum.wiki/article/Plop_Dribble%27s",
+   "batch": 12
+  },
+  {
+   "n": "Talus",
+   "cont": "legends",
+   "why": "Note confirmed: one of the Five Brothers, Selonians and Drall native. Star Wars Galaxies is in Jedipedia's Quellen. The Corellian Trilogy is not in that Quellen list (only a Fact File, Galaxies and the Atlas appendix), so the citation could not be confirmed. Absence on one wiki is not disproof.",
+   "source": "https://jedipedia.net/wiki/Talus_(Planet)",
+   "batch": 12
+  },
+  {
+   "n": "Tawl",
+   "cont": "canon",
+   "why": "Confirmed: Eiram refugees were brought to Tawl during the Forever War, and Obi-Wan claimed he and Leia were farmers from Tawl. Not confirmed: 'agrarian world'. The page only implies farming through Obi-Wan's cover story.",
+   "source": "https://starwars.archivum.wiki/article/Tawl",
+   "batch": 12
+  },
+  {
+   "n": "Terminus",
+   "cont": "both",
+   "why": "Note content confirmed (Kallea sector, Spine and Hydian junction, pirates in canon). Could not confirm 'Star Wars (Marvel 1977-86)'. The fandom Legends page has empty Appearances and Sources and does not name any Marvel issue, and the canon page lists only Bounty Hunters issues and Skeleton Crew.",
+   "source": "https://starwars.fandom.com/wiki/Terminus/Legends",
+   "batch": 12
+  },
+  {
+   "n": "The Almagest",
+   "cont": "canon",
+   "why": "The archivum 'The_Almagest' and 'Almagest' articles are placeholders and the fandom page failed. Only Life Debt mentioning an 'Almagest Imperial fleet' was confirmed. The nebula type and Inner Rim region could not be checked.",
+   "source": "https://starwars.archivum.wiki/article/Almagest",
+   "batch": 12
+  },
+  {
+   "n": "Tibrin",
+   "cont": "both",
+   "why": "Confirmed: ocean world, cities on coral reefs (Jedipedia), Ishi Tib homeworld, canon first appearance in The Trouble at Tibrin. Not confirmed: 'beak-jawed'. Neither page describes Ishi Tib anatomy. Jedi: Count Dooku is in Jedipedia's Quellen (as 'Jedi - Dooku') but is footnoted only for the planet's CIS affiliation, so whether it shows the planet is unclear.",
+   "source": "https://jedipedia.net/wiki/Tibrin",
+   "batch": 12
+  },
+  {
+   "n": "Tinnel IV",
+   "cont": "both",
+   "why": "Confirmed: capital of the Quanta sector (archivum Quanta sector page), Jerjerrod homeworld, Val Denn as its capital, and Join the Resistance: Attack on Starkiller Base as first appearance in flashback. Not confirmed: a Jerjerrod family estate in Val Denn. The pages mention only Jerjerrod's home on Tinnel IV and 'Jax Jerjerrod's study'. Jedipedia failed.",
+   "source": "https://starwars.archivum.wiki/article/Tinnel_IV",
+   "batch": 12
+  },
+  {
+   "n": "Trask",
+   "cont": "canon",
+   "why": "Confirmed: ocean/estuary moon of Kol Iben, Bo-Katan's Nite Owls encountered there, Mandalorian appearances. Not confirmed: 'one sector over from Tatooine' (page gives the Arkanis sector, no relation stated) and 'fishing settlement' (page calls it a black market port town with Quarren fishermen).",
+   "source": "https://starwars.archivum.wiki/article/Trask",
+   "batch": 12
+  },
+  {
+   "n": "Tund",
+   "cont": "legends",
+   "why": "Confirmed: Centrality, once jungle, now an ash-covered radioactive wasteland, Gepta wiped out the Sorcerers of Tund and all life. Both works in Quellen. Not confirmed: that Gepta was the Sorcerers' 'last member'. Jedipedia says only that he wiped them out.",
+   "source": "https://jedipedia.net/wiki/Tund",
+   "batch": 12
+  },
+  {
+   "n": "Ukio",
+   "cont": "legends",
+   "why": "Sources disagree on Ukio in the Clone Wars. jedipedia says its leaders considered joining the Separatists shortly before the war and Yoda persuaded them to stay; the old record said it went over and Yoda won it back; and jedipedia itself cites a HoloNet News piece headlined Abrion Sector Secedes. The Clone Wars claim is left out of the note until a source settles it.",
+   "source": "https://www.jedipedia.net/wiki/Ukio",
+   "batch": 12
+  },
+  {
+   "n": "Tibrin",
+   "cont": "both",
+   "why": "CATALOGUE GAP, not a data defect: the canon appearance is The Trouble at Tibrin, Star Wars Adventures (2017) 4-5, and this archive has no catalogue row for IDW Star Wars Adventures, so it cannot be cited. Marquinn (Star Wars Adventures (2017) 14) has the same gap. Beak-jawed is not stated on either page reached.",
+   "source": "https://starwars.archivum.wiki/article/Tibrin",
+   "batch": 12
   }
  ]
 }
