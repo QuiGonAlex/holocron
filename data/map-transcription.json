@@ -1,0 +1,3452 @@
+{
+ "unknown regions": {
+  "n": "UNKNOWN REGIONS",
+  "g": "F-10",
+  "k": "region"
+ },
+ "lew'el": {
+  "n": "Lew'el",
+  "g": "J-3",
+  "k": "planet"
+ },
+ "kalee": {
+  "n": "Kalee",
+  "g": "J-4",
+  "k": "planet"
+ },
+ "huk": {
+  "n": "Huk",
+  "g": "J-4",
+  "k": "planet"
+ },
+ "pkori": {
+  "n": "Pkori",
+  "g": "J-5",
+  "k": "planet"
+ },
+ "aynaboni": {
+  "n": "Aynaboni",
+  "g": "J-5",
+  "k": "planet"
+ },
+ "derosha": {
+  "n": "Derosha",
+  "g": "J-5",
+  "k": "planet"
+ },
+ "dreighton neb": {
+  "n": "Dreighton Neb.",
+  "g": "I-6",
+  "k": "nebula"
+ },
+ "adumar": {
+  "n": "Adumar",
+  "g": "J-6",
+  "k": "planet"
+ },
+ "great forveen neb": {
+  "n": "Great Forveen Neb.",
+  "g": "I-6",
+  "k": "nebula"
+ },
+ "namadii": {
+  "n": "Namadii",
+  "g": "I-6",
+  "k": "planet"
+ },
+ "ansion": {
+  "n": "Ansion",
+  "g": "I-6",
+  "k": "planet"
+ },
+ "endoviara": {
+  "n": "Endoviara",
+  "g": "J-6",
+  "k": "planet"
+ },
+ "uba": {
+  "n": "Uba",
+  "g": "J-6",
+  "k": "planet"
+ },
+ "keitum": {
+  "n": "Keitum",
+  "g": "J-6",
+  "k": "planet"
+ },
+ "parnassos": {
+  "n": "Parnassos",
+  "g": "H-6",
+  "k": "planet"
+ },
+ "griq": {
+  "n": "Griq",
+  "g": "H-7",
+  "k": "planet"
+ },
+ "dassal": {
+  "n": "Dassal",
+  "g": "H-7",
+  "k": "planet"
+ },
+ "ilum": {
+  "n": "Ilum",
+  "g": "G-7",
+  "k": "planet"
+ },
+ "koke frost": {
+  "n": "Koke Frost",
+  "g": "H-7",
+  "k": "planet"
+ },
+ "tehar": {
+  "n": "Tehar",
+  "g": "I-7",
+  "k": "planet"
+ },
+ "kril'dor": {
+  "n": "Kril'Dor",
+  "g": "I-7",
+  "k": "planet"
+ },
+ "nora": {
+  "n": "Nora",
+  "g": "J-7",
+  "k": "planet"
+ },
+ "fornax": {
+  "n": "Fornax",
+  "g": "J-7",
+  "k": "planet"
+ },
+ "shu torun": {
+  "n": "Shu-Torun",
+  "g": "J-7",
+  "k": "planet"
+ },
+ "glee anselm": {
+  "n": "Glee Anselm",
+  "g": "J-7",
+  "k": "planet"
+ },
+ "utegetu neb": {
+  "n": "Utegetu Neb.",
+  "g": "H-8",
+  "k": "nebula"
+ },
+ "mid rim": {
+  "n": "MID RIM",
+  "g": "H-8",
+  "k": "region"
+ },
+ "dorin": {
+  "n": "Dorin",
+  "g": "J-8",
+  "k": "planet"
+ },
+ "bilbringi": {
+  "n": "Bilbringi",
+  "g": "J-8",
+  "k": "planet"
+ },
+ "devshi": {
+  "n": "Devshi",
+  "g": "J-8",
+  "k": "planet"
+ },
+ "bestoon": {
+  "n": "Bestoon",
+  "g": "J-9",
+  "k": "planet"
+ },
+ "endovar": {
+  "n": "Endovar",
+  "g": "H-10",
+  "k": "planet"
+ },
+ "jedha": {
+  "n": "Jedha",
+  "g": "H-10",
+  "k": "planet"
+ },
+ "expansion region": {
+  "n": "EXPANSION REGION",
+  "g": "H-9",
+  "k": "region"
+ },
+ "inner rim": {
+  "n": "INNER RIM",
+  "g": "I-9",
+  "k": "region"
+ },
+ "colonies": {
+  "n": "COLONIES",
+  "g": "I-10",
+  "k": "region"
+ },
+ "core": {
+  "n": "CORE",
+  "g": "J-10",
+  "k": "region"
+ },
+ "queluhan neb": {
+  "n": "Queluhan Neb.",
+  "g": "H-12",
+  "k": "nebula"
+ },
+ "dowut": {
+  "n": "Dowut",
+  "g": "J-12",
+  "k": "planet"
+ },
+ "kitel phard": {
+  "n": "Kitel Phard",
+  "g": "J-12",
+  "k": "planet"
+ },
+ "jakku": {
+  "n": "Jakku",
+  "g": "I-13",
+  "k": "planet"
+ },
+ "the almagest": {
+  "n": "The Almagest",
+  "g": "I-13",
+  "k": "nebula"
+ },
+ "minfar": {
+  "n": "Minfar",
+  "g": "I-13",
+  "k": "planet"
+ },
+ "zardossa stix": {
+  "n": "Zardossa Stix",
+  "g": "J-13",
+  "k": "planet"
+ },
+ "agaris": {
+  "n": "Agaris",
+  "g": "G-14",
+  "k": "planet"
+ },
+ "xala": {
+  "n": "Xala",
+  "g": "H-14",
+  "k": "planet"
+ },
+ "polyneus": {
+  "n": "Polyneus",
+  "g": "J-14",
+  "k": "planet"
+ },
+ "ephemera": {
+  "n": "Ephemera",
+  "g": "J-14",
+  "k": "planet"
+ },
+ "genetia": {
+  "n": "Genetia",
+  "g": "I-14",
+  "k": "planet"
+ },
+ "codia": {
+  "n": "Codia",
+  "g": "H-15",
+  "k": "planet"
+ },
+ "batuu": {
+  "n": "Batuu",
+  "g": "G-15",
+  "k": "planet"
+ },
+ "delphidian cl": {
+  "n": "Delphidian Cl.",
+  "g": "I-15",
+  "k": "planet"
+ },
+ "pam'ba": {
+  "n": "Pam'ba",
+  "g": "I-15",
+  "k": "planet"
+ },
+ "pacara": {
+  "n": "Pacara",
+  "g": "J-15",
+  "k": "planet"
+ },
+ "mokivj": {
+  "n": "Mokivj",
+  "g": "G-16",
+  "k": "planet"
+ },
+ "bakura": {
+  "n": "Bakura",
+  "g": "G-16",
+  "k": "planet"
+ },
+ "cermau": {
+  "n": "Cermau",
+  "g": "H-16",
+  "k": "planet"
+ },
+ "endor": {
+  "n": "Endor",
+  "g": "H-16",
+  "k": "planet"
+ },
+ "rattatak": {
+  "n": "Rattatak",
+  "g": "H-16",
+  "k": "planet"
+ },
+ "karthon": {
+  "n": "Karthon",
+  "g": "H-16",
+  "k": "planet"
+ },
+ "monsua neb": {
+  "n": "Monsua Neb.",
+  "g": "H-16",
+  "k": "nebula"
+ },
+ "ponemah": {
+  "n": "Ponemah",
+  "g": "H-16",
+  "k": "planet"
+ },
+ "adinax neb": {
+  "n": "Adinax Neb.",
+  "g": "I-16",
+  "k": "nebula"
+ },
+ "castilon": {
+  "n": "Castilon",
+  "g": "I-16",
+  "k": "planet"
+ },
+ "cerea": {
+  "n": "Cerea",
+  "g": "I-16",
+  "k": "planet"
+ },
+ "yabrenito": {
+  "n": "Yabrenito",
+  "g": "I-16",
+  "k": "planet"
+ },
+ "kartoosh": {
+  "n": "Kartoosh",
+  "g": "I-16",
+  "k": "planet"
+ },
+ "riflor": {
+  "n": "Riflor",
+  "g": "J-16",
+  "k": "planet"
+ },
+ "takodana": {
+  "n": "Takodana",
+  "g": "J-16",
+  "k": "planet"
+ },
+ "travyx": {
+  "n": "Travyx",
+  "g": "J-16",
+  "k": "planet"
+ },
+ "zondula": {
+  "n": "Zondula",
+  "g": "J-16",
+  "k": "planet"
+ },
+ "elphrona": {
+  "n": "Elphrona",
+  "g": "I-17",
+  "k": "planet"
+ },
+ "tenoo": {
+  "n": "Tenoo",
+  "g": "I-17",
+  "k": "planet"
+ },
+ "deppani": {
+  "n": "Deppani",
+  "g": "I-17",
+  "k": "planet"
+ },
+ "vuundalla": {
+  "n": "Vuundalla",
+  "g": "I-17",
+  "k": "planet"
+ },
+ "vassek": {
+  "n": "Vassek",
+  "g": "I-17",
+  "k": "planet"
+ },
+ "lotho min": {
+  "n": "Lotho Min.",
+  "g": "I-17",
+  "k": "planet"
+ },
+ "caranthanax": {
+  "n": "Caranthanax",
+  "g": "J-17",
+  "k": "region"
+ },
+ "beltire": {
+  "n": "Beltire",
+  "g": "J-17",
+  "k": "planet"
+ },
+ "gerrigon": {
+  "n": "Gerrigon",
+  "g": "J-17",
+  "k": "planet"
+ },
+ "regis kor": {
+  "n": "Regis Kor",
+  "g": "J-17",
+  "k": "planet"
+ },
+ "lorta": {
+  "n": "Lorta",
+  "g": "J-17",
+  "k": "planet"
+ },
+ "morak": {
+  "n": "Morak",
+  "g": "H-18",
+  "k": "planet"
+ },
+ "lipsec": {
+  "n": "Lipsec",
+  "g": "I-18",
+  "k": "planet"
+ },
+ "virgillia": {
+  "n": "Virgillia",
+  "g": "I-18",
+  "k": "planet"
+ },
+ "sump": {
+  "n": "Sump",
+  "g": "I-18",
+  "k": "planet"
+ },
+ "lafete": {
+  "n": "Lafete",
+  "g": "I-18",
+  "k": "planet"
+ },
+ "lutrillia": {
+  "n": "Lutrillia",
+  "g": "J-18",
+  "k": "planet"
+ },
+ "serolonis": {
+  "n": "Serolonis",
+  "g": "J-18",
+  "k": "planet"
+ },
+ "merokia": {
+  "n": "Merokia",
+  "g": "J-18",
+  "k": "planet"
+ },
+ "koboh": {
+  "n": "Koboh",
+  "g": "H-19",
+  "k": "planet"
+ },
+ "mulita": {
+  "n": "Mulita",
+  "g": "H-19",
+  "k": "planet"
+ },
+ "skye": {
+  "n": "Skye",
+  "g": "H-19",
+  "k": "planet"
+ },
+ "eiram": {
+  "n": "Eiram",
+  "g": "I-19",
+  "k": "planet"
+ },
+ "dalna": {
+  "n": "Dalna",
+  "g": "I-19",
+  "k": "planet"
+ },
+ "cerifisis": {
+  "n": "Cerifisis",
+  "g": "I-19",
+  "k": "planet"
+ },
+ "amaxine sta": {
+  "n": "Amaxine Sta.",
+  "g": "J-19",
+  "k": "station"
+ },
+ "red neb": {
+  "n": "Red Neb.",
+  "g": "G-21",
+  "k": "nebula"
+ },
+ "imynusoph": {
+  "n": "Imynusoph",
+  "g": "J-21",
+  "k": "planet"
+ },
+ "gree": {
+  "n": "Gree",
+  "g": "L-2",
+  "k": "planet"
+ },
+ "wrosdi": {
+  "n": "Wrosdi",
+  "g": "N-2",
+  "k": "planet"
+ },
+ "plazir": {
+  "n": "Plazir",
+  "g": "N-2",
+  "k": "planet"
+ },
+ "outer rim": {
+  "n": "OUTER RIM",
+  "g": "L-2",
+  "k": "region"
+ },
+ "sernpidal": {
+  "n": "Sernpidal",
+  "g": "L-3",
+  "k": "planet"
+ },
+ "danzik": {
+  "n": "Danzik",
+  "g": "M-3",
+  "k": "planet"
+ },
+ "pabu": {
+  "n": "Pabu",
+  "g": "L-3",
+  "k": "planet"
+ },
+ "zeffo": {
+  "n": "Zeffo",
+  "g": "M-3",
+  "k": "planet"
+ },
+ "dubrillion": {
+  "n": "Dubrillion",
+  "g": "K-3",
+  "k": "planet"
+ },
+ "belladoon": {
+  "n": "Belladoon",
+  "g": "K-3",
+  "k": "planet"
+ },
+ "lah'mu": {
+  "n": "Lah'mu",
+  "g": "L-3",
+  "k": "planet"
+ },
+ "dantooine": {
+  "n": "Dantooine",
+  "g": "L-4",
+  "k": "planet"
+ },
+ "korrus": {
+  "n": "Korrus",
+  "g": "K-4",
+  "k": "planet"
+ },
+ "ord trasi": {
+  "n": "Ord Trasi",
+  "g": "L-4",
+  "k": "planet"
+ },
+ "gravlex med": {
+  "n": "Gravlex Med",
+  "g": "L-4",
+  "k": "planet"
+ },
+ "aq vetina": {
+  "n": "Aq Vetina",
+  "g": "M-4",
+  "k": "planet"
+ },
+ "bogano": {
+  "n": "Bogano",
+  "g": "N-3",
+  "k": "planet"
+ },
+ "chanceuxi": {
+  "n": "Chanceuxi",
+  "g": "N-4",
+  "k": "planet"
+ },
+ "alpinn": {
+  "n": "Alpinn",
+  "g": "N-4",
+  "k": "planet"
+ },
+ "zhadalene": {
+  "n": "Zhadalene",
+  "g": "N-4",
+  "k": "planet"
+ },
+ "mygeeto": {
+  "n": "Mygeeto",
+  "g": "K-5",
+  "k": "planet"
+ },
+ "scipio": {
+  "n": "Scipio",
+  "g": "K-5",
+  "k": "planet"
+ },
+ "sason": {
+  "n": "Sason",
+  "g": "K-5",
+  "k": "planet"
+ },
+ "garqi": {
+  "n": "Garqi",
+  "g": "K-5",
+  "k": "planet"
+ },
+ "kaller": {
+  "n": "Kaller",
+  "g": "K-5",
+  "k": "planet"
+ },
+ "aakaash": {
+  "n": "Aakaash",
+  "g": "L-5",
+  "k": "planet"
+ },
+ "yuvern": {
+  "n": "Yuvern",
+  "g": "L-5",
+  "k": "planet"
+ },
+ "ajan kloss": {
+  "n": "Ajan Kloss",
+  "g": "L-5",
+  "k": "planet"
+ },
+ "khofar": {
+  "n": "Khofar",
+  "g": "M-5",
+  "k": "planet"
+ },
+ "agamar": {
+  "n": "Agamar",
+  "g": "M-5",
+  "k": "planet"
+ },
+ "huwaw": {
+  "n": "Huwaw",
+  "g": "M-5",
+  "k": "planet"
+ },
+ "begamor": {
+  "n": "Begamor",
+  "g": "M-5",
+  "k": "planet"
+ },
+ "arcana": {
+  "n": "Arcana",
+  "g": "M-5",
+  "k": "planet"
+ },
+ "shaum hii": {
+  "n": "Shaum Hii",
+  "g": "N-5",
+  "k": "planet"
+ },
+ "gallios": {
+  "n": "Gallios",
+  "g": "N-5",
+  "k": "planet"
+ },
+ "epo": {
+  "n": "Epo",
+  "g": "N-5",
+  "k": "planet"
+ },
+ "ciutric": {
+  "n": "Ciutric",
+  "g": "N-5",
+  "k": "planet"
+ },
+ "vinsoth": {
+  "n": "Vinsoth",
+  "g": "N-5",
+  "k": "planet"
+ },
+ "ardennia": {
+  "n": "Ardennia",
+  "g": "K-6",
+  "k": "planet"
+ },
+ "recluse's neb": {
+  "n": "Recluse's Neb.",
+  "g": "K-6",
+  "k": "nebula"
+ },
+ "orinda": {
+  "n": "Orinda",
+  "g": "K-6",
+  "k": "planet"
+ },
+ "feleantor": {
+  "n": "Feleantor",
+  "g": "L-6",
+  "k": "planet"
+ },
+ "aldhani": {
+  "n": "Aldhani",
+  "g": "M-6",
+  "k": "planet"
+ },
+ "cardovyte": {
+  "n": "Cardovyte",
+  "g": "M-6",
+  "k": "planet"
+ },
+ "ithor": {
+  "n": "Ithor",
+  "g": "M-6",
+  "k": "planet"
+ },
+ "s borgo": {
+  "n": "S. Borgo",
+  "g": "M-6",
+  "k": "planet"
+ },
+ "at attin": {
+  "n": "At Attin",
+  "g": "N-6",
+  "k": "planet"
+ },
+ "takobo": {
+  "n": "Takobo",
+  "g": "N-6",
+  "k": "planet"
+ },
+ "daro": {
+  "n": "Daro",
+  "g": "N-6",
+  "k": "planet"
+ },
+ "ipsidon": {
+  "n": "Ipsidon",
+  "g": "K-7",
+  "k": "planet"
+ },
+ "markez": {
+  "n": "Markez",
+  "g": "K-7",
+  "k": "planet"
+ },
+ "ord mantell": {
+  "n": "Ord Mantell",
+  "g": "L-7",
+  "k": "planet"
+ },
+ "aleen": {
+  "n": "Aleen",
+  "g": "L-7",
+  "k": "planet"
+ },
+ "numidian pr": {
+  "n": "Numidian Pr.",
+  "g": "L-7",
+  "k": "planet"
+ },
+ "wynkahthu": {
+  "n": "Wynkahthu",
+  "g": "L-7",
+  "k": "planet"
+ },
+ "mapuzo": {
+  "n": "Mapuzo",
+  "g": "M-7",
+  "k": "planet"
+ },
+ "silla": {
+  "n": "Silla",
+  "g": "M-7",
+  "k": "planet"
+ },
+ "d'assem": {
+  "n": "D'Assem",
+  "g": "M-7",
+  "k": "planet"
+ },
+ "mikkia": {
+  "n": "Mikkia",
+  "g": "M-7",
+  "k": "planet"
+ },
+ "corsin": {
+  "n": "Corsin",
+  "g": "M-7",
+  "k": "planet"
+ },
+ "ploo": {
+  "n": "Ploo",
+  "g": "N-7",
+  "k": "planet"
+ },
+ "taris": {
+  "n": "Taris",
+  "g": "N-7",
+  "k": "planet"
+ },
+ "utor's hub": {
+  "n": "Utor's Hub",
+  "g": "N-7",
+  "k": "station"
+ },
+ "epikonia": {
+  "n": "Epikonia",
+  "g": "N-7",
+  "k": "planet"
+ },
+ "waymancy": {
+  "n": "Waymancy",
+  "g": "K-8",
+  "k": "station"
+ },
+ "nithorni": {
+  "n": "Nithorni",
+  "g": "K-8",
+  "k": "planet"
+ },
+ "palanhi": {
+  "n": "Palanhi",
+  "g": "K-8",
+  "k": "planet"
+ },
+ "pijal": {
+  "n": "Pijal",
+  "g": "L-8",
+  "k": "planet"
+ },
+ "milvayne": {
+  "n": "Milvayne",
+  "g": "L-8",
+  "k": "planet"
+ },
+ "dinwa pr": {
+  "n": "Dinwa Pr.",
+  "g": "L-8",
+  "k": "planet"
+ },
+ "shili": {
+  "n": "Shili",
+  "g": "L-8",
+  "k": "planet"
+ },
+ "champala": {
+  "n": "Champala",
+  "g": "L-8",
+  "k": "planet"
+ },
+ "caraad": {
+  "n": "Caraad",
+  "g": "L-8",
+  "k": "planet"
+ },
+ "hevurion": {
+  "n": "Hevurion",
+  "g": "L-8",
+  "k": "planet"
+ },
+ "arkania": {
+  "n": "Arkania",
+  "g": "L-8",
+  "k": "planet"
+ },
+ "bogden": {
+  "n": "Bogden",
+  "g": "M-8",
+  "k": "planet"
+ },
+ "soika": {
+  "n": "Soika",
+  "g": "M-8",
+  "k": "planet"
+ },
+ "mindor": {
+  "n": "Mindor",
+  "g": "M-8",
+  "k": "planet"
+ },
+ "phothrell": {
+  "n": "Phothrell",
+  "g": "M-8",
+  "k": "planet"
+ },
+ "gorobei": {
+  "n": "Gorobei",
+  "g": "M-8",
+  "k": "planet"
+ },
+ "nouane": {
+  "n": "Nouane",
+  "g": "N-8",
+  "k": "planet"
+ },
+ "obroa skai": {
+  "n": "Obroa-skai",
+  "g": "N-8",
+  "k": "planet"
+ },
+ "tirahnn": {
+  "n": "Tirahnn",
+  "g": "N-8",
+  "k": "planet"
+ },
+ "vurdon ka": {
+  "n": "Vurdon Ka",
+  "g": "M-9",
+  "k": "planet"
+ },
+ "raithal": {
+  "n": "Raithal",
+  "g": "M-9",
+  "k": "planet"
+ },
+ "castell": {
+  "n": "Castell",
+  "g": "M-9",
+  "k": "planet"
+ },
+ "carida": {
+  "n": "Carida",
+  "g": "M-9",
+  "k": "planet"
+ },
+ "borleias": {
+  "n": "Borleias",
+  "g": "K-9",
+  "k": "planet"
+ },
+ "pantolomin": {
+  "n": "Pantolomin",
+  "g": "K-9",
+  "k": "planet"
+ },
+ "vor tandell": {
+  "n": "Vor Tandell",
+  "g": "K-9",
+  "k": "planet"
+ },
+ "coruscant": {
+  "n": "CORUSCANT",
+  "g": "K-9",
+  "k": "planet"
+ },
+ "coto xana": {
+  "n": "Coto-Xana",
+  "g": "L-9",
+  "k": "planet"
+ },
+ "u exen": {
+  "n": "U. Exen",
+  "g": "L-9",
+  "k": "planet"
+ },
+ "uveron": {
+  "n": "Uveron",
+  "g": "M-9",
+  "k": "planet"
+ },
+ "chandrila": {
+  "n": "Chandrila",
+  "g": "L-9",
+  "k": "planet"
+ },
+ "corulag": {
+  "n": "Corulag",
+  "g": "L-9",
+  "k": "planet"
+ },
+ "brentaal": {
+  "n": "Brentaal",
+  "g": "L-9",
+  "k": "planet"
+ },
+ "rhinnal": {
+  "n": "Rhinnal",
+  "g": "L-9",
+  "k": "planet"
+ },
+ "skako": {
+  "n": "Skako",
+  "g": "L-9",
+  "k": "planet"
+ },
+ "tepasi": {
+  "n": "Tepasi",
+  "g": "L-9",
+  "k": "planet"
+ },
+ "vardos": {
+  "n": "Vardos",
+  "g": "L-9",
+  "k": "planet"
+ },
+ "hok": {
+  "n": "Hok",
+  "g": "M-9",
+  "k": "planet"
+ },
+ "fillithar": {
+  "n": "Fillithar",
+  "g": "M-9",
+  "k": "planet"
+ },
+ "colla": {
+  "n": "Colla",
+  "g": "N-9",
+  "k": "planet"
+ },
+ "iloh": {
+  "n": "Iloh",
+  "g": "N-9",
+  "k": "planet"
+ },
+ "salliche": {
+  "n": "Salliche",
+  "g": "K-10",
+  "k": "planet"
+ },
+ "seti": {
+  "n": "Seti",
+  "g": "K-10",
+  "k": "planet"
+ },
+ "tython": {
+  "n": "Tython",
+  "g": "K-10",
+  "k": "planet"
+ },
+ "nacon": {
+  "n": "Nacon",
+  "g": "L-10",
+  "k": "planet"
+ },
+ "empress teta": {
+  "n": "Empress Teta",
+  "g": "L-10",
+  "k": "planet"
+ },
+ "aargau": {
+  "n": "Aargau",
+  "g": "L-10",
+  "k": "planet"
+ },
+ "cerberon": {
+  "n": "Cerberon",
+  "g": "L-10",
+  "k": "planet"
+ },
+ "vulpter": {
+  "n": "Vulpter",
+  "g": "L-10",
+  "k": "planet"
+ },
+ "bar'leth": {
+  "n": "Bar'leth",
+  "g": "M-10",
+  "k": "planet"
+ },
+ "hodi": {
+  "n": "Hodi",
+  "g": "M-10",
+  "k": "planet"
+ },
+ "fedalle": {
+  "n": "Fedalle",
+  "g": "M-10",
+  "k": "planet"
+ },
+ "alderaan": {
+  "n": "Alderaan",
+  "g": "M-10",
+  "k": "planet"
+ },
+ "lespectus": {
+  "n": "Lespectus",
+  "g": "M-10",
+  "k": "planet"
+ },
+ "kuat": {
+  "n": "Kuat",
+  "g": "M-10",
+  "k": "planet"
+ },
+ "trellen": {
+  "n": "Trellen",
+  "g": "M-10",
+  "k": "planet"
+ },
+ "gatale": {
+  "n": "Gatale",
+  "g": "M-10",
+  "k": "planet"
+ },
+ "neimoidia": {
+  "n": "Neimoidia",
+  "g": "M-10",
+  "k": "planet"
+ },
+ "halais": {
+  "n": "Halais",
+  "g": "N-10",
+  "k": "planet"
+ },
+ "kota": {
+  "n": "Kota",
+  "g": "N-10",
+  "k": "planet"
+ },
+ "eyo bastatha": {
+  "n": "Eyo-Bastatha",
+  "g": "N-10",
+  "k": "planet"
+ },
+ "commenor": {
+  "n": "Commenor",
+  "g": "N-10",
+  "k": "planet"
+ },
+ "deep core": {
+  "n": "DEEP CORE",
+  "g": "K-11",
+  "k": "region"
+ },
+ "byss": {
+  "n": "Byss",
+  "g": "K-11",
+  "k": "planet"
+ },
+ "cosia": {
+  "n": "Cosia",
+  "g": "M-11",
+  "k": "planet"
+ },
+ "ojom": {
+  "n": "Ojom",
+  "g": "M-11",
+  "k": "planet"
+ },
+ "rendili": {
+  "n": "Rendili",
+  "g": "M-11",
+  "k": "planet"
+ },
+ "corellia": {
+  "n": "Corellia",
+  "g": "M-11",
+  "k": "planet"
+ },
+ "duro": {
+  "n": "Duro",
+  "g": "M-11",
+  "k": "planet"
+ },
+ "nubia": {
+  "n": "Nubia",
+  "g": "M-11",
+  "k": "planet"
+ },
+ "glavis": {
+  "n": "Glavis",
+  "g": "M-11",
+  "k": "planet"
+ },
+ "cato neimoidia": {
+  "n": "Cato Neimoidia",
+  "g": "N-11",
+  "k": "planet"
+ },
+ "exodeen": {
+  "n": "Exodeen",
+  "g": "M-12",
+  "k": "planet"
+ },
+ "quellor": {
+  "n": "Quellor",
+  "g": "N-12",
+  "k": "planet"
+ },
+ "constancia": {
+  "n": "Constancia",
+  "g": "K-12",
+  "k": "planet"
+ },
+ "botor": {
+  "n": "Botor",
+  "g": "K-12",
+  "k": "planet"
+ },
+ "khomm": {
+  "n": "Khomm",
+  "g": "L-12",
+  "k": "planet"
+ },
+ "cusver": {
+  "n": "Cusver",
+  "g": "L-12",
+  "k": "planet"
+ },
+ "fex": {
+  "n": "Fex",
+  "g": "L-12",
+  "k": "planet"
+ },
+ "balosar": {
+  "n": "Balosar",
+  "g": "L-12",
+  "k": "planet"
+ },
+ "hosnian pr": {
+  "n": "Hosnian Pr.",
+  "g": "M-12",
+  "k": "planet"
+ },
+ "tinnel": {
+  "n": "Tinnel",
+  "g": "M-12",
+  "k": "planet"
+ },
+ "loronar": {
+  "n": "Loronar",
+  "g": "M-12",
+  "k": "planet"
+ },
+ "byblos": {
+  "n": "Byblos",
+  "g": "M-12",
+  "k": "planet"
+ },
+ "abednedo": {
+  "n": "Abednedo",
+  "g": "N-12",
+  "k": "planet"
+ },
+ "tholoth": {
+  "n": "Tholoth",
+  "g": "N-12",
+  "k": "planet"
+ },
+ "suntilla": {
+  "n": "Suntilla",
+  "g": "N-12",
+  "k": "planet"
+ },
+ "korbori": {
+  "n": "Korbori",
+  "g": "N-12",
+  "k": "planet"
+ },
+ "candovant": {
+  "n": "Candovant",
+  "g": "N-12",
+  "k": "planet"
+ },
+ "abregado": {
+  "n": "Abregado",
+  "g": "K-13",
+  "k": "planet"
+ },
+ "bardotta": {
+  "n": "Bardotta",
+  "g": "K-13",
+  "k": "planet"
+ },
+ "giju": {
+  "n": "Giju",
+  "g": "L-13",
+  "k": "planet"
+ },
+ "reena": {
+  "n": "Reena",
+  "g": "L-13",
+  "k": "planet"
+ },
+ "fondor": {
+  "n": "Fondor",
+  "g": "L-13",
+  "k": "planet"
+ },
+ "ghorman": {
+  "n": "Ghorman",
+  "g": "L-13",
+  "k": "planet"
+ },
+ "nantoon": {
+  "n": "Nantoon",
+  "g": "M-13",
+  "k": "planet"
+ },
+ "devaron": {
+  "n": "Devaron",
+  "g": "M-13",
+  "k": "planet"
+ },
+ "li toran": {
+  "n": "Li-Toran",
+  "g": "M-13",
+  "k": "planet"
+ },
+ "quarzite": {
+  "n": "Quarzite",
+  "g": "M-13",
+  "k": "planet"
+ },
+ "erebus": {
+  "n": "Erebus",
+  "g": "M-13",
+  "k": "planet"
+ },
+ "foless": {
+  "n": "Foless",
+  "g": "M-13",
+  "k": "planet"
+ },
+ "mardona": {
+  "n": "Mardona",
+  "g": "N-13",
+  "k": "planet"
+ },
+ "denon": {
+  "n": "Denon",
+  "g": "N-13",
+  "k": "planet"
+ },
+ "dragon void": {
+  "n": "Dragon Void",
+  "g": "K-14",
+  "k": "nebula"
+ },
+ "vetine": {
+  "n": "Vetine",
+  "g": "L-14",
+  "k": "planet"
+ },
+ "kiffex": {
+  "n": "Kiffex",
+  "g": "L-14",
+  "k": "planet"
+ },
+ "thyferra": {
+  "n": "Thyferra",
+  "g": "L-14",
+  "k": "planet"
+ },
+ "yag'dhul": {
+  "n": "Yag'Dhul",
+  "g": "L-14",
+  "k": "planet"
+ },
+ "bestine": {
+  "n": "Bestine",
+  "g": "M-14",
+  "k": "planet"
+ },
+ "kooriva": {
+  "n": "Kooriva",
+  "g": "M-14",
+  "k": "planet"
+ },
+ "fedovoi end": {
+  "n": "Fedovoi End",
+  "g": "M-14",
+  "k": "planet"
+ },
+ "arkax sta": {
+  "n": "Arkax Sta.",
+  "g": "M-14",
+  "k": "station"
+ },
+ "chardaan": {
+  "n": "Chardaan",
+  "g": "N-14",
+  "k": "planet"
+ },
+ "chadawa": {
+  "n": "Chadawa",
+  "g": "N-14",
+  "k": "planet"
+ },
+ "chaaktil": {
+  "n": "Chaaktil",
+  "g": "N-14",
+  "k": "planet"
+ },
+ "azum": {
+  "n": "Azum",
+  "g": "K-15",
+  "k": "planet"
+ },
+ "rekelos": {
+  "n": "Rekelos",
+  "g": "K-15",
+  "k": "planet"
+ },
+ "persis": {
+  "n": "Persis",
+  "g": "L-15",
+  "k": "planet"
+ },
+ "roona": {
+  "n": "Roona",
+  "g": "L-15",
+  "k": "planet"
+ },
+ "cymoon": {
+  "n": "Cymoon",
+  "g": "L-15",
+  "k": "planet"
+ },
+ "ylagia": {
+  "n": "Ylagia",
+  "g": "L-15",
+  "k": "planet"
+ },
+ "alvadorjia": {
+  "n": "Alvadorjia",
+  "g": "L-15",
+  "k": "planet"
+ },
+ "kinyen": {
+  "n": "Kinyen",
+  "g": "L-15",
+  "k": "planet"
+ },
+ "stobar": {
+  "n": "Stobar",
+  "g": "M-15",
+  "k": "planet"
+ },
+ "nakadia": {
+  "n": "Nakadia",
+  "g": "M-15",
+  "k": "planet"
+ },
+ "vandelhelm": {
+  "n": "Vandelhelm",
+  "g": "M-15",
+  "k": "planet"
+ },
+ "derra": {
+  "n": "Derra",
+  "g": "N-15",
+  "k": "planet"
+ },
+ "kira": {
+  "n": "Kira",
+  "g": "N-16",
+  "k": "planet"
+ },
+ "stennaros": {
+  "n": "Stennaros",
+  "g": "K-16",
+  "k": "station"
+ },
+ "blutopia": {
+  "n": "Blutopia",
+  "g": "K-16",
+  "k": "planet"
+ },
+ "bomis koori": {
+  "n": "Bomis Koori",
+  "g": "K-16",
+  "k": "planet"
+ },
+ "kriselist": {
+  "n": "Kriselist",
+  "g": "K-16",
+  "k": "planet"
+ },
+ "nkllon": {
+  "n": "Nkllon",
+  "g": "L-16",
+  "k": "planet"
+ },
+ "banfoden pr": {
+  "n": "Banfoden Pr.",
+  "g": "L-16",
+  "k": "planet"
+ },
+ "polaar": {
+  "n": "Polaar",
+  "g": "L-16",
+  "k": "planet"
+ },
+ "steergard": {
+  "n": "Steergard",
+  "g": "M-16",
+  "k": "planet"
+ },
+ "vondarc": {
+  "n": "Vondarc",
+  "g": "M-16",
+  "k": "planet"
+ },
+ "pax": {
+  "n": "Pax",
+  "g": "N-16",
+  "k": "planet"
+ },
+ "malastare": {
+  "n": "Malastare",
+  "g": "N-16",
+  "k": "planet"
+ },
+ "geptish": {
+  "n": "Geptish",
+  "g": "K-17",
+  "k": "planet"
+ },
+ "tiferep": {
+  "n": "Tiferep",
+  "g": "L-17",
+  "k": "planet"
+ },
+ "eiattu": {
+  "n": "Eiattu",
+  "g": "L-17",
+  "k": "planet"
+ },
+ "sarrassia": {
+  "n": "Sarrassia",
+  "g": "M-17",
+  "k": "region"
+ },
+ "najan rovi": {
+  "n": "Najan-Rovi",
+  "g": "M-17",
+  "k": "planet"
+ },
+ "gad": {
+  "n": "Gad",
+  "g": "M-17",
+  "k": "planet"
+ },
+ "sullust": {
+  "n": "Sullust",
+  "g": "M-17",
+  "k": "planet"
+ },
+ "orish": {
+  "n": "Orish",
+  "g": "M-17",
+  "k": "planet"
+ },
+ "harduun kal": {
+  "n": "Harduun Kal",
+  "g": "M-17",
+  "k": "planet"
+ },
+ "kessar": {
+  "n": "Kessar",
+  "g": "N-17",
+  "k": "planet"
+ },
+ "crait": {
+  "n": "Crait",
+  "g": "N-17",
+  "k": "planet"
+ },
+ "cyclor": {
+  "n": "Cyclor",
+  "g": "N-17",
+  "k": "planet"
+ },
+ "oetchi": {
+  "n": "Oetchi",
+  "g": "N-17",
+  "k": "planet"
+ },
+ "oanne": {
+  "n": "Oanne",
+  "g": "N-17",
+  "k": "planet"
+ },
+ "felne": {
+  "n": "Felne",
+  "g": "N-17",
+  "k": "planet"
+ },
+ "anoat": {
+  "n": "Anoat",
+  "g": "K-18",
+  "k": "planet"
+ },
+ "tawl": {
+  "n": "Tawl",
+  "g": "K-18",
+  "k": "planet"
+ },
+ "isde naha": {
+  "n": "Isde Naha",
+  "g": "K-18",
+  "k": "planet"
+ },
+ "karfeddion": {
+  "n": "Karfeddion",
+  "g": "L-18",
+  "k": "planet"
+ },
+ "tibrin": {
+  "n": "Tibrin",
+  "g": "L-18",
+  "k": "planet"
+ },
+ "belsavis": {
+  "n": "Belsavis",
+  "g": "L-18",
+  "k": "planet"
+ },
+ "dolla": {
+  "n": "Dolla",
+  "g": "L-18",
+  "k": "planet"
+ },
+ "pipada": {
+  "n": "Pipada",
+  "g": "M-18",
+  "k": "planet"
+ },
+ "black stall sta": {
+  "n": "Black Stall Sta.",
+  "g": "M-18",
+  "k": "station"
+ },
+ "darwa": {
+  "n": "Darwa",
+  "g": "M-18",
+  "k": "planet"
+ },
+ "eriadu": {
+  "n": "Eriadu",
+  "g": "M-18",
+  "k": "planet"
+ },
+ "rilias": {
+  "n": "Rilias",
+  "g": "M-18",
+  "k": "planet"
+ },
+ "clak'dor": {
+  "n": "Clak'dor",
+  "g": "M-18",
+  "k": "planet"
+ },
+ "triton": {
+  "n": "Triton",
+  "g": "M-18",
+  "k": "planet"
+ },
+ "h'nemthe": {
+  "n": "H'nemthe",
+  "g": "M-18",
+  "k": "region"
+ },
+ "uvena": {
+  "n": "Uvena",
+  "g": "M-18",
+  "k": "planet"
+ },
+ "pamarthe": {
+  "n": "Pamarthe",
+  "g": "N-18",
+  "k": "planet"
+ },
+ "daxam": {
+  "n": "Daxam",
+  "g": "N-18",
+  "k": "planet"
+ },
+ "kabal": {
+  "n": "Kabal",
+  "g": "N-18",
+  "k": "planet"
+ },
+ "xagobah": {
+  "n": "Xagobah",
+  "g": "M-18",
+  "k": "planet"
+ },
+ "rior": {
+  "n": "Rior",
+  "g": "N-18",
+  "k": "planet"
+ },
+ "actlyon": {
+  "n": "Actlyon",
+  "g": "K-19",
+  "k": "planet"
+ },
+ "ruathi": {
+  "n": "Ruathi",
+  "g": "K-19",
+  "k": "planet"
+ },
+ "banchii": {
+  "n": "Banchii",
+  "g": "K-19",
+  "k": "planet"
+ },
+ "golatha neb": {
+  "n": "Golatha Neb.",
+  "g": "K-19",
+  "k": "nebula"
+ },
+ "atravis": {
+  "n": "Atravis",
+  "g": "L-19",
+  "k": "planet"
+ },
+ "mustafar": {
+  "n": "Mustafar",
+  "g": "L-19",
+  "k": "planet"
+ },
+ "orto": {
+  "n": "Orto",
+  "g": "M-19",
+  "k": "planet"
+ },
+ "kerest": {
+  "n": "Kerest",
+  "g": "M-19",
+  "k": "planet"
+ },
+ "vixoseph": {
+  "n": "Vixoseph",
+  "g": "M-19",
+  "k": "planet"
+ },
+ "tarabba": {
+  "n": "Tarabba",
+  "g": "M-19",
+  "k": "planet"
+ },
+ "theli": {
+  "n": "Theli",
+  "g": "M-19",
+  "k": "planet"
+ },
+ "sluis van": {
+  "n": "Sluis Van",
+  "g": "M-19",
+  "k": "planet"
+ },
+ "seatos": {
+  "n": "Seatos",
+  "g": "M-19",
+  "k": "planet"
+ },
+ "dagobah": {
+  "n": "Dagobah",
+  "g": "M-19",
+  "k": "planet"
+ },
+ "turrak": {
+  "n": "Turrak",
+  "g": "N-19",
+  "k": "planet"
+ },
+ "sevarcos": {
+  "n": "Sevarcos",
+  "g": "N-19",
+  "k": "planet"
+ },
+ "kirdo": {
+  "n": "Kirdo",
+  "g": "N-19",
+  "k": "planet"
+ },
+ "stygmarn": {
+  "n": "Stygmarn",
+  "g": "N-19",
+  "k": "planet"
+ },
+ "valo": {
+  "n": "Valo",
+  "g": "N-19",
+  "k": "planet"
+ },
+ "utapau": {
+  "n": "Utapau",
+  "g": "N-19",
+  "k": "planet"
+ },
+ "nevarro": {
+  "n": "Nevarro",
+  "g": "K-20",
+  "k": "planet"
+ },
+ "polis massa": {
+  "n": "Polis Massa",
+  "g": "K-20",
+  "k": "planet"
+ },
+ "terminus": {
+  "n": "Terminus",
+  "g": "K-20",
+  "k": "planet"
+ },
+ "subterrel": {
+  "n": "Subterrel",
+  "g": "L-20",
+  "k": "planet"
+ },
+ "wadi raffa": {
+  "n": "Wadi Raffa",
+  "g": "M-20",
+  "k": "planet"
+ },
+ "kur neb": {
+  "n": "Kur Neb.",
+  "g": "M-20",
+  "k": "nebula"
+ },
+ "elrood": {
+  "n": "Elrood",
+  "g": "M-20",
+  "k": "planet"
+ },
+ "paradise": {
+  "n": "Paradise",
+  "g": "M-20",
+  "k": "planet"
+ },
+ "askaj": {
+  "n": "Askaj",
+  "g": "M-20",
+  "k": "planet"
+ },
+ "hasskyn": {
+  "n": "Hasskyn",
+  "g": "M-20",
+  "k": "planet"
+ },
+ "kennerla": {
+  "n": "Kennerla",
+  "g": "M-20",
+  "k": "planet"
+ },
+ "minos cl": {
+  "n": "Minos Cl.",
+  "g": "M-20",
+  "k": "planet"
+ },
+ "septra": {
+  "n": "Septra",
+  "g": "M-20",
+  "k": "planet"
+ },
+ "iakar": {
+  "n": "Iakar",
+  "g": "N-20",
+  "k": "planet"
+ },
+ "ingae": {
+  "n": "Ingae",
+  "g": "N-20",
+  "k": "planet"
+ },
+ "kal'shebbol": {
+  "n": "Kal'Shebbol",
+  "g": "M-21",
+  "k": "planet"
+ },
+ "brendok": {
+  "n": "Brendok",
+  "g": "Q-2",
+  "k": "planet"
+ },
+ "zayron": {
+  "n": "Zayron",
+  "g": "P-3",
+  "k": "planet"
+ },
+ "basteel": {
+  "n": "Basteel",
+  "g": "P-3",
+  "k": "planet"
+ },
+ "ueda": {
+  "n": "Ueda",
+  "g": "Q-3",
+  "k": "planet"
+ },
+ "ruuria": {
+  "n": "Ruuria",
+  "g": "Q-3",
+  "k": "planet"
+ },
+ "ferrix": {
+  "n": "Ferrix",
+  "g": "Q-3",
+  "k": "planet"
+ },
+ "listehol": {
+  "n": "Listehol",
+  "g": "Q-4",
+  "k": "planet"
+ },
+ "cadomai": {
+  "n": "Cadomai",
+  "g": "R-3",
+  "k": "planet"
+ },
+ "galaan": {
+  "n": "Galaan",
+  "g": "P-4",
+  "k": "planet"
+ },
+ "sesid": {
+  "n": "Sesid",
+  "g": "P-4",
+  "k": "planet"
+ },
+ "drez": {
+  "n": "Drez",
+  "g": "P-4",
+  "k": "planet"
+ },
+ "jelucan": {
+  "n": "Jelucan",
+  "g": "Q-4",
+  "k": "planet"
+ },
+ "mirial": {
+  "n": "Mirial",
+  "g": "Q-4",
+  "k": "planet"
+ },
+ "pippip": {
+  "n": "Pippip",
+  "g": "Q-4",
+  "k": "planet"
+ },
+ "seelos": {
+  "n": "Seelos",
+  "g": "Q-4",
+  "k": "planet"
+ },
+ "s di": {
+  "n": "Sídi",
+  "g": "Q-4",
+  "k": "planet"
+ },
+ "lur": {
+  "n": "Lur",
+  "g": "R-4",
+  "k": "planet"
+ },
+ "gigor": {
+  "n": "Gigor",
+  "g": "R-4",
+  "k": "planet"
+ },
+ "ziost": {
+  "n": "Ziost",
+  "g": "R-4",
+  "k": "planet"
+ },
+ "tangrene": {
+  "n": "Tangrene",
+  "g": "O-4",
+  "k": "planet"
+ },
+ "guavian drift": {
+  "n": "Guavian Drift",
+  "g": "P-4",
+  "k": "nebula"
+ },
+ "thabeska": {
+  "n": "Thabeska",
+  "g": "O-5",
+  "k": "planet"
+ },
+ "serenno": {
+  "n": "Serenno",
+  "g": "P-5",
+  "k": "planet"
+ },
+ "toprawa": {
+  "n": "Toprawa",
+  "g": "P-5",
+  "k": "planet"
+ },
+ "raada": {
+  "n": "Raada",
+  "g": "O-5",
+  "k": "planet"
+ },
+ "mina rau": {
+  "n": "Mina-Rau",
+  "g": "O-5",
+  "k": "planet"
+ },
+ "moraband": {
+  "n": "Moraband",
+  "g": "R-5",
+  "k": "planet"
+ },
+ "bavana": {
+  "n": "Bavana",
+  "g": "R-5",
+  "k": "planet"
+ },
+ "elom": {
+  "n": "Elom",
+  "g": "R-5",
+  "k": "planet"
+ },
+ "florrum": {
+  "n": "Florrum",
+  "g": "R-5",
+  "k": "planet"
+ },
+ "five pts": {
+  "n": "Five Pts.",
+  "g": "R-5",
+  "k": "planet"
+ },
+ "yavin": {
+  "n": "Yavin",
+  "g": "P-6",
+  "k": "planet"
+ },
+ "merj": {
+  "n": "Merj",
+  "g": "O-6",
+  "k": "planet"
+ },
+ "botajef": {
+  "n": "Botajef",
+  "g": "O-6",
+  "k": "planet"
+ },
+ "raydonia": {
+  "n": "Raydonia",
+  "g": "O-6",
+  "k": "planet"
+ },
+ "akiva": {
+  "n": "Akiva",
+  "g": "O-6",
+  "k": "planet"
+ },
+ "lau": {
+  "n": "Lau",
+  "g": "O-6",
+  "k": "planet"
+ },
+ "phindar": {
+  "n": "Phindar",
+  "g": "P-6",
+  "k": "planet"
+ },
+ "phatrong": {
+  "n": "Phatrong",
+  "g": "P-6",
+  "k": "planet"
+ },
+ "jalindi": {
+  "n": "Jalindi",
+  "g": "P-6",
+  "k": "planet"
+ },
+ "vorzyd": {
+  "n": "Vorzyd",
+  "g": "R-6",
+  "k": "planet"
+ },
+ "maridun": {
+  "n": "Maridun",
+  "g": "Q-6",
+  "k": "planet"
+ },
+ "quell": {
+  "n": "Quell",
+  "g": "Q-6",
+  "k": "planet"
+ },
+ "stygeon": {
+  "n": "Stygeon",
+  "g": "Q-6",
+  "k": "planet"
+ },
+ "felucia": {
+  "n": "Felucia",
+  "g": "R-6",
+  "k": "planet"
+ },
+ "niamos": {
+  "n": "Niamos",
+  "g": "R-6",
+  "k": "planet"
+ },
+ "veelo": {
+  "n": "Veelo",
+  "g": "R-6",
+  "k": "planet"
+ },
+ "l sayu": {
+  "n": "L. Sayu",
+  "g": "R-6",
+  "k": "planet"
+ },
+ "zanbar": {
+  "n": "Zanbar",
+  "g": "O-7",
+  "k": "planet"
+ },
+ "krownest": {
+  "n": "Krownest",
+  "g": "O-7",
+  "k": "planet"
+ },
+ "mandalore": {
+  "n": "Mandalore",
+  "g": "O-7",
+  "k": "planet"
+ },
+ "concord dawn": {
+  "n": "Concord Dawn",
+  "g": "O-7",
+  "k": "planet"
+ },
+ "daghee": {
+  "n": "Daghee",
+  "g": "O-7",
+  "k": "planet"
+ },
+ "keteeria": {
+  "n": "Keteeria",
+  "g": "O-7",
+  "k": "planet"
+ },
+ "nag ubdur": {
+  "n": "Nag Ubdur",
+  "g": "P-7",
+  "k": "planet"
+ },
+ "olega": {
+  "n": "Olega",
+  "g": "P-7",
+  "k": "planet"
+ },
+ "velmor": {
+  "n": "Velmor",
+  "g": "P-7",
+  "k": "planet"
+ },
+ "kenari": {
+  "n": "Kenari",
+  "g": "Q-7",
+  "k": "planet"
+ },
+ "mooga": {
+  "n": "Mooga",
+  "g": "Q-7",
+  "k": "planet"
+ },
+ "ivexia": {
+  "n": "Ivexia",
+  "g": "Q-7",
+  "k": "planet"
+ },
+ "the wheel": {
+  "n": "The Wheel",
+  "g": "R-7",
+  "k": "station"
+ },
+ "del zennis": {
+  "n": "Del Zennis",
+  "g": "R-7",
+  "k": "planet"
+ },
+ "ringo vinda": {
+  "n": "Ringo Vinda",
+  "g": "R-7",
+  "k": "planet"
+ },
+ "anaxes": {
+  "n": "Anaxes",
+  "g": "R-7",
+  "k": "planet"
+ },
+ "centares": {
+  "n": "Centares",
+  "g": "R-7",
+  "k": "planet"
+ },
+ "madurs": {
+  "n": "Madurs",
+  "g": "R-7",
+  "k": "planet"
+ },
+ "anzell": {
+  "n": "Anzell",
+  "g": "R-7",
+  "k": "planet"
+ },
+ "anzat": {
+  "n": "Anzat",
+  "g": "R-7",
+  "k": "planet"
+ },
+ "s milo": {
+  "n": "S. Milo",
+  "g": "R-7",
+  "k": "planet"
+ },
+ "ro mira": {
+  "n": "Ro Mira",
+  "g": "P-8",
+  "k": "planet"
+ },
+ "katarr": {
+  "n": "Katarr",
+  "g": "O-8",
+  "k": "planet"
+ },
+ "boxer pt sta": {
+  "n": "Boxer Pt Sta.",
+  "g": "O-8",
+  "k": "station"
+ },
+ "montross": {
+  "n": "Montross",
+  "g": "O-8",
+  "k": "planet"
+ },
+ "taanab": {
+  "n": "Taanab",
+  "g": "O-8",
+  "k": "planet"
+ },
+ "gazian": {
+  "n": "Gazian",
+  "g": "P-8",
+  "k": "planet"
+ },
+ "contruum": {
+  "n": "Contruum",
+  "g": "P-8",
+  "k": "planet"
+ },
+ "dulathia": {
+  "n": "Dulathia",
+  "g": "P-8",
+  "k": "planet"
+ },
+ "lantillies": {
+  "n": "Lantillies",
+  "g": "P-8",
+  "k": "planet"
+ },
+ "gizer": {
+  "n": "Gizer",
+  "g": "P-8",
+  "k": "planet"
+ },
+ "shantipole": {
+  "n": "Shantipole",
+  "g": "Q-8",
+  "k": "planet"
+ },
+ "lateron": {
+  "n": "Lateron",
+  "g": "Q-8",
+  "k": "planet"
+ },
+ "metalorn": {
+  "n": "Metalorn",
+  "g": "R-8",
+  "k": "planet"
+ },
+ "hylobi": {
+  "n": "Hylobi",
+  "g": "Q-8",
+  "k": "planet"
+ },
+ "turco pr": {
+  "n": "Turco Pr.",
+  "g": "Q-8",
+  "k": "planet"
+ },
+ "kijimi": {
+  "n": "Kijimi",
+  "g": "R-8",
+  "k": "planet"
+ },
+ "sarka": {
+  "n": "Sarka",
+  "g": "Q-8",
+  "k": "planet"
+ },
+ "wobani": {
+  "n": "Wobani",
+  "g": "R-8",
+  "k": "planet"
+ },
+ "ultaar": {
+  "n": "Ultaar",
+  "g": "R-8",
+  "k": "planet"
+ },
+ "balagash": {
+  "n": "Balagash",
+  "g": "O-9",
+  "k": "planet"
+ },
+ "maires": {
+  "n": "Maires",
+  "g": "O-9",
+  "k": "planet"
+ },
+ "hapes": {
+  "n": "Hapes",
+  "g": "O-9",
+  "k": "planet"
+ },
+ "onderon": {
+  "n": "Onderon",
+  "g": "O-9",
+  "k": "planet"
+ },
+ "rajtiri": {
+  "n": "Rajtiri",
+  "g": "P-9",
+  "k": "planet"
+ },
+ "bracca": {
+  "n": "Bracca",
+  "g": "P-9",
+  "k": "planet"
+ },
+ "uyter": {
+  "n": "Uyter",
+  "g": "P-9",
+  "k": "planet"
+ },
+ "kashyyyk": {
+  "n": "Kashyyyk",
+  "g": "P-9",
+  "k": "planet"
+ },
+ "couronne": {
+  "n": "Couronne",
+  "g": "P-9",
+  "k": "planet"
+ },
+ "olkrastrus": {
+  "n": "Olkrastrus",
+  "g": "Q-9",
+  "k": "planet"
+ },
+ "sneeve": {
+  "n": "Sneeve",
+  "g": "Q-9",
+  "k": "planet"
+ },
+ "bimmisaari": {
+  "n": "Bimmisaari",
+  "g": "R-9",
+  "k": "planet"
+ },
+ "charros": {
+  "n": "Charros",
+  "g": "R-9",
+  "k": "planet"
+ },
+ "dandoran": {
+  "n": "Dandoran",
+  "g": "R-9",
+  "k": "planet"
+ },
+ "zavian abyss": {
+  "n": "Zavian Abyss",
+  "g": "O-10",
+  "k": "region"
+ },
+ "merson": {
+  "n": "Merson",
+  "g": "O-10",
+  "k": "planet"
+ },
+ "zeltros": {
+  "n": "Zeltros",
+  "g": "O-10",
+  "k": "planet"
+ },
+ "birren": {
+  "n": "Birren",
+  "g": "O-10",
+  "k": "planet"
+ },
+ "gorse": {
+  "n": "Gorse",
+  "g": "O-10",
+  "k": "planet"
+ },
+ "umbara": {
+  "n": "Umbara",
+  "g": "P-10",
+  "k": "planet"
+ },
+ "coachelle": {
+  "n": "Coachelle",
+  "g": "P-10",
+  "k": "planet"
+ },
+ "maltheen div": {
+  "n": "Maltheen Div.",
+  "g": "Q-10",
+  "k": "planet"
+ },
+ "durkteel": {
+  "n": "Durkteel",
+  "g": "Q-10",
+  "k": "planet"
+ },
+ "randon": {
+  "n": "Randon",
+  "g": "Q-10",
+  "k": "planet"
+ },
+ "ubrikkia": {
+  "n": "Ubrikkia",
+  "g": "Q-10",
+  "k": "planet"
+ },
+ "chalacta": {
+  "n": "Chalacta",
+  "g": "R-10",
+  "k": "planet"
+ },
+ "valboraan": {
+  "n": "Valboraan",
+  "g": "R-10",
+  "k": "planet"
+ },
+ "kwenn": {
+  "n": "Kwenn",
+  "g": "R-10",
+  "k": "planet"
+ },
+ "setron": {
+  "n": "Setron",
+  "g": "O-11",
+  "k": "planet"
+ },
+ "chrome citadel": {
+  "n": "Chrome Citadel",
+  "g": "O-11",
+  "k": "station"
+ },
+ "ruusan": {
+  "n": "Ruusan",
+  "g": "P-11",
+  "k": "planet"
+ },
+ "typhonic": {
+  "n": "Typhonic",
+  "g": "Q-11",
+  "k": "nebula"
+ },
+ "varnak": {
+  "n": "Varnak",
+  "g": "Q-11",
+  "k": "planet"
+ },
+ "grange": {
+  "n": "Grange",
+  "g": "Q-11",
+  "k": "planet"
+ },
+ "toydaria": {
+  "n": "Toydaria",
+  "g": "R-11",
+  "k": "planet"
+ },
+ "da vlunn": {
+  "n": "Da-Vlunn",
+  "g": "R-11",
+  "k": "planet"
+ },
+ "mimban": {
+  "n": "Mimban",
+  "g": "O-12",
+  "k": "planet"
+ },
+ "gyndine": {
+  "n": "Gyndine",
+  "g": "O-12",
+  "k": "planet"
+ },
+ "cyrillia": {
+  "n": "Cyrillia",
+  "g": "O-12",
+  "k": "planet"
+ },
+ "daiyu": {
+  "n": "Daiyu",
+  "g": "P-12",
+  "k": "planet"
+ },
+ "kullgroon": {
+  "n": "Kullgroon",
+  "g": "P-12",
+  "k": "planet"
+ },
+ "nanth'ri": {
+  "n": "Nanth'ri",
+  "g": "Q-12",
+  "k": "planet"
+ },
+ "sinta": {
+  "n": "Sinta",
+  "g": "Q-12",
+  "k": "planet"
+ },
+ "daalang": {
+  "n": "Daalang",
+  "g": "Q-12",
+  "k": "planet"
+ },
+ "fetilia": {
+  "n": "Fetilia",
+  "g": "Q-12",
+  "k": "planet"
+ },
+ "pasaana": {
+  "n": "Pasaana",
+  "g": "O-13",
+  "k": "planet"
+ },
+ "sepan": {
+  "n": "Sepan",
+  "g": "P-13",
+  "k": "planet"
+ },
+ "trillia": {
+  "n": "Trillia",
+  "g": "P-13",
+  "k": "planet"
+ },
+ "munt ontdal": {
+  "n": "Munt Ontdal",
+  "g": "Q-13",
+  "k": "planet"
+ },
+ "dressel": {
+  "n": "Dressel",
+  "g": "Q-13",
+  "k": "planet"
+ },
+ "lannik": {
+  "n": "Lannik",
+  "g": "R-13",
+  "k": "planet"
+ },
+ "crul": {
+  "n": "Crul",
+  "g": "R-13",
+  "k": "planet"
+ },
+ "iktotch": {
+  "n": "Iktotch",
+  "g": "O-14",
+  "k": "planet"
+ },
+ "aridus": {
+  "n": "Aridus",
+  "g": "O-14",
+  "k": "planet"
+ },
+ "milagro": {
+  "n": "Milagro",
+  "g": "O-14",
+  "k": "planet"
+ },
+ "vandor": {
+  "n": "Vandor",
+  "g": "P-14",
+  "k": "planet"
+ },
+ "new cov": {
+  "n": "New Cov",
+  "g": "P-14",
+  "k": "planet"
+ },
+ "bothan space": {
+  "n": "Bothan Space",
+  "g": "Q-14",
+  "k": "region"
+ },
+ "nexus ortai": {
+  "n": "Nexus Ortai",
+  "g": "Q-14",
+  "k": "planet"
+ },
+ "tah'nuhna": {
+  "n": "Tah'Nuhna",
+  "g": "Q-14",
+  "k": "planet"
+ },
+ "monastery": {
+  "n": "Monastery",
+  "g": "Q-14",
+  "k": "planet"
+ },
+ "tarsunt": {
+  "n": "Tarsunt",
+  "g": "R-14",
+  "k": "planet"
+ },
+ "bothawui": {
+  "n": "Bothawui",
+  "g": "R-14",
+  "k": "planet"
+ },
+ "m mandel": {
+  "n": "M. Mandel",
+  "g": "R-14",
+  "k": "planet"
+ },
+ "novka": {
+  "n": "Novka",
+  "g": "R-14",
+  "k": "planet"
+ },
+ "triffis": {
+  "n": "Triffis",
+  "g": "O-15",
+  "k": "planet"
+ },
+ "druckenwell": {
+  "n": "Druckenwell",
+  "g": "P-15",
+  "k": "planet"
+ },
+ "falleen": {
+  "n": "Falleen",
+  "g": "P-15",
+  "k": "planet"
+ },
+ "kalarba": {
+  "n": "Kalarba",
+  "g": "P-15",
+  "k": "planet"
+ },
+ "leritor": {
+  "n": "Leritor",
+  "g": "Q-15",
+  "k": "planet"
+ },
+ "ando": {
+  "n": "Ando",
+  "g": "Q-15",
+  "k": "planet"
+ },
+ "manda": {
+  "n": "Manda",
+  "g": "R-15",
+  "k": "planet"
+ },
+ "nurasenti": {
+  "n": "Nurasenti",
+  "g": "R-15",
+  "k": "region"
+ },
+ "zolan": {
+  "n": "Zolan",
+  "g": "P-16",
+  "k": "planet"
+ },
+ "ro loo tri": {
+  "n": "Ro-Loo Tri.",
+  "g": "P-16",
+  "k": "region"
+ },
+ "elessia": {
+  "n": "Elessia",
+  "g": "P-16",
+  "k": "planet"
+ },
+ "mon gazza": {
+  "n": "Mon Gazza",
+  "g": "Q-16",
+  "k": "planet"
+ },
+ "hetzal": {
+  "n": "Hetzal",
+  "g": "Q-16",
+  "k": "planet"
+ },
+ "christophsis": {
+  "n": "Christophsis",
+  "g": "Q-16",
+  "k": "planet"
+ },
+ "savareen": {
+  "n": "Savareen",
+  "g": "Q-16",
+  "k": "planet"
+ },
+ "rodia": {
+  "n": "Rodia",
+  "g": "R-16",
+  "k": "planet"
+ },
+ "hyperkarn": {
+  "n": "Hyperkarn",
+  "g": "R-16",
+  "k": "planet"
+ },
+ "tatooine": {
+  "n": "Tatooine",
+  "g": "R-16",
+  "k": "planet"
+ },
+ "geonosis": {
+  "n": "Geonosis",
+  "g": "R-16",
+  "k": "planet"
+ },
+ "kol iben": {
+  "n": "Kol Iben",
+  "g": "R-16",
+  "k": "planet"
+ },
+ "rugosa": {
+  "n": "Rugosa",
+  "g": "O-17",
+  "k": "planet"
+ },
+ "d'qar": {
+  "n": "D'Qar",
+  "g": "O-17",
+  "k": "planet"
+ },
+ "celsor": {
+  "n": "Celsor",
+  "g": "O-17",
+  "k": "planet"
+ },
+ "kaliida neb": {
+  "n": "Kaliida Neb.",
+  "g": "O-17",
+  "k": "nebula"
+ },
+ "sterdic": {
+  "n": "Sterdic",
+  "g": "P-17",
+  "k": "planet"
+ },
+ "ikkrukk": {
+  "n": "Ikkrukk",
+  "g": "P-17",
+  "k": "planet"
+ },
+ "vallt": {
+  "n": "Vallt",
+  "g": "P-17",
+  "k": "planet"
+ },
+ "adelphi": {
+  "n": "Adelphi",
+  "g": "P-17",
+  "k": "planet"
+ },
+ "suria": {
+  "n": "Suria",
+  "g": "P-17",
+  "k": "planet"
+ },
+ "yerbana": {
+  "n": "Yerbana",
+  "g": "Q-17",
+  "k": "planet"
+ },
+ "socorro": {
+  "n": "Socorro",
+  "g": "Q-17",
+  "k": "planet"
+ },
+ "palagosal": {
+  "n": "Palagosal",
+  "g": "R-17",
+  "k": "planet"
+ },
+ "orvax": {
+  "n": "Orvax",
+  "g": "R-17",
+  "k": "planet"
+ },
+ "mynos": {
+  "n": "Mynos",
+  "g": "R-17",
+  "k": "planet"
+ },
+ "arkanis": {
+  "n": "Arkanis",
+  "g": "R-17",
+  "k": "region"
+ },
+ "idaflor": {
+  "n": "Idaflor",
+  "g": "O-18",
+  "k": "planet"
+ },
+ "shadda neb": {
+  "n": "Shadda Neb.",
+  "g": "O-18",
+  "k": "nebula"
+ },
+ "quence": {
+  "n": "Quence",
+  "g": "O-18",
+  "k": "planet"
+ },
+ "bajic": {
+  "n": "Bajic",
+  "g": "P-18",
+  "k": "planet"
+ },
+ "yar togna": {
+  "n": "Yar Togna",
+  "g": "P-18",
+  "k": "planet"
+ },
+ "octero": {
+  "n": "Octero",
+  "g": "P-18",
+  "k": "planet"
+ },
+ "nixus": {
+  "n": "Nixus",
+  "g": "P-18",
+  "k": "planet"
+ },
+ "tollello": {
+  "n": "Tollello",
+  "g": "Q-18",
+  "k": "planet"
+ },
+ "pagodon": {
+  "n": "Pagodon",
+  "g": "R-18",
+  "k": "planet"
+ },
+ "svivren": {
+  "n": "Svivren",
+  "g": "O-19",
+  "k": "planet"
+ },
+ "norisyn": {
+  "n": "Norisyn",
+  "g": "O-19",
+  "k": "planet"
+ },
+ "vrogas vas": {
+  "n": "Vrogas Vas",
+  "g": "O-19",
+  "k": "planet"
+ },
+ "pinara": {
+  "n": "Pinara",
+  "g": "P-19",
+  "k": "planet"
+ },
+ "guat'a": {
+  "n": "Guat'a",
+  "g": "P-19",
+  "k": "planet"
+ },
+ "pantora": {
+  "n": "Pantora",
+  "g": "P-19",
+  "k": "planet"
+ },
+ "skynara": {
+  "n": "Skynara",
+  "g": "P-19",
+  "k": "planet"
+ },
+ "bantoo": {
+  "n": "Bantoo",
+  "g": "Q-19",
+  "k": "planet"
+ },
+ "lira san": {
+  "n": "Lira San",
+  "g": "O-20",
+  "k": "planet"
+ },
+ "lasan": {
+  "n": "Lasan",
+  "g": "P-20",
+  "k": "planet"
+ },
+ "bonadan": {
+  "n": "Bonadan",
+  "g": "S-3",
+  "k": "planet"
+ },
+ "farana": {
+  "n": "Farana",
+  "g": "S-3",
+  "k": "planet"
+ },
+ "kamar": {
+  "n": "Kamar",
+  "g": "S-3",
+  "k": "planet"
+ },
+ "corporate sector": {
+  "n": "CORPORATE SECTOR",
+  "g": "T-3",
+  "k": "region"
+ },
+ "etti": {
+  "n": "Etti",
+  "g": "S-4",
+  "k": "planet"
+ },
+ "urdur": {
+  "n": "Urdur",
+  "g": "S-4",
+  "k": "planet"
+ },
+ "sarlucif": {
+  "n": "Sarlucif",
+  "g": "S-4",
+  "k": "planet"
+ },
+ "zygerria": {
+  "n": "Zygerria",
+  "g": "S-4",
+  "k": "planet"
+ },
+ "kadavo": {
+  "n": "Kadavo",
+  "g": "S-4",
+  "k": "planet"
+ },
+ "malachor": {
+  "n": "Malachor",
+  "g": "S-4",
+  "k": "planet"
+ },
+ "troiken": {
+  "n": "Troiken",
+  "g": "S-4",
+  "k": "planet"
+ },
+ "drangor": {
+  "n": "Drangor",
+  "g": "S-4",
+  "k": "planet"
+ },
+ "quermia": {
+  "n": "Quermia",
+  "g": "S-5",
+  "k": "planet"
+ },
+ "helikoprion": {
+  "n": "Helikoprion",
+  "g": "S-5",
+  "k": "planet"
+ },
+ "toola": {
+  "n": "Toola",
+  "g": "S-5",
+  "k": "planet"
+ },
+ "karkaris": {
+  "n": "Karkaris",
+  "g": "S-5",
+  "k": "planet"
+ },
+ "florn": {
+  "n": "Florn",
+  "g": "T-5",
+  "k": "planet"
+ },
+ "cholganna": {
+  "n": "Cholganna",
+  "g": "T-5",
+  "k": "planet"
+ },
+ "raxus": {
+  "n": "Raxus",
+  "g": "S-5",
+  "k": "planet"
+ },
+ "crucival": {
+  "n": "Crucival",
+  "g": "S-5",
+  "k": "planet"
+ },
+ "desevro": {
+  "n": "Desevro",
+  "g": "S-5",
+  "k": "planet"
+ },
+ "lianna": {
+  "n": "Lianna",
+  "g": "S-6",
+  "k": "planet"
+ },
+ "jaminere": {
+  "n": "Jaminere",
+  "g": "S-6",
+  "k": "planet"
+ },
+ "panna": {
+  "n": "Panna",
+  "g": "S-6",
+  "k": "planet"
+ },
+ "corvus": {
+  "n": "Corvus",
+  "g": "S-6",
+  "k": "planet"
+ },
+ "murkhana": {
+  "n": "Murkhana",
+  "g": "S-6",
+  "k": "planet"
+ },
+ "killun sta": {
+  "n": "Killun Sta.",
+  "g": "T-6",
+  "k": "station"
+ },
+ "brigia": {
+  "n": "Brigia",
+  "g": "T-6",
+  "k": "planet"
+ },
+ "dellalt": {
+  "n": "Dellalt",
+  "g": "T-6",
+  "k": "planet"
+ },
+ "mon cala": {
+  "n": "Mon Cala",
+  "g": "U-6",
+  "k": "planet"
+ },
+ "icindra": {
+  "n": "Icindra",
+  "g": "U-6",
+  "k": "planet"
+ },
+ "po'yin": {
+  "n": "Po'yin",
+  "g": "S-7",
+  "k": "planet"
+ },
+ "naraka": {
+  "n": "Naraka",
+  "g": "S-7",
+  "k": "planet"
+ },
+ "jabiim": {
+  "n": "Jabiim",
+  "g": "S-7",
+  "k": "planet"
+ },
+ "tessen": {
+  "n": "Tessen",
+  "g": "S-7",
+  "k": "planet"
+ },
+ "atollon": {
+  "n": "Atollon",
+  "g": "T-7",
+  "k": "planet"
+ },
+ "iego": {
+  "n": "Iego",
+  "g": "T-7",
+  "k": "planet"
+ },
+ "sereeda": {
+  "n": "Sereeda",
+  "g": "T-7",
+  "k": "planet"
+ },
+ "toong'l": {
+  "n": "Toong'l",
+  "g": "T-7",
+  "k": "planet"
+ },
+ "mykapo": {
+  "n": "Mykapo",
+  "g": "T-7",
+  "k": "planet"
+ },
+ "archeon neb": {
+  "n": "Archeon Neb.",
+  "g": "U-7",
+  "k": "nebula"
+ },
+ "lothal": {
+  "n": "Lothal",
+  "g": "U-7",
+  "k": "planet"
+ },
+ "garel": {
+  "n": "Garel",
+  "g": "U-7",
+  "k": "planet"
+ },
+ "dizon": {
+  "n": "Dizon",
+  "g": "U-7",
+  "k": "planet"
+ },
+ "sienar tf73": {
+  "n": "Sienar TF73",
+  "g": "S-8",
+  "k": "construct"
+ },
+ "kozlin": {
+  "n": "Kozlin",
+  "g": "S-8",
+  "k": "planet"
+ },
+ "yarma": {
+  "n": "Yarma",
+  "g": "S-8",
+  "k": "planet"
+ },
+ "boonta": {
+  "n": "Boonta",
+  "g": "S-8",
+  "k": "planet"
+ },
+ "metagos": {
+  "n": "Metagos",
+  "g": "T-8",
+  "k": "planet"
+ },
+ "af'el": {
+  "n": "Af'El",
+  "g": "S-8",
+  "k": "planet"
+ },
+ "sriluur": {
+  "n": "Sriluur",
+  "g": "S-8",
+  "k": "planet"
+ },
+ "karnac": {
+  "n": "Karnac",
+  "g": "T-8",
+  "k": "planet"
+ },
+ "gand": {
+  "n": "Gand",
+  "g": "T-8",
+  "k": "planet"
+ },
+ "marleyvane": {
+  "n": "Marleyvane",
+  "g": "T-8",
+  "k": "planet"
+ },
+ "oseon": {
+  "n": "Oseon",
+  "g": "T-8",
+  "k": "planet"
+ },
+ "toshara": {
+  "n": "Toshara",
+  "g": "T-8",
+  "k": "planet"
+ },
+ "berzite": {
+  "n": "Berzite",
+  "g": "U-8",
+  "k": "planet"
+ },
+ "tund": {
+  "n": "Tund",
+  "g": "U-8",
+  "k": "planet"
+ },
+ "starcave neb": {
+  "n": "StarCave Neb.",
+  "g": "U-8",
+  "k": "nebula"
+ },
+ "klatooine": {
+  "n": "Klatooine",
+  "g": "S-8",
+  "k": "planet"
+ },
+ "kintan": {
+  "n": "Kintan",
+  "g": "S-9",
+  "k": "planet"
+ },
+ "boz pity": {
+  "n": "Boz Pity",
+  "g": "S-9",
+  "k": "planet"
+ },
+ "desix": {
+  "n": "Desix",
+  "g": "S-9",
+  "k": "planet"
+ },
+ "kegan": {
+  "n": "Kegan",
+  "g": "T-9",
+  "k": "planet"
+ },
+ "nepotis": {
+  "n": "Nepotis",
+  "g": "T-9",
+  "k": "planet"
+ },
+ "baroonda": {
+  "n": "Baroonda",
+  "g": "T-9",
+  "k": "planet"
+ },
+ "kubindi": {
+  "n": "Kubindi",
+  "g": "T-9",
+  "k": "planet"
+ },
+ "gotar": {
+  "n": "Gotar",
+  "g": "U-9",
+  "k": "planet"
+ },
+ "lowick": {
+  "n": "Lowick",
+  "g": "U-9",
+  "k": "planet"
+ },
+ "kessel": {
+  "n": "Kessel",
+  "g": "T-10",
+  "k": "planet"
+ },
+ "sieheyron": {
+  "n": "Sieheyron",
+  "g": "S-10",
+  "k": "planet"
+ },
+ "nimban": {
+  "n": "Nimban",
+  "g": "S-10",
+  "k": "planet"
+ },
+ "honoghr": {
+  "n": "Honoghr",
+  "g": "T-10",
+  "k": "planet"
+ },
+ "eadu": {
+  "n": "Eadu",
+  "g": "T-10",
+  "k": "planet"
+ },
+ "gloon": {
+  "n": "Gloon",
+  "g": "T-10",
+  "k": "planet"
+ },
+ "formos": {
+  "n": "Formos",
+  "g": "U-10",
+  "k": "planet"
+ },
+ "kesh": {
+  "n": "Kesh",
+  "g": "U-10",
+  "k": "planet"
+ },
+ "saki": {
+  "n": "Saki",
+  "g": "S-11",
+  "k": "planet"
+ },
+ "hutt space": {
+  "n": "HUTT SPACE",
+  "g": "T-11",
+  "k": "region"
+ },
+ "aduba": {
+  "n": "Aduba",
+  "g": "U-11",
+  "k": "planet"
+ },
+ "nal hutta": {
+  "n": "Nal Hutta",
+  "g": "S-12",
+  "k": "planet"
+ },
+ "rorak": {
+  "n": "Rorak",
+  "g": "S-12",
+  "k": "planet"
+ },
+ "dotharian": {
+  "n": "Dotharian",
+  "g": "S-12",
+  "k": "planet"
+ },
+ "ylesia": {
+  "n": "Ylesia",
+  "g": "T-12",
+  "k": "planet"
+ },
+ "rinn": {
+  "n": "Rinn",
+  "g": "U-12",
+  "k": "planet"
+ },
+ "barab": {
+  "n": "Barab",
+  "g": "U-12",
+  "k": "planet"
+ },
+ "oosalon": {
+  "n": "Oosalon",
+  "g": "U-12",
+  "k": "planet"
+ },
+ "nar kaaga": {
+  "n": "Nar Kaaga",
+  "g": "S-13",
+  "k": "planet"
+ },
+ "ssori": {
+  "n": "Ssori",
+  "g": "S-13",
+  "k": "planet"
+ },
+ "cyrkon": {
+  "n": "Cyrkon",
+  "g": "T-13",
+  "k": "planet"
+ },
+ "syvris": {
+  "n": "Syvris",
+  "g": "T-13",
+  "k": "planet"
+ },
+ "barnahof": {
+  "n": "Barnahof",
+  "g": "S-14",
+  "k": "planet"
+ },
+ "rtk111": {
+  "n": "RTK111",
+  "g": "S-14",
+  "k": "construct"
+ },
+ "gamorr": {
+  "n": "Gamorr",
+  "g": "T-14",
+  "k": "planet"
+ },
+ "tammuz an": {
+  "n": "Tammuz-an",
+  "g": "T-14",
+  "k": "planet"
+ },
+ "gansevor": {
+  "n": "Gansevor",
+  "g": "T-14",
+  "k": "planet"
+ },
+ "rishi": {
+  "n": "Rishi",
+  "g": "S-15",
+  "k": "planet"
+ },
+ "scarif": {
+  "n": "Scarif",
+  "g": "S-15",
+  "k": "planet"
+ },
+ "molavar": {
+  "n": "Molavar",
+  "g": "S-15",
+  "k": "planet"
+ },
+ "narkina": {
+  "n": "Narkina",
+  "g": "S-15",
+  "k": "planet"
+ },
+ "roon": {
+  "n": "Roon",
+  "g": "S-15",
+  "k": "planet"
+ },
+ "arvala": {
+  "n": "Arvala",
+  "g": "S-15",
+  "k": "planet"
+ },
+ "rothana": {
+  "n": "Rothana",
+  "g": "T-15",
+  "k": "planet"
+ },
+ "kawak": {
+  "n": "Kawak",
+  "g": "S-16",
+  "k": "planet"
+ },
+ "hypori": {
+  "n": "Hypori",
+  "g": "S-16",
+  "k": "planet"
+ },
+ "vint": {
+  "n": "Vint",
+  "g": "T-16",
+  "k": "planet"
+ },
+ "wrea": {
+  "n": "Wrea",
+  "g": "S-17",
+  "k": "planet"
+ },
+ "havoc outpost": {
+  "n": "Havoc Outpost",
+  "g": "S-19",
+  "k": "station"
+ }
+}

@@ -1,0 +1,271 @@
+/* The suite — RECONSTRUCTED after reclaim #9.
+   The original 66-check test/run.js was lost with the container (it was never
+   in the Project mirror; only script-bundle.txt survived, and it held 19 of 28
+   scripts). This file re-asserts every invariant the surviving state docs and
+   scripts document, but it is NOT the original: checks the old suite carried
+   that no doc mentions are simply gone. Treat a pass here as necessary, not
+   sufficient, until the suite has grown back.
+
+   Format contract: scripts/package.js greps this output for
+   "N passed, M failed" — keep that line.
+
+   Run: node test/run.js */
+const fs=require('fs'),path=require('path'),root=path.join(__dirname,'..');
+let pass=0,fail=0;
+const ok=(n,c,d)=>{console.log((c?'  ok  ':'  FAIL')+'  '+n+(d?'  — '+d:''));c?pass++:fail++;};
+const load=f=>{const w={};new Function('window',fs.readFileSync(path.join(root,f),'utf8'))(w);return w;};
+
+/* 1. Every data file loads and defines exactly its own global. */
+const OWNS={'data.js':'SWDATA','quizzes.js':'SWQUIZ','paths.js':'SWPATHS',
+  'flow.js':'SWFLOW','planets.js':'SWPLACES','sources.js':'SWSOURCES','user-data.js':'SWUSER'};
+const W={};
+for(const [f,g] of Object.entries(OWNS)){
+  let w={};try{w=load(f);}catch(e){ok(f+' parses and runs',false,e.message);continue;}
+  ok(f+' defines exactly '+g,Object.keys(w).length===1&&w[g]!==undefined,
+     'defines '+Object.keys(w).join(','));
+  Object.assign(W,w);
+}
+const D=W.SWDATA,Q=W.SWQUIZ,P=W.SWPATHS,F=W.SWFLOW,G=W.SWPLACES,S=W.SWSOURCES;
+
+/* 2. Catalogue chronology — the suite's own semantics, mirrored by
+   entry-apply.js and reorder.js: only SINGLE-YEAR entries order an era;
+   spans and undated entries are exempt. */
+const num=y=>{const m=/([\d,\.]+)\s*(BBY|ABY)/.exec(y||'');if(!m)return null;
+  const v=parseFloat(m[1].replace(/,/g,''));return m[2]==='BBY'?-v:v;};
+const solo=v=>{const t=String(v||'');if(t==='—'||/[–—]/.test(t))return null;
+  if(t==='0')return 0;return num(t);};
+{
+  const bad=[];
+  D.editions.forEach(e=>e.eras.forEach(r=>{
+    let prev=null,prevT=null;
+    r.items.forEach(it=>{const v=solo(it.y);if(v===null)return;
+      if(prev!==null&&v<prev-0.001)bad.push(e.key+'/'+r.era+': '+it.t+' ('+it.y+') after '+prevT);
+      prev=v;prevT=it.t+' ('+it.y+')';});
+  }));
+  ok('dated entries never run backwards inside an era',bad.length===0,bad.slice(0,3).join('; '));
+}
+
+/* 3. Year vocabulary — every entry, not just new ones. */
+{
+  const PT='(?:c\\.\\s*)?[\\d,]+(?:\\.\\d+)?';
+  const YEAR=new RegExp('^(?:—|0|'+PT+'\\s*(?:BBY|ABY)'
+    +'|'+PT+'\\s*(?:BBY|ABY)?\\s*[–-]\\s*'+PT+'\\s*(?:BBY|ABY))$');
+  const bad=[];D.editions.forEach(e=>e.eras.forEach(r=>r.items.forEach(i=>{
+    if(!YEAR.test(String(i.y)))bad.push(i.id+': "'+i.y+'"');})));
+  ok('every year is in the catalogue vocabulary',bad.length===0,bad.slice(0,3).join('; '));
+}
+
+/* 4. Entry kinds and audio values in their enums. */
+{
+  const K=['novel','comic','film','tv','game','ref'],A=['orig','none','unverified','na','elc','abridged'];
+  const bad=[];D.editions.forEach(e=>e.eras.forEach(r=>r.items.forEach(i=>{
+    if(!K.includes(i.k))bad.push(i.id+' k='+i.k);
+    if(!A.includes(i.audio))bad.push(i.id+' audio='+i.audio);})));
+  ok('entry kind and audio vocabulary',bad.length===0,bad.slice(0,3).join('; '));
+}
+
+/* 5. Canon id prefix discipline. */
+{
+  const bad=[];D.editions.forEach(e=>e.eras.forEach(r=>r.items.forEach(i=>{
+    if(e.key==='canon'&&!/^c-/.test(i.id))bad.push(i.id);
+    if(e.key==='legends'&&/^c-/.test(i.id))bad.push(i.id);})));
+  ok('canon ids carry c-, legends ids never do',bad.length===0,bad.slice(0,3).join(', '));
+}
+
+/* 6. Synopses carry no markdown or URLs. */
+{
+  const bad=[];D.editions.forEach(e=>e.eras.forEach(r=>r.items.forEach(i=>{
+    if(/[*_`#\[\]]|https?:\/\//.test(i.syn||''))bad.push(i.id);})));
+  ok('no synopsis carries markdown or a URL',bad.length===0,bad.slice(0,3).join(', '));
+}
+
+/* 7. Quiz shape: 4 unique choices, answer index in range. */
+{
+  const bad=[];Object.keys(Q).forEach(qid=>Q[qid].forEach((q,i)=>{
+    if(!Array.isArray(q.c)||q.c.length!==4)bad.push(qid+'['+i+'] choices');
+    else if(new Set(q.c).size!==4)bad.push(qid+'['+i+'] dup choices');
+    if(!(q.a>=0&&q.a<=3))bad.push(qid+'['+i+'] a='+q.a);}));
+  ok('every trial question has 4 unique choices and a valid answer',bad.length===0,bad.slice(0,3).join('; '));
+}
+
+/* 8. Every qid on an entry resolves to a bank. */
+{
+  const bad=[];D.editions.forEach(e=>e.eras.forEach(r=>r.items.forEach(i=>{
+    if(i.qid&&!Q[i.qid])bad.push(i.id+' -> '+i.qid);})));
+  ok('every entry qid resolves to a trial bank',bad.length===0,bad.slice(0,3).join('; '));
+}
+
+/* 9. No orphan bank — a bank no entry references is dead weight. */
+{
+  const used=new Set();D.editions.forEach(e=>e.eras.forEach(r=>r.items.forEach(i=>{if(i.qid)used.add(i.qid);})));
+  const orphan=Object.keys(Q).filter(k=>!used.has(k));
+  ok('no trial bank is orphaned',orphan.length===0,orphan.slice(0,3).join(', '));
+}
+
+/* 10. Answer-length bias stays fixed. Audit-22 measured the longest-choice
+   strategy at 24.1% (chance 25%); the pre-audit figure was 43.2%. The cap
+   leaves headroom for honest drift while making the old failure impossible. */
+{
+  const {measure}=require(path.join(root,'scripts/quizcheck.js'));
+  const m=measure();
+  ok('longest-choice strategy scores no better than 27%',m.score<=0.27,
+     (m.score*100).toFixed(1)+'%');
+}
+
+/* 11. Stems stand alone (Gauntlet serves at random). */
+{
+  const {sweep,OK}=require(path.join(root,'scripts/stemcheck.js'));
+  const fresh=sweep().filter(h=>!OK.has(h.qid+'['+h.i+']'));
+  ok('every stem stands alone or is adjudicated',fresh.length===0,fresh.slice(0,2).map(h=>h.qid+'['+h.i+']').join('; '));
+}
+
+/* 12. Kind/note agreement (kindcheck's own allowlists govern). */
+{
+  const {sweep,OK,UNRESOLVED}=require(path.join(root,'scripts/kindcheck.js'));
+  const fresh=sweep().filter(h=>!OK.has(h.n)&&!UNRESOLVED.has(h.n));
+  ok('no fresh kind/note disagreement',fresh.length===0,fresh.slice(0,3).map(h=>h.n).join(', '));
+}
+
+/* 13. Citation linkage is TOTAL, via the one real implementation. */
+{
+  const {measure}=require(path.join(root,'scripts/linkcheck.js'));
+  const m=measure();
+  ok('every gazetteer citation resolves ('+m.hit+'/'+m.tot+')',m.tot-m.hit===0,
+     Object.keys(m.miss).slice(0,3).join('; '));
+}
+
+/* 14. Paths reference real catalogue entries. */
+{
+  const ids=new Set();D.editions.forEach(e=>e.eras.forEach(r=>r.items.forEach(i=>ids.add(i.id))));
+  const bad=[];let np=0,ns=0;
+  Object.keys(P).forEach(ed=>P[ed].forEach(p=>{np++;p.stops.forEach(s=>{ns++;
+    const id=typeof s==='string'?s:(s&&(s.id||s.ref));
+    if(id&&!ids.has(id))bad.push(p.id+' -> '+id);});}));
+  ok('every path stop references a real entry ('+np+' paths, '+ns+' stops)',bad.length===0,bad.slice(0,3).join('; '));
+}
+
+/* 15. The standalone build is byte-current and never hand-edited. */
+{
+  let html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+  for(const f of ['data.js','quizzes.js','paths.js','flow.js','planets.js','sources.js','user-data.js'])
+    html=html.replace('<script src="'+f+'"></script>','<script>\n'+fs.readFileSync(path.join(root,f),'utf8')+'\n</script>');
+  ok('sw-legends.html is byte-identical to a fresh build',
+     fs.readFileSync(path.join(root,'sw-legends.html'),'utf8')===html);
+}
+
+/* 16. The atlas layer is present and reproducible input files exist. */
+ok('official index present (data/gazetteer-pdf/systems.json)',
+   fs.existsSync(path.join(root,'data/gazetteer-pdf/systems.json')));
+ok('poster transcription present (data/map-transcription.json)',
+   fs.existsSync(path.join(root,'data/map-transcription.json')));
+ok('atlas layer populated',(G.atlas||[]).length>6000,(G.atlas||[]).length+' systems');
+
+
+/* 17. Every entry sits inside the era it is filed under. entry-apply enforces
+   this at insertion; nothing enforced it for the 533 already in the file, and
+   audit-24 re-dated four of them. Spans are keyed on their FIRST year, exactly
+   as entry-apply does, so the two never disagree about the same entry. */
+{
+  const bad=[];
+  D.editions.forEach(e=>e.eras.forEach(r=>{
+    const rg=/([\d,\.]+)\s*(BBY|ABY)?\s*[–-]\s*([\d,\.]+)\s*(BBY|ABY)/.exec(r.range);
+    if(!rg)return;
+    const a=parseFloat(rg[1].replace(/,/g,''))*((rg[2]||rg[4])==='BBY'?-1:1);
+    const b=parseFloat(rg[3].replace(/,/g,''))*(rg[4]==='BBY'?-1:1);
+    const lo=Math.min(a,b),hi=Math.max(a,b);
+    /* A SPAN may straddle an era boundary and legitimately does: Thrawn runs
+       14-2 BBY across the end of Reign of the Empire, Lost Stars 11 BBY-5 ABY
+       across the whole Rebellion. A span is required to OVERLAP its era; only
+       a single-year entry must sit inside it. Demanding containment for spans
+       was this check's first, wrong form. */
+    r.items.forEach(i=>{
+      const t=String(i.y||'');
+      if(t==='—')return;
+      const sp=/([\d,\.]+)\s*(BBY|ABY)?\s*[–—-]\s*([\d,\.]+)\s*(BBY|ABY)/.exec(t);
+      if(sp){
+        const x=parseFloat(sp[1].replace(/,/g,''))*((sp[2]||sp[4])==='BBY'?-1:1);
+        const y2=parseFloat(sp[3].replace(/,/g,''))*(sp[4]==='BBY'?-1:1);
+        const a2=Math.min(x,y2),b2=Math.max(x,y2);
+        if(b2<lo-0.5||a2>hi+0.5)bad.push(e.key+'/'+r.era+': '+i.id+' ('+i.y+') does not overlap '+r.range);
+        return;
+      }
+      const v=num(t);if(v===null)return;
+      if(v<lo-0.5||v>hi+0.5)bad.push(e.key+'/'+r.era+': '+i.id+' ('+i.y+') outside '+r.range);});
+  }));
+  /* Adjudicated exceptions, kindcheck's pattern: a real, open disagreement
+     PRINTS rather than fails, because a gate nobody can make green is a gate
+     somebody turns off. Removing a line here is a claim it was resolved. */
+  const ERA_OPEN={
+   /* Darth Bane: Dynasty of Evil was the only entry ever listed here. Alex
+      settled it 2026-09-08: moved to Rise of the Empire, where its 980 BBY
+      date belongs. The Series view keeps the Bane trilogy together. */
+  };
+  const fresh=bad.filter(b=>!Object.keys(ERA_OPEN).some(k=>b.includes(k)));
+  const open=bad.filter(b=>Object.keys(ERA_OPEN).some(k=>b.includes(k)));
+  ok('every entry sits inside its declared era (or is adjudicated)',fresh.length===0,fresh.slice(0,3).join('; '));
+  open.forEach(b=>console.log('  open  '+b));
+  const stale=Object.keys(ERA_OPEN).filter(k=>!bad.some(b=>b.includes(k)));
+  ok('no stale entry in the era allowlist',stale.length===0,stale.join(', '));
+}
+
+/* 18. Stem leaks may not regress. leakcheck is a measurement, not a gate, but
+   a ceiling stops it silently getting worse; audit-24 measured 296. */
+{
+  const {measure}=require(path.join(root,'scripts/leakcheck.js'));
+  const m=measure();
+  ok('sibling-answer stem leaks do not exceed 300',m.hits.length<=300,m.hits.length+' leaks');
+}
+
+/* 19. forthcoming.json stays machine-valid — it is the handover file for the
+   next session and a typo in it is a lost catalogue entry. */
+{
+  const f=path.join(root,'data/forthcoming.json');
+  let okj=true,why='';
+  try{
+    const J=JSON.parse(fs.readFileSync(f,'utf8'));
+    if(!Array.isArray(J)||!J.length){okj=false;why='not a non-empty array';}
+    else J.forEach(r=>{
+      if(!r.t||!r.note||!Array.isArray(r.srcs)||!r.srcs.length){okj=false;why='record missing t/note/srcs: '+(r.t||'?');}
+      if(r.due&&!/^\d{4}-\d{2}-\d{2}$/.test(r.due)){okj=false;why='bad due date on '+r.t;}
+      if(r.published&&!/^\d{4}-\d{2}-\d{2}$/.test(r.published)){okj=false;why='bad published date on '+r.t;}
+    });
+  }catch(e){okj=false;why=e.message;}
+  ok('forthcoming.json is valid and every record is sourced',okj,why);
+}
+
+/* 20. weak-claims.json is the regenerated audit ledger; losing it once was
+   enough. Assert it exists, parses, and still carries its coverage caveat. */
+{
+  const f=path.join(root,'data/weak-claims.json');
+  let okj=true,why='';
+  try{
+    const J=JSON.parse(fs.readFileSync(f,'utf8'));
+    if(!Array.isArray(J.weak)||!J.weak.length){okj=false;why='no weak array';}
+    if(!J.what||!/NOT yet covered/i.test(J.what)){okj=false;why='coverage caveat missing from the what field';}
+    (J.weak||[]).forEach(r=>{if(!r.n||!r.why){okj=false;why='weak record missing n/why';}});
+  }catch(e){okj=false;why=e.message;}
+  ok('weak-claims.json parses and states its own coverage limit',okj,why);
+}
+
+/* 21. No gazetteer record claims documentation it does not have: an EMPTY
+   works array is a positive claim ("checked, nothing documents this"), which
+   is not what any record here means. Records simply carry no works field. */
+{
+  const empty=(G.places||[]).filter(p=>Array.isArray(p.works)&&p.works.length===0);
+  ok('no place carries an empty works array',empty.length===0,empty.map(p=>p.n).join(', '));
+}
+
+/* 22. Flow edges reference real nodes in their own edition. */
+{
+  const bad=[];
+  Object.keys(F).forEach(ed=>{
+    const ids=new Set((F[ed].nodes||[]).map(n=>n.id));
+    (F[ed].edges||[]).forEach(e=>{const a=e.from||e[0],b=e.to||e[1];
+      if(!ids.has(a))bad.push(ed+': edge from '+a);
+      if(!ids.has(b))bad.push(ed+': edge to '+b);});
+  });
+  ok('every flow edge joins two real nodes',bad.length===0,bad.slice(0,3).join('; '));
+}
+
+console.log('\n'+pass+' passed, '+fail+' failed');
+process.exit(fail?1:0);

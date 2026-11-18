@@ -1,0 +1,168 @@
+# Star Wars dual-continuity media archive — state as of audit-24 (2026-09-08)
+
+Single-page web app. **The point is seeing, organising and connecting the whole
+timeline** across Legends and Canon. The catalogue, the reading paths, the Flow
+map and the galactic Map are the project. The knowledge trials are a fun
+addition, not the highlight.
+
+**Accuracy above all — never invent a plot detail, a date, or a coordinate.
+Verify by search or leave it out and say so.** Alex's standing direction: be
+thorough and complete without regard to how long it takes. If a past decision
+recorded in commit messages or state docs was deliberate, do not undo it
+without flagging it.
+
+Still **no git remote**. The best copy is the **verified git bundle delivered
+to Alex** (currently `sw-archive-2026-09-08-4c4477a.bundle`, sha256 9a5a135…);
+`npm run package` builds and *clone-tests* a fresh one — deliver it after every
+substantial run, because a bundle that only ever existed in one chat session
+dies with that chat, which is exactly how the audit-22 history was lost when
+reclaim #9 took the container. The `claude/backup/*` mirrors in this Project
+are the fallback; `claude/RECOVERY.md` is the procedure. **History before
+2026-09-01 is gone** — the tree was rebuilt from mirrors and re-rooted; the
+reasoning from audits 1–22 survives only in the state docs' distilled rules.
+
+## Shape
+
+- `index.html` — the engine (vanilla JS), loads seven data files. Nine views:
+  Timeline, Series, A–Z, Paths, Gauntlet, Flow, Map, Audiobooks, Sourcebooks.
+- `data.js` — the catalogue, **533 entries** (366 Legends / 167 Canon).
+- `paths.js` — 20 curated journeys, 195 annotated stops. **The heart**, and
+  as of audit-24 fully audited (17 defects) and gated by `path-apply.js`.
+- `flow.js` — 22 saga nodes, the continuity map.
+- `planets.js` — the gazetteer: **621 curated places**, a **6,168-system atlas
+  base layer**, **91 citation aliases**, 7 hyperlanes. Prose is 100% marked
+  verified, but audit-24 re-audited 306 of those records adversarially and
+  found 33 defects — read `v:1` as "a reviewer signed it off", not "true". Anaxes is a deliberate continuity split: canon at
+  R-7/Outer Rim, legends at L-9/Core (`mapg` marks the override).
+- `sources.js` — **229 sourcebooks across 11 lines**, outside the timeline by
+  design.
+- `quizzes.js` — 354 banks, 3,540 questions. Longest-choice exploit scores
+  24.0% (chance 25); 296 sibling-answer stem leaks measured, not gated.
+- `data/audio-evidence.json` — the URL behind every audio flag; 1 entry of 533
+  still unverified. Six `aeta` expiries (2026-11-10/24, 2027-02-02) will fail
+  verify on purpose when they pass.
+- `data/forthcoming.json` — what to catalogue next and everything needed to do
+  it: **Hiding from the Dark is PUBLISHED (2026-09-01) but uncatalogued —
+  the trackers and the one reviewer who read it disagree about its era**; Edge of the Abyss 2026-09-15; Star Pilots
+  2026-10-06 (ref); Twin Crossroads 2027-04-06.
+- `sw-legends.html` — standalone build. **Never hand-edit** (suite-enforced).
+
+## Iron workflow
+
+Edit sources only · rewrite data files by slicing at `window.SWXXX = ` and
+re-serializing with `JSON.stringify(obj, null, 1)` · `npm test` green ·
+`node scripts/verify.js` green · commit each coherent unit (`git commit -F
+file`, never backticks in heredocs) · **pack and mirror after the commit,
+never before** · `npm run package` and hand Alex the bundle.
+
+## Start every session
+
+```bash
+node scripts/session-check.js <STATE.json from the Project>   # reclaim detector
+node scripts/verify.js && npm test && node scripts/linkcheck.js
+```
+
+**And render the app in a real browser** (Playwright is available; sw.js 404
+in console is expected — the service worker was never mirrored). Data checks
+cannot see clipping, dead controls, or a search box wired to nothing.
+
+## The appliers — all refuse bad input
+
+place-apply (coordinates; near-duplicate guard; legends/canon name collisions
+allowed only for deliberate splits) · prose-apply (notes+works; findings for a
+split name carry `cont`) · entry-apply (chronological insertion; era/year
+gates) · syn-apply (synopses 90–210, fetched source + basis, logs to
+data/syn-verify.log — RECONSTRUCTED at audit-23) · source-apply (sourcebooks) ·
+alias-apply (aliases AND citation rewrites) · audio-apply (evidence discipline;
+negatives need two independent catalogues) · lane-apply (hyperlanes are
+ordered charted worlds, never coordinates) · path-apply (blurbs and stop
+notes; a why may keep its voice but not a false fact — NEW at audit-24) ·
+patch-quiz · reorder (re-dating in place breaks chronology; both it and
+entry-apply place an existing item by its span START) · mirror-bundle (manifest-driven pack/unpack/check
+— RECONSTRUCTED; the old one silently packed 19 of 28 scripts, which is how
+the 66-check suite died) · atlas-rebuild (--write after restore; --strip for
+the mirror) · kindcheck / quizcheck / stemcheck / leakcheck (measurements and
+adjudicated allowlists).
+
+## Lessons that survived nine reclaims — do not relearn
+
+- **A mirror that packs a subset while looking complete is how tools die.**
+  mirror-bundle now packs from a manifest and its `check` fails on a missing
+  tracked file. The 66-check suite, package.json, syn-apply and the
+  weak-claims lists were lost this way; test/run.js is a 31-check
+  reconstruction of a 66-check original — grow it back.
+- **A deliverable that lives only in one chat is not delivered.** Bundles go
+  to Alex as files, every substantial run.
+- **Wookieepedia 402s can last a whole session.** starwarsbooks.info and
+  tlbranson.com mirror infobox timeline years; jedipedia Quellen (German —
+  translate region names BY HAND: Mittlerer Rand = Mid Rim) carries printed
+  page numbers that defeat the Essential Atlas trap; archivum has NO Legends
+  pages; PRH/FFG/publisher pages date releases.
+- **Announcements are not publications** (Friends Like These was announced
+  2016, shipped 2017) and **digital reissue dates are not recording dates**
+  (Random House's 2007-02-2x bulk reissues; Way of the Apprentice's 2010
+  digital is the 2002 same-day cassette recording — orig stands).
+- **works means DOCUMENTED IN.** Mentioned only / Picture only / Indirect
+  mention do not qualify — that bar caught Kiffu citing a sister-world story.
+- **A name is not an identity**: key on (name, grid) — two Junctions, two
+  Ossiathoras — and now on (name, continuity view) for splits like Anaxes.
+- **An adversarial pass must be adjudicated, not accepted** — audit-23's
+  reviewers were right seven times and wrong once; audit-24's were wrong five
+  times out of fifty, twice by reporting an *absence* on one wiki as proof.
+- **A mention is annotated, never deleted.** `<Title> (mentioned)` is the
+  house style; emptying a `works` array turns a useful trail into a bare
+  positive claim.
+- **A check that produces output is not a check that works. A gate nobody can
+  make green is a gate somebody turns off** — leakcheck (296 stem leaks) is a
+  measurement for exactly that reason.
+- **Never fuzzy-match titles.** Aliases and rule-based transforms only; the
+  suite asserts 916/916 citation resolution and zero is the only acceptable
+  miss count.
+
+## Where things stand after audit-24 (2026-09-08)
+
+Everything green: `verify.js` clean, **31/31** suite, linkcheck **916/916**,
+coordinates 575/575 with two deliberate index overrides (Tython,
+Anaxes-legends), kindcheck 0 open, index coverage 0 uncovered, browser pass
+clean in both editions.
+
+Audit-24 was a *population* pass where audit-23 sampled:
+
+- **306 of 621 gazetteer records** (Aakaash..Kirdo III) adversarially
+  reviewed — 229 confirmed, **33 defects repaired**, 44 weak recorded, **2
+  reviewers overruled**. Records after Kiros are *not yet audited*.
+- **All 195 path stops and 20 blurbs**, never checked before — **17 defects**,
+  14 repaired, 3 reviewers overruled.
+- `data/weak-claims.json` **regenerated** (44 records) after the audit-22 list
+  died in reclaim #9. It states its own coverage limit, and the suite asserts
+  that it still does.
+
+Two new gates: **`path-apply.js`** (paths were the only data file without one)
+and **`leakcheck.js`** (296 sibling-answer stem leaks — a measurement, not a
+gate). The suite grew 24 → 31.
+
+Two bugs found by doing the work rather than by checking for them: the
+**Namadii Corridor** listed two of its own stops as uncharted, and the
+**insertion rule** shared by `entry-apply` and `reorder` buried a 980 BBY
+entry behind twenty-two spans because it only ever compared single-year
+entries. Both fixed, both now gated.
+
+## Next, in priority order
+
+1. **Gazetteer records after Kiros** — 315 still unaudited. This is the
+   single biggest open item; wave 1 covered the alphabet only to Kirdo III.
+2. **Sourcebooks full pass** — 229 records, only 15 ever sampled, and that
+   sample found a wrong publication year.
+3. **Quiz factual pass at scale** — a 30-question sample found 3 defects
+   (~10%) across 3,540 questions.
+4. **Flow node prose** — 22 nodes, never audited.
+5. **Catalogue *Hiding from the Dark*** the moment a year is pinned (Alex
+   chose to wait; evidence staged in `data/forthcoming.json`), then Edge of
+   the Abyss (9/15), Star Pilots (10/6, `k=ref`), Twin Crossroads (2027-04-06).
+6. **Grow `test/run.js`** past 31 toward the lost 66.
+7. **User progress** — `user-data.js` is still a stub; Alex can export his
+   real one from the app if his browser still holds it.
+8. **`aeta` expiries** 2026-11-10/24: confirm the X-Wing ELC re-records and
+   Choices of One shipped, move the flags, clear `aeta`.
+9. Opportunistically: drive leakcheck's 296 down; trim the 53 over-210
+   synopses; the other Legends comic runs at arc level.

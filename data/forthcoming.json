@@ -1,0 +1,53 @@
+[
+ {
+  "t": "Hiding from the Dark",
+  "author": "Kiersten White",
+  "published": "2026-09-01",
+  "status": "PUBLISHED 2026-09-01; still uncatalogued - timeline sources CONFLICT",
+  "k": "novel",
+  "cont": "canon",
+  "note": "Middle-grade horror (240 pp, ages 8-12), Lucasfilm genre initiative. Bia, on Coruscant, is hunted by Darth Vader after her mother - an Imperial supply coordination specialist secretly aiding the Rebellion - goes missing. Audiobook exists at release: 5h16m, Jorjeana Marie and Marc Thompson, Listening Library (Audible ASIN B0GWTCWFZN); flag will be orig once catalogued. TIMELINE UNRESOLVED as of 2026-09-08, one week after publication, and this is Alex's call, not the archive's. starwarsbooks.info publishes '19 BBY - 4 ABY' under the era label 'Reign of the Empire', and vulkk's review card also says Reign of the Empire - but that span runs 15 years past the end of this archive's Reign of the Empire band (19-5 BBY), so it reads as a whole-Imperial-era placeholder rather than a placement. The HoloFiles reviewer, the only source derived from READING the book rather than a database default, places it 'sometime after A New Hope and before Vader's death in Return of the Jedi' - that is 0-4 ABY, i.e. Age of Rebellion - and adds that the ambiguity is deliberate, the novel being self-contained. Star Wars News Net and Penguin Random House give no year at all. Wookieepedia 402d on every attempt across two sessions. DO NOT split the difference: entry-apply keys era membership on the FIRST year in a span, so filing '19 BBY-4 ABY' would silently pass into Reign of the Empire and place a possibly-post-Yavin story fifteen years too early. Options when Alex decides: (a) Age of Rebellion at a hedged '0-4 ABY' on the HoloFiles reading; (b) Reign of the Empire if a source pins it pre-Yavin; (c) keep waiting for Wookieepedia.",
+  "srcs": [
+   "https://www.penguinrandomhouse.com/books/813448/hiding-from-the-dark-a-star-wars-horror-novel-by-kiersten-white/",
+   "https://starwarsbooks.info/hiding-from-the-dark/",
+   "https://theholofiles.com/2026/09/02/star-wars-hiding-from-the-dark-review/",
+   "https://vulkk.com/2026/09/06/star-wars-hiding-from-the-dark-review-spoiler-free/"
+  ]
+ },
+ {
+  "t": "Reign of the Empire: Edge of the Abyss",
+  "author": "Rebecca Roanhorse",
+  "due": "2026-09-15",
+  "status": "forthcoming",
+  "k": "novel",
+  "cont": "canon",
+  "note": "Adult novel, set one year before Andor season 1 (so ~6 BBY, Reign of the Empire) - confirm on publication. Part of the Reign of the Empire trilogy begun with The Mask of Fear (already catalogued, 19 BBY).",
+  "srcs": [
+   "https://spacewizardbooks.substack.com/p/all-the-new-star-wars-books-revealed"
+  ]
+ },
+ {
+  "t": "Star Pilots",
+  "author": "Chris Kempshall",
+  "due": "2026-10-06",
+  "status": "forthcoming",
+  "k": "ref",
+  "cont": "canon",
+  "note": "In-universe galactic history of starfighter pilots, DK. Same shape as Kempshall's earlier in-universe histories; likely files as k=ref with an em-dash year or a span, like The Jedi Path.",
+  "srcs": [
+   "https://spacewizardbooks.substack.com/p/all-the-new-star-wars-books-revealed"
+  ]
+ },
+ {
+  "t": "Twin Crossroads",
+  "author": "Beth Revis",
+  "due": "2027-04-06",
+  "status": "forthcoming",
+  "k": "novel",
+  "cont": "canon",
+  "note": "Adult novel, post-Return of the Jedi: Luke and Leia train on Ajan Kloss, then a mission to Coruscant confronting their birth parents' legacies. Likely The New Republic era (~4-5 ABY) - confirm on publication.",
+  "srcs": [
+   "https://spacewizardbooks.substack.com/p/all-the-new-star-wars-books-revealed"
+  ]
+ }
+]

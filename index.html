@@ -1,0 +1,2439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0a0d16">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<title>Star Wars Legends — Timeline, Checklist & Trials</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Space+Mono:wght@400;700&display=swap');
+  :root{
+    --bg:#0a0d16;--panel:#11151f;--panel-2:#161b28;--line:#232a3a;
+    --amber:#e6b450;--amber-dim:#8a6f37;--kyber:#6fc6d6;--kyber-dim:#2f5a63;
+    --ink:#e8e6df;--muted:#8b91a3;--faint:#5b6172;--done:#4d8a73;
+    --serif:'Spectral',Georgia,serif;--display:'Cinzel',Georgia,serif;--mono:'Space Mono',ui-monospace,Menlo,monospace;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;}
+  body{
+    background:
+      radial-gradient(1200px 600px at 80% -10%,rgba(230,180,80,.06),transparent 60%),
+      radial-gradient(900px 500px at 0% 110%,rgba(111,198,214,.05),transparent 55%),
+      var(--bg);
+    color:var(--ink);font-family:var(--serif);line-height:1.55;min-height:100vh;
+    padding:0 0 80px;-webkit-font-smoothing:antialiased;
+  }
+  .starfield{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+    background-image:
+      radial-gradient(1px 1px at 20% 30%,#fff,transparent),
+      radial-gradient(1px 1px at 70% 60%,#cfd6e6,transparent),
+      radial-gradient(1px 1px at 40% 80%,#fff,transparent),
+      radial-gradient(1px 1px at 90% 20%,#b9c2d6,transparent),
+      radial-gradient(1px 1px at 55% 15%,#fff,transparent),
+      radial-gradient(1px 1px at 12% 70%,#cfd6e6,transparent);
+    background-repeat:repeat;background-size:600px 600px;}
+  .wrap{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:0 20px;}
+  header{padding:56px 0 24px;text-align:center;}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.42em;text-transform:uppercase;color:var(--amber-dim);margin:0 0 14px;}
+  h1{font-family:var(--display);font-weight:700;font-size:clamp(30px,6vw,52px);letter-spacing:.04em;margin:0;text-shadow:0 0 30px rgba(230,180,80,.12);}
+  h1 .legends{display:block;font-size:clamp(13px,2.4vw,17px);letter-spacing:.5em;color:var(--amber);margin-top:10px;font-weight:600;}
+  .sub{color:var(--muted);font-style:italic;max-width:560px;margin:18px auto 0;font-size:15px;}
+  .meter{margin:30px auto 0;max-width:560px;}
+  .meter-track{height:3px;background:var(--line);border-radius:2px;overflow:hidden;}
+  .meter-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--kyber),var(--amber));box-shadow:0 0 12px rgba(230,180,80,.6);transition:width .5s cubic-bezier(.2,.7,.2,1);}
+  .meter-label{display:flex;justify-content:space-between;margin-top:10px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--muted);}
+  .meter-label b{color:var(--amber);font-weight:700;}
+  .rankline{margin-top:14px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--muted);}
+  .rankline b{color:var(--amber);font-weight:700;letter-spacing:.04em;}
+  .syncbar{margin-top:12px;display:flex;align-items:center;justify-content:center;gap:12px;}
+  .syncbadge{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted);}
+  .syncbadge.ok{color:var(--done);border-color:var(--kyber-dim);}
+  .syncbadge.err{color:#e6b0b0;border-color:#5a2f2f;}
+  .syncbadge.local{color:var(--faint);}
+  .synclink{font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;background:none;border:none;color:var(--kyber);cursor:pointer;text-decoration:underline;}
+  .syncpanel{max-width:460px;margin:12px auto 0;text-align:left;border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--panel-2);}
+  .syncpanel p{margin:0 0 8px;font-size:13px;color:var(--muted);font-style:italic;}
+  .syncpanel input{display:block;width:100%;margin:6px 0;background:var(--panel);border:1px solid var(--line);border-radius:7px;color:var(--ink);font-family:var(--mono);font-size:12px;padding:8px 10px;}
+  .syncbtns{display:flex;gap:8px;margin-top:8px;}
+  .syncpanel button{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;border-radius:7px;padding:8px 14px;cursor:pointer;}
+  #syncSave{background:var(--amber);color:#0a0d16;border:none;font-weight:700;}
+  #syncClear{background:transparent;color:var(--muted);border:1px solid var(--line);}
+  .syncnow{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:rgba(230,180,80,.14);border:1px solid var(--amber);color:var(--amber);padding:7px 13px;border-radius:8px;cursor:pointer;transition:.15s;font-weight:700;}
+  .syncnow:hover{background:rgba(230,180,80,.24);}
+  .syncnow:disabled{opacity:.7;cursor:default;}
+  .syncnow:focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
+  .controls{position:sticky;top:0;z-index:5;margin:36px 0 8px;background:rgba(10,13,22,.86);backdrop-filter:blur(10px);
+    border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+  .search{flex:1 1 200px;min-width:160px;background:var(--panel);border:1px solid var(--line);border-radius:8px;color:var(--ink);font-family:var(--serif);font-size:14px;padding:9px 12px;}
+  .search::placeholder{color:var(--faint);}
+  .search:focus{outline:2px solid var(--amber-dim);outline-offset:1px;border-color:var(--amber-dim);}
+  .filters{display:flex;flex-wrap:wrap;gap:6px;}
+  .chip{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:7px 11px;border-radius:999px;cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:6px;}
+  .chip:hover{border-color:var(--amber-dim);color:var(--ink);}
+  .chip[aria-pressed="true"]{background:rgba(230,180,80,.12);border-color:var(--amber);color:var(--amber);}
+  .chip .dot{width:7px;height:7px;border-radius:50%;background:currentColor;}
+  .chip:focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
+  .ghost{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:transparent;border:1px solid var(--line);color:var(--muted);padding:7px 11px;border-radius:8px;cursor:pointer;transition:.15s;}
+  .ghost:hover{border-color:var(--kyber-dim);color:var(--kyber);}
+  .ghost[aria-pressed="true"]{border-color:var(--kyber);color:var(--kyber);background:rgba(111,198,214,.08);}
+  .ghost:focus-visible{outline:2px solid var(--kyber);outline-offset:2px;}
+  .era{margin-top:40px;}
+  .era-head{display:flex;align-items:baseline;gap:16px;cursor:pointer;padding:14px 0 12px;border-bottom:1px solid var(--amber-dim);}
+  .era-num{font-family:var(--mono);font-size:12px;color:var(--amber-dim);letter-spacing:.1em;flex:0 0 auto;}
+  .era-title{font-family:var(--display);font-weight:600;font-size:clamp(18px,3.2vw,25px);letter-spacing:.03em;margin:0;flex:1 1 auto;}
+  .era-range{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.06em;flex:0 0 auto;white-space:nowrap;}
+  .era-prog{font-family:var(--mono);font-size:11px;color:var(--kyber);flex:0 0 auto;min-width:52px;text-align:right;}
+  .era-caret{color:var(--faint);transition:transform .2s;flex:0 0 auto;}
+  .era.collapsed .era-caret{transform:rotate(-90deg);}
+  .era.collapsed .era-body{display:none;}
+  .era-body{padding-top:6px;}
+  .row{border-bottom:1px solid var(--line);transition:background .15s;}
+  .row:hover{background:var(--panel);}
+  .row-main{display:grid;grid-template-columns:28px 88px 1fr auto;gap:12px;align-items:start;padding:11px 8px;}
+  .row.done .title{color:var(--faint);text-decoration:line-through;text-decoration-color:var(--done);}
+  .row.done .yr{color:var(--faint);}
+  .cb{appearance:none;-webkit-appearance:none;width:20px;height:20px;margin-top:2px;border:1.5px solid var(--amber-dim);border-radius:5px;background:var(--panel);cursor:pointer;position:relative;flex:0 0 auto;transition:.15s;}
+  .cb:hover{border-color:var(--amber);}
+  .cb:checked{background:var(--done);border-color:var(--done);}
+  .cb:checked::after{content:"";position:absolute;left:6px;top:2px;width:5px;height:10px;border:solid #0a0d16;border-width:0 2px 2px 0;transform:rotate(45deg);}
+  .cb:focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
+  .yr{font-family:var(--mono);font-size:11px;color:var(--kyber);padding-top:3px;}
+  .title{font-size:15px;cursor:pointer;}
+  .title .series{color:var(--muted);font-style:italic;font-size:13px;}
+  .title .sn{font-family:var(--mono);font-style:normal;font-size:11px;color:var(--amber);border:1px solid var(--amber-dim);border-radius:4px;padding:0 5px;margin-left:4px;white-space:nowrap;}
+  .title .era-tag{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px;margin-left:8px;white-space:nowrap;}
+  .viewbar{display:inline-flex;gap:3px;padding:3px;border:1px solid var(--line);border-radius:10px;background:var(--panel);}
+  .vtab{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:transparent;border:none;color:var(--muted);padding:7px 14px;border-radius:8px;cursor:pointer;transition:.15s;}
+  .vtab:hover{color:var(--ink);}
+  .vtab[aria-selected="true"]{background:rgba(230,180,80,.16);color:var(--amber);box-shadow:inset 0 0 0 1px var(--amber-dim);}
+  .era-bar{flex:0 0 74px;height:4px;border-radius:3px;background:rgba(255,255,255,.07);overflow:hidden;margin-left:10px;}
+  .era-bar i{display:block;height:100%;background:var(--amber);border-radius:3px;transition:width .3s;}
+  .series-line{margin:8px 0 2px;font-family:var(--mono);font-size:12px;color:var(--amber);}
+  body.compact .row-main{padding:7px 12px;}
+  body.compact .title{font-size:14px;}
+  body.compact .yr{font-size:11px;}
+  body.compact .badge,body.compact .lv-badge{transform:scale(.92);transform-origin:left center;}
+  body.compact .era-body .row{margin-bottom:2px;}
+  /* Paths view */
+  body.in-paths .filters,body.in-paths .search,body.in-paths #audioOnly,
+  body.in-paths #trialOnly,body.in-paths #hideDone,body.in-paths #expandAll{display:none;}
+  body.in-gauntlet .filters,body.in-gauntlet .search,body.in-gauntlet #audioOnly,
+  body.in-gauntlet #trialOnly,body.in-gauntlet #hideDone,body.in-gauntlet #expandAll{display:none;}
+  body.in-flow .filters,body.in-flow .search,body.in-flow #audioOnly,
+  body.in-flow #trialOnly,body.in-flow #hideDone,body.in-flow #expandAll{display:none;}
+  body.in-sources .filters,body.in-sources #audioOnly,
+  body.in-sources #trialOnly,body.in-sources #hideDone,body.in-sources #expandAll{display:none;}
+  .path-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;margin-top:14px;}
+  .pathcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 16px 14px;cursor:pointer;transition:.15s;display:flex;flex-direction:column;gap:8px;}
+  .pathcard:hover{border-color:var(--amber-dim);transform:translateY(-1px);}
+  .pathcard h3{margin:0;font-size:16px;color:var(--amber);letter-spacing:.02em;}
+  .pathcard .pc-blurb{margin:0;font-size:13px;color:var(--muted);line-height:1.5;flex:1;}
+  .pathcard .pc-meta{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.06em;}
+  .pathcard .pc-next{font-size:12px;color:var(--ink);}
+  .pathcard .pc-next b{color:var(--amber);font-weight:600;}
+  .pc-bar{height:5px;border-radius:3px;background:rgba(255,255,255,.07);overflow:hidden;}
+  .pc-bar i{display:block;height:100%;background:var(--amber);transition:width .3s;}
+  .path-head{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:14px;}
+  .path-head h2{margin:6px 0 8px;color:var(--amber);font-size:20px;}
+  .path-head .pc-blurb{color:var(--muted);font-size:14px;line-height:1.55;margin:0 0 12px;}
+  .path-back{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:6px 12px;cursor:pointer;}
+  .path-back:hover{color:var(--amber);border-color:var(--amber-dim);}
+  .path-steps{margin-top:12px;}
+  .path-step{display:grid;grid-template-columns:44px 1fr;gap:0 12px;margin-bottom:6px;}
+  .step-side{position:relative;display:flex;flex-direction:column;align-items:center;}
+  .step-num{width:30px;height:30px;border-radius:50%;border:1px solid var(--amber-dim);color:var(--amber);font-family:var(--mono);font-size:12px;display:flex;align-items:center;justify-content:center;background:var(--panel);z-index:1;}
+  .path-step.done .step-num{background:rgba(230,180,80,.18);}
+  .step-side::after{content:"";position:absolute;top:30px;bottom:-6px;width:1px;background:var(--line);}
+  .path-step:last-child .step-side::after{display:none;}
+  .step-body{min-width:0;}
+  .step-note{font-size:13px;color:var(--muted);font-style:italic;line-height:1.5;margin:4px 0 6px;}
+  .path-step.next .step-note::before{content:"▶ next up · ";color:var(--amber);font-style:normal;font-family:var(--mono);font-size:11px;letter-spacing:.08em;}
+  .path-step.next .step-num{border-color:var(--amber);box-shadow:0 0 10px rgba(230,180,80,.25);}
+  .modal-note{font-size:12.5px;color:var(--muted);line-height:1.5;margin:6px 0;}
+  /* Saga flow map */
+  .flow-scroll{overflow-x:auto;padding:8px 0 4px;-webkit-overflow-scrolling:touch;}
+  .flow-scroll svg{display:block;margin:0 auto;}
+  /* The chart is usually wider than the viewport. Without an affordance it just
+     looks clipped, so fade whichever edge still has chart beyond it. */
+  .flow-frame{position:relative;}
+  .flow-frame::before,.flow-frame::after{content:"";position:absolute;top:0;bottom:0;width:54px;
+    pointer-events:none;opacity:0;transition:opacity .18s ease;z-index:2;}
+  .flow-frame::before{left:0;background:linear-gradient(90deg,var(--bg) 10%,rgba(10,13,22,0) 100%);}
+  .flow-frame::after{right:0;background:linear-gradient(270deg,var(--bg) 10%,rgba(10,13,22,0) 100%);}
+  .flow-frame.can-left::before,.flow-frame.can-right::after{opacity:1;}
+  .flow-node{cursor:pointer;}
+  .flow-node rect.box{fill:var(--panel);stroke:var(--line);stroke-width:1;rx:10;}
+  .flow-node:hover rect.box,.flow-node.sel rect.box{stroke:var(--amber);}
+  .flow-node text{fill:var(--ink);font-size:12px;font-family:var(--sans,inherit);}
+  .flow-node text.cnt{fill:var(--muted);font-size:10px;font-family:var(--mono);}
+  .flow-node rect.meter-bg{fill:rgba(255,255,255,.07);}
+  .flow-node rect.meter-fill{fill:var(--amber);}
+  .flow-node.note rect.box{fill:transparent;stroke-dasharray:4 4;stroke:var(--faint);}
+  .flow-node.note text{fill:var(--faint);font-style:italic;font-size:11px;}
+  .flow-edge{stroke:var(--line);stroke-width:1.4;fill:none;}
+  .flow-edge.dashed{stroke-dasharray:5 5;stroke:var(--faint);}
+  .flow-elabel{fill:var(--faint);font-size:9.5px;font-family:var(--mono);letter-spacing:.04em;}
+  .flow-hint{text-align:center;color:var(--faint);font-size:12px;font-family:var(--mono);margin:6px 0 0;}
+  /* Galactic map */
+  .map-frame{position:relative;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#070a11;}
+  .map-frame svg{display:block;width:100%;height:62vh;min-height:420px;cursor:grab;touch-action:none;}
+  .map-frame svg.drag{cursor:grabbing;}
+  .map-bar{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:0 0 10px;}
+  .map-zoom{position:absolute;right:10px;bottom:10px;display:flex;gap:6px;z-index:4;}
+  /* Atlas layer — deliberately recessive. These are index rows, not research,
+     and they must never compete with a world that has stories attached. */
+  .aplace{fill:#39415c;opacity:.42;}
+  .aplace:hover{fill:var(--kyber);opacity:1;}
+  .aplace.sel{fill:var(--amber);opacity:1;}
+  .atlas-layer text,.plab.atlas{fill:#5b6480;}
+  .chip.atlas-chip{border-style:dashed;letter-spacing:.02em;}
+  .map-tip .tip-atlas{color:#7d87a6;font-style:italic;}
+  /* Sourcebooks. Reference works read as a shelf, not a timeline: line, then
+     year, then what the book actually covers. */
+  .src-head{margin:6px 2px 18px;}
+  .src-head h2{font-family:var(--serif);font-size:26px;margin:0 0 6px;color:var(--ink);}
+  .src-head .sub{color:var(--muted);font-size:13px;line-height:1.55;max-width:70ch;margin:0;}
+  .src-line{margin:26px 0 8px;}
+  .src-line h3{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--amber);margin:0 0 2px;}
+  .src-meta{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--muted);
+    margin-bottom:10px;text-transform:uppercase;}
+  .src-book{display:flex;gap:14px;padding:9px 10px;border-radius:8px;align-items:baseline;}
+  .src-book:nth-child(odd){background:rgba(255,255,255,.016);}
+  .src-yr{font-family:var(--mono);font-size:11px;color:var(--muted);min-width:44px;flex:none;}
+  .src-t{font-weight:600;color:var(--ink);font-size:14.5px;}
+  .src-cont{font-family:var(--mono);font-size:9px;letter-spacing:.09em;padding:1px 5px;border-radius:4px;
+    vertical-align:1.5px;margin-left:5px;}
+  .src-cont.legends{color:#c9a227;background:rgba(201,162,39,.11);}
+  .src-cont.canon{color:#6fc6d6;background:rgba(111,198,214,.11);}
+  .src-scope{font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;color:var(--kyber);
+    text-transform:uppercase;margin:2px 0 3px;}
+  .src-syn{color:var(--muted);font-size:13px;line-height:1.5;max-width:78ch;}
+  .src-note{color:#6a7085;font-size:11.5px;line-height:1.45;margin-top:4px;max-width:78ch;font-style:italic;}
+  .src-worlds{margin-top:8px;display:flex;flex-wrap:wrap;gap:5px;align-items:center;}
+  .src-worlds-lab{font-family:var(--mono);font-size:10px;letter-spacing:.06em;
+    text-transform:uppercase;color:#6a7085;margin-right:2px;}
+  .src-worlds .chip{font-size:10.5px;padding:2px 8px;}
+  .src-cited{margin-top:14px;font-family:var(--mono);font-size:10px;letter-spacing:.06em;
+    text-transform:uppercase;color:var(--kyber);}
+  .map-key{position:absolute;left:10px;bottom:10px;font-family:var(--mono);font-size:10px;color:var(--faint);
+    background:rgba(7,10,17,.85);border:1px solid var(--line);border-radius:8px;padding:7px 9px;line-height:1.7;z-index:4;}
+  .map-key i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:0;}
+  .map-tip{position:absolute;pointer-events:none;background:var(--panel-2);border:1px solid var(--amber-dim);
+    border-radius:7px;padding:6px 9px;font-size:12px;z-index:9;display:none;max-width:240px;}
+  .map-tip b{color:var(--amber);} .map-tip span{display:block;font-family:var(--mono);font-size:10px;color:var(--muted);}
+  .band{stroke:none;}
+  .bandlab{fill:#39415a;font-family:var(--mono);letter-spacing:.14em;text-transform:uppercase;pointer-events:none;}
+  .mgrid line{stroke:#141a27;stroke-width:1;vector-effect:non-scaling-stroke;}
+  .mgridlab{fill:#2b3245;font-family:var(--mono);pointer-events:none;}
+  .lane{fill:none;stroke:#3c465e;stroke-width:1.4;vector-effect:non-scaling-stroke;
+    stroke-opacity:.62;stroke-linejoin:round;stroke-linecap:round;cursor:pointer;}
+  .lane:hover{stroke:var(--amber-dim);stroke-opacity:.95;}
+  .lane.on{stroke:var(--amber);stroke-width:2.4;stroke-opacity:1;}
+  .chip.lane-chip{border-style:dashed;letter-spacing:.02em;}
+  .place{fill:#aab2c6;stroke:#070a11;stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer;}
+  .place.major{fill:var(--ink);}
+  .place.on{fill:var(--amber);}
+  .place.sel{fill:var(--amber);stroke:var(--amber);stroke-width:4;stroke-opacity:.35;vector-effect:non-scaling-stroke;}
+  .place:hover{fill:var(--amber);}
+  .plab{fill:#c9cfdd;font-family:var(--sans);paint-order:stroke;stroke:#070a11;stroke-width:3;
+    vector-effect:non-scaling-stroke;stroke-linejoin:round;pointer-events:none;}
+  .plab.on{fill:var(--amber);}
+  .map-panel{margin-top:14px;}
+  .map-panel h3{color:var(--amber);font-size:15px;letter-spacing:.05em;margin:0 0 2px;font-family:var(--mono);text-transform:uppercase;}
+  .map-panel .sub{font-family:var(--mono);font-size:11px;color:var(--muted);margin:0 0 10px;}
+  .chiprow{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;}
+  .chip{font-size:12px;background:var(--panel-2);border:1px solid var(--line);border-radius:20px;padding:4px 11px;cursor:pointer;color:var(--muted);}
+  .chip:hover{border-color:var(--amber-dim);color:var(--ink);}
+  .chip.on{border-color:var(--amber);color:var(--amber);}
+  .flow-detail{margin-top:16px;}
+  .flow-detail h3{color:var(--amber);font-size:15px;letter-spacing:.06em;text-transform:uppercase;font-family:var(--mono);margin:0 0 8px;}
+  /* Covers */
+  .coverimg{float:left;max-width:96px;max-height:144px;border-radius:6px;border:1px solid var(--line);margin:2px 14px 8px 0;box-shadow:0 4px 14px rgba(0,0,0,.4);}
+  .syn::after{content:"";display:block;clear:both;}
+  .cover-helpers{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:4px;}
+  .cover-helpers .mini{font-size:11px;}
+  #coversGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px;max-height:300px;overflow-y:auto;margin:10px 0;padding:4px;}
+  .cg-cell{text-align:center;}
+  .cg-cell img{width:100%;max-height:120px;object-fit:contain;border-radius:5px;border:1px solid var(--line);}
+  .cg-cell .cg-t{font-size:10px;color:var(--muted);line-height:1.25;margin:4px 0 2px;max-height:26px;overflow:hidden;}
+  .cg-cell .mini{font-size:10px;padding:2px 7px;}
+  #coverPreview{max-height:72px;border-radius:4px;border:1px solid var(--line);display:none;}
+  #coverStatus{font-size:11px;color:var(--muted);font-family:var(--mono);}
+  /* Trial Gauntlet */
+  .gauntlet-wrap{max-width:640px;margin:18px auto;}
+  .g-stats{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:16px;}
+  .g-stats b{color:var(--amber);}
+  .g-menu{display:flex;flex-direction:column;gap:12px;align-items:center;}
+  .g-note{font-size:13px;color:var(--muted);text-align:center;max-width:48ch;line-height:1.5;}
+  .g-btn{font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;background:rgba(230,180,80,.12);border:1px solid var(--amber-dim);color:var(--amber);border-radius:10px;padding:14px 26px;cursor:pointer;min-width:300px;transition:.15s;}
+  .g-btn:hover{background:rgba(230,180,80,.22);}
+  .g-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;}
+  .g-kicker{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;display:flex;justify-content:space-between;}
+  .g-q{font-size:16px;color:var(--ink);margin-bottom:10px;line-height:1.45;}
+  .g-card .opt{display:block;padding:9px 12px;margin:6px 0;border:1px solid var(--line);border-radius:7px;cursor:pointer;font-size:14px;color:var(--muted);transition:.12s;}
+  .g-card .opt:hover{border-color:var(--amber-dim);color:var(--ink);}
+  .g-card .opt.right{border-color:var(--done);color:#bfe3d3;background:rgba(77,138,115,.18);cursor:default;}
+  .g-card .opt.wrong{border-color:#a35454;color:#e6b0b0;background:rgba(163,84,84,.15);cursor:default;}
+  .g-src{font-size:12px;color:var(--muted);margin-top:10px;font-style:italic;}
+  .g-src b{color:var(--amber);font-style:normal;}
+  .g-next{margin-top:14px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:transparent;border:1px solid var(--amber);color:var(--amber);border-radius:8px;padding:8px 18px;cursor:pointer;}
+  .g-next:hover{background:rgba(230,180,80,.14);}
+  .g-end{text-align:center;padding:20px 0;}
+  .g-end .big{font-size:32px;color:var(--amber);font-family:var(--mono);margin:10px 0 6px;}
+  .g-end .g-note{margin:0 auto 14px;}
+  .g-end .g-btn{min-width:220px;margin:5px;}
+  .deal-bar{margin-top:14px;display:flex;justify-content:center;}
+  .deal-btn{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;background:rgba(230,180,80,.12);border:1px solid var(--amber-dim);color:var(--amber);border-radius:999px;padding:10px 22px;cursor:pointer;transition:.15s;}
+  .deal-btn:hover{background:rgba(230,180,80,.22);}
+  .deal-card{margin-top:12px;background:var(--panel);border:1px solid var(--amber-dim);border-radius:12px;padding:16px 18px;box-shadow:0 0 24px rgba(230,180,80,.08);}
+  .deal-kicker{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;}
+  .deal-kicker b{color:var(--amber);}
+  .deal-title{font-size:18px;color:var(--ink);margin-bottom:4px;}
+  .deal-open{margin-top:8px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:transparent;border:1px solid var(--amber);color:var(--amber);border-radius:8px;padding:7px 14px;cursor:pointer;}
+  .deal-open:hover{background:rgba(230,180,80,.14);}
+  .path-dl{margin-left:8px;}
+  @keyframes dealflash{0%,100%{box-shadow:none;}40%{box-shadow:0 0 22px rgba(230,180,80,.5);}}
+  .path-step.flash .row{outline:1px solid var(--amber);animation:dealflash 1.4s ease-out 2;}
+  .path-step.flash .step-num{border-color:var(--amber);box-shadow:0 0 14px rgba(230,180,80,.4);}
+  /* Stats panel */
+  #stats{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:14px;}
+  #stats h3{margin:0 0 4px;color:var(--amber);font-size:15px;letter-spacing:.04em;}
+  #stats .stat-head{font-size:13px;color:var(--muted);margin:0 0 14px;}
+  .stat-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;}
+  .stat-block h4{margin:0 0 8px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+  .stat-row{display:grid;grid-template-columns:minmax(90px,auto) 1fr auto;gap:10px;align-items:center;font-size:12px;margin-bottom:6px;}
+  .stat-row .sr-bar{height:5px;border-radius:3px;background:rgba(255,255,255,.07);overflow:hidden;}
+  .stat-row .sr-bar i{display:block;height:100%;background:var(--amber);}
+  .stat-row .sr-n{font-family:var(--mono);color:var(--muted);white-space:nowrap;}
+  .title .expand{color:var(--faint);font-size:11px;margin-left:6px;font-family:var(--mono);}
+  .note{display:block;color:var(--faint);font-size:12px;font-style:italic;margin-top:1px;}
+  .badges{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end;}
+  .badge{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;border-radius:4px;border:1px solid;white-space:nowrap;}
+  .b-film{color:#e6b450;border-color:#5a4a23;background:rgba(230,180,80,.07);}
+  .b-tv{color:#c8a0e6;border-color:#4a3a5a;background:rgba(200,160,230,.07);}
+  .b-novel{color:#9fd6c4;border-color:#2f5a4d;background:rgba(159,214,196,.07);}
+  .b-comic{color:#e69f9f;border-color:#5a2f2f;background:rgba(230,159,159,.07);}
+  .b-game{color:#6fc6d6;border-color:#2f5a63;background:rgba(111,198,214,.07);}
+  .b-audio-orig,.b-audio-elc{color:#0a0d16;background:var(--amber);border-color:var(--amber);font-weight:700;}
+  .b-audio-elc{background:#caa548;}
+  .b-audio-abridged{color:var(--muted);border-color:var(--line);}
+  .b-audio-unverified{color:var(--faint);border-color:var(--line);border-style:dashed;}
+  .lv-badge{font-size:12px;letter-spacing:1.5px;padding:2px 7px;border-radius:4px;border:1px solid var(--amber-dim);background:rgba(230,180,80,.07);line-height:1;}
+  .lv-badge .st-f{color:var(--amber);}
+  .lv-badge .st-e{color:var(--faint);}
+  .lv-badge.maxed{border-color:var(--amber);background:rgba(230,180,80,.16);box-shadow:0 0 8px rgba(230,180,80,.3);}
+  .b-audio-none{color:var(--faint);border-color:var(--line);border-style:dotted;}
+  .syn{padding:0 8px 16px 128px;color:var(--muted);font-size:14px;max-width:820px;}
+  .syn .pending{color:var(--faint);font-style:italic;}
+  .syn .audio-line{font-family:var(--mono);font-size:11px;color:var(--kyber);margin-top:8px;letter-spacing:.03em;}
+  .badge.has-eta{border-style:dashed;}
+  .syn .audio-line .eta{color:var(--amber);}
+  .syn .audio-line a.asrc{color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--line);margin-left:6px;}
+  .syn .audio-line a.asrc:hover{color:var(--amber);border-bottom-color:var(--amber-dim);}
+  .quiz{margin-top:14px;border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--panel-2);}
+  .quiz h4{font-family:var(--display);font-size:14px;letter-spacing:.04em;margin:0 0 4px;color:var(--ink);font-weight:600;}
+  .quiz .meta{font-family:var(--mono);font-size:10.5px;color:var(--kyber);letter-spacing:.05em;margin-bottom:6px;}
+  .quiz .q{margin:12px 0;}
+  .quiz .q p{margin:0 0 7px;font-size:14px;color:var(--ink);}
+  .quiz .opt{display:block;padding:7px 11px;margin:5px 0;border:1px solid var(--line);border-radius:7px;cursor:pointer;font-size:13px;color:var(--muted);transition:.12s;}
+  .quiz .opt:hover{border-color:var(--amber-dim);color:var(--ink);}
+  .quiz .opt.sel{border-color:var(--amber);color:var(--ink);background:rgba(230,180,80,.1);}
+  .quiz .opt.right{border-color:var(--done);color:#bfe3d3;background:rgba(77,138,115,.18);cursor:default;}
+  .quiz .opt.wrong{border-color:#a35454;color:#e6b0b0;background:rgba(163,84,84,.15);cursor:default;}
+  .quiz button.act{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--amber);color:#0a0d16;border:none;border-radius:7px;padding:9px 16px;cursor:pointer;font-weight:700;margin-top:8px;}
+  .quiz button.act:hover{filter:brightness(1.08);}
+  .quiz button.ghost2{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:7px;padding:9px 14px;cursor:pointer;margin:8px 0 0 8px;}
+  .quiz .verdict{font-family:var(--mono);font-size:12px;letter-spacing:.03em;margin:12px 0 2px;}
+  .quiz .verdict.pass{color:var(--amber);}
+  .quiz .verdict.fail{color:#e6b0b0;}
+  .quiz .mastered{font-family:var(--mono);font-size:12px;color:var(--amber);letter-spacing:.05em;}
+  .empty{text-align:center;color:var(--muted);font-style:italic;padding:60px 20px;}
+  footer{margin-top:60px;padding-top:24px;border-top:1px solid var(--line);color:var(--faint);font-size:12.5px;text-align:center;line-height:1.7;}
+  footer b{color:var(--amber);}
+  @media (max-width:620px){
+    .row-main{grid-template-columns:24px 1fr;gap:8px;}
+    .yr{grid-column:2;padding-top:0;}
+    .badges{grid-column:2;justify-content:flex-start;margin-top:4px;}
+    .syn{padding-left:32px;}
+    .era-range{display:none;}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+  /* --- in-app entry editor --- */
+  .mini{font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;background:transparent;border:1px solid var(--line);color:var(--muted);padding:5px 10px;border-radius:7px;cursor:pointer;transition:.15s;}
+  .mini:hover{border-color:var(--amber);color:var(--amber);}
+  .mini.danger:hover{border-color:#c2596a;color:#d06b79;}
+  .row-tools{margin-top:12px;display:flex;gap:8px;}
+  .b-added{color:var(--kyber);border-color:var(--kyber-dim);}
+  .b-shared{color:var(--muted);border-color:var(--line);letter-spacing:.04em;}
+  .modal-backdrop{position:fixed;inset:0;background:rgba(5,7,12,.72);display:flex;align-items:flex-start;justify-content:center;padding:6vh 16px;z-index:50;overflow:auto;}
+  .modal-backdrop[hidden]{display:none;}
+  .modal{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;width:100%;max-width:560px;box-shadow:0 24px 60px rgba(0,0,0,.5);}
+  .modal h3{font-family:var(--display);font-weight:600;margin:0 0 16px;color:var(--ink);letter-spacing:.04em;}
+  .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .form-grid label{display:flex;flex-direction:column;gap:5px;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+  .form-grid label.full{grid-column:1 / -1;}
+  .form-grid input,.form-grid select,.form-grid textarea{background:var(--panel-2);border:1px solid var(--line);border-radius:7px;color:var(--ink);font-family:var(--serif);font-size:14px;padding:9px 11px;width:100%;}
+  .form-grid textarea{resize:vertical;font-size:13.5px;line-height:1.5;}
+  .form-grid input:focus,.form-grid select:focus,.form-grid textarea:focus{outline:none;border-color:var(--amber);}
+  .modal-actions{display:flex;gap:8px;align-items:center;margin-top:18px;flex-wrap:wrap;}
+  .modal-actions .spacer{flex:1;}
+  .modal-actions button{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;border-radius:7px;padding:8px 16px;cursor:pointer;}
+  #editorSave{background:rgba(230,180,80,.16);border:1px solid var(--amber);color:var(--amber);font-weight:700;}
+  #editorSave:hover{background:rgba(230,180,80,.26);}
+  .ghost.danger{color:#bd5b69;border-color:#5a2f37;}
+  .ghost.danger:hover{border-color:#c2596a;color:#d06b79;}
+  /* --- continuity tabs + Canon theming --- */
+  .tabbar{display:inline-flex;gap:4px;margin:20px auto 4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--panel);}
+  .tab{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:transparent;border:none;color:var(--muted);padding:8px 24px;border-radius:999px;cursor:pointer;transition:.18s;}
+  .tab:hover{color:var(--ink);}
+  .tab[aria-selected="true"]{background:rgba(230,180,80,.16);color:var(--amber);box-shadow:inset 0 0 0 1px var(--amber-dim);}
+  .tab:focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
+  /* When the Canon edition is active, shift the accent from amber to holo-blue everywhere. */
+  body.ed-canon{--amber:#5aa9e6;--amber-dim:#33617f;}
+  body.ed-canon h1{text-shadow:0 0 30px rgba(90,169,230,.14);}
+</style>
+</head>
+<body>
+<div class="starfield"></div>
+<div class="wrap">
+  <header>
+    <p class="eyebrow" id="eyebrow">The Expanded Universe Chronicle</p>
+    <h1>Star Wars<span class="legends" id="edLabel">LEGENDS</span></h1>
+    <p class="sub" id="sub"></p>
+    <div class="tabbar" id="tabbar" role="tablist" aria-label="Continuity"></div>
+    <div class="meter">
+      <div class="meter-track"><div class="meter-fill" id="meterFill"></div></div>
+      <div class="meter-label"><span id="meterCount">0 of 0</span><span><b id="meterPct">0%</b> chronicled</span></div>
+      <div class="rankline" id="rankline"></div>
+      <div class="syncbar">
+        <span class="syncbadge local" id="syncStatus">Local only</span>
+        <button class="synclink" id="syncBtn">⚙ Sync setup</button>
+      </div>
+      <div class="syncpanel" id="syncPanel" hidden>
+        <p>Save progress to your own host so it follows you across machines. Paste the endpoint and access token from your deployment.</p>
+        <input id="syncEndpoint" placeholder="/api/progress">
+        <input id="syncToken" placeholder="access token">
+        <div class="syncbtns"><button id="syncSave">Connect &amp; load</button><button id="syncClear">Disconnect</button></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="viewbar" role="tablist" aria-label="View">
+      <button class="vtab" data-v="timeline" aria-selected="true">Timeline</button>
+      <button class="vtab" data-v="series" aria-selected="false">Series</button>
+      <button class="vtab" data-v="alpha" aria-selected="false">A–Z</button>
+      <button class="vtab" data-v="paths" aria-selected="false">Paths</button>
+      <button class="vtab" data-v="gauntlet" aria-selected="false">⚔ Gauntlet</button>
+      <button class="vtab" data-v="flow" aria-selected="false">Flow</button>
+      <button class="vtab" data-v="map" aria-selected="false">Map</button>
+      <button class="vtab" data-v="audio" aria-selected="false">Audiobooks</button>
+      <button class="vtab" data-v="sources" aria-selected="false">Sourcebooks</button>
+    </div>
+    <input class="search" id="search" type="text" placeholder="Search titles — press / to jump here" aria-label="Search">
+    <div class="filters" id="filters">
+      <button class="chip b-toggle" data-k="film"  aria-pressed="true"><span class="dot"></span>Film</button>
+      <button class="chip b-toggle" data-k="tv"    aria-pressed="true"><span class="dot"></span>TV</button>
+      <button class="chip b-toggle" data-k="novel" aria-pressed="true"><span class="dot"></span>Novel</button>
+      <button class="chip b-toggle" data-k="comic" aria-pressed="true"><span class="dot"></span>Comic</button>
+      <button class="chip b-toggle" data-k="game"  aria-pressed="true"><span class="dot"></span>Game</button>
+      <button class="chip b-toggle" data-k="ref"   aria-pressed="true"><span class="dot"></span>Reference</button>
+    </div>
+    <button class="ghost" id="audioOnly" aria-pressed="false">★ Unabridged only</button>
+    <button class="ghost" id="trialOnly" aria-pressed="false">★ Has trial</button>
+    <button class="ghost" id="hideDone" aria-pressed="false">Hide done</button>
+    <button class="ghost" id="expandAll">Collapse all</button>
+    <button class="ghost" id="densityBtn" aria-pressed="false" title="Tighter rows for scanning long lists">≡ Compact</button>
+    <button class="ghost" id="statsBtn" aria-pressed="false" title="Completion breakdown by era, type, and trials">📊 Stats</button>
+    <button class="ghost" id="coversBtn" title="Embed cover art locally — self-contained, transferable">🖼 Covers</button>
+    <button class="ghost" id="addEntryBtn" title="Add your own entry">＋ Add entry</button>
+    <button class="ghost" id="exportBtn" title="Download your data as a user-data.js file">⤓ Save to file</button>
+    <button class="ghost" id="importBtn" title="Load a user-data.js file you saved earlier">⤒ Load from file</button>
+    <input id="importFile" type="file" accept=".js,.json,application/javascript,application/json" hidden>
+    <button class="syncnow" id="syncNow">↻ Sync now</button>
+  </div>
+
+  <div id="stats" hidden></div>
+
+  <div id="eras"></div>
+
+  <footer>
+    <p>Audiobook status — <b>★ Unabridged</b> (original release) · <b>★ Unabridged (re-record)</b> recorded years after the book rather than with it — mostly the Essential Legends Collection, and Random House Audio's earlier Legends programme · <i>Abridged only</i> · <i>No audio</i> (no edition exists). A status that carries <b>· until &lt;date&gt;</b> is true <i>at this time</i> only — an unabridged edition is announced for that date, and the archive counts a recording once it is released, not once it is listed. Opening any row shows a <b>source</b> link to the page its status came from.</p>
+    <p>Views — <b>Timeline</b> reads in-universe order, <b>Paths</b> holds curated reading journeys with connective notes, <b>Flow</b> charts the whole continuity as a map of sagas (nodes are live progress meters — tap one to open its shelf), <b>⚔ Gauntlet</b> is the trivia arcade (a seeded Daily Trial with streaks, plus an Endless run), <b>Series</b> groups sagas with book numbers (a gap like “9 of 10 volumes here” means the catalog skips one), <b>A–Z</b> is a straight index, <b>Map</b> charts the galaxy and what happens where, <b>Audiobooks</b> groups everything by what you can actually listen to, and <b>Sourcebooks</b> shelves the reference works, which sit outside the timeline because a sector guide can cover four thousand years at once. Checkmarks are shared by every view. <b>🖼 Covers</b> embeds cover art into your personal layer so the archive travels self-contained. Press <b>/</b> to search from anywhere. Titles showing <b>★ stars</b> have a knowledge trial — fill all five tiers to master them and raise your Archivist rank. Everything saves in this browser automatically; <b>⤓ Save to file</b> / <b>⤒ Load from file</b> (or drag a file in) backs it up or moves it between machines — no server needed.</p>
+  </footer>
+
+  <div id="coversBackdrop" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="coversTitle">
+      <h3 id="coversTitle">🖼 Cover art — make it self-contained</h3>
+      <p class="modal-note">Covers are embedded as compressed images inside your personal
+      layer, fetched by <em>this browser</em> — after that the archive needs nothing
+      remote and travels whole to any of your devices (sync, or ⤓ export below).</p>
+      <div id="coversCounts" class="modal-note"></div>
+      <div id="coversStatus" class="modal-note" style="min-height:18px"></div>
+      <div id="coversGrid" hidden></div>
+      <div class="modal-actions" style="flex-wrap:wrap;gap:8px">
+        <button class="ghost" id="coversAuto">📚 Auto-find missing novel covers</button>
+        <button class="ghost" id="coversEmbedLinked">⬇ Embed all linked covers</button>
+        <button class="ghost" id="coversReview">🔍 Review embedded</button>
+        <button class="ghost" id="coversExport">⤓ Export layer (user-data.js)</button>
+        <span style="flex:1"></span>
+        <button class="ghost" id="coversClose">Close</button>
+      </div>
+    </div>
+  </div>
+  <div id="editorBackdrop" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="editorTitle">
+      <h3 id="editorTitle">Edit entry</h3>
+      <div class="form-grid">
+        <label>Title<input id="f-t" type="text" autocomplete="off"></label>
+        <label>Year<input id="f-y" type="text" autocomplete="off" placeholder="e.g. 9 ABY"></label>
+        <label class="full" id="f-era-wrap">Era<select id="f-era"></select></label>
+        <label>Series / sub-line<input id="f-series" type="text" autocomplete="off" placeholder="optional" list="seriesList"></label>
+        <datalist id="seriesList"></datalist>
+        <label>Book #<input id="f-sn" type="number" min="1" step="1" placeholder="e.g. 2"></label>
+        <label>of (series total)<input id="f-st" type="number" min="1" step="1" placeholder="e.g. 9"></label>
+        <label class="full">Cover image URL<input id="f-cover" type="text" autocomplete="off" placeholder="paste an image address — stays in your personal layer"></label>
+        <div class="full cover-helpers">
+          <button type="button" class="mini" id="coverWeb">🔎 Search the web for this cover</button>
+          <button type="button" class="mini" id="coverOL">📚 Find &amp; embed (Open Library)</button>
+          <button type="button" class="mini" id="coverEmbed">⬇ Embed pasted URL</button>
+          <button type="button" class="mini" id="coverFileBtn">📁 From file</button>
+          <input type="file" id="coverFile" accept="image/*" hidden>
+          <span id="coverStatus"></span><img id="coverPreview" alt="cover preview">
+        </div>
+        <label>Type<select id="f-k">
+          <option value="novel">Novel</option><option value="comic">Comic</option>
+          <option value="film">Film</option><option value="tv">TV</option><option value="game">Game</option>
+        </select></label>
+        <label>Audiobook<select id="f-audio">
+          <option value="na">— not applicable</option>
+          <option value="orig">Unabridged (original)</option>
+          <option value="elc">Unabridged (later re-record)</option>
+          <option value="abridged">Abridged only</option>
+          <option value="unverified">Unverified</option>
+          <option value="none">No audio</option>
+        </select></label>
+        <label class="full">Note<input id="f-n" type="text" autocomplete="off" placeholder="optional short note"></label>
+        <label class="full">Synopsis<textarea id="f-syn" rows="4"></textarea></label>
+      </div>
+      <div class="modal-actions">
+        <button id="editorReset" class="ghost" hidden>↺ Reset to original</button>
+        <button id="editorDelete" class="ghost danger" hidden>🗑 Delete</button>
+        <span class="spacer"></span>
+        <button id="editorCancel" class="ghost">Cancel</button>
+        <button id="editorSave">Save</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="quizzes.js"></script>
+<script src="paths.js"></script>
+<script src="flow.js"></script>
+<script src="planets.js"></script>
+<script src="sources.js"></script>
+<script src="user-data.js"></script>
+<script>
+(function(){
+  "use strict";
+  var QUIZ=window.SWQUIZ||{};
+  var EDITIONS=(window.SWDATA&&window.SWDATA.editions)||[];
+  if(!EDITIONS.length&&window.SWDATA&&window.SWDATA.eras){EDITIONS=[{key:"legends",label:"Legends",tagline:window.SWDATA.tagline||"",eras:window.SWDATA.eras}];}
+  var USER=window.SWUSER||{};
+  var activeKey=(EDITIONS[0]&&EDITIONS[0].key)||"legends";
+  var edition=EDITIONS[0]||{eras:[],tagline:""};
+  var BASE=[], ulayer=null, DATA=[];
+  // Titles that exist in more than one edition (e.g. the six saga films are canon
+  // in both Legends and Canon). SHARED[key] = { editionKey: entryId, ... }.
+  var SHARED={};
+  EDITIONS.forEach(function(e){(e.eras||[]).forEach(function(era){(era.items||[]).forEach(function(it){
+    if(it.shared){(SHARED[it.shared]=SHARED[it.shared]||{})[e.key]=it.id;}
+  });});});
+  // When a shared title is (un)checked in one edition, mirror it into the others.
+  function reconcileShared(){
+    if(!USER.editions)return;
+    for(var key in SHARED){
+      var map=SHARED[key], any=false, edk;
+      for(edk in map){var L=USER.editions[edk];if(L&&L.progress&&L.progress.checks&&L.progress.checks[map[edk]]){any=true;break;}}
+      if(any){for(edk in map){var L2=USER.editions[edk];if(!L2)continue;if(!L2.progress)L2.progress={checks:{},levels:{}};if(!L2.progress.checks)L2.progress.checks={};L2.progress.checks[map[edk]]=true;}}
+    }
+  }
+  function syncShared(it,checked){
+    if(!it||!it.shared)return;
+    var map=SHARED[it.shared];if(!map)return;
+    for(var edk in map){
+      if(edk===activeKey)continue;
+      var other=USER.editions&&USER.editions[edk];if(!other)continue;
+      if(!other.progress)other.progress={checks:{},levels:{}};
+      if(!other.progress.checks)other.progress.checks={};
+      if(checked)other.progress.checks[map[edk]]=true;else delete other.progress.checks[map[edk]];
+    }
+  }
+  function deepClone(x){return JSON.parse(JSON.stringify(x));}
+  function slug(s){return (s||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}
+  // Escape user-controlled text before it enters innerHTML (imports, additions, overrides).
+  function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+  function setSub(){
+    var label=(USER&&USER.profile&&USER.profile.label)||"";
+    var base=(edition&&edition.tagline)||"";
+    document.getElementById("sub").textContent=label?(base+"  ·  "+label):base;
+  }
+  var KIND={film:"Film",tv:"TV",novel:"Novel",comic:"Comic",game:"Game",ref:"Reference"};
+  /* `elc` began as "Essential Legends Collection" and had to widen once the
+     evidence came in: the unabridged Thrawn Trilogy is Random House Audio's
+     2011-2015 Legends programme, not the 2021-onward ELC, and one canon
+     read-along postdates its own picture book by two years. What all of them
+     share is that the unabridged recording arrived years after the book rather
+     than with it, which is the distinction a reader actually cares about. The
+     programme is named in each entry's evidence. */
+  var AUDIO={orig:["★ Unabridged","b-audio-orig","Unabridged audiobook (original release)"],
+             elc:["★ Unabridged (re-record)","b-audio-elc","Unabridged — recorded years after the book, not at its original release"],
+             abridged:["Abridged only","b-audio-abridged","Abridged audiobook only"],
+             unverified:["Audio: unverified","b-audio-unverified","Audiobook status not yet confirmed"],
+             none:["No audio","b-audio-none","No audiobook edition exists"]};
+  /* Dates are stored ISO so they sort and compare; they are shown the way a
+     person reads them. Parsed by hand rather than with Date, because
+     new Date("2027-02-02") is UTC midnight and prints as the day before in any
+     timezone west of Greenwich — which for a date the whole point of which is
+     "not yet" would be a quietly wrong answer. */
+  var MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function etaParts(d){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d||""));return m?{y:m[1],m:+m[2],d:+m[3]}:null;}
+  function etaShort(d){var p=etaParts(d);return p?(MON[p.m-1].slice(0,3)+" "+p.y):String(d);}
+  function etaLong(d){var p=etaParts(d);return p?(p.d+" "+MON[p.m-1]+" "+p.y):String(d);}
+  var TIERS=["Initiate","Padawan","Knight","Master","Grand Master"];
+  var RANKS=[[0,"Archive Initiate"],[1,"Lore Seeker"],[6,"Chronicler"],[14,"Loremaster"],[26,"Keeper of the Holocron"],[42,"Grand Historian"],[70,"Master of the Archives"],[110,"Sage of Tython"],[160,"Oracle of Ossus"],[220,"Voice of the Whills"],[300,"One with the Force"]];
+  var KEY="sw-legends-checklist-v1", LVKEY="sw-legends-levels-v1", USERKEY="sw-legends-userdata-v1", ACTKEY="sw-legends-active-edition";
+
+  // Rebuild the active edition's catalog from its pristine base + that edition's
+  // personal layer (additions, overrides, ids).
+  function applyUser(){
+    DATA=deepClone(BASE);
+    ((ulayer&&ulayer.additions)||[]).forEach(function(a){
+      var tgt=null,i;
+      if(a.era){for(i=0;i<DATA.length;i++){if(DATA[i].era===a.era){tgt=DATA[i];break;}}}
+      if(!tgt){for(i=0;i<DATA.length;i++){if(DATA[i].era==="Personal additions"){tgt=DATA[i];break;}}
+        if(!tgt){tgt={era:"Personal additions",range:"yours",items:[]};DATA.push(tgt);}}
+      var item={};for(var k in a){if(k!=="era")item[k]=a[k];}item._added=true;tgt.items.push(item);
+    });
+    var OV=(ulayer&&ulayer.overrides)||{};
+    var seen={},idTaken={};
+    DATA.forEach(function(era){era.items.forEach(function(it){
+      if(!it.id){var b=slug(it.t)||"entry",u=b,n=2;while(idTaken[u]){u=b+"-"+(n++);}it.id=u;}
+      idTaken[it.id]=true;
+      var o=OV[it.id];if(o){for(var k in o)it[k]=o[k];}
+      var lb=slug(era.era).slice(0,8)+"_"+slug(it.t).slice(0,28);
+      if(seen[lb]){seen[lb]++;lb+="_"+seen[lb];}else{seen[lb]=1;}it.legacyId=lb;
+    });});
+    setSub();
+  }
+  function editionByKey(k){for(var i=0;i<EDITIONS.length;i++){if(EDITIONS[i].key===k)return EDITIONS[i];}return EDITIONS[0];}
+  function ensureSchema(){
+    if(!USER.editions){
+      USER.editions={};
+      if(USER.progress||USER.overrides||USER.additions){ // migrate old single-edition layer -> legends
+        USER.editions.legends={progress:USER.progress||{checks:{},levels:{}},overrides:USER.overrides||{},additions:USER.additions||[]};
+        delete USER.progress;delete USER.overrides;delete USER.additions;
+      }
+    }
+    EDITIONS.forEach(function(e){var L=USER.editions[e.key];if(!L){L=USER.editions[e.key]={};}
+      if(!L.progress)L.progress={checks:{},levels:{}};if(!L.overrides)L.overrides={};if(!L.additions)L.additions=[];
+      if(!L.gauntlet)L.gauntlet={lastDay:"",streak:0,dailyBest:0,lastScore:-1,endlessBest:0};});
+  }
+  function setEdition(key){
+    activeKey=key; edition=editionByKey(key); BASE=deepClone(edition.eras||[]); ulayer=USER.editions[key];
+    state={};var c=ulayer.progress.checks||{};for(var a in c)state[a]=c[a];
+    levels={};var l=ulayer.progress.levels||{};for(var b in l)levels[b]=l[b];
+    applyUser(); migrateLegacy();
+    document.body.classList.toggle("ed-canon", key==="canon");
+    var lab=document.getElementById("edLabel"); if(lab)lab.textContent=(edition.label||key).toUpperCase();
+    var eb=document.getElementById("eyebrow"); if(eb)eb.textContent=(key==="canon")?"The Official Canon Chronicle":"The Expanded Universe Chronicle";
+    var tb=document.getElementById("tabbar");
+    if(tb){[].forEach.call(tb.children,function(btn){btn.setAttribute("aria-selected", btn.getAttribute("data-ed")===key?"true":"false");});}
+  }
+
+  var CFGKEY="sw-legends-sync-cfg";
+  var cfg={}; try{cfg=JSON.parse(localStorage.getItem(CFGKEY))||{};}catch(e){cfg={};}
+  var state={}, levels={}, saveTimer=null;
+  function isRemote(){return !!(cfg.endpoint&&cfg.token);}
+  function nonEmpty(o){if(!o)return false;for(var k in o)return true;return false;}
+  function setStatus(t,c){var el=document.getElementById("syncStatus");if(el){el.textContent=t;el.className="syncbadge "+(c||"");}}
+  // Git (user-data.js) is the durable source of truth; live stores (KV or this
+  // browser) hold edits made since your last commit. Seed from the file, then
+  // let a non-empty live store take over.
+  function migrateLegacy(){
+    DATA.forEach(function(era){era.items.forEach(function(it){
+      if(it.legacyId&&state[it.legacyId]!==undefined&&state[it.id]===undefined){
+        state[it.id]=state[it.legacyId];delete state[it.legacyId];
+      }
+    });});
+  }
+  // The whole personal layer (both editions: progress + overrides + additions +
+  // label) lives in USER and persists in this browser — no server needed.
+  var localSaveFailed=false;
+  function persistLocal(){
+    if(ulayer){ulayer.progress.checks=state;ulayer.progress.levels=levels;}
+    try{localStorage.setItem(USERKEY,JSON.stringify(USER));
+      if(localSaveFailed){localSaveFailed=false;
+        if(!isRemote())setStatus("Local only — not synced","local");}
+    }catch(e){localSaveFailed=true;
+      setStatus("⚠ Local save FAILED — storage full. Export your layer now.","err");}
+    try{localStorage.setItem(ACTKEY,activeKey);}catch(e){}
+  }
+  function establishLocal(){
+    var raw=null;try{raw=localStorage.getItem(USERKEY);}catch(e){}
+    if(raw){try{USER=JSON.parse(raw)||USER;}
+      catch(e){try{localStorage.setItem(USERKEY+"-corrupt-backup",raw);}catch(e2){} /* keep the bytes; start fresh */ }}
+    else{ // one-time migration from older single-edition local saves
+      var ck=null,lv=null;try{ck=localStorage.getItem(KEY);lv=localStorage.getItem(LVKEY);}catch(e){}
+      if(ck!=null||lv!=null){USER.editions=USER.editions||{};USER.editions.legends={progress:{checks:{},levels:{}},overrides:{},additions:[]};
+        try{USER.editions.legends.progress.checks=JSON.parse(ck)||{};}catch(e){}
+        try{USER.editions.legends.progress.levels=JSON.parse(lv)||{};}catch(e){}}
+    }
+    ensureSchema();
+    reconcileShared();
+    var savedKey=null;try{savedKey=localStorage.getItem(ACTKEY);}catch(e){}
+    if(savedKey&&editionByKey(savedKey).key===savedKey)activeKey=savedKey;
+    setEdition(activeKey);
+    persistLocal();
+  }
+  function remoteLoad(){
+    return fetch(cfg.endpoint,{headers:{"x-progress-token":cfg.token}})
+      .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+      .then(function(d){
+        if(d&&d.editions){USER=d;ensureSchema();setEdition(activeKey);setStatus("Synced","ok");}
+        else if(d&&(nonEmpty(d.checks)||nonEmpty(d.levels))){ensureSchema();USER.editions.legends.progress={checks:d.checks||{},levels:d.levels||{}};setEdition(activeKey);setStatus("Synced","ok");}
+        else{setStatus("Synced — seeded","ok");remoteSave();}
+        persistLocal();})
+      .catch(function(){setStatus("Sync error — using local","err");});}
+  function remoteSave(){
+    setStatus("Saving…","");
+    if(ulayer){ulayer.progress.checks=state;ulayer.progress.levels=levels;}
+    return fetch(cfg.endpoint,{method:"PUT",headers:{"x-progress-token":cfg.token,"content-type":"application/json"},
+      body:JSON.stringify(USER)})
+      .then(function(r){if(!r.ok)throw new Error(r.status);setStatus("Synced","ok");return true;})
+      .catch(function(){setStatus("Save failed — will retry","err");return false;});}
+  function save(){persistLocal();clearTimeout(saveTimer);if(isRemote()){saveTimer=setTimeout(remoteSave,500);}}
+  function saveLevels(){save();}
+  function syncNow(){
+    var b=document.getElementById("syncNow");
+    if(!isRemote()){var p=document.getElementById("syncPanel");if(p)p.hidden=false;
+      if(b){b.textContent="Set up sync first";setTimeout(function(){b.textContent="↻ Sync now";},1700);}return;}
+    clearTimeout(saveTimer);
+    if(b){b.disabled=true;b.textContent="Saving…";}
+    remoteSave().then(function(ok){if(b){b.textContent=ok?"✓ Synced":"⚠ Retry";b.disabled=false;
+      setTimeout(function(){b.textContent="↻ Sync now";},1500);}});}
+
+  var filters={film:true,tv:true,novel:true,comic:true,game:true,ref:true};
+  var audioOnly=false,hideDone=false,query="",collapsed={},open={},allCollapsed=false,trialOnly=false;
+  var view="timeline",density=false,groupReg={},lastKeys=[],eraNames={};
+  var PATHS=window.SWPATHS||{};
+  function scrollSafe(x,y){try{window.scrollTo(x,y);}catch(e){}}
+  var openPath=null,statsOpen=false,dealt=null,dealJump=null,grun=null,flowSel=null;
+  var PREFKEY="sw-archive-prefs-v1";
+  function savePrefs(){try{localStorage.setItem(PREFKEY,JSON.stringify({view:view,density:density,filters:filters,audioOnly:audioOnly,trialOnly:trialOnly,hideDone:hideDone,path:openPath}));}catch(e){}}
+  function loadPrefs(){try{var p=JSON.parse(localStorage.getItem(PREFKEY)||"null");if(!p)return;
+    if(p.view==="timeline"||p.view==="series"||p.view==="alpha"||p.view==="paths")view=p.view;
+    if(typeof p.path==="string")openPath=p.path;
+    density=!!p.density;audioOnly=!!p.audioOnly;trialOnly=!!p.trialOnly;hideDone=!!p.hideDone;
+    if(p.filters)for(var k in filters)if(k in p.filters)filters[k]=!!p.filters[k];}catch(e){}}
+  var quizOpen={},quizAns={},quizResult={},quizOrder={};
+  // Randomize the displayed order of choices for each attempt so answer
+  // position carries no signal (banks may be authored correct-first).
+  // Answers are stored by ORIGINAL index, so grading logic never changes.
+  function shuffleTier(qid,target){
+    var qs=(QUIZ[qid]||[]).filter(function(q){return q.d===target;});
+    quizOrder[qid]=qs.map(function(q){
+      var idx=q.c.map(function(_,i){return i;});
+      for(var i=idx.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=idx[i];idx[i]=idx[j];idx[j]=t;}
+      return idx;
+    });
+  }
+  var erasEl=document.getElementById("eras");
+
+  function hasQuiz(it){return it.qid&&QUIZ[it.qid]&&QUIZ[it.qid].length;}
+  function starStr(lvl){var f="",e="";for(var i=1;i<=5;i++){if(i<=lvl)f+="★";else e+="☆";}return '<span class="st-f">'+f+'</span><span class="st-e">'+e+'</span>';}
+  function isUnab(it){return it.audio==="orig"||it.audio==="elc";}
+  function visible(it){
+    if(!filters[it.k])return false;
+    if(audioOnly&&!isUnab(it))return false;
+    if(trialOnly&&!hasQuiz(it))return false;
+    if(hideDone&&state[it.id])return false;
+    if(query){var h=(it.t+" "+(it.series||"")+" "+(it.n||"")).toLowerCase();if(h.indexOf(query)<0)return false;}
+    return true;
+  }
+
+  function render(){
+    erasEl.innerHTML="";groupReg={};lastKeys=[];eraNames={};
+    DATA.forEach(function(era){era.items.forEach(function(it){eraNames[it.id]=era.era;});});
+    document.body.classList.toggle("in-paths",view==="paths");
+    document.body.classList.toggle("in-gauntlet",view==="gauntlet");
+    document.body.classList.toggle("in-flow",view==="flow"||view==="map");
+    document.body.classList.toggle("in-sources",view==="sources");
+    var any=(view==="paths")?renderPaths():(view==="gauntlet")?renderGauntlet():(view==="map")?renderMap():(view==="sources")?renderSources():(view==="audio")?renderAudio():(view==="flow")?renderFlow():(view==="series")?renderSeries():(view==="alpha")?renderAlpha():renderTimeline();
+    if(!any)erasEl.innerHTML='<div class="empty">No entries match these filters. Loosen the search or re-enable a media type.</div>';
+    if(statsOpen)renderStats();
+    meter();updateRank();
+  }
+
+  // Generic collapsible group section shared by all three views.
+  function section(key,num,titleHtml,rangeText,items,shown){
+    var done=items.filter(function(it){return state[it.id];}).length;
+    groupReg[key]=items;lastKeys.push(key);
+    var sec=document.createElement("section");
+    sec.className="era"+(collapsed[key]?" collapsed":"");
+    sec.setAttribute("data-key",key);
+    var head=document.createElement("div");
+    head.className="era-head";head.setAttribute("role","button");head.setAttribute("tabindex","0");
+    var pct=items.length?Math.round(done/items.length*100):0;
+    head.innerHTML='<span class="era-num">'+num+'</span>'+
+      '<h2 class="era-title">'+titleHtml+'</h2>'+
+      (rangeText?'<span class="era-range">'+rangeText+'</span>':'')+
+      '<span class="era-bar" aria-hidden="true"><i style="width:'+pct+'%"></i></span>'+
+      '<span class="era-prog">'+done+'/'+items.length+'</span>'+
+      '<span class="era-caret">▾</span>';
+    function tog(){collapsed[key]=!collapsed[key];render();}
+    head.addEventListener("click",tog);
+    head.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();tog();}});
+    sec.appendChild(head);
+    var body=document.createElement("div");body.className="era-body";
+    shown.forEach(function(it){body.appendChild(rowEl(it));});
+    sec.appendChild(body);erasEl.appendChild(sec);
+  }
+
+  function renderTimeline(){
+    var any=false;
+    DATA.forEach(function(era,ei){
+      var shown=era.items.filter(visible);
+      if(!shown.length)return; any=true;
+      section("t"+ei,String(ei+1).padStart(2,"0"),esc(era.era),era.range,era.items,shown);
+    });
+    return any;
+  }
+
+  // Series view: real series become groups (in first-appearance timeline order,
+  // items in book order); everything else pools under Standalone & one-offs.
+  function renderSeries(){
+    var groups=[],byName={},loose=[];
+    DATA.forEach(function(era){era.items.forEach(function(it){
+      if(it.series){var g=byName[it.series];
+        if(!g){g={name:it.series,items:[]};byName[it.series]=g;groups.push(g);}
+        g.items.push(it);
+      }else loose.push(it);
+    });});
+    var any=false,num=0;
+    groups.forEach(function(g){
+      if(g.items.length<2){loose=loose.concat(g.items);return;}
+      var items=g.items.slice().sort(function(a,b){
+        if(a.sn&&b.sn)return a.sn-b.sn;
+        if(a.sn)return -1; if(b.sn)return 1; return 0;});
+      var shown=items.filter(visible);
+      if(!shown.length)return; any=true;num++;
+      var st=items[0].st, extra=(st&&st>items.length)?(items.length+' of '+st+' volumes here'):(items.length+' volumes');
+      section("s:"+g.name,String(num).padStart(2,"0"),esc(g.name),extra,items,shown);
+    });
+    // keep standalone pool in timeline order
+    var order={};var i=0;DATA.forEach(function(era){era.items.forEach(function(it){order[it.id]=i++;});});
+    loose.sort(function(a,b){return order[a.id]-order[b.id];});
+    var shownLoose=loose.filter(visible);
+    if(shownLoose.length){any=true;section("s:_solo","··",'Standalone & one-offs',"",loose,shownLoose);}
+    return any;
+  }
+
+  function renderAlpha(){
+    var flat=[];DATA.forEach(function(era){era.items.forEach(function(it){flat.push(it);});});
+    var sk=function(t){return String(t||"").replace(/^(The|A|An)\s+/i,"").toUpperCase();};
+    flat.sort(function(a,b){var x=sk(a.t),y=sk(b.t);return x<y?-1:x>y?1:0;});
+    var buckets={},orderL=[];
+    flat.forEach(function(it){var L=sk(it.t).charAt(0);if(!/[A-Z]/.test(L))L="#";
+      if(!buckets[L]){buckets[L]=[];orderL.push(L);}buckets[L].push(it);});
+    var any=false;
+    orderL.forEach(function(L){
+      var items=buckets[L],shown=items.filter(visible);
+      if(!shown.length)return;any=true;
+      section("a:"+L,L,esc(L==="#"?"0–9":L),"",items,shown);
+    });
+    return any;
+  }
+
+  function itemById(id){for(var i=0;i<DATA.length;i++){var er=DATA[i];
+    for(var j=0;j<er.items.length;j++)if(er.items[j].id===id)return er.items[j];}return null;}
+  function pathProgress(p){var done=0,total=0,next=null;
+    p.stops.forEach(function(st){var it=itemById(st.id);if(!it)return;total++;
+      if(state[it.id])done++;else if(!next)next=it;});
+    return {done:done,total:total,next:next};}
+
+  // Paths view — curated reading journeys. Deliberately ignores search and
+  // filters: the curation IS the filter.
+  function renderPaths(){
+    var list=PATHS[activeKey]||[];
+    if(openPath){var p=null;for(var i=0;i<list.length;i++)if(list[i].id===openPath)p=list[i];
+      if(p)return renderPathDetail(p); openPath=null;}
+    if(!list.length){erasEl.innerHTML='<div class="empty">No reading paths curated for this edition yet.</div>';return true;}
+    // "Deal me a next read": random unread stop, favoring paths already in progress.
+    var bar=document.createElement("div");bar.className="deal-bar";
+    var db=document.createElement("button");db.className="deal-btn";db.textContent="🎲 Deal me a next read";
+    db.addEventListener("click",function(){
+      var pool=[],warm=[];
+      list.forEach(function(p){var pr=pathProgress(p);
+        p.stops.forEach(function(stp){var it=itemById(stp.id);
+          if(it&&!state[it.id]){var c={path:p,stop:stp,item:it};pool.push(c);
+            if(pr.done>0&&pr.done<pr.total)warm.push(c);}});});
+      var pick=(warm.length?warm:pool);
+      if(!pick.length){dealt={empty:true};}
+      else{dealt=pick[Math.floor(Math.random()*pick.length)];}
+      render();});
+    bar.appendChild(db);erasEl.appendChild(bar);
+    if(dealt){
+      var card0=document.createElement("div");card0.className="deal-card";
+      if(dealt.empty){card0.innerHTML='<b>Every path is walked.</b> The archive bows to you.';}
+      else{
+        var it=itemById(dealt.stop.id),p0=dealt.path;
+        if(!it||state[it.id]){card0.innerHTML='<b>'+esc(dealt.item?dealt.item.t:"That one")+'</b> — read ✓. Deal again for the next.';}
+        else{
+          card0.innerHTML='<div class="deal-kicker">Your next read · from <b>'+esc(p0.title)+'</b></div>'+
+            '<div class="deal-title">'+esc(it.t)+'</div>'+
+            '<div class="step-note">'+esc(dealt.stop.why||"")+'</div>';
+          var open=document.createElement("button");open.className="deal-open";open.textContent="Open path →";
+          open.addEventListener("click",function(){openPath=p0.id;dealJump=dealt.stop.id;savePrefs();render();});
+          card0.appendChild(open);
+        }
+      }
+      erasEl.appendChild(card0);
+    }
+    var grid=document.createElement("div");grid.className="path-grid";
+    list.forEach(function(p){
+      var pr=pathProgress(p);
+      var kinds={};p.stops.forEach(function(st){var it=itemById(st.id);if(it)kinds[KIND[it.k]||it.k]=1;});
+      var card=document.createElement("div");card.className="pathcard";
+      card.setAttribute("role","button");card.setAttribute("tabindex","0");
+      var pct=pr.total?Math.round(pr.done/pr.total*100):0;
+      card.innerHTML='<h3>'+esc(p.title)+'</h3>'+
+        '<p class="pc-blurb">'+esc(p.blurb)+'</p>'+
+        '<div class="pc-meta">'+pr.total+' stops · '+Object.keys(kinds).join(" · ")+'</div>'+
+        '<div class="pc-bar"><i style="width:'+pct+'%"></i></div>'+
+        '<div class="pc-meta">'+pr.done+' of '+pr.total+' read · '+pct+'%</div>'+
+        (pr.next?'<div class="pc-next">Next up — <b>'+esc(pr.next.t)+'</b></div>'
+                :'<div class="pc-next"><b>Path complete ✦</b></div>');
+      function go(){openPath=p.id;savePrefs();render();scrollSafe(0,0);}
+      card.addEventListener("click",go);
+      card.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();go();}});
+      grid.appendChild(card);
+    });
+    erasEl.appendChild(grid);
+    return true;
+  }
+
+  function renderPathDetail(p){
+    var pr=pathProgress(p);
+    var head=document.createElement("div");head.className="path-head";
+    var pct=pr.total?Math.round(pr.done/pr.total*100):0;
+    head.innerHTML='<button class="path-back">← All paths</button>'+
+      '<h2>'+esc(p.title)+'</h2><p class="pc-blurb">'+esc(p.blurb)+'</p>'+
+      '<div class="pc-bar"><i style="width:'+pct+'%"></i></div>'+
+      '<div class="pc-meta" style="margin-top:6px">'+pr.done+' of '+pr.total+' read · '+pct+'%</div>';
+    head.querySelector(".path-back").addEventListener("click",function(){
+      openPath=null;savePrefs();render();scrollSafe(0,0);});
+    var dl=document.createElement("button");dl.className="path-back path-dl";dl.textContent="⤓ Reading list";
+    dl.title="Download this path as a printable checklist";
+    dl.addEventListener("click",function(){
+      var lines=["# "+p.title,"",p.blurb,""];var i=0;
+      p.stops.forEach(function(stp){var it=itemById(stp.id);if(!it)return;i++;
+        lines.push(i+". ["+(state[it.id]?"x":" ")+"] **"+it.t+"** ("+it.y+")");
+        if(stp.why)lines.push("   _"+stp.why+"_");});
+      lines.push("","— exported from the Star Wars Archive, "+new Date().toISOString().slice(0,10));
+      var ok=downloadText(p.id+"-reading-list.md",lines.join("\n"));
+      dl.textContent=ok?"⤓ Saved":"⤓ Failed";setTimeout(function(){dl.textContent="⤓ Reading list";},1500);});
+    head.appendChild(dl);
+    erasEl.appendChild(head);
+    var wrap=document.createElement("div");wrap.className="path-steps";
+    var num=0;
+    p.stops.forEach(function(stp){
+      var it=itemById(stp.id);if(!it)return;num++;
+      var step=document.createElement("div");
+      step.className="path-step"+(state[it.id]?" done":"")+((pr.next&&pr.next.id===it.id)?" next":"")+((dealJump===it.id)?" flash":"");
+      var side=document.createElement("div");side.className="step-side";
+      side.innerHTML='<div class="step-num">'+num+'</div>';
+      var body=document.createElement("div");body.className="step-body";
+      var note=document.createElement("div");note.className="step-note";note.textContent=stp.why||"";
+      body.appendChild(note);body.appendChild(rowEl(it));
+      step.appendChild(side);step.appendChild(body);
+      wrap.appendChild(step);
+    });
+    erasEl.appendChild(wrap);
+    if(dealJump){var tgt=wrap.querySelector(".path-step.flash");
+      if(tgt){try{tgt.scrollIntoView({block:"center"});}catch(e){}}
+      dealJump=null;}
+    return true;
+  }
+
+  // Stats panel — live breakdown for the active edition.
+  /* ===== Saga flow map: the continuity as a living chart. Nodes cluster the
+     catalog (by era / series / explicit ids), show live read-progress, and open
+     their member entries as full interactive rows. Note-nodes mark where the
+     two continuities diverge. ===== */
+  var FLOWDATA=window.SWFLOW||{};
+  function flowResolve(n){
+    var m=n.match||{},out=[];
+    DATA.forEach(function(era){era.items.forEach(function(it){
+      var hit=false;
+      if(m.eras&&m.eras.indexOf(era.era)>=0&&!(m.notSeries&&m.notSeries.indexOf(it.series)>=0))hit=true;
+      if(!hit&&m.series&&m.series.indexOf(it.series)>=0)hit=true;
+      if(!hit&&m.ids&&m.ids.indexOf(it.id)>=0)hit=true;
+      if(hit)out.push(it);});});
+    return out;
+  }
+  /* ---------- Galactic map -------------------------------------------------
+     Places sit on the Standard Galactic Grid, a 26x26 lettered/numbered grid.
+     A square is coarse — a dozen worlds share L-9 — so a place is scattered
+     deterministically inside its own square and the map claims no more
+     precision than the published grid carries. */
+  var mapView=null, mapSel=null, mapWork=null, mapRegion=null, mapLinks=null;
+  var mapAtlas=false, atlasVisible=[], mapLanes=true, laneSel=null;
+  function mcell(g){var m=/^([A-Z])-(\d+)$/.exec(g||"");return m?{c:m[1].charCodeAt(0)-65,r:+m[2]-1}:null;}
+  function mhash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return (h>>>0)/4294967295;}
+  function mscatter(p){
+    if(p._x===undefined){var c=mcell(p.g);if(!c)return null;
+      p._x=c.c+0.30+mhash(p.id)*0.40; p._y=c.r+0.30+mhash(p.id+"y")*0.40;}
+    return p;
+  }
+  function mplaces(){
+    var P=(window.SWPLACES&&window.SWPLACES.places)||[];
+    return P.filter(function(p){return p.cont===activeKey||p.cont==="both";})
+            .map(mscatter).filter(Boolean);
+  }
+  /* The atlas layer: every system in the official Star Systems index that the
+     archive does not already cover. It has no continuity — the index does not
+     state one — so it shows under both editions rather than being guessed into
+     one. Off by default: six thousand unresearched dots would bury the ~500
+     worlds this archive actually has something to say about. */
+  /* HYPERLANES. A lane is an ordered list of CHARTED WORLDS, never a list of
+     coordinates — the archive will not invent a point, so the line is drawn
+     through positions it already holds and every vertex is a sourced fact.
+     Continuity filters the same way places do. */
+  function mlanes(){
+    var L=(window.SWPLACES&&window.SWPLACES.lanes)||[];
+    return L.filter(function(l){return l.cont===activeKey||l.cont==="both";});
+  }
+  function matlas(){
+    var A=(window.SWPLACES&&window.SWPLACES.atlas)||[];
+    return A.map(mscatter).filter(Boolean);
+  }
+  /* Match the gazetteer's free-text work titles onto real catalogue entries,
+     once, so the lookup runs both ways. Titles that match nothing are counted
+     and surfaced rather than silently dropped. */
+  /* The gazetteer cites a work the way its source wrote it; the catalogue
+     titles it in house style. "Star Wars: The Bad Batch" is "The Bad Batch";
+     "The Empire Strikes Back" is "Episode V — The Empire Strikes Back".
+
+     Matching is RULE-BASED AND EXACT, never fuzzy. Each rule below is a stated
+     fact about how the two conventions differ. A similarity score was tried
+     and proposed, confidently, that "The High Republic: A Test of Courage" was
+     "The High Republic: Convergence" and that the Legends comic "Tales of the
+     Jedi: Redemption" was the canon animated "Tales of the Jedi". Different
+     works. So a title either matches after a named transformation, or it does
+     not match — and SWPLACES.aliases handles the rest by hand.
+
+     ORDER IS LOGIC, NOT FORMATTING. The episode-code rule runs before the
+     quoted-title rule because a code trails the quote: strip it last and the
+     quoted-title rule has already failed against a string ending in ")".
+
+     Candidates are generated most-specific first, so a full title always beats
+     a stripped one. */
+  function mtnorm(t){return String(t).toLowerCase().replace(/[‐-―]/g,"-")
+    .replace(/[^a-z0-9]+/g," ").replace(/^(the|a|an) /,"").trim();}
+  function mtkeys(t){
+    var v=[String(t)],last=function(){return v[v.length-1];},push=function(x){if(x&&v.indexOf(x)<0)v.push(x);};
+    push(last().replace(/^Star Wars:?\s+/i,""));                                  /* franchise prefix */
+    push(last().replace(/\s+\(S\d+E\d+\)$/i,""));                                    /* (S1E18) */
+    push(last().replace(/\s+[—–-]\s+["“][^"”]+["”](\s+story arc)?$/,""));         /* — "Episode Name" */
+    push(last().replace(/\s+\(["“][^"”]+["”]\)$/,""));                              /* ("Episode Name") */
+    push(last().replace(/\s+\((?:TV series|Season \d+|\d{4} film|\d{4} video game|video game|novel|novelization|comics|comic|comics series|Legends comics|mentioned|reference|background|[^)]*Marvel[^)]*)\)$/i,""));
+    push(last().replace(/:\s+(?:A|An)\s+[^:]*\b(?:Novel|Adventure|Story|Novella)$/i,""));
+    push(last().replace(/^(?:Jedi Apprentice|Jedi Quest|Republic Commando|X-wing|The New Jedi Order|Star Wars Legends):\s+/i,""));
+    push(last().replace(/\s+#[\d–\-]+$/,""));                                    /* issue ranges */
+    var out=[],seen={};
+    for(var i=0;i<v.length;i++){var k=mtnorm(v[i]);if(k&&!seen[k]){seen[k]=1;out.push(k);}}
+    return out;
+  }
+  /* The catalogue holds the same title in more than one medium — The Clone
+     Wars as film and as series, Shadows of the Empire as novel and as game.
+     The old matcher keyed a plain object by title, so the last entry loaded
+     silently won and the other was unreachable from the map. Now: honour the
+     medium when the citation names one, otherwise link every entry sharing the
+     title, because in this archive those really are the same story told twice
+     and both belong on the world's card. */
+  function mtkind(t){
+    var s=String(t);
+    if(/\bSeason \d+\b|\bTV series\b/i.test(s))return "tv";
+    if(/\b\d{4} film\b|\bfilm\b/i.test(s))return "film";
+    if(/\bvideo game\b|\bgame\)/i.test(s))return "game";
+    if(/\bnovelisation|novelization|novel\)/i.test(s))return "novel";
+    if(/\bcomics?\b|micro-series/i.test(s))return "comic";
+    return null;
+  }
+  function mapLinkTable(){
+    if(mapLinks&&mapLinks.key===activeKey)return mapLinks;
+    var byKey={},ents=[];
+    (EDITIONS.filter(function(e){return e.key===activeKey;})[0]||{eras:[]}).eras
+      .forEach(function(er){(er.items||[]).forEach(function(it){ents.push(it);
+        mtkeys(it.t).forEach(function(k){(byKey[k]=byKey[k]||[]).push(it);});});});
+    var ALIAS=(window.SWPLACES&&window.SWPLACES.aliases)||{};
+    /* A citation that names no story still names something. Roughly a fifth of
+       the unresolved ones were sourcebooks — Geonosis and the Outer Rim Worlds,
+       Coruscant and the Core Worlds, the Hoth gazetteer — which is exactly what
+       a gazetteer would cite for a coordinate. They are matched here as a
+       second tier, after the catalogue and never instead of it, so a title that
+       is both a story and a rulebook still links to the story. */
+    var sbByKey={},SB=((window.SWSOURCES&&window.SWSOURCES.books)||[]);
+    SB.forEach(function(b){mtkeys(b.t).forEach(function(k){if(!sbByKey[k])sbByKey[k]=b;});});
+    var p2e={},e2p={},p2s={},s2p={},miss=0,hit=0,sbhit=0,unresolved={};
+    mplaces().forEach(function(pl){
+      (pl.works||[]).forEach(function(t){
+        var cands=null;
+        if(ALIAS[t]){
+          cands=[];[].concat(ALIAS[t]).forEach(function(title){
+            (byKey[mtnorm(title)]||[]).forEach(function(it){if(cands.indexOf(it)<0)cands.push(it);});});
+          if(!cands.length)cands=null;
+        }
+        if(!cands){var ks=mtkeys(t);
+          for(var i=0;i<ks.length&&!cands;i++)if(byKey[ks[i]])cands=byKey[ks[i]].slice();}
+        if(!cands){
+          var ks2=mtkeys(t),bk=null;
+          for(var j=0;j<ks2.length&&!bk;j++)bk=sbByKey[ks2[j]]||null;
+          if(bk){
+            sbhit++;
+            if(!p2s[pl.id])p2s[pl.id]=[];
+            if(p2s[pl.id].indexOf(bk)<0)p2s[pl.id].push(bk);
+            if(!s2p[bk.id])s2p[bk.id]=[];
+            if(s2p[bk.id].indexOf(pl)<0)s2p[bk.id].push(pl);
+            return;
+          }
+        }
+        if(!cands){miss++;unresolved[t]=(unresolved[t]||0)+1;return;}
+        var want=mtkind(t);
+        if(want&&cands.length>1){var narrowed=cands.filter(function(it){return it.k===want;});
+          if(narrowed.length)cands=narrowed;}
+        hit++;
+        cands.forEach(function(it){
+          if(!p2e[pl.id])p2e[pl.id]=[];
+          if(p2e[pl.id].indexOf(it)<0)p2e[pl.id].push(it);
+          if(!e2p[it.id])e2p[it.id]=[];
+          if(e2p[it.id].indexOf(pl)<0)e2p[it.id].push(pl);
+        });
+      });});
+    mapLinks={key:activeKey,p2e:p2e,e2p:e2p,p2s:p2s,s2p:s2p,
+              miss:miss,hit:hit,sbhit:sbhit,ents:ents,unresolved:unresolved};
+    return mapLinks;
+  }
+  /* AUDIOBOOKS.
+
+     Alex asked for this a long time ago and the honest answer then was no: a
+     quarter of the catalogue's audio flags read "unverified", and a listening
+     list built on unknowns is worse than no listening list. Every flag the
+     archive established now carries a source, so the view can exist and can
+     show its working — each row links the page the claim came from.
+
+     It groups by what you can actually listen to, in the order that matters to
+     someone choosing: unabridged first, then the ELC re-recordings, then the
+     books where only an abridged reading was ever made, then the ones with no
+     audiobook at all. Film, TV, games and comics are not print works and are
+     left out rather than filed under "no audiobook", which would be true and
+     useless. */
+  var AUDORDER=["orig","elc","abridged","none"];
+  function renderAudio(){
+    var groups={},total=0;
+    AUDORDER.forEach(function(k){groups[k]=[];});
+    DATA.forEach(function(era){era.items.forEach(function(it){
+      if(!it.audio||it.audio==="na")return;           /* not a print work */
+      total++;
+      /* A title whose status has an announced expiry does not belong filed
+         under "no audiobook edition exists" — that is true today and wrong in
+         November. It gets its own group so the temporary case never reads as
+         the permanent one. */
+      if(it.aeta&&!isUnab(it)){(groups.soon=groups.soon||[]).push(it);return;}
+      if(groups[it.audio])groups[it.audio].push(it);
+      else (groups.unknown=groups.unknown||[]).push(it);
+    });});
+
+    var head=document.createElement("div");head.className="src-head";
+    var listenable=groups.orig.length+groups.elc.length;
+    var pct=total?Math.round(listenable/total*100):0;
+    var soon=(groups.soon||[]).length;
+    head.innerHTML='<h2>Audiobooks</h2><p class="sub">'+
+      total+' print works in this edition. <b>'+listenable+'</b> have an unabridged recording ('+pct+'%), '+
+      groups.abridged.length+' were only ever read abridged, and '+groups.none.length+
+      ' have no audiobook at all'+
+      (soon?'. A further <b>'+soon+'</b> '+(soon===1?'is':'are')+
+        ' abridged or unrecorded <i>at this time</i>, with an unabridged edition announced':'')+
+      '. Every status below links the source it was established from.</p>';
+    erasEl.appendChild(head);
+
+    /* An unverified group should be nearly empty and usually is; if a later
+       pass adds an entry without checking, it shows up here rather than hiding
+       inside a count.
+
+       Take a COPY before appending. Pushing onto the module-level array left
+       "unknown" on it permanently, so the group rendered once per re-render and
+       the canon view grew a second "Status not established" heading the moment
+       you switched editions. */
+    var order=AUDORDER.slice();
+    if(groups.soon&&groups.soon.length)order.splice(2,0,"soon");   /* after the two unabridged groups */
+    if(groups.unknown&&groups.unknown.length)order.push("unknown");
+
+    var any=false,num=0;
+    order.forEach(function(k){
+      var items=groups[k]||[];if(!items.length)return;
+      var shown=items.filter(visible);
+      if(!shown.length)return; any=true; num++;
+      /* The badge text and the long description together ran to two lines of
+         heading and said the same thing twice. The description alone is the
+         one that reads. */
+      /* The group is mixed: mostly abridged-only titles, but Choices of One
+         has no recording at all. Naming it "only abridged" would be wrong for
+         that one, so the heading is derived from what is actually in it. */
+      var label;
+      if(k==="unknown")label="Status not established";
+      else if(k==="soon"){
+        var kinds={};items.forEach(function(x){kinds[x.audio]=1;});
+        label=(kinds.abridged&&!kinds.none)?"Only abridged — at this time"
+             :(kinds.none&&!kinds.abridged)?"No audiobook — at this time"
+             :"Abridged or unrecorded — at this time";
+      }
+      else label=AUDIO[k][2];
+      var range=items.length+(items.length===1?" work":" works");
+      if(k==="soon"){
+        var ds=items.map(function(x){return x.aeta;}).sort();
+        range="unabridged due "+etaShort(ds[0])+(ds[ds.length-1]!==ds[0]?" – "+etaShort(ds[ds.length-1]):"")+
+              " · "+range;
+      }
+      section("a"+k,String(num).padStart(2,"0"),esc(label),range,items,shown);
+    });
+    return any;
+  }
+
+  /* SOURCEBOOKS.
+
+     These are reference works, not stories, so this view deliberately does not
+     look like the timeline. There is no chronological spine because a sector
+     guide covers four thousand years at once; the ordering that means anything
+     here is publishing line, then publication date.
+
+     Before this existed, the archive stood in for the entire roleplaying
+     output of three publishers with three catalogue rows, while the gazetteer
+     cited individual sourcebooks by name and every one of those citations
+     resolved to nothing. */
+  /* No private query state: the toolbar search box is the only search box on
+     the page, so the sourcebook filter reads the same `query` everything else
+     does. A second, invisible one was a control that looked live and was not. */
+  var srcLine=null;
+  /* Jump from a world's card to the book that documents it. This drives the
+     view through the same search box a reader would use by hand, rather than
+     inventing a second selection state that only one caller can set. */
+  function gotoSource(b){
+    view="sources";srcLine=null;
+    query=String(b.t).toLowerCase();
+    var box=document.getElementById("search");if(box)box.value=b.t;
+    document.querySelectorAll(".vtab").forEach(function(x){
+      x.setAttribute("aria-selected",String(x.dataset.v==="sources"));});
+    savePrefs();render();scrollSafe(0,0);
+  }
+  function renderSources(){
+    var S=window.SWSOURCES||{lines:[],books:[]};
+    if(!S.books.length){erasEl.innerHTML='<div class="empty">No sourcebooks loaded.</div>';return true;}
+    var wrap=document.createElement("div");
+
+    var head=document.createElement("div");head.className="src-head";
+    head.innerHTML='<h2>Sourcebooks &amp; reference</h2>'+
+      '<p class="sub">'+S.books.length+' works across '+S.lines.length+' lines. '+
+      'Grouped by publisher and line rather than by date — a sector guide can cover four '+
+      'thousand years at once, so these sit outside the timeline on purpose.</p>';
+    wrap.appendChild(head);
+
+    var bar=document.createElement("div");bar.className="map-bar";
+    var cr=document.createElement("div");cr.className="chiprow";
+    S.lines.forEach(function(l){
+      var c=document.createElement("span");c.className="chip"+(srcLine===l.id?" on":"");
+      c.textContent=l.name.replace(/^.*—\s*/,"")+" · "+l.count;
+      c.title=l.name+"  ("+l.span+")"+(l.system?"  · "+l.system:"");
+      c.addEventListener("click",function(){srcLine=(srcLine===l.id)?null:l.id;render();});
+      cr.appendChild(c);});
+    bar.appendChild(cr);wrap.appendChild(bar);
+
+    var SP=(mapLinkTable().s2p)||{};
+    var q=(query||"").toLowerCase();
+    var shown=S.books.filter(function(b){
+      if(srcLine&&b.line!==srcLine)return false;
+      if(!q)return true;
+      return (b.t+" "+b.scope+" "+b.syn+" "+b.pub).toLowerCase().indexOf(q)>=0;});
+    if(!shown.length){erasEl.appendChild(wrap);
+      wrap.appendChild(Object.assign(document.createElement("div"),
+        {className:"empty",textContent:"No sourcebook matches that filter."}));return true;}
+
+    S.lines.forEach(function(l){
+      var books=shown.filter(function(b){return b.line===l.id;});
+      if(!books.length)return;
+      var sec=document.createElement("section");sec.className="src-line";
+      sec.innerHTML='<h3>'+esc(l.name)+'</h3><div class="src-meta">'+esc(l.pub)+
+        (l.system?' · '+esc(l.system):'')+' · '+esc(l.span)+' · '+books.length+
+        (books.length===1?" work":" works")+'</div>';
+      books.forEach(function(b){
+        var row=document.createElement("div");row.className="src-book";
+        row.innerHTML='<div class="src-yr">'+b.year+'</div>'+
+          '<div class="src-body"><div class="src-t">'+esc(b.t)+
+          ' <span class="src-cont '+esc(b.cont)+'">'+(b.cont==="canon"?"CANON":"LEGENDS")+'</span></div>'+
+          '<div class="src-scope">'+esc(b.scope)+'</div>'+
+          '<div class="src-syn">'+esc(b.syn)+'</div>'+
+          (b.note?'<div class="src-note">'+esc(b.note)+'</div>':'')+'</div>';
+        /* The reciprocal of the map's citation link. A sector guide that no
+           charted world cites shows nothing here; one that eleven worlds cite
+           says so, and each name is a way back to the map. */
+        var worlds=(SP[b.id]||[]);
+        if(worlds.length){
+          var wr=document.createElement("div");wr.className="src-worlds";
+          wr.appendChild(Object.assign(document.createElement("span"),
+            {className:"src-worlds-lab",textContent:"Cited by "+worlds.length+
+              (worlds.length===1?" charted world":" charted worlds")+":"}));
+          worlds.slice().sort(function(x,y){return x.n.localeCompare(y.n);}).forEach(function(pl){
+            var c=document.createElement("span");c.className="chip";
+            c.textContent=pl.n+" · "+pl.g;
+            c.addEventListener("click",function(){
+              view="map";mapSel=pl.id;mapWork=null;
+              document.querySelectorAll(".vtab").forEach(function(x){
+                x.setAttribute("aria-selected",String(x.dataset.v==="map"));});
+              savePrefs();render();scrollSafe(0,0);});
+            wr.appendChild(c);});
+          row.querySelector(".src-body").appendChild(wr);
+        }
+        sec.appendChild(row);});
+      wrap.appendChild(sec);});
+    erasEl.appendChild(wrap);
+    return true;
+  }
+
+  function renderMap(){
+    var P=mplaces(), A=mapAtlas?matlas():[];
+    if(!P.length){erasEl.innerHTML='<div class="empty">No gazetteer for this edition yet.</div>';return true;}
+    var L=mapLinkTable();
+    var LANES=mlanes(), byPlace={};
+    P.forEach(function(p){byPlace[p.id]=p;});
+    /* A lane may run through a world the CURRENT edition filter drops (a
+       Legends-only world on a canon route). Scatter it anyway so the line does
+       not silently kink around a missing vertex. */
+    LANES.forEach(function(ln){ln.stops.forEach(function(id){
+      if(byPlace[id])return;
+      var q=((window.SWPLACES&&window.SWPLACES.places)||[]).filter(function(x){return x.id===id;})[0];
+      if(q)byPlace[id]=mscatter(q);});});
+    var core=P.filter(function(p){return p.r==="Core Worlds"||p.r==="Deep Core";});
+    var CX=core.length?core.reduce(function(a,p){return a+p._x;},0)/core.length:13;
+    var CY=core.length?core.reduce(function(a,p){return a+p._y;},0)/core.length:13;
+    if(!mapView)mapView={x:CX-13.5,y:CY-13.5,w:27};
+
+    var wrap=document.createElement("div");
+    /* filter row */
+    var bar=document.createElement("div");bar.className="map-bar";
+    var REGS=["Deep Core","Core Worlds","Colonies","Inner Rim","Expansion Region","Mid Rim","Outer Rim","Hutt Space","Wild Space","Unknown Regions"];
+    var cr=document.createElement("div");cr.className="chiprow";
+    REGS.forEach(function(rn){
+      var n=P.filter(function(p){return p.r===rn;}).length; if(!n)return;
+      var c=document.createElement("span");c.className="chip"+(mapRegion===rn?" on":"");
+      c.textContent=rn+" · "+n;
+      c.addEventListener("click",function(){mapRegion=(mapRegion===rn)?null:rn;render();});
+      cr.appendChild(c);});
+    /* The atlas toggle sits with the region chips but reads differently, so it
+       states plainly what it is turning on and what that layer does not know. */
+    var at=document.createElement("span");
+    at.className="chip atlas-chip"+(mapAtlas?" on":"");
+    var natl=((window.SWPLACES&&window.SWPLACES.atlas)||[]).length;
+    at.textContent=(mapAtlas?"◉":"○")+" Atlas layer · "+natl.toLocaleString();
+    at.title="Every system in the official Star Systems index that this archive has not researched. "+
+             "Grid, region and sector only — no continuity, no stories, nothing verified.";
+    at.addEventListener("click",function(){mapAtlas=!mapAtlas;render();});
+    cr.appendChild(at);
+    if(LANES.length){
+      var lc=document.createElement("span");
+      lc.className="chip lane-chip"+(mapLanes?" on":"");
+      lc.textContent=(mapLanes?"◉":"○")+" Hyperlanes · "+LANES.length;
+      lc.title="The great trade routes, drawn through the charted worlds each one is "+
+        "documented as passing through. No waypoint is invented — every bend is a world "+
+        "with a sourced coordinate.";
+      lc.addEventListener("click",function(){mapLanes=!mapLanes;if(!mapLanes)laneSel=null;render();});
+      cr.appendChild(lc);
+    }
+    bar.appendChild(cr);wrap.appendChild(bar);
+
+    var frame=document.createElement("div");frame.className="map-frame";
+    frame.innerHTML='<svg id="galmap"></svg>'+
+      '<div class="map-zoom"><button class="ghost" id="mOut">−</button><button class="ghost" id="mIn">+</button>'+
+      '<button class="ghost" id="mReset">Reset</button></div>'+
+      '<div class="map-key"><div><i style="background:var(--ink)"></i>world</div>'+
+      '<div><i style="background:var(--amber)"></i>in the selected work</div>'+
+      (mapAtlas?'<div><i style="background:#39415c"></i>atlas — index only</div>':'')+
+      (mapLanes?'<div><i style="background:#3c465e;border-radius:0;height:2px;width:12px"></i>hyperlane</div>':'')+'</div>'+
+      '<div class="map-tip" id="mTip"></div>';
+    wrap.appendChild(frame);
+
+    var panel=document.createElement("div");panel.className="map-panel";wrap.appendChild(panel);
+    erasEl.appendChild(wrap);
+
+    var svg=frame.querySelector("#galmap"), tip=frame.querySelector("#mTip");
+    var BANDS=[["Outer Rim",12.6,"#0f1017"],["Mid Rim",9.6,"#131520"],["Expansion Region",7.4,"#171a27"],
+               ["Inner Rim",5.6,"#1c1f2e"],["Colonies",4.0,"#212436"],["Core Worlds",2.6,"#272b3f"],["Deep Core",1.3,"#2e3248"]];
+
+    function paint(){
+      var W=svg.clientWidth||900,H=svg.clientHeight||520,scale=W/mapView.w,vh=H/scale;
+      if(!mapView._c){mapView._c=1;mapView.y=CY-vh/2;}
+      var o=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="'+mapView.x+' '+mapView.y+' '+mapView.w+' '+vh+'">'];
+      BANDS.forEach(function(b){o.push('<ellipse class="band" cx="'+CX+'" cy="'+CY+'" rx="'+(b[1]*1.15)+'" ry="'+(b[1]*0.92)+'" fill="'+b[2]+'"/>');});
+      BANDS.forEach(function(b,i){var inner=BANDS[i+1]?BANDS[i+1][1]:0,mid=(b[1]+inner)/2;
+        o.push('<text class="bandlab" x="'+(CX-mid*0.80)+'" y="'+(CY-mid*0.62)+'" text-anchor="middle" style="font-size:'+(10/scale)+'px">'+esc(b[0])+'</text>');});
+      var c0=Math.max(0,Math.floor(mapView.x)),c1=Math.min(26,Math.ceil(mapView.x+mapView.w));
+      var r0=Math.max(0,Math.floor(mapView.y)),r1=Math.min(26,Math.ceil(mapView.y+vh));
+      o.push('<g class="mgrid">');
+      for(var c=c0;c<=c1;c++)o.push('<line x1="'+c+'" y1="0" x2="'+c+'" y2="26"/>');
+      for(var r=r0;r<=r1;r++)o.push('<line x1="0" y1="'+r+'" x2="26" y2="'+r+'"/>');
+      o.push('</g>');
+      if(scale>52)for(var c2=c0;c2<c1;c2++)for(var r2=r0;r2<r1;r2++)
+        o.push('<text class="mgridlab" x="'+(c2+0.05)+'" y="'+(r2+0.22)+'" style="font-size:'+(9/scale)+'px">'+String.fromCharCode(65+c2)+'-'+(r2+1)+'</text>');
+
+      var hi={};if(mapWork)(L.e2p[mapWork]||[]).forEach(function(p){hi[p.id]=1;});
+      var shown=P.filter(function(p){return !mapRegion||p.r===mapRegion;});
+
+      /* Lanes go under everything except the grid: they are context, not the
+         subject. Drawn from the stops' own scattered positions, so a world and
+         the route through it can never disagree — there is only one position. */
+      if(mapLanes&&LANES.length){
+        o.push('<g class="lanes">');
+        LANES.forEach(function(ln){
+          var pts=ln.stops.map(function(id){return byPlace[id];}).filter(Boolean);
+          if(pts.length<2)return;
+          var on=(laneSel===ln.id);
+          var d=pts.map(function(p,i){return (i?'L':'M')+p._x.toFixed(3)+' '+p._y.toFixed(3);}).join(' ');
+          o.push('<path class="lane'+(on?' on':'')+'" data-lane="'+esc(ln.id)+'" d="'+d+'"/>');
+        });
+        o.push('</g>');
+      }
+
+      /* Atlas points are drawn first so archive worlds sit on top of them, and
+         culled to the viewport because this repaints on every drag frame —
+         six thousand circles per frame is the difference between panning and
+         stuttering. */
+      if(A.length){
+        var pad=1.2, vx0=mapView.x-pad, vx1=mapView.x+mapView.w+pad, vy0=mapView.y-pad, vy1=mapView.y+vh+pad;
+        var av=A.filter(function(p){return (!mapRegion||p.r===mapRegion)&&
+          p._x>vx0&&p._x<vx1&&p._y>vy0&&p._y<vy1;});
+        /* Zoomed all the way out, culling saves nothing — the whole galaxy is
+           the viewport — and 6,000 circles costs about 50ms a frame, which you
+           feel as stutter while panning. At that zoom an atlas dot is well
+           under a pixel, so thinning the layer is free visually: it still
+           reads as a starfield. The keep-or-drop test is the place's own hash,
+           so the same systems survive every frame rather than shimmering. */
+        var CAP=2200;
+        if(av.length>CAP){var keep=CAP/av.length;
+          av=av.filter(function(p){return mhash(p.id+"a")<keep;});}
+        o.push('<g class="atlas-layer">');
+        av.forEach(function(p){
+          o.push('<circle class="aplace'+(mapSel===p.id?' sel':'')+'" data-pl="'+esc(p.id)+
+            '" cx="'+p._x+'" cy="'+p._y+'" r="'+((mapSel===p.id?4:1.5)/scale)+'"/>');});
+        o.push('</g>');
+        atlasVisible=av;
+      } else atlasVisible=[];
+      shown.forEach(function(p){
+        var on=hi[p.id],sel=mapSel===p.id,maj=(L.p2e[p.id]||[]).length>=3;
+        o.push('<circle class="place'+(maj?' major':'')+(on?' on':'')+(sel?' sel':'')+'" data-pl="'+esc(p.id)+
+          '" cx="'+p._x+'" cy="'+p._y+'" r="'+((sel?5:on?4.4:maj?3.4:2.6)/scale)+'"/>');});
+
+      /* Label placement: try positions around the marker, keep the first that
+         collides with nothing already placed, otherwise drop the label. Priority
+         goes to highlighted, then selected, then well-attested worlds. */
+      var placed=[],CH=6.1/scale,LH=11/scale;
+      var order=shown.slice().sort(function(a,b){
+        var ha=hi[a.id]?1:0,hb=hi[b.id]?1:0; if(ha!==hb)return hb-ha;
+        return (L.p2e[b.id]||[]).length-(L.p2e[a.id]||[]).length;});
+      var budget=(scale<22)?26:(scale<40)?70:400;
+      /* Atlas labels are appended after the archive's so they only ever take
+         leftover space, and only once zoomed far enough that a name is worth
+         reading. They never displace a world that has stories attached. */
+      if(atlasVisible.length&&scale>=64)order=order.concat(atlasVisible.slice(0,600));
+      order.forEach(function(p){
+        var on=hi[p.id];
+        if(!on&&placed.length>=budget)return;
+        var w=p.n.length*CH,cands=[[6/scale,3.2/scale],[-6/scale-w,3.2/scale],[6/scale,-6/scale],[-6/scale-w,-6/scale],
+                                   [-w/2,-8/scale],[-w/2,12/scale]];
+        for(var i=0;i<cands.length;i++){
+          var x=p._x+cands[i][0],y=p._y+cands[i][1],box=[x,y-LH*0.8,x+w,y+LH*0.25],ok=true;
+          for(var j=0;j<placed.length;j++){var q=placed[j];
+            if(box[0]<q[2]&&box[2]>q[0]&&box[1]<q[3]&&box[3]>q[1]){ok=false;break;}}
+          if(ok){placed.push(box);
+            o.push('<text class="plab'+(on?' on':'')+'" x="'+x+'" y="'+y+'" style="font-size:'+(11/scale)+'px">'+esc(p.n)+'</text>');
+            return;}
+        }
+      });
+      o.push('</svg>');
+      frame.querySelector("svg").outerHTML=o.join("");
+      svg=frame.querySelector("svg");svg.id="galmap";hook();
+    }
+    function hook(){
+      var drag=null;
+      svg.addEventListener("mousedown",function(e){drag={x:e.clientX,y:e.clientY,vx:mapView.x,vy:mapView.y};svg.classList.add("drag");});
+      window.addEventListener("mouseup",function(){drag=null;if(svg)svg.classList.remove("drag");});
+      svg.addEventListener("mousemove",function(e){
+        if(drag){var sc=svg.clientWidth/mapView.w;mapView.x=drag.vx-(e.clientX-drag.x)/sc;mapView.y=drag.vy-(e.clientY-drag.y)/sc;paint();return;}
+        var lnid=e.target.getAttribute&&e.target.getAttribute("data-lane");
+        if(lnid){
+          var ln=LANES.filter(function(x){return x.id===lnid;})[0];
+          if(ln){
+            tip.innerHTML="<b>"+esc(ln.name)+"</b><span>"+ln.stops.length+" charted stops"+
+              (ln.dir?" · "+esc(ln.dir):"")+"</span>";
+            tip.style.display="block";
+            var rl=frame.getBoundingClientRect();
+            tip.style.left=Math.min(rl.width-250,e.clientX-rl.left+14)+"px";
+            tip.style.top=(e.clientY-rl.top+14)+"px";
+            return;
+          }
+        }
+        var id=e.target.getAttribute&&e.target.getAttribute("data-pl");
+        if(!id){tip.style.display="none";return;}
+        var p=P.filter(function(x){return x.id===id;})[0]
+             ||atlasVisible.filter(function(x){return x.id===id;})[0];
+        if(!p){tip.style.display="none";return;}
+        var n=(L.p2e[id]||[]).length;
+        tip.innerHTML="<b>"+esc(p.n)+"</b><span>"+esc(p.g)+" · "+esc(p.r)+(p.sec?" · "+esc(p.sec):"")+"</span>"+
+          (p.cont==="unknown"
+            ? "<span class=\"tip-atlas\">atlas layer — official index only, not researched</span>"
+            : (n?"<span>"+n+" work"+(n>1?"s":"")+" in the archive</span>":""));
+        tip.style.display="block";
+        var rb=frame.getBoundingClientRect();
+        tip.style.left=Math.min(rb.width-250,e.clientX-rb.left+14)+"px";
+        tip.style.top=(e.clientY-rb.top+14)+"px";
+      });
+      svg.addEventListener("mouseleave",function(){tip.style.display="none";});
+      svg.addEventListener("click",function(e){
+        var id=e.target.getAttribute&&e.target.getAttribute("data-pl");
+        if(id){mapSel=(mapSel===id)?null:id;mapWork=null;laneSel=null;side();paint();return;}
+        var ln=e.target.getAttribute&&e.target.getAttribute("data-lane");
+        if(ln){laneSel=(laneSel===ln)?null:ln;mapSel=null;mapWork=null;side();paint();}});
+      svg.addEventListener("wheel",function(e){e.preventDefault();
+        var rect=svg.getBoundingClientRect(),sc=svg.clientWidth/mapView.w;
+        var mx=(e.clientX-rect.left)/sc+mapView.x,my=(e.clientY-rect.top)/sc+mapView.y;
+        var f=e.deltaY<0?1.18:1/1.18,nw=Math.max(2.2,Math.min(30,mapView.w/f));
+        mapView.x=mx-(mx-mapView.x)*(nw/mapView.w);mapView.y=my-(my-mapView.y)*(nw/mapView.w);mapView.w=nw;paint();
+      },{passive:false});
+    }
+    function zoomBy(f){var nw=Math.max(2.2,Math.min(30,mapView.w/f));
+      var cx=mapView.x+mapView.w/2,cy=mapView.y+mapView.w/2;
+      mapView.x=cx-nw/2;mapView.y=cy-nw/2;mapView.w=nw;paint();}
+    frame.querySelector("#mIn").addEventListener("click",function(){zoomBy(1.35);});
+    frame.querySelector("#mOut").addEventListener("click",function(){zoomBy(1/1.35);});
+    frame.querySelector("#mReset").addEventListener("click",function(){mapView={x:CX-13.5,y:CY-13.5,w:27};mapSel=null;mapWork=null;laneSel=null;side();paint();});
+
+    function side(){
+      panel.innerHTML="";
+      if(laneSel){
+        var ln=LANES.filter(function(x){return x.id===laneSel;})[0];
+        if(ln){
+          var lh=document.createElement("h3");lh.textContent=ln.name;panel.appendChild(lh);
+          var ls=document.createElement("div");ls.className="sub";
+          ls.textContent=ln.stops.length+" charted stops"+(ln.dir?" · "+ln.dir:"")+
+            (ln.era?" · "+ln.era:"");
+          panel.appendChild(ls);
+          var ld=document.createElement("div");ld.className="src-syn";ld.style.margin="0 0 12px";
+          ld.textContent=ln.desc;panel.appendChild(ld);
+          var lr=document.createElement("div");lr.className="chiprow";
+          ln.stops.forEach(function(id,i){
+            var pl=byPlace[id];if(!pl)return;
+            var c=document.createElement("span");c.className="chip";
+            c.textContent=(i+1)+". "+pl.n+" · "+pl.g;
+            c.addEventListener("click",function(){mapSel=pl.id;laneSel=null;side();paint();});
+            lr.appendChild(c);});
+          panel.appendChild(lr);
+          /* The omissions are the honest half of this feature: they are the
+             route's documented stops the archive has not charted, so the line
+             is a true subsequence rather than the whole road. */
+          if(ln.omit&&ln.omit.length){
+            var oh=document.createElement("div");oh.className="sub src-cited";
+            oh.textContent=ln.omit.length+" documented stops on this route are not charted here, "+
+              "so the line skips them";
+            panel.appendChild(oh);
+            var od=document.createElement("div");od.className="src-syn";
+            od.style.cssText="font-size:12px;color:#6a7085";
+            od.textContent=ln.omit.join(" · ");
+            panel.appendChild(od);
+          }
+          return;
+        }
+      }
+      if(mapSel){
+        var p=P.filter(function(x){return x.id===mapSel;})[0];
+        var h=document.createElement("h3");h.textContent=p.n;panel.appendChild(h);
+        var sb=document.createElement("div");sb.className="sub";
+        sb.textContent=p.g+" · "+p.r+(p.sec?" · "+p.sec:"")+" · "+p.k+(p.note?" — "+p.note:"");
+        panel.appendChild(sb);
+        var items=L.p2e[p.id]||[];
+        var sbs=L.p2s[p.id]||[];
+        /* "No catalogue entry is linked to this world yet" is false where a
+           sourcebook is linked, and it read as a contradiction sitting directly
+           above one. Say which of the two kinds of nothing this is. */
+        if(!items.length){var e0=document.createElement("div");e0.className="empty";
+          e0.textContent=sbs.length
+            ? "No story in the catalogue reaches this world — it is charted from reference alone."
+            : "No catalogue entry is linked to this world yet.";
+          panel.appendChild(e0);}
+        else items.forEach(function(it){panel.appendChild(rowEl(it));});
+        /* Where the coordinate came from is often a rulebook rather than a
+           story, and that is worth showing: it is the difference between "no
+           entry links here" and "this world is documented, in Geonosis and the
+           Outer Rim Worlds, page whatever". */
+        if(sbs.length){
+          var sh=document.createElement("div");sh.className="sub src-cited";
+          sh.textContent=sbs.length===1?"Also documented in a sourcebook":
+            "Also documented in "+sbs.length+" sourcebooks";
+          panel.appendChild(sh);
+          var sr=document.createElement("div");sr.className="chiprow";
+          sbs.forEach(function(b){
+            var c=document.createElement("span");c.className="chip";
+            c.textContent=b.t+" · "+b.year;
+            c.title=b.scope+"  — "+b.pub;
+            c.addEventListener("click",function(){gotoSource(b);});
+            sr.appendChild(c);});
+          panel.appendChild(sr);
+        }
+      }else{
+        var h2=document.createElement("h3");h2.textContent="The galaxy, and what happens where";panel.appendChild(h2);
+        var s2=document.createElement("div");s2.className="sub";
+        s2.textContent=P.length+" places charted · click a world for its stories, or a story below for its worlds";
+        panel.appendChild(s2);
+        var row=document.createElement("div");row.className="chiprow";
+        var ents=Object.keys(L.e2p).map(function(id){return L.ents.filter(function(x){return x.id===id;})[0];})
+          .filter(Boolean).sort(function(a,b){return (L.e2p[b.id].length)-(L.e2p[a.id].length);}).slice(0,40);
+        /* The catalogue deliberately holds the same title in several media, so
+           two chips can read identically and there is no way to tell which is
+           which. Where a title is not unique among the chips shown, qualify it
+           with its medium and year. */
+        var titleCount={};ents.forEach(function(it){titleCount[it.t]=(titleCount[it.t]||0)+1;});
+        ents.forEach(function(it){
+          var c=document.createElement("span");c.className="chip"+(mapWork===it.id?" on":"");
+          var lab=it.t+(titleCount[it.t]>1?" ("+[it.k,it.y].filter(Boolean).join(", ")+")":"");
+          c.textContent=lab+" · "+L.e2p[it.id].length;
+          c.addEventListener("click",function(){mapWork=(mapWork===it.id)?null:it.id;mapSel=null;side();paint();});
+          row.appendChild(c);});
+        panel.appendChild(row);
+        if(mapWork){
+          var w2=L.ents.filter(function(x){return x.id===mapWork;})[0];
+          var hh=document.createElement("h3");hh.textContent="Worlds of "+w2.t;panel.appendChild(hh);
+          var ul=document.createElement("div");ul.className="chiprow";
+          (L.e2p[mapWork]||[]).forEach(function(pl){
+            var c=document.createElement("span");c.className="chip on";c.textContent=pl.n+" · "+pl.g;
+            c.addEventListener("click",function(){mapSel=pl.id;mapWork=null;side();paint();});
+            ul.appendChild(c);});
+          panel.appendChild(ul);
+        }
+      }
+    }
+    side();paint();
+    return true;
+  }
+
+  function renderFlow(){
+    var F=FLOWDATA[activeKey];
+    if(!F){erasEl.innerHTML='<div class="empty">No flow chart for this edition yet.</div>';return true;}
+    var NW=168,NH=62,CX=196,CY=104,PADX=26,PADY=20;
+    var maxCol=0,maxLane=0,byId={};
+    F.nodes.forEach(function(n){byId[n.id]=n;if(n.col>maxCol)maxCol=n.col;if(n.lane>maxLane)maxLane=n.lane;});
+    var Wd=PADX*2+(maxCol+1)*CX-(CX-NW),Ht=PADY*2+(maxLane+1)*CY-(CY-NH);
+    function nx(n){return PADX+n.col*CX;}function ny(n){return PADY+n.lane*CY;}
+    var svg='<svg viewBox="0 0 '+Wd+' '+Ht+'" width="'+Wd+'" height="'+Ht+'" xmlns="http://www.w3.org/2000/svg">';
+    F.edges.forEach(function(e){
+      var A=byId[e.from],B=byId[e.to];if(!A||!B)return;
+      var x1=nx(A)+NW,y1=ny(A)+NH/2,x2=nx(B),y2=ny(B)+NH/2;
+      if(B.col<=A.col){x1=nx(A)+NW/2;y1=(B.lane>=A.lane)?ny(A)+NH:ny(A);x2=nx(B)+NW/2;y2=(B.lane>=A.lane)?ny(B):ny(B)+NH;}
+      var mx=(x1+x2)/2;
+      svg+='<path class="flow-edge'+(e.dashed?' dashed':'')+'" d="M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2+'"/>';
+      if(e.label)svg+='<text class="flow-elabel" x="'+((x1+x2)/2)+'" y="'+(Math.min(y1,y2)+Math.abs(y2-y1)/2-6)+'" text-anchor="middle">'+esc(e.label)+'</text>';
+    });
+    F.nodes.forEach(function(n){
+      var x=nx(n),y=ny(n);
+      if(n.note){
+        svg+='<g class="flow-node note" data-note="1"><rect class="box" x="'+x+'" y="'+(y+14)+'" width="'+NW+'" height="34" rx="8"/>'+
+          '<text x="'+(x+NW/2)+'" y="'+(y+35)+'" text-anchor="middle">'+esc(n.label)+'</text></g>';
+        return;
+      }
+      var items=flowResolve(n),done=items.filter(function(it){return state[it.id];}).length;
+      var pct=items.length?done/items.length:0;
+      svg+='<g class="flow-node'+(flowSel===n.id?' sel':'')+'" data-node="'+esc(n.id)+'">'+
+        '<rect class="box" x="'+x+'" y="'+y+'" width="'+NW+'" height="'+NH+'" rx="10"/>'+
+        '<text x="'+(x+12)+'" y="'+(y+22)+'">'+esc(n.label.length>26?n.label.slice(0,25)+'…':n.label)+'</text>'+
+        '<text class="cnt" x="'+(x+12)+'" y="'+(y+38)+'">'+done+' / '+items.length+' read</text>'+
+        '<rect class="meter-bg" x="'+(x+12)+'" y="'+(y+46)+'" width="'+(NW-24)+'" height="5" rx="2.5"/>'+
+        '<rect class="meter-fill" x="'+(x+12)+'" y="'+(y+46)+'" width="'+Math.round((NW-24)*pct)+'" height="5" rx="2.5"/></g>';
+    });
+    svg+='</svg>';
+    var wrap=document.createElement("div");
+    var sc=document.createElement("div");sc.className="flow-scroll";sc.innerHTML=svg;
+    var frame=document.createElement("div");frame.className="flow-frame";frame.appendChild(sc);
+    wrap.appendChild(frame);
+    // Fade the edge that still has chart beyond it, so the clip reads as "more
+    // this way" rather than "the map stops here".
+    function flowEdges(){
+      var over=sc.scrollWidth-sc.clientWidth;
+      frame.classList.toggle("can-left",sc.scrollLeft>4);
+      frame.classList.toggle("can-right",over>4&&sc.scrollLeft<over-4);
+    }
+    sc.addEventListener("scroll",flowEdges);
+    if(typeof requestAnimationFrame==="function")requestAnimationFrame(flowEdges);else setTimeout(flowEdges,0);
+    var hint=document.createElement("div");hint.className="flow-hint";
+    hint.textContent=(Wd>900?"The saga, upstream to downstream — scroll sideways for the full chart, tap any node to open its shelf."
+                            :"The saga, upstream to downstream — tap any node to open its shelf.");
+    wrap.appendChild(hint);
+    sc.addEventListener("click",function(ev){
+      var g=ev.target.closest?ev.target.closest("[data-node]"):null;
+      if(!g)return;var id=g.getAttribute("data-node");
+      flowSel=(flowSel===id)?null:id;render();});
+    if(flowSel&&byId[flowSel]&&!byId[flowSel].note){
+      var n=byId[flowSel],items=flowResolve(n);
+      var det=document.createElement("div");det.className="flow-detail";
+      var h=document.createElement("h3");h.textContent=n.label+" — "+items.length+" entries";det.appendChild(h);
+      items.forEach(function(it){det.appendChild(rowEl(it));});
+      wrap.appendChild(det);
+    }
+    erasEl.appendChild(wrap);
+    return true;
+  }
+
+  /* ===== Trial Gauntlet: a cross-bank arcade drawn from this edition's trials.
+     Daily Trial: 10 questions seeded from the date (same set all day), one
+     recorded attempt per day feeding a streak. Endless: survive until a miss.
+     Records live per-edition in USER.editions[key].gauntlet. Cosmetic only —
+     gauntlet scores never feed rank XP. ===== */
+  function todayKey(){var t=new Date();
+    return t.getFullYear()+"-"+("0"+(t.getMonth()+1)).slice(-2)+"-"+("0"+t.getDate()).slice(-2);}
+  function daysApart(a,b){var x=Date.parse(a),y=Date.parse(b);
+    if(isNaN(x)||isNaN(y))return 999;return Math.round((y-x)/86400000);}
+  function hashStr(str){var h=2166136261;for(var i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+  function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+  function gauntletPool(){ // this edition's questions; prefer banks you've begun
+    var wired=[],studied=[],seen={};
+    DATA.forEach(function(era){era.items.forEach(function(it){
+      if(it.qid&&QUIZ[it.qid]&&!seen[it.qid]){seen[it.qid]=1;wired.push(it.qid);
+        if((levels[it.qid]||0)>0)studied.push(it.qid);}});});
+    var qids=studied.length?studied:wired,pool=[];
+    qids.forEach(function(qid){QUIZ[qid].forEach(function(q,qi){pool.push({qid:qid,qi:qi});});});
+    return {pool:pool,fromStudied:!!studied.length,banks:qids.length};
+  }
+  function renderGauntlet(){
+    var g=ulayer.gauntlet||(ulayer.gauntlet={lastDay:"",streak:0,dailyBest:0,lastScore:-1,endlessBest:0});
+    var info=gauntletPool();
+    var titleOf={};DATA.forEach(function(era){era.items.forEach(function(it){
+      if(it.qid&&!titleOf[it.qid])titleOf[it.qid]=it.t;});});
+    var wrap=document.createElement("div");wrap.className="gauntlet-wrap";
+    var streakLive=(g.lastDay===todayKey()||daysApart(g.lastDay,todayKey())===1)?(g.streak||0):0;
+    var head=document.createElement("div");head.className="g-stats";
+    head.innerHTML='<span>🔥 Daily streak <b>'+streakLive+'</b></span>'+
+      '<span>Daily best <b>'+(g.dailyBest||0)+'/10</b></span>'+
+      '<span>∞ Endless best <b>'+(g.endlessBest||0)+'</b></span>';
+    wrap.appendChild(head);
+    function q(ref){return QUIZ[ref.qid][ref.qi];}
+    function pickRandom(prev){var p;do{p=info.pool[Math.floor(Math.random()*info.pool.length)];}
+      while(info.pool.length>1&&prev&&p.qid===prev.qid&&p.qi===prev.qi);return p;}
+    function menu(){
+      var m=document.createElement("div");m.className="g-menu";
+      if(!info.pool.length){
+        var empty=document.createElement("div");empty.className="g-note";
+        empty.textContent="No trials are wired in this edition yet — the gauntlet needs questions to deal.";
+        m.appendChild(empty);wrap.appendChild(m);erasEl.appendChild(wrap);return true;
+      }
+      var note=document.createElement("div");note.className="g-note";
+      note.textContent="Drawing from "+info.pool.length+" questions across "+info.banks+
+        (info.fromStudied?" trials you’ve begun.":" trials in this edition.")+
+        " The Daily Trial deals the same ten to everyone all day and records one attempt toward your streak; the Endless Gauntlet just keeps dealing until you miss.";
+      m.appendChild(note);
+      var b1=document.createElement("button");b1.className="g-btn";b1.textContent="☀ Daily Trial — 10 questions";
+      b1.addEventListener("click",function(){
+        var rng=mulberry32(hashStr(todayKey()+"|"+activeKey));
+        var pool=info.pool.slice();
+        for(var i=pool.length-1;i>0;i--){var j=Math.floor(rng()*(i+1));var t=pool[i];pool[i]=pool[j];pool[j]=t;}
+        var seq=[],used={},k;
+        for(k=0;k<pool.length&&seq.length<10;k++){if(!used[pool[k].qid]){seq.push(pool[k]);used[pool[k].qid]=1;}}
+        for(k=0;k<pool.length&&seq.length<10;k++){if(seq.indexOf(pool[k])<0)seq.push(pool[k]);}
+        grun={mode:"daily",seq:seq,idx:0,score:0,answered:false,recorded:false};render();});
+      var b2=document.createElement("button");b2.className="g-btn";b2.textContent="∞ Endless Gauntlet — survive";
+      b2.addEventListener("click",function(){grun={mode:"endless",cur:pickRandom(null),idx:0,answered:false};render();});
+      m.appendChild(b1);m.appendChild(b2);wrap.appendChild(m);
+    }
+    function question(){
+      var ref=(grun.mode==="daily")?grun.seq[grun.idx]:grun.cur, qq=q(ref);
+      var card=document.createElement("div");card.className="g-card";
+      var kick=document.createElement("div");kick.className="g-kicker";
+      kick.innerHTML=(grun.mode==="daily")
+        ?('<span>☀ Daily Trial</span><span>Question '+(grun.idx+1)+' of 10</span>')
+        :('<span>∞ Endless Gauntlet</span><span>Streak '+grun.idx+'</span>');
+      card.appendChild(kick);
+      var qt=document.createElement("div");qt.className="g-q";qt.textContent=qq.q;card.appendChild(qt);
+      if(!grun.perm){grun.perm=[0,1,2,3];
+        for(var i=3;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=grun.perm[i];grun.perm[i]=grun.perm[j];grun.perm[j]=t;}}
+      grun.perm.forEach(function(oi){
+        var o=document.createElement("div");o.className="opt";o.textContent=qq.c[oi];
+        if(grun.answered){if(oi===qq.a)o.className="opt right";
+          else if(oi===grun.pick)o.className="opt wrong";}
+        else o.addEventListener("click",function(){
+          grun.answered=true;grun.pick=oi;
+          if(grun.mode==="daily"&&oi===qq.a)grun.score++;render();});
+        card.appendChild(o);});
+      if(grun.answered){
+        var src=document.createElement("div");src.className="g-src";
+        src.innerHTML="From the <b>"+esc(titleOf[ref.qid]||ref.qid)+"</b> trial · tier "+qq.d;
+        card.appendChild(src);
+        var correct=(grun.pick===qq.a);
+        var nb=document.createElement("button");nb.className="g-next";
+        if(grun.mode==="daily")nb.textContent=(grun.idx<9)?"Next →":"Finish";
+        else nb.textContent=correct?"Next →":"End of the line";
+        nb.addEventListener("click",function(){
+          grun.perm=null;grun.answered=false;
+          if(grun.mode==="daily"){
+            grun.idx++;
+            if(grun.idx>=10){
+              var t=todayKey();
+              if(g.lastDay!==t){g.streak=(daysApart(g.lastDay,t)===1)?((g.streak||0)+1):1;
+                g.lastDay=t;g.lastScore=grun.score;grun.recorded=true;}
+              g.dailyBest=Math.max(g.dailyBest||0,grun.score);save();grun.over=true;}
+          }else{
+            if(correct){grun.idx++;grun.cur=pickRandom(grun.cur);}
+            else{g.endlessBest=Math.max(g.endlessBest||0,grun.idx);save();grun.over=true;}
+          }
+          render();});
+        card.appendChild(nb);
+      }
+      wrap.appendChild(card);
+    }
+    function endScreen(){
+      var e=document.createElement("div");e.className="g-end";
+      if(grun.mode==="daily"){
+        e.innerHTML='<div class="g-kicker" style="justify-content:center">☀ Daily Trial complete</div>'+
+          '<div class="big">'+grun.score+'/10</div>'+
+          '<div class="g-note">'+(grun.recorded?"Recorded — your streak burns on. Come back tomorrow.":"Already recorded today — this run was just for glory.")+'</div>';
+      }else{
+        e.innerHTML='<div class="g-kicker" style="justify-content:center">∞ The gauntlet ends</div>'+
+          '<div class="big">'+grun.idx+'</div>'+
+          '<div class="g-note">Best run: '+(g.endlessBest||0)+'. The archive remembers.</div>';
+      }
+      var again=document.createElement("button");again.className="g-btn";
+      again.textContent=(grun.mode==="daily")?"∞ Try the Endless Gauntlet":"↺ Run it back";
+      again.addEventListener("click",function(){
+        if(grun.mode==="daily")grun={mode:"endless",cur:pickRandom(null),idx:0,answered:false};
+        else grun={mode:"endless",cur:pickRandom(null),idx:0,answered:false};
+        render();});
+      var back=document.createElement("button");back.className="g-btn";back.textContent="↩ Menu";
+      back.addEventListener("click",function(){grun=null;render();});
+      e.appendChild(again);e.appendChild(back);wrap.appendChild(e);
+    }
+    if(!grun)menu();else if(grun.over)endScreen();else question();
+    erasEl.appendChild(wrap);
+    return true;
+  }
+
+  function renderStats(){
+    var el=document.getElementById("stats");if(!el)return;
+    if(!statsOpen){el.hidden=true;return;}
+    el.hidden=false;
+    var flat=[];DATA.forEach(function(era){era.items.forEach(function(it){flat.push(it);});});
+    var done=flat.filter(function(it){return state[it.id];});
+    function bar(label,d,t){var pc=t?Math.round(d/t*100):0;
+      return '<div class="stat-row"><span>'+esc(label)+'</span><span class="sr-bar"><i style="width:'+pc+'%"></i></span><span class="sr-n">'+d+'/'+t+'</span></div>';}
+    var kindHtml="";["film","tv","novel","comic","game"].forEach(function(k){
+      var t=flat.filter(function(it){return it.k===k;}),d=t.filter(function(it){return state[it.id];});
+      if(t.length)kindHtml+=bar(KIND[k],d.length,t.length);});
+    var eraHtml="";DATA.forEach(function(era){
+      var d=era.items.filter(function(it){return state[it.id];}).length;
+      eraHtml+=bar(era.era,d,era.items.length);});
+    var banks=flat.filter(hasQuiz),tiers=0,mastered=0;
+    banks.forEach(function(it){var lv=levels[it.qid]||0;tiers+=lv;if(lv>=5)mastered++;});
+    var unab=flat.filter(isUnab);
+    var xp=totalXP(),nxt=null;
+    for(var i=0;i<RANKS.length;i++){if(RANKS[i][0]>xp){nxt=RANKS[i];break;}}
+    el.innerHTML='<h3>Archive statistics — '+esc(edition.label||activeKey)+'</h3>'+
+      '<p class="stat-head">'+done.length+' of '+flat.length+' chronicled ('+(flat.length?Math.round(done.length/flat.length*100):0)+'%) · rank <b>'+esc(rankFor(xp))+'</b>'+
+      (nxt?(' · '+(nxt[0]-xp)+' tier'+((nxt[0]-xp)===1?'':'s')+' to <b>'+esc(nxt[1])+'</b>'):' · top rank held')+'</p>'+
+      '<div class="stat-cols">'+
+      '<div class="stat-block"><h4>By type</h4>'+kindHtml+'</div>'+
+      '<div class="stat-block"><h4>By era</h4>'+eraHtml+'</div>'+
+      '<div class="stat-block"><h4>By path</h4>'+(function(){var h="";(PATHS[activeKey]||[]).forEach(function(p){var pr=pathProgress(p);h+=bar(p.title,pr.done,pr.total);});return h||'<div class="stat-row"><span>No paths yet</span></div>';})()+'</div>'+
+      '<div class="stat-block"><h4>Trials & audio</h4>'+
+        bar("Trials mastered",mastered,banks.length)+
+        bar("Tiers cleared",tiers,banks.length*5)+
+        bar("Unabridged read",unab.filter(function(it){return state[it.id];}).length,unab.length)+
+      '</div></div>';
+  }
+
+  function rowEl(it){
+    var row=document.createElement("div");row.className="row"+(state[it.id]?" done":"");
+    var main=document.createElement("div");main.className="row-main";
+
+    var cb=document.createElement("input");cb.type="checkbox";cb.className="cb";cb.checked=!!state[it.id];
+    cb.setAttribute("aria-label",it.t);
+    cb.addEventListener("change",function(){
+      if(cb.checked)state[it.id]=true;else delete state[it.id];
+      syncShared(it,cb.checked);
+      row.classList.toggle("done",cb.checked);save();
+      if((hideDone&&cb.checked)||view==="paths"){var sy=window.scrollY;render();scrollSafe(0,sy);return;}
+      meter();eraProg();updateRank();if(statsOpen)renderStats();
+      if(view==="flow")render(); // flow nodes are live meters
+    });
+
+    var yr=document.createElement("div");yr.className="yr";yr.textContent=it.y;
+
+    var title=document.createElement("div");title.className="title";
+    var html=esc(it.t);
+    if(it.series){html+=' <span class="series">— '+esc(it.series)+
+      (it.sn?' <b class="sn" title="'+(it.st?('Book '+it.sn+' of '+it.st+' in '+esc(it.series)):('Book '+it.sn))+'">#'+it.sn+(it.st?' / '+it.st:'')+'</b>':'')+'</span>';}
+    if(view!=="timeline"&&eraNames[it.id])html+='<span class="era-tag">'+esc(eraNames[it.id])+'</span>';
+    html+=' <span class="expand">'+(open[it.id]?"▴":"▾")+'</span>';
+    if(it.n)html+='<span class="note">'+esc(it.n)+'</span>';
+    title.innerHTML=html;
+    title.addEventListener("click",function(){open[it.id]=!open[it.id];render();});
+
+    var badges=document.createElement("div");badges.className="badges";
+    var bh='<span class="badge b-'+it.k+'">'+KIND[it.k]+'</span>';
+    if(it._added)bh='<span class="badge b-added" title="Your own entry">Yours</span>'+bh;
+    if(it.shared)bh+='<span class="badge b-shared" title="In both Legends and Canon — completion is linked across tabs">⇄ Both</span>';
+    if(it.audio&&it.audio!=="na"&&AUDIO[it.audio]){var a=AUDIO[it.audio];
+      /* A status with a known expiry has to say so on the badge, not only in
+         the evidence. "Abridged only" reads as permanent, and for the
+         original-trilogy novelizations it is true only until 2 February 2027. */
+      bh+='<span class="badge '+a[1]+(it.aeta?' has-eta':'')+'" title="'+a[2]+
+        (it.aeta?' — an unabridged edition is announced for '+esc(etaLong(it.aeta)):'')+'">'+
+        a[0]+(it.aeta?' · until '+esc(etaShort(it.aeta)):'')+'</span>';}
+    if(hasQuiz(it)){var lv=levels[it.qid]||0;bh+='<span class="lv-badge'+(lv>=5?' maxed':'')+'" title="Knowledge trial — '+lv+' of 5 tiers cleared">'+starStr(lv)+'</span>';}
+    badges.innerHTML=bh;
+
+    main.appendChild(cb);main.appendChild(yr);main.appendChild(title);main.appendChild(badges);
+    row.appendChild(main);
+
+    if(open[it.id]){
+      var syn=document.createElement("div");syn.className="syn";
+      var txt=it.syn?('<span>'+esc(it.syn)+'</span>'):'<span class="pending">Synopsis not written yet — coming in a later pass.</span>';
+      if(it.sn&&it.series)txt='<div class="series-line">Book '+it.sn+(it.st?' of '+it.st:'')+' — '+esc(it.series)+'</div>'+txt;
+      var aline="";
+      /* Where the audio flag was established rather than inherited, show where
+         it came from. A status line that cannot be checked is an assertion; one
+         with its source beside it is a claim a reader can audit. */
+      if(it.audio&&it.audio!=="na"&&AUDIO[it.audio])aline='<div class="audio-line">'+AUDIO[it.audio][2]+
+        (it.aeta?'<span class="eta"> — at this time. An unabridged edition is announced for '+esc(etaLong(it.aeta))+'.</span>':'')+
+        (it.asrc?' <a class="asrc" href="'+esc(it.asrc)+'" target="_blank" rel="noopener">source</a>':'')+'</div>';
+      syn.innerHTML=txt+aline;
+      if(it.cover){var cv=document.createElement("img");cv.className="coverimg";cv.loading="lazy";
+        cv.alt="Cover: "+it.t;cv.src=it.cover;cv.onerror=function(){cv.remove();};
+        syn.insertBefore(cv,syn.firstChild);}
+      if(hasQuiz(it))syn.appendChild(quizPanel(it));
+      var tools=document.createElement("div");tools.className="row-tools";
+      var eb=document.createElement("button");eb.className="mini";eb.textContent="✎ Edit";
+      eb.addEventListener("click",function(e){e.stopPropagation();openEditor(it);});
+      tools.appendChild(eb);
+      if(it._added){var db=document.createElement("button");db.className="mini danger";db.textContent="🗑 Delete";
+        db.addEventListener("click",function(e){e.stopPropagation();deleteAddition(it.id);});tools.appendChild(db);}
+      syn.appendChild(tools);
+      row.appendChild(syn);
+    }
+    return row;
+  }
+
+  function quizPanel(it){
+    var qid=it.qid, all=QUIZ[qid], lvl=levels[qid]||0, MAX=5;
+    var wrap=document.createElement("div");wrap.className="quiz";
+    var h=document.createElement("h4");h.textContent="Knowledge trial";wrap.appendChild(h);
+
+    if(lvl>=MAX){
+      var m=document.createElement("div");m.className="mastered";
+      m.textContent="✦ Mastered — all five tiers cleared. Grand Master of this title.";
+      wrap.appendChild(m);return wrap;
+    }
+    var target=lvl+1, tierName=TIERS[target-1];
+    var meta=document.createElement("div");meta.className="meta";
+    meta.textContent="Level "+lvl+" / 5 · next trial: "+tierName+" (tier "+target+")";
+    wrap.appendChild(meta);
+
+    if(!quizOpen[qid]){
+      var b=document.createElement("button");b.className="act";b.textContent="Begin "+tierName+" trial";
+      b.addEventListener("click",function(){quizOpen[qid]=true;quizAns[qid]={};quizResult[qid]=null;shuffleTier(qid,target);render();});
+      wrap.appendChild(b);return wrap;
+    }
+
+    var qs=all.filter(function(q){return q.d===target;});
+    var submitted=(quizResult[qid]===true||quizResult[qid]===false);
+    qs.forEach(function(q,qi){
+      var qd=document.createElement("div");qd.className="q";
+      var p=document.createElement("p");p.textContent=(qi+1)+". "+q.q;qd.appendChild(p);
+      var ord=(quizOrder[qid]&&quizOrder[qid][qi])||q.c.map(function(_,i){return i;});
+      ord.forEach(function(oi){
+        var opt=q.c[oi];
+        var o=document.createElement("div");o.textContent=opt;o.className="opt";
+        var sel=quizAns[qid][qi]===oi;
+        if(submitted){
+          if(oi===q.a)o.className="opt right";
+          else if(sel)o.className="opt wrong";
+        }else if(sel){o.className="opt sel";}
+        if(!submitted){
+          o.tabIndex=0;o.setAttribute("role","button");o.setAttribute("aria-pressed",sel?"true":"false");
+          var pick=function(){quizAns[qid][qi]=oi;render();};
+          o.addEventListener("click",pick);
+          o.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();pick();}});
+        }
+        qd.appendChild(o);
+      });
+      wrap.appendChild(qd);
+    });
+
+    if(!submitted){
+      var sb=document.createElement("button");sb.className="act";sb.textContent="Submit answers";
+      sb.addEventListener("click",function(){
+        var ok=qs.every(function(q,qi){return quizAns[qid][qi]===q.a;});
+        quizResult[qid]=ok;
+        if(ok){levels[qid]=target;saveLevels();}
+        render();
+      });
+      var cx=document.createElement("button");cx.className="ghost2";cx.textContent="Cancel";
+      cx.addEventListener("click",function(){quizOpen[qid]=false;render();});
+      wrap.appendChild(sb);wrap.appendChild(cx);
+    }else{
+      var v=document.createElement("div");
+      if(quizResult[qid]){
+        v.className="verdict pass";
+        v.textContent="✦ Passed — Level "+target+" ("+tierName+") earned"+(target>=MAX?" · title mastered!":"!");
+        wrap.appendChild(v);
+        var nx=document.createElement("button");nx.className="act";
+        nx.textContent=target>=MAX?"Done":"Continue";
+        nx.addEventListener("click",function(){quizOpen[qid]=false;quizResult[qid]=null;quizAns[qid]={};render();});
+        wrap.appendChild(nx);
+      }else{
+        v.className="verdict fail";v.textContent="Not quite — the correct answers are highlighted. Try again.";
+        wrap.appendChild(v);
+        var rt=document.createElement("button");rt.className="act";rt.textContent="Try again";
+        rt.addEventListener("click",function(){quizAns[qid]={};quizResult[qid]=null;shuffleTier(qid,target);render();});
+        wrap.appendChild(rt);
+      }
+    }
+    return wrap;
+  }
+
+  function totals(){var t=0,d=0;DATA.forEach(function(e){e.items.forEach(function(it){t++;if(state[it.id])d++;});});return{t:t,d:d};}
+  function meter(){var x=totals();var p=x.t?Math.round(x.d/x.t*100):0;
+    document.getElementById("meterFill").style.width=p+"%";
+    document.getElementById("meterCount").textContent=x.d+" of "+x.t+" works";
+    document.getElementById("meterPct").textContent=p+"%";}
+  function eraProg(){document.querySelectorAll(".era").forEach(function(sec){
+    var items=groupReg[sec.getAttribute("data-key")];if(!items)return;
+    var d=items.filter(function(it){return state[it.id];}).length;
+    var p=sec.querySelector(".era-prog");if(p)p.textContent=d+"/"+items.length;
+    var bar=sec.querySelector(".era-bar i");if(bar)bar.style.width=(items.length?Math.round(d/items.length*100):0)+"%";});}
+  function quizXP(){var x=0;for(var k in levels){x+=(levels[k]||0);}return x;}
+  function completedPaths(){var list=PATHS[activeKey]||[],n=0;
+    list.forEach(function(p){var pr=pathProgress(p);if(pr.total&&pr.done===pr.total)n++;});return n;}
+  // Rank XP = quiz tiers mastered + 2 per fully-walked reading path.
+  function totalXP(){return quizXP()+2*completedPaths();}
+  function rankFor(xp){var r=RANKS[0][1];for(var i=0;i<RANKS.length;i++){if(xp>=RANKS[i][0])r=RANKS[i][1];}return r;}
+  function updateRank(){var xp=totalXP(),q=quizXP(),pw=completedPaths();
+    var el=document.getElementById("rankline");
+    if(el)el.innerHTML='Archivist rank — <b>'+rankFor(xp)+'</b> · '+q+' tier'+(q===1?'':'s')+' mastered'+
+      (pw?(' · '+pw+' path'+(pw===1?'':'s')+' walked'):'');}
+
+  document.querySelectorAll(".b-toggle").forEach(function(btn){
+    btn.addEventListener("click",function(){var k=btn.dataset.k;filters[k]=!filters[k];
+      btn.setAttribute("aria-pressed",String(filters[k]));savePrefs();render();});});
+  document.getElementById("audioOnly").addEventListener("click",function(){
+    audioOnly=!audioOnly;this.setAttribute("aria-pressed",String(audioOnly));savePrefs();render();});
+  document.getElementById("trialOnly").addEventListener("click",function(){
+    trialOnly=!trialOnly;this.setAttribute("aria-pressed",String(trialOnly));savePrefs();render();});
+  document.getElementById("hideDone").addEventListener("click",function(){
+    hideDone=!hideDone;this.setAttribute("aria-pressed",String(hideDone));
+    this.textContent=hideDone?"Show done":"Hide done";savePrefs();render();});
+  document.getElementById("expandAll").addEventListener("click",function(){
+    allCollapsed=!allCollapsed;lastKeys.forEach(function(k){collapsed[k]=allCollapsed;});
+    this.textContent=allCollapsed?"Expand all":"Collapse all";render();});
+  document.querySelectorAll(".vtab").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      view=btn.dataset.v;allCollapsed=false;
+      document.getElementById("expandAll").textContent="Collapse all";
+      document.querySelectorAll(".vtab").forEach(function(b){b.setAttribute("aria-selected",String(b===btn));});
+      savePrefs();render();scrollSafe(0,0);});});
+  document.getElementById("statsBtn").addEventListener("click",function(){
+    statsOpen=!statsOpen;this.setAttribute("aria-pressed",String(statsOpen));renderStats();});
+  var denBtn=document.getElementById("densityBtn");
+  denBtn.addEventListener("click",function(){
+    density=!density;document.body.classList.toggle("compact",density);
+    denBtn.setAttribute("aria-pressed",String(density));
+    denBtn.textContent=density?"≡ Comfortable":"≡ Compact";savePrefs();});
+  document.getElementById("search").addEventListener("input",function(){query=this.value.trim().toLowerCase();render();});
+  // "/" jumps to search from anywhere; Esc clears it.
+  document.addEventListener("keydown",function(e){
+    var tag=(document.activeElement&&document.activeElement.tagName)||"";
+    var typing=tag==="INPUT"||tag==="TEXTAREA"||tag==="SELECT";
+    var s=document.getElementById("search");
+    if(e.key==="/"&&!typing){e.preventDefault();s.focus();s.select();}
+    else if(e.key==="Escape"&&document.activeElement===s&&s.value){s.value="";query="";render();}
+  });
+  // Restore saved presentation preferences.
+  loadPrefs();
+  document.body.classList.toggle("compact",density);
+  denBtn.setAttribute("aria-pressed",String(density));
+  denBtn.textContent=density?"≡ Comfortable":"≡ Compact";
+  document.querySelectorAll(".vtab").forEach(function(b){b.setAttribute("aria-selected",String(b.dataset.v===view));});
+  document.querySelectorAll(".b-toggle").forEach(function(b){b.setAttribute("aria-pressed",String(!!filters[b.dataset.k]));});
+  document.getElementById("audioOnly").setAttribute("aria-pressed",String(audioOnly));
+  document.getElementById("trialOnly").setAttribute("aria-pressed",String(trialOnly));
+  var hd=document.getElementById("hideDone");
+  hd.setAttribute("aria-pressed",String(hideDone));hd.textContent=hideDone?"Show done":"Hide done";
+  var snBtn=document.getElementById("syncNow");if(snBtn)snBtn.addEventListener("click",syncNow);
+
+  // Export the personal layer as a fresh user-data.js to commit to Git.
+  function buildUserData(){
+    if(ulayer){ulayer.progress.checks=state;ulayer.progress.levels=levels;}
+    var obj={profile:(USER&&USER.profile)||{label:""},editions:(USER&&USER.editions)||{}};
+    return "/* Star Wars catalog — personal layer, both editions (exported "+new Date().toISOString().slice(0,10)+").\n"+
+           "   Holds your Legends and Canon progress, edits, and additions. Load it back\n"+
+           "   any time with → Load from file. */\n\n"+
+           "window.SWUSER = "+JSON.stringify(obj,null,2)+";\n";
+  }
+  function downloadText(name,text){
+    try{
+      var blob=new Blob([text],{type:"text/javascript"});
+      var url=URL.createObjectURL(blob);
+      var a=document.createElement("a");a.href=url;a.download=name;
+      document.body.appendChild(a);a.click();
+      setTimeout(function(){URL.revokeObjectURL(url);a.remove();},0);
+      return true;
+    }catch(e){return false;}
+  }
+  var exBtn=document.getElementById("exportBtn");
+  if(exBtn)exBtn.addEventListener("click",function(){
+    var ok=downloadText("user-data.js",buildUserData());
+    var was=exBtn.textContent;exBtn.textContent=ok?"⤓ Saved":"⤓ Failed";
+    setTimeout(function(){exBtn.textContent=was;},1600);
+  });
+
+  // Load a complete user-data.js from disk — progress, label, overrides, and
+  // additions — and make it stick locally. GUI-only; no backend.
+  function parseUserFile(text){
+    // Imported files are NEVER executed — the object literal is extracted and
+    // JSON-parsed only. Our exports write JSON.stringify output, so this
+    // round-trips exactly; hand-edited files must stay JSON-compatible.
+    try{var a=text.indexOf("{"),b=text.lastIndexOf("}");if(a>=0&&b>a)return JSON.parse(text.slice(a,b+1));}catch(e){}
+    return null;
+  }
+  function flashImport(msg){var b=document.getElementById("importBtn");if(b){var w=b.textContent;b.textContent=msg;setTimeout(function(){b.textContent=w;},1600);}}
+  function loadUserFile(obj){
+    if(!obj||typeof obj!=="object"){flashImport("⚠ Bad file");return;}
+    USER=obj;
+    ensureSchema();                    // accepts both new (editions) and old (flat) files
+    reconcileShared();                 // keep shared titles consistent across editions
+    setEdition(activeKey);             // rebuild with this edition's overrides/additions + progress
+    persistLocal();                    // the loaded file becomes the saved local layer
+    if(isRemote()){clearTimeout(saveTimer);remoteSave();}
+    render();flashImport("✓ Loaded");
+  }
+  function readFile(file){var r=new FileReader();r.onload=function(){loadUserFile(parseUserFile(String(r.result)));};r.readAsText(file);}
+  var imBtn=document.getElementById("importBtn"),imFile=document.getElementById("importFile");
+  if(imBtn&&imFile){
+    imBtn.addEventListener("click",function(){imFile.click();});
+    imFile.addEventListener("change",function(){if(imFile.files&&imFile.files[0])readFile(imFile.files[0]);imFile.value="";});
+  }
+  window.addEventListener("dragover",function(e){e.preventDefault();});
+  window.addEventListener("drop",function(e){e.preventDefault();
+    if(e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files[0])readFile(e.dataTransfer.files[0]);});
+
+  // --- in-app entry editor: catalog edits become overrides; new ones become additions ---
+  var ed={mode:"edit",id:null,isAdd:false};
+  function byId(id){return document.getElementById(id);}
+  function setFields(o){o=o||{};byId("f-t").value=o.t||"";byId("f-y").value=o.y||"";byId("f-series").value=o.series||"";
+    byId("f-sn").value=o.sn||"";byId("f-st").value=o.st||"";byId("f-cover").value=o.cover||"";byId("coverStatus").textContent="";byId("coverPreview").style.display="none";
+    byId("f-n").value=o.n||"";byId("f-syn").value=o.syn||"";byId("f-k").value=o.k||"novel";byId("f-audio").value=o.audio||"na";}
+  function eraOf(id){for(var i=0;i<DATA.length;i++)for(var j=0;j<DATA[i].items.length;j++)if(DATA[i].items[j].id===id)return DATA[i].era;return null;}
+  function openEditor(it){
+    var add=!it; ed.mode=add?"add":"edit"; ed.id=add?null:it.id; ed.isAdd=add?true:!!it._added;
+    byId("editorTitle").textContent=add?"Add your own entry":(it._added?"Edit your entry":"Edit entry");
+    byId("f-era").innerHTML=DATA.map(function(e){return '<option>'+e.era.replace(/</g,"&lt;")+'</option>';}).join("");
+    var snames={};DATA.forEach(function(e){e.items.forEach(function(x){if(x.series)snames[x.series]=1;});});
+    byId("seriesList").innerHTML=Object.keys(snames).sort().map(function(nm){return '<option value="'+nm.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")+'">';}).join("");
+    var showEra=add||(it&&it._added);
+    byId("f-era-wrap").hidden=!showEra;
+    if(add){setFields({});byId("f-era").value=DATA[0]&&DATA[0].era;}
+    else{setFields(it);if(showEra)byId("f-era").value=eraOf(it.id)||(DATA[0]&&DATA[0].era);}
+    byId("editorReset").hidden=add||it._added||!(ulayer.overrides&&ulayer.overrides[it.id]);
+    byId("editorDelete").hidden=!(it&&it._added);
+    byId("editorBackdrop").hidden=false;byId("f-t").style.borderColor="";byId("f-t").focus();
+  }
+  function closeEditor(){byId("editorBackdrop").hidden=true;}
+  function readForm(){return {t:byId("f-t").value.trim(),y:byId("f-y").value.trim(),series:byId("f-series").value.trim(),
+    sn:parseInt(byId("f-sn").value,10)||0,st:parseInt(byId("f-st").value,10)||0,
+    k:byId("f-k").value,audio:byId("f-audio").value,n:byId("f-n").value.trim(),syn:byId("f-syn").value.trim(),cover:byId("f-cover").value.trim()};}
+  function uniqueId(base){var taken={};DATA.forEach(function(e){e.items.forEach(function(it){taken[it.id]=true;});});
+    (ulayer.additions||[]).forEach(function(a){if(a.id)taken[a.id]=true;});var u=base,n=2;while(taken[u])u=base+"-"+(n++);return u;}
+  function commitEditor(){
+    var f=readForm(); if(!f.t){byId("f-t").style.borderColor="#c2596a";byId("f-t").focus();return;}
+    if(!ulayer.overrides)ulayer.overrides={}; if(!ulayer.additions)ulayer.additions=[];
+    if(ed.mode==="add"){
+      var a={id:uniqueId("my-"+(slug(f.t)||"entry")),era:byId("f-era").value,t:f.t,y:f.y,k:f.k,audio:f.audio,syn:f.syn};
+      if(f.series)a.series=f.series; if(f.sn>0)a.sn=f.sn; if(f.st>0)a.st=f.st; if(f.n)a.n=f.n; if(f.cover)a.cover=f.cover; ulayer.additions.push(a);
+    }else if(ed.isAdd){
+      for(var i=0;i<ulayer.additions.length;i++){if(ulayer.additions[i].id===ed.id){
+        var na={id:ed.id,era:byId("f-era").value,t:f.t,y:f.y,k:f.k,audio:f.audio,syn:f.syn};
+        if(f.series)na.series=f.series; if(f.sn>0)na.sn=f.sn; if(f.st>0)na.st=f.st; if(f.n)na.n=f.n; if(f.cover)na.cover=f.cover; ulayer.additions[i]=na; break;}}
+    }else{
+      var baseItem=null; BASE.forEach(function(e){e.items.forEach(function(it){if(it.id===ed.id)baseItem=it;});});
+      var ov={}; ["t","y","series","k","audio","n","syn","cover"].forEach(function(key){
+        var nv=f[key]||""; var bv=(baseItem&&baseItem[key]!=null)?baseItem[key]:"";
+        if(nv!==bv)ov[key]=nv;});
+      ["sn","st"].forEach(function(key){
+        var nv=f[key]||0; var bv=(baseItem&&baseItem[key])||0;
+        if(nv!==bv)ov[key]=nv>0?nv:null;});
+      if(Object.keys(ov).length)ulayer.overrides[ed.id]=ov; else delete ulayer.overrides[ed.id];
+    }
+    persistLocal();applyUser();render();closeEditor();
+  }
+  function resetOverride(){if(ulayer.overrides)delete ulayer.overrides[ed.id];persistLocal();applyUser();render();closeEditor();}
+  function deleteAddition(id){if(!id)return;ulayer.additions=(ulayer.additions||[]).filter(function(a){return a.id!==id;});
+    delete state[id];persistLocal();applyUser();render();closeEditor();}
+  byId("editorSave").addEventListener("click",commitEditor);
+  byId("editorCancel").addEventListener("click",closeEditor);
+  // Cover helpers: covers are personal-layer only — the base catalog ships none.
+  byId("coverWeb").addEventListener("click",function(){
+    var t=byId("f-t").value.trim();if(!t)return;
+    try{window.open("https://www.google.com/search?tbm=isch&q="+encodeURIComponent('"'+t+'" star wars cover'),"_blank");}catch(e){}});
+  /* --- cover embedding: fetched by YOUR browser, compressed, stored as a
+     data-URI in your personal layer. Self-contained; travels with sync/export. --- */
+  function embedBlob(blob,cb){
+    var settled=false;function fin(v){if(settled)return;settled=true;cb(v);}
+    var fr=new FileReader();
+    fr.onerror=function(){fin(null);};
+    fr.onload=function(){
+      var raw=String(fr.result||"");
+      if(raw.indexOf("data:")!==0)return fin(null);
+      // try a canvas downscale for size; fall back to the raw bytes (jsdom, odd formats)
+      try{
+        var ou=URL.createObjectURL(blob),img=new Image();
+        img.onload=function(){try{
+          var MAX=320,scale=Math.min(1,MAX/(img.height||MAX));
+          var c=document.createElement("canvas");
+          c.width=Math.max(1,Math.round((img.width||MAX)*scale));
+          c.height=Math.max(1,Math.round((img.height||MAX)*scale));
+          c.getContext("2d").drawImage(img,0,0,c.width,c.height);
+          var out=c.toDataURL("image/jpeg",0.82);
+          URL.revokeObjectURL(ou);
+          fin(out.indexOf("data:image")===0?out:raw);
+        }catch(e){URL.revokeObjectURL(ou);fin(raw);}};
+        img.onerror=function(){URL.revokeObjectURL(ou);fin(raw);};
+        img.src=ou;
+        setTimeout(function(){fin(raw);},(window.__embedTimeout!=null)?window.__embedTimeout:1500);
+      }catch(e){fin(raw);}
+    };
+    try{fr.readAsDataURL(blob);}catch(e){fin(null);}
+  }
+  function embedImage(url,cb){
+    try{fetch(url).then(function(r){if(!r.ok)throw 0;return r.blob();})
+      .then(function(b){embedBlob(b,cb);})
+      .catch(function(){cb(null);});}catch(e){cb(null);}
+  }
+  function setCover(id,uri){
+    var live=null;DATA.forEach(function(e){e.items.forEach(function(it){if(it.id===id)live=it;});});
+    if(live&&live._added){(ulayer.additions||[]).forEach(function(a2){if(a2.id===id)a2.cover=uri;});}
+    else{if(!ulayer.overrides)ulayer.overrides={};var ov=ulayer.overrides[id]||{};ov.cover=uri;ulayer.overrides[id]=ov;}
+    if(live)live.cover=uri;
+    persistLocal();
+  }
+  function kb(str){return Math.round(str.length/1024);}
+  byId("coverOL").addEventListener("click",function(){
+    var t=byId("f-t").value.trim(),st=byId("coverStatus"),pv=byId("coverPreview");
+    if(!t){st.textContent="Enter a title first.";return;}
+    st.textContent="Searching Open Library…";pv.style.display="none";
+    fetch("https://openlibrary.org/search.json?limit=5&title="+encodeURIComponent(t+" star wars"))
+      .then(function(r){return r.json();})
+      .then(function(j){
+        var doc=(j.docs||[]).filter(function(d){return d.cover_i;})[0];
+        if(!doc){st.textContent="No cover found there — try 🔎 or 📁.";return;}
+        var url="https://covers.openlibrary.org/b/id/"+doc.cover_i+"-M.jpg";
+        st.textContent="Found — embedding locally…";
+        embedImage(url,function(uri){
+          if(uri){byId("f-cover").value=uri;pv.src=uri;pv.style.display="inline-block";
+            st.textContent="Embedded locally ✓ ("+kb(uri)+" KB) — Save to keep it.";}
+          else{byId("f-cover").value="https://covers.openlibrary.org/b/id/"+doc.cover_i+"-L.jpg";
+            st.textContent="Couldn’t embed here — stored the link; 🖼 Covers can embed it later.";}});})
+      .catch(function(){st.textContent="Lookup failed (offline?). Paste a URL or use 📁.";});});
+  byId("coverEmbed").addEventListener("click",function(){
+    var u=byId("f-cover").value.trim(),st=byId("coverStatus"),pv=byId("coverPreview");
+    if(!u){st.textContent="Paste an image URL first.";return;}
+    if(u.indexOf("data:")===0){st.textContent="Already embedded ✓";return;}
+    st.textContent="Embedding…";
+    embedImage(u,function(uri){
+      if(uri){byId("f-cover").value=uri;pv.src=uri;pv.style.display="inline-block";
+        st.textContent="Embedded locally ✓ ("+kb(uri)+" KB) — Save to keep it.";}
+      else st.textContent="That host wouldn’t allow it — save it to disk and use 📁 From file.";});});
+  byId("coverFileBtn").addEventListener("click",function(){byId("coverFile").click();});
+  byId("coverFile").addEventListener("change",function(){
+    var f=this.files&&this.files[0];if(!f)return;
+    var st=byId("coverStatus"),pv=byId("coverPreview");
+    st.textContent="Embedding file…";
+    embedBlob(f,function(uri){
+      if(uri){byId("f-cover").value=uri;pv.src=uri;pv.style.display="inline-block";
+        st.textContent="Embedded locally ✓ ("+kb(uri)+" KB) — Save to keep it.";}
+      else st.textContent="Couldn’t read that file.";});
+    this.value="";});
+
+  /* --- cover matching: deterministic candidate scoring. No model anywhere —
+     normalize titles, demand real evidence (title identity, author hint,
+     Star Wars markers), and prefer a MISS over a wrong embed. Ambiguous
+     one-word titles carry author hints for disambiguation. --- */
+  var COVER_HINTS={ // entry id -> author surname (only where titles are generic)
+    "betrayal":"Allston","exile":"Allston","fury":"Allston",
+    "bloodlines":"Traviss","sacrifice":"Traviss","revelation":"Traviss",
+    "tempest":"Denning","inferno":"Denning","invincible":"Denning",
+    "outcast":"Allston","backlash":"Allston","conviction":"Allston",
+    "omen":"Golden","allies":"Golden","ascension":"Golden",
+    "abyss":"Denning","vortex":"Denning","apocalypse":"Denning",
+    "crucible":"Denning","traitor":"Stover"};
+  function normTitle(t){return String(t||"").toLowerCase()
+    .replace(/star wars[:,]?\s*/g,"").replace(/\(.*?\)/g,"")
+    .replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();}
+  function scoreCoverDoc(doc,wantTitle,hint){
+    if(!doc||!doc.cover_i)return -1;
+    var w2=normTitle(wantTitle),dt=normTitle(doc.title),sc=0;
+    if(dt===w2)sc+=4;else if(dt.indexOf(w2)===0||w2.indexOf(dt)===0)sc+=2;
+    else if(dt.indexOf(w2)>=0)sc+=1;
+    var hay=(String(doc.title||"")+" "+(doc.series||[]).join(" ")+" "+(doc.subject||[]).slice(0,20).join(" ")).toLowerCase();
+    if(hay.indexOf("star wars")>=0)sc+=1;
+    if(hint){var an=(doc.author_name||[]).join(" ").toLowerCase();
+      if(an.indexOf(hint.toLowerCase())>=0)sc+=3;else sc-=1;}
+    return sc;
+  }
+  window.__scoreCoverDoc=scoreCoverDoc; // exposed for the test suite
+  function bestCoverDoc(docs,wantTitle,hint){
+    var best=null,bs=-1;(docs||[]).forEach(function(dd){
+      var sc=scoreCoverDoc(dd,wantTitle,hint);if(sc>bs){bs=sc;best=dd;}});
+    var need=hint?4:3; // with a hint we demand the author agree
+    return (best&&bs>=need)?best:null;
+  }
+
+  /* --- covers manager: bulk embedding + layer export --- */
+  function coverStats(){
+    var emb=0,link=0,none=0,novelsMissing=0;
+    DATA.forEach(function(e){e.items.forEach(function(it){
+      if(it.cover&&it.cover.indexOf("data:")===0)emb++;
+      else if(it.cover)link++;
+      else{none++;if(it.k==="novel")novelsMissing++;}});});
+    return {emb:emb,link:link,none:none,novelsMissing:novelsMissing};
+  }
+  function coversRefresh(){
+    var c=coverStats(),size=kb(JSON.stringify(USER));
+    byId("coversCounts").innerHTML="<b>"+c.emb+"</b> embedded · <b>"+c.link+"</b> linked only · <b>"+c.none+"</b> without ("+c.novelsMissing+" novels) · layer ≈ <b>"+size+" KB</b>"+
+      (size>4000?' — <span style="color:#e0a35c">large; export regularly</span>':"");
+  }
+  function coversBatch(targets,job,label){
+    var st=byId("coversStatus"),i=0,okN=0,miss=0;
+    (function step(){
+      if(i>=targets.length){st.textContent=label+" done — "+okN+" embedded, "+miss+" not found.";coversRefresh();render();return;}
+      var it=targets[i++];
+      st.textContent=i+"/"+targets.length+" — "+it.t+"…";
+      job(it,function(good){good?okN++:miss++;
+        setTimeout(step,(window.__coverDelay!=null)?window.__coverDelay:300);});
+    })();
+  }
+  byId("coversBtn").addEventListener("click",function(){coversRefresh();byId("coversStatus").textContent="";byId("coversBackdrop").hidden=false;});
+  byId("coversClose").addEventListener("click",function(){byId("coversBackdrop").hidden=true;byId("coversGrid").hidden=true;});
+  function clearCover(id){
+    var live=null;DATA.forEach(function(e){e.items.forEach(function(it){if(it.id===id)live=it;});});
+    if(live&&live._added){(ulayer.additions||[]).forEach(function(a2){if(a2.id===id)delete a2.cover;});}
+    else if(ulayer.overrides&&ulayer.overrides[id]){delete ulayer.overrides[id].cover;
+      if(!Object.keys(ulayer.overrides[id]).length)delete ulayer.overrides[id];}
+    if(live)delete live.cover;
+    persistLocal();applyUser();
+  }
+  function renderCoverGrid(){
+    var g=byId("coversGrid");g.hidden=false;g.innerHTML="";
+    var any=false;
+    DATA.forEach(function(e){e.items.forEach(function(it){
+      if(!it.cover||it.cover.indexOf("data:")!==0)return;any=true;
+      var c=document.createElement("div");c.className="cg-cell";
+      var im=document.createElement("img");im.src=it.cover;im.alt=it.t;im.loading="lazy";
+      var t=document.createElement("div");t.className="cg-t";t.textContent=it.t;
+      var x=document.createElement("button");x.className="mini";x.textContent="✕ wrong";
+      x.title="Remove this cover — fix it from the entry's editor";
+      x.addEventListener("click",function(){clearCover(it.id);renderCoverGrid();coversRefresh();render();});
+      c.appendChild(im);c.appendChild(t);c.appendChild(x);g.appendChild(c);});});
+    if(!any)g.innerHTML='<div class="modal-note">Nothing embedded yet in this edition.</div>';
+  }
+  byId("coversReview").addEventListener("click",function(){
+    if(byId("coversGrid").hidden)renderCoverGrid();else byId("coversGrid").hidden=true;});
+  byId("coversExport").addEventListener("click",function(){downloadText("user-data.js",buildUserData());});
+  byId("coversAuto").addEventListener("click",function(){
+    var targets=[];DATA.forEach(function(e){e.items.forEach(function(it){if(it.k==="novel"&&!it.cover)targets.push(it);});});
+    if(!targets.length){byId("coversStatus").textContent="Every novel in this edition already has a cover. Switch tabs for the other continuity.";return;}
+    coversBatch(targets,function(it,done2){
+      var hint=COVER_HINTS[it.id];
+      var q="https://openlibrary.org/search.json?limit=10&title="+encodeURIComponent(it.t+" star wars")+
+        (hint?("&author="+encodeURIComponent(hint)):"");
+      fetch(q)
+        .then(function(r){return r.json();})
+        .then(function(j){var doc=bestCoverDoc(j.docs,it.t,hint);
+          if(!doc)return done2(false);
+          embedImage("https://covers.openlibrary.org/b/id/"+doc.cover_i+"-M.jpg",function(uri){
+            if(uri){setCover(it.id,uri);done2(true);}else done2(false);});})
+        .catch(function(){done2(false);});
+    },"Auto-find");});
+  byId("coversEmbedLinked").addEventListener("click",function(){
+    var targets=[];DATA.forEach(function(e){e.items.forEach(function(it){if(it.cover&&it.cover.indexOf("data:")!==0)targets.push(it);});});
+    if(!targets.length){byId("coversStatus").textContent="Nothing linked — everything with a cover is already embedded.";return;}
+    coversBatch(targets,function(it,done2){
+      embedImage(it.cover,function(uri){if(uri){setCover(it.id,uri);done2(true);}else done2(false);});
+    },"Embed linked");});
+  byId("editorReset").addEventListener("click",resetOverride);
+  byId("editorDelete").addEventListener("click",function(){if(ed.id)deleteAddition(ed.id);});
+  byId("editorBackdrop").addEventListener("click",function(e){if(e.target===byId("editorBackdrop"))closeEditor();});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!byId("editorBackdrop").hidden)closeEditor();});
+  var addBtn=byId("addEntryBtn");if(addBtn)addBtn.addEventListener("click",function(){openEditor(null);});
+
+  function switchEdition(key){if(key===activeKey)return;persistLocal();setEdition(key);render();}
+  function buildTabs(){
+    var tb=document.getElementById("tabbar");if(!tb)return;tb.innerHTML="";
+    EDITIONS.forEach(function(e){
+      var b=document.createElement("button");
+      b.className="tab";b.setAttribute("role","tab");b.setAttribute("data-ed",e.key);
+      b.setAttribute("aria-selected",e.key===activeKey?"true":"false");b.textContent=e.label;
+      b.addEventListener("click",function(){switchEdition(e.key);});
+      tb.appendChild(b);
+    });
+  }
+  function boot(){
+    establishLocal();
+    buildTabs();
+    if(isRemote()){setStatus("Connecting…","");remoteLoad().then(render);}
+    else{setStatus("Local only — not synced","local");render();}
+  }
+  var sBtn=document.getElementById("syncBtn"),sPanel=document.getElementById("syncPanel"),
+      sEnd=document.getElementById("syncEndpoint"),sTok=document.getElementById("syncToken");
+  if(sEnd)sEnd.value=cfg.endpoint||"/api/progress";
+  if(sTok)sTok.value=cfg.token||"";
+  if(sBtn)sBtn.addEventListener("click",function(){sPanel.hidden=!sPanel.hidden;});
+  var sSave=document.getElementById("syncSave");
+  if(sSave)sSave.addEventListener("click",function(){
+    cfg={endpoint:(sEnd.value||"").trim(),token:(sTok.value||"").trim()};
+    try{localStorage.setItem(CFGKEY,JSON.stringify(cfg));}catch(e){}
+    sPanel.hidden=true;boot();});
+  var sClear=document.getElementById("syncClear");
+  if(sClear)sClear.addEventListener("click",function(){
+    cfg={};try{localStorage.removeItem(CFGKEY);}catch(e){}
+    if(sTok)sTok.value="";sPanel.hidden=true;boot();});
+  boot();
+})();
+</script>
+<script>
+// PWA: offline cache + installability. Registers only when hosted over
+// https or localhost — the double-click file:// standalone skips this and
+// works exactly as before.
+if ("serviceWorker" in navigator &&
+    (location.protocol === "https:" || location.hostname === "localhost")) {
+  navigator.serviceWorker.register("sw.js").catch(function () {});
+}
+</script>
+</body>
+</html>

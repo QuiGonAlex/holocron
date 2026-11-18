@@ -1,0 +1,11 @@
+{
+  "name": "sw-legends",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Star Wars dual-continuity media archive - reconstructed package.json after reclaim #9 (original not mirrored)",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node test/run.js",
+    "package": "node scripts/package.js"
+  }
+}
