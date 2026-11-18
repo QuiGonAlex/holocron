@@ -5090,7 +5090,7 @@ window.SWPLACES = {
    "sec": "Ehosiq",
    "note": "Peaceful Togruta colony of 50,000 whose population is enslaved by the Zygerrians and shipped to the labor camp on Kadavo.",
    "works": [
-    "The Clone Wars — \"Slaves of the Republic\" story arc"
+    "The Clone Wars — \"Kidnapped\""
    ],
    "v": 1,
    "idxok": 1
@@ -5104,7 +5104,7 @@ window.SWPLACES = {
    "cont": "both",
    "src": "https://starwars.fandom.com/wiki/Kirtarkin/Legends",
    "sec": "Javin (Anoat)",
-   "note": "Smoggy, polluted Outer Rim world on the Corellian Trade Spine; customs checkpoint for the Twin Nebulae sectors and site of Imperial recycling depots.",
+   "note": "Smoggy, polluted Outer Rim world on the Corellian Trade Spine, serving mainly as a customs checkpoint for the Twin Nebulae sectors.",
    "works": [
     "Galactic Gazetteer: Hoth and the Greater Javin",
     "The Essential Atlas"
@@ -5133,7 +5133,7 @@ window.SWPLACES = {
    "cont": "both",
    "src": "https://www.starwars.com/star-wars-galaxy-map",
    "sec": "Hutt Space, Si'Klaata Cluster",
-   "note": "Homeworld of the Klatooinians, bound in ancient debt-servitude to the Hutts. Coordinate per the official DK Galaxy Map.",
+   "note": "Homeworld of the Klatooinians; in Legends, conquered by the Hutts before the Republic and bound to their service by the ancient Treaty of Vontor. Coordinate per the official DK Galaxy Map.",
    "works": [
     "The High Republic Adventures (2021) 7",
     "Fate of the Jedi: Allies",
@@ -5265,9 +5265,10 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "both",
    "src": "https://starwars.fandom.com/wiki/Kril%27Dor",
-   "note": "Mid Rim tibanna gas world near Uba; a New Republic covert operation seized its Imperial gas refinery platform there in 14 ABY.",
+   "note": "Mid Rim world in the Outer Jalor sector where tibanna gas was mined in the Empire's early years; in 14 ABY New Republic Intelligence found an Imperial tibanna platform there and moved against it.",
    "works": [
-    "Jedi Knight: Jedi Academy"
+    "Jedi Knight: Jedi Academy",
+    "Thrawn"
    ],
    "idxok": 1,
    "sec": "Outer Jalor",
@@ -5283,7 +5284,7 @@ window.SWPLACES = {
    "src": "https://starwars.archivum.wiki/article/Kriselist",
    "idxok": 1,
    "sec": "Wornal",
-   "note": "Mid Rim world of the Wornal sector, aligned with the Galactic Republic; known only from galactic map data, with no documented history.",
+   "note": "Mid Rim world of the Wornal sector, known only from galactic map data, with no documented history.",
    "v": 1
   },
   {
@@ -5316,7 +5317,7 @@ window.SWPLACES = {
    "sec": "Calaron",
    "note": "Homeworld of the Kubaz; the cantina informant Garindan (Long Snoot) hails from here.",
    "works": [
-    "From a Certain Point of View — \"The Secrets of Long Snoot\""
+    "From a Certain Point of View (mentioned)"
    ],
    "mapok": 1,
    "v": 1,
@@ -5346,7 +5347,7 @@ window.SWPLACES = {
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/Kwenn",
    "sec": "Kastolar",
-   "note": "Kwenn Space Station, a large commercial resupply and refueling hub on the Ootmian Pabol where the Mid Rim borders Hutt Space, worked by Imperial, Rebel and smuggler traffic alike.",
+   "note": "Mid Rim world in the Kastolar sector, orbited by Kwenn Space Station, which sat on the Ootmian Pabol at the Coreward edge of Hutt Space and served as the last major resupply and refuelling depot for ships bound for the Outer Rim.",
    "works": [
     "Tatooine Manhunt",
     "Graveyard of Alderaan",
@@ -5426,9 +5427,9 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "both",
    "src": "https://starwars.fandom.com/wiki/Lasan/Legends",
-   "note": "World settled by the Lasat and devastated in the Empire's Purge of Lasan, which killed most of its people; the species' true homeworld is Lira San.",
+   "note": "World settled by Lasat who left their ancestral home, Lira San; Imperial forces devastated it and killed most of its people.",
    "works": [
-    "Star Wars Rebels"
+    "Star Wars Rebels (mentioned)"
    ],
    "mapok": 1,
    "v": 1,
@@ -5456,7 +5457,7 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Leria_Kerlsil",
-   "note": "Small Core Worlds planet of some 300,000 people, the only known home of the life-witches, or Life-bearers; it opened its borders to refugees in 22 BBY.",
+   "note": "Core Worlds planet of some 300,000 people, the only known home of the Life-bearers, or life-witches; in 22 BBY it admitted Refugee Relief Movement settlers, but only affluent unmarried men.",
    "works": [
     "HoloNet News",
     "The Essential Atlas",

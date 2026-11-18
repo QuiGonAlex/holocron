@@ -1,6 +1,6 @@
 {
- "generated": "2026-09-08 (audit-24, wave 1)",
- "what": "Gazetteer records that nothing refuted but whose footing is thin. This file REPLACES data/weak-claims.json, which was lost with the container in reclaim #9; it is regenerated evidence, not the old list recovered. Coverage is the 306 records audited in wave 1 (batches 01-06, alphabetical Aakaash..Kirdo III) plus the 20 sampled at audit-23. Records after Kiros are NOT yet covered - batches 07-12 were not run.",
+ "generated": "2026-09-08 (audit-24, wave 1); extended 2026-11-18 onward (audit-25, wave 2)",
+ "what": "Gazetteer records that nothing refuted but whose footing is thin. This file REPLACES data/weak-claims.json, which was lost with the container in reclaim #9; it is regenerated evidence, not the old list recovered. Coverage is the 306 records audited in wave 1 (batches 01-06, alphabetical Aakaash..Kirdo III) plus the 20 sampled at audit-23. Audit-25 wave 2 extends coverage from Kiros onward batch by batch; records not yet reached by wave 2 are NOT yet covered.",
  "how": "Six independent reviewers briefed to refute, adjudicated by hand. WEAK means: nothing in the record was shown false, but it rests on a bare index line, a one-line stub, or a cited work whose appearance could not be confirmed because Wookieepedia 402d and no other authority carried the list. WEAK is NOT a defect and must not be treated as one.",
  "adjudicated_overrules": [
   {
@@ -320,6 +320,34 @@
    "batch": 6,
    "why": "Archivum canon: 'celestial body' in the Expansion Region / Trailing Sectors, N-16 — matches note and region. Appearances are map/picture-only (High Republic Adventures 1; Galactic Starcruiser viewscreen); kind=planet and sector 'Kira' not corroborated. Nothing refuted.",
    "source": "https://starwars.archivum.wiki/article/Kira"
+  },
+  {
+   "n": "Kooriva",
+   "cont": "both",
+   "batch": 7,
+   "why": "Canon side holds: archivum calls Kooriva an Inner Rim planet at M-14 represented in the Senate by Passel Argente (Tarkin first mention; Light of the Jedi mention only). The only citation is The Essential Atlas, for the Legends side, and no fetched page confirmed it. Nothing refuted.",
+   "source": "https://starwars.archivum.wiki/article/Kooriva"
+  },
+  {
+   "n": "Kothlis",
+   "cont": "legends",
+   "batch": 7,
+   "why": "jedipedia confirms Mid Rim, Bothan sector, R-14 and a Bothan colony, but says nothing of a spynet way-station, and its sources (X-Wing Alliance, Shadows of the Empire Sourcebook, Planets Guide, Essential Atlas appendix) do not include the Shadows of the Empire novel or comic or Rogue Leader. Those citations are unconfirmed, not refuted; Wookieepedia was not reached.",
+   "source": "https://www.jedipedia.net/wiki/Kothlis"
+  },
+  {
+   "n": "Kwenn",
+   "cont": "legends",
+   "batch": 7,
+   "why": "The station facts now in the note are confirmed by the Legends Kwenn Space Station article. The four citations (Tatooine Manhunt, Graveyard of Alderaan, Starfall, Dark Forces: Soldier for the Empire) could not be checked: the station article only summarises one adventure, and jedipedia's Kwenn page covers the canon world.",
+   "source": "https://starwars.fandom.com/wiki/Kwenn_Space_Station_system"
+  },
+  {
+   "n": "Leria Kerlsil",
+   "cont": "legends",
+   "batch": 7,
+   "why": "Note now matches Wookieepedia. Its Appearances and Sources sections came back empty in the fetch, so The Essential Atlas and Ambush at Corellia could not be confirmed. HoloNet News, the origin, calls it a Mid Rim world while the article says Core Worlds; the record follows the article.",
+   "source": "https://starwars.fandom.com/wiki/Leria_Kerlsil"
   }
  ]
 }
