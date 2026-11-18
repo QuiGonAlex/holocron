@@ -1,0 +1,675 @@
+[
+ {
+  "n": "Umbara",
+  "cont": "both",
+  "g": "P-10",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Ghost Nebula",
+  "src": "https://jedipedia.net/wiki/Umbara",
+  "note": "Sunless \"Shadow World\" of the pale, ultraviolet-sighted Umbarans; site of the costly Clone Wars ground campaign under the traitorous Pong Krell.",
+  "works": [
+   "Star Wars: The Clone Wars (TV series)"
+  ]
+ },
+ {
+  "n": "Utapau",
+  "cont": "both",
+  "g": "N-19",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Tarabba",
+  "src": "https://jedipedia.net/wiki/Utapau",
+  "note": "Sinkhole world where Obi-Wan Kenobi killed General Grievous; home of the Pau'ans and Utai.",
+  "works": [
+   "Episode III — Revenge of the Sith",
+   "Star Wars: The Clone Wars (TV series)"
+  ]
+ },
+ {
+  "n": "Uvena Prime",
+  "cont": "legends",
+  "g": "M-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Seswenna",
+  "src": "https://jedipedia.net/wiki/Uvena_Prime",
+  "note": "Forested homeworld of the isolationist Shistavanen in the Uvena system; conquered by the Empire, which enslaved or conscripted its people.",
+  "works": [
+   "Star Wars: Rebellion (video game)"
+  ],
+  "map": "Uvena"
+ },
+ {
+  "n": "Uveron",
+  "cont": "canon",
+  "g": "M-9",
+  "r": "Colonies",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Uveron",
+  "note": "Colonies world with a breathable atmosphere and the city of Uveron City, where Mon Mothma was kidnapped during a Rebel Alliance fundraising mission.",
+  "works": []
+ },
+ {
+  "n": "Uviuy Exen",
+  "cont": "legends",
+  "g": "L-9",
+  "r": "Colonies",
+  "k": "planet",
+  "sec": "Shwuy",
+  "src": "https://starwars.fandom.com/wiki/Uviuy_Exen/Legends",
+  "note": "Heavily populated world at the intersection of the Hydian Way and the Shwuy Exchange.",
+  "works": [
+   "The Essential Atlas"
+  ],
+  "map": "U. Exen"
+ },
+ {
+  "n": "Valo",
+  "cont": "canon",
+  "g": "N-19",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Rseik",
+  "src": "https://jedipedia.net/wiki/Valo",
+  "note": "Site of the Republic Fair, attacked by the Nihil in 231 BBY; later trapped within the Nihil's Occlusion Zone.",
+  "works": [
+   "The High Republic: The Rising Storm",
+   "The High Republic: Race to Crashpoint Tower",
+   "The High Republic: Escape from Valo"
+  ]
+ },
+ {
+  "n": "Vandelhelm",
+  "cont": "both",
+  "g": "M-15",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Epsi Collective",
+  "src": "https://starwars.archivum.wiki/article/Vandelhelm",
+  "note": "Mountainous desert world in the Expansion Region on the Rimma Trade Route, known for exporting rare metals, alloys and ores.",
+  "works": [
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Vanqor",
+  "cont": "canon",
+  "g": "R-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Sertar",
+  "src": "https://jedipedia.net/wiki/Vanqor",
+  "note": "Rocky, gundark-infested world where Obi-Wan Kenobi and Anakin Skywalker were stranded chasing Count Dooku, and where the Star Destroyer Endurance crashed after Boba Fett's attack on Mace Windu.",
+  "works": [
+   "Star Wars: The Clone Wars (TV series)"
+  ]
+ },
+ {
+  "n": "Vardos",
+  "cont": "canon",
+  "g": "L-9",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Vardos",
+  "note": "Imperial-loyal Core Worlds planet in the Jinata system, devastated by Operation: Cinder after the Emperor's death.",
+  "works": [
+   "Star Wars Battlefront II",
+   "Battlefront II: Inferno Squad"
+  ]
+ },
+ {
+  "n": "Vassek",
+  "cont": "both",
+  "g": "I-17",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Wazta",
+  "src": "https://starwars.archivum.wiki/article/Vassek",
+  "note": "Site of General Grievous's fortress on Vassek 3 during the Clone Wars.",
+  "works": [
+   "Star Wars: The Clone Wars"
+  ]
+ },
+ {
+  "n": "Vaynai",
+  "cont": "legends",
+  "g": "S-4",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Chorlian",
+  "src": "https://www.jedipedia.net/wiki/Vaynai",
+  "note": "Rainy archipelago world of shallow seas in the Chorlian sector, a resort where corrupt aristocrats and wealthy criminals keep private island estates.",
+  "works": []
+ },
+ {
+  "n": "Vergesso Asteroids",
+  "cont": "legends",
+  "g": "P-18",
+  "r": "Outer Rim",
+  "k": "cluster",
+  "sec": "Bajic sector",
+  "src": "https://jedipedia.net/wiki/Vergesso-Asteroiden",
+  "note": "Outer Rim asteroid field sheltering a Rebel and smuggler shipyard that Darth Vader's Death Squadron destroyed after Prince Xizor betrayed its location to the Emperor.",
+  "works": [
+   "Shadows of the Empire"
+  ]
+ },
+ {
+  "n": "Vetine",
+  "cont": "canon",
+  "g": "L-14",
+  "r": "Inner Rim",
+  "k": "planet",
+  "sec": "Merrick",
+  "src": "https://starwars.archivum.wiki/article/Vetine",
+  "note": "Imperial facility holding recovered Jedi Temple relics",
+  "works": [
+   "Shattered Empire #4"
+  ]
+ },
+ {
+  "n": "Vinsoth",
+  "cont": "both",
+  "g": "N-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Quelii",
+  "src": "https://starwars.archivum.wiki/article/Vinsoth",
+  "note": "Outer Rim homeworld of the Chevin and the Chev, whom the Chevin hold as slaves; its temperature and climate shift constantly.",
+  "works": [
+   "The New Essential Guide to Alien Species",
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Virgillia",
+  "cont": "legends",
+  "g": "I-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Koradin",
+  "src": "https://starwars.archivum.wiki/article/Virgillia",
+  "note": "Outer Rim world circled by a forested moon; its Empire-aligned government lost a civil war to the Virgillian Free Alignment, which sided with the Rebel Alliance.",
+  "works": [
+   "The Essential Atlas",
+   "The Essential Guide to Warfare",
+   "Star Wars: Edge of the Empire Core Rulebook",
+   "Star Wars: Age of Rebellion Core Rulebook",
+   "Star Wars: Force and Destiny Core Rulebook"
+  ]
+ },
+ {
+  "n": "Vjun",
+  "cont": "legends",
+  "g": "Q-6",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Nuiri",
+  "src": "https://jedipedia.net/wiki/Vjun",
+  "note": "Acid-rain world where Darth Vader built the fortress Bast Castle.",
+  "works": [
+   "Dark Empire II",
+   "Star Wars Jedi Knight: Jedi Academy",
+   "Yoda: Dark Rendezvous"
+  ]
+ },
+ {
+  "n": "Vondarc",
+  "cont": "both",
+  "g": "M-16",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Var Hagen",
+  "src": "https://starwars.archivum.wiki/article/Vondarc",
+  "note": "Mid Rim world on the Rimma Trade Route; its capital Vonport was a busy traffic hub, and the crew of the Uhumele called there searching for the Jedi Dass Jennir.",
+  "works": [
+   "Dark Times",
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Voss",
+  "cont": "legends",
+  "g": "S-6",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Allied Tion",
+  "src": "https://jedipedia.net/wiki/Voss_(Planet)",
+  "note": "Rocky, lightly forested world of the Mystic-led Voss and the warlike Gormak, courted by both Republic and Empire.",
+  "works": [
+   "Star Wars: The Old Republic"
+  ]
+ },
+ {
+  "n": "Vrogas Vas",
+  "cont": "canon",
+  "g": "O-19",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Sujimis",
+  "src": "https://jedipedia.net/wiki/Vrogas_Vas",
+  "note": "Barren world with a ruined Jedi temple and a Rebel Alliance base; site of the Battle of Vrogas Vas, where a downed Darth Vader fought both Rebel forces and his cyborg rival Karbin.",
+  "works": [
+   "Darth Vader (2015 Marvel comics series)"
+  ]
+ },
+ {
+  "n": "Vulpter",
+  "cont": "both",
+  "g": "L-10",
+  "r": "Deep Core",
+  "k": "planet",
+  "src": "https://jedipedia.net/wiki/Vulpter",
+  "note": "Deep Core world buried under waste and factories; homeworld of the tusked, snouted Vulptereens.",
+  "works": [
+   "Inside the Worlds of Star Wars: Episode I",
+   "Legacy of the Force: Sacrifice"
+  ]
+ },
+ {
+  "n": "Vuma",
+  "cont": "legends",
+  "g": "M-10",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://www.jedipedia.net/wiki/Vuma-System",
+  "note": "Core Worlds world lying on the Corellian Run; beyond its position on that route very little about it is recorded.",
+  "works": [
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Vurdon Ka",
+  "cont": "canon",
+  "g": "M-9",
+  "r": "Inner Rim",
+  "k": "planet",
+  "sec": "Darlonn",
+  "src": "https://starwars.archivum.wiki/article/Vurdon_Ka",
+  "note": "Original homeworld of the Vuvrian species, an Inner Rim world lying near the Perlemian Trade Route between Castell and Chazwa.",
+  "works": []
+ },
+ {
+  "n": "Wasskah",
+  "cont": "canon",
+  "g": "P-9",
+  "r": "Mid Rim",
+  "k": "moon",
+  "sec": "Mytaranor sector",
+  "src": "https://starwars.fandom.com/wiki/Wasskah",
+  "note": "Forest moon of Trandosha where Trandoshans hunted captured younglings; Ahsoka Tano was held and escaped here.",
+  "works": [
+   "Star Wars: The Clone Wars (TV series)"
+  ]
+ },
+ {
+  "n": "Wayland",
+  "cont": "both",
+  "g": "N-7",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Ojoster",
+  "src": "https://jedipedia.net/wiki/Wayland",
+  "note": "Forested world hiding Mount Tantiss, the Emperor's secret storehouse and cloning facility, in both continuities.",
+  "works": [
+   "Heir to the Empire (The Thrawn Trilogy)",
+   "Star Wars: The Bad Batch"
+  ]
+ },
+ {
+  "n": "Waymancy",
+  "cont": "legends",
+  "g": "K-8",
+  "r": "Inner Rim",
+  "k": "station",
+  "src": "https://starwars.archivum.wiki/article/Waymancy_system",
+  "note": "the 7811 BBY Waymancy Storm left a hyperspace sinkhole here",
+  "works": [
+   "The Essential Guide to Warfare"
+  ]
+ },
+ {
+  "n": "Woostri",
+  "cont": "both",
+  "g": "M-16",
+  "r": "Expansion Region",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Woostri/Legends",
+  "note": "Ocean-covered Expansion Region world of the Woostoids, known for automated cities, white-sand beaches and a vast HoloScan database.",
+  "works": [
+   "Star Wars: Rebellion"
+  ]
+ },
+ {
+  "n": "Wor Tandell",
+  "cont": "both",
+  "g": "K-9",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Dolomar",
+  "src": "https://starwars.fandom.com/wiki/Wor_Tandell/Legends",
+  "note": "Core Worlds jungle world in the Dolomar sector, capital Gantra Lea; the assassination of its Imperial governor Lord Cuvir led the medical droid 2-1B to join the Rebellion.",
+  "works": [
+   "Galaxy Guide 3: The Empire Strikes Back",
+   "The Complete Star Wars Encyclopedia",
+   "The Essential Atlas"
+  ],
+  "map": "Vor Tandell"
+ },
+ {
+  "n": "Wrea",
+  "cont": "both",
+  "g": "S-17",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Gaulus",
+  "src": "https://starwars.archivum.wiki/article/Wrea",
+  "note": "Cold ocean world of the aquatic Wrean, near the Smuggler's Run asteroid belt; site of the Partisan base where Saw Gerrera sheltered Jyn Erso.",
+  "works": [
+   "Rebel Rising",
+   "The High Republic: Into the Dark"
+  ]
+ },
+ {
+  "n": "Wroona",
+  "cont": "both",
+  "g": "L-15",
+  "r": "Inner Rim",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Wroona_system",
+  "note": "Inner Rim world on the Rimma Trade Route, homeworld of the blue-skinned near-human Wroonians.",
+  "works": [
+   "Choices of One",
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Wukkar",
+  "cont": "legends",
+  "g": "L-10",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Wukkar",
+  "note": "One of the most heavily populated Core Worlds, on the Corellian Run between Ixtlar and Kailor, and the setting of Han Solo's heist against the crime boss Avrak Villachor.",
+  "works": [
+   "Scoundrels",
+   "Dark Empire Sourcebook",
+   "The Complete Star Wars Encyclopedia",
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Xagobah",
+  "cont": "legends",
+  "g": "M-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Mayagil",
+  "src": "https://jedipedia.net/wiki/Xagobah",
+  "note": "Fungal forest world of the Xamster, seized by the Techno Union in 19 BBY, where Boba Fett infiltrated Wat Tambor's citadel Mazariyan during the Clone Wars.",
+  "works": [
+   "Boba Fett: A New Threat"
+  ]
+ },
+ {
+  "n": "Xala",
+  "cont": "canon",
+  "g": "H-14",
+  "r": "Wild Space",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Xala_system",
+  "note": "Wild Space world linked by hyperlane to Cermau; an Adventures in Wild Space setting.",
+  "works": [
+   "Adventures in Wild Space"
+  ]
+ },
+ {
+  "n": "Xorth",
+  "cont": "legends",
+  "g": "L-10",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Xorth",
+  "note": "Core Worlds agriworld of rich soil, famed for the galaxy's finest farrberries, at the crossing of the Agricultural Circuit and the Corellian Run.",
+  "works": [
+   "The Essential Atlas",
+   "The Essential Guide to Warfare"
+  ]
+ },
+ {
+  "n": "Yabol Opa",
+  "cont": "both",
+  "g": "M-9",
+  "r": "Colonies",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Yabol_Opa/Legends",
+  "note": "Colonies world on the Perlemian Trade Route whose university had spread across the entire planet by 22 BBY; it sided with Alsakan against Coruscant.",
+  "works": [
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Yag'Dhul",
+  "cont": "both",
+  "g": "L-14",
+  "r": "Inner Rim",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Yag%27Dhul",
+  "note": "Homeworld of the mathematically gifted Givin, a small dense world with extreme tides from three large moons; its orbital station was Rogue Squadron's base in the Bacta War.",
+  "works": [
+   "X-Wing: The Bacta War",
+   "The Essential Atlas"
+  ]
+ },
+ {
+  "n": "Yaga Minor",
+  "cont": "legends",
+  "g": "K-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Prefsbelt",
+  "src": "https://jedipedia.net/wiki/Yaga_Minor",
+  "note": "Heavily defended Imperial shipyard world with a Ubiqtorate intelligence base; it stayed in Imperial hands to the end and hosted the last battle of the Galactic Civil War in 19 ABY.",
+  "works": [
+   "The Last Command",
+   "Vision of the Future"
+  ]
+ },
+ {
+  "n": "Yavin 4",
+  "cont": "both",
+  "g": "P-6",
+  "r": "Outer Rim",
+  "k": "moon",
+  "sec": "Gordian Reach",
+  "src": "https://jedipedia.net/wiki/Yavin",
+  "note": "Jungle moon of the gas giant Yavin; site of the first Death Star's destruction and the Rebel Alliance's Great Temple base. No grid coordinate is separately published for the moon; it shares its primary Yavin's system-level square.",
+  "works": [
+   "Episode IV — A New Hope",
+   "Rogue One: A Star Wars Story"
+  ]
+ },
+ {
+  "n": "Yavin Prime",
+  "cont": "both",
+  "g": "P-6",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Gordian Reach",
+  "src": "https://jedipedia.net/wiki/Yavin",
+  "note": "Gas giant orbited by the moon Yavin 4; also called simply Yavin.",
+  "works": [
+   "Episode IV — A New Hope"
+  ]
+ },
+ {
+  "n": "Yinchorr",
+  "cont": "legends",
+  "g": "L-8",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Fellwe",
+  "src": "https://jedipedia.net/wiki/Yinchorr",
+  "note": "Homeworld of the militant Yinchorri; their attempted uprising against the Republic drew in the Jedi Council shortly before The Phantom Menace.",
+  "works": [
+   "Star Wars: Jedi Council — Acts of War"
+  ]
+ },
+ {
+  "n": "Ylesia",
+  "cont": "legends",
+  "g": "T-12",
+  "r": "Hutt Space",
+  "k": "planet",
+  "sec": "Hutt Space",
+  "src": "https://jedipedia.net/wiki/Ylesia",
+  "note": "Hutt-run world hosting a fraudulent religious cult that drew in young Han Solo and Bria Tharen.",
+  "works": [
+   "The Han Solo Trilogy"
+  ]
+ },
+ {
+  "n": "Yuvern",
+  "cont": "legends",
+  "g": "M-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Oplovis",
+  "src": "https://jedipedia.net/wiki/Yuvern-System",
+  "note": "Outer Rim homeworld of the Yuvernians, long two-headed snakelike aliens; birthplace of Cane Adiss, a spice smuggler for Jabba the Hutt.",
+  "works": []
+ },
+ {
+  "n": "Zardossa Stix",
+  "cont": "canon",
+  "g": "J-13",
+  "r": "Colonies",
+  "k": "moon",
+  "src": "https://starwars.archivum.wiki/article/Zardossa_Stix",
+  "note": "Desert world central to the Frangawl Cult's plot in The Clone Wars' \"The Disappeared\" arc.",
+  "works": [
+   "Star Wars: The Clone Wars"
+  ]
+ },
+ {
+  "n": "Zastiga",
+  "cont": "canon",
+  "g": "K-20",
+  "r": "Outer Rim",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Zastiga",
+  "note": "Outer Rim world of rusting ruins where the Rebel Alliance leadership met in secret after the Battle of Hoth to plan against the second Death Star.",
+  "works": []
+ },
+ {
+  "n": "Zeffo",
+  "cont": "canon",
+  "g": "M-3",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Kanz",
+  "src": "https://starwars.archivum.wiki/article/Zeffo",
+  "note": "Ancient homeworld of the Zeffo precursor civilization",
+  "works": [
+   "Jedi: Fallen Order"
+  ]
+ },
+ {
+  "n": "ZeHeth",
+  "cont": "legends",
+  "g": "N-16",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Dustig",
+  "src": "https://starwars.archivum.wiki/article/ZeHeth",
+  "note": "Temperate, mountainous Mid Rim world of towering trees, homeworld of the furred ZeHethbra, who build their dens beneath the roots.",
+  "works": [
+   "Alien Encounters",
+   "Ultimate Alien Anthology",
+   "The Thrawn Trilogy Sourcebook",
+   "The Essential Atlas",
+   "The Essential Guide to Warfare"
+  ]
+ },
+ {
+  "n": "Zeltros",
+  "cont": "legends",
+  "g": "O-10",
+  "r": "Inner Rim",
+  "k": "planet",
+  "sec": "Stenness Node",
+  "src": "https://jedipedia.net/wiki/Zeltros",
+  "note": "Pleasure world and homeworld of the emotion-sensitive, pink-skinned Zeltrons.",
+  "works": [
+   "Star Wars (1977 Marvel comics run)",
+   "Legacy Era Campaign Guide"
+  ]
+ },
+ {
+  "n": "Zhadalene",
+  "cont": "canon",
+  "g": "N-4",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Kanz",
+  "src": "https://starwars.archivum.wiki/article/Zhadalene",
+  "note": "Outer Rim world on the Veragi Trade Route, counted by Fleet Admiral Gallius Rax among the Imperial-held planets still supplying the Empire's war effort.",
+  "works": []
+ },
+ {
+  "n": "Zhanox",
+  "cont": "both",
+  "g": "K-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Javin (Anoat)",
+  "src": "https://starwars.archivum.wiki/article/Zhanox",
+  "note": "Ore-mining world in the Anoat sector on the Corellian Trade Spine and Ison Trade Corridor, worked by Ugnaught miners.",
+  "works": [
+   "The Essential Atlas",
+   "Galactic Gazetteer: Hoth and the Greater Javin"
+  ]
+ },
+ {
+  "n": "Ziost",
+  "cont": "legends",
+  "g": "R-4",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Esstran (Sith Worlds)",
+  "src": "https://jedipedia.net/wiki/Ziost",
+  "note": "Ancient Sith world that replaced Korriban as capital of the Sith Empire; the resurrected Sith Emperor Vitiate later drained all life from it in a single ritual.",
+  "works": [
+   "Star Wars: The Old Republic"
+  ]
+ },
+ {
+  "n": "Zonama Sekot",
+  "cont": "legends",
+  "g": "F-13",
+  "r": "Unknown Regions",
+  "k": "planet",
+  "src": "https://jedipedia.net/wiki/Zonama_Sekot",
+  "note": "Living, sentient, mobile planet that grows its own starships; hides in the Unknown Regions and jumps through space under its own power, so its grid square varies by era (F-13 as of 137 NSY).",
+  "works": [
+   "Rogue Planet",
+   "The New Jedi Order: Force Heretic III: Reunion",
+   "The New Jedi Order: The Final Prophecy",
+   "The New Jedi Order: The Unifying Force"
+  ]
+ },
+ {
+  "n": "Zygerria",
+  "cont": "both",
+  "g": "S-4",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Chorlian",
+  "src": "https://jedipedia.net/wiki/Zygerria",
+  "note": "Homeworld of the Zygerrian slaver empire, infiltrated by Anakin Skywalker, Obi-Wan Kenobi and Ahsoka Tano to free the enslaved Togruta colonists of Kiros.",
+  "works": [
+   "Star Wars: The Clone Wars (TV series)"
+  ]
+ }
+]

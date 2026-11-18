@@ -9157,7 +9157,7 @@ window.SWPLACES = {
    "cont": "both",
    "src": "https://jedipedia.net/wiki/Umbara",
    "sec": "Ghost Nebula",
-   "note": "Sunless \"Shadow World\" of the pale, ultraviolet-sighted Umbarans; site of the costly Clone Wars ground campaign under the traitorous Pong Krell.",
+   "note": "Sunless \"Shadow World\" of the Umbarans (pale and ultraviolet-sighted in Legends); site of the costly Clone Wars ground campaign under the traitorous Pong Krell.",
    "works": [
     "Star Wars: The Clone Wars (TV series)"
    ],
@@ -9258,7 +9258,7 @@ window.SWPLACES = {
    "src": "https://starwars.archivum.wiki/article/Vandelhelm",
    "idxok": 1,
    "sec": "Epsi Collective",
-   "note": "Mountainous desert world in the Expansion Region on the Rimma Trade Route, known for exporting rare metals, alloys and ores.",
+   "note": "Expansion Region world on the Rimma Trade Route; in Legends a land of mountains and deserts that exports rare metals, alloys and ores.",
    "works": [
     "The Essential Atlas"
    ],
@@ -9307,7 +9307,7 @@ window.SWPLACES = {
    "sec": "Wazta",
    "note": "Site of General Grievous's fortress on Vassek 3 during the Clone Wars.",
    "works": [
-    "Star Wars: The Clone Wars"
+    "Star Wars: The Clone Wars (TV series)"
    ],
    "v": 1,
    "idxok": 1
@@ -9363,7 +9363,7 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "both",
    "src": "https://starwars.archivum.wiki/article/Vinsoth",
-   "note": "Outer Rim homeworld of the Chevin and the Chev, whom the Chevin hold as slaves; its temperature and climate shift constantly.",
+   "note": "Outer Rim world; in Legends the homeworld of the Chevin and the Chev, whom the Chevin hold as slaves, with temperate grasslands, arctic ice and deserts.",
    "works": [
     "The New Essential Guide to Alien Species",
     "The Essential Atlas"
@@ -9381,7 +9381,7 @@ window.SWPLACES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Virgillia",
    "sec": "Koradin",
-   "note": "Outer Rim world circled by a forested moon; its Empire-aligned government lost a civil war to the Virgillian Free Alignment, which sided with the Rebel Alliance.",
+   "note": "Outer Rim world circled by a forested moon.",
    "idxok": 1,
    "works": [
     "The Essential Atlas",
@@ -9418,7 +9418,7 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "both",
    "src": "https://starwars.archivum.wiki/article/Vondarc",
-   "note": "Mid Rim world on the Rimma Trade Route; its capital Vonport was a busy traffic hub, and the crew of the Uhumele called there searching for the Jedi Dass Jennir.",
+   "note": "Mid Rim world on the Rimma Trade Route; in Legends the crew of the Uhumele docked at its city Vonport, then garrisoned by stormtroopers, searching for the Jedi Dass Jennir.",
    "idxok": 1,
    "sec": "Var Hagen",
    "works": [
@@ -9436,7 +9436,7 @@ window.SWPLACES = {
    "cont": "legends",
    "src": "https://jedipedia.net/wiki/Voss_(Planet)",
    "sec": "Allied Tion",
-   "note": "Rocky, lightly forested world of the Mystic-led Voss and the warlike Gormak, courted by both Republic and Empire.",
+   "note": "Temperate world of mountains and forests, home of the Voss, guided by their Mystics' visions, and the warlike Gormak; courted by both Republic and Empire.",
    "works": [
     "Star Wars: The Old Republic"
    ],
@@ -9468,7 +9468,7 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "both",
    "src": "https://jedipedia.net/wiki/Vulpter",
-   "note": "Deep Core world buried under waste and factories; homeworld of the tusked, snouted Vulptereens.",
+   "note": "Deep Core homeworld of the Vulptereens; in Legends factories replaced its forests and Trade Federation waste dumped there forms orbital rings that block sunlight.",
    "works": [
     "Inside the Worlds of Star Wars: Episode I",
     "Legacy of the Force: Sacrifice"
@@ -9528,7 +9528,7 @@ window.SWPLACES = {
    "cont": "both",
    "src": "https://jedipedia.net/wiki/Wayland",
    "sec": "Ojoster",
-   "note": "Forested world hiding Mount Tantiss, the Emperor's secret storehouse and cloning facility, in both continuities.",
+   "note": "World hiding Mount Tantiss: in Legends the Emperor's secret storehouse of Spaarti cloning cylinders, in canon the Empire's Tantiss Base cloning complex.",
    "works": [
     "Heir to the Empire (The Thrawn Trilogy)",
     "Star Wars: The Bad Batch"
@@ -9559,7 +9559,7 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "both",
    "src": "https://starwars.fandom.com/wiki/Woostri/Legends",
-   "note": "Ocean-covered Expansion Region world of the Woostoids, known for automated cities, white-sand beaches and a vast HoloScan database.",
+   "note": "Expansion Region world; in Legends almost entirely ocean, home of the Woostoids, known for automated cities, white-sand beaches and a vast HoloScan database.",
    "works": [
     "Star Wars: Rebellion"
    ],
@@ -9593,7 +9593,7 @@ window.SWPLACES = {
    "cont": "both",
    "src": "https://starwars.archivum.wiki/article/Wrea",
    "sec": "Gaulus",
-   "note": "Cold ocean world of the aquatic Wrean, near the Smuggler's Run asteroid belt; site of the Partisan base where Saw Gerrera sheltered Jyn Erso.",
+   "note": "Cold ocean world of the aquatic Wrean, near the Smuggler's Run asteroid belt; in canon the site of the Partisan base where Saw Gerrera sheltered Jyn Erso.",
    "works": [
     "Rebel Rising",
     "The High Republic: Into the Dark"
@@ -9659,7 +9659,7 @@ window.SWPLACES = {
    "src": "https://starwars.archivum.wiki/article/Xala_system",
    "note": "Wild Space world linked by hyperlane to Cermau; an Adventures in Wild Space setting.",
    "works": [
-    "Adventures in Wild Space"
+    "Adventures in Wild Space: The Cold"
    ],
    "v": 1,
    "idxok": 1
@@ -9701,7 +9701,7 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "both",
    "src": "https://starwars.archivum.wiki/article/Yag%27Dhul",
-   "note": "Homeworld of the mathematically gifted Givin, a small dense world with extreme tides from three large moons; its orbital station was Rogue Squadron's base in the Bacta War.",
+   "note": "Inner Rim homeworld of the Givin; in Legends its three moons cause extreme tides, and its orbital station was Rogue Squadron's base in the Bacta War.",
    "idxok": 1,
    "works": [
     "X-Wing: The Bacta War",
@@ -9813,7 +9813,7 @@ window.SWPLACES = {
    "src": "https://starwars.archivum.wiki/article/Zardossa_Stix",
    "note": "Desert world central to the Frangawl Cult's plot in The Clone Wars' \"The Disappeared\" arc.",
    "works": [
-    "Star Wars: The Clone Wars"
+    "Star Wars: The Clone Wars (TV series)"
    ],
    "v": 1,
    "idxok": 1
@@ -9854,7 +9854,7 @@ window.SWPLACES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/ZeHeth",
    "sec": "Dustig",
-   "note": "Temperate, mountainous Mid Rim world of towering trees, homeworld of the furred ZeHethbra, who build their dens beneath the roots.",
+   "note": "Temperate, mountainous Mid Rim world of towering trees, homeworld of the furred ZeHethbra, who live in cities and natural dens among the roots.",
    "works": [
     "Alien Encounters",
     "Ultimate Alien Anthology",

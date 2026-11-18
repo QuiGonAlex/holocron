@@ -1,0 +1,395 @@
+[
+ {
+  "n": "Umbara",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Sunless \"Shadow World\" of the Umbarans (pale and ultraviolet-sighted in Legends); site of the costly Clone Wars ground campaign under the traitorous Pong Krell.",
+  "finding": "Audit-25: Canon page confirms \"perpetually shrouded in darkness\", the costly ground war and Krell's betrayal, but says nothing of Umbaran eyesight. The ultraviolet vision (\"im ultravioletten Spektrum sehen\") is sourced on Jedipedia to Das Kompendium (Legends), and \"bleichen Umbaraner\" is unfootnoted there, so those traits are labelled \"in Legends\" on this both-continuity record. TCW episodes Darkness on Umbara through Carnage of Krell are full appearances.",
+  "source": "https://www.jedipedia.net/wiki/Umbara"
+ },
+ {
+  "n": "Utapau",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Utapau"
+ },
+ {
+  "n": "Uvena Prime",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Uvena_Prime"
+ },
+ {
+  "n": "Uveron",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Uveron"
+ },
+ {
+  "n": "Uviuy Exen",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Uviuy_Exen/Legends"
+ },
+ {
+  "n": "Valo",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Valo_Republic_Fair"
+ },
+ {
+  "n": "Vandelhelm",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Expansion Region world on the Rimma Trade Route; in Legends a land of mountains and deserts that exports rare metals, alloys and ores.",
+  "finding": "Audit-25: Canon page confirms only \"Expansion Region\" and \"Rimma Trade Route\"; it does not mention terrain or exports. Jedipedia (Legends, sourcing The Essential Atlas) lists \"Gebirge\" and \"Wüsten\" and exports of ores and \"teuren und einzigartigen\" metals and alloys. On this both-continuity record the terrain and exports are now labelled \"in Legends\".",
+  "source": "https://www.jedipedia.net/wiki/Vandelhelm"
+ },
+ {
+  "n": "Vanqor",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Vanqor"
+ },
+ {
+  "n": "Vardos",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Vardos"
+ },
+ {
+  "n": "Vassek",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "PARTLY",
+  "newWorks": [
+   "Star Wars: The Clone Wars (TV series)"
+  ],
+  "finding": "Audit-25: Archivum confirms Vassek 3 \"served as the location of General Grievous's personal fortress\"; its only appearance is the TV episode \"Star Wars: The Clone Wars — Lair of Grievous (First appearance)\". The bare title \"Star Wars: The Clone Wars\" names the 2008 film, in which Vassek does not appear, so the citation is replaced with the TV series title used elsewhere in the archive.",
+  "source": "https://starwars.archivum.wiki/article/Vassek"
+ },
+ {
+  "n": "Vaynai",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Vaynai"
+ },
+ {
+  "n": "Vergesso Asteroids",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Vergesso-Asteroiden"
+ },
+ {
+  "n": "Vetine",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Vetine"
+ },
+ {
+  "n": "Vinsoth",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "UNVERIFIED",
+  "newNote": "Outer Rim world; in Legends the homeworld of the Chevin and the Chev, whom the Chevin hold as slaves, with temperate grasslands, arctic ice and deserts.",
+  "finding": "Audit-25: Canon page gives only \"Outer Rim Territories\" and slave camps, not the species. Fandom Legends page confirms Vinsoth as home of both species and the Chevin's \"Chev slaves\", so that is labelled \"in Legends\"; it describes grasslands, arctic ice and deserts but nothing about temperature and climate shifting constantly, so that phrase is replaced.",
+  "source": "https://starwars.fandom.com/wiki/Vinsoth/Legends"
+ },
+ {
+  "n": "Virgillia",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Outer Rim world circled by a forested moon.",
+  "finding": "Audit-25: the Virgillian civil war and the Free Alignment's alliance with the Rebellion come from a single CANON source, The Last Jedi: Incredible Cross-Sections, per archivum's Virgillian civil war article, and this is a Legends-only record whose Legends sources (Truce at Bakura Sourcebook, Essential Atlas, Essential Guide to Warfare) say nothing of it. Removed; the forested moon is confirmed. The reviewer's replacement wording named the sourcebooks inside the note, which is what works is for, so it is trimmed to the fact.",
+  "source": "https://starwars.archivum.wiki/article/Virgillian_civil_war"
+ },
+ {
+  "n": "Vjun",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Vjun"
+ },
+ {
+  "n": "Vondarc",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "UNVERIFIED",
+  "newNote": "Mid Rim world on the Rimma Trade Route; in Legends the crew of the Uhumele docked at its city Vonport, then garrisoned by stormtroopers, searching for the Jedi Dass Jennir.",
+  "finding": "Audit-25: Canon page confirms Mid Rim and \"positioned along the Rimma Trade Route\". Fandom Legends page confirms \"The crew of the Uhumele docked in Vonport during their search for Dass Jennir\" and that Vonport was garrisoned with stormtroopers, but does not call Vonport the capital or a busy traffic hub. The Uhumele episode is Legends-only, so it is labelled.",
+  "source": "https://starwars.fandom.com/wiki/Vondarc/Legends"
+ },
+ {
+  "n": "Voss",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Temperate world of mountains and forests, home of the Voss, guided by their Mystics' visions, and the warlike Gormak; courted by both Republic and Empire.",
+  "finding": "Audit-25: Jedipedia lists the landscape as \"Felsebenen, Wälder, Gebirge, Meere\" and a temperate world with \"vielen Gebirgen und Wäldern\", so \"lightly forested\" is wrong. It says the secular Drei led the government while Mystics' visions shaped how the Drei were chosen, so \"Mystic-led\" is reworded. Gormak hostility and Republic and Empire courting Voss are confirmed. Quellen list The Old Republic.",
+  "source": "https://www.jedipedia.net/wiki/Voss_(Planet)"
+ },
+ {
+  "n": "Vrogas Vas",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Vrogas_Vas"
+ },
+ {
+  "n": "Vulpter",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "UNVERIFIED",
+  "newNote": "Deep Core homeworld of the Vulptereens; in Legends factories replaced its forests and Trade Federation waste dumped there forms orbital rings that block sunlight.",
+  "finding": "Audit-25: Canon page confirms Deep Core and \"the homeworld of the Vulptereen\". Jedipedia (Legends) says factories \"prägten sein Landschaftsbild\" and that illegally dumped Trade Federation waste forms orbital rings blocking sunlight, so the planet is not \"buried under waste\". Neither page describes Vulptereens as tusked or snouted, so that is dropped.",
+  "source": "https://www.jedipedia.net/wiki/Vulpter"
+ },
+ {
+  "n": "Vuma",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Vuma-System"
+ },
+ {
+  "n": "Vurdon Ka",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Vurdon_Ka"
+ },
+ {
+  "n": "Wasskah",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Wasskah"
+ },
+ {
+  "n": "Wayland",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "World hiding Mount Tantiss: in Legends the Emperor's secret storehouse of Spaarti cloning cylinders, in canon the Empire's Tantiss Base cloning complex.",
+  "finding": "Audit-25: Archivum Mount Tantiss page: in canon it is \"situated on the planet of Wayland\" and became the \"central hub\" of the Imperial cloning program (Tantiss Base), first seen in The Bad Batch \"Kamino Lost\"; the \"secret storehouses belonging to Emperor Palpatine, including thousands of Spaarti cloning cylinders\" are explicitly Legends. \"Emperor's storehouse ... in both continuities\" overstates canon, and no canon source confirms Wayland as forested (fandom Legends page calls it lush and semi-tropical).",
+  "source": "https://starwars.archivum.wiki/article/Mount_Tantiss"
+ },
+ {
+  "n": "Waymancy",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Waymancy_system"
+ },
+ {
+  "n": "Woostri",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Expansion Region world; in Legends almost entirely ocean, home of the Woostoids, known for automated cities, white-sand beaches and a vast HoloScan database.",
+  "finding": "Audit-25: Canon page confirms only \"within the Expansion Region\" (source: Force Awakens Beginner Game). Fandom Legends page confirms \"almost entirely covered by ocean waters\", \"vast automated cities and popular white-sand beaches\" and the HoloScan Database. On this both-continuity record the Legends-only details are labelled.",
+  "source": "https://starwars.fandom.com/wiki/Woostri/Legends"
+ },
+ {
+  "n": "Wor Tandell",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Wor_Tandell/Legends"
+ },
+ {
+  "n": "Wrea",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Cold ocean world of the aquatic Wrean, near the Smuggler's Run asteroid belt; in canon the site of the Partisan base where Saw Gerrera sheltered Jyn Erso.",
+  "finding": "Audit-25: Archivum confirms \"typically cold\", \"vast oceans\", the \"aquatic\" Wrean, the Smuggler's Run belt, and that Gerrera brought Jyn to his Partisans' base there. Those events come from Rebel Rising (First appearance) and Rogue One material, which are canon works, so on this both-continuity record the Partisan base is labelled \"in canon\". Into the Dark lists Wrea \"In flashback(s)\", a shown appearance.",
+  "source": "https://starwars.archivum.wiki/article/Wrea"
+ },
+ {
+  "n": "Wroona",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Wroona_system"
+ },
+ {
+  "n": "Wukkar",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Wukkar"
+ },
+ {
+  "n": "Xagobah",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Mazariyan"
+ },
+ {
+  "n": "Xala",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "PARTLY",
+  "newWorks": [
+   "Adventures in Wild Space: The Cold"
+  ],
+  "finding": "Audit-25: Archivum lists the only appearance as \"Adventures in Wild Space: The Cold (and audiobook) (First appearance)\". \"Adventures in Wild Space\" is the series name, not a single work, so the citation is narrowed to the specific book. The page confirms Wild Space but says the system lies \"near the Pion system\" and does not mention Cermau.",
+  "source": "https://starwars.archivum.wiki/article/Xala_system"
+ },
+ {
+  "n": "Xorth",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Xorth"
+ },
+ {
+  "n": "Yabol Opa",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Yabol_Opa/Legends"
+ },
+ {
+  "n": "Yag'Dhul",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Inner Rim homeworld of the Givin; in Legends its three moons cause extreme tides, and its orbital station was Rogue Squadron's base in the Bacta War.",
+  "finding": "Audit-25: Canon archivum page confirms \"the original planet of the Givin species\" but nothing about moons, tides or Rogue Squadron. Jedipedia (Legends; Quellen include X-Wing – Bacta-Piraten and The Essential Atlas) confirms strong forces from three moons (\"Ebbe und Flut\") and the Givin orbital station as Rogue Squadron's base in the Bacta War, so those are labelled \"in Legends\". \"Small, dense\" and \"mathematically gifted\" were not found and are dropped.",
+  "source": "https://www.jedipedia.net/wiki/Yag%27Dhul"
+ },
+ {
+  "n": "Yaga Minor",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://www.jedipedia.net/wiki/Yaga_Minor"
+ },
+ {
+  "n": "Yavin 4",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Yavin_4"
+ },
+ {
+  "n": "Yavin Prime",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Yavin_Prime"
+ },
+ {
+  "n": "Yinchorr",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Yinchorr"
+ },
+ {
+  "n": "Ylesia",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ylesia/Legends"
+ },
+ {
+  "n": "Yuvern",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://sonicgame.netlify.app/host-https-starwars.fandom.com/wiki/Cane_Adiss/Legends"
+ },
+ {
+  "n": "Zardossa Stix",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "PARTLY",
+  "newWorks": [
+   "Star Wars: The Clone Wars (TV series)"
+  ],
+  "finding": "Audit-25: Archivum confirms an arid desert moon where Mace Windu and Jar Jar tracked the Frangawl Cult; its appearance is \"Star Wars: The Clone Wars — The Disappeared, Part II (First appearance)\", a TV episode. The bare title \"Star Wars: The Clone Wars\" names the 2008 film, so the citation is replaced with the TV series title.",
+  "source": "https://starwars.archivum.wiki/article/Zardossa_Stix"
+ },
+ {
+  "n": "Zastiga",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Zastiga"
+ },
+ {
+  "n": "Zeffo",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Zeffo"
+ },
+ {
+  "n": "ZeHeth",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Temperate, mountainous Mid Rim world of towering trees, homeworld of the furred ZeHethbra, who live in cities and natural dens among the roots.",
+  "finding": "Audit-25: Archivum confirms temperate, mountainous, Mid Rim and \"towering trees\", and lists all five cited works as sources. It says the ZeHethbra inhabited \"natural dens nestled among the roots of the planet's massive trees\", not dens they build, so \"build their dens beneath the roots\" is corrected.",
+  "source": "https://starwars.archivum.wiki/article/ZeHeth"
+ },
+ {
+  "n": "Zeltros",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Zeltros/Legends"
+ },
+ {
+  "n": "Zhadalene",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Zhadalene"
+ },
+ {
+  "n": "Zhanox",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Zhanox"
+ },
+ {
+  "n": "Ziost",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ziost/Legends"
+ },
+ {
+  "n": "Zonama Sekot",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Zonama_Sekot"
+ },
+ {
+  "n": "Zygerria",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Zygerria"
+ }
+]
