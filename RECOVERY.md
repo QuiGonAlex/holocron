@@ -1,81 +1,105 @@
-# Recovery procedure — read this first if the repo looks wrong
+# Recovery procedure: read this first if the repo looks wrong
 
-**The best copy is not here.** A verified `git bundle` — the whole repository,
-every commit and message and tag, in one file — is delivered to Alex after each
-substantial run and rebuilt any time with `npm run package`. If he has one to
-hand, use it:
+## The most important rule
 
-    git clone sw-archive-<date>-<sha>.bundle sw-legends
-    cd sw-legends && npm install && npm run build && npm test
+**The Project backups are only as current as the last session that updated
+them.** In November 2026 the repo had to be rebuilt from the Project, and the
+backups turned out to stop at audit-24 (2026-09-08). Any work done after that
+date and not backed up was lost. So every working session ends the same way:
 
-That restores history as well as files, and this project's reasoning lives in
-its commit messages. Everything below is the fallback for when no bundle is
-available.
+1. commit,
+2. pack and update every `claude/backup/*` doc and `claude/STATE.json` in the
+   Project (after the commit, never before),
+3. hand Alex the zip or bundle.
 
-This container has been reclaimed **eight times**. Each time the repo silently
-rolls back to an earlier snapshot: no error, no message, nothing the user sees.
+A session that skips step 2 has, as far as the next session is concerned, not
+happened.
 
-**Run this first thing, every session, before any new work:**
+## Where the best copy is
 
-    node scripts/session-check.js <(a copy of claude/STATE.json)
+1. A **git bundle or zip** Alex has saved locally (`npm run package` makes a
+   clone-tested bundle). Restoring from it keeps history:
 
-It prints `INTACT` or names exactly what shrank. The manifest must come from
-**outside the repo** — a copy kept inside rolls back with everything else and
-would certify the rolled-back state as correct.
+       git clone sw-archive-<date>-<sha>.bundle sw-legends
+       cd sw-legends && npm run build && npm test
 
-## Symptoms
+2. Otherwise, the **Project backups** below. These hold files, not history.
 
-- `git log` tops out at an old commit
+The container has been reclaimed at least nine times. Each time the repo
+silently rolls back to an earlier snapshot. **Run this first, every session,
+before any new work:**
+
+    node scripts/session-check.js <a copy of claude/STATE.json kept OUTSIDE the repo>
+
+It prints `INTACT` or names what shrank. A copy of the manifest inside the repo
+rolls back with everything else and would certify the rolled-back state.
+
+## Symptoms of a rollback
+
+- `git log` tops out at an old commit, or there is no `.git` at all
 - `scripts/verify.js` is missing (`MODULE_NOT_FOUND`)
-- the gazetteer reports fewer than 506 places, or the atlas is not 6,281
-- the catalogue reports fewer than 511 entries, or `sources.js` is absent
+- fewer than 621 places, an atlas other than 6,168, fewer than 533 entries,
+  fewer than 229 sourcebooks
 
-**Git does nothing for you.** The reflog rolls back with the tree, there are no
-dangling objects, `git fsck --lost-found` is empty. **Uploads roll back too** —
-a PDF attached mid-session was gone afterwards, so anything derived from an
-upload must be mirrored, not re-derived.
+Git does not help: the reflog rolls back with the tree and `git fsck
+--lost-found` is empty. Uploads roll back too, so anything derived from an
+upload must be backed up, not re-derived.
 
-## What is mirrored, and what it is for
+## What is backed up, and what it is for
+
+Counts as of 2026-11-18.
 
 | Project doc | What it is |
 |---|---|
-| `claude/backup/planets-noatlas.js` | **The gazetteer, atlas stripped.** 506 places, 89 aliases, 7 hyperlanes. 199 KB. **Rebuild the atlas after restoring it** — see below. |
-| `claude/backup/data.js` | **The catalogue.** 511 entries with synopses and audio flags. |
-| `claude/backup/sources.js` | **The sourcebooks.** 61 books across 9 lines. |
+| `claude/backup/planets-noatlas.js` | The gazetteer with the atlas stripped: 621 places, 91 aliases, 7 hyperlanes. **Rebuild the atlas after restoring it** (below). |
+| `claude/backup/data.js` | The catalogue: 533 entries (366 Legends, 167 Canon) with synopses and audio flags. |
+| `claude/backup/quizzes.js` | 354 trial banks, 3,540 questions. |
+| `claude/backup/sources.js` | 229 sourcebooks across 11 lines. |
+| `claude/backup/paths.js`, `flow.js` | 20 reading paths (195 stops); 22 Flow nodes. |
 | `claude/backup/audio-evidence.json` | The source behind every audio flag, and the dead ends. |
-| `claude/backup/index.html` | **The app.** |
-| `claude/backup/verify.js` | The integrity check. Also in the bundle; kept separate so it can be read alone. |
-| `claude/backup/script-bundle.txt` | **Every script and doc**, packed to text. `node scripts/mirror-bundle.js unpack`. |
-| `claude/backup/systems.json` | The parsed official index, 6,757 rows. **Required to rebuild the atlas.** |
-| `claude/backup/map-transcription.json` | 690 names read off the DK poster. **Also required** — without it every `mapok` flag is lost. |
-| `claude/backup/flow.js`, `paths.js` | Flow nodes and curated paths. |
+| `claude/backup/index.html` | The app. |
+| `claude/backup/verify.js` | The integrity check, kept separate so it can be read alone. |
+| `claude/backup/script-bundle.txt` | Every script, test, doc, `package.json`, `sw.js` and `manifest.webmanifest`, packed as text. `node scripts/mirror-bundle.js unpack <file>`. |
+| `claude/backup/systems.json` | The parsed official Star Systems index, 6,757 rows. Needed to rebuild the atlas. |
+| `claude/backup/map-transcription.json` | 690 names read off the DK poster. Also needed, or every `mapok` flag is lost. |
+| `claude/backup/forthcoming.json`, `weak-claims.json` | Upcoming releases to catalogue; the weak-claims list. |
 | `claude/STATE.json` | The fingerprint `session-check.js` compares against. |
+
+**Not backed up, by design:** the icons (`icon-180/192/512.png`) are binary.
+`python3 scripts/make-icons.py` regenerates them. `sw-legends.html` is a build
+output: `npm run build`.
 
 ## Restore
 
-1. `project_read` each doc. A large doc may come back as a **path on disk** (then
-   `cp` it) **or inline** (then write it in chunks). Do **not** hand-decode JSON
-   escapes, and do **not** decode the literal `—` / `·` sequences that
-   sit *inside* JavaScript string literals in `index.html`, `verify.js` and
-   `test/run.js` — a helpful transcription corrupts them. Diff your
-   reconstruction against the git-HEAD copies.
-2. `cp` `planets-noatlas.js` over `planets.js`, then **`node scripts/atlas-rebuild.js --write`**.
-   Without it the map paints 506 worlds instead of 6,787 and looks fine doing it.
-3. `node scripts/mirror-bundle.js unpack` rebuilds every script and doc.
-4. `npm run build && npm test && node scripts/verify.js`. All three clean before
-   any new work. A restored tree that merely *parses* is not restored.
+1. `project_read` each doc. A large doc may come back as a path on disk (then
+   `cp` it) or inline (then write it out). Do not hand-decode JSON escapes, and
+   do not decode the literal `—` / `·` sequences inside JavaScript
+   strings in `index.html`, `verify.js` and `test/run.js`: a "helpful"
+   transcription corrupts them. Where you must transcribe, prefer regenerating
+   a data file from parsed JSON with `JSON.stringify(obj, null, 1)` over
+   retyping it.
+2. `cp planets-noatlas.js planets.js`, put `systems.json` at
+   `data/gazetteer-pdf/systems.json` and the transcription at
+   `data/map-transcription.json`, then `node scripts/atlas-rebuild.js --write`.
+   Without this the map paints 621 worlds instead of 6,789 and looks fine doing it.
+3. `node scripts/mirror-bundle.js unpack <script-bundle.txt>` rebuilds every
+   script, test and doc. `python3 scripts/make-icons.py` rebuilds the icons.
+4. `npm run build && npm test && node scripts/verify.js && node scripts/linkcheck.js`.
+   All clean before any new work.
+5. **Open the app in a real browser** (Playwright with `/usr/bin/google-chrome`
+   works here), in both editions and every view. The tests cannot see a hand-
+   transcribed `index.html` that parses but renders wrong.
 
 ## Do not repeat these
 
-- **A partial restore looks like a present file.** One attempt died mid-write and
-  left `index.html` a 57 KB fragment cut off inside `visible()`. Check length.
-- **Do not take a mirror one commit early.** It has happened twice, and each time
-  that commit's content was lost while the mirror looked current. Pack and mirror
-  *after* the commit.
-- **Do not trust `/tmp`.** Agent output belongs in the repo, where it is mirrored.
-- **Do not treat "it parses" as verified.** `verify.js` exists because a
-  hand-rebuilt file can parse perfectly and still be subtly wrong.
-- **A check that produces output is not a check that works.** The first gazetteer
-  cross-check split lines at a fixed 300-character offset and produced 3,399 rows
-  of confident nonsense without erroring once. The first atlas-rebuild comparison
-  reported MATCH while missing 268 flags, because it only compared four fields.
+- **A backup that is behind looks exactly like one that is current.** Nothing
+  warned that two months of work were missing. Compare `claude/STATE.json`'s
+  `head` and date with what you expect before trusting it.
+- **A partial restore looks like a present file.** One attempt left `index.html`
+  a 57 KB fragment cut off inside `visible()`. Check length.
+- **Do not take a backup one commit early.** Pack and back up after the commit.
+- **Do not trust `/tmp`.** Anything worth keeping goes in the repo, then the backup.
+- **"It parses" is not "it is verified."**
+- **A check that produces output is not a check that works.** The first
+  gazetteer cross-check produced 3,399 rows of confident nonsense without
+  erroring; the first atlas comparison reported MATCH while missing 268 flags.

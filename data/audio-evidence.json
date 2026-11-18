@@ -1824,10 +1824,9 @@
  {
   "id": "starfighters-of-adumar",
   "t": "X-Wing: Starfighters of Adumar",
-  "audio": "abridged",
-  "src": "https://api.audible.com/1.0/catalog/products?keywords=Starfighters%20of%20Adumar&response_groups=product_desc,product_attrs,contributors&num_results=25",
-  "aeta": "2026-11-10",
-  "note": "CORRECTED to abridged, and dated. The archive counts only RELEASED editions, and this was filed elc while its own evidence said the unabridged recording is forthcoming - the policy and the flag disagreed. Only the abridged reading is out today; the ELC re-record is announced for 2026-11-10 and the flag carries that expiry date.  Original: 'Star Wars: X-Wing: Starfighters of Adumar', Random House Audio, Anthony Heald, 2007-02-20 digital reissue of the 1999 Bantam cassette, format_type=abridged, 184 min, ASIN B002V5H94M. Only unabridged is the ELC re-record, Random House Audio, Marc Thompson, format_type=unabridged, 652 min, ASIN B0GN6SNLCM, release_date 2026-11-10 - FORTHCOMING as of today 2026-08-19, same slate as Isard's Revenge. TRAP RULED OUT: the catalogue also returns ASIN B002V8H3ZO titled 'Starfighters of Adumar: Star Wars Legends (Wraith Squadron)', publisher Blackstone Publishing, unabridged, 1070 min, release_date 2006-08-25. Fetched that ASIN singly to check: its authors are 'George Eliot' AND 'Aaron Allston' and its narrators are 'Marc Thompson' AND 'Wanda McCaddon'. That is a corrupted Audible record - a Blackstone George Eliot title whose title/contributor fields were clobbered. Blackstone has never held Star Wars audio rights, 2006-08-25 predates any unabridged SW Legends programme, and McCaddon narrates classics. It is NOT an unabridged original release and must not be read as one. Inherited claim 'elc' survives with the forthcoming-date caveat."
+  "audio": "elc",
+  "src": "https://api.audible.com/1.0/catalog/products/B0GN6SNLCM?response_groups=product_attrs,contributors,product_desc",
+  "note": "RELEASED, so the dated abridged flag expires as planned. Checked 2026-11-18: Audible ASIN B0GN6SNLCM, 'Starfighters of Adumar: Star Wars Legends (Wraith Squadron)', Aaron Allston, narrated by Marc Thompson, Random House Audio, format_type unabridged, 651 min, release_date 2026-11-10, publication_datetime 2026-11-10T08:00:00Z, is_listenable true. Same ASIN and date announced in August. The Blackstone ASIN B002V8H3ZO remains a corrupted record, not an edition (see the August note)."
  },
  {
   "id": "street-of-shadows",
@@ -2485,10 +2484,9 @@
  {
   "id": "x-wing-isard-s-revenge",
   "t": "X-Wing: Isard's Revenge",
-  "audio": "abridged",
-  "src": "https://api.audible.com/1.0/catalog/products?keywords=Isard%27s%20Revenge&response_groups=product_desc,product_attrs,contributors&num_results=25",
-  "aeta": "2026-11-10",
-  "note": "CORRECTED to abridged, and dated. Same correction as Starfighters of Adumar and for the same reason: it was filed elc on a recording that has not been released. The abridged reading is what exists today; the ELC re-record is announced for 2026-11-10.  Original: 'Star Wars: X-Wing: Isard's Revenge' Book 8, Random House Audio, Anthony Heald, 2007-02-20 digital reissue of the 1999 Bantam cassette, format_type=abridged, 179 min, ASIN B002VA9F80. The only unabridged recording is the ELC re-record 'Isard's Revenge: Star Wars Legends (Rogue Squadron)', Random House Audio, Marc Thompson, format_type=unabridged, 790 min, ASIN B0GN75YCQG - but its release_date is 2026-11-10, which is FORTHCOMING as of today 2026-08-19. So the only recording actually released to date is the abridged one; the ELC edition is catalogued, dated and narrator-attributed but not yet out. Recorded as 'elc' on that basis; downgrade to 'abridged' if this archive counts only released editions. Inherited claim 'elc' survives with that caveat."
+  "audio": "elc",
+  "src": "https://api.audible.com/1.0/catalog/products/B0GN75YCQG?response_groups=product_attrs,contributors,product_desc",
+  "note": "RELEASED, so the dated abridged flag expires as planned. Checked 2026-11-18: Audible ASIN B0GN75YCQG, 'Isard's Revenge: Star Wars Legends (Rogue Squadron)', Michael A. Stackpole, narrated by Marc Thompson, Random House Audio, format_type unabridged, 789 min, release_date 2026-11-10, publication_datetime 2026-11-10T08:00:00Z, purchasability not suppressed. Same ASIN and date that were announced in August, so the release did not slip. Earlier recording remains the 1999 abridged Anthony Heald reading (ASIN B002VA9F80)."
  },
  {
   "id": "x-wing-mercy-kill",

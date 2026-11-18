@@ -147,6 +147,29 @@ Two bugs found by doing the work rather than by checking for them: the
 entry behind twenty-two spans because it only ever compared single-year
 entries. Both fixed, both now gated.
 
+## 2026-11-18: rebuilt from the Project
+
+The local copy was lost, and the Project backups turned out to stop at
+audit-24 (2026-09-08). Any work after that date that was not backed up is gone.
+The repo was rebuilt from the backups and re-rooted at one new commit. Since
+then:
+
+- **Browser pass, both editions, all nine views:** clean. The only console
+  errors were Google Fonts (no network in the sandbox) and the missing PWA
+  files.
+- **PWA files recreated** (they had never been backed up): `sw.js`
+  (network-first, so an online reader never gets a stale catalogue),
+  `manifest.webmanifest`, and `scripts/make-icons.py`, which regenerates the
+  icons so binary files never need backing up. Tested: the worker installs,
+  caches the shell, and the app reloads fully offline. `sw.js` and the
+  manifest are now in the script bundle.
+- **Audio expiries resolved:** the Isard's Revenge and Starfighters of Adumar
+  re-records shipped on 2026-11-10 as announced (Audible ASINs B0GN75YCQG,
+  B0GN6SNLCM), so both are `elc` now and `aeta` is cleared. `verify.js` is
+  fully green again. Choices of One (2026-11-24) is next.
+- **`RECOVERY.md` rewritten** with current counts and the new first rule:
+  every session ends by updating the Project backups.
+
 ## Next, in priority order
 
 1. **Gazetteer records after Kiros** — 315 still unaudited. This is the
@@ -162,7 +185,8 @@ entries. Both fixed, both now gated.
 6. **Grow `test/run.js`** past 31 toward the lost 66.
 7. **User progress** — `user-data.js` is still a stub; Alex can export his
    real one from the app if his browser still holds it.
-8. **`aeta` expiries** 2026-11-10/24: confirm the X-Wing ELC re-records and
-   Choices of One shipped, move the flags, clear `aeta`.
+8. **`aeta` expiries**: the X-Wing pair is done. Choices of One is due
+   2026-11-24 (expected to become `elc`); the three original-trilogy
+   novelizations are due 2027-02-02.
 9. Opportunistically: drive leakcheck's 296 down; trim the 53 over-210
    synopses; the other Legends comic runs at arc level.
