@@ -883,7 +883,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/darkstryder-endgame",
    "system": "d6",
-   "note": "Fourth and final DarkStryder release, by Timothy O'Brien, 128 pages, ISBN 0874312876. Retailers catalogue it as DarkStryder Endgame; the bare title Endgame collides with unrelated works, so this record is specifically the West End Games supplement."
+   "note": "Fourth and final DarkStryder release, by Timothy O'Brien, George R. Strayton and Eric S. Trautmann, 128 pages, ISBN 0874312876. Retailers catalogue it as DarkStryder Endgame; the bare title Endgame collides with unrelated works, so this record is specifically the West End Games supplement."
   },
   {
    "id": "tales-of-the-jedi-companion",
@@ -1087,7 +1087,7 @@ window.SWSOURCES = {
    "pub": "West End Games",
    "year": 1989,
    "scope": "Adventure module",
-   "syn": "A murder investigation on Cloud City that picks up the threads of Starfall, boxed with a complete 76-card sabacc deck and rules for playing it.",
+   "syn": "A murder investigation on Cloud City that picks up the threads of Starfall, packaged with a sabacc card deck and rules for playing it.",
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Crisis_on_Cloud_City",
    "system": "d6",
@@ -1143,7 +1143,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Scavenger_Hunt",
    "system": "d6",
-   "note": "January 1989, 40 pages, by Brad Freeman, per the Archivum mirror - the record's 'June 1989' is contradicted. The datapacks were taken by the Empire from the wrecked Rebel base on Dankayo; the hunt runs through Squib traders, hostile Ugors and Death Star debris to an Imperial transport, the Elusive, bound for Coronar. The bare title does serve the module."
+   "note": "1989, 40 pages, by Brad Freeman. Release month uncertain: the Archivum mirror's infobox gives June 1989 while its article text says January 1989. The datapacks were taken by the Empire from the wrecked Rebel base on Dankayo; the hunt runs through Squib traders, hostile Ugors and Death Star debris to an Imperial transport, the Elusive, bound for Coronar. The bare title does serve the module."
   },
   {
    "id": "starfall",
@@ -1191,11 +1191,11 @@ window.SWSOURCES = {
    "pub": "West End Games",
    "year": 1990,
    "scope": "Adventure module",
-   "syn": "A stand-alone West End Games d6 Star Wars adventure module published in 1990; its scenario content could not be verified from any source reachable here.",
+   "syn": "Rebel heroes trace a missing agent, Tiree, to Questal, where he sought a rumoured superweapon, and must escape a deadly amusement park run by an Imperial Moff.",
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",
-   "note": "Title, publisher and 1990 date confirmed from Wikipedia's West End product list, which lists it with the leading 'The'. Wookieepedia 402'd on every attempt and the Archivum mirror has no article under The_Game_Chambers_of_Questal, Game_Chambers_of_Questal or Questal; jedipedia.net 404s and Open Library blocks search. Scenario content is unverified. Whether it was reprinted in a Classic Adventures volume is likewise unverified, so no claim either way is made. The cited src is the game line's article, not a page about this book, and no page about the book could be reached."
+   "note": "Title, publisher and 1990 date from Wikipedia's West End product list, which lists it with the leading 'The'. Youtini gives June 1990 and credits Robert Kern. Reprinted in Classic Adventures: Volume Five (1998) per youtini and Wikipedia's Starfall article."
   },
   {
    "id": "the-isis-coordinates",
@@ -1217,11 +1217,11 @@ window.SWSOURCES = {
    "pub": "West End Games",
    "year": 1991,
    "scope": "Adventure module",
-   "syn": "A stand-alone adventure module for West End's d6 Star Wars game, published in 1991; its scenario is not described in any source that could be fetched here.",
+   "syn": "Rebels stranded on the swamp world Trinta and hunted by bounty hunters face horrors drawn from their own minds and an insane Jedi in the Dark Nexus.",
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",
-   "note": "Year confirmed from Wikipedia's West End product list only. Wookieepedia returned 402 on every attempt and the Archivum mirror has no article, so no plot summary is given rather than guessing at one."
+   "note": "Year confirmed from Wikipedia's West End product list; youtini gives June 1991 and credits Jim Bambra, and supplies the scenario summary."
   },
   {
    "id": "graveyard-of-alderaan",
@@ -1256,11 +1256,11 @@ window.SWSOURCES = {
    "pub": "West End Games",
    "year": 1992,
    "scope": "Adventure module",
-   "syn": "A stand-alone adventure module for West End's d6 Star Wars game, published in 1992; its scenario is not described in any source that could be fetched here.",
+   "syn": "Rebel agents find an Imperial factory run by the Dark Jedi Vost Tyne and must arm the natives to drive it off before it poisons the planet for good.",
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",
-   "note": "Year confirmed from Wikipedia's West End product list only. The English Wookieepedia page 402'd repeatedly and the Archivum mirror has no article; only a Polish-language wiki page surfaced, which was not used."
+   "note": "Year confirmed from Wikipedia's West End product list; youtini gives January 1992, credits Nigel D. Findley, and supplies the scenario summary."
   },
   {
    "id": "the-abduction-of-crying-dawn-singer",
@@ -1281,8 +1281,8 @@ window.SWSOURCES = {
    "line": "weg-adv",
    "pub": "West End Games",
    "year": 1992,
-   "scope": "Adventure module",
-   "syn": "A stand-alone adventure module for West End's d6 Star Wars game, published in 1992 and later reprinted in the first Classic Adventures anthology.",
+   "scope": "Adventure anthology",
+   "syn": "A set of smuggling adventures set in the early New Republic era, published in 1992 and later reprinted in the first Classic Adventures anthology.",
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",

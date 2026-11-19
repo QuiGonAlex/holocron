@@ -126,6 +126,108 @@
    "why": "Confirmed except \"across every era\": Archivum says it spans \"the Clone Wars era through the Galactic Civil War\" and extends to the Sith-Imperial War; no mention of the Old Republic era.",
    "source": "https://starwars.archivum.wiki/article/Galaxy_at_War",
    "batch": "part-3"
+  },
+  {
+   "t": "The Rebel Alliance Sourcebook",
+   "why": "Archivum mirror confirms West End Games, June/October 1990, 144 pages, hardcover, 1994 second edition revised by Schweighofer, and the eleven-chapter structure (history, military, intelligence, starships, starfighters, ground combat, droids, bases, support services, recruitment). The syn phrase \"how a working cell is run\" is not reflected in the chapter list fetched, so it is unverified (not refuted).",
+   "source": "https://starwars.archivum.wiki/article/The_Rebel_Alliance_Sourcebook",
+   "batch": "part-2"
+  },
+  {
+   "t": "Dark Force Rising Sourcebook",
+   "why": "Wikipedia gives West End Games, 1992 hardcover (40058) with a 1993 softcover (40074), by Bill Slavicsek; youtini lists the release as Apr 1, 1993 (likely the softcover), so the sources differ on date though 1992 is the hardcover first edition. Youtini confirms statistics for characters, aliens, planets and starships; the Katana fleet is not mentioned on either page, so that syn claim is unverified.",
+   "source": "https://en.wikipedia.org/wiki/Dark_Force_Rising_Sourcebook",
+   "batch": "part-2"
+  },
+  {
+   "t": "The Movie Trilogy Sourcebook",
+   "why": "Youtini confirms West End Games, September 1993, integration of three Galaxy Guides into one volume updated for Second Edition; Wikipedia confirms 1993 and a reviewer naming Galaxy Guides 1, 3 and 5. The note claim that it was superseded in 1997 by the Special Edition sourcebook is not stated on either page (youtini for the Special Edition only says it reprinted and updated material from it), so \"superseded\" is unverified.",
+   "source": "https://en.wikipedia.org/wiki/The_Movie_Trilogy_Sourcebook",
+   "batch": "part-2"
+  },
+  {
+   "t": "Wanted by Cracken",
+   "why": "Archivum mirror confirms West End Games, June 1993, 96 pages, \"more than 50 individuals\" wanted by the New Republic with rewards. Its nine sections are Imperials, Bounty Hunters, Smugglers/Thieves, Pirates, Gangsters, Assassins, Mercenaries, Spies/Informants and Special Cases; \"rogue droids\" in the syn is not named as a category and is unverified.",
+   "source": "https://starwars.archivum.wiki/article/Wanted_by_Cracken_(sourcebook)",
+   "batch": "part-2"
+  },
+  {
+   "t": "Alliance Intelligence Reports",
+   "why": "Youtini confirms West End Games, June 1995, 95 pages, datafiles on \"non-Imperial threats\" to the Alliance, set 2 ABY. The specific threat types in the syn (bounty hunter teams, corporations, pirates, independent operators) are not named on the page; unverified. Wikipedia lists the title singular, \"Alliance Intelligence Report (1995)\", consistent with the note.",
+   "source": "https://youtini.com/book/alliance-intelligence-reports",
+   "batch": "part-2"
+  },
+  {
+   "t": "Tales of the Jedi Companion",
+   "why": "Youtini confirms West End Games 1996, author George R. Strayton, the first three Tales of the Jedi arcs, a listing of all Force powers and a campaign section, but gives the release as August 1, 1996, against the note's \"Published November 1996\"; sources disagree on month. Whether an adventure is included (syn) is not stated on the page.",
+   "source": "https://youtini.com/book/tales-of-the-jedi-companion",
+   "batch": "part-2"
+  },
+  {
+   "t": "Gundark's Fantastic Technology: Personal Gear",
+   "why": "Dragons Trove confirms ISBN 0874315050, SKU 40158 and the gear categories; Wikipedia confirms 1997. Youtini gives the release as July 1, 1997 and credits Jen Seiden alone, while the note says \"Dated September 1997\" and \"Jen Seiden and others\"; the month and the extra credits could not be confirmed and the sources disagree on month.",
+   "source": "https://youtini.com/book/gundark-s-fantastic-technology-personal-gear",
+   "batch": "part-2"
+  },
+  {
+   "t": "Pirates & Privateers",
+   "why": "Dragons Trove confirms 128 pages, templates, ship modification, raiding and three ports of call (Ord Antalaha, StarForge Station, Virmeude); Wikipedia confirms 1997. Youtini gives the release as June 1, 1997 against the note's \"Published January 1997\"; sources disagree on month.",
+   "source": "https://youtini.com/book/pirates-privateers",
+   "batch": "part-2"
+  },
+  {
+   "t": "Stock Ships",
+   "why": "Dragons Trove confirms ISBN 0874315093, SKU 40150, 14 vessels from light freighters to \"pleasure yachts\", essays, deck plans, sample modifications and 16 ship cards; Wikipedia confirms 1997 and swbookzone gives December 1997. The note's 72-page count was not stated on any page reached (swbookzone length field blank); unverified.",
+   "source": "https://www.swbookzone.com/roleplaying/swrpg-stock-ships.html",
+   "batch": "part-2"
+  },
+  {
+   "t": "Battle for the Golden Sun",
+   "why": "Archivum mirror confirms November 1988, 40 pages, Douglas Kaufman, six episodes, Sedri, missing dignitary Mors Odrion and the Sun Caves. It does not say the caves lie beneath the seas or explain what the Golden Sun is, so the syn phrase \"caves beneath the planet's seas\" and the note's \"in-universe phenomenon\" are unverified.",
+   "source": "https://starwars.archivum.wiki/article/Battle_for_the_Golden_Sun",
+   "batch": "part-2"
+  },
+  {
+   "t": "Crisis on Cloud City",
+   "why": "Card count and format disputed: youtini says an 84-card sabacc deck in a \"set\"; Wikipedia says a 40-page book including a cut-out deck and printed sabacc rules. The note still says \"Boxed set\", which Wikipedia does not support; left unchanged because sources disagree.",
+   "source": "https://en.wikipedia.org/wiki/Crisis_on_Cloud_City",
+   "batch": "part-2"
+  },
+  {
+   "t": "Otherspace II: Invasion",
+   "why": "Youtini confirms West End Games, June 1989, Douglas Kaufman, Charon in realspace and the Alliance safe-world Stronghold out of contact. That the Charon \"crash-landed\" there and the note's \"Six episodes\" are not stated; Archivum mirror page is a placeholder. Unverified.",
+   "source": "https://youtini.com/book/otherspace-ii-invasion",
+   "batch": "part-2"
+  },
+  {
+   "t": "Riders of the Maelstrom",
+   "why": "Youtini now confirms West End Games, July 1989 (author Ray Winninger) and the Riders of the Maelstrom pirates aboard the Kuari Princess with a plan of destruction. The hijack-and-collide detail is not on the youtini page and rests on the in-universe article cited in the note, which was not re-fetched here.",
+   "source": "https://youtini.com/book/riders-of-the-maelstrom",
+   "batch": "part-2"
+  },
+  {
+   "t": "Scavenger Hunt",
+   "why": "Release month disputed within one source: Archivum mirror infobox says June 1989, article text January 1989. Year 1989 is not in doubt.",
+   "source": "https://starwars.archivum.wiki/article/Scavenger_Hunt",
+   "batch": "part-2"
+  },
+  {
+   "t": "The Isis Coordinates",
+   "why": "Youtini confirms June 1990, Christopher Kubasik and the plot (Imperial Survey Corps ship, Alliance factory world, stopping the report). The syn's \"six episodes\" is not stated on the page; unverified.",
+   "source": "https://youtini.com/book/the-isis-coordinates",
+   "batch": "part-2"
+  },
+  {
+   "t": "Mission to Lianna",
+   "why": "Youtini confirms April 1992, Joanne E. Wyrick, a delivery to a Rebel cell network on Lianna (home of Sienar Fleet Systems) and a secret Imperial cloaking-shield project. It does not say the project is at Sienar Fleet Systems itself, so that syn detail is unverified.",
+   "source": "https://youtini.com/book/mission-to-lianna",
+   "batch": "part-2"
+  },
+  {
+   "t": "The Abduction of Crying Dawn Singer",
+   "why": "Archivum mirror confirms June 1992, Chuck Truett, Crying Dawn Singer the Shashay kidnapped (Rayter sector) and the Classic Adventures reprint under the full title; it notes the cover reads \"The Abduction\" while spine and interior use the full title. Wikipedia's product list (the page fetched) lists it as \"The Abduction (1992)\", so the note's statement that Wikipedia uses the full title holds only for a dedicated article not fetched here.",
+   "source": "https://starwars.archivum.wiki/article/The_Abduction",
+   "batch": "part-2"
   }
  ]
 }
