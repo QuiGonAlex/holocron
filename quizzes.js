@@ -8840,12 +8840,12 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "What name from Fett's past does Mirta dangle to reach him?",
+   "q": "What object from Fett's past does Mirta show him to win his interest?",
    "c": [
-    "Sintas Vel",
-    "Jaster Mereel",
-    "Jango's true clone",
-    "Fenn Shysa"
+    "A pendant that once belonged to his wife",
+    "His father Jango's scarred Mandalorian helmet",
+    "A holorecord of Jaster Mereel's last stand",
+    "The first blaster he ever carried as a boy"
    ],
    "a": 0
   },
@@ -13311,7 +13311,7 @@ window.SWQUIZ = {
    "d": 4,
    "q": "What do the heroes carry out of their ordeal in the Rift?",
    "c": [
-    "A quiet readiness to hand the galaxy to the next generation",
+    "A new understanding that light and dark balance each other",
     "A promise from Lando to bankroll a new Jedi academy",
     "Injuries that force Han to give up flying for good",
     "The Qreph brothers' fortune, seized and turned to Jedi use"
@@ -16335,9 +16335,9 @@ window.SWQUIZ = {
    "d": 4,
    "q": "What indignity closes Ro's story after capture?",
    "c": [
-    "A trial where he must represent himself",
+    "Lifelong isolation, with only a droid for company",
     "A public execution ordered by the Senate",
-    "Exile to a Republic prison moon under guard",
+    "Imprisonment on Coruscant under constant Jedi guard",
     "Handed over to the Nihil he once led"
    ],
    "a": 0
@@ -17139,7 +17139,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Which Cathar Jedi pair studies alongside the heroes in this era?",
+   "q": "Which Cathar Jedi pair, trained by Vodo-Siosk Baas alongside Exar Kun, appears later in this saga?",
    "c": [
     "Sylvar and Crado",
     "Shaela and Duron",
@@ -17240,7 +17240,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "What is Maul's ship called?",
+   "q": "Which starship, also called the Sith Infiltrator, was Darth Maul's personal ship?",
    "c": [
     "Scimitar",
     "Nightbrother",
@@ -21812,7 +21812,7 @@ window.SWQUIZ = {
    "d": 4,
    "q": "What is the great risk in firing Centerpoint again?",
    "c": [
-    "Its aim is crude",
+    "It could nova a star",
     "It might explode",
     "It needs a Jedi sacrifice",
     "It is untested only"
@@ -24061,12 +24061,12 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Why does Luke tolerate Vestara's company at all?",
+   "q": "Why do Luke and Ben give chase when their young Sith companion flees?",
    "c": [
-    "She is his best lead to whatever hunted Jacen",
-    "The Nightsisters demanded he keep her alive",
-    "The Jedi Council has ordered him to shield her",
-    "Ben refuses to fly on without her aboard"
+    "To stop her from contacting her Sith tribe",
+    "To rescue her from the Nightsisters holding her",
+    "To return her to the Jedi Council for trial",
+    "To trade her to the Sith for safe passage"
    ],
    "a": 0
   },
@@ -28980,7 +28980,7 @@ window.SWQUIZ = {
    "d": 4,
    "q": "What does Kerra lack that a Jedi of any other era would have?",
    "c": [
-    "Any support at all",
+    "Any Republic backing",
     "A lightsaber",
     "Training",
     "Allies among civilians"
@@ -38378,7 +38378,7 @@ window.SWQUIZ = {
    "q": "Why is the threat so effective galaxy-wide?",
    "c": [
     "Droids are everywhere, and nobody looks at them",
-    "It spreads along HoloNet relays faster than any ship",
+    "It targets only the Rebel Alliance's droids, leaving Imperial ones alone",
     "It takes organic minds as easily as droid ones",
     "Its victims stay dormant for years before waking"
    ],

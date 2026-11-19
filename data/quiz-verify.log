@@ -814,3 +814,53 @@ lifedebt[8]  WRONG
     https://starwars.archivum.wiki/article/Aftermath:_Life_Debt
 2026-11-19 audit-29 reviewer  anhnov[7]  'for the same fee' unsourced; Splinter of the Mind's Eye is confirmed as the second book of Foster's contract. Stem now 'under the same contract'.
 2026-11-19 audit-29 reviewer  twilightcompany[6]  'mercenary at heart' unsourced; Speculative Herald: Namir is 'not a fully committed rebel', a jaded soldier (speculativeherald.com/?p=1223). Key now 'He is a jaded soldier, unsure he believes any of it'.
+darkdroids[5]  AMBIGUOUS
+    c: Droids are everywhere, and nobody looks at them | It spreads along HoloNet relays faster than any ship | It takes organic minds as easily as droid ones | Its victims stay dormant for years before waking
+    -> Droids are everywhere, and nobody looks at them | It targets only the Rebel Alliance's droids, leaving Imperial ones alone | It takes organic minds as easily as droid ones | Its victims stay dormant for years before waking   (answer slot 0)
+    Key is defensible (reviews note mouse-droid carriers are overlooked and the Scourge infects many droid bodies at once). But mynockmanor says it spreads through the communications network, so the HoloNet-relay distractor is arguably also true. Replaced that distractor with one the sources contradict (it takes over Imperial Star Destroyer droids too).
+    https://mynockmanor.com/review-dark-droids-1
+trialsjedi[7]  WRONG
+    c: A trial where he must represent himself | A public execution ordered by the Senate | Exile to a Republic prison moon under guard | Handed over to the Nihil he once led
+    -> Lifelong isolation, with only a droid for company | A public execution ordered by the Senate | Imprisonment on Coruscant under constant Jedi guard | Handed over to the Nihil he once led   (answer slot 0)
+    Hogan Reviews: Ro is sentenced to be taken by droids to a remote location to live in isolation; in the epilogue he repairs a droid as his only company and dies an old man without seeing another person. No source mentions self-representation. Key replaced; the old "prison moon under guard" distractor replaced since it was close to the truth.
+    https://hoganreviews.co.uk/2025/09/09/star-wars-the-high-republic-trials-of-the-jedi-review/
+fotjbacklash[7]  FALSE_STEM
+    q: Why does Luke tolerate Vestara's company at all?
+    -> Why do Luke and Ben chase Vestara Khai to Dathomir?
+    c: She is his best lead to whatever hunted Jacen | The Nightsisters demanded he keep her alive | The Jedi Council has ordered him to shield her | Ben refuses to fly on without her aboard
+    -> To stop her from contacting her Sith tribe | To rescue her from the Nightsisters holding her | To return her to the Jedi Council for trial | To trade her to the Sith for safe passage   (answer slot 0)
+    Pages say Luke and Ben are chasing Vestara to Dathomir (she is quarry, later prisoner), not tolerating her company; their aim is to stop her contacting her Sith tribe (TheForce.net). No source supports "best lead to whatever hunted Jacen". Stem reworded to what the pages state.
+    https://www.theforce.net/books/reviews/r_backlash.asp
+lotfbloodlines[8]  AMBIGUOUS
+    q: What name from Fett's past does Mirta dangle to reach him?
+    -> What object from Fett's past does Mirta show him to win his interest?
+    c: Sintas Vel | Jaster Mereel | Jango's true clone | Fenn Shysa
+    -> A pendant that once belonged to his wife | His father Jango's scarred Mandalorian helmet | A holorecord of Jaster Mereel's last stand | The first blaster he ever carried as a boy   (answer slot 0)
+    Archivum Mirta Gev: she did not use an alias; she names her client "Vel" (Ailyn Vel, her mother and Fett's daughter) and shows him the pendant that belonged to his wife Sintas. "Sintas Vel" is not what she dangles by name and Ailyn Vel is equally defensible. Reworded to the pendant, which the page states.
+    https://starwars.archivum.wiki/article/Mirta_Gev
+totjkotor[9]  FALSE_STEM
+    q: Which Cathar Jedi pair studies alongside the heroes in this era?
+    -> Which Cathar Jedi pair, trained by Vodo-Siosk Baas alongside Exar Kun, appears later in this saga?
+    Archivum Tales of the Jedi series: the 4000 BBY Beast Wars of Onderon arc has Ulic, Cay, Tott and Arca Jeth; Sylvar and Crado do not appear there (Crado first in The Sith War, Sylvar in Redemption). Archivum Sylvar/Crado: they trained on Dantooine under Vodo-Siosk Baas alongside Exar Kun, not with the heroes. Stem reworded.
+    https://starwars.archivum.wiki/article/star_wars:_tales_of_the_jedi_(comic_series)
+knighterrantcomic[6]  WRONG
+    c: Any support at all | A lightsaber | Training | Allies among civilians
+    -> Any Republic backing | A lightsaber | Training | Allies among civilians   (answer slot 0)
+    Wikipedia: Kerra has "no support from the Republic". Archivum Aflame: she relies on the Chelloan resistance and refugees and is sheltered by Gorlan, so "any support at all" is overstated. Key narrowed to Republic backing.
+    https://starwars.archivum.wiki/article/star_wars:_knight_errant:_aflame
+showdowncenterpoint[6]  WRONG
+    c: Its aim is crude | It might explode | It needs a Jedi sacrifice | It is untested only
+    -> It could nova a star | It might explode | It needs a Jedi sacrifice | It is untested only   (answer slot 0)
+    Publisher blurb (Worlds Without End, Jedi-Bibliothek): the risk is Centerpoint's hard-wired next nova destroying a chosen star, its inhabited worlds and millions of lives. No source supports "crude aim" for this book (the off aim is at Fondor, a later era).
+    https://www.worldswithoutend.com/novel.asp?ID=3303
+crucible[7]  WRONG
+    c: A quiet readiness to hand the galaxy to the next generation | A promise from Lando to bankroll a new Jedi academy | Injuries that force Han to give up flying for good | The Qreph brothers' fortune, seized and turned to Jedi use
+    -> A new understanding that light and dark balance each other | A promise from Lando to bankroll a new Jedi academy | Injuries that force Han to give up flying for good | The Qreph brothers' fortune, seized and turned to Jedi use   (answer slot 0)
+    Archivum Crucible: the heroes carry away the understanding that the light and dark sides exist to balance each other; the closing celebration includes the next generation but the page does not describe a "readiness to hand over". Key replaced.
+    https://starwars.archivum.wiki/article/crucible_(novel)
+cloakdeception[8]  NOT_STANDALONE
+    q: What is Maul's ship called?
+    -> Which starship, also called the Sith Infiltrator, was Darth Maul's personal ship?
+    Fandom Scimitar: Darth Maul's personal ship, also the Sith Infiltrator, so the answer is true. But TV Tropes says Maul does not appear in Cloak of Deception (benched by Sidious) and the novel's plot summaries name no Maul ship, so the stem in this bank reads as being about the novel. Reworded to stand alone as lore.
+    https://starwars.fandom.com/wiki/Scimitar
+2026-11-19 audit-29 reviewer  fotjbacklash[7]  rewrite named sibling answers (Vestara Khai, Dathomir); reworded

@@ -82,7 +82,7 @@ const OK=new Set([
  "radiodramas[2]", "rcgame[8]", "rcorder66[0]", "rebellionsupremacy[8]",
  "rebellionsupremacy[9]", "rebelrising[1]", "riseofkylo[2]",
  "riseofkylo[8]", "riseofkylo[9]", "rogueplanet[0]",
- "roguesquadrongames[1]", "roguesquadrongames[8]", "soegame[7]",
+ "roguesquadrongames[8]", "soegame[7]",
  "specter[8]", "spiral[1]", "spiral[2]", "squadrons[1]", "swtorgame[1]",
  "talesjabba[9]", "talesmoseisley[9]", "talesnewrepublic[2]",
  "talesnewrepublic[9]", "tatooineghost[1]", "tempestrunner[1]",

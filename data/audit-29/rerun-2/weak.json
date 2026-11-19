@@ -1,0 +1,104 @@
+[
+ {
+  "qid": "tfu2novel",
+  "i": 5,
+  "why": "Archivum game article shows Kota calling him \"Vader's puppet\" and him succumbing to rage, but no source I could fetch states what haunts the clone about rage in the novel. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_the_force_unleashed_ii"
+ },
+ {
+  "qid": "tfu2novel",
+  "i": 7,
+  "why": "Fandom/archivum only give Yoda saying he is a watcher and Starkiller seeks \"a part of himself\"; no fetched source gives the line the key paraphrases (\"what he chooses matters more than how he was made\").",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Unleashed_II"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 4,
+  "why": "Flow-walking (Jacen witnessing the Tachyon Flier crash) is documented in The Joiner King (archivum, first appearance). Archivum's flow-walking page does not list The Unseen Queen. Possible fact borrowed from the preceding book, but absence from a list is not proof; no source fetched covers the Unseen Queen plot to this level.",
+  "source": "https://starwars.archivum.wiki/article/flow-walking"
+ },
+ {
+  "qid": "esbnov",
+  "i": 4,
+  "why": "Aficionado blog notes a Vader/Piett meditation-chamber line, but as deleted material; no fetched source says the novelization adds interior glimpses of the chamber.",
+  "source": "https://starwarsaficionado.blogspot.com/2015/01/an-empire-at-35-celebrating-donald-f.html"
+ },
+ {
+  "qid": "darkempire",
+  "i": 8,
+  "why": "Searched Dark Empire pages, CBR, Duel on Byss. None says what blade Luke carries as apprentice. Archivum Duel on Byss says both duellists used blue lightsabers, which may contradict \"red-bladed\", but it concerns the final duel only.",
+  "source": "https://starwars.archivum.wiki/article/Duel_on_Byss"
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 8,
+  "why": "Publisher summary, archivum and George Mann page: Sho and Nitani find a hidden city under Gloam where the answers lie. No fetched source says what it involves; \"the Path\" in the key is unsupported.",
+  "source": "https://www.georgemann.net/star-wars-books/star-wars-the-high-republic-the-quest-for-the-hidden-city"
+ },
+ {
+  "qid": "bhw",
+  "i": 9,
+  "why": "Fandom, TV Tropes and reviews give the ending (Fett pilots a Star Destroyer out of Kuat) but nothing about armor mystique, Slave I or Guild standing.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheBountyHunterWars"
+ },
+ {
+  "qid": "deathstar",
+  "i": 2,
+  "why": "Archivum Lemelisk lists \"Death Star (Mentioned only)\" and first appearance in Darksaber; reviews and TV Tropes for the 2007 novel name Teela Kaarz as its architect and do not mention Lemelisk. Cannot confirm he appears.",
+  "source": "https://starwars.archivum.wiki/article/Bevel_Lemelisk"
+ },
+ {
+  "qid": "legacywar",
+  "i": 9,
+  "why": "Reviews: Cade kills Krayt (so not taking his throne), declares \"I know who I am. I'm a Jedi!\", ends floating in space. Reviewer reads a Skywalker pun but no source states the key's reading. Interpretive.",
+  "source": "https://reviewsfrommycouch.com/?p=3007"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 8,
+  "why": "Skill set is interpretive; reviews support manipulation, disguises and adapting, not the exact phrasing.",
+  "source": "https://dorksideoftheforce.com/2023/10/10/star-wars-crimson-climb-review/"
+ },
+ {
+  "qid": "intothedark",
+  "i": 6,
+  "why": "\"Before he could join her\" not explicitly stated by fetched pages; death at Kur confirmed.",
+  "source": "https://starwars.fandom.com/wiki/Jora_Malli"
+ },
+ {
+  "qid": "tfanov",
+  "i": 9,
+  "why": "Interpretive; \"characters who say very little\" not stated by a source.",
+  "source": "https://www.denofgeek.com/movies/star-wars-the-force-awakens-novelization-review/"
+ },
+ {
+  "qid": "cloakdeception",
+  "i": 8,
+  "why": "Maul does not appear in the novel; question reworded as general lore but still sits in a Cloak of Deception bank. Consider moving it.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/CloakOfDeception"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 5,
+  "why": "Sources show T'onga leads the crew; \"assembles her own crew\" not explicitly confirmed.",
+  "source": "https://www.fanthatracks.com/reviews/literature-art-reviews/comic-review-bounty-hunters-2020-30"
+ },
+ {
+  "qid": "forcewar",
+  "i": 8,
+  "why": "\"Force-powered slaves\" phrasing not explicitly sourced.",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Dawn_of_the_Jedi:_Force_War"
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 7,
+  "why": "Reworded question rests on one review (TheForce.net) stating the Skywalkers' goal is to stop her contacting her tribe.",
+  "source": "https://www.theforce.net/books/reviews/r_backlash.asp"
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 8,
+  "why": "Reworded around pendant; archivum page for Mirta Gev is the only source for the lure.",
+  "source": "https://starwars.archivum.wiki/article/Mirta_Gev"
+ }
+]

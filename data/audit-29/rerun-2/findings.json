@@ -1,0 +1,521 @@
+[
+ {
+  "qid": "darkdroids",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Review: the issue ends with the Scourge looking out through C-3PO's photoreceptors; D-Squad follows R2-D2 trying to save him. Starwars.com lists R2-D2 and C-3PO among droids facing their corrupted counterparts.",
+  "source": "https://mynockmanor.com/review-dark-droids-1"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 5,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "Droids are everywhere, and nobody looks at them",
+    "It targets only the Rebel Alliance's droids, leaving Imperial ones alone",
+    "It takes organic minds as easily as droid ones",
+    "Its victims stay dormant for years before waking"
+   ]
+  },
+  "finding": "Key is defensible (reviews note mouse-droid carriers are overlooked and the Scourge infects many droid bodies at once). But mynockmanor says it spreads through the communications network, so the HoloNet-relay distractor is arguably also true. Replaced that distractor with one the sources contradict (it takes over Imperial Star Destroyer droids too).",
+  "source": "https://mynockmanor.com/review-dark-droids-1"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Mynockmanor: a disc grows legs, climbs onto a droid and extends a probe to seize its mind, a possession-style takeover. Gizmodo: it began as an AI that possessed Doctor Aphra and now inhabits droids.",
+  "source": "https://mynockmanor.com/review-dark-droids-1"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Gizmodo: the Scourge opens by reflecting on how the galaxy treats droids as sentient, then overrides their personhood; the review calls personhood one of the main themes.",
+  "source": "https://gizmodo.com/star-wars-dark-droids-droid-religion-sentience-marvel-1850701540"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Laughing Place review: the novel covers the gap between Han leaving Corellia and the Solo reunion and shows what separates Qi'ra from Han. Wikipedia Solo summary: she kills Vos and reports to Maul (stays with the syndicate), was captured before escaping with Han, and had not served Maul before meeting Han. Distractors contradicted. Interpretive but supported.",
+  "source": "https://laughingplace.com/w/?p=2083444"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Reviews describe her becoming coldly manipulative, keeping disguises that hide her real feelings and adapting to new settings. None credits her with piloting, slicing or marksmanship. Reading of the keyed skill set is interpretive but supported.",
+  "source": "https://dorksideoftheforce.com/2023/10/10/star-wars-crimson-climb-review/"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Wikipedia Qi'ra: Crimson Reign and Hidden Empire are the follow-up comics of the Crimson trilogy continuing her Crimson Dawn story; Dork Side review says they show her running Crimson Dawn after the novel.",
+  "source": "https://en.wikipedia.org/wiki/Qi%27ra"
+ },
+ {
+  "qid": "tfu2novel",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Reviews of the novel say it leaves open whether Starkiller is a clone or the original man and that the uncertainty is what makes him interesting. Interpretive but supported.",
+  "source": "https://mrsullysays.blogspot.com/2017/01/book-review-star-wars-force-unleashed_6.html"
+ },
+ {
+  "qid": "tfu2novel",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum game article shows Kota calling him \"Vader's puppet\" and him succumbing to rage, but no source I could fetch states what haunts the clone about rage in the novel. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_the_force_unleashed_ii"
+ },
+ {
+  "qid": "tfu2novel",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Fandom/archivum only give Yoda saying he is a watcher and Starkiller seeks \"a part of himself\"; no fetched source gives the line the key paraphrases (\"what he chooses matters more than how he was made\").",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Unleashed_II"
+ },
+ {
+  "qid": "trialsjedi",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Hogan Reviews: Ro detonates the Gaze Electric in the atmosphere, announcing he has no plans to return to the galaxy (the Stormwall also shuts down). Supports destroying his own flagship.",
+  "source": "https://hoganreviews.co.uk/2025/09/09/star-wars-the-high-republic-trials-of-the-jedi-review/"
+ },
+ {
+  "qid": "trialsjedi",
+  "i": 7,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "Lifelong isolation, with only a droid for company",
+    "A public execution ordered by the Senate",
+    "Imprisonment on Coruscant under constant Jedi guard",
+    "Handed over to the Nihil he once led"
+   ]
+  },
+  "finding": "Hogan Reviews: Ro is sentenced to be taken by droids to a remote location to live in isolation; in the epilogue he repairs a droid as his only company and dies an old man without seeing another person. No source mentions self-representation. Key replaced; the old \"prison moon under guard\" distractor replaced since it was close to the truth.",
+  "source": "https://hoganreviews.co.uk/2025/09/09/star-wars-the-high-republic-trials-of-the-jedi-review/"
+ },
+ {
+  "qid": "trialsjedi",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Mynockmanor lists the Luminous Nine as Elzar Mann, Avar Kriss, Bell Zettifar, Reath Silas, Azlin Rell, Ty Yorrick, Terec, Torban Buck and Burryaga. Vernestra, Avon, Imri, Yoda, Yaddle, Stellan Gios and Jora Malli are not listed.",
+  "source": "https://mynockmanor.com/review-high-republic-trials-of-the-jedi/"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Laughing Place #29 and Fan That Tracks #30: T'onga leads a crew of Losha, Tasu Leech, Zuckuss, Bossk, 4-LOM. Sources say she leads it, not explicitly that she assembled it; no other listed hunter fits.",
+  "source": "https://www.laughingplace.com/w/articles/2022/12/14/comic-review-its-bossk-vs-tanka-as-the-empire-takes-on-crimson-dawn-in-star-wars-bounty-hunters-29/"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Laughing Place #29: the hunters are caught between Crimson Dawn and the Empire; #14 review: Deathstick hunts for her boss Qi'ra of Crimson Dawn.",
+  "source": "https://www.laughingplace.com/w/articles/2021/07/07/comic-review-deathstick-enters-the-fray-against-valance-and-dengar-in-star-wars-bounty-hunters-14/"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Fan That Tracks #30: Valance joined the Empire's side to protect Yura and Cadeliah, and is devastated when the Rebel base falls through memories taken from him.",
+  "source": "https://www.fanthatracks.com/reviews/literature-art-reviews/comic-review-bounty-hunters-2020-30"
+ },
+ {
+  "qid": "forcewar",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Fandom Forcesaber: the Rakatan weapon's principles were later developed into the Jedi prototype lightsabers; Force War: Je'daii build their own with Xesh's help. Tho Yor are used to destroy the Prime Gate, not evolved into cruisers.",
+  "source": "https://starwars.fandom.com/wiki/Forcesaber"
+ },
+ {
+  "qid": "forcewar",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Fandom Infinite Empire: slave revolts, a plague (25,200 BBY), and a plague mutation that severed the Rakata from the Force, ending their technology.",
+  "source": "https://starwars.fandom.com/wiki/Infinite_Empire"
+ },
+ {
+  "qid": "forcewar",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Fandom Star Forge: built by the Rakata for the Infinite Empire using slaves from subject worlds; the Overseer calls it \"a tool of unstoppable conquest\". Fandom Rakata: Force powered their technology. \"Force-powered slaves\" is loose phrasing but not contradicted.",
+  "source": "https://starwars.fandom.com/wiki/Star_Forge"
+ },
+ {
+  "qid": "poedameron",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Wikipedia and Book Riot: General Leia Organa sends Poe to find Lor San Tekka.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Poe_Dameron"
+ },
+ {
+  "qid": "poedameron",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Wikipedia: Charles Soule wrote the series (Phil Noto and Angel Unzueta drew it).",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Poe_Dameron"
+ },
+ {
+  "qid": "poedameron",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Wikipedia: the series fills in Resistance background from just before The Force Awakens, with Poe leading Black Squadron.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Poe_Dameron"
+ },
+ {
+  "qid": "darklord",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "TV Tropes: Vader is physically impaired, new prosthetics make him slow and clumsy, he is frustrated with armor that slows his progress.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/DarkLordTheRiseOfDarthVader"
+ },
+ {
+  "qid": "darklord",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "TV Tropes: Shryne believes the Jedi Order is finished, and his despair weakens his connection to the Force. \"The Force's purpose\" is loose but other options (Republic, own swordsmanship, clones) are not supported.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/DarkLordTheRiseOfDarthVader"
+ },
+ {
+  "qid": "cestus",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum JK-13: the droids' core processor uses living circuits that keep a dashta eel alive; the eels' Force sensitivity gives the droids precognition.",
+  "source": "https://starwars.archivum.wiki/article/JK-13_security_droid"
+ },
+ {
+  "qid": "cestus",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum X'Ting: insectoid natives of Ord Cestus with a Hive Council and hive politics (inheritance, honor duels, Cestus Cybernetics' Five Families); The Cestus Deception is listed among their appearances.",
+  "source": "https://starwars.archivum.wiki/article/X%27Ting"
+ },
+ {
+  "qid": "darkempire2",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Dark Empire II: Salla Zend and Shug Ninx run a repair facility on Nar Shaddaa where the Falcon crew shelters before they move on to New Alderaan.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_dark_empire_ii"
+ },
+ {
+  "qid": "darkempire2",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Dark Empire II: the Rebels move to the stations above Nespis VIII, where Luke and Kam have their confrontation; Kam is described as a \"recently redeemed Dark Jedi\" who accompanies Luke.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_dark_empire_ii"
+ },
+ {
+  "qid": "juniorjedi",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Fandom and archivum: six books.",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Junior_Jedi_Knights"
+ },
+ {
+  "qid": "juniorjedi",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Road to 7 blog: Young Jedi Knights was a YA series; Junior Jedi Knights was \"for very young readers\", roughly 2nd to 4th grade.",
+  "source": "https://roadto7.blogspot.com/2017/04/young-jedi-knights.html"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Flow-walking (Jacen witnessing the Tachyon Flier crash) is documented in The Joiner King (archivum, first appearance). Archivum's flow-walking page does not list The Unseen Queen. Possible fact borrowed from the preceding book, but absence from a list is not proof; no source fetched covers the Unseen Queen plot to this level.",
+  "source": "https://starwars.archivum.wiki/article/flow-walking"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Fandom Killik/Legends: joiners \"lost their independent will\" once absorbed into the hive mind.",
+  "source": "https://starwars.fandom.com/wiki/Killik/Legends"
+ },
+ {
+  "qid": "intothedark",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Fandom Leox Gyasi: in Into the Dark he pilots the Vessel with Affie Hollow as co-pilot and Geode as navigator.",
+  "source": "https://starwars.fandom.com/wiki/Leox_Gyasi"
+ },
+ {
+  "qid": "intothedark",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Fandom Jora Malli: killed in battle with the Nihil at the Kur Nebula around the launch of Starlight Beacon; she was Reath's master. \"Before he could join her\" fits Reath being assigned to the Beacon under her but is not stated explicitly.",
+  "source": "https://starwars.fandom.com/wiki/Jora_Malli"
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 7,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Why do Luke and Ben chase Vestara Khai to Dathomir?",
+   "c": [
+    "To stop her from contacting her Sith tribe",
+    "To rescue her from the Nightsisters holding her",
+    "To return her to the Jedi Council for trial",
+    "To trade her to the Sith for safe passage"
+   ]
+  },
+  "finding": "Pages say Luke and Ben are chasing Vestara to Dathomir (she is quarry, later prisoner), not tolerating her company; their aim is to stop her contacting her Sith tribe (TheForce.net). No source supports \"best lead to whatever hunted Jacen\". Stem reworded to what the pages state.",
+  "source": "https://www.theforce.net/books/reviews/r_backlash.asp"
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Fandom Vestara Khai: across Fate of the Jedi she and Ben are attracted, flirt, he turns cold on learning of her father's orders, they kiss, and her betrayal leaves him bitter.",
+  "source": "https://starwars.fandom.com/wiki/Vestara_Khai"
+ },
+ {
+  "qid": "esbnov",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Aficionado blog notes a Vader/Piett meditation-chamber line, but as deleted material; no fetched source says the novelization adds interior glimpses of the chamber.",
+  "source": "https://starwarsaficionado.blogspot.com/2015/01/an-empire-at-35-celebrating-donald-f.html"
+ },
+ {
+  "qid": "esbnov",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Fandom/archivum novelization pages: Leia still declares her love for Han before the carbonite; the change is Han's reply (\"Just remember that, because I'll be back\").",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_The_Empire_Strikes_Back_(novelization)"
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Fandom Bloodlines: Fett is dying from a viral infection in his cloning genes. Wording \"cloned body failing\" is a fair paraphrase.",
+  "source": "https://starwars.fandom.com/wiki/Legacy_of_the_Force:_Bloodlines"
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 8,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "q": "What object from Fett's past does Mirta show him to win his interest?",
+   "c": [
+    "A pendant that once belonged to his wife",
+    "His father Jango's scarred Mandalorian helmet",
+    "A holorecord of Jaster Mereel's last stand",
+    "The first blaster he ever carried as a boy"
+   ]
+  },
+  "finding": "Archivum Mirta Gev: she did not use an alias; she names her client \"Vel\" (Ailyn Vel, her mother and Fett's daughter) and shows him the pendant that belonged to his wife Sintas. \"Sintas Vel\" is not what she dangles by name and Ailyn Vel is equally defensible. Reworded to the pendant, which the page states.",
+  "source": "https://starwars.archivum.wiki/article/Mirta_Gev"
+ },
+ {
+  "qid": "totjkotor",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Fandom Arca Jeth: trained Tott Doneeta and Ulic and Cay Qel-Droma on Arkania and sent the three to Onderon.",
+  "source": "https://starwars.fandom.com/wiki/Arca_Jeth"
+ },
+ {
+  "qid": "totjkotor",
+  "i": 9,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which Cathar Jedi pair, trained by Vodo-Siosk Baas alongside Exar Kun, appears later in this saga?"
+  },
+  "finding": "Archivum Tales of the Jedi series: the 4000 BBY Beast Wars of Onderon arc has Ulic, Cay, Tott and Arca Jeth; Sylvar and Crado do not appear there (Crado first in The Sith War, Sylvar in Redemption). Archivum Sylvar/Crado: they trained on Dantooine under Vodo-Siosk Baas alongside Exar Kun, not with the heroes. Stem reworded.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_tales_of_the_jedi_(comic_series)"
+ },
+ {
+  "qid": "knighterrantcomic",
+  "i": 6,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "Any Republic backing",
+    "A lightsaber",
+    "Training",
+    "Allies among civilians"
+   ]
+  },
+  "finding": "Wikipedia: Kerra has \"no support from the Republic\". Archivum Aflame: she relies on the Chelloan resistance and refugees and is sheltered by Gorlan, so \"any support at all\" is overstated. Key narrowed to Republic backing.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_knight_errant:_aflame"
+ },
+ {
+  "qid": "knighterrantcomic",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Aflame summary: her growth centres on shifting from vengeance to protecting civilians over winning battles, evacuating 60,000 Chelloans. Interpretive but supported.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_knight_errant:_aflame"
+ },
+ {
+  "qid": "tfanov",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Gizmodo book-vs-film: the novel gives more of Ben's resentment and an ambiguous reaction to killing Han (\"he found himself weakened\"); Den of Geek says it adds hypocrisy to his conflict.",
+  "source": "https://gizmodo.com/the-11-biggest-differences-between-the-book-and-movie-v-1749329046"
+ },
+ {
+  "qid": "tfanov",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Den of Geek and Laughing Place: the novel gives interior moments (Leia, Finn) and extra dialogue; interior access is the inherent novelization advantage. \"Characters who say very little\" is interpretive. Distractors (Snoke's identity, Luke's Ahch-To years, Knights of Ren origin) are not in the novel per Gizmodo.",
+  "source": "https://www.denofgeek.com/movies/star-wars-the-force-awakens-novelization-review/"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 6,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "It could nova a star",
+    "It might explode",
+    "It needs a Jedi sacrifice",
+    "It is untested only"
+   ]
+  },
+  "finding": "Publisher blurb (Worlds Without End, Jedi-Bibliothek): the risk is Centerpoint's hard-wired next nova destroying a chosen star, its inhabited worlds and millions of lives. No source supports \"crude aim\" for this book (the off aim is at Fondor, a later era).",
+  "source": "https://www.worldswithoutend.com/novel.asp?ID=3303"
+ },
+ {
+  "qid": "tarkin",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Fandom Tarkin Doctrine: rule by fear of force; Luceno's Tarkin (2014) brought the doctrine into canon.",
+  "source": "https://starwars.fandom.com/wiki/Tarkin_Doctrine"
+ },
+ {
+  "qid": "crucible",
+  "i": 7,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "A new understanding that light and dark balance each other",
+    "A promise from Lando to bankroll a new Jedi academy",
+    "Injuries that force Han to give up flying for good",
+    "The Qreph brothers' fortune, seized and turned to Jedi use"
+   ]
+  },
+  "finding": "Archivum Crucible: the heroes carry away the understanding that the light and dark sides exist to balance each other; the closing celebration includes the next generation but the page does not describe a \"readiness to hand over\". Key replaced.",
+  "source": "https://starwars.archivum.wiki/article/crucible_(novel)"
+ },
+ {
+  "qid": "darkempire",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Searched Dark Empire pages, CBR, Duel on Byss. None says what blade Luke carries as apprentice. Archivum Duel on Byss says both duellists used blue lightsabers, which may contradict \"red-bladed\", but it concerns the final duel only.",
+  "source": "https://starwars.archivum.wiki/article/Duel_on_Byss"
+ },
+ {
+  "qid": "queensperil",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "But Why Tho review: the title could refer to the difficulty of living a dual life as Amidala in public and Padmé in private. Interpretive; it does not support the \"passed monarch to monarch\" distractor.",
+  "source": "https://butwhytho.net/2020/02/07/advance-review-queens-peril-is-a-great-look-at-padme-and-her-handmaidens/"
+ },
+ {
+  "qid": "hroutofshadows",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum: Vernestra is a Jedi Knight and Imri's Master; Master Rosason questions whether her youth let Xylan Graf exploit her. Fandom: promoted to Knight at fifteen, youngest in a generation, \"still learning to deal with her rank\". \"Padawans she leads\" is plural but she is not a Padawan or Council member.",
+  "source": "https://starwars.archivum.wiki/article/the_high_republic:_out_of_the_shadows"
+ },
+ {
+  "qid": "revan",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Greatbooksguy: Revan's nightmares point to a great evil in the Unknown Regions, where he chased Mandalorians and found a hidden Sith Empire. Publisher blurb says \"beyond the Outer Rim\".",
+  "source": "https://greatbooksguy.com/2026/07/19/star-wars-book-review-revan-2011-by-drew-karpyshyn/"
+ },
+ {
+  "qid": "fatalalliance",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "Archivum Fatal Alliance setting note: fragile Republic/Sith Empire arrangement following the Treaty of Coruscant, a cold war period.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_the_old_republic:_fatal_alliance"
+ },
+ {
+  "qid": "championsforce",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Fandom Kyp Durron: never tried or executed; Mon Mothma left his fate to Luke, who chose redemption; Kyp did penance and destroyed the Sun Crusher.",
+  "source": "https://starwars.fandom.com/wiki/Kyp_Durron"
+ },
+ {
+  "qid": "ageofrepublic",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "How To Love Comics and Starwars.com: one-shot specials, each a character study of one prequel figure, no reading order needed.",
+  "source": "https://starwars.com/news/age-of-republic-jody-houser"
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Publisher summary, archivum and George Mann page: Sho and Nitani find a hidden city under Gloam where the answers lie. No fetched source says what it involves; \"the Path\" in the key is unsupported.",
+  "source": "https://www.georgemann.net/star-wars-books/star-wars-the-high-republic-the-quest-for-the-hidden-city"
+ },
+ {
+  "qid": "maulsh",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Fandom I-5YQ: Lorn Pavan disabled his creative dampeners and treated him as an equal partner; he makes his own decisions. Page notes self-awareness is inferred. Interpretive but supported; distractors unsupported.",
+  "source": "https://starwars.fandom.com/wiki/I-5YQ"
+ },
+ {
+  "qid": "bhw",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Fandom, TV Tropes and reviews give the ending (Fett pilots a Star Destroyer out of Kuat) but nothing about armor mystique, Slave I or Guild standing.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheBountyHunterWars"
+ },
+ {
+  "qid": "deathstar",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Lemelisk lists \"Death Star (Mentioned only)\" and first appearance in Darksaber; reviews and TV Tropes for the 2007 novel name Teela Kaarz as its architect and do not mention Lemelisk. Cannot confirm he appears.",
+  "source": "https://starwars.archivum.wiki/article/Bevel_Lemelisk"
+ },
+ {
+  "qid": "fotjapocalypse",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Fandom Apocalypse: the Jedi strike to free Coruscant from the Lost Tribe's covert control; Sith die or surrender. Tribe is not wiped out (Vestara escapes), so \"broken\" means its hold is broken.",
+  "source": "https://starwars.fandom.com/wiki/Fate_of_the_Jedi:_Apocalypse"
+ },
+ {
+  "qid": "lastofthejedi",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Mirror of Wikipedia list: 10 books from The Desperate Mission to Reckoning.",
+  "source": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Star_Wars%3A_The_Last_of_the_Jedi.html"
+ },
+ {
+  "qid": "shatteredempire",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Fandom Shattered Empire: Endor was a decisive win that did not end the war; Moffs kept key systems and Operation Cinder follows.",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Shattered_Empire"
+ },
+ {
+  "qid": "cloakdeception",
+  "i": 8,
+  "verdict": "NOT_STANDALONE",
+  "set": {
+   "q": "Which starship, also called the Sith Infiltrator, was Darth Maul's personal ship?"
+  },
+  "finding": "Fandom Scimitar: Darth Maul's personal ship, also the Sith Infiltrator, so the answer is true. But TV Tropes says Maul does not appear in Cloak of Deception (benched by Sidious) and the novel's plot summaries name no Maul ship, so the stem in this bank reads as being about the novel. Reworded to stand alone as lore.",
+  "source": "https://starwars.fandom.com/wiki/Scimitar"
+ },
+ {
+  "qid": "legacywar",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Reviews: Cade kills Krayt (so not taking his throne), declares \"I know who I am. I'm a Jedi!\", ends floating in space. Reviewer reads a Skywalker pun but no source states the key's reading. Interpretive.",
+  "source": "https://reviewsfrommycouch.com/?p=3007"
+ }
+]
