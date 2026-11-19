@@ -60,7 +60,7 @@ const OK=new Set([
  "ageofrebellion[2]", "ageofrepublic[5]", "ageofrepublic[7]",
  "ageofresistance[3]", "ageofresistance[4]", "ageofresistance[7]",
  "ambushcorellia[8]", "anewdawn[4]", "anhnov[2]", "aphra[1]", "aphra[2]",
- "aphra[3]", "aphra[6]", "balancepoint[1]", "banerule[1]", "bhcode[3]",
+ "aphra[3]", "aphra[6]", "balancepoint[1]", "banerule[1]",
  "bobafett[1]", "bobafett[5]", "bountyhunterscomic[5]", "cestus[6]",
  "chewbaccacomic[1]", "chewbaccacomic[4]", "childrenjedi[8]",
  "childrenjedi[9]", "cloakdeception[3]", "crosscurrent[6]",
