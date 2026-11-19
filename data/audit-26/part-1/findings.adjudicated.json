@@ -1,0 +1,297 @@
+[
+ {
+  "t": "Star Wars: The Roleplaying Game",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia confirms West End Games, October 1987, 24 character templates, adventure Rebel Breakout and the FFG 30th Anniversary replica; Wikipedia gives Greg Costikyan, 142 pages, ISBN 0-87431-065-2.",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_The_Roleplaying_Game_(first_edition)"
+ },
+ {
+  "t": "The Star Wars Sourcebook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia (starwars.fandom.com/wiki/The_Star_Wars_Sourcebook) confirms October 1987, Slavicsek and Curtis Smith, fifteen chapters, first RPG sourcebook, second edition June 1994 by Bill Smith and Peter M. Schweighofer; Wikipedia gives 144 pages and the 1988 Origins Award for \"Best Roleplaying Adventure of 1987\".",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Sourcebook"
+ },
+ {
+  "t": "The Star Wars Rules Companion",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia confirms West End Games, January 1989 (by Greg Gorden); blurb says it \"incorporates the important changes and clarifications from The Star Wars Rules Upgrade\"; chapters on skills, combat, starships, droids and the Force.",
+  "source": "https://starwars.fandom.com/wiki/The_Star_Wars_Rules_Companion"
+ },
+ {
+  "t": "Star Wars: The Roleplaying Game, Second Edition",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Mirror of Wookieepedia confirms October 1992, Bill Smith, 176 pages, ISBN 0874311810, a starter adventure, and \"Appendix Two: Converting from the First Edition\".",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_The_Roleplaying_Game,_Second_Edition"
+ },
+ {
+  "t": "Star Wars Gamemaster Handbook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia (starwars.fandom.com/wiki/Star_Wars_Gamemaster_Handbook,_Second_Edition) gives West End Games, 1993, a book of gamemastering essays for the Second Edition; biblio.co.uk lists Bill Smith & Ed Stark, 1993, ISBN 0874311853.",
+  "source": "https://biblio.co.uk/9780874311853"
+ },
+ {
+  "t": "Star Wars Live-Action Adventures",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Youtini gives West End Games, August 1, 1996 (Anthony Russo and Scott Heinig); Dragon's Trove blurb describes \"a streamlined game system\".",
+  "source": "https://youtini.com/book/live-action-adventures"
+ },
+ {
+  "t": "Star Wars: The Roleplaying Game, Second Edition, Revised and Expanded",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Mirror of Wookieepedia confirms August 1996, ISBN 087431268X, 21 chapters and the complete adventure The Pirates of Prexiar; Wikipedia gives 288 pages.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_The_Roleplaying_Game,_Second_Edition,_Revised_and_Expanded"
+ },
+ {
+  "t": "Star Wars Introductory Adventure Game",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror says \"West End Games released this boxed set in March of 1997\", by Peter Schweighofer and Stephen Luminati, with simplified combined skills and a starting adventure; youtini also gives Mar 1, 1997. Year 1997 is now directly supported, not only inferred.",
+  "source": "https://starwars.archivum.wiki/article/Introductory_Adventure_Game"
+ },
+ {
+  "t": "Galaxy Guide 1: A New Hope",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms January 1989, Grant S. Boucher, ISBN 087431125X, Rebel-historian framing, Tatooine/Death Star/Yavin profile sections, and a 1995 second edition adding vehicles, spacecraft and equipment.",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_Guide_1:_A_New_Hope"
+ },
+ {
+  "t": "Galaxy Guide 2: Yavin and Bespin",
+  "verdict": "PARTLY",
+  "set": {
+   "note": "1989 (c. April-July), ISBN 0874311268; Wookieepedia credits Jonatha Caspian, Bill Slavicsek and C.J. Tramontana (Yavin) and Christopher Kubasik (Bespin). Second edition 1995, updated for the Second Edition rules."
+  },
+  "finding": "Audit-26: Year, ISBN 0874311268, contents and 1995 second edition confirmed. But the note implies Wookieepedia credits only Jonatha Caspian; the Wookieepedia mirror credits Yavin design to \"Jonatha Caspian,\" \"Bill Slavicsek,\" and \"C. J. Tramontana\" and Bespin design to \"Christopher Kubasik\", with release \"1989 (c. April-July)\".",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_Guide_2:_Yavin_and_Bespin"
+ },
+ {
+  "t": "Galaxy Guide 3: The Empire Strikes Back",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wikipedia confirms 1989, Michael Stern, 80 pages, product code 40039, Hoth/Imperial Fleet/Bounty Hunters/Dagobah/Bespin chapters, and a second edition (Pablo Hidalgo, ISBN 0874312663) adding Echo Base, The Battle of Hoth and Hoth Wastes.",
+  "source": "https://en.wikipedia.org/wiki/Galaxy_Guide_3:_The_Empire_Strikes_Back"
+ },
+ {
+  "t": "Galaxy Guide 4: Alien Races",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror gives late 1989, Troy Denning, ISBN 0874311373, \"over 30 distinct alien species\", framing as the Catalog of Intelligent Life in the Galaxy, second edition 1994; Wikipedia (en.wikipedia.org/wiki/Galaxy_Guide_4:_Alien_Races) names Hayday and Sullivan as co-authors.",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_Guide_4:_Alien_Races"
+ },
+ {
+  "t": "Galaxy Guide 5: Return of the Jedi",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms January 1990, Michael Stern, ISBN 0874311403, Tatooine/Rebel/Imperial/Endor profile sections, second edition 1995.",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_Guide_5:_Return_of_the_Jedi"
+ },
+ {
+  "t": "Galaxy Guide 6: Tramp Freighters",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia confirms 1990, Mark Rein-Hagen and Stewart Wieck, freighter modifications, loan sharks, legal and illegal trade, Minos Cluster with a five-adventure mini-campaign, and the 1994 second edition revised by Eric S. Trautmann.",
+  "source": "https://starwars.fandom.com/wiki/Galaxy_Guide_6:_Tramp_Freighters"
+ },
+ {
+  "t": "Galaxy Guide 10: Bounty Hunters",
+  "verdict": "PARTLY",
+  "set": {
+   "note": "By Rick D. Stuart, ISBN 0-87431-207-8. Year disputed: Jedipedia gives June 1993 and Goodreads September 1993, but youtini gives March 1994 and the Wikipedia line list 1994. Wookieepedia could not be fetched."
+  },
+  "finding": "Audit-26: Content and author confirmed (Jedipedia lists Boba Fett, Bossk, IG-88 and the mini-adventure). The note's \"the year 1993 is agreed\" is wrong: youtini gives \"Mar 1, 1994\" and the Wikipedia RPG line list gives 1994, against Jedipedia's June 1993. Year left at 1993 pending resolution; note corrected to record the conflict.",
+  "source": "https://youtini.com/book/galaxy-guide-10-bounty-hunters"
+ },
+ {
+  "t": "Galaxy Guide 7: Mos Eisley",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms January-February 1993, Martin Wixted, 94 pages, ISBN 087431187X, and five adventure prompts.",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_Guide_7:_Mos_Eisley"
+ },
+ {
+  "t": "Galaxy Guide 8: Scouts",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms March 15 1993, Bill Smith and Bill Olmesdahl, ISBN 0874311888, New Republic era, Wild Space and Unknown Regions, scout ships, equipment, bases and system generation.",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_Guide_8:_Scouts"
+ },
+ {
+  "t": "Galaxy Guide 9: Fragments from the Rim",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Jedipedia confirms 1993, Simon Smith and Eric S. Trautmann, ISBN 0874311926, 96 pages, chapters on crime lords and syndicates, guilds, military units, swoop gangs, the Force and news agencies.",
+  "source": "https://www.jedipedia.net/wiki/Galaxy_Guide_9:_Fragments_from_the_Rim"
+ },
+ {
+  "t": "Galaxy Guide 11: Criminal Organizations",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms September 1994, Rick D. Stuart, ISBN 0874312191, set six years after Return of the Jedi, sections on the Hutt Crime Empire, the Invisible Market, Havens and Tools of the Trade.",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_Guide_11%3A_Criminal_Organizations"
+ },
+ {
+  "t": "Galaxy Guide 12: Aliens - Enemies and Allies",
+  "verdict": "PARTLY",
+  "set": {
+   "syn": "Over thirty more sentient species with biology, culture and statistics, written by eight contributors, mixing film aliens with new creations."
+  },
+  "finding": "Audit-26: September 1995, 94 pages and ISBN 0874312639 confirmed. The synopsis says each species was \"written by a different contributor\", but the contents credit 39 species to eight writers (e.g. Pablo Hidalgo wrote nine, Harry Heckel nine), so writers are not different per species.",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_Guide_12:_Aliens_%E2%80%94_Enemies_and_Allies"
+ },
+ {
+  "t": "Death Star Technical Companion",
+  "verdict": "UNVERIFIED",
+  "finding": "Audit-26: Year 1991 and West End Games confirmed by Wikipedia and Jedipedia (author Bill Slavicsek, ISBN 0-87431-120-9, a 1993 second edition). Page count, October month and the deck-by-deck/Tarkin-report content could not be confirmed.",
+  "source": "https://www.jedipedia.net/wiki/Death_Star_Technical_Companion"
+ },
+ {
+  "t": "Planets of the Galaxy, Volume One",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms Grant S. Boucher, Julie Boucher and Bill Smith, 80 pages, ISBN 0874311217, the ten named planets and a planet generation system.",
+  "source": "https://starwars.archivum.wiki/article/Planets_of_the_Galaxy,_Volume_One"
+ },
+ {
+  "t": "Heir to the Empire Sourcebook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms July 1992, Bill Slavicsek, ISBN 0874311799, New Republic, Remnants of the Empire (Thrawn, Pellaeon), aliens, droids, vehicles and starships.",
+  "source": "https://starwars.archivum.wiki/article/Heir_to_the_Empire_Sourcebook"
+ },
+ {
+  "t": "Planets of the Galaxy, Volume Two",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wikipedia says \"eight new planets are detailed\"; Wookieepedia mirror (starwars.archivum.wiki/article/Planets_of_the_Galaxy,_Volume_Two) confirms June 1992, John Terra, ISBN 0874311802, set two years after Endor.",
+  "source": "https://en.wikipedia.org/wiki/Planets_of_the_Galaxy,_Volume_2"
+ },
+ {
+  "t": "Dark Empire Sourcebook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms June 1993, Michael Allen Horne, 133 pages, ISBN 0874311942, a guide to the Dark Empire comics with stats for characters and starships.",
+  "source": "https://starwars.archivum.wiki/article/Dark_Empire_Sourcebook"
+ },
+ {
+  "t": "Han Solo and the Corporate Sector Sourcebook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia confirms November 1993, Michael Allen Horne, based on Brian Daley's Han Solo novels, chapters on Corporate Sector history, Security Division, Stars' End, personalities, starships.",
+  "source": "https://starwars.fandom.com/wiki/Han_Solo_and_the_Corporate_Sector_Sourcebook"
+ },
+ {
+  "t": "Planets of the Galaxy, Volume Three",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Dragon's Trove blurb: \"Elrood Sector: a little-known backwater far from the raging battles of the Galactic Civil War\", naming Kidron, Merisee and Derilyn; Wookieepedia mirror gives September 1993, John Terra, ISBN 0874311969.",
+  "source": "https://www.dragonstrove.com/products/planets-of-the-galaxy-volume-3"
+ },
+ {
+  "t": "The Star Wars Planets Collection",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror gives 256 pages, ISBN 0874312221, October/November 1994, compiles Volumes One to Three, \"two dozen worlds\" from \"the perilous trading hub of Celanon to the mining center on Gacerian\". (Jedipedia gives 257 pages.)",
+  "source": "https://starwars.archivum.wiki/article/The_Star_Wars_Planets_Collection"
+ },
+ {
+  "t": "Flashpoint! Brak Sector",
+  "verdict": "PARTLY",
+  "set": {
+   "syn": "Sector guide to Brak, a former mining sector used as an Imperial Navy staging area for Outer Rim operations, where Rebel forces have begun making real gains."
+  },
+  "finding": "Audit-26: ISBN 0874312531 and staging-area role confirmed; Wikipedia list gives 1995. The publisher blurb calls Brak a \"former mining sector\", not an active one, and nothing fetched places it in the Expansion Region.",
+  "source": "https://www.dragonstrove.com/products/flashpoint-brak-sector"
+ },
+ {
+  "t": "Goroth: Slave of the Empire",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wikipedia line list gives \"Goroth - Slave of the Empire\" (1995); Dragon's Trove blurb confirms the trade world, the Scouring and hyperbaride deposits, ISBN 0874312507.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "t": "Platt's Starport Guide",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms February 1995, Peter M. Schweighofer, 160 pages, seven starports, maps, characters, adventure hooks and Imperial space travel rules.",
+  "source": "https://starwars.archivum.wiki/article/Platt's_Starport_Guide"
+ },
+ {
+  "t": "The DarkStryder Campaign",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Dragon's Trove: \"The first of four installments\", 96-page campaign book with Zahn's story The Saga Begins, adventure book with six adventures; Wookieepedia mirror gives July 17, 1995 and Moff Sarne in the Kathol sector.",
+  "source": "https://www.dragonstrove.com/products/darkstryder-campaign"
+ },
+ {
+  "t": "Shadows of the Empire Planets Guide",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms Fall 1996, 96 pages, alternate title Shadows of the Empire Planets Collection, and the four planets Rodia, Vergesso Asteroids, Bothawui and Kothlis with adventure scenarios.",
+  "source": "https://starwars.archivum.wiki/article/Shadows_of_the_Empire_Planets_Guide"
+ },
+ {
+  "t": "Shadows of the Empire Sourcebook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms June 1996, Peter M. Schweighofer, 127 pages, ISBN 0874312817, ten chapters (Alliance, Empire, Black Sun, Fringe, Planets, Aliens, Droids, Equipment, Vehicles, Starships).",
+  "source": "https://starwars.archivum.wiki/article/Shadows_of_the_Empire_Sourcebook"
+ },
+ {
+  "t": "The Kathol Outback",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Dragon's Trove: \"The second of four installments in the DarkStryder campaign series\", five adventures, SKU 40118; Wikipedia list gives \"Darkstryder: The Kathol Outback\" (1996).",
+  "source": "https://www.dragonstrove.com/products/the-kathol-outback"
+ },
+ {
+  "t": "The Kathol Rift",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Dragon's Trove: \"The third of four installments\", five adventures leading to \"final showdown with Sarne\", SKU 40121; Wikipedia list gives 1996.",
+  "source": "https://www.dragonstrove.com/products/the-kathol-rift"
+ },
+ {
+  "t": "The Thrawn Trilogy Sourcebook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms April 15, 1996, Bill Slavicsek and Eric S. Trautmann, ISBN 0874312809, combining the Heir, Dark Force Rising and Last Command sourcebooks for Second Edition rules.",
+  "source": "https://starwars.archivum.wiki/article/The_Thrawn_Trilogy_Sourcebook"
+ },
+ {
+  "t": "The Truce at Bakura Sourcebook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms February 1996, Kathy Tyers and Eric S. Trautmann, 152 pages, ISBN 0874312566, Endor aftermath, Ssi-ruuk, creatures, starships, droids, and \"several newly written short stories authored by Tyers\".",
+  "source": "https://starwars.archivum.wiki/article/The_Truce_at_Bakura_Sourcebook"
+ },
+ {
+  "t": "Lords of the Expanse",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms boxed set released July 28, 1997, with Sector, Gamemaster and Campaign guides, template booklet, Tapani poster map and twelve character cards.",
+  "source": "https://starwars.archivum.wiki/article/Lords_of_the_Expanse"
+ },
+ {
+  "t": "No Disintegrations (West End Games)",
+  "verdict": "PARTLY",
+  "set": {
+   "syn": "West End's 95-page bounty hunter supplement, published under the cover line Adventures for Bounty Hunters, with five bounty-hunting adventures for hunter-led campaigns.",
+   "note": "Adventure book of five bounty-hunting adventures, not a place book. Title collision: Fantasy Flight published an unrelated Edge of the Empire bounty hunter career sourcebook called No Disintegrations on 2 February 2017 (product code SWE16, 96 pages, ISBN 9781633443112), not 2015; this record is the 1997 d6 book, ISBN 0874312965, 95 pages, product code 40151, cover line Adventures for Bounty Hunters. Neither book holds the bare title: on Wookieepedia No Disintegrations is a disambiguation page."
+  },
+  "finding": "Audit-26: Year 1997, ISBN 0874312965, SKU 40151 and cover line confirmed; FFG book confirmed as February 2, 2017, 96 pages, ISBN 9781633443112 (starwars.archivum.wiki/article/No_Disintegrations_(Fantasy_Flight_Games)). But the West End book is 95 pages, not 96: both swbookzone and the Wookieepedia mirror (No_Disintegrations_(West_End_Games)) say 95; mirror adds five bounty-hunting adventures. Adjudicator: the note still opened Career sourcebook; with five adventures confirmed here and by the part-4 reviewer (jedipedia: an adventure book), it now says adventure book.",
+  "source": "https://www.swbookzone.com/roleplaying/swrpg-no-disintegrations.html"
+ },
+ {
+  "t": "Operation: Elrood",
+  "verdict": "PARTLY",
+  "set": {
+   "note": "By John Beyer, ISBN 0874312914, product code 40132. Year disputed: Open Library and the AbeBooks main listing give 1997; youtini gives December 1996, an AbeBooks seller notes copyright 1996, and the Wikipedia line list 1996. Title collision: on Wookieepedia the bare title Operation: Elrood serves an in-universe Imperial military action, with only a hatnote pointing to the roleplaying book."
+  },
+  "finding": "Audit-26: ISBN 0874312914, SKU 40132 and blurb content confirmed. The note calls 1996 a Wikipedia-only outlier, but youtini gives \"December 1, 1996\" and an AbeBooks seller description gives copyright 1996, while AbeBooks main listing gives 1997. Note corrected to record the conflict; year left unchanged.",
+  "source": "https://youtini.com/book/operation-elrood"
+ },
+ {
+  "t": "Secrets of the Sisar Run",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Dragon's Trove confirms ISBN 0874312906 and a smuggler campaign where \"The cargo run was too good to be true\", using characters introduced in Shadows of the Empire; Wikipedia line list gives 1997.",
+  "source": "https://www.dragonstrove.com/products/secrets-of-the-sisar-run"
+ },
+ {
+  "t": "The Black Sands of Socorro",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Dragon's Trove confirms ISBN 0874315034, Socorro, the Doaba Badlands and the \"Black Bha'lir smuggling coalition\"; Wikipedia line list gives \"The Black Sands of Socorro\" (1997).",
+  "source": "https://www.dragonstrove.com/products/black-sands-of-socorro"
+ },
+ {
+  "t": "The Player's Guide to Tapani",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Dragon's Trove confirms ISBN 0874315057, SKU 40155, a gazetteer of major homeworlds, essays on alien species and over 30 character templates; Wikipedia line list gives 1997.",
+  "source": "https://www.dragonstrove.com/products/players-guide-to-tapani"
+ },
+ {
+  "t": "Wretched Hives of Scum & Villainy",
+  "verdict": "TRUE",
+  "finding": "Audit-26: AbeBooks gives Paul Danner, West End Games, 1997, 116 pages, ISBN 087431500X; Wookieepedia mirror lists eight establishments narrated by Cohden K'Reye, incl. The Ace of Sabres, Exovar's Emporium and The Falling Star Saloon.",
+  "source": "https://www.abebooks.com/9780874315004/Wretched-Hives-Scum-Villainy-087431500X/plp"
+ },
+ {
+  "t": "Alien Encounters",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wookieepedia mirror confirms West End Games, June 1998, Paul Sudlow, 184 pages, ISBN 087431514X, \"135 different species\", four indices and an Alien Generation section. (Publisher blurb says \"over 100 aliens\".)",
+  "source": "https://starwars.archivum.wiki/article/Alien_Encounters"
+ }
+]

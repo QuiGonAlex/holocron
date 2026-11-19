@@ -233,7 +233,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Galaxy_Guide_2:_Yavin_and_Bespin",
    "system": "d6",
-   "note": "1989, ISBN 0874311268; credited on Wookieepedia to Jonatha Caspian, and on Wikipedia also to Christopher Kubasik, Bill Slavicsek and C.J. Tramontana. Second edition 1995, updated for the Second Edition rules."
+   "note": "1989 (c. April-July), ISBN 0874311268; Wookieepedia credits Jonatha Caspian, Bill Slavicsek and C.J. Tramontana (Yavin) and Christopher Kubasik (Bespin). Second edition 1995, updated for the Second Edition rules."
   },
   {
    "id": "galaxy-guide-3-the-empire-strikes-back",
@@ -298,7 +298,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/Galaxy_Guide_10:_Bounty_Hunters",
    "system": "d6",
-   "note": "By Rick D. Stuart, ISBN 0-87431-207-8. Month uncertain: Jedipedia gives June 1993, Goodreads September 1993; the year 1993 is agreed. Wookieepedia's page could not be fetched (repeated 402s), so Jedipedia is cited instead."
+   "note": "By Rick D. Stuart, ISBN 0-87431-207-8. Year disputed: Jedipedia gives June 1993 and Goodreads September 1993, but youtini gives March 1994 and the Wikipedia line list 1994. Wookieepedia could not be fetched."
   },
   {
    "id": "galaxy-guide-7-mos-eisley",
@@ -359,7 +359,7 @@ window.SWSOURCES = {
    "pub": "West End Games",
    "year": 1995,
    "scope": "Species compendium",
-   "syn": "Over thirty more sentient species with biology, culture and statistics, each written by a different contributor, mixing film aliens with new creations.",
+   "syn": "Over thirty more sentient species with biology, culture and statistics, written by eight contributors, mixing film aliens with new creations.",
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Galaxy_Guide_12:_Aliens_%E2%80%94_Enemies_and_Allies",
    "system": "d6",
@@ -476,7 +476,7 @@ window.SWSOURCES = {
    "pub": "West End Games",
    "year": 1995,
    "scope": "Sector guide — Brak sector",
-   "syn": "Sector guide to Brak, an Expansion Region mining sector used as an Imperial Navy staging area for Outer Rim operations, where Rebel forces have begun making real gains.",
+   "syn": "Sector guide to Brak, a former mining sector used as an Imperial Navy staging area for Outer Rim operations, where Rebel forces have begun making real gains.",
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/flashpoint-brak-sector",
    "system": "d6",
@@ -619,11 +619,11 @@ window.SWSOURCES = {
    "pub": "West End Games",
    "year": 1997,
    "scope": "Bounty hunter sourcebook",
-   "syn": "West End's 96-page bounty hunter supplement, published under the cover line Adventures for Bounty Hunters and aimed at hunter-led campaigns.",
+   "syn": "West End's 95-page bounty hunter supplement, published under the cover line Adventures for Bounty Hunters, with five bounty-hunting adventures for hunter-led campaigns.",
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/no-disintegrations",
    "system": "d6",
-   "note": "Career sourcebook, not a place book. Title collision: Fantasy Flight published an unrelated Edge of the Empire bounty hunter career sourcebook called No Disintegrations on 2 February 2017 (product code SWE16, 96 pages, ISBN 9781633443112), not 2015; this record is the 1997 d6 book, ISBN 0874312965, 96 pages, product code 40151, cover line Adventures for Bounty Hunters. Neither book holds the bare title: on Wookieepedia No Disintegrations is a disambiguation page."
+   "note": "Adventure book of five bounty-hunting adventures, not a place book. Title collision: Fantasy Flight published an unrelated Edge of the Empire bounty hunter career sourcebook called No Disintegrations on 2 February 2017 (product code SWE16, 96 pages, ISBN 9781633443112), not 2015; this record is the 1997 d6 book, ISBN 0874312965, 95 pages, product code 40151, cover line Adventures for Bounty Hunters. Neither book holds the bare title: on Wookieepedia No Disintegrations is a disambiguation page."
   },
   {
    "id": "operation-elrood",
@@ -636,7 +636,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/operation-elrood",
    "system": "d6",
-   "note": "By John Beyer, ISBN 0874312914, product code 40132. Year settled at 1997: Open Library catalogues ISBN 0874312914 as Operation: Elrood (Star Wars RPG), West End Games, 1997, agreeing with AbeBooks; the 1996 date comes from a Wikipedia line listing and is the outlier. Title collision confirmed: on Wookieepedia the bare title Operation: Elrood serves an in-universe Imperial military action, with only a hatnote pointing to the roleplaying book."
+   "note": "By John Beyer, ISBN 0874312914, product code 40132. Year disputed: Open Library and the AbeBooks main listing give 1997; youtini gives December 1996, an AbeBooks seller notes copyright 1996, and the Wikipedia line list 1996. Title collision: on Wookieepedia the bare title Operation: Elrood serves an in-universe Imperial military action, with only a hatnote pointing to the roleplaying book."
   },
   {
    "id": "secrets-of-the-sisar-run",

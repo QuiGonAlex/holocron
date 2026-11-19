@@ -1,0 +1,77 @@
+[
+ {
+  "t": "Star Wars Live-Action Adventures",
+  "why": "Year 1996 and August month confirmed by youtini. But youtini says the rules are \"based on the rules of the Star Wars: The Roleplaying Game\", which sits uneasily with the note's claim that it uses its own system rather than the d6 rules. Also the record's system field is \"d6\" while the note says system is null: internal inconsistency to resolve. Gamemaster Toolkit exists (Wikipedia article title seen in search).",
+  "source": "https://youtini.com/book/live-action-adventures"
+ },
+ {
+  "t": "Galaxy Guide 3: The Empire Strikes Back",
+  "why": "First edition facts confirmed. Second-edition date is contested: Wookieepedia mirror says \"released in 1996\"; Wikipedia infobox says 1997 but its text says the second editions came out in 1995. The note cites only the 1997 figure for Wikipedia.",
+  "source": "https://en.wikipedia.org/wiki/Galaxy_Guide_3:_The_Empire_Strikes_Back"
+ },
+ {
+  "t": "Galaxy Guide 4: Alien Races",
+  "why": "Year sources disagree: Wookieepedia mirror says late 1989; the Wikipedia article says both \"a 1989 role-playing supplement\" and \"published by West End Games in 1990\"; the Wikipedia RPG line list gives 1989. 1989 kept, not changed.",
+  "source": "https://en.wikipedia.org/wiki/Galaxy_Guide_4:_Alien_Races"
+ },
+ {
+  "t": "Galaxy Guide 5: Return of the Jedi",
+  "why": "Date, author, ISBN and profile grouping confirmed; the synopsis claim of \"adventure material set on Endor\" is not in the Wookieepedia mirror contents (Introduction, Tatooine, Rebel, Imperial, Endor Profiles, Heroes of Yavin, Long Live the Alliance) and could not be confirmed.",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_Guide_5:_Return_of_the_Jedi"
+ },
+ {
+  "t": "Galaxy Guide 10: Bounty Hunters",
+  "why": "Sources disagree on year: Jedipedia (jedipedia.net/wiki/Galaxy_Guide_10:_Bounty_Hunters) says original West End edition June 1993; youtini says Mar 1, 1994; Wikipedia RPG line list says 1994. Wookieepedia and its mirror unavailable. Year not changed.",
+  "source": "https://youtini.com/book/galaxy-guide-10-bounty-hunters"
+ },
+ {
+  "t": "Galaxy Guide 9: Fragments from the Rim",
+  "why": "Year, authors, ISBN and chapter subjects confirmed by Jedipedia and Wikipedia (1993). The May month, the Yavin-to-Endor timeframe and the word \"holozines\" could not be confirmed; Wookieepedia and its mirror were unreachable.",
+  "source": "https://www.jedipedia.net/wiki/Galaxy_Guide_9:_Fragments_from_the_Rim"
+ },
+ {
+  "t": "Galaxy Guide 12: Aliens - Enemies and Allies",
+  "why": "Wikipedia is self-contradictory: its article on the book says \"a 1993 role-playing game supplement\" and \"an 80-page book\", while the Wikipedia RPG line list gives 1995; Wookieepedia mirror gives September 1995 and 94 pages. 1995 kept.",
+  "source": "https://en.wikipedia.org/wiki/Galaxy_Guide_12:_Aliens_-_Enemies_and_Allies"
+ },
+ {
+  "t": "Death Star Technical Companion",
+  "why": "Confirmed: 1991, West End Games, second edition exists (Jedipedia: 1993). Unconfirmed: 96 pages, October 1991, and synopsis details (deck-by-deck, hangar and trench maps, Tarkin construction reports); Wikipedia and Jedipedia pages do not list contents and Wookieepedia/mirror were unavailable.",
+  "source": "https://www.jedipedia.net/wiki/Death_Star_Technical_Companion"
+ },
+ {
+  "t": "Planets of the Galaxy, Volume One",
+  "why": "Month disagreement inside the Wookieepedia mirror: infobox gives June 1991, introduction says \"released by West End Games in December of 1991\". Year 1991 secure; the note's June is one of two.",
+  "source": "https://starwars.archivum.wiki/article/Planets_of_the_Galaxy,_Volume_One"
+ },
+ {
+  "t": "Dark Empire Sourcebook",
+  "why": "Core facts confirmed. Not confirmed: Carol Hutchings as co-author, the 126-page figure, and the \"essay on the Force\"; the mirror page has no table of contents.",
+  "source": "https://starwars.archivum.wiki/article/Dark_Empire_Sourcebook"
+ },
+ {
+  "t": "Goroth: Slave of the Empire",
+  "why": "Year 1995 and ISBN confirmed. Author Nigel D. Findley not confirmed on any fetched page. Title varies: Dragon's Trove lists \"Goroth: Slave to the Empire\", Wikipedia \"Slave of the Empire\".",
+  "source": "https://www.dragonstrove.com/products/goroth-slave-to-the-empire"
+ },
+ {
+  "t": "The Kathol Rift",
+  "why": "Year, series position, five adventures and product code confirmed. The 96-page count and \"particle storms\" detail not confirmed on any fetched page.",
+  "source": "https://www.dragonstrove.com/products/the-kathol-rift"
+ },
+ {
+  "t": "Operation: Elrood",
+  "why": "Sources disagree on year: youtini Dec 1, 1996, Wikipedia line list 1996, AbeBooks seller copyright 1996; AbeBooks main listing 1997 (also a 1999 used listing). A December 1996 release is plausible, so 1997 may be wrong, but not settled; not changed.",
+  "source": "https://www.abebooks.com/9780874312911/Operation-Elrood-Star-Wars-RPG-0874312914/plp"
+ },
+ {
+  "t": "Secrets of the Sisar Run",
+  "why": "Year, ISBN and premise confirmed; 96-page count not on any fetched page.",
+  "source": "https://www.dragonstrove.com/products/secrets-of-the-sisar-run"
+ },
+ {
+  "t": "The Black Sands of Socorro",
+  "why": "Year, ISBN, Doaba Badlands and Black Bha'lir confirmed; the synopsis items \"local creatures, economy, gear and swoop sports\" not confirmed (Wookieepedia mirror page is a placeholder).",
+  "source": "https://www.dragonstrove.com/products/black-sands-of-socorro"
+ }
+]
