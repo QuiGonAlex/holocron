@@ -51,7 +51,7 @@ Counts as of 2026-11-18.
 
 | Project doc | What it is |
 |---|---|
-| `claude/backup/planets-noatlas.js` | The gazetteer with the atlas stripped: 621 places, 91 aliases, 7 hyperlanes. **Rebuild the atlas after restoring it** (below). |
+| `claude/backup/planets-noatlas.js` | The gazetteer with the atlas stripped: 621 places, 94 aliases, 7 hyperlanes. **Rebuild the atlas after restoring it** (below). |
 | `claude/backup/data.js` | The catalogue: 534 entries (366 Legends, 168 Canon) with synopses and audio flags. |
 | `claude/backup/quizzes.js` | 354 trial banks, 3,540 questions. |
 | `claude/backup/sources.js` | 230 sourcebooks across 11 lines. |
