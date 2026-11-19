@@ -1,0 +1,386 @@
+[
+ {
+  "qid": "insidershorts",
+  "i": 1,
+  "why": "Interpretive/generic. Insider collection page lists short stories, but no page states typical length 'short stories and novellas'. Not settled by any source found.",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Insider:_The_Fiction_Collection_Volume_1"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 4,
+  "why": "Interpretive (collector appeal). No fetched page states 'fill precise gaps between novels'.",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Insider:_The_Fiction_Collection_Volume_1"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 5,
+  "why": "Interpretive. Stories are scattered across Insider issues, Gamer, Adventure Journal etc. (confirmed individually) but no page states the 'hard to track' framing; ebook/website part not checked.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars_Adventure_Journal"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 7,
+  "why": "Interpretive. Fiction Collection Vol 1 shows Insider stories get collected into anthologies, but 'bundled with paperbacks' not confirmed.",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Insider:_The_Fiction_Collection_Volume_1"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 8,
+  "why": "Interpretive ('hardest layer to assemble'); no source.",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Insider:_The_Fiction_Collection_Volume_1"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 9,
+  "why": "Interpretive. Tales-style collections / From a Certain Point of View as anthology absorbing shorts not checked against a page; Fiction Collection page confirms anthologizing Insider stories only.",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Insider:_The_Fiction_Collection_Volume_1"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 3,
+  "why": "Ultimate Star Wars page (DK, updated 2019) does not mention the 2014 reset or Story Group.",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 5,
+  "why": "Page does not say which Legends line it replaced.",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 6,
+  "why": "Interpretive; no page. Updated edition 2019 exists, which shows guides are updated.",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 7,
+  "why": "Page names no author and no Story Group involvement.",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 8,
+  "why": "Interpretive; no page.",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 9,
+  "why": "Interpretive; no page.",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "wayseeker",
+  "i": 6,
+  "why": "Reviews say Yaddle decided to send Indara to bring Vernestra back, but none describes a see-off to the Vector, and Yoda is also a tiny Council Master.",
+  "source": "https://www.fanthatracks.com/?p=181642"
+ },
+ {
+  "qid": "wayseeker",
+  "i": 7,
+  "why": "Reviews confirm a 'Collective' (first mentioned in Resistance Reborn) tied to a High Republic character's legacy, but none names Avon Sunvale, Ingae, or Wild Space; Avon Sunvale page does not mention it; the archivum 'Collective' article is a different group (Corellia, Nifera Shu).",
+  "source": "https://mynockmanor.com/novel-review-the-acolyte-wayseeker"
+ },
+ {
+  "qid": "visualdictlegends",
+  "i": 3,
+  "why": "'Most famous' is subjective; the Cross-Sections page lists Falcon among many cutaways and Architizer does not name a most famous one. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Incredible_Cross-Sections"
+ },
+ {
+  "qid": "visualdictlegends",
+  "i": 5,
+  "why": "Powells blurb says the Visual Dictionary creators 'filled the gaps, created backgrounds, and expanded on the information', but no page says annotations supply names for props the films never mention. Interpretive.",
+  "source": "https://www.powells.com/book/visual-dictionary-of-star-wars-episodes-iv-v-vi-9780789434814/2-9"
+ },
+ {
+  "qid": "visualdictlegends",
+  "i": 6,
+  "why": "Only evidence is that John Knoll consulted Incredible Cross-Sections for Rogue One's Star Destroyer (canon); no page shows novels and games adopting its names. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Incredible_Cross-Sections"
+ },
+ {
+  "qid": "visualdictlegends",
+  "i": 9,
+  "why": "Architizer says cutaways serve fans and 'engineering enthusiasts', which fits the keyed reading, but 'modelers building replicas' is a defensible competing reading and no source ranks them. Interpretive.",
+  "source": "https://architizer.com/blog/inspiration/collections/incredible-cross-sections-star-wars/amp"
+ },
+ {
+  "qid": "eyeofdarkness",
+  "i": 6,
+  "why": "Stormwall article says Marchion Ro created it 'utilizing stormseeds', but no fetched page says what anchors it or that the seeds are shielded.",
+  "source": "https://starwars.archivum.wiki/article/Stormwall"
+ },
+ {
+  "qid": "eyeofdarkness",
+  "i": 8,
+  "why": "Reviews say Avar is trying to escape the Occlusion Zone / goes behind the Stormwall, but none describes how the novel ends or whose escape closes it; reviews call the ending a cliffhanger with the heroes beaten.",
+  "source": "https://youtini.com/post/the-high-republic-eye-of-darkness-review"
+ },
+ {
+  "qid": "fotjabyss",
+  "i": 3,
+  "why": "Abyss summary says Abeloth offers the stranded Sith protection and holds them out of loneliness; no page says she offers 'love, power, and company'.",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Abyss"
+ },
+ {
+  "qid": "fotjabyss",
+  "i": 4,
+  "why": "Fetched Abyss and Abeloth pages did not state Abeloth's origin or ties; the Abeloth article was a placeholder.",
+  "source": "https://starwars.archivum.wiki/article/Abeloth"
+ },
+ {
+  "qid": "fotjabyss",
+  "i": 9,
+  "why": "Abyss summary: Luke and Ben go to the Maw to learn why Jacen fell, Mind Walkers dispute that his leaving them began the fall, Jacen's spirit cites a great threat. No page says Jacen touched Abeloth's power and that it helped unmake him.",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Abyss"
+ },
+ {
+  "qid": "victorysprice",
+  "i": 4,
+  "why": "Reviews call Keize 'driven by compassion' but also continuing Operation Cinder; none states his aim for his pilots.",
+  "source": "https://www.youtini.com/post/alphabet-squadron-victorys-price-review"
+ },
+ {
+  "qid": "victorysprice",
+  "i": 6,
+  "why": "Reviews list themes (cost of war, forgiveness, whether characters can rest) but none states the closing question. Interpretive.",
+  "source": "https://www.youtini.com/post/alphabet-squadron-victorys-price-review"
+ },
+ {
+  "qid": "victorysprice",
+  "i": 7,
+  "why": "Reviews hide Quell's ending as a spoiler; Den of Geek says it concerns how the New Republic treats ex-Imperials. Not settled.",
+  "source": "https://www.denofgeek.com/books/star-wars-alphabet-squadron-victorys-price-review/"
+ },
+ {
+  "qid": "victorysprice",
+  "i": 9,
+  "why": "Reviews pose 'what is the price of victory' but never explain the title. Interpretive.",
+  "source": "https://www.youtini.com/post/alphabet-squadron-victorys-price-review"
+ },
+ {
+  "qid": "rcorder66",
+  "i": 3,
+  "why": "Not settled: Wikipedia and Mynock Manor pages did not cover Etain's death or Darman's reaction.",
+  "source": "https://mynockmanor.com/legendary-adventures-order-66-a-republic-commando-novel"
+ },
+ {
+  "qid": "rcorder66",
+  "i": 8,
+  "why": "Not settled: no fetched page covers contingency orders.",
+  "source": "https://mynockmanor.com/legendary-adventures-order-66-a-republic-commando-novel"
+ },
+ {
+  "qid": "rcorder66",
+  "i": 9,
+  "why": "Not settled: Mynock Manor says Skirata plans to take his clone sons and Etain to Mandalore; Kyrimorut not covered.",
+  "source": "https://mynockmanor.com/legendary-adventures-order-66-a-republic-commando-novel"
+ },
+ {
+  "qid": "fallenstar",
+  "i": 5,
+  "why": "Reviews confirm the station is destroyed, split in half per one blog, and Gios brings the remains down into the sea, but none describes survivors improvising an evacuation through a sinking half-station.",
+  "source": "https://dorksideoftheforce.com/2022/01/21/7-biggest-cliffhangers-and-questions-the-fallen-star/"
+ },
+ {
+  "qid": "fallenstar",
+  "i": 6,
+  "why": "Reviews confirm Bell is driven to find Burryaga and grieves Loden Greatstorm, but none mentions Ember or the below-decks scenes.",
+  "source": "https://dorksideoftheforce.com/2022/01/04/star-wars-the-fallen-star-review/"
+ },
+ {
+  "qid": "tyrantstest",
+  "i": 6,
+  "why": "Fandom/archivum summaries say Leia urges the Senate to eliminate the Yevetha threat; no page states what ethical line her government refuses to cross.",
+  "source": "https://starwars.archivum.wiki/article/tyrant's_test"
+ },
+ {
+  "qid": "tyrantstest",
+  "i": 7,
+  "why": "Teljkon Vagabond article: ship built to safeguard Qella heritage and thaw Brath Qella to restart its evolution. Close to the key but says planet, not people, and no page ties this to the Tyrant's Test reveal.",
+  "source": "https://starwars.archivum.wiki/article/Teljkon_Vagabond"
+ },
+ {
+  "qid": "tyrantstest",
+  "i": 9,
+  "why": "Pages describe trilogy as military SF about the Yevetha threat and political turmoil; no page states the 'young democracy / becoming genocidal' theme. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/the_black_fleet_crisis"
+ },
+ {
+  "qid": "bobafettseries",
+  "i": 6,
+  "why": "Neither Fight to Survive page mentions Taun We or any Kaminoan connection; other series books not checked.",
+  "source": "https://starwars.archivum.wiki/article/Boba_Fett:_The_Fight_to_Survive"
+ },
+ {
+  "qid": "hrmidnight",
+  "i": 6,
+  "why": "Reviews say Cohmac has 'complicated feelings' and personal struggles; none states he doubts whether the Order's certainties are worth defending.",
+  "source": "https://mynockmanor.com/review-high-republic-midnight-horizon/"
+ },
+ {
+  "qid": "hrmidnight",
+  "i": 9,
+  "why": "Reviews describe Corellia as industrial with 'noir-like' descriptions and seedy areas; none mentions glitter, wealth or nightlife, but nothing contradicts it either.",
+  "source": "https://mynockmanor.com/review-high-republic-midnight-horizon/"
+ },
+ {
+  "qid": "jedipath",
+  "i": 3,
+  "why": "No fetched page names Guardian/Consular/Sentinel as covered in The Jedi Path.",
+  "source": "https://ossus.pl/biblioteka/The_Jedi_Path:_A_Manual_for_Students_of_the_Force"
+ },
+ {
+  "qid": "jedipath",
+  "i": 5,
+  "why": "Ossus and Fantasy Book Review: covers Jedi history and hierarchy, the Force, lightsaber combat, the dark side; Temple life and trials not confirmed.",
+  "source": "https://www.fantasybookreview.co.uk/Daniel-Wallace/The-Jedi-Path-A-Manual-for-Students-of-the-Force.html"
+ },
+ {
+  "qid": "visionfuture",
+  "i": 6,
+  "why": "Wikipedia and archivum Vision of the Future pages do not say who accompanies Karrde to find Car'das.",
+  "source": "https://starwars.archivum.wiki/article/Vision_of_the_Future"
+ },
+ {
+  "qid": "visionfuture",
+  "i": 8,
+  "why": "No fetched page mentions the Nirauan natives' repeated message.",
+  "source": "https://starwars.archivum.wiki/article/Vision_of_the_Future"
+ },
+ {
+  "qid": "joinerking",
+  "i": 7,
+  "why": "Not researched: the web fetch quota ran out before this question was reached. No page consulted for this detail.",
+  "source": ""
+ },
+ {
+  "qid": "joinerking",
+  "i": 8,
+  "why": "Not researched: the web fetch quota ran out before this question was reached. No page consulted for this detail.",
+  "source": ""
+ },
+ {
+  "qid": "maskfear",
+  "i": 8,
+  "why": "Space.com describes Saw as 'mostly an outsider' but says nothing of his view that the Empire only understands force.",
+  "source": "https://www.space.com/entertainment/new-star-wars-the-mask-of-fear-novel-stars-mon-mothma-bail-organa-and-saw-gerrera-interview"
+ },
+ {
+  "qid": "lotffury",
+  "i": 6,
+  "why": "Fury summary shows the New Jedi Order acting independently of the GA, but Luke's leadership is not described as fracturing and the page never uses 'split'.",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Fury"
+ },
+ {
+  "qid": "lotffury",
+  "i": 9,
+  "why": "Publisher summary: Caedus pursues victory 'regardless of the sacrifices required'; he grieves losing Allana. No page states what he believes he must sacrifice.",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Fury"
+ },
+ {
+  "qid": "queenshope",
+  "i": 9,
+  "why": "Queen's Hope page does not compare itself to Revenge of the Sith; none of the keyed or distractor claims confirmed. Interpretive.",
+  "source": "https://starwars.fandom.com/wiki/Queen%27s_Hope"
+ },
+ {
+  "qid": "shadowfall",
+  "i": 6,
+  "why": "Laughing Place: the plan uses Troithe as bait and goes wrong 'almost immediately for both sides', leaving both squadrons stranded planetside; does not say the trap closes on the New Republic specifically.",
+  "source": "https://laughingplace.com/w/?p=1065715"
+ },
+ {
+  "qid": "solonov",
+  "i": 7,
+  "why": "Dork Side of the Force review: Chewie is referred to as 'Chewie' in narration before Han learns his name, but the scene did not seem deliberately told from Chewbacca's perspective and the life debt is not mentioned. Tension with the key; not settled.",
+  "source": "https://dorksideoftheforce.com/2018/09/10/solo-novelization-review/"
+ },
+ {
+  "qid": "solonov",
+  "i": 9,
+  "why": "Reviews say narration shows Qi'ra mainly using Han to gain freedom and that she does not know Maul was a Sith; none covers her final choice to stay with Crimson Dawn.",
+  "source": "https://dorksideoftheforce.com/2018/09/10/solo-novelization-review/"
+ },
+ {
+  "qid": "ijedi",
+  "i": 8,
+  "why": "Wikipedia I, Jedi page does not mention Corran's telekinesis difficulty; Corran article did not cover it.",
+  "source": "https://en.wikipedia.org/wiki/I,_Jedi"
+ },
+ {
+  "qid": "rcgame",
+  "i": 8,
+  "why": "Katarn-class armor page: commandos choose suit colours, so the colour-markings part holds, but no page supports a 'crest the novels made famous' and the stem's premise is unclear.",
+  "source": "https://starwars.archivum.wiki/article/Katarn-class_commando_armor"
+ },
+ {
+  "qid": "spiral",
+  "i": 5,
+  "why": "Archivum has no Spiral article; politics on Kesh not verified.",
+  "source": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Spiral"
+ },
+ {
+  "qid": "wildspace",
+  "i": 6,
+  "why": "Wild Space summary: the pair are Obi-Wan and Bail Organa (not Anakin); no page discusses trust after Order 66. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/The_Clone_Wars:_Wild_Space"
+ },
+ {
+  "qid": "hradventures",
+  "i": 1,
+  "why": "OK, but Vernestra recurring across the HRA line was not confirmed by a fetched page.",
+  "source": "https://starwars.archivum.wiki/article/Vernestra_Rwoh"
+ },
+ {
+  "qid": "hradventures",
+  "i": 5,
+  "why": "OK on the fact; Imri's appearance in HRA specifically not confirmed.",
+  "source": "https://starwars.archivum.wiki/article/Imri_Cantaros"
+ },
+ {
+  "qid": "jeditrial",
+  "i": 6,
+  "why": "OK on distractors; 'Corellian' and 'brotherhood' wording not verbatim in any page.",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Trial"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 3,
+  "why": "Fix applied; ebook-exclusive part of the keyed choice not confirmed.",
+  "source": "https://www.theforce.net/books/reviews/gamer-starfighter.asp"
+ },
+ {
+  "qid": "fallenstar",
+  "i": 9,
+  "why": "Key text changed to match the one review that describes the broadcast; check against the book if possible.",
+  "source": "https://dorksideoftheforce.com/2022/01/21/7-biggest-cliffhangers-and-questions-the-fallen-star/"
+ },
+ {
+  "qid": "lotfinvincible",
+  "i": 1,
+  "why": "OK on the duel location; Anakin Solo being a Star Destroyer not confirmed.",
+  "source": "https://starwars.archivum.wiki/article/battle_of_uroro_station"
+ },
+ {
+  "qid": "maskfear",
+  "i": 0,
+  "why": "OK on the first-year setting; exact timing relative to the proclamation not given.",
+  "source": "https://www.space.com/entertainment/new-star-wars-the-mask-of-fear-novel-stars-mon-mothma-bail-organa-and-saw-gerrera-interview"
+ },
+ {
+  "qid": "battleofjedha",
+  "i": 7,
+  "why": "OK on Enlightenment and Kradon; surname Minst not confirmed.",
+  "source": "https://www.starwarsnewsnet.com/?p=139052"
+ },
+ {
+  "qid": "empireatwar",
+  "i": 4,
+  "why": "OK on Zann as faction leader; third-faction wording not stated.",
+  "source": "https://starwars.archivum.wiki/article/Tyber_Zann"
+ }
+]

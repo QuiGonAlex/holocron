@@ -765,3 +765,25 @@ glassabyss[6]  AMBIGUOUS
     Inverse says the novel explains why Mace lightsaber is purple (and presents Jedi discipline as channeling emotion), so the purple-blade distractor is also true. Distractor replaced with a false one; keyed answer unchanged.
     https://www.inverse.com/entertainment/mace-windu-the-glass-abyss-novel-steven-barnes
 2026-11-19 audit-29 reviewer  essentialatlas[2]  agent's replacement key listed Deep Core..Unknown without Colonies, Hutt Space or Wild Space; its own source (Jedipedia) lists more regions. Key generalised to 'Concentric regions, from the Deep Core out to the Unknown Regions', true on either list.
+insidershorts[3]  NOT_STANDALONE
+    q: Which other outlet published such fiction in the Legends era?
+    -> Besides Star Wars Insider, which outlet published Legends-era short fiction?
+    c: Star Wars Gamer magazine and ebook exclusives | Star Wars Insider, the fiction line's original home | Del Rey's hardcover novel publishing line | Dark Horse Comics' anthology titles
+    -> Star Wars Gamer magazine and ebook exclusives | Lucasfilm's film press kits and DVD booklets | Del Rey's hardcover novel publishing line | Dark Horse Comics' anthology titles   (answer slot 0)
+    Star Wars Gamer magazine did publish short fiction (TheForce.Net review: 'This short story was published in the Star Wars Gamer magazine'). But the stem says 'other outlet', which only makes sense after Q0 (Insider), and choice 1 (Star Wars Insider) is itself a true Legends-era fiction outlet (Fiction Collection includes 13 Legends stories first run in Insider). Fixed by stem naming Insider and replacing choice 1.
+    https://www.theforce.net/books/reviews/gamer-starfighter.asp
+hradventures[4]  FALSE_STEM
+    q: Which young Jedi in a mask never removes it?
+    -> Which young Jedi wore a vonduun crab skull mask from infancy until it was destroyed in a Nihil attack?
+    Qort's article says he wore a vonduun crab skull mask from infancy until the Nihil attack on Takodana, when it was destroyed and his face revealed. So 'never removes it' is false. Stem reworded; answer unchanged.
+    https://starwars.archivum.wiki/article/Qort
+fallenstar[9]  AMBIGUOUS
+    c: That the Jedi and their Republic cannot protect anyone | A peace offer, in exchange for the Jedi's full surrender | His identity, revealed for the first time | Silence, static on every emergency channel
+    -> That he is the Nihil's Eye and the galaxy is now his | A peace offer, in exchange for the Jedi's full surrender | A ransom demand for the captured Jedi Masters | Silence, static on every emergency channel   (answer slot 0)
+    Dork Side of the Force: after Starlight falls Ro reveals to the galaxy that he is the Eye of the Nihil, claims responsibility and declares the galaxy belongs to him. So choice 2 ('His identity, revealed') is also true, and the keyed 'cannot protect anyone' is not stated by any page. Key text changed to what the page says; choice 2 replaced with a false one.
+    https://dorksideoftheforce.com/2022/01/21/7-biggest-cliffhangers-and-questions-the-fallen-star/
+freedonnadd[9]  WRONG
+    c: Queen Galia, with the beast-lord Oron Kira at her side | King Ommin, propped up by his Naddist priests | Master Arca Jeth, holding the throne as regent | The Keto cousins, Satal and Aleema, ruling as royal heirs
+    -> Oron Kira, the beast-lord king, with Galia at his side | King Ommin, propped up by his Naddist priests | Master Arca Jeth, holding the throne as regent | The Keto cousins, Satal and Aleema, ruling as royal heirs   (answer slot 0)
+    Oron Kira article: Oron Kira became King of Onderon and was king during the Freedon Nadd Uprising; Galia is his wife (called Princess Galia), and they led the response together. So the throne is held by Kira, not by Queen Galia with Kira at her side. Key reworded.
+    https://starwars.archivum.wiki/article/Oron_Kira

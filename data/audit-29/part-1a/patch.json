@@ -1,0 +1,40 @@
+{
+ "insidershorts": {
+  "3": {
+   "q": "Besides Star Wars Insider, which outlet published Legends-era short fiction?",
+   "c": [
+    "Star Wars Gamer magazine and ebook exclusives",
+    "Lucasfilm's film press kits and DVD booklets",
+    "Del Rey's hardcover novel publishing line",
+    "Dark Horse Comics' anthology titles"
+   ]
+  }
+ },
+ "hradventures": {
+  "4": {
+   "q": "Which young Jedi wore a vonduun crab skull mask from infancy until it was destroyed in a Nihil attack?"
+  }
+ },
+ "fallenstar": {
+  "9": {
+   "c": [
+    "That he is the Nihil's Eye and the galaxy is now his",
+    "A peace offer, in exchange for the Jedi's full surrender",
+    "A ransom demand for the captured Jedi Masters",
+    "Silence, static on every emergency channel"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "freedonnadd": {
+  "9": {
+   "c": [
+    "Oron Kira, the beast-lord king, with Galia at his side",
+    "King Ommin, propped up by his Naddist priests",
+    "Master Arca Jeth, holding the throne as regent",
+    "The Keto cousins, Satal and Aleema, ruling as royal heirs"
+   ],
+   "keepAnswerText": true
+  }
+ }
+}

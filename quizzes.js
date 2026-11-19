@@ -9637,7 +9637,7 @@ window.SWQUIZ = {
    "d": 5,
    "q": "Who holds Onderon's throne once the uprising is crushed?",
    "c": [
-    "Queen Galia, with the beast-lord Oron Kira at her side",
+    "Oron Kira, the beast-lord king, with Galia at his side",
     "King Ommin, propped up by his Naddist priests",
     "Master Arca Jeth, holding the throne as regent",
     "The Keto cousins, Satal and Aleema, ruling as royal heirs"
@@ -15461,9 +15461,9 @@ window.SWQUIZ = {
    "d": 5,
    "q": "What does Ro broadcast to the galaxy over the wreckage?",
    "c": [
-    "That the Jedi and their Republic cannot protect anyone",
+    "That he is the Nihil's Eye and the galaxy is now his",
     "A peace offer, in exchange for the Jedi's full surrender",
-    "His identity, revealed for the first time",
+    "A ransom demand for the captured Jedi Masters",
     "Silence, static on every emergency channel"
    ],
    "a": 0
@@ -25148,7 +25148,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which young Jedi in a mask never removes it?",
+   "q": "Which young Jedi wore a vonduun crab skull mask from infancy until it was destroyed in a Nihil attack?",
    "c": [
     "Qort",
     "Farzala Tarabal",
@@ -37793,10 +37793,10 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "Which other outlet published such fiction in the Legends era?",
+   "q": "Besides Star Wars Insider, which outlet published Legends-era short fiction?",
    "c": [
     "Star Wars Gamer magazine and ebook exclusives",
-    "Star Wars Insider, the fiction line's original home",
+    "Lucasfilm's film press kits and DVD booklets",
     "Del Rey's hardcover novel publishing line",
     "Dark Horse Comics' anthology titles"
    ],
