@@ -23,7 +23,7 @@ function manifest(){
   if(fs.existsSync(path.join(root,'test')))
     for(const f of fs.readdirSync(path.join(root,'test')).sort())
       if(f.endsWith('.js'))files.push('test/'+f);
-  for(const f of ['package.json','sw.js','manifest.webmanifest','user-data.js','data/forthcoming.json','data/weak-claims.json','data/syn-verify.log','data/prose-verify.log','data/path-verify.log'])
+  for(const f of ['package.json','sw.js','manifest.webmanifest','user-data.js','data/forthcoming.json','data/weak-claims.json','data/syn-verify.log','data/prose-verify.log','data/path-verify.log','data/source-verify.log'])
     if(fs.existsSync(path.join(root,f)))files.push(f);
   for(const f of fs.readdirSync(root).sort())
     if(f.endsWith('.md'))files.push(f);
