@@ -5223,7 +5223,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which roguish former Jedi serves as a lord on Pijal?",
+   "q": "Which roguish Jedi Knight serves as Lord Regent on Pijal?",
    "c": [
     "Rael Averross",
     "Sifo-Dyas",
@@ -5491,7 +5491,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Tarkin's rise is tied to his early governorship of which sector?",
+   "q": "Before becoming a Grand Moff, Tarkin was made Moff of which sector?",
    "c": [
     "The Seswenna sector",
     "the Corellian sector",
@@ -6275,7 +6275,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Ventress was originally a Force-sensitive raised among which clan?",
+   "q": "Ventress was born into which Force-wielding clan before being given away?",
    "c": [
     "The Nightsisters of Dathomir",
     "The Jedi Temple younglings",
@@ -6611,7 +6611,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "The interrogation is framed by a rivalry between Cardinal and the loyalists of whom?",
+   "q": "Cardinal learns that his mentor's death at Phasma's hands was allowed by whom?",
    "c": [
     "Armitage Hux",
     "Kylo Ren",
@@ -8181,7 +8181,7 @@ window.SWQUIZ = {
    "d": 5,
    "q": "What does Serra ultimately do with her chance at vengeance?",
    "c": [
-    "She loses control of it",
+    "She lets it go",
     "She executes Bane",
     "She joins the Jedi Order",
     "She takes up the holocron herself"
@@ -8317,7 +8317,7 @@ window.SWQUIZ = {
    "d": 1,
    "q": "What is Luke and Mara's relationship status on this mission?",
    "c": [
-    "Newly married",
+    "Married for years",
     "Secretly engaged",
     "Estranged",
     "Master and apprentice"
@@ -8373,7 +8373,7 @@ window.SWQUIZ = {
    "q": "Which stormtrooper contingent escorts the mission?",
    "c": [
     "Troopers of the Empire of the Hand",
-    "The 501st under Vader's old banner",
+    "Clone troopers from the Kamino vats",
     "Royal Guard remnants",
     "Storm commandos from Bastion"
    ],
@@ -9031,7 +9031,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "In Revelation, who shoots the Grand Admiral who refused to blockade Kashyyyk?",
+   "q": "In Revelation, who shoots the Grand Admiral who refused to help Caedus press his attack?",
    "c": [
     "Tahiri Veila — Caedus's apprentice",
     "Ben Skywalker, avenging his mother",
@@ -9053,12 +9053,12 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "What atrocity do the Moffs unleash on Mandalore?",
+   "q": "Who heals Sintas Vel after she is freed from carbonite?",
    "c": [
-    "A tailored nanokiller virus",
-    "Orbital glassing",
-    "A clone uprising",
-    "Mass carbonite internment"
+    "Ex-Jedi Gotab",
+    "Goran Beviin",
+    "Mirta Gev",
+    "Jaina Solo"
    ],
    "a": 0
   },
@@ -9204,7 +9204,7 @@ window.SWQUIZ = {
    "c": [
     "Mitth'raw'nuruodo",
     "Mitth'ras'safis",
-    "Kivu'raw'nuru",
+    "Mitth'ali'astov",
     "Irizi'ar'alani"
    ],
    "a": 0
@@ -9973,7 +9973,7 @@ window.SWQUIZ = {
    "d": 5,
    "q": "What does Vima carry away from Rhen Var?",
    "c": [
-    "A completed apprenticeship",
+    "Ulic's medallion",
     "Ulic's holocron",
     "The Qel-Droma armor",
     "A vow of vengeance on Hoggon"

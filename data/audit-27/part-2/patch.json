@@ -1,0 +1,88 @@
+{
+ "masterapprentice": {
+  "5": {
+   "q": "Which roguish Jedi Knight serves as Lord Regent on Pijal?"
+  }
+ },
+ "tarkin": {
+  "9": {
+   "q": "Before becoming a Grand Moff, Tarkin was made Moff of which sector?"
+  }
+ },
+ "darkdisciple": {
+  "9": {
+   "q": "Ventress was born into which Force-wielding clan before being given away?"
+  }
+ },
+ "phasma": {
+  "9": {
+   "q": "Cardinal learns that Brendol Hux's death at Phasma's hands was allowed by whom?"
+  }
+ },
+ "banedynasty": {
+  "9": {
+   "c": [
+    "She lets it go",
+    "She executes Bane",
+    "She joins the Jedi Order",
+    "She takes up the holocron herself"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "survivorsquest": {
+  "1": {
+   "c": [
+    "Married for years",
+    "Secretly engaged",
+    "Estranged",
+    "Master and apprentice"
+   ],
+   "keepAnswerText": true
+  },
+  "6": {
+   "c": [
+    "Troopers of the Empire of the Hand",
+    "Clone troopers from the Kamino vats",
+    "Royal Guard remnants",
+    "Storm commandos from Bastion"
+   ]
+  }
+ },
+ "lotfrevelation": {
+  "5": {
+   "q": "In Revelation, who shoots the Grand Admiral who refused to help Caedus press the attack on Fondor?"
+  },
+  "7": {
+   "q": "Who heals Sintas Vel after she is freed from carbonite?",
+   "c": [
+    "Ex-Jedi Gotab",
+    "Goran Beviin",
+    "Mirta Gev",
+    "Jaina Solo"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "ascendancy": {
+  "0": {
+   "c": [
+    "Mitth'raw'nuruodo",
+    "Mitth'ras'safis",
+    "Mitth'ali'astov",
+    "Irizi'ar'alani"
+   ]
+  }
+ },
+ "redemption": {
+  "9": {
+   "c": [
+    "Ulic's medallion",
+    "Ulic's holocron",
+    "The Qel-Droma armor",
+    "A vow of vengeance on Hoggon"
+   ],
+   "keepAnswerText": true
+  }
+ }
+}

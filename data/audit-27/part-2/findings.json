@@ -1,0 +1,2820 @@
+[
+ {
+  "qid": "lotj",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Light_of_the_Jedi"
+ },
+ {
+  "qid": "lotj",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Light_of_the_Jedi"
+ },
+ {
+  "qid": "lotj",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Light_of_the_Jedi"
+ },
+ {
+  "qid": "lotj",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Light_of_the_Jedi"
+ },
+ {
+  "qid": "lotj",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Light_of_the_Jedi"
+ },
+ {
+  "qid": "lotj",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Avar_Kriss"
+ },
+ {
+  "qid": "lotj",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Light_of_the_Jedi"
+ },
+ {
+  "qid": "lotj",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Light_of_the_Jedi"
+ },
+ {
+  "qid": "lotj",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lina_Soh"
+ },
+ {
+  "qid": "lotj",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lina_Soh"
+ },
+ {
+  "qid": "masterapprentice",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsMasterAndApprentice"
+ },
+ {
+  "qid": "masterapprentice",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsMasterAndApprentice"
+ },
+ {
+  "qid": "masterapprentice",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsMasterAndApprentice"
+ },
+ {
+  "qid": "masterapprentice",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsMasterAndApprentice"
+ },
+ {
+  "qid": "masterapprentice",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsMasterAndApprentice"
+ },
+ {
+  "qid": "masterapprentice",
+  "i": 5,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which roguish Jedi Knight serves as Lord Regent on Pijal?"
+  },
+  "finding": "Stem calls Rael Averross a 'former Jedi'; Wookieepedia says he was a Jedi Knight installed as Lord Regent of Pijal and remained in the Order (TV Tropes: 'a Jedi of unusual tendencies').",
+  "source": "https://starwars.fandom.com/wiki/Rael_Averross"
+ },
+ {
+  "qid": "masterapprentice",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsMasterAndApprentice"
+ },
+ {
+  "qid": "masterapprentice",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Rael_Averross"
+ },
+ {
+  "qid": "masterapprentice",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Rael_Averross"
+ },
+ {
+  "qid": "masterapprentice",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsMasterAndApprentice"
+ },
+ {
+  "qid": "catalyst",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Catalyst:_A_Rogue_One_Novel"
+ },
+ {
+  "qid": "catalyst",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Catalyst:_A_Rogue_One_Novel"
+ },
+ {
+  "qid": "catalyst",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Catalyst:_A_Rogue_One_Novel"
+ },
+ {
+  "qid": "catalyst",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Catalyst:_A_Rogue_One_Novel"
+ },
+ {
+  "qid": "catalyst",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Catalyst:_A_Rogue_One_Novel"
+ },
+ {
+  "qid": "catalyst",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Catalyst:_A_Rogue_One_Novel"
+ },
+ {
+  "qid": "catalyst",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Catalyst:_A_Rogue_One_Novel"
+ },
+ {
+  "qid": "catalyst",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Catalyst:_A_Rogue_One_Novel"
+ },
+ {
+  "qid": "catalyst",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Catalyst:_A_Rogue_One_Novel"
+ },
+ {
+  "qid": "catalyst",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Catalyst:_A_Rogue_One_Novel"
+ },
+ {
+  "qid": "tarkin",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Tarkin_(novel)"
+ },
+ {
+  "qid": "tarkin",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Tarkin_(novel)"
+ },
+ {
+  "qid": "tarkin",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Tarkin_(novel)"
+ },
+ {
+  "qid": "tarkin",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Tarkin_(novel)"
+ },
+ {
+  "qid": "tarkin",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Tarkin_(novel)"
+ },
+ {
+  "qid": "tarkin",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Tarkin_(novel)"
+ },
+ {
+  "qid": "tarkin",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Jova_Tarkin"
+ },
+ {
+  "qid": "tarkin",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Tarkin Doctrine not covered by fetched summary.",
+  "source": "https://starwars.fandom.com/wiki/Tarkin_(novel)"
+ },
+ {
+  "qid": "tarkin",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Tarkin_(novel)"
+ },
+ {
+  "qid": "tarkin",
+  "i": 9,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Before becoming a Grand Moff, Tarkin was made Moff of which sector?"
+  },
+  "finding": "Tarkin's early governorship was of the planet Eriadu, not a sector; he was later made Moff of the Greater Seswenna sector by Palpatine. Stem reworded so the keyed answer is correct.",
+  "source": "https://starwars.archivum.wiki/article/wilhuff_tarkin"
+ },
+ {
+  "qid": "lordsofsith",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lords_of_the_Sith"
+ },
+ {
+  "qid": "lordsofsith",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lords_of_the_Sith"
+ },
+ {
+  "qid": "lordsofsith",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lords_of_the_Sith"
+ },
+ {
+  "qid": "lordsofsith",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lords_of_the_Sith"
+ },
+ {
+  "qid": "lordsofsith",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lords_of_the_Sith"
+ },
+ {
+  "qid": "lordsofsith",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lords_of_the_Sith"
+ },
+ {
+  "qid": "lordsofsith",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lords_of_the_Sith"
+ },
+ {
+  "qid": "lordsofsith",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lords_of_the_Sith"
+ },
+ {
+  "qid": "lordsofsith",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lords_of_the_Sith"
+ },
+ {
+  "qid": "lordsofsith",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lords_of_the_Sith"
+ },
+ {
+  "qid": "thrawnalliances",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Alliances"
+ },
+ {
+  "qid": "thrawnalliances",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Alliances"
+ },
+ {
+  "qid": "thrawnalliances",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Alliances"
+ },
+ {
+  "qid": "thrawnalliances",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Alliances"
+ },
+ {
+  "qid": "thrawnalliances",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Alliances"
+ },
+ {
+  "qid": "thrawnalliances",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Alliances"
+ },
+ {
+  "qid": "thrawnalliances",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Alliances"
+ },
+ {
+  "qid": "thrawnalliances",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Alliances"
+ },
+ {
+  "qid": "thrawnalliances",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Alliances"
+ },
+ {
+  "qid": "thrawnalliances",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Alliances"
+ },
+ {
+  "qid": "anewdawn",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/A_New_Dawn_(novel)"
+ },
+ {
+  "qid": "anewdawn",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/A_New_Dawn_(novel)"
+ },
+ {
+  "qid": "anewdawn",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/A_New_Dawn_(novel)"
+ },
+ {
+  "qid": "anewdawn",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/A_New_Dawn_(novel)"
+ },
+ {
+  "qid": "anewdawn",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/A_New_Dawn_(novel)"
+ },
+ {
+  "qid": "anewdawn",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/A_New_Dawn_(novel)"
+ },
+ {
+  "qid": "anewdawn",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/A_New_Dawn_(novel)"
+ },
+ {
+  "qid": "anewdawn",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/A_New_Dawn_(novel)"
+ },
+ {
+  "qid": "anewdawn",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/A_New_Dawn_(novel)"
+ },
+ {
+  "qid": "anewdawn",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/A_New_Dawn_(novel)"
+ },
+ {
+  "qid": "loststars",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lost_Stars"
+ },
+ {
+  "qid": "loststars",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lost_Stars"
+ },
+ {
+  "qid": "loststars",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lost_Stars"
+ },
+ {
+  "qid": "loststars",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lost_Stars"
+ },
+ {
+  "qid": "loststars",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lost_Stars"
+ },
+ {
+  "qid": "loststars",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lost_Stars"
+ },
+ {
+  "qid": "loststars",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lost_Stars"
+ },
+ {
+  "qid": "loststars",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lost_Stars"
+ },
+ {
+  "qid": "loststars",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lost_Stars"
+ },
+ {
+  "qid": "loststars",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lost_Stars"
+ },
+ {
+  "qid": "bloodline",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Bloodline_(novel)"
+ },
+ {
+  "qid": "bloodline",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Bloodline_(novel)"
+ },
+ {
+  "qid": "bloodline",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Bloodline_(novel)"
+ },
+ {
+  "qid": "bloodline",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Bloodline_(novel)"
+ },
+ {
+  "qid": "bloodline",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Bloodline_(novel)"
+ },
+ {
+  "qid": "bloodline",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Bloodline_(novel)"
+ },
+ {
+  "qid": "bloodline",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Bloodline_(novel)"
+ },
+ {
+  "qid": "bloodline",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Bloodline_(novel)"
+ },
+ {
+  "qid": "bloodline",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Bloodline_(novel)"
+ },
+ {
+  "qid": "bloodline",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Bloodline_(novel)"
+ },
+ {
+  "qid": "ahsokanovel",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ahsoka_(novel)"
+ },
+ {
+  "qid": "ahsokanovel",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ahsoka_(novel)"
+ },
+ {
+  "qid": "ahsokanovel",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ahsoka_(novel)"
+ },
+ {
+  "qid": "ahsokanovel",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ahsoka_(novel)"
+ },
+ {
+  "qid": "ahsokanovel",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ahsoka_(novel)"
+ },
+ {
+  "qid": "ahsokanovel",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ahsoka_(novel)"
+ },
+ {
+  "qid": "ahsokanovel",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ahsoka_(novel)"
+ },
+ {
+  "qid": "ahsokanovel",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ahsoka_(novel)"
+ },
+ {
+  "qid": "ahsokanovel",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ahsoka_(novel)"
+ },
+ {
+  "qid": "ahsokanovel",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Selda"
+ },
+ {
+  "qid": "darkdisciple",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Dark_Disciple"
+ },
+ {
+  "qid": "darkdisciple",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Disciple"
+ },
+ {
+  "qid": "darkdisciple",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Disciple"
+ },
+ {
+  "qid": "darkdisciple",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Disciple"
+ },
+ {
+  "qid": "darkdisciple",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Disciple"
+ },
+ {
+  "qid": "darkdisciple",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Disciple"
+ },
+ {
+  "qid": "darkdisciple",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Disciple"
+ },
+ {
+  "qid": "darkdisciple",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Disciple"
+ },
+ {
+  "qid": "darkdisciple",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Disciple"
+ },
+ {
+  "qid": "darkdisciple",
+  "i": 9,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Ventress was born into which Force-wielding clan before being given away?"
+  },
+  "finding": "Ventress was born on Dathomir but was not raised by the Nightsisters: as an infant she was handed to Hal'Sted, taken to Rattatak, and raised by Ky Narec.",
+  "source": "https://starwars.fandom.com/wiki/Asajj_Ventress"
+ },
+ {
+  "qid": "shadowsith",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/ShadowOfTheSith"
+ },
+ {
+  "qid": "shadowsith",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/ShadowOfTheSith"
+ },
+ {
+  "qid": "shadowsith",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/ShadowOfTheSith"
+ },
+ {
+  "qid": "shadowsith",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Shadow_of_the_Sith"
+ },
+ {
+  "qid": "shadowsith",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://www.gamesradar.com/star-wars-shadow-of-the-sith-rise-skywalker-answers"
+ },
+ {
+  "qid": "shadowsith",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://www.gamesradar.com/star-wars-shadow-of-the-sith-rise-skywalker-answers"
+ },
+ {
+  "qid": "shadowsith",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Shadow_of_the_Sith"
+ },
+ {
+  "qid": "shadowsith",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Shadow_of_the_Sith"
+ },
+ {
+  "qid": "shadowsith",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Fetched summaries do not place the climax on Exegol; only a Luke vision/projection there.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/ShadowOfTheSith"
+ },
+ {
+  "qid": "shadowsith",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://www.gamesradar.com/star-wars-shadow-of-the-sith-rise-skywalker-answers"
+ },
+ {
+  "qid": "aftermath",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Aftermath_(novel)"
+ },
+ {
+  "qid": "aftermath",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Aftermath_(novel)"
+ },
+ {
+  "qid": "aftermath",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Husband search not confirmed for book 1.",
+  "source": "https://starwars.fandom.com/wiki/Aftermath_(novel)"
+ },
+ {
+  "qid": "aftermath",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Aftermath_(novel)"
+ },
+ {
+  "qid": "aftermath",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Aftermath"
+ },
+ {
+  "qid": "aftermath",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Aftermath_(novel)"
+ },
+ {
+  "qid": "aftermath",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Aftermath"
+ },
+ {
+  "qid": "aftermath",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Aftermath"
+ },
+ {
+  "qid": "aftermath",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Aftermath_(novel)"
+ },
+ {
+  "qid": "aftermath",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Aftermath"
+ },
+ {
+  "qid": "phasma",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Phasma_(novel)"
+ },
+ {
+  "qid": "phasma",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Phasma_(novel)"
+ },
+ {
+  "qid": "phasma",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Phasma_(novel)"
+ },
+ {
+  "qid": "phasma",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Phasma_(novel)"
+ },
+ {
+  "qid": "phasma",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Phasma_(novel)"
+ },
+ {
+  "qid": "phasma",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Phasma_(novel)"
+ },
+ {
+  "qid": "phasma",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Phasma_(novel)"
+ },
+ {
+  "qid": "phasma",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Phasma_(novel)"
+ },
+ {
+  "qid": "phasma",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Phasma_(novel)"
+ },
+ {
+  "qid": "phasma",
+  "i": 9,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Cardinal learns that Brendol Hux's death at Phasma's hands was allowed by whom?"
+  },
+  "finding": "Cardinal's rivalry is with Phasma herself, not with 'loyalists' of anyone. The source says Armitage Hux allowed Phasma to kill Brendol and ordered Cardinal to keep quiet; stem reworded to that fact.",
+  "source": "https://starwars.fandom.com/wiki/Phasma_(novel)"
+ },
+ {
+  "qid": "brotherhood",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsBrotherhood"
+ },
+ {
+  "qid": "brotherhood",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsBrotherhood"
+ },
+ {
+  "qid": "brotherhood",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsBrotherhood"
+ },
+ {
+  "qid": "brotherhood",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsBrotherhood"
+ },
+ {
+  "qid": "brotherhood",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Reason Obi-Wan goes to Cato Neimoidia alone not covered.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsBrotherhood"
+ },
+ {
+  "qid": "brotherhood",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsBrotherhood"
+ },
+ {
+  "qid": "brotherhood",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsBrotherhood"
+ },
+ {
+  "qid": "brotherhood",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsBrotherhood"
+ },
+ {
+  "qid": "brotherhood",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsBrotherhood"
+ },
+ {
+  "qid": "brotherhood",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsBrotherhood"
+ },
+ {
+  "qid": "kenobi",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsKenobi"
+ },
+ {
+  "qid": "kenobi",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsKenobi"
+ },
+ {
+  "qid": "kenobi",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsKenobi"
+ },
+ {
+  "qid": "kenobi",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsKenobi"
+ },
+ {
+  "qid": "kenobi",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsKenobi"
+ },
+ {
+  "qid": "kenobi",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsKenobi"
+ },
+ {
+  "qid": "kenobi",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsKenobi"
+ },
+ {
+  "qid": "kenobi",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsKenobi"
+ },
+ {
+  "qid": "kenobi",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsKenobi"
+ },
+ {
+  "qid": "kenobi",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsKenobi"
+ },
+ {
+  "qid": "adumar",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Starfighters_of_Adumar"
+ },
+ {
+  "qid": "adumar",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Starfighters_of_Adumar"
+ },
+ {
+  "qid": "adumar",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Cheriss_ke_Hanadi"
+ },
+ {
+  "qid": "adumar",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/x-wing:_starfighters_of_adumar"
+ },
+ {
+  "qid": "adumar",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/x-wing:_starfighters_of_adumar"
+ },
+ {
+  "qid": "adumar",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Starfighters_of_Adumar"
+ },
+ {
+  "qid": "adumar",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Cheriss_ke_Hanadi"
+ },
+ {
+  "qid": "adumar",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/x-wing:_starfighters_of_adumar"
+ },
+ {
+  "qid": "adumar",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Starfighters_of_Adumar"
+ },
+ {
+  "qid": "adumar",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Janson's parting line not covered by any fetched source.",
+  "source": "https://starwars.archivum.wiki/article/x-wing:_starfighters_of_adumar"
+ },
+ {
+  "qid": "hardcontact",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Republic_Commando:_Hard_Contact"
+ },
+ {
+  "qid": "hardcontact",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Republic_Commando:_Hard_Contact"
+ },
+ {
+  "qid": "hardcontact",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Republic_Commando:_Hard_Contact"
+ },
+ {
+  "qid": "hardcontact",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Republic_Commando:_Hard_Contact"
+ },
+ {
+  "qid": "hardcontact",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Republic_Commando:_Hard_Contact"
+ },
+ {
+  "qid": "hardcontact",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Republic_Commando:_Hard_Contact"
+ },
+ {
+  "qid": "hardcontact",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Republic_Commando:_Hard_Contact"
+ },
+ {
+  "qid": "hardcontact",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Republic_Commando:_Hard_Contact"
+ },
+ {
+  "qid": "hardcontact",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Republic_Commando:_Hard_Contact"
+ },
+ {
+  "qid": "hardcontact",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Republic_Commando:_Hard_Contact"
+ },
+ {
+  "qid": "xwrogue",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Rogue_Squadron_(novel)"
+ },
+ {
+  "qid": "xwrogue",
+  "i": 1,
+  "verdict": "UNVERIFIED",
+  "finding": "Whistler not covered by fetched sources.",
+  "source": "https://starwars.archivum.wiki/article/x-wing:_rogue_squadron"
+ },
+ {
+  "qid": "xwrogue",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/x-wing:_rogue_squadron"
+ },
+ {
+  "qid": "xwrogue",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/x-wing:_rogue_squadron"
+ },
+ {
+  "qid": "xwrogue",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/x-wing:_rogue_squadron"
+ },
+ {
+  "qid": "xwrogue",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/x-wing:_rogue_squadron"
+ },
+ {
+  "qid": "xwrogue",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/x-wing:_rogue_squadron"
+ },
+ {
+  "qid": "xwrogue",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/x-wing:_rogue_squadron"
+ },
+ {
+  "qid": "xwrogue",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Ooryl species not covered.",
+  "source": "https://starwars.archivum.wiki/article/x-wing:_rogue_squadron"
+ },
+ {
+  "qid": "xwrogue",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/x-wing:_rogue_squadron"
+ },
+ {
+  "qid": "xwraith",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wraith_Squadron"
+ },
+ {
+  "qid": "xwraith",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wraith_Squadron"
+ },
+ {
+  "qid": "xwraith",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wraith_Squadron"
+ },
+ {
+  "qid": "xwraith",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wraith_Squadron"
+ },
+ {
+  "qid": "xwraith",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wraith_Squadron"
+ },
+ {
+  "qid": "xwraith",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wraith_Squadron"
+ },
+ {
+  "qid": "xwraith",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wraith_Squadron"
+ },
+ {
+  "qid": "xwraith",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wraith_Squadron"
+ },
+ {
+  "qid": "xwraith",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wraith_Squadron"
+ },
+ {
+  "qid": "xwraith",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wraith_Squadron"
+ },
+ {
+  "qid": "unifyingforce",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Unifying_Force"
+ },
+ {
+  "qid": "unifyingforce",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Unifying_Force"
+ },
+ {
+  "qid": "unifyingforce",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Unifying_Force"
+ },
+ {
+  "qid": "unifyingforce",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Unifying_Force"
+ },
+ {
+  "qid": "unifyingforce",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Unifying_Force"
+ },
+ {
+  "qid": "unifyingforce",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Unifying_Force"
+ },
+ {
+  "qid": "unifyingforce",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Unifying_Force"
+ },
+ {
+  "qid": "unifyingforce",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Unifying_Force"
+ },
+ {
+  "qid": "unifyingforce",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Unifying_Force"
+ },
+ {
+  "qid": "unifyingforce",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Unifying_Force"
+ },
+ {
+  "qid": "lotfbetrayal",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Betrayal_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbetrayal",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Betrayal_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbetrayal",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Betrayal_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbetrayal",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Betrayal_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbetrayal",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Betrayal_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbetrayal",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/President_of_Five_Worlds"
+ },
+ {
+  "qid": "lotfbetrayal",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Betrayal_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbetrayal",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Fetched summary describes visions of endless war, not a throne vision.",
+  "source": "https://en.wikipedia.org/wiki/Betrayal_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbetrayal",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Lightwhip not covered.",
+  "source": "https://en.wikipedia.org/wiki/Betrayal_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbetrayal",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Sacrifice"
+ },
+ {
+  "qid": "lotfsacrifice",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Sacrifice"
+ },
+ {
+  "qid": "lotfsacrifice",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Sacrifice"
+ },
+ {
+  "qid": "lotfsacrifice",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Sacrifice"
+ },
+ {
+  "qid": "lotfsacrifice",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Sacrifice"
+ },
+ {
+  "qid": "lotfsacrifice",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Sacrifice"
+ },
+ {
+  "qid": "lotfsacrifice",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Sacrifice"
+ },
+ {
+  "qid": "lotfsacrifice",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Sacrifice"
+ },
+ {
+  "qid": "lotfsacrifice",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Sacrifice"
+ },
+ {
+  "qid": "lotfsacrifice",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Sacrifice"
+ },
+ {
+  "qid": "lotfsacrifice",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Alema Rar not mentioned in fetched summaries.",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Sacrifice"
+ },
+ {
+  "qid": "lotfinvincible",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Invincible"
+ },
+ {
+  "qid": "lotfinvincible",
+  "i": 1,
+  "verdict": "UNVERIFIED",
+  "finding": "Fetched summary does not name the ship of the final duel.",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Invincible"
+ },
+ {
+  "qid": "lotfinvincible",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Revelation"
+ },
+ {
+  "qid": "lotfinvincible",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Invincible"
+ },
+ {
+  "qid": "lotfinvincible",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Invincible"
+ },
+ {
+  "qid": "lotfinvincible",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Invincible"
+ },
+ {
+  "qid": "lotfinvincible",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Invincible"
+ },
+ {
+  "qid": "lotfinvincible",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Invincible"
+ },
+ {
+  "qid": "lotfinvincible",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Invincible"
+ },
+ {
+  "qid": "lotfinvincible",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Invincible"
+ },
+ {
+  "qid": "specter",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Hand_of_Thrawn"
+ },
+ {
+  "qid": "specter",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Caamas_Document_Crisis"
+ },
+ {
+  "qid": "specter",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Caamas_Document_Crisis"
+ },
+ {
+  "qid": "specter",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Hand_of_Thrawn"
+ },
+ {
+  "qid": "specter",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Hand_of_Thrawn"
+ },
+ {
+  "qid": "specter",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Caamas_Document_Crisis"
+ },
+ {
+  "qid": "specter",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia calls Tierce a clone of a former stormtrooper; Royal Guard detail not confirmed.",
+  "source": "https://starwars.archivum.wiki/article/Caamas_Document_Crisis"
+ },
+ {
+  "qid": "specter",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Caamas_Document_Crisis"
+ },
+ {
+  "qid": "specter",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Combined_Clans_Center_Building_riot"
+ },
+ {
+  "qid": "specter",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Shada_D'ukal"
+ },
+ {
+  "qid": "infernosquad",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad"
+ },
+ {
+  "qid": "infernosquad",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad"
+ },
+ {
+  "qid": "infernosquad",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad"
+ },
+ {
+  "qid": "infernosquad",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad"
+ },
+ {
+  "qid": "infernosquad",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad"
+ },
+ {
+  "qid": "infernosquad",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad"
+ },
+ {
+  "qid": "infernosquad",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad"
+ },
+ {
+  "qid": "infernosquad",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad"
+ },
+ {
+  "qid": "infernosquad",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad"
+ },
+ {
+  "qid": "infernosquad",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad"
+ },
+ {
+  "qid": "banerule",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Rule_of_Two"
+ },
+ {
+  "qid": "banerule",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Rule_of_Two"
+ },
+ {
+  "qid": "banerule",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Rule_of_Two"
+ },
+ {
+  "qid": "banerule",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Rule_of_Two"
+ },
+ {
+  "qid": "banerule",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Johun Othone not covered.",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Rule_of_Two"
+ },
+ {
+  "qid": "banerule",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Rule_of_Two"
+ },
+ {
+  "qid": "banerule",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Rule_of_Two"
+ },
+ {
+  "qid": "banerule",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Rule_of_Two"
+ },
+ {
+  "qid": "banerule",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Rule_of_Two"
+ },
+ {
+  "qid": "banerule",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Rule_of_Two"
+ },
+ {
+  "qid": "banedynasty",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Dynasty_of_Evil"
+ },
+ {
+  "qid": "banedynasty",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Dynasty_of_Evil"
+ },
+ {
+  "qid": "banedynasty",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Dynasty_of_Evil"
+ },
+ {
+  "qid": "banedynasty",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Serra"
+ },
+ {
+  "qid": "banedynasty",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Dynasty_of_Evil"
+ },
+ {
+  "qid": "banedynasty",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Dynasty_of_Evil"
+ },
+ {
+  "qid": "banedynasty",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Serra"
+ },
+ {
+  "qid": "banedynasty",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Dynasty_of_Evil"
+ },
+ {
+  "qid": "banedynasty",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Dynasty_of_Evil"
+ },
+ {
+  "qid": "banedynasty",
+  "i": 9,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "She lets it go",
+    "She executes Bane",
+    "She joins the Jedi Order",
+    "She takes up the holocron herself"
+   ]
+  },
+  "finding": "Serra lets go of her anger and vengeance on Ambria and is then killed by Cognus; she does not lose control of it.",
+  "source": "https://starwars.fandom.com/wiki/Serra"
+ },
+ {
+  "qid": "visionfuture",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Vision_of_the_Future"
+ },
+ {
+  "qid": "visionfuture",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Hand_of_Thrawn"
+ },
+ {
+  "qid": "visionfuture",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Hand_of_Thrawn"
+ },
+ {
+  "qid": "visionfuture",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/HandOfThrawn"
+ },
+ {
+  "qid": "visionfuture",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Fetched sources mention Fel clones only as the Devist sleeper cell, not as Nirauan defenders.",
+  "source": "https://en.wikipedia.org/wiki/The_Hand_of_Thrawn"
+ },
+ {
+  "qid": "visionfuture",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Hand_of_Thrawn"
+ },
+ {
+  "qid": "visionfuture",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Shada accompanying Karrde not confirmed.",
+  "source": "https://en.wikipedia.org/wiki/The_Hand_of_Thrawn"
+ },
+ {
+  "qid": "visionfuture",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Hand_of_Thrawn"
+ },
+ {
+  "qid": "visionfuture",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Qom Jha message not covered.",
+  "source": "https://en.wikipedia.org/wiki/The_Hand_of_Thrawn"
+ },
+ {
+  "qid": "visionfuture",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Hand_of_Thrawn"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Survivor's_Quest"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 1,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "Married for years",
+    "Secretly engaged",
+    "Estranged",
+    "Master and apprentice"
+   ]
+  },
+  "finding": "The source says Luke and Mara had been married for three years at the time of Survivor's Quest, so they are not newly married.",
+  "source": "https://starwars.archivum.wiki/article/Survivor's_Quest"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Survivor's_Quest"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Survivor's_Quest"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Survivor's_Quest"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Lorana Jinzler link not covered.",
+  "source": "https://starwars.archivum.wiki/article/Survivor's_Quest"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 6,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "Troopers of the Empire of the Hand",
+    "Clone troopers from the Kamino vats",
+    "Royal Guard remnants",
+    "Storm commandos from Bastion"
+   ]
+  },
+  "finding": "The escort is stormtroopers from the 501st (Vader's Fist), serving the Empire of the Hand, so the distractor 'The 501st under Vader's old banner' is also correct. Replaced it.",
+  "source": "https://starwars.archivum.wiki/article/Survivor's_Quest"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Survivor's_Quest"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Jorad_Pressor"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Truth told to colony not covered.",
+  "source": "https://starwars.archivum.wiki/article/Survivor's_Quest"
+ },
+ {
+  "qid": "xwwedge",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Wedge's_Gamble"
+ },
+ {
+  "qid": "xwwedge",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Wedge's_Gamble"
+ },
+ {
+  "qid": "xwwedge",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Wedge's_Gamble"
+ },
+ {
+  "qid": "xwwedge",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Rogue_Squadron_(novel)"
+ },
+ {
+  "qid": "xwwedge",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Rogue_Squadron_(novel)"
+ },
+ {
+  "qid": "xwwedge",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "'Patches' nickname not covered.",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Wedge's_Gamble"
+ },
+ {
+  "qid": "xwwedge",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Wedge's_Gamble"
+ },
+ {
+  "qid": "xwwedge",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Wedge's_Gamble"
+ },
+ {
+  "qid": "xwwedge",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Rogue_Squadron_(novel)"
+ },
+ {
+  "qid": "xwwedge",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Vorru's role not covered.",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Wedge's_Gamble"
+ },
+ {
+  "qid": "xwkrytos",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Krytos_Trap"
+ },
+ {
+  "qid": "xwkrytos",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Krytos_Trap"
+ },
+ {
+  "qid": "xwkrytos",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Nawara Ven defense not covered.",
+  "source": "https://en.wikipedia.org/wiki/The_Krytos_Trap"
+ },
+ {
+  "qid": "xwkrytos",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Krytos_Trap"
+ },
+ {
+  "qid": "xwkrytos",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Rylca not covered.",
+  "source": "https://en.wikipedia.org/wiki/The_Krytos_Trap"
+ },
+ {
+  "qid": "xwkrytos",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Krytos_Trap"
+ },
+ {
+  "qid": "xwkrytos",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Nejaa Halcyon not covered.",
+  "source": "https://en.wikipedia.org/wiki/The_Krytos_Trap"
+ },
+ {
+  "qid": "xwkrytos",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Krytos_Trap"
+ },
+ {
+  "qid": "xwkrytos",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Isard's offer not covered.",
+  "source": "https://en.wikipedia.org/wiki/The_Krytos_Trap"
+ },
+ {
+  "qid": "xwkrytos",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Krytos_Trap"
+ },
+ {
+  "qid": "xwbacta",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Bacta_War"
+ },
+ {
+  "qid": "xwbacta",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Bacta_War"
+ },
+ {
+  "qid": "xwbacta",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Booster_Terrik"
+ },
+ {
+  "qid": "xwbacta",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Booster_Terrik"
+ },
+ {
+  "qid": "xwbacta",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Ashern not covered.",
+  "source": "https://en.wikipedia.org/wiki/The_Bacta_War"
+ },
+ {
+  "qid": "xwbacta",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Joak_Drysso"
+ },
+ {
+  "qid": "xwbacta",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Bacta_War"
+ },
+ {
+  "qid": "xwbacta",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Bacta_War"
+ },
+ {
+  "qid": "xwbacta",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Bacta_War"
+ },
+ {
+  "qid": "xwbacta",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Booster_Terrik"
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Bloodlines_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Bloodlines_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Fett clone degeneration not covered.",
+  "source": "https://en.wikipedia.org/wiki/Bloodlines_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Thrackan_Sal-Solo"
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Bloodlines_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Bloodlines_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Thrackan_Sal-Solo"
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Bloodlines_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Sintas Vel lure not covered.",
+  "source": "https://en.wikipedia.org/wiki/Bloodlines_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Bloodlines_(Star_Wars_novel)"
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Inferno"
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Inferno"
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Inferno"
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Inferno"
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Inferno"
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Inferno"
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Fleet officers loyalty not covered.",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Inferno"
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Fetched summary describes no Kashyyyk rescue sorties by Han and Leia.",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Inferno"
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Inferno"
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Inferno"
+ },
+ {
+  "qid": "lotfrevelation",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Revelation"
+ },
+ {
+  "qid": "lotfrevelation",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Revelation"
+ },
+ {
+  "qid": "lotfrevelation",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Revelation"
+ },
+ {
+  "qid": "lotfrevelation",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Revelation"
+ },
+ {
+  "qid": "lotfrevelation",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Revelation"
+ },
+ {
+  "qid": "lotfrevelation",
+  "i": 5,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "In Revelation, who shoots the Grand Admiral who refused to help Caedus press the attack on Fondor?"
+  },
+  "finding": "Pellaeon was shot by Tahiri for refusing to help Caedus press the battle against Fondor, not for refusing a Kashyyyk blockade.",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Revelation"
+ },
+ {
+  "qid": "lotfrevelation",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Revelation"
+ },
+ {
+  "qid": "lotfrevelation",
+  "i": 7,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Who heals Sintas Vel after she is freed from carbonite?",
+   "c": [
+    "Ex-Jedi Gotab",
+    "Goran Beviin",
+    "Mirta Gev",
+    "Jaina Solo"
+   ]
+  },
+  "finding": "The Mandalore nanovirus was released by Galactic Alliance Admiral Atoko (targeting the Fett genome) and is first referenced in Invincible, not Revelation; the Moffs did not unleash it. Replaced with a Revelation fact: ex-Jedi Gotab heals Sintas Vel.",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Mandalore_(Second_Galactic_Civil_War) ; https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Revelation"
+ },
+ {
+  "qid": "lotfrevelation",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Revelation"
+ },
+ {
+  "qid": "lotfrevelation",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Revelation"
+ },
+ {
+  "qid": "treason",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Treason"
+ },
+ {
+  "qid": "treason",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Treason"
+ },
+ {
+  "qid": "treason",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Treason"
+ },
+ {
+  "qid": "treason",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Treason"
+ },
+ {
+  "qid": "treason",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Treason"
+ },
+ {
+  "qid": "treason",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Treason"
+ },
+ {
+  "qid": "treason",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Treason"
+ },
+ {
+  "qid": "treason",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Treason"
+ },
+ {
+  "qid": "treason",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Treason"
+ },
+ {
+  "qid": "treason",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn:_Treason"
+ },
+ {
+  "qid": "ascendancy",
+  "i": 0,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "Mitth'raw'nuruodo",
+    "Mitth'ras'safis",
+    "Mitth'ali'astov",
+    "Irizi'ar'alani"
+   ]
+  },
+  "finding": "Distractor Kivu'raw'nuru is Thrawn's birth name (born Kivu'raw'nuru of the Kivu family before his Mitth adoption), so it is also arguably a correct 'Chiss name'. Replaced with Thalias's full name.",
+  "source": "https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising"
+ },
+ {
+  "qid": "ascendancy",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising"
+ },
+ {
+  "qid": "ascendancy",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising"
+ },
+ {
+  "qid": "ascendancy",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising"
+ },
+ {
+  "qid": "ascendancy",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising"
+ },
+ {
+  "qid": "ascendancy",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_Ascendancy"
+ },
+ {
+  "qid": "ascendancy",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising"
+ },
+ {
+  "qid": "ascendancy",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising"
+ },
+ {
+  "qid": "ascendancy",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_Ascendancy"
+ },
+ {
+  "qid": "ascendancy",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Lesser Evil ending not covered by fetched pages.",
+  "source": "https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising"
+ },
+ {
+  "qid": "goldenage",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "goldenage",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "goldenage",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "goldenage",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "goldenage",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "goldenage",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "goldenage",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Odan-Urr's vision not covered.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "goldenage",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "goldenage",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "goldenage",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Reason for the risky route not confirmed.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "fallsith",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "fallsith",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "fallsith",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "fallsith",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "fallsith",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "fallsith",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Fetched source credits battle meditation to Odan-Urr at Kirrek, not Teta.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "fallsith",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Odan-Urr"
+ },
+ {
+  "qid": "fallsith",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Sith holocron not covered.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "fallsith",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "fallsith",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Nadd/Sadow link not covered.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "freedonnadd",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "freedonnadd",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "freedonnadd",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "freedonnadd",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "freedonnadd",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "freedonnadd",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "freedonnadd",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "freedonnadd",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "freedonnadd",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "freedonnadd",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Galia and Oron Kira not covered.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "darklords",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Tales_of_the_Jedi:_Dark_Lords_of_the_Sith"
+ },
+ {
+  "qid": "darklords",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Tales_of_the_Jedi:_Dark_Lords_of_the_Sith"
+ },
+ {
+  "qid": "darklords",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ulic_Qel-Droma"
+ },
+ {
+  "qid": "darklords",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "Sith poison not covered.",
+  "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
+ },
+ {
+  "qid": "darklords",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
+ },
+ {
+  "qid": "darklords",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
+ },
+ {
+  "qid": "darklords",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
+ },
+ {
+  "qid": "darklords",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Satal Keto killing not covered.",
+  "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
+ },
+ {
+  "qid": "darklords",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
+ },
+ {
+  "qid": "darklords",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
+ },
+ {
+  "qid": "sithwar",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "sithwar",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
+ },
+ {
+  "qid": "sithwar",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Aleema's betrayal not covered.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "sithwar",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
+ },
+ {
+  "qid": "sithwar",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "sithwar",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Kemplex trap not covered.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "sithwar",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "sithwar",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "sithwar",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "sithwar",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
+ },
+ {
+  "qid": "redemption",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "redemption",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "redemption",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "redemption",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "redemption",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "redemption",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Vima's motive not covered.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "redemption",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/tales_of_the_jedi_–_redemption_5"
+ },
+ {
+  "qid": "redemption",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/tales_of_the_jedi_–_redemption_5"
+ },
+ {
+  "qid": "redemption",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/tales_of_the_jedi_–_redemption_5"
+ },
+ {
+  "qid": "redemption",
+  "i": 9,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "Ulic's medallion",
+    "Ulic's holocron",
+    "The Qel-Droma armor",
+    "A vow of vengeance on Hoggon"
+   ]
+  },
+  "finding": "Vima's training is not completed: Ulic says he taught her all he could and invites Nomi to finish her training. Before dying he gives Vima his medallion.",
+  "source": "https://starwars.archivum.wiki/article/tales_of_the_jedi_–_redemption_5"
+ },
+ {
+  "qid": "cestus",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Cestus_Deception"
+ },
+ {
+  "qid": "cestus",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Cestus_Deception"
+ },
+ {
+  "qid": "cestus",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Cestus_Deception"
+ },
+ {
+  "qid": "cestus",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "Dashta eel not named in fetched summary.",
+  "source": "https://starwars.fandom.com/wiki/The_Cestus_Deception"
+ },
+ {
+  "qid": "cestus",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Cestus_Deception"
+ },
+ {
+  "qid": "cestus",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Cestus_Deception"
+ },
+ {
+  "qid": "cestus",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Cestus_Deception"
+ },
+ {
+  "qid": "cestus",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "X’Ting hive politics not covered.",
+  "source": "https://starwars.fandom.com/wiki/The_Cestus_Deception"
+ },
+ {
+  "qid": "cestus",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Cestus_Deception"
+ },
+ {
+  "qid": "cestus",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Cestus_Deception"
+ }
+]

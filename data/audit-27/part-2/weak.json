@@ -1,0 +1,50 @@
+[
+ {
+  "qid": "shadowsith",
+  "i": 8,
+  "why": "Fetched summaries put the chase climax on Jakku/Pasaana; Exegol appears only through a Luke vision/projection and backstory, so \"part of the climax unfolds on Exegol\" is doubtful.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/ShadowOfTheSith"
+ },
+ {
+  "qid": "aftermath",
+  "i": 2,
+  "why": "Aftermath (book 1) summary says Norra returns to Akiva to reunite with her son Temmin; the search for her imprisoned husband Brentin belongs to Life Debt, so the stem may be false for this book.",
+  "source": "https://starwars.fandom.com/wiki/Aftermath_(novel)"
+ },
+ {
+  "qid": "lotfbetrayal",
+  "i": 7,
+  "why": "The Betrayal summary describes Jacen seeing futures of endless war in which he kills Luke; the \"dark man on a throne\" vision may come from the Dark Nest trilogy instead.",
+  "source": "https://en.wikipedia.org/wiki/Betrayal_(Star_Wars_novel)"
+ },
+ {
+  "qid": "specter",
+  "i": 6,
+  "why": "Wikipedia calls Tierce a clone of a former stormtrooper given Thrawn's tactical mind, not a Royal Guardsman; needs a check against the novel or Wookieepedia.",
+  "source": "https://en.wikipedia.org/wiki/The_Hand_of_Thrawn"
+ },
+ {
+  "qid": "visionfuture",
+  "i": 4,
+  "why": "The only Fel clones in the fetched sources are the Devist sleeper cell on a farm world. It is unclear whether the Nirauan defender pilots are Fel clones.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/HandOfThrawn"
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 7,
+  "why": "The Inferno summary says Han and Leia go to Kashyyyk to win Wookiee support and turn Tenel Ka, but it describes no rescue sorties into the burning forests.",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Inferno"
+ },
+ {
+  "qid": "fallsith",
+  "i": 5,
+  "why": "The comics summary credits battle meditation at Kirrek to Odan-Urr, not to Empress Teta. \"Battle-meditating monarch\" and \"at Cinnagar\" may both be wrong.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "goldenage",
+  "i": 9,
+  "why": "The source says the Daragons lost their parents and had to reclaim Starbreaker 12 from Aarrba the Hutt. Who seized the ship, and why, is not confirmed, and the Teta-magistrates distractor might be partly true.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ }
+]

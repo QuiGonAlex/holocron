@@ -334,3 +334,61 @@ tpmnov[3]  FALSE_STEM
     Per Wikipedia, the novel opens with a podrace on Tatooine in which Anakin crashes Watto's racer, so the story does not open with a Jedi pair (question 2 of the same bank even says so). Reworded the stem.
     https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)
 2026-11-19 audit-27 reviewer  lostribe[1]  stem reworded to "castaways" so it no longer names lostribe[0]'s answer (The Omen)
+masterapprentice[5]  FALSE_STEM
+    q: Which roguish former Jedi serves as a lord on Pijal?
+    -> Which roguish Jedi Knight serves as Lord Regent on Pijal?
+    Stem calls Rael Averross a 'former Jedi'; Wookieepedia says he was a Jedi Knight installed as Lord Regent of Pijal and remained in the Order (TV Tropes: 'a Jedi of unusual tendencies').
+    https://starwars.fandom.com/wiki/Rael_Averross
+tarkin[9]  FALSE_STEM
+    q: Tarkin's rise is tied to his early governorship of which sector?
+    -> Before becoming a Grand Moff, Tarkin was made Moff of which sector?
+    Tarkin's early governorship was of the planet Eriadu, not a sector; he was later made Moff of the Greater Seswenna sector by Palpatine. Stem reworded so the keyed answer is correct.
+    https://starwars.archivum.wiki/article/wilhuff_tarkin
+darkdisciple[9]  FALSE_STEM
+    q: Ventress was originally a Force-sensitive raised among which clan?
+    -> Ventress was born into which Force-wielding clan before being given away?
+    Ventress was born on Dathomir but was not raised by the Nightsisters: as an infant she was handed to Hal'Sted, taken to Rattatak, and raised by Ky Narec.
+    https://starwars.fandom.com/wiki/Asajj_Ventress
+phasma[9]  FALSE_STEM
+    q: The interrogation is framed by a rivalry between Cardinal and the loyalists of whom?
+    -> Cardinal learns that Brendol Hux's death at Phasma's hands was allowed by whom?
+    Cardinal's rivalry is with Phasma herself, not with 'loyalists' of anyone. The source says Armitage Hux allowed Phasma to kill Brendol and ordered Cardinal to keep quiet; stem reworded to that fact.
+    https://starwars.fandom.com/wiki/Phasma_(novel)
+banedynasty[9]  WRONG
+    c: She loses control of it | She executes Bane | She joins the Jedi Order | She takes up the holocron herself
+    -> She lets it go | She executes Bane | She joins the Jedi Order | She takes up the holocron herself   (answer slot 0)
+    Serra lets go of her anger and vengeance on Ambria and is then killed by Cognus; she does not lose control of it.
+    https://starwars.fandom.com/wiki/Serra
+survivorsquest[1]  WRONG
+    c: Newly married | Secretly engaged | Estranged | Master and apprentice
+    -> Married for years | Secretly engaged | Estranged | Master and apprentice   (answer slot 0)
+    The source says Luke and Mara had been married for three years at the time of Survivor's Quest, so they are not newly married.
+    https://starwars.archivum.wiki/article/Survivor's_Quest
+survivorsquest[6]  AMBIGUOUS
+    c: Troopers of the Empire of the Hand | The 501st under Vader's old banner | Royal Guard remnants | Storm commandos from Bastion
+    -> Troopers of the Empire of the Hand | Clone troopers from the Kamino vats | Royal Guard remnants | Storm commandos from Bastion   (answer slot 0)
+    The escort is stormtroopers from the 501st (Vader's Fist), serving the Empire of the Hand, so the distractor 'The 501st under Vader's old banner' is also correct. Replaced it.
+    https://starwars.archivum.wiki/article/Survivor's_Quest
+lotfrevelation[5]  FALSE_STEM
+    q: In Revelation, who shoots the Grand Admiral who refused to blockade Kashyyyk?
+    -> In Revelation, who shoots the Grand Admiral who refused to help Caedus press the attack on Fondor?
+    Pellaeon was shot by Tahiri for refusing to help Caedus press the battle against Fondor, not for refusing a Kashyyyk blockade.
+    https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Revelation
+lotfrevelation[7]  FALSE_STEM
+    q: What atrocity do the Moffs unleash on Mandalore?
+    -> Who heals Sintas Vel after she is freed from carbonite?
+    c: A tailored nanokiller virus | Orbital glassing | A clone uprising | Mass carbonite internment
+    -> Ex-Jedi Gotab | Goran Beviin | Mirta Gev | Jaina Solo   (answer slot 0)
+    The Mandalore nanovirus was released by Galactic Alliance Admiral Atoko (targeting the Fett genome) and is first referenced in Invincible, not Revelation; the Moffs did not unleash it. Replaced with a Revelation fact: ex-Jedi Gotab heals Sintas Vel.
+    https://starwars.archivum.wiki/article/Battle_of_Mandalore_(Second_Galactic_Civil_War) ; https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Revelation
+ascendancy[0]  AMBIGUOUS
+    c: Mitth'raw'nuruodo | Mitth'ras'safis | Kivu'raw'nuru | Irizi'ar'alani
+    -> Mitth'raw'nuruodo | Mitth'ras'safis | Mitth'ali'astov | Irizi'ar'alani   (answer slot 0)
+    Distractor Kivu'raw'nuru is Thrawn's birth name (born Kivu'raw'nuru of the Kivu family before his Mitth adoption), so it is also arguably a correct 'Chiss name'. Replaced with Thalias's full name.
+    https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising
+redemption[9]  WRONG
+    c: A completed apprenticeship | Ulic's holocron | The Qel-Droma armor | A vow of vengeance on Hoggon
+    -> Ulic's medallion | Ulic's holocron | The Qel-Droma armor | A vow of vengeance on Hoggon   (answer slot 0)
+    Vima's training is not completed: Ulic says he taught her all he could and invites Nomi to finish her training. Before dying he gives Vima his medallion.
+    https://starwars.archivum.wiki/article/tales_of_the_jedi_–_redemption_5
+2026-11-19 audit-27 reviewer  phasma[9], lotfrevelation[5]  stems reworded ("his mentor", "his attack") so they no longer name sibling answers Brendol Hux / Fondor
