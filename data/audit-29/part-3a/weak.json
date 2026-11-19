@@ -1,0 +1,488 @@
+[
+ {
+  "qid": "xwsolo",
+  "i": 8,
+  "why": "Face as the mimic is confirmed; the \"cracks Imperial comm discipline\" clause is not stated on the fetched page.",
+  "source": "https://starwars.archivum.wiki/article/Wraith_Squadron"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 2,
+  "why": "Archivum/Fandom contents list (Bel Iblis/Hal Horn novella, Ryloth, Zelos II) never mention recurring NRI agents; premise looks doubtful but not positively contradicted.",
+  "source": ""
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 3,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 5,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 6,
+  "why": "Archivum says only Tales from the Empire precedes it; no fetched page lists the Cantina/Jabba's Palace anthologies.",
+  "source": ""
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 7,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 8,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "darktide2",
+  "i": 6,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "darktide2",
+  "i": 8,
+  "why": "Confirmed: stake is Mongei Shai's bones (archivum Shedao Shai). Not confirmed: that they were \"taken from the Bimmiel dig\".",
+  "source": ""
+ },
+ {
+  "qid": "darktide2",
+  "i": 9,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "tfu2novel",
+  "i": 1,
+  "why": "Single-blog source for the alternating POV; Vader/Ackbar/Fett as distractors are not asserted false by a page.",
+  "source": "https://reviewsfrommycouch.com/?p=3190"
+ },
+ {
+  "qid": "tfu2novel",
+  "i": 2,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "tfu2novel",
+  "i": 5,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "tfu2novel",
+  "i": 7,
+  "why": "Wikipedia only describes the Dagobah cave vision; Yoda's words about clone nature not found.",
+  "source": ""
+ },
+ {
+  "qid": "vadersquest",
+  "i": 6,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "vadersquest",
+  "i": 8,
+  "why": "Wikipedia says Vader hires bounty hunters; none of the choices says that, and the stem is vague. Unresolved.",
+  "source": ""
+ },
+ {
+  "qid": "vadersquest",
+  "i": 9,
+  "why": "Stem keys \"Vader's line to the Emperor about the son of Skywalker\"; not found on a fetched page. Possible attribution issue to check against the film script. Fetch limit hit.",
+  "source": ""
+ },
+ {
+  "qid": "darkdroids",
+  "i": 0,
+  "why": "\"intelligence ... possesses\" wording is a loose paraphrase of the Scourge corruption.",
+  "source": "https://www.starwars.com/news/marvel-dark-droids-d-squad"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 3,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "darkdroids",
+  "i": 5,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "darkdroids",
+  "i": 8,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "darkdroids",
+  "i": 9,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 1,
+  "why": "The fetched page does not name Shili; confirm the planet.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_of_the_Jedi_(TV_series)"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 4,
+  "why": "Flow-walking is Jacen's Aing-Tii technique, but no fetched page places a past-witnessing flow-walk in The Unseen Queen specifically (archivum plot mentions a mental-torture vision instead).",
+  "source": ""
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 8,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 9,
+  "why": "Interpretive: no fetched page calls her lessons \"ambiguous\".",
+  "source": "https://reviewsfrommycouch.com/?p=2657"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 4,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 9,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "medstar1",
+  "i": 5,
+  "why": "Slow unlearning of prejudice is the interpretive part; the Corellian prejudice premise is confirmed.",
+  "source": "https://starwars.archivum.wiki/article/Jos_Vondar"
+ },
+ {
+  "qid": "ic501",
+  "i": 2,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "ic501",
+  "i": 6,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "ic501",
+  "i": 7,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "trialsjedi",
+  "i": 3,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "trialsjedi",
+  "i": 7,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "trialsjedi",
+  "i": 9,
+  "why": "Popverse lists Ty Yorrick, Burryaga and Reath Silas among the cover Jedi, and Vulkk/Youtini name Burryaga and Reath among the Nine; no page explicitly lists all nine members.",
+  "source": ""
+ },
+ {
+  "qid": "fhreunion",
+  "i": 5,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "fhreunion",
+  "i": 8,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "fhreunion",
+  "i": 9,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 1,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 5,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 7,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 5,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 6,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 7,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "battlescars",
+  "i": 4,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "battlescars",
+  "i": 6,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "battlescars",
+  "i": 9,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "xwwedge",
+  "i": 5,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "xwwedge",
+  "i": 9,
+  "why": "Could not verify; TV Tropes only says Vorru resents Isard in Bacta War. Possible defect: the keyed Vorru description (\"freed ex-Moff\") and the Rogues' inside helper may be a different character. Fetch limit hit.",
+  "source": ""
+ },
+ {
+  "qid": "intothedark",
+  "i": 3,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "intothedark",
+  "i": 6,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "lotftempest",
+  "i": 7,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "lotftempest",
+  "i": 9,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "tempestrunner",
+  "i": 7,
+  "why": "Inferred from Eyta introducing her as his Storm; the page does not use the phrase \"first\".",
+  "source": "https://starwars.archivum.wiki/article/Lourna_Dee"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 5,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 7,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 7,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 9,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "maulsaboteur",
+  "i": 4,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "maulsaboteur",
+  "i": 7,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "padawan",
+  "i": 6,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "padawan",
+  "i": 8,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "esbnov",
+  "i": 4,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "esbnov",
+  "i": 6,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "poefreefall",
+  "i": 7,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "poefreefall",
+  "i": 8,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "revan",
+  "i": 3,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "brotherhood",
+  "i": 4,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "xwmercy",
+  "i": 6,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "fatalalliance",
+  "i": 1,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "forcestorm",
+  "i": 9,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "patternsforce",
+  "i": 6,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "championsforce",
+  "i": 7,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "youngjediknights",
+  "i": 9,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "fotjconviction",
+  "i": 9,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "ageofrepublic",
+  "i": 9,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "legacyjedi",
+  "i": 6,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "gambitstealth",
+  "i": 8,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 8,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "blackspire",
+  "i": 6,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ },
+ {
+  "qid": "galaxies",
+  "i": 8,
+  "why": "Unverified: no page found that covers this detail; fetch quota exhausted.",
+  "source": ""
+ }
+]

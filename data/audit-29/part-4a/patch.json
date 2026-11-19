@@ -1,0 +1,31 @@
+{
+ "imperialhandbook": {
+  "6": {
+   "q": "Which figure's foreword frames the document?",
+   "c": [
+    "Emperor Palpatine, addressing new commanders",
+    "Grand Moff Tarkin, addressing the whole Empire",
+    "Mon Mothma, welcoming newly arrived Rebel recruits",
+    "Ackbar, briefing fleet officers before every battle"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "xwcomic": {
+  "7": {
+   "q": "Which arc sends the Rogues to a neutral world where the Empire and New Republic bid on a cloaking-technology ship that proves a hoax?"
+  }
+ },
+ "xwiron": {
+  "4": {
+   "q": "What odd question does Zsinj put to the Hawk-bat 'pirates' aboard the Iron Fist?",
+   "c": [
+    "Whether their ranks include an Ewok starfighter pilot",
+    "Whether their leader has ever flown for Black Sun",
+    "Whether they would sell him a captured Rebel X-wing",
+    "Whether their ships carry Imperial transponder codes"
+   ],
+   "keepAnswerText": true
+  }
+ }
+}

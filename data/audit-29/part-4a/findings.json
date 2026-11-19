@@ -1,0 +1,737 @@
+[
+ {
+  "qid": "marvel7786",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "Archivum Jaxxon page calls him a male Lepi smuggler who physically resembled a green rabbit; the Wikipedia Marvel-series coverage says Roy Thomas introduced the green rabbit and Lucas disliked him, which fits \"notorious\".",
+  "source": "https://starwars.archivum.wiki/article/Jaxxon"
+ },
+ {
+  "qid": "marvel7786",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Wikipedia: Valance is a droid-hating cyborg bounty hunter introduced 1978 who ends up on the heroes' side; Archivum says he made a deal with Rebel operatives.",
+  "source": "https://en.wikipedia.org/wiki/Beilert_Valance"
+ },
+ {
+  "qid": "marvel7786",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum Domina Tagge page: she \"sought revenge against both Skywalker and Vader\"; Wikipedia says House Tagge appears throughout the series and Baron Orman Tagge was kept alive by Vader. Distractors are not Marvel-run families.",
+  "source": "https://starwars.archivum.wiki/article/Domina_Tagge"
+ },
+ {
+  "qid": "marvel7786",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Archivum Star Wars (1977) #7: Crimson Jack leads space pirates who ambush Han and Chewbacca and steal their reward money.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars_(1977)_7"
+ },
+ {
+  "qid": "marvel7786",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Dani page: Dani Gammill is a Zeltron who works with Chihdo Jo (a Rodian) and Rik Duel; Fandom Rik Duel page says the trio loot worlds. The page never uses the word thief but the keyed description fits.",
+  "source": "https://starwars.archivum.wiki/article/Dani"
+ },
+ {
+  "qid": "marvel7786",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Star Wars (1977) #62: Shira's death devastates the base, some Rebels criticize Luke and Milo Fourstar accuses him of killing her on purpose; no formal punishment. That supports suspicion but no fetched page says he stays \"disgraced until her true allegiance is proven\", so the keyed wording is only partly confirmed.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars_(1977)_62"
+ },
+ {
+  "qid": "marvel7786",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Star Wars (1977) #55: Leia scouts Arbra for a new base, meets the tiny telepathic Hoojibs, helps them, and Plif offers to share Arbra with the Rebels; the Hoojib page confirms telepathy.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars_(1977)_55"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Starwars.com: the guide for Imperial military commanders offers insight into the Empire's military governance and philosophy; all three distractors (etiquette, ship blueprints, trade deals) are not what it covers. Note: this is the 2015 Becker&Mayer book, which the bank labels legends.",
+  "source": "https://starwars.com/news/star-wars-the-imperial-handbook-brings-you-inside-the-empire"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum Tarkin Doctrine page: the doctrine is \"rule through fear of force\"; TheForce.net review says Tarkin writes the handbook's Part V, \"The Tarkin Doctrine: A Blueprint for Supremacy\".",
+  "source": "https://starwars.archivum.wiki/article/Tarkin_Doctrine"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "TheForce.net review: sections for the military (incl. spies and secret police), Navy, Army and Stormtrooper Corps; no sections on taxes, propaganda or the Emperor's household. Intelligence sits inside the military section, so keyed wording is acceptable.",
+  "source": "https://www.theforce.net/story/literature/TFN_Review_Imperial_Handbook_A_Commanders_Guide_From_Becker_Mayer_161120.asp"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Chronicle Books: margin notes by well-known rebels give humorous commentary countering Imperial propaganda; Archivum says Rieekan used the annotated insights to plan a campaign. Keyed reading is supported; other choices are clearly not.",
+  "source": "https://chroniclebooks.com/products/imperial-handbook-a-commander-s-guide"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 6,
+  "verdict": "WRONG",
+  "set": {
+   "q": "Which figure's foreword frames the document?",
+   "c": [
+    "Emperor Palpatine, addressing new commanders",
+    "Grand Moff Tarkin, addressing the whole Empire",
+    "Mon Mothma, welcoming newly arrived Rebel recruits",
+    "Ackbar, briefing fleet officers before every battle"
+   ]
+  },
+  "finding": "TheForce.net review: Emperor Palpatine writes the introduction (with a closing note); Tarkin writes Part V, not the foreword. The old key (a senior officer) is false and the old distractor naming Palpatine was the true answer. Palpatine is now the key at index 0; Tarkin replaces him as a plausible false foreword writer.",
+  "source": "https://www.theforce.net/story/literature/TFN_Review_Imperial_Handbook_A_Commanders_Guide_From_Becker_Mayer_161120.asp"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Interpretive. Starwars.com quotes Rinzler that the book \"bears witness to the core philosophies and flawed practices\" of the Imperial military, and the Tarkin Doctrine is rule through fear, but no fetched page states that cruelty was written down as policy.",
+  "source": "https://starwars.com/news/star-wars-the-imperial-handbook-brings-you-inside-the-empire"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Fandom Soontir Fel (Legends): captured at Brentaal IV, offered to defect, and joined Rogue Squadron as Rogue Ten.",
+  "source": "https://starwars.fandom.com/wiki/Soontir_Fel/Legends"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Same page: Fel's wife, the actress Wynssa Starflare, was really Syal Antilles, Wedge's sister, and was reunited with him after his defection.",
+  "source": "https://starwars.fandom.com/wiki/Soontir_Fel/Legends"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Fandom Sate Pestage (Legends): as Interim-Emperor he offered the New Republic a deal to leave Coruscant undefended in exchange for sanctuary and worlds; the events are dramatized in the Rogue Squadron comic \"Mandatory Retirement\". Debuted in the Rogue Squadron comic per Archivum.",
+  "source": "https://starwars.fandom.com/wiki/Sate_Pestage/Legends"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 7,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which arc sends the Rogues to a neutral world where the Empire and New Republic bid on a cloaking-technology ship that proves a hoax?"
+  },
+  "finding": "Marvel Spotlight summary of The Phantom Affair: Rogue Squadron goes to Mrlsst after a \"Phantom Ship\" with cloaking tech that is revealed to be a hoax (Wedge's real mission was to drive the price up). No university or superweapon appears in any fetched summary, so the stem was wrong while the keyed arc is right. Old stem also half-named the answer (\"phantom\").",
+  "source": "https://www.marvel.com/articles/comics/star-wars-spotlight-the-phantom-affair"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Interpretive/ambiguous. Wikipedia mirror lists Janson and Tycho in the Rogue Leader prequel series but does not mention Hobbie, Corran or Gavin in the comic; TV Tropes places Hobbie in \"Battleground: Tatooine\" and does not say whether Corran or Gavin appear. Distractor \"Corran and Gavin Darklighter\" may also be true; could not settle.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/XwingSeries"
+ },
+ {
+  "qid": "talesjabba",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "Archivum Pateesa page: Oola, the Twi'lek dancer, displeased Jabba and was thrown into the pit and devoured by Pateesa.",
+  "source": "https://starwars.archivum.wiki/article/Pateesa"
+ },
+ {
+  "qid": "talesjabba",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Same Archivum page names Jabba's rancor Pateesa (Oola was devoured by Pateesa).",
+  "source": "https://starwars.archivum.wiki/article/Pateesa"
+ },
+ {
+  "qid": "talesjabba",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum B'omarr Order page: monks had their brains surgically removed, kept alive in nutrient containers, and moved in custom spider droids.",
+  "source": "https://starwars.archivum.wiki/article/B'omarr_Order"
+ },
+ {
+  "qid": "talesjabba",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "TV Tropes: in Bib Fortuna's tale the B'omarr monks have been playing him and judge him enlightened enough to become a brain in a jar, kept in the palace.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TalesFromJabbasPalace"
+ },
+ {
+  "qid": "talesjabba",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum: \"Salacious B. Crumb, a Kowakian monkey-lizard, served as a jester within the court of Jabba\".",
+  "source": "https://starwars.archivum.wiki/article/Salacious_Crumb"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Salvatore (starwars.com) says the new material was mostly Shmi and the Tuskens and that he gave more depth to Anakin briefly going to the dark side in the village, but no fetched page says that massacre is rendered more brutally than the film.",
+  "source": "https://starwars.com/news/clones-at-20-r-a-salvatore-episode-ii"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Starwarz review: the first three chapters relay what happened to Shmi when taken by the Tuskens, and other reviews call her capture more detailed. No page states it is her own point of view in her final days; keyed reading is plausible.",
+  "source": "https://starwarz.com/tbone/?p=4046"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Matches the film plot (Zam Wesell attempts, Kamino clone army), but no fetched page summarizes Obi-Wan's half of the novel; Wikipedia and Archivum pages gave no plot detail.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones_(novel)"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched review of the novel says what Anakin hides from Obi-Wan after the massacre; the comic adaptation synopsis only shows he admits the slaughter to Padme.",
+  "source": "https://www.rebelscum.com/jedijournals/issue.asp?id=ISU1358"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Interpretive. Salvatore says he explored Anakin briefly going to the dark side in the Tusken village, which is consistent with a grief/shame reading, but no page states that thesis versus the distractors.",
+  "source": "https://starwars.com/news/clones-at-20-r-a-salvatore-episode-ii"
+ },
+ {
+  "qid": "xwkrytos",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum Nawara Ven: a Twi'lek X-wing pilot and attorney who was asked to serve as legal counsel for Tycho Celchu (the trial is the Krytos Trap plot; page lists the book in appearances).",
+  "source": "https://starwars.archivum.wiki/article/Nawara_Ven"
+ },
+ {
+  "qid": "xwkrytos",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Archivum Rylca page: Vratix-developed remedy made by combining bacta with ryll kor, created in 7 ABY to fight the krytos epidemic on Coruscant.",
+  "source": "https://starwars.archivum.wiki/article/Rylca"
+ },
+ {
+  "qid": "xwkrytos",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Fandom Corran Horn (Legends): on Lusankya he finds a Jedi exhibit showing Nejaa Halcyon with an apprentice resembling Hal Horn, and Luke later confirmed Halcyon was his grandfather. Nothing says his father was a Jedi Knight or that he is Isard's relative.",
+  "source": "https://starwars.fandom.com/wiki/Corran_Horn/Legends"
+ },
+ {
+  "qid": "xwkrytos",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Fandom Corran Horn and Archivum Isard pages (first 100k chars) describe torture, brainwashing attempts and his \"I won't break\" defiance but no offer from Isard, Vorru, Loor or Zsinj that he refuses; the stem wording is also vague (\"earlier\").",
+  "source": "https://starwars.fandom.com/wiki/Corran_Horn/Legends"
+ },
+ {
+  "qid": "xwiron",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "Archivum Zsinj: Iron Fist was his flagship (an Executor-class dreadnought renamed from Brawl); Archivum Executor-class page says that class is also called the Super Star Destroyer, so the keyed wording fits. Razor's Kiss is a different Zsinj ship.",
+  "source": "https://starwars.archivum.wiki/article/Zsinj"
+ },
+ {
+  "qid": "xwiron",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum Lara Notsil: Gara Petothel, an operative for Imperial Intelligence, took Notsil's identity and served as a pilot in Wraith Squadron.",
+  "source": "https://starwars.archivum.wiki/article/Lara_Notsil"
+ },
+ {
+  "qid": "xwiron",
+  "i": 4,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "What odd question does Zsinj put to the Hawk-bat 'pirates' aboard the Iron Fist?",
+   "c": [
+    "Whether their ranks include an Ewok starfighter pilot",
+    "Whether their leader has ever flown for Black Sun",
+    "Whether they would sell him a captured Rebel X-wing",
+    "Whether their ships carry Imperial transponder codes"
+   ]
+  },
+  "finding": "Archivum Kettch page: Zsinj asked whether the group \"included an Ewok starfighter pilot\" and Face, as General Kargin, improvised the Ewok Kettch; it was a question, not a demand to meet a \"famous\" pilot. Distractor \"leader dines aboard\" was also true (Zsinj invited Kargin aboard), so it was replaced.",
+  "source": "https://starwars.archivum.wiki/article/Kettch"
+ },
+ {
+  "qid": "xwiron",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Ton Phanan: after Endor a bacta allergy meant cybernetic replacements, about 20 percent of his body by 7 ABY, and he grew cynical and despairing; no death mark or gambling debts are mentioned.",
+  "source": "https://starwars.archivum.wiki/article/ton_phanan"
+ },
+ {
+  "qid": "republiccomic",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum Quinlan Vos: he could perceive memories by touching objects people had handled (psychometry).",
+  "source": "https://starwars.archivum.wiki/article/Quinlan_Vos"
+ },
+ {
+  "qid": "republiccomic",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum Quinlan Vos: he met Secura on a mission on Ryloth and took her as his Padawan. (Her blue Twi'lek look is not on that page.)",
+  "source": "https://starwars.archivum.wiki/article/Quinlan_Vos"
+ },
+ {
+  "qid": "republiccomic",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Quinlan Vos: captured by Dooku's men, he served as Dooku's apprentice (Admiral Enigma) while secretly aiming to reach Sidious.",
+  "source": "https://starwars.archivum.wiki/article/Quinlan_Vos"
+ },
+ {
+  "qid": "republiccomic",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Tholme: Vos's master before the war; Culture Slate (Legends) says Tholme and Vos set up a spy network during the Clone Wars.",
+  "source": "https://cultureslate.com/explained/who-was-quinlan-vos-master"
+ },
+ {
+  "qid": "queensshadow",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Interpretive. Archivum: Padmé's first Senate session is frustrating when her hyperspace-mapping motion fails; TV Tropes: Mina Bonteri's reform bill stalls. Consistent with the keyed reading but not stated as her \"hardest\" thing.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsQueensShadow"
+ },
+ {
+  "qid": "queensshadow",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Dormé: she continued serving Amidala as senator and was \"Amidala's most trusted aide and confidante\", managing Naboo's affairs in the Senate. Queen's Shadow lists her among the new handmaidens.",
+  "source": "https://starwars.archivum.wiki/article/Dorm%C3%A9"
+ },
+ {
+  "qid": "queensshadow",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Interpretive. TV Tropes describes the gowns as blaster-resistant \"battle ballgowns\" with hidden armor, recorders and decoy headpieces, which is not the same as \"every gown is a political argument\"; no page states the keyed reading.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsQueensShadow"
+ },
+ {
+  "qid": "queensshadow",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "TV Tropes: Sabé's personal loyalty gives the title its double meaning, and after Padmé's death she vows to investigate it and goes into hiding, setting up the Darth Vader (2020) comics. The rival choices (break with Panaka as such, defecting to Clovis, Jedi path) are not described.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsQueensShadow"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "TheForce.net review: the Essential Chronology is a historical timeline of the saga; Archivum says The New Essential Chronology is the 11th Essential Guide, an updated overview with prequel and New Jedi Order events.",
+  "source": "https://www.theforce.net/books/reviews/r_chronology.asp"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Interpretive. TheForce.net review shows the Chronology tried to integrate films, novels, comics and games, but no page states that this was the problem the line was created to solve.",
+  "source": "https://www.theforce.net/books/reviews/r_chronology.asp"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Reviewers (TheForce.net) say the Chronology reconciles contradictions unevenly and leaves some unreconciled (\"no reconciling the two Siths\"); no page says the guides invented in-universe explanations.",
+  "source": "https://www.theforce.net/books/reviews/r_chronology.asp"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "AV Club says Disney removed the EU from canon in 2014, but the pages I fetched do not use the Legends label for the Essential Guides and do not say what happened to the line itself (web-fetch quota ran out before a Legends/Essential Guide page could be read).",
+  "source": "https://www.avclub.com/your-guide-to-the-star-wars-expanded-universe-1798270576"
+ },
+ {
+  "qid": "xwisard",
+  "i": 0,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "xwisard",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "xwisard",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "forcewar",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "forcewar",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "forcewar",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "inquisitorred",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "inquisitorred",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "inquisitorred",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "unioncomic",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "unioncomic",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "unioncomic",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "poedameron",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "poedameron",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "poedameron",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "cantobight",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "cantobight",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "cantobight",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "lotfbloodlines",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "triplezero",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "triplezero",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "legacy1",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "legacy1",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "totjkotor",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "totjkotor",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "fotjascension",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "fotjascension",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "knighterrantcomic",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "knighterrantcomic",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "livingforce",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "livingforce",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "infinities",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "infinities",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "tfanov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "tfanov",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "maulsh",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "adumar",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "bhw",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "lifedebt",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "prisonerbogan",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "deathstar",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "childrenjedi",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "fotjapocalypse",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "ageofrebellion",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "secretsjedi",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "lastofthejedi",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "hrpathvengeance",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "talesgalaxysedge",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ },
+ {
+  "qid": "shatteredempire",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not settled: web-fetch quota (hourly limit) was exhausted before a page covering this detail was read; no fetched page addressed it, so it stays open rather than answered from memory.",
+  "source": ""
+ }
+]

@@ -11372,12 +11372,12 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "What absurd demand does Zsinj make of the Hawk-bat 'pirates'?",
+   "q": "What odd question does Zsinj put to the Hawk-bat 'pirates' aboard the Iron Fist?",
    "c": [
-    "To meet their famous Ewok pilot, Kettch",
-    "That their leader dine aboard the Iron Fist",
-    "A holo of the whole crew with masks off",
-    "Tribute paid in captured TIE interceptors"
+    "Whether their ranks include an Ewok starfighter pilot",
+    "Whether their leader has ever flown for Black Sun",
+    "Whether they would sell him a captured Rebel X-wing",
+    "Whether their ships carry Imperial transponder codes"
    ],
    "a": 0
   },
@@ -11853,7 +11853,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Which arc entangles the Rogues in a phantom university 'superweapon' con?",
+   "q": "Which arc sends the Rogues to a neutral world where the Empire and New Republic bid on a cloaking-technology ship that proves a hoax?",
    "c": [
     "The Phantom Affair, on Mrlsst",
     "Battleground: Tatooine",
@@ -18507,12 +18507,12 @@ window.SWQUIZ = {
   },
   {
    "d": 1,
-   "q": "Whose point of view dominates the novel?",
+   "q": "Which Rebel pilot's viewpoint alternates with the Starkiller clone's through the novel?",
    "c": [
-    "The Starkiller clone's",
-    "The blind Jedi Rahm Kota's",
-    "The pilot Juno Eclipse's",
-    "Darth Vader's own"
+    "Juno Eclipse's",
+    "Admiral Ackbar's",
+    "Darth Vader's",
+    "Boba Fett's"
    ],
    "a": 0
   },
@@ -31589,7 +31589,7 @@ window.SWQUIZ = {
    "d": 5,
    "q": "How does this story pay off in the films?",
    "c": [
-    "Vader's line to the Emperor about the son of Skywalker",
+    "The Emperor and Vader on the son of Skywalker",
     "The Death Star II's long, secretive construction",
     "Bespin's elaborate carbon-freezing trap set for Han Solo",
     "Nothing; the story stands entirely alone in the timeline"
@@ -37044,8 +37044,8 @@ window.SWQUIZ = {
    "d": 4,
    "q": "Which figure's foreword frames the document?",
    "c": [
-    "A senior Imperial officer addressing new commanders",
-    "Palpatine, addressing the Empire in his own voice",
+    "Emperor Palpatine, addressing new commanders",
+    "Grand Moff Tarkin, addressing the whole Empire",
     "Mon Mothma, welcoming newly arrived Rebel recruits",
     "Ackbar, briefing fleet officers before every battle"
    ],

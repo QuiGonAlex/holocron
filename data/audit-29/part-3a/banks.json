@@ -1,0 +1,2187 @@
+[
+ {
+  "qid": "xwsolo",
+  "works": [
+   "legends: X-Wing: Solo Command (7 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 0,
+    "d": 1,
+    "q": "Whose task force do the Wraiths fly beside in the Zsinj hunt's endgame?",
+    "c": [
+     "Han Solo's",
+     "Ackbar's",
+     "Wedge's alone",
+     "Karrde's"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "d": 1,
+    "q": "This book runs parallel to — and into — which novel's climax?",
+    "c": [
+     "The Courtship of Princess Leia, where Zsinj finally dies",
+     "Heir to the Empire, where Thrawn moves on Sluis Van",
+     "Dark Empire, where the Emperor returns in a clone body",
+     "Wedge's Gamble, where Coruscant falls to the Republic"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "d": 2,
+    "q": "What is Project Funeral?",
+    "c": [
+     "Zsinj's brainwashed sleeper agents, triggered to assassinate and inflame species hatred",
+     "A captured Star Destroyer refitted to seed the Krytos plague through New Republic worlds",
+     "A staged surrender by Zsinj's officers meant to draw Solo's task force into an ambush",
+     "Zsinj's cloned pilots, grown from captured Wraiths to replace New Republic aircrews"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "d": 2,
+    "q": "Which Wraith, flying under a dead woman's name, works her redemption from inside enemy lines?",
+    "c": [
+     "Gara Petothel",
+     "Shalla Nelprin",
+     "Dia Passik",
+     "Tyria Sarkin"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "d": 3,
+    "q": "What does Lara's final gambit cost her?",
+    "c": [
+     "Her name — 'dead' to the galaxy, she survives as Kirney Slane",
+     "Her wings - grounded, she finishes the war in intelligence",
+     "Her life, dying in the blast that finally proved her loyalty",
+     "Her freedom, traded for a pardon she serves in a cell"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "How does Zsinj escape the trap at Selaggis?",
+    "c": [
+     "A decoy 'destroyed' Iron Fist covers his flight",
+     "Warlord Teradoc's fleet arrives and breaks it",
+     "He buys time with false surrender terms, then jumps",
+     "He rams the interdictor and runs for the rim"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "Which Wraith's talent for mimicry repeatedly cracks Imperial comm discipline?",
+    "c": [
+     "Face Loran's",
+     "Runt's many minds",
+     "Piggy's mathematics",
+     "Janson's — surprisingly"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "talesnewrepublic",
+  "works": [
+   "legends: Tales from the New Republic (17 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "Which recurring intelligence agents appear in its stories?",
+    "c": [
+     "New Republic Intelligence operatives on quiet missions",
+     "Jedi Masters closely guarding the fledgling new Jedi Order",
+     "Hutt crime lords running their own private networks",
+     "Sith cultists operating in the Coruscant shadows"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "d": 2,
+    "q": "What does the anthology form allow?",
+    "c": [
+     "Small stories in the gaps between the novels",
+     "Long multi-book arcs across whole trilogies",
+     "New theatrical feature films for the wider saga",
+     "Game tie-ins bundled with software releases"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which conflict looms over many of the stories?",
+    "c": [
+     "The long mopping-up of Imperial warlords",
+     "The Yuuzhan Vong's invasion of the galaxy",
+     "The Clone Wars against the Separatists",
+     "The ancient Great Sith War of legend"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Which earlier anthologies does it follow?",
+    "c": [
+     "Tales from the Mos Eisley Cantina and Tales from Jabba's Palace",
+     "Tales of the Jedi, an earlier Dark Horse comic series",
+     "From a Certain Point of View, which was published decades later",
+     "No earlier anthology at all — it began the whole tradition"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What kind of protagonists dominate?",
+    "c": [
+     "Ordinary operatives and civilians rather than the Skywalkers",
+     "Jedi Masters, deep in the High Council's politics",
+     "Imperial officers, plotting quietly in the capital's shadows",
+     "Droids, narrating the adventures of their many masters"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What did these anthologies do for the Legends universe?",
+    "c": [
+     "Filled the galaxy's corners with named, motivated people",
+     "Established the timeline's official canon dates for fans",
+     "Created the entire Jedi Order out of whole cloth",
+     "Added nothing at all beyond genre background noise"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "darktide2",
+  "works": [
+   "legends: Dark Tide II: Ruin (25 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "Whose lacquered remains, returned as a trophy, made the duel with Shedao Shai personal?",
+    "c": [
+     "Elegos A'Kla's",
+     "Chewbacca's",
+     "Miko Reglia's",
+     "Daeshara'cor's"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What philosophical rift splits the Jedi ever wider through this book?",
+    "c": [
+     "Kyp's aggressive war-band against Luke's restraint",
+     "Kyle Katarn's fighters against the Jedi healers",
+     "Jedi pacifists against masters who urge total war",
+     "Corran Horn's exiles against Kam Solusar's students"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What becomes of the bafforr trees the Vong so feared?",
+    "c": [
+     "Ashes with the rest of Ithor",
+     "Transplanted to Coruscant",
+     "Preserved in seed vaults",
+     "Weaponized too late"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does Shedao Shai demand as his stake in the duel?",
+    "c": [
+     "His ancestor's remains, taken from the Bimmiel dig",
+     "Corran's lightsaber, to be broken before his warriors",
+     "Skywalker himself, offered up in Corran's place",
+     "The Errant Venture and the refugees in its holds"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What haunting image closes the battle for Ithor?",
+    "c": [
+     "The herd ships watching their green world burn from orbit",
+     "A single bafforr sapling pushing up through the ash",
+     "Corran breaking his lightsaber over Shedao Shai's body",
+     "The Vong fleet saluting the enemy who beat their champion"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "tfu2novel",
+  "works": [
+   "legends: The Force Unleashed II (1 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 1,
+    "d": 1,
+    "q": "Whose point of view dominates the novel?",
+    "c": [
+     "The Starkiller clone's",
+     "The blind Jedi Rahm Kota's",
+     "The pilot Juno Eclipse's",
+     "Darth Vader's own"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "d": 2,
+    "q": "What question does the prose form let the book chase hardest?",
+    "c": [
+     "Whether a clone with another man's memories is that man",
+     "Whether Vader's remorse for his apprentice is genuine",
+     "How Kamino's vats could copy a man's gift in the Force",
+     "Whether Juno's love survives what Starkiller becomes"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "d": 3,
+    "q": "What haunts the clone whenever he uses his rage?",
+    "c": [
+     "That surrendering to it proves he is only Vader's tool",
+     "That every use of it burns away more of the memories he has",
+     "That the rage belongs to the original Starkiller, not to him",
+     "That each surrender pushes Juno further out of his reach"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What does Yoda tell the Starkiller clone about his nature on Dagobah?",
+    "c": [
+     "That what he chooses matters more than how he was made",
+     "That a clone cannot touch the Force without a master",
+     "That he must finish his training on Dagobah first",
+     "That Juno's fate is fixed and he must let her go"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "How does the novel treat the game's alternate ending?",
+    "c": [
+     "It canonizes the light-side path, with Vader taken alive",
+     "It stops short of the final choice and leaves both endings open",
+     "It follows the dark path, with the clone kneeling to Vader",
+     "It adds a third ending in which Juno dies aboard her ship"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "vadersquest",
+  "works": [
+   "legends: Vader’s Quest (0 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 3,
+    "d": 2,
+    "q": "Which publisher produced it?",
+    "c": [
+     "Dark Horse",
+     "Marvel Comics",
+     "IDW Publishing",
+     "DC Comics"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What does the story add to the gap between the first two films?",
+    "c": [
+     "The specific moment Vader's hunt becomes personal",
+     "Blueprints for a brand-new Imperial superweapon",
+     "A previously unknown Jedi survivor in hiding",
+     "An unexpected romance subplot between two Rebel pilots"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "Who does Vader believe destroyed the station, at first?",
+    "c": [
+     "An unknown Rebel pilot of no consequence",
+     "Obi-Wan, disguised as a Rebel pilot",
+     "Leia, captured aboard the station itself",
+     "An unidentified Jedi Knight in hiding"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What Imperial resources does Vader turn to the hunt?",
+    "c": [
+     "Whatever he wants",
+     "None at all, ever",
+     "A lone spy undercover",
+     "Just the ISB alone"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "How does this story pay off in the films?",
+    "c": [
+     "Vader's line to the Emperor about the son of Skywalker",
+     "The Death Star II's long, secretive construction",
+     "Bespin's elaborate carbon-freezing trap set for Han Solo",
+     "Nothing; the story stands entirely alone in the timeline"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "darkdroids",
+  "works": [
+   "canon: Dark Droids (3 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 0,
+    "d": 1,
+    "q": "What threat gives this crossover its name?",
+    "c": [
+     "An intelligence that infects and possesses droids",
+     "A Sith fleet of war droids raised from Exegol",
+     "A weapon that erases droid memories galaxy-wide",
+     "A droid uprising led by a rebuilt General Grievous"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "d": 2,
+    "q": "Which beloved droids are put at risk?",
+    "c": [
+     "R2-D2 and C-3PO among many others",
+     "Jabba's rancor and other beasts",
+     "The Emperor's throne room guards",
+     "No droids appear in this story at all"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Why is the threat so effective galaxy-wide?",
+    "c": [
+     "Droids are everywhere, and nobody looks at them",
+     "It spreads along HoloNet relays faster than any ship",
+     "It takes organic minds as easily as droid ones",
+     "Its victims stay dormant for years before waking"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What horror premise does it borrow?",
+    "c": [
+     "Body-snatching",
+     "Haunted houses",
+     "Vampiric hunger",
+     "Slasher stalkings"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What question does it raise about droids?",
+    "c": [
+     "What personhood means for beings built to serve",
+     "What a droid's upkeep costs across a long campaign",
+     "Why droid reflexes lag behind organic ones",
+     "Whether Separatist droids outperformed Imperial ones"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "talesjeditv",
+  "works": [
+   "canon: Tales of the Jedi (22 BBY, tv)"
+  ],
+  "questions": [
+   {
+    "i": 1,
+    "d": 1,
+    "q": "What bookends Ahsoka's thread at its start?",
+    "c": [
+     "Her infancy on Shili",
+     "Her knighting",
+     "Order 66's first hour",
+     "The Jedi Temple's front steps"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Whose corruption do the Dooku shorts trace, mission by mission?",
+    "c": [
+     "A Jedi who saw the rot clearly",
+     "Qui-Gon Jinn's slow disillusionment",
+     "The Senate's slow decay",
+     "General Grievous's rise to command"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "Where does Dooku's murder of a fellow Council member happen, sealing his pact?",
+    "c": [
+     "A hangar's shadows, with Sidious listening",
+     "Serenno's throne room, in secret",
+     "The Jedi Temple's meditation spire",
+     "Geonosis, deep amid the droid foundries below"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What visual grammar marks the anthology?",
+    "c": [
+     "Filoni's spare, elegiac vignettes",
+     "Anime-inspired action-movie homage",
+     "Live-action footage inserted",
+     "Documentary-style narration"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "unseenqueen",
+  "works": [
+   "legends: The Unseen Queen (36 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Which Force technique does Jacen use to witness the past?",
+    "c": [
+     "Flow-walking",
+     "Battle meditation",
+     "Psychometry",
+     "Force healing"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What is Raynar Thul's condition inside the hive?",
+    "c": [
+     "Burned, remade, and ruling as UnuThul",
+     "Held prisoner, traded between nests",
+     "Unhurt, and named the nest's envoy",
+     "Dead, his name taken by a Killik"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does the Killiks' 'joining' cost a Jedi?",
+    "c": [
+     "Their separate will",
+     "Their sabers",
+     "Force sensitivity",
+     "Their memories only"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "Which teacher's ambiguous lessons shape Jacen through this period?",
+    "c": [
+     "Vergere's",
+     "Luke's",
+     "Kyp's",
+     "Lumiya's"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "chewbaccacomic",
+  "works": [
+   "legends: Chewbacca (25 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Which life debt shaped his entire adult life?",
+    "c": [
+     "The one owed to Han Solo",
+     "The one owed to Luke",
+     "The one owed to Leia",
+     "The one owed to Mon Mothma"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://reviewsfrommycouch.com/?p=3330"
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which family does he leave on Kashyyyk?",
+    "c": [
+     "Mallatobuck and Lumpawaroo",
+     "No family; he'd outlived them all",
+     "A brother only, no wife or kids",
+     "A clan of distant cousins"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://reviewsfrommycouch.com/?p=3330"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "Who narrates portions from the Wookiee perspective?",
+    "c": [
+     "His kin and comrades from Kashyyyk",
+     "Han Solo, in one long monologue",
+     "A pair of protocol droids translating",
+     "Luke, recalling their very first meeting"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://reviewsfrommycouch.com/?p=3330"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What does the structure of the tribute emphasize?",
+    "c": [
+     "That a life is measured by the people it changed",
+     "Battle prowess and the number of enemies felled",
+     "Wealth accumulated across a long smuggling career",
+     "Political influence within the New Republic"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://reviewsfrommycouch.com/?p=3330"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "medstar1",
+  "works": [
+   "legends: MedStar I: Battle Surgeons (20 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 3,
+    "d": 2,
+    "q": "What is the unit's designation?",
+    "c": [
+     "Rimsoo Seven",
+     "MedStar Prime",
+     "Firebase Aurek",
+     "Station Theta-9"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which surgeon's homeworld prejudices — and slow unlearning of them — anchor the book?",
+    "c": [
+     "Jos Vondar's",
+     "Zan Yant's",
+     "Klo Merit's",
+     "Erel Kersos's"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does surgeon Zan Yant treasure — and play — between shifts?",
+    "c": [
+     "His quetarra",
+     "A sabacc deck",
+     "A holochess set",
+     "Corellian brandy"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "ic501",
+  "works": [
+   "legends: Imperial Commando: 501st (19 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "What keeps Darman functioning after Coruscant?",
+    "c": [
+     "Sealing his grief",
+     "Revenge on Skirata",
+     "Deserting immediately",
+     "Spice"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Why does sheltering Jedi split the clan's table?",
+    "c": [
+     "Mandalorian grudges and Etain's death make Jedi guests a raw wound",
+     "Kal Skirata forbids it outright and will not hear an argument",
+     "An Imperial amnesty would clear the clan's debts if the Jedi left",
+     "Uthan refuses to work on the aging cure with Jedi in the house"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What does the Empire quietly begin phasing in around the clones?",
+    "c": [
+     "Cheaper conscripted troopers",
+     "New batches from Kamino",
+     "Rebuilt Separatist droids",
+     "Mandalorian mercenary units"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "trialsjedi",
+  "works": [
+   "canon: The High Republic: Trials of the Jedi (229 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 3,
+    "d": 2,
+    "q": "How does Ro strand everyone — himself included — on the planet?",
+    "c": [
+     "Destroying his own flagship, the Gaze Electric",
+     "Sealing the system inside the Stormwall barrier",
+     "Wrecking the hyperdrives with a Nameless swarm",
+     "Collapsing the only lane out of the system"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What indignity closes Ro's story after capture?",
+    "c": [
+     "A trial where he must represent himself",
+     "A public execution ordered by the Senate",
+     "Exile to a Republic prison moon under guard",
+     "Handed over to the Nihil he once led"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "Which of these trios all marched among the Nine?",
+    "c": [
+     "Burryaga, Reath Silas, and Ty Yorrick",
+     "Vernestra, Avon Starros, and Imri",
+     "Yoda, Yaddle, and Loden Greatstorm",
+     "Stellan Gios, Jora Malli, and Elzar"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "fhreunion",
+  "works": [
+   "legends: Force Heretic III: Reunion (28 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "What does Sekot demand before it will help?",
+    "c": [
+     "To understand the war and both sides in it",
+     "That the Jedi lay down their weapons",
+     "A binding pledge from the Galactic Alliance",
+     "That Jacen Solo stay behind as its student"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What is the significance of Sekot's own origin?",
+    "c": [
+     "It is bound up with the Yuuzhan Vong's lost homeworld",
+     "It was built by the Rakata before their empire fell",
+     "It is a Jedi experiment out of the Old Republic",
+     "It is a Celestial machine still running itself"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What does the trilogy's title, Force Heretic, refer to?",
+    "c": [
+     "Believers on both sides breaking with their orthodoxies",
+     "Jacen's captivity, and the doctrine he carries out of it",
+     "Luke's long exile from the Order he helped rebuild",
+     "The Ryn network's refusal to take either side"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "roguesquadrongames",
+  "works": [
+   "legends: Rogue Squadron II: Rogue Leader (0–4 ABY, game)"
+  ],
+  "questions": [
+   {
+    "i": 1,
+    "d": 1,
+    "q": "Which pilot leads them?",
+    "c": [
+     "Luke Skywalker, with Wedge Antilles",
+     "Han Solo, flying missions in the Falcon",
+     "Poe Dameron, decades later",
+     "Corran Horn, a later Rogue Squadron ace"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which of the three games let players fight on foot as well?",
+    "c": [
+     "Rebel Strike",
+     "Rogue Squadron",
+     "Rogue Leader",
+     "None"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What did these games do for the era's fandom?",
+    "c": [
+     "Let a generation fly the films' battles themselves",
+     "Introduce Grand Admiral Thrawn to the games",
+     "Establish the New Jedi Order's alien war storyline",
+     "Launch the Expanded Universe's publishing line"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "works": [
+   "canon: Bounty Hunters (3 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which hunter assembles her own crew across the run?",
+    "c": [
+     "T'onga",
+     "Fennec",
+     "Aphra",
+     "Sana"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/Star_Wars:_Bounty_Hunters"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Which syndicate war do the hunters get caught in?",
+    "c": [
+     "Crimson Dawn's, under Qi'ra",
+     "Black Sun's, under Xizor",
+     "The Hutt Cartel's, under Jabba",
+     "The Pykes', led by Lom Pyke"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/Star_Wars:_Bounty_Hunters"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What complicates Valance's professional detachment?",
+    "c": [
+     "Loyalty to people he keeps pretending not to have",
+     "An Imperial commission he quietly kept current",
+     "A blood debt to a Mandalorian clan he cannot pay",
+     "A tracking spike in his skull that Vader controls"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/Star_Wars:_Bounty_Hunters"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "battlescars",
+  "works": [
+   "canon: Star Wars Jedi: Battle Scars (9 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Which former Jedi serves as the crew's conscience?",
+    "c": [
+     "Cere Junda",
+     "Depa Billaba",
+     "Luminara",
+     "Jocasta"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/Jedi:_Battle_Scars"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What complicates the Imperial deserter Fret's defection to the Mantis crew?",
+    "c": [
+     "Trusting someone who served the Empire",
+     "An Inquisitor already shadowing her",
+     "The bounty her old unit put on her",
+     "Cal's refusal to take her aboard"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/Jedi:_Battle_Scars"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What are Purge Troopers?",
+    "c": [
+     "Elite Imperial soldiers trained specifically against Jedi",
+     "Force-sensitive recruits washed out of the Inquisitor program",
+     "Battle droids salvaged and rebuilt to garrison Jedi ruins",
+     "Bounty hunters licensed by the Empire to hunt Jedi survivors"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/Jedi:_Battle_Scars"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "xwwedge",
+  "works": [
+   "legends: X-Wing: Wedge's Gamble (7 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which freed criminal, marked by a distinctive facial blotch, shadows Corran?",
+    "c": [
+     "Zekka Thyne, called 'Patches'",
+     "Fliry Vorru, freed from Kessel",
+     "Zsinj's cousin, a hired blaster",
+     "Moruth Doole, Kessel's warden"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: 'Patches' nickname not covered.",
+      "source": "https://starwars.archivum.wiki/article/X-wing:_Wedge's_Gamble"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "Which Imperial official, playing both sides, helps the Rogues from inside the bureaucracy?",
+    "c": [
+     "Fliry Vorru, the freed ex-Moff",
+     "General Derricote, the scientist",
+     "Loor's own Intelligence aide",
+     "Director Isard, in disguise"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: Vorru's role not covered.",
+      "source": "https://starwars.archivum.wiki/article/X-wing:_Wedge's_Gamble"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "intothedark",
+  "works": [
+   "canon: The High Republic: Into the Dark (232 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 3,
+    "d": 2,
+    "q": "Which unconventional pair crew the Vessel alongside Affie Hollow?",
+    "c": [
+     "Leox Gyasi and Geode",
+     "Two astromechs",
+     "Marchion Ro's cousins",
+     "A Jedi washout and his droid"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What fate did Reath's beloved master Jora Malli meet — offstage, in the era's opening battle?",
+    "c": [
+     "Death at the Battle of Kur, before he could join her",
+     "Capture by the Nihil, and a ransom never paid",
+     "Death in the fall of Starlight Beacon, years later",
+     "A Barash Vow taken after the Great Disaster"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "lotftempest",
+  "works": [
+   "legends: Tempest (40 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What does victory at Hapes buy Jacen?",
+    "c": [
+     "A queen's fleet in his debt",
+     "Peace with Corellia",
+     "The Council's trust",
+     "Nothing; the fight costs him dearly"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "Whose spycraft keeps Corellia's hand hidden in the coup?",
+    "c": [
+     "A web the books trace to Sal-Solo's heirs and their intelligence chief",
+     "The Bothans, still trading in secrets across the wider galaxy",
+     "Thrawn's ghost, still haunting the fleet's strategy room",
+     "The Ryn information network, selling tips to whoever pays the most for them"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "tempestrunner",
+  "works": [
+   "canon: The High Republic: Tempest Runner (231 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "Whose Tempest did she first crew for?",
+    "c": [
+     "Pan Eyta's",
+     "Kassav's",
+     "Marchion Ro's own",
+     "Zeetar's"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "Who raised her to Tempest Runner rank?",
+    "c": [
+     "Asgar Ro — Marchion's father",
+     "Marchion himself",
+     "The Eye's council",
+     "She seized it by mutiny"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "shieldoflies",
+  "works": [
+   "legends: Shield of Lies (17 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "What tactic makes the Yevetha so hard to fight?",
+    "c": [
+     "Human shields",
+     "Cloaking",
+     "Superweapons",
+     "Suicide fleets"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What does Luke begin to suspect about Akanah?",
+    "c": [
+     "That her story about his mother may be a lie",
+     "That she is an Imperial plant watching him",
+     "That she cannot touch the Force at all",
+     "That she is steering him toward the Yevetha"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "fotjbacklash",
+  "works": [
+   "legends: Backlash (43 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "Why does Luke tolerate Vestara's company at all?",
+    "c": [
+     "She is his best lead to whatever hunted Jacen",
+     "The Nightsisters demanded he keep her alive",
+     "The Jedi Council has ordered him to shield her",
+     "Ben refuses to fly on without her aboard"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What relationship complicates Ben's judgment through the series?",
+    "c": [
+     "His feelings for Vestara",
+     "His grief for Jacen",
+     "His anger at Luke",
+     "His duty to Daala"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "maulsaboteur",
+  "works": [
+   "legends: Darth Maul: Saboteur (33 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "What is lommite ore refined into?",
+    "c": [
+     "Transparisteel, for canopies and viewports",
+     "Durasteel plate, for hulls and blast doors",
+     "Tibanna gas, for blasters and turbolasers",
+     "Doonium alloy, for capital ship frames"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/Darth_Maul:_Saboteur"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "Whose standing within the Federation does the scheme advance?",
+    "c": [
+     "Nute Gunray's",
+     "Lott Dod's",
+     "Rune Haako's",
+     "San Hill's"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/Darth_Maul:_Saboteur"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "padawan",
+  "works": [
+   "canon: Padawan (c. 41 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What kind of Padawan is Obi-Wan here?",
+    "c": [
+     "Rule-following and anxious to be perfect",
+     "Reckless like Anakin, always improvising",
+     "Indifferent to rules and reputation",
+     "A prodigy duelist, bored by lessons"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/Padawan_(novel)"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does the book reframe about the Kenobi we know?",
+    "c": [
+     "That his steadiness was learned, not innate",
+     "That he was always a Master, calm from the start",
+     "That he secretly hated Qui-Gon for years",
+     "Nothing at all; the legend outlives the truth untouched"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/Padawan_(novel)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "esbnov",
+  "works": [
+   "legends: The Empire Strikes Back (novelization) (3 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "What does the novel add to Vader's private scenes?",
+    "c": [
+     "Interior glimpses inside the meditation chamber",
+     "A recorded message from the Emperor's court",
+     "A quiet exchange with Admiral Piett about Luke",
+     "Flashbacks to the duel with Obi-Wan on Mustafar"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back_(novel)"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What does the novelization do with Leia's line before the carbonite?",
+    "c": [
+     "Retains 'I love you'",
+     "Cuts it entirely",
+     "Moves it to the Falcon escape",
+     "Gives it to Chewbacca"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back_(novel)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "poefreefall",
+  "works": [
+   "canon: Poe Dameron: Free Fall (16 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "Which author wrote it?",
+    "c": [
+     "Alex Segura",
+     "Rebecca Roanhorse",
+     "Delilah Dawson",
+     "Claudia Gray"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/Poe_Dameron:_Free_Fall"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What kind of pilot does Poe become in the process?",
+    "c": [
+     "Brilliant, reckless, and not yet anyone's idea of a leader",
+     "Cautious, dutiful, and already flying by the book",
+     "Untalented, and nearly washed out of flight school",
+     "A cargo pilot, steady, careful, and content with routine runs"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/Poe_Dameron:_Free_Fall"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "revan",
+  "works": [
+   "legends: The Old Republic: Revan (3,954–3,950 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 3,
+    "d": 2,
+    "q": "The novel follows Revan searching for lost memories of a threat hidden in which region?",
+    "c": [
+     "The Unknown Regions",
+     "The Core Worlds",
+     "Hutt Space",
+     "The Corporate Sector"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: Wikipedia Revan summary does not mention the Unknown Regions.",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic:_Revan"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "brotherhood",
+  "works": [
+   "canon: Brotherhood (22 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Obi-Wan is sent to Cato Neimoidia largely alone as a gesture toward whom?",
+    "c": [
+     "The Neimoidians",
+     "The Hutts",
+     "The Senate",
+     "The clones"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: Reason Obi-Wan goes to Cato Neimoidia alone not covered.",
+      "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsBrotherhood"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "xwbacta",
+  "works": [
+   "legends: X-Wing: The Bacta War (7 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Which native Thyferran insurgents fight beside the Rogues?",
+    "c": [
+     "The Ashern — militant Vratix",
+     "The Zaltin corporate board",
+     "Cloned laborers on the plantations",
+     "The Twi'lek clans of Ryloth"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: Ashern not covered.",
+      "source": "https://en.wikipedia.org/wiki/The_Bacta_War"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "xwmercy",
+  "works": [
+   "legends: X-Wing: Mercy Kill (44 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Which young Wraith bears the name of the squadron's first fallen comm officer?",
+    "c": [
+     "Jesmin Tainer, Kell's daughter",
+     "Myri Antilles, Tycho's ward",
+     "Turman Durra, Falynn's son",
+     "Trey Courser, Castin's nephew"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "fatalalliance",
+  "works": [
+   "legends: The Old Republic: Fatal Alliance (3,643 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 1,
+    "d": 1,
+    "q": "Under which fragile arrangement do the great powers circle each other?",
+    "c": [
+     "The cold-war Treaty of Coruscant",
+     "The uneasy Ruusan Reformation",
+     "A brittle Mandalorian armistice",
+     "The Concordance signed on Alderaan"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "forcestorm",
+  "works": [
+   "legends: Force Storm (36,453 BBY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What is the Temple of Balance on Tython called?",
+    "c": [
+     "Akar Kesh",
+     "Kaleth",
+     "Vur Tepe",
+     "Stav Kesh"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "patternsforce",
+  "works": [
+   "legends: Coruscant Nights III: Patterns of Force (19 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What does I-Five do that no droid should?",
+    "c": [
+     "Grieves — and acts on it, as a person would",
+     "Sells Jax to the Inquisitorius for credits",
+     "Self-destructs to bring down the safehouse",
+     "Rewrites his memory to forget Lorn Pavan"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "championsforce",
+  "works": [
+   "legends: Champions of the Force (11 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What is Kyp's fate after his atrocity?",
+    "c": [
+     "Redemption and a long penance rather than execution",
+     "Execution by New Republic order after a trial",
+     "Exile to Kessel, the spice world where he was a slave",
+     "Stripped of the Force by Luke and left alive"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "youngjediknights",
+  "works": [
+   "legends: Heirs of the Force (23 ABY, novel)",
+   "legends: Shadow Academy (23 ABY, novel)",
+   "legends: The Lost Ones (23 ABY, novel)",
+   "legends: Lightsabers (23 ABY, novel)",
+   "legends: Darkest Knight (23 ABY, novel)",
+   "legends: Jedi Under Siege (23 ABY, novel)",
+   "legends: Shards of Alderaan (23 ABY, novel)",
+   "legends: Diversity Alliance (23 ABY, novel)",
+   "legends: Delusions of Grandeur (23 ABY, novel)",
+   "legends: Jedi Bounty (23 ABY, novel)",
+   "legends: The Emperor’s Plague (23 ABY, novel)",
+   "legends: Return to Ord Mantell (23 ABY, novel)",
+   "legends: Trouble on Cloud City (23 ABY, novel)",
+   "legends: Crisis at Crystal Reef (23 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What does Tenel Ka refuse ever after?",
+    "c": [
+     "A prosthetic",
+     "Jedi training",
+     "Her Hapan title",
+     "A lightsaber"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "fotjconviction",
+  "works": [
+   "legends: Conviction (44 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What political lesson does the series draw from Daala?",
+    "c": [
+     "That a strongman installed to fix a crisis becomes the crisis",
+     "That democracy fails without strong central leadership",
+     "That Jedi should rule the galaxy instead of politicians",
+     "That the Empire was right about keeping firm, lasting control"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "ageofrepublic",
+  "works": [
+   "canon: Star Wars: Age of Republic (20 BBY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What is the format's advantage?",
+    "c": [
+     "A complete character study in a single sitting",
+     "Room for much longer, sprawling multi-issue arcs",
+     "Frequent crossovers between every major character",
+     "Lower-cost, simplified single-page art"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/Star_Wars:_Age_of_Republic"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "legacyjedi",
+  "works": [
+   "legends: Legacy of the Jedi (88–22 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What does the structure of the book let it show?",
+    "c": [
+     "The same failure of attachment echoing down a Jedi line",
+     "The escalating battle tactics of the whole Clone Wars",
+     "The slow, grinding pace of endless Republic Senate procedure",
+     "A broad survey of ancient and forgotten Sith history"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/Legacy_of_the_Jedi"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "gambitstealth",
+  "works": [
+   "legends: Clone Wars Gambit: Stealth (21 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What strains the two Jedi throughout?",
+    "c": [
+     "Anakin's willingness to do what Obi-Wan will not",
+     "Padme's insistence on coming with them to Lanteeb",
+     "A wound Obi-Wan hides from Anakin for weeks",
+     "Yoda's standing order to abandon the mission if seen"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/Clone_Wars_Gambit:_Stealth"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "hrquesthidden",
+  "works": [
+   "canon: The High Republic: Quest for the Hidden City (382 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does the hidden city turn out to involve?",
+    "c": [
+     "Ancient secrets the Path would rather stayed buried",
+     "A Nihil staging base dug in beneath the surface",
+     "A Sith academy left standing after the Great Sith War",
+     "A superweapon the Republic means to claim"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Quest_for_the_Hidden_City"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "blackspire",
+  "works": [
+   "canon: Galaxy’s Edge: Black Spire (34 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Which antiquities dealer of Batuu appears?",
+    "c": [
+     "Dok-Ondar",
+     "Maz Kanata",
+     "Unkar Plutt",
+     "Hondo"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/Galaxy's_Edge:_Black_Spire"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "galaxies",
+  "works": [
+   "legends: Star Wars Galaxies (0–4 ABY, game)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What is the game remembered for above all?",
+    "c": [
+     "A living galaxy where most players were not heroes",
+     "Its graphics, impressive for its 2003 release",
+     "Its combat, praised as fast and highly skill-based",
+     "Its story, told through tightly scripted missions"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars_Galaxies"
+     }
+    ]
+   }
+  ]
+ }
+]

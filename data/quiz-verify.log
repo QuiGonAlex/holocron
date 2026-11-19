@@ -712,3 +712,30 @@ assaultselonia[3]  WRONG
     Archivum den mother page: a Selonian den is led by a den mother (female leader, matriarch). The Overden is the governing body of the world Selonia, not the ruler of a den, and the page mentions no "queens". Keyed text replaced; kept short to satisfy the length rule.
     https://starwars.archivum.wiki/article/den_mother
 2026-11-19 audit-29 reviewer  rebelrising[9]  typo in keyed answer: 'Look up only for yourself' -> 'Look out only for yourself' (meaning unchanged; still unverified as interpretive)
+tfu2novel[1]  AMBIGUOUS
+    q: Whose point of view dominates the novel?
+    -> Which Rebel pilot's viewpoint alternates with the Starkiller clone's through the novel?
+    c: The Starkiller clone's | The blind Jedi Rahm Kota's | The pilot Juno Eclipse's | Darth Vader's own
+    -> Juno Eclipse's | Admiral Ackbar's | Darth Vader's | Boba Fett's   (answer slot 0)
+    Blog review: the novel alternates between Rebel Captain Juno Eclipse and Starkiller and Juno is a co-lead, so "Starkiller dominates" is arguable and the Juno distractor is also true. Reframed so one answer is clearly right.
+    https://reviewsfrommycouch.com/?p=3190
+imperialhandbook[6]  WRONG
+    q: Which figure's foreword frames the document?
+    -> Which figure's foreword frames the document?
+    c: A senior Imperial officer addressing new commanders | Palpatine, addressing the Empire in his own voice | Mon Mothma, welcoming newly arrived Rebel recruits | Ackbar, briefing fleet officers before every battle
+    -> Emperor Palpatine, addressing new commanders | Grand Moff Tarkin, addressing the whole Empire | Mon Mothma, welcoming newly arrived Rebel recruits | Ackbar, briefing fleet officers before every battle   (answer slot 0)
+    TheForce.net review: Emperor Palpatine writes the introduction (with a closing note); Tarkin writes Part V, not the foreword. The old key (a senior officer) is false and the old distractor naming Palpatine was the true answer. Palpatine is now the key at index 0; Tarkin replaces him as a plausible false foreword writer.
+    https://www.theforce.net/story/literature/TFN_Review_Imperial_Handbook_A_Commanders_Guide_From_Becker_Mayer_161120.asp
+xwcomic[7]  FALSE_STEM
+    q: Which arc entangles the Rogues in a phantom university 'superweapon' con?
+    -> Which arc sends the Rogues to a neutral world where the Empire and New Republic bid on a cloaking-technology ship that proves a hoax?
+    Marvel Spotlight summary of The Phantom Affair: Rogue Squadron goes to Mrlsst after a "Phantom Ship" with cloaking tech that is revealed to be a hoax (Wedge's real mission was to drive the price up). No university or superweapon appears in any fetched summary, so the stem was wrong while the keyed arc is right. Old stem also half-named the answer ("phantom").
+    https://www.marvel.com/articles/comics/star-wars-spotlight-the-phantom-affair
+xwiron[4]  FALSE_STEM
+    q: What absurd demand does Zsinj make of the Hawk-bat 'pirates'?
+    -> What odd question does Zsinj put to the Hawk-bat 'pirates' aboard the Iron Fist?
+    c: To meet their famous Ewok pilot, Kettch | That their leader dine aboard the Iron Fist | A holo of the whole crew with masks off | Tribute paid in captured TIE interceptors
+    -> Whether their ranks include an Ewok starfighter pilot | Whether their leader has ever flown for Black Sun | Whether they would sell him a captured Rebel X-wing | Whether their ships carry Imperial transponder codes   (answer slot 0)
+    Archivum Kettch page: Zsinj asked whether the group "included an Ewok starfighter pilot" and Face, as General Kargin, improvised the Ewok Kettch; it was a question, not a demand to meet a "famous" pilot. Distractor "leader dines aboard" was also true (Zsinj invited Kargin aboard), so it was replaced.
+    https://starwars.archivum.wiki/article/Kettch
+2026-11-19 audit-29 reviewer  vadersquest[9]  key credited 'the son of Skywalker' to Vader; in The Empire Strikes Back it is the Emperor's line to Vader. Key now names the exchange, not the speaker.

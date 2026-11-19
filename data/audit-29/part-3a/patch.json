@@ -1,0 +1,14 @@
+{
+ "tfu2novel": {
+  "1": {
+   "q": "Which Rebel pilot's viewpoint alternates with the Starkiller clone's through the novel?",
+   "c": [
+    "Juno Eclipse's",
+    "Admiral Ackbar's",
+    "Darth Vader's",
+    "Boba Fett's"
+   ],
+   "keepAnswerText": true
+  }
+ }
+}

@@ -1,0 +1,725 @@
+[
+ {
+  "qid": "xwsolo",
+  "i": 0,
+  "verdict": "OK",
+  "finding": "Archivum: the Wraiths serve under General Han Solo, who leads the New Republic task force hunting Zsinj.",
+  "source": "https://starwars.archivum.wiki/article/x-wing:_solo_command"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "TV Tropes: the book ends by leading directly into The Courtship of Princess Leia. Archivum Zsinj page: Zsinj died over Dathomir in 8 ABY, the Courtship events (Solo fires on the Iron Fist bridge).",
+  "source": "https://starwars.archivum.wiki/article/zsinj"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum Zsinj: Project Funeral brainwashed non-humans and placed agents activated by code phrases, to assassinate figures and worsen human/non-human tension. Matches the keyed answer.",
+  "source": "https://starwars.archivum.wiki/article/zsinj"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum Lara Notsil: Lara Notsil was a real farm worker killed in Trigit's bombardment; Imperial Intelligence operative Gara Petothel took her identity and flew in Wraith Squadron. Keyed answer matches.",
+  "source": "https://starwars.archivum.wiki/article/lara_notsil"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Gara Petothel: she faked her death, avoided prosecution, and lives on as Kirney Slane (Donoslane Excursions). Keyed answer matches.",
+  "source": "https://starwars.archivum.wiki/article/gara_petothel"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Zsinj: at Selaggis the decoy Second Death used its Nightcloak to hide the Iron Fist's departure and then detonated, so it looked like the flagship had self-destructed. Matches.",
+  "source": "https://starwars.archivum.wiki/article/zsinj"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Wraith Squadron: Face Loran, a former holodrama star, impersonated several people and is the squadron's strongest mimic example. The page does not say specifically \"comm discipline\", so that clause is inferred.",
+  "source": "https://starwars.archivum.wiki/article/Wraith_Squadron"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "darktide2",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum Shedao Shai: Shai strangled Elegos A'Kla, prepared the skeleton (gold-coated, gemmed) and sent the remains to Horn in A'Kla's shuttle. \"Lacquered\" is loose but the identification is right.",
+  "source": "https://starwars.archivum.wiki/article/shedao_shai"
+ },
+ {
+  "qid": "darktide2",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "darktide2",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum bafforr tree: \"Almost all of the Bafforrs were destroyed\" when the Vong bombarded Ithor (saplings had earlier been moved to Borleias, not Coruscant). Keyed answer matches.",
+  "source": "https://starwars.archivum.wiki/article/bafforr_tree"
+ },
+ {
+  "qid": "darktide2",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "darktide2",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "tfu2novel",
+  "i": 1,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "q": "Which Rebel pilot's viewpoint alternates with the Starkiller clone's through the novel?",
+   "c": [
+    "Juno Eclipse's",
+    "Admiral Ackbar's",
+    "Darth Vader's",
+    "Boba Fett's"
+   ]
+  },
+  "finding": "Blog review: the novel alternates between Rebel Captain Juno Eclipse and Starkiller and Juno is a co-lead, so \"Starkiller dominates\" is arguable and the Juno distractor is also true. Reframed so one answer is clearly right.",
+  "source": "https://reviewsfrommycouch.com/?p=3190"
+ },
+ {
+  "qid": "tfu2novel",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "tfu2novel",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "tfu2novel",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "tfu2novel",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Wikipedia: the novelization confirms the Light Side ending as canonical (Vader spared and arrested) and only briefly includes the Dark Side ending as a Force vision.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed_II"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Wikipedia: published by Dark Horse Comics.",
+  "source": "https://en.wikipedia.org/wiki/Vader%27s_Quest"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "vadersquest",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum: Vader hunts the unnamed pilot who destroyed the Death Star and only learns the name Skywalker under interrogation of Thurlow Harris. \"Unknown pilot at first\" fits.",
+  "source": "https://starwars.archivum.wiki/article/vader's_quest"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "vadersquest",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "darkdroids",
+  "i": 0,
+  "verdict": "OK",
+  "finding": "starwars.com: the Scourge corrupts droids, cyborgs and mechanical beings. Matches \"infects droids\".",
+  "source": "https://www.starwars.com/news/marvel-dark-droids-d-squad"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "darkdroids",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "darkdroids",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "darkdroids",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed. Interpretive or generic stem.",
+  "source": ""
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "Wikipedia: episode 1 \"Life and Death\" opens with infant Ahsoka. The page does not name the planet, so \"Shili\" is unconfirmed.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_of_the_Jedi_(TV_series)"
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Wikipedia: the three Dooku shorts (Justice, Choices, The Sith Lord) trace his fall to the dark side. Other options (Qui-Gon, Senate, Grievous) are not the subject.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_of_the_Jedi_(TV_series)"
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Fandom The Sith Lord: Dooku kills Yaddle in a hangar in the Sith lair on Coruscant; \"Sidious watches in the darkness\".",
+  "source": "https://starwars.fandom.com/wiki/The_Sith_Lord"
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Wikipedia: Filoni called the shorts \"a series of tone poems\", with less dialogue and more visual storytelling; same animation style as The Clone Wars. Supports spare, elegiac vignettes.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_of_the_Jedi_(TV_series)"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Raynar Thul: badly burned in the Yoggoy crash, absorbed by the hive and ruling as UnuThul during the Dark Nest crisis. Matches.",
+  "source": "https://starwars.archivum.wiki/article/raynar_thul"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Blog review of the book: Jacen's wider view of the Force is shaped by Vergere, Zonama Sekot and five years among Force sects. Supports Vergere; \"ambiguous\" is interpretive.",
+  "source": "https://reviewsfrommycouch.com/?p=2657"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Lumpawaroo: parents Chewbacca and Mallatobuck, homeworld Kashyyyk. Keyed pairing matches.",
+  "source": "https://starwars.archivum.wiki/article/Lumpawaroo"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Fandom Chewbacca (comics): narrators include Attichitcuk and Mallatobuck (Wookiees) alongside Han, Luke, Leia, Lando, Wedge.",
+  "source": "https://starwars.fandom.com/wiki/Chewbacca_(comics)"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "medstar1",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum Zan Yant: assigned to the \"Rimsoo Seven\" medical facility on Drongar. Matches.",
+  "source": "https://starwars.archivum.wiki/article/zan_yant"
+ },
+ {
+  "qid": "medstar1",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Jos Vondar: a Corellian who married Lorrdian nurse Tolk le Trene, which his people saw as dishonour because she was an outsider; his prejudices are the book's thread. Matches.",
+  "source": "https://starwars.archivum.wiki/article/Jos_Vondar"
+ },
+ {
+  "qid": "medstar1",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Zan Yant: a gifted musician who played the quetarra to ease war stress.",
+  "source": "https://starwars.archivum.wiki/article/zan_yant"
+ },
+ {
+  "qid": "ic501",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "ic501",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "ic501",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "trialsjedi",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "trialsjedi",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "trialsjedi",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "fhreunion",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "fhreunion",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "fhreunion",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 1,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "battlescars",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "battlescars",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "battlescars",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "xwwedge",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "xwwedge",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "intothedark",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "intothedark",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "lotftempest",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "lotftempest",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "tempestrunner",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Lourna Dee: when she met Asgar Ro, Pan Eyta introduced her as his \"finest Storm\", so she crewed Pan Eyta's Tempest.",
+  "source": "https://starwars.archivum.wiki/article/Lourna_Dee"
+ },
+ {
+  "qid": "tempestrunner",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Asgar Ro: after Dee killed Tempest Runner Xanaven, Ro promoted her to Tempest Runner. Asgar is Marchion's father.",
+  "source": "https://starwars.archivum.wiki/article/Asgar_Ro"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "maulsaboteur",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "maulsaboteur",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "padawan",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "padawan",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "esbnov",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "esbnov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "poefreefall",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "poefreefall",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "revan",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "brotherhood",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "xwbacta",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "TV Tropes: the Ashern are a Vratix resistance on Thyferra fighting the bacta cartels; the Rogues ally with them.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/XWingSeries"
+ },
+ {
+  "qid": "xwmercy",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "fatalalliance",
+  "i": 1,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "forcestorm",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "patternsforce",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "championsforce",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "youngjediknights",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "fotjconviction",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "ageofrepublic",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "legacyjedi",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "gambitstealth",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "blackspire",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ },
+ {
+  "qid": "galaxies",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covered this detail (searched archivum/fandom/Wikipedia/TV Tropes for the work; several Archivum canon articles were empty placeholders and the web-fetch quota ran out before more sources could be tried). Keyed answer is plausible but unconfirmed.",
+  "source": ""
+ }
+]
