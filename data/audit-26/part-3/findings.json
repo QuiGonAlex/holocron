@@ -1,0 +1,297 @@
+[
+ {
+  "t": "Twin Stars of Kira",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms West End Games, released June 19, 1993, 96 pages, nine adventures on the Kira Run after the Empire's collapse, astrogation chart, hidden Imperial installations, pirates and the Iskallons.",
+  "source": "https://starwars.archivum.wiki/article/Twin_Stars_of_Kira_(sourcebook)"
+ },
+ {
+  "t": "Classic Adventures",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms West End Games, July 1995, 120 pages, collecting The Politics of Contraband and The Abduction of Crying Dawn Singer, title with no volume number.",
+  "source": "https://starwars.archivum.wiki/article/Classic_Adventures"
+ },
+ {
+  "t": "Classic Adventures: Volume Two",
+  "verdict": "TRUE",
+  "set": {
+   "syn": "The second Classic Adventures anthology, reprinting the earlier West End d6 adventures Graveyard of Alderaan and Domain of Evil, updated for the second edition rules.",
+   "note": "Year from Wikipedia's West End product list; Youtini gives 1 July 1995. Contents (Graveyard of Alderaan, Domain of Evil; authors Bill Slavicsek and Jim Bambra) from Youtini."
+  },
+  "finding": "Audit-26: Nothing refuted; year 1995 confirmed (Youtini: \"Released: Jul 1, 1995\", West End Games). The contents the note called unverifiable are given by Youtini: \"an anthology of two previously published Star Wars: The Roleplaying Game adventures\", Graveyard of Alderaan and Domain of Evil, by Bill Slavicsek and Jim Bambra. Syn and note updated with them.",
+  "source": "https://youtini.com/media/classic-adventures-volume-two"
+ },
+ {
+  "t": "Classic Campaigns",
+  "verdict": "UNVERIFIED",
+  "finding": "Audit-26: Contents, publisher and authors confirmed (Archivum and Youtini: Long Shot space yacht campaign and a Rebel campaign against an Imperial resupply base; \"first edition favorites completely updated to Star Wars, Second Edition\"). Year disputed: Archivum June 1995, Youtini 1 December 1994, Wikipedia list 1994.",
+  "source": "https://starwars.archivum.wiki/article/Classic_Campaigns"
+ },
+ {
+  "t": "Classic Adventures: Volume Three",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wikipedia confirms West End Games, 1996, Tatooine Manhunt, Riders of the Maelstrom and Death in the Undercity, \"three previously released scenarios are updated to align with second edition rules\". Youtini gives Jul 1, 1996.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Classic_Adventures_Volume_Three"
+ },
+ {
+  "t": "Classic Adventures: Volume Four",
+  "verdict": "PARTLY",
+  "set": {
+   "syn": "The fourth Classic Adventures anthology, collecting material first printed in the Star Wars Adventure Journal, including The Gree Enclave, Relic and The Kaal Connection.",
+   "note": "Year from Wikipedia's West End product list; Youtini gives 1 January 1997. Contents from Youtini: eleven Adventure Journal pieces, among them Stranded, The Gree Enclave, The Kaal Connection, Relic, Counterstrike and The Pentastar Alignment."
+  },
+  "finding": "Audit-26: The syn described it as reprinting earlier West End d6 adventures updated for second edition. Youtini says this volume \"collects various articles and stories from a number of Star Wars Adventure Journals\" and lists eleven pieces (Stranded, The Gree Enclave, The Kaal Connection, Relic, Counterstrike, Stand at Bhir'khi Pass, You're in the Army Now!, The Pentastar Alignment, Enemies for Life, Swoop Gangs, The Cure). Year 1997 confirmed.",
+  "source": "https://youtini.com/media/classic-adventures-volume-four"
+ },
+ {
+  "t": "Instant Adventures",
+  "verdict": "UNVERIFIED",
+  "finding": "Audit-26: Wikipedia article confirms 64 pages, nine short scenarios, 32 full-colour cards, six authors, and gives 1997; Youtini says \"published by West End Games in December 1996\", agreeing with Wikipedia's product list (1996). Year left as is pending a tiebreak.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Instant_Adventures"
+ },
+ {
+  "t": "Tapani Sector Instant Adventures",
+  "verdict": "TRUE",
+  "set": {
+   "syn": "Five short Instant Adventures-format scenarios set in the Tapani sector, among them The Mecetti File, The Bacta Heist and The Event of the Season.",
+   "note": "Year from Wikipedia's West End product list; Youtini gives 1 June 1997. Scenarios per Youtini: The Mecetti File, The Bacta Heist, Lost Destiny, Blood Inheritance, The Event of the Season; authors David Ackerman-Gray, James L. Cambias, Chris Doyle, Anthony P. Russo, Lester Smith."
+  },
+  "finding": "Audit-26: Nothing refuted; 1997 confirmed (Youtini \"Jun 1, 1997\"). The scenario list the note could not verify is on Youtini: five chapters, The Mecetti File, The Bacta Heist, Lost Destiny, Blood Inheritance and The Event of the Season. Syn and note updated with them.",
+  "source": "https://youtini.com/media/tapani-sector-instant-adventures"
+ },
+ {
+  "t": "Classic Adventures: Volume Five",
+  "verdict": "TRUE",
+  "set": {
+   "syn": "The fifth Classic Adventures anthology, reprinting the earlier West End d6 adventures Starfall, Strike Force: Shantipole and The Game Chambers of Questal.",
+   "note": "Year from Wikipedia's West End product list; Youtini gives 1 January 1998. Contents from Youtini: Starfall, Strike Force: Shantipole, The Game Chambers of Questal. Wikipedia's list shows no later Classic Adventures volume."
+  },
+  "finding": "Audit-26: Nothing refuted; 1998 confirmed (Youtini: \"released by West End Games in 1998\"). Youtini lists the contents as \"three previously published Star Wars: The Roleplaying Game adventures\": Starfall, Strike Force: Shantipole and The Game Chambers of Questal. Syn and note updated; the unverified \"last\"/\"one of West End's last releases\" claims removed.",
+  "source": "https://youtini.com/media/classic-adventures-volume-five"
+ },
+ {
+  "t": "Star Wars Roleplaying Game Core Rulebook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms Wizards of the Coast, November 22, 2000, 288 pages, ISBN 9780786917938, character generation through the Force, and \"The Shadows of Coruscant Adventure\"; later revised after Attack of the Clones.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars_Roleplaying_Game_Core_Rulebook"
+ },
+ {
+  "t": "Star Wars: Invasion of Theed Adventure Game",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms Wizards of the Coast, November 22, 2000, Bill Slavicsek, rulebook, adventure, record sheets, markers and a Hasbro Rorworr figure, set during the Trade Federation takeover of Theed.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Invasion_of_Theed_Adventure_Game"
+ },
+ {
+  "t": "Alien Anthology",
+  "verdict": "UNVERIFIED",
+  "finding": "Audit-26: Archivum confirms October 2001, 128 pages, ISBN 0-7869-2663-5, Steve Miller and Owen Stephens. Its contents list has 63 \"Galactic Aliens\" entries (62 species) and 38 \"Galactic Creatures\", against the syn's \"around 80 alien species and 40 creatures\"; it lists prestige classes (big-game hunter, first-contact specialist, Gand findsman) but no feats.",
+  "source": "https://starwars.archivum.wiki/article/Alien_Anthology"
+ },
+ {
+  "t": "Living Force Campaign Guide",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Jedipedia confirms title without \"The\", Wizards of the Coast, 2001, 64 pages, ISBN 0-7869-1963-9, Robert Wiese and Andy Collins, Cularin system catalogue, native species, power groups and the Almas Academy.",
+  "source": "https://www.jedipedia.net/wiki/Living_Force_Campaign_Guide"
+ },
+ {
+  "t": "Rebellion Era Sourcebook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms September 2001, 159 pages, ISBN 0786918373, Slavicsek/Miller/Stephens, five chapters (A New Hope, A Dark Time, The Empire Strikes Back, Shadows of the Empire, Return of the Jedi), \"characters, campaign advice ... and adventure seeds\".",
+  "source": "https://starwars.archivum.wiki/article/Rebellion_Era_Sourcebook"
+ },
+ {
+  "t": "Secrets of Naboo",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms February 8, 2001, 96 pages, ISBN 0-7869-1794-6 (authors Steve Miller and J.D. Wiker), sections on the Royal Court, the Gungans, flora and fauna, the Trade Federation, and the adventure Peril on Naboo.",
+  "source": "https://starwars.archivum.wiki/article/Secrets_of_Naboo"
+ },
+ {
+  "t": "Secrets of Tatooine",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms May 2001, ISBN 078691839X, J.D. Wiker; city profiles by era (Mos Espa, Mos Eisley, Mos Entha), Jawas and Tusken Raiders, podracing rules and the adventure Between Sand and Sky.",
+  "source": "https://starwars.archivum.wiki/article/Secrets_of_Tatooine"
+ },
+ {
+  "t": "Starships of the Galaxy (2001)",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms 96 pages, ISBN 0786918594, Owen K.C. Stephens, starfighters, transports, capital ships, space stations, design rules and shipyards, never updated to the revised rules.",
+  "source": "https://starwars.archivum.wiki/article/Starships_of_the_Galaxy"
+ },
+ {
+  "t": "The Dark Side Sourcebook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms August 2, 2001, 160 pages, ISBN 0786918497, Slavicsek and Wiker, seven chapters covering dark side rules, prestige classes, equipment and artifacts, Sith traditions, creatures and campaigns.",
+  "source": "https://starwars.archivum.wiki/article/The_Dark_Side_Sourcebook"
+ },
+ {
+  "t": "Arms & Equipment Guide",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms October 2002, ISBN 0786927828, Grubb and Stephens, Wizards of the Coast and LucasBooks, McQuarrie and Trevas illustrations, armaments, defensive gear, droids, vehicles and equipment.",
+  "source": "https://starwars.archivum.wiki/article/Arms_%26_Equipment_Guide"
+ },
+ {
+  "t": "Power of the Jedi Sourcebook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms August 7, 2002, ISBN 078692781X, the five authors, Jedi history from the Republic to the New Jedi Order, Force options, gear and notable Jedi profiles.",
+  "source": "https://starwars.archivum.wiki/article/Power_of_the_Jedi_Sourcebook"
+ },
+ {
+  "t": "Star Wars Roleplaying Game Revised Core Rulebook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms May 2002, ISBN 078692876X, \"the updated and overhauled version of the original ... Core Rulebook\", published after Attack of the Clones, with an \"Eras of play\" chapter on \"The three eras\".",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars_Roleplaying_Game_Revised_Core_Rulebook"
+ },
+ {
+  "t": "Tempest Feud",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms March 2002, 128 pages, Grubb and Stephens, 19 ABY, medicinal spice to a plague planet past a Corporate Sector Authority blockade, Popara's lost child Mika, Act II on Nar Shaddaa.",
+  "source": "https://starwars.archivum.wiki/article/Tempest_Feud"
+ },
+ {
+  "t": "The New Jedi Order Sourcebook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms February 2002, 160 pages, ISBN 0786927771, Wiker and Miller, covering \"Vector Prime up to and including ... Star by Star\".",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order_Sourcebook"
+ },
+ {
+  "t": "Coruscant and the Core Worlds",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms ISBN 0786928794, 28 planets plus Centerpoint Station, and the web supplement J't'p'tan: Temples and Tybis.",
+  "source": "https://starwars.archivum.wiki/article/Coruscant_and_the_Core_Worlds"
+ },
+ {
+  "t": "Galactic Campaign Guide",
+  "verdict": "PARTLY",
+  "set": {
+   "syn": "A gamemaster toolkit: 100 adventure ideas, over a dozen mini-campaign outlines, 48 mapped encounter locations, name generators and ten ready-made supporting characters."
+  },
+  "finding": "Audit-26: Syn said \"over 100 adventure ideas\"; Jedipedia quotes the publisher: \"100 adventure ideas and over a dozen mini-campaign ideas\". Rest confirmed: 1 August 2003, 160 pages, ISBN 0786928921, Schweighofer and Wiker, \"48 pregenerated and mapped-out encounter locations\", \"10 pregenerated supporting characters\".",
+  "source": "https://www.jedipedia.net/wiki/Galactic_Campaign_Guide"
+ },
+ {
+  "t": "Hero's Guide",
+  "verdict": "TRUE",
+  "finding": "Audit-26: AbeBooks confirms 2003, 160 pages, ISBN 0786928832, Wiker and Thompson, \"Over 90 new feats\", \"Over 30 new prestige classes\", factions, cybernetics, needs the Revised Core Rulebook; swbookzone.com gives June 1, 2003 and names the Rebel Alliance among affiliations.",
+  "source": "https://www.abebooks.com/9780786928835/Heros-Guide-Star-Wars-Roleplaying-0786928832/plp"
+ },
+ {
+  "t": "Ultimate Alien Anthology",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms April 19, 2003, 224 pages, ISBN 0786928883, \"details 180 different species\", and a later web document with two more species.",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Alien_Anthology"
+ },
+ {
+  "t": "Galactic Gazetteer: Hoth and the Greater Javin",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms March 25, 2004, Carey/Fry/Wallace, a web enhancement on the Wizards site covering the Yarith, Anoat and Javin sectors.",
+  "source": "https://starwars.archivum.wiki/article/Galactic_Gazetteer:_Hoth_and_the_Greater_Javin"
+ },
+ {
+  "t": "Geonosis and the Outer Rim Worlds",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms March 24, 2004, ISBN 0786931337, \"the history and significant characters of 26 planets\", \"worlds such as\" Geonosis, Kamino, Ryloth and Kessel.",
+  "source": "https://starwars.archivum.wiki/article/Geonosis_and_the_Outer_Rim_Worlds"
+ },
+ {
+  "t": "Ultimate Adversaries",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Youtini confirms the six authors, Jun 16, 2004, \"Over 30 pregenerated villains\", \"More than 75 alien creatures\", droids and Yuuzhan Vong and Sithspawn templates. Wikipedia's d20 table lists July 2004, 160 pages, ISBN 978-0-7869-3054-8.",
+  "source": "https://youtini.com/media/star-wars-roleplaying-game-ultimate-adversaries"
+ },
+ {
+  "t": "Dawn of Defiance",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms ten free adventures on the Wizards site starting with The Traitor's Gambit (November 2007), levels 1 to 20, the Imperial Sarlacc Project, starting \"a few months following the conclusion of the Clone Wars\".",
+  "source": "https://starwars.archivum.wiki/article/Dawn_of_Defiance"
+ },
+ {
+  "t": "Star Wars Roleplaying Game Saga Edition Core Rulebook",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Wikipedia confirms \"On June 5, 2007, Wizards released ... Saga Edition Core Rulebook\", five classes, a single \"Use the Force\" skill, the Condition Track, and the licence ending May 2010.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)"
+ },
+ {
+  "t": "Starships of the Galaxy",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms December 18, 2007, 160 pages, ISBN 078694823X, \"Almost 100 starships ... from across every era\" and a starship improvement mechanic.",
+  "source": "https://starwars.archivum.wiki/article/Starships_of_the_Galaxy_(Saga_Edition)"
+ },
+ {
+  "t": "Knights of the Old Republic Campaign Guide",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms August 19, 2008, 224 pages, ISBN 9780786949236, 4,000 years before Yavin, Mandalorian Wars and Jedi Civil War, drawing on the KOTOR games and comics.",
+  "source": "https://starwars.archivum.wiki/article/Knights_of_the_Old_Republic_Campaign_Guide"
+ },
+ {
+  "t": "Scum and Villainy",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Jedipedia confirms 18 November 2008, 224 pages, ISBN 0786950358, bounty hunters and smugglers, \"An extensive gear modification system\" and \"A complete campaign locale and full-length adventure\".",
+  "source": "https://www.jedipedia.net/wiki/Scum_and_Villainy"
+ },
+ {
+  "t": "The Force Unleashed Campaign Guide",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms title with \"The\", September 16, 2008, 224 pages, ISBN 0786947438, the period \"linking Revenge of the Sith and A New Hope\", Force options and the Empire.",
+  "source": "https://starwars.archivum.wiki/article/The_Force_Unleashed_Campaign_Guide"
+ },
+ {
+  "t": "Threats of the Galaxy",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms May 20, 2008, 160 pages, ISBN 0-7869-4781-0, \"More than 150 characters, droids, creatures, and vehicles\" from movies, comics, novels and games.",
+  "source": "https://starwars.archivum.wiki/article/Threats_of_the_Galaxy"
+ },
+ {
+  "t": "Galaxy at War",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms September 15, 2009, 224 pages, ISBN 9780786952212, military character options, rules for military units, gear and ships, campaign guidance and a \"complete, standalone adventure\".",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_at_War"
+ },
+ {
+  "t": "Jedi Academy Training Manual",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms May 19, 2009, 160 pages, ISBN 978-0786951833, lightsaber construction, Force traditions, notable Jedi, and an in-universe framing as an apprentice \"at the Ossus Jedi Academy\".",
+  "source": "https://starwars.archivum.wiki/article/Jedi_Academy_Training_Manual"
+ },
+ {
+  "t": "Legacy Era Campaign Guide",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms March 17, 2009, 224 pages, ISBN 078695051X, \"Over one hundred years\" after Endor, with characters, ships and technology from the Legacy comics.",
+  "source": "https://starwars.archivum.wiki/article/Legacy_Era_Campaign_Guide"
+ },
+ {
+  "t": "Rebellion Era Campaign Guide",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms July 21, 2009, 160 pages, ISBN 9780786949830, options for \"Rebel and fringe heroes\", \"A completely new system for backgrounds\", adversaries, droids and vehicles.",
+  "source": "https://starwars.archivum.wiki/article/Rebellion_Era_Campaign_Guide"
+ },
+ {
+  "t": "Scavenger's Guide to Droids",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms November 17, 2009, 160 pages, ISBN 978-0-7869-5230-4, the four authors, droid hero options with quirks, manufacturer templates and \"more than 40 droid types\" for \"any Star Wars time period\".",
+  "source": "https://starwars.archivum.wiki/article/Scavenger%27s_Guide_to_Droids"
+ },
+ {
+  "t": "The Clone Wars Campaign Guide",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Jedipedia confirms 20 January 2009, 224 pages, ISBN 0786949996, talents, prestige classes, \"Rules for followers\" and \"A mass combat system for resolving large-scale battles\". Wikipedia's Saga list also gives January 2009.",
+  "source": "https://www.jedipedia.net/wiki/The_Clone_Wars_Campaign_Guide"
+ },
+ {
+  "t": "Galaxy of Intrigue",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms January 19, 2010, 224 pages, ISBN 0786954000, the four authors, skill challenges, options for nobles, spies and saboteurs, a new planet and a complete adventure.",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_of_Intrigue"
+ },
+ {
+  "t": "The Unknown Regions",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms title with \"The\", April 20, 2010, 224 pages, ISBN 0786953995, Hershey/Thompson/Wallace, scout options, hazard rules, eight new planets, \"the final one released in Wizards' Star Wars line\".",
+  "source": "https://starwars.archivum.wiki/article/The_Unknown_Regions"
+ },
+ {
+  "t": "Star Wars: Edge of the Empire Beginner Game",
+  "verdict": "TRUE",
+  "finding": "Audit-26: Archivum confirms Fantasy Flight Games, retail release December 17, 2012, rulebook, 14 narrative dice, tokens, a double-sided map, Escape from Mos Shuuta and four pregenerated character folios. Pre-April-2014, so Legends by the brief's rule.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Edge_of_the_Empire_Beginner_Game"
+ }
+]

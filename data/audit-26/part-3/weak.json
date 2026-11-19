@@ -1,0 +1,107 @@
+[
+ {
+  "t": "Classic Adventures",
+  "why": "Year, publisher, page count and contents confirmed by Archivum. The syn calls it \"the first of West End's reprint anthologies\", but Classic Campaigns (also first-edition material updated for second edition) is dated June 1995 by Archivum and December 1994 by Youtini, both before this July 1995 book, so \"first\" holds only within the Classic Adventures series.",
+  "source": "https://starwars.archivum.wiki/article/Classic_Adventures"
+ },
+ {
+  "t": "Classic Adventures: Volume Two",
+  "why": "Year 1995 and contents (Graveyard of Alderaan, Domain of Evil) confirmed by Youtini. Whether the reprints were \"updated for the second edition rules\" is not stated by Youtini; that is only confirmed for Volume Three (Wikipedia). Archivum has a placeholder only; Wookieepedia unreachable.",
+  "source": "https://youtini.com/media/classic-adventures-volume-two"
+ },
+ {
+  "t": "Classic Campaigns",
+  "why": "Year conflict, three sources: Archivum (starwars.archivum.wiki/article/Classic_Campaigns) gives June 1995; Youtini (youtini.com/media/classic-campaigns) gives Dec 1, 1994; Wikipedia's West End list gives 1994. Not changed per the two-sources-disagree rule, but two of three point to 1994. Also: Archivum/Youtini call the Long Shot a \"customized\"/\"modified space yacht\"; neither page calls it a \"Rebel\" yacht.",
+  "source": "https://starwars.archivum.wiki/article/Classic_Campaigns"
+ },
+ {
+  "t": "Classic Adventures: Volume Four",
+  "why": "Contents rely on a single source (Youtini); Archivum and Wookieepedia unavailable. Whether any of the Adventure Journal pieces were revised for this volume is not stated.",
+  "source": "https://youtini.com/media/classic-adventures-volume-four"
+ },
+ {
+  "t": "Instant Adventures",
+  "why": "Everything but the year confirmed by the Wikipedia article. Year conflict: Wikipedia article 1997 vs Youtini (youtini.com/media/instant-adventures) \"December 1996\" and Wikipedia's West End list 1996. A December 1996 release dated 1997 on the book is plausible but no source says so.",
+  "source": "https://youtini.com/media/instant-adventures"
+ },
+ {
+  "t": "Tapani Sector Instant Adventures",
+  "why": "Year and scenario list confirmed by Youtini only. The claim that each scenario is sized for a single session (from the record's original syn) is not stated on Youtini and was dropped from the rewrite; the Tapani setting is from the title only.",
+  "source": "https://youtini.com/media/tapani-sector-instant-adventures"
+ },
+ {
+  "t": "Classic Adventures: Volume Five",
+  "why": "Contents and year confirmed by Youtini. That it is the final volume rests only on Wikipedia's list ending at Vol 5 (1998); no page says so outright. \"Updated for second edition\" not stated for this volume.",
+  "source": "https://youtini.com/media/classic-adventures-volume-five"
+ },
+ {
+  "t": "Alien Anthology",
+  "why": "Year, page count, ISBN, authors confirmed (Archivum; Youtini Oct 1, 2001; Pyramid review \"128 page trade paperback\"). Counts doubtful: Archivum's contents list gives about 62 species and 38 creatures, not \"around 80\"; no fetched source gives 80 or mentions species feats. Not changed because a contents list may be incomplete, but the syn likely overstates the species count.",
+  "source": "https://starwars.archivum.wiki/article/Alien_Anthology"
+ },
+ {
+  "t": "Living Force Campaign Guide",
+  "why": "All bibliographic data and contents confirmed by Jedipedia. The note's claim that Living Force ran 2001-2007 was not checked on any fetched page.",
+  "source": "https://www.jedipedia.net/wiki/Living_Force_Campaign_Guide"
+ },
+ {
+  "t": "Starships of the Galaxy (2001)",
+  "why": "Year and content confirmed. Day uncertain: Archivum's infobox says \"November 30 2001\" but its body says \"in December of 2001\".",
+  "source": "https://starwars.archivum.wiki/article/Starships_of_the_Galaxy"
+ },
+ {
+  "t": "The Dark Side Sourcebook",
+  "why": "Confirmed via Archivum (160 pages). The note's Wikipedia claims (158 pages, Cory Herndon credit) were not re-fetched.",
+  "source": "https://starwars.archivum.wiki/article/The_Dark_Side_Sourcebook"
+ },
+ {
+  "t": "Arms & Equipment Guide",
+  "why": "Bibliographic data and contents confirmed. \"For use in any era\" is not stated on Archivum (\"Eras are not mentioned\"); the D&D Arms and Equipment Guide history in the note was not checked.",
+  "source": "https://starwars.archivum.wiki/article/Arms_%26_Equipment_Guide"
+ },
+ {
+  "t": "Power of the Jedi Sourcebook",
+  "why": "Date, ISBN, authors confirmed. Page count 160 and explicit lightsaber-construction rules not stated on Archivum (it lists lightsaber variants only); Archivum's summary speaks of \"new advanced classes\" rather than prestige classes.",
+  "source": "https://starwars.archivum.wiki/article/Power_of_the_Jedi_Sourcebook"
+ },
+ {
+  "t": "Star Wars Roleplaying Game Revised Core Rulebook",
+  "why": "Date, ISBN, revision status confirmed. Specific Episode II material is not described on Archivum, only the timing after Attack of the Clones.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars_Roleplaying_Game_Revised_Core_Rulebook"
+ },
+ {
+  "t": "Tempest Feud",
+  "why": "Contents and date confirmed. The note's claim that it was \"the only standalone published adventure of the d20 line\" is not stated on Archivum.",
+  "source": "https://starwars.archivum.wiki/article/Tempest_Feud"
+ },
+ {
+  "t": "Coruscant and the Core Worlds",
+  "why": "Year confirmed; day uncertain: Archivum text says \"January 3, 2003\", its infobox \"Late January 2003\".",
+  "source": "https://starwars.archivum.wiki/article/Coruscant_and_the_Core_Worlds"
+ },
+ {
+  "t": "Galactic Gazetteer: Hoth and the Greater Javin",
+  "why": "Date, authors, format and sectors confirmed. Bespin coverage and the Clone Wars Campaign Guide \"Galactic Gazetteer\" chapter were not confirmed on fetched pages.",
+  "source": "https://starwars.archivum.wiki/article/Galactic_Gazetteer:_Hoth_and_the_Greater_Javin"
+ },
+ {
+  "t": "Ultimate Adversaries",
+  "why": "Year 2004 agreed. Release month differs: Youtini Jun 16, 2004, Wikipedia (Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)) July 2004. Wikipedia does not state it was the last d20 supplement; that claim is unverified.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)"
+ },
+ {
+  "t": "Dawn of Defiance",
+  "why": "First installment and premise confirmed; the last installment (Jaws of the Sarlacc, October 2009) is not named or dated on Archivum.",
+  "source": "https://starwars.archivum.wiki/article/Dawn_of_Defiance"
+ },
+ {
+  "t": "Threats of the Galaxy",
+  "why": "Confirmed; note Archivum also gives a second figure, \"over 140 different creatures, droids, and characters\", alongside the publisher's \"More than 150\".",
+  "source": "https://starwars.archivum.wiki/article/Threats_of_the_Galaxy"
+ },
+ {
+  "t": "Galaxy at War",
+  "why": "Confirmed except \"across every era\": Archivum says it spans \"the Clone Wars era through the Galactic Civil War\" and extends to the Sith-Imperial War; no mention of the Old Republic era.",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_at_War"
+ }
+]
