@@ -1,0 +1,87 @@
+{
+ "radiodramas": {
+  "0": {
+   "q": "Which US network aired the original radio dramatizations?",
+   "c": [
+    "NPR",
+    "PBS",
+    "CBS",
+    "ABC"
+   ]
+  }
+ },
+ "infinities": {
+  "4": {
+   "q": "What becomes of Leia in the Empire Strikes Back story?"
+  },
+  "5": {
+   "c": [
+    "Darth Vader, who then helps hunt Palpatine",
+    "Palpatine, who narrowly escapes capture",
+    "Boba Fett, hunted after Jabba's palace falls",
+    "Jabba, whose palace is destroyed by mistake"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "jedipath": {
+  "2": {
+   "c": [
+    "Yoda, Count Dooku, Ahsoka, and Luke Skywalker",
+    "Mace Windu and Kit Fisto, on the Council",
+    "Luminara Unduli, Ki-Adi-Mundi, and Even Piell",
+    "Revan and Bastila Shan, in the Old Republic"
+   ]
+  }
+ },
+ "bhcode": {
+  "3": {
+   "q": "Which pair of hunters both add margin notes alongside Fett?",
+   "c": [
+    "Bossk and Dengar",
+    "IG-88 and 4-LOM",
+    "Zuckuss and Embo",
+    "Cad Bane and Latts"
+   ]
+  }
+ },
+ "essentialguides": {
+  "0": {
+   "c": [
+    "Reference volumes cataloguing the fiction",
+    "Novels, following one hero's journey chapter by chapter",
+    "Comics, illustrated in monthly issues",
+    "Games, played across consoles and PCs"
+   ],
+   "keepAnswerText": true
+  },
+  "8": {
+   "c": [
+    "Warfare, framed as a historian's study",
+    "The Reader's Companion, a story digest",
+    "None; all guides stay out-of-universe",
+    "All of them, told as historians looking back"
+   ]
+  }
+ },
+ "ffgrpg": {
+  "5": {
+   "c": [
+    "Fully compatible",
+    "Incompatible",
+    "Sequential editions",
+    "Unrelated"
+   ]
+  }
+ },
+ "forcesofdestiny": {
+  "4": {
+   "c": [
+    "Hera and Sabine",
+    "Kanan and Zeb",
+    "Kanan Jarrus",
+    "No Rebels crew at all"
+   ]
+  }
+ }
+}

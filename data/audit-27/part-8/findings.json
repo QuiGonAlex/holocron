@@ -1,0 +1,2421 @@
+[
+ {
+  "qid": "rotsnov",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith_(novel)"
+ },
+ {
+  "qid": "rotsnov",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith_(novel)"
+ },
+ {
+  "qid": "rotsnov",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith_(novel)"
+ },
+ {
+  "qid": "rotsnov",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith_(novel)"
+ },
+ {
+  "qid": "rotsnov",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith_(novel)"
+ },
+ {
+  "qid": "rotsnov",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith_(novel)"
+ },
+ {
+  "qid": "rotsnov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith_(novel)"
+ },
+ {
+  "qid": "rotsnov",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith_(novel)"
+ },
+ {
+  "qid": "rotsnov",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith_(novel)"
+ },
+ {
+  "qid": "rotsnov",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith_(novel)"
+ },
+ {
+  "qid": "anhnov",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker"
+ },
+ {
+  "qid": "anhnov",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker"
+ },
+ {
+  "qid": "anhnov",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker"
+ },
+ {
+  "qid": "anhnov",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker"
+ },
+ {
+  "qid": "anhnov",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker"
+ },
+ {
+  "qid": "anhnov",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker"
+ },
+ {
+  "qid": "anhnov",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker"
+ },
+ {
+  "qid": "anhnov",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker"
+ },
+ {
+  "qid": "anhnov",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker"
+ },
+ {
+  "qid": "anhnov",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker"
+ },
+ {
+  "qid": "radiodramas",
+  "i": 0,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "q": "Which US network aired the original radio dramatizations?",
+   "c": [
+    "NPR",
+    "PBS",
+    "CBS",
+    "ABC"
+   ]
+  },
+  "finding": "Wikipedia: the first serial was produced by KUSC-FM and co-produced with the BBC (which also aired it on Radio 1), and aired on NPR. So the distractor 'the BBC' is also a producer, and NPR did not strictly produce it. Reworded to the US broadcaster and swapped BBC for PBS.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+ },
+ {
+  "qid": "radiodramas",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+ },
+ {
+  "qid": "radiodramas",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+ },
+ {
+  "qid": "radiodramas",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+ },
+ {
+  "qid": "radiodramas",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+ },
+ {
+  "qid": "radiodramas",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+ },
+ {
+  "qid": "radiodramas",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+ },
+ {
+  "qid": "radiodramas",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+ },
+ {
+  "qid": "radiodramas",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+ },
+ {
+  "qid": "radiodramas",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+ },
+ {
+  "qid": "esbnov",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back_(novel)"
+ },
+ {
+  "qid": "esbnov",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back_(novel)"
+ },
+ {
+  "qid": "esbnov",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back_(novel)"
+ },
+ {
+  "qid": "esbnov",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back_(novel)"
+ },
+ {
+  "qid": "esbnov",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back_(novel)"
+ },
+ {
+  "qid": "esbnov",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back_(novel)"
+ },
+ {
+  "qid": "esbnov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back_(novel)"
+ },
+ {
+  "qid": "esbnov",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back_(novel)"
+ },
+ {
+  "qid": "esbnov",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back_(novel)"
+ },
+ {
+  "qid": "esbnov",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back_(novel)"
+ },
+ {
+  "qid": "ewokfilms",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ewoks:_The_Battle_for_Endor"
+ },
+ {
+  "qid": "ewokfilms",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ewoks:_The_Battle_for_Endor"
+ },
+ {
+  "qid": "ewokfilms",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ewoks:_The_Battle_for_Endor"
+ },
+ {
+  "qid": "ewokfilms",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ewoks:_The_Battle_for_Endor"
+ },
+ {
+  "qid": "ewokfilms",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ewoks:_The_Battle_for_Endor"
+ },
+ {
+  "qid": "ewokfilms",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ewoks:_The_Battle_for_Endor"
+ },
+ {
+  "qid": "ewokfilms",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ewoks:_The_Battle_for_Endor"
+ },
+ {
+  "qid": "ewokfilms",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ewoks:_The_Battle_for_Endor"
+ },
+ {
+  "qid": "ewokfilms",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ewoks:_The_Battle_for_Endor"
+ },
+ {
+  "qid": "ewokfilms",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ewoks:_The_Battle_for_Endor"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "droidsewoks",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Droids"
+ },
+ {
+  "qid": "droidsewoks",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Droids"
+ },
+ {
+  "qid": "droidsewoks",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Droids"
+ },
+ {
+  "qid": "droidsewoks",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Droids"
+ },
+ {
+  "qid": "droidsewoks",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Droids"
+ },
+ {
+  "qid": "droidsewoks",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Droids"
+ },
+ {
+  "qid": "droidsewoks",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Droids"
+ },
+ {
+  "qid": "droidsewoks",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Droids"
+ },
+ {
+  "qid": "droidsewoks",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Droids"
+ },
+ {
+  "qid": "droidsewoks",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Droids"
+ },
+ {
+  "qid": "darkforcesnovellas",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Forces:_Soldier_for_the_Empire"
+ },
+ {
+  "qid": "darkforcesnovellas",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Forces:_Soldier_for_the_Empire"
+ },
+ {
+  "qid": "darkforcesnovellas",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Forces:_Soldier_for_the_Empire"
+ },
+ {
+  "qid": "darkforcesnovellas",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Forces:_Soldier_for_the_Empire"
+ },
+ {
+  "qid": "darkforcesnovellas",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Forces:_Soldier_for_the_Empire"
+ },
+ {
+  "qid": "darkforcesnovellas",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Forces:_Soldier_for_the_Empire"
+ },
+ {
+  "qid": "darkforcesnovellas",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Forces:_Soldier_for_the_Empire"
+ },
+ {
+  "qid": "darkforcesnovellas",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Dark_Forces:_Soldier_for_the_Empire"
+ },
+ {
+  "qid": "darkforcesnovellas",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Forces:_Soldier_for_the_Empire"
+ },
+ {
+  "qid": "darkforcesnovellas",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Forces:_Soldier_for_the_Empire"
+ },
+ {
+  "qid": "galaxies",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Galaxies"
+ },
+ {
+  "qid": "galaxies",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Galaxies"
+ },
+ {
+  "qid": "galaxies",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Galaxies"
+ },
+ {
+  "qid": "galaxies",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Galaxies"
+ },
+ {
+  "qid": "galaxies",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Galaxies"
+ },
+ {
+  "qid": "galaxies",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Galaxies"
+ },
+ {
+  "qid": "galaxies",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Galaxies"
+ },
+ {
+  "qid": "galaxies",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Galaxies"
+ },
+ {
+  "qid": "galaxies",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Galaxies"
+ },
+ {
+  "qid": "galaxies",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Galaxies"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "infinities",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+ },
+ {
+  "qid": "infinities",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+ },
+ {
+  "qid": "infinities",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+ },
+ {
+  "qid": "infinities",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+ },
+ {
+  "qid": "infinities",
+  "i": 4,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "What becomes of Leia in the Empire Strikes Back story?"
+  },
+  "finding": "'The alternate timeline' is undefined: there are three unrelated Infinities stories. Leia trains with Yoda only in the ESB story; in the A New Hope story she becomes a Sith apprentice and later Chancellor. Stem now names the story.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+ },
+ {
+  "qid": "infinities",
+  "i": 5,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "Darth Vader, who then helps hunt Palpatine",
+    "Palpatine, who narrowly escapes capture",
+    "Boba Fett, hunted after Jabba's palace falls",
+    "Jabba, whose palace is destroyed by mistake"
+   ]
+  },
+  "finding": "Vader's redemption in Infinities happens in the Return of the Jedi story during his duel with Luke on the second Death Star, i.e. at the same point as the film, not 'far earlier'. No redemption in the ANH story; in ESB he is killed by Han. Per Wikipedia he is redeemed and then helps the Rebels track down Palpatine.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+ },
+ {
+  "qid": "infinities",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+ },
+ {
+  "qid": "infinities",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+ },
+ {
+  "qid": "infinities",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+ },
+ {
+  "qid": "infinities",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+ },
+ {
+  "qid": "jedivssith",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3264"
+ },
+ {
+  "qid": "jedivssith",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3264"
+ },
+ {
+  "qid": "jedivssith",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3264"
+ },
+ {
+  "qid": "jedivssith",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3264"
+ },
+ {
+  "qid": "jedivssith",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3264"
+ },
+ {
+  "qid": "jedivssith",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3264"
+ },
+ {
+  "qid": "jedivssith",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3264"
+ },
+ {
+  "qid": "jedivssith",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3264"
+ },
+ {
+  "qid": "jedivssith",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3264"
+ },
+ {
+  "qid": "jedivssith",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3264"
+ },
+ {
+  "qid": "jedipath",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Jedi_Path:_A_Manual_for_Students_of_the_Force_(real-life_book)"
+ },
+ {
+  "qid": "jedipath",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Jedi_Path:_A_Manual_for_Students_of_the_Force_(real-life_book)"
+ },
+ {
+  "qid": "jedipath",
+  "i": 2,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "Yoda, Count Dooku, Ahsoka, and Luke Skywalker",
+    "Mace Windu and Kit Fisto, on the Council",
+    "Luminara Unduli, Ki-Adi-Mundi, and Even Piell",
+    "Revan and Bastila Shan, in the Old Republic"
+   ]
+  },
+  "finding": "Darth Sidious is one of the annotators (publisher summary lists Yoda, Thame Cerulian, Dooku, Qui-Gon, Obi-Wan, Anakin, Ahsoka, Darth Sidious, Luke), so the distractor about Sidious annotating it is also true. Replaced it.",
+  "source": "https://starwars.fandom.com/wiki/The_Jedi_Path:_A_Manual_for_Students_of_the_Force_(real-life_book)"
+ },
+ {
+  "qid": "jedipath",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/The_Jedi_Path:_A_Manual_for_Students_of_the_Force_(real-life_book)"
+ },
+ {
+  "qid": "jedipath",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Jedi_Path:_A_Manual_for_Students_of_the_Force_(real-life_book)"
+ },
+ {
+  "qid": "jedipath",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/The_Jedi_Path:_A_Manual_for_Students_of_the_Force_(real-life_book)"
+ },
+ {
+  "qid": "jedipath",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Jedi_Path:_A_Manual_for_Students_of_the_Force_(real-life_book)"
+ },
+ {
+  "qid": "jedipath",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Jedi_Path:_A_Manual_for_Students_of_the_Force_(real-life_book)"
+ },
+ {
+  "qid": "jedipath",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Jedi_Path:_A_Manual_for_Students_of_the_Force_(real-life_book)"
+ },
+ {
+  "qid": "jedipath",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/The_Jedi_Path:_A_Manual_for_Students_of_the_Force_(real-life_book)"
+ },
+ {
+  "qid": "booksith",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Book_of_Sith:_Secrets_from_the_Dark_Side"
+ },
+ {
+  "qid": "booksith",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Book_of_Sith:_Secrets_from_the_Dark_Side"
+ },
+ {
+  "qid": "booksith",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Book_of_Sith:_Secrets_from_the_Dark_Side"
+ },
+ {
+  "qid": "booksith",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Book_of_Sith:_Secrets_from_the_Dark_Side"
+ },
+ {
+  "qid": "booksith",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Book_of_Sith:_Secrets_from_the_Dark_Side"
+ },
+ {
+  "qid": "booksith",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Book_of_Sith:_Secrets_from_the_Dark_Side"
+ },
+ {
+  "qid": "booksith",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Book_of_Sith:_Secrets_from_the_Dark_Side"
+ },
+ {
+  "qid": "booksith",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Book_of_Sith:_Secrets_from_the_Dark_Side"
+ },
+ {
+  "qid": "booksith",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Book_of_Sith:_Secrets_from_the_Dark_Side"
+ },
+ {
+  "qid": "booksith",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Book_of_Sith:_Secrets_from_the_Dark_Side"
+ },
+ {
+  "qid": "bhcode",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/the_bounty_hunter_code:_from_the_files_of_boba_fett"
+ },
+ {
+  "qid": "bhcode",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/the_bounty_hunter_code:_from_the_files_of_boba_fett"
+ },
+ {
+  "qid": "bhcode",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/the_bounty_hunter_code:_from_the_files_of_boba_fett"
+ },
+ {
+  "qid": "bhcode",
+  "i": 3,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which pair of hunters both add margin notes alongside Fett?",
+   "c": [
+    "Bossk and Dengar",
+    "IG-88 and 4-LOM",
+    "Zuckuss and Embo",
+    "Cad Bane and Latts"
+   ]
+  },
+  "finding": "'Which two other hunters' implies only two: per the wiki, Greedo, Bossk and Dengar annotate the Guild handbook, and Jango Fett, Aurra Sing and Hondo annotate the Death Watch volume. Distractors 'Zuckuss and Aurra Sing' and 'Jango and Cad Bane' each contained a real annotator. Reworded stem and used pairs with no annotator.",
+  "source": "https://starwars.archivum.wiki/article/the_bounty_hunter_code:_from_the_files_of_boba_fett"
+ },
+ {
+  "qid": "bhcode",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/the_bounty_hunter_code:_from_the_files_of_boba_fett"
+ },
+ {
+  "qid": "bhcode",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/the_bounty_hunter_code:_from_the_files_of_boba_fett"
+ },
+ {
+  "qid": "bhcode",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/the_bounty_hunter_code:_from_the_files_of_boba_fett"
+ },
+ {
+  "qid": "bhcode",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/the_bounty_hunter_code:_from_the_files_of_boba_fett"
+ },
+ {
+  "qid": "bhcode",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/the_bounty_hunter_code:_from_the_files_of_boba_fett"
+ },
+ {
+  "qid": "bhcode",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/the_bounty_hunter_code:_from_the_files_of_boba_fett"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.com/news/star-wars-the-imperial-handbook-brings-you-inside-the-empire"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.com/news/star-wars-the-imperial-handbook-brings-you-inside-the-empire"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.com/news/star-wars-the-imperial-handbook-brings-you-inside-the-empire"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.com/news/star-wars-the-imperial-handbook-brings-you-inside-the-empire"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.com/news/star-wars-the-imperial-handbook-brings-you-inside-the-empire"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.com/news/star-wars-the-imperial-handbook-brings-you-inside-the-empire"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.com/news/star-wars-the-imperial-handbook-brings-you-inside-the-empire"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.com/news/star-wars-the-imperial-handbook-brings-you-inside-the-empire"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.com/news/star-wars-the-imperial-handbook-brings-you-inside-the-empire"
+ },
+ {
+  "qid": "imperialhandbook",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.com/news/star-wars-the-imperial-handbook-brings-you-inside-the-empire"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 1,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 0,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "Reference volumes cataloguing the fiction",
+    "Novels, following one hero's journey chapter by chapter",
+    "Comics, illustrated in monthly issues",
+    "Games, played across consoles and PCs"
+   ]
+  },
+  "finding": "Keyed 'out-of-universe' is false for the line as a whole: Wookieepedia says the Reader's Companion, 'unlike earlier entries', is written from a real-world perspective rather than as an in-universe document. Made the key neutral (reference volumes).",
+  "source": "https://starwars.archivum.wiki/article/The_Essential_Reader's_Companion"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Essential_Reader's_Companion"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Essential_Reader's_Companion"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_Essential_Reader's_Companion"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_Essential_Reader's_Companion"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Essential_Reader's_Companion"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_Essential_Reader's_Companion"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Essential_Reader's_Companion"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 8,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "Warfare, framed as a historian's study",
+    "The Reader's Companion, a story digest",
+    "None; all guides stay out-of-universe",
+    "All of them, told as historians looking back"
+   ]
+  },
+  "finding": "Earlier Essential Guides (the Atlas included, which contains an in-universe history lecture) are written as in-universe documents per Wookieepedia, so 'The Atlas' may also be correct. Replaced it with the Reader's Companion, which the source says is real-world perspective. Warfare's in-universe framing itself was not confirmed by a fetched page.",
+  "source": "https://starwars.archivum.wiki/article/The_Essential_Reader's_Companion"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_Essential_Reader's_Companion"
+ },
+ {
+  "qid": "visualdictlegends",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Incredible_Cross-Sections"
+ },
+ {
+  "qid": "visualdictlegends",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Incredible_Cross-Sections"
+ },
+ {
+  "qid": "visualdictlegends",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Incredible_Cross-Sections"
+ },
+ {
+  "qid": "visualdictlegends",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Incredible_Cross-Sections"
+ },
+ {
+  "qid": "visualdictlegends",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Incredible_Cross-Sections"
+ },
+ {
+  "qid": "visualdictlegends",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Incredible_Cross-Sections"
+ },
+ {
+  "qid": "visualdictlegends",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Incredible_Cross-Sections"
+ },
+ {
+  "qid": "visualdictlegends",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Incredible_Cross-Sections"
+ },
+ {
+  "qid": "visualdictlegends",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Incredible_Cross-Sections"
+ },
+ {
+  "qid": "visualdictlegends",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Incredible_Cross-Sections"
+ },
+ {
+  "qid": "wegd6",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "qid": "wegd6",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "qid": "wegd6",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "qid": "wegd6",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "qid": "wegd6",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "qid": "wegd6",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "qid": "wegd6",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "qid": "wegd6",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "qid": "wegd6",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "qid": "wegd6",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "qid": "wotcd20",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://wikiwand.com/en/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)"
+ },
+ {
+  "qid": "wotcd20",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://wikiwand.com/en/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)"
+ },
+ {
+  "qid": "wotcd20",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://wikiwand.com/en/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)"
+ },
+ {
+  "qid": "wotcd20",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://wikiwand.com/en/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)"
+ },
+ {
+  "qid": "wotcd20",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://wikiwand.com/en/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)"
+ },
+ {
+  "qid": "wotcd20",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://wikiwand.com/en/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)"
+ },
+ {
+  "qid": "wotcd20",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://wikiwand.com/en/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)"
+ },
+ {
+  "qid": "wotcd20",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://wikiwand.com/en/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)"
+ },
+ {
+  "qid": "wotcd20",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://wikiwand.com/en/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)"
+ },
+ {
+  "qid": "wotcd20",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://wikiwand.com/en/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)"
+ },
+ {
+  "qid": "ffgrpg",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Edge_of_the_Empire"
+ },
+ {
+  "qid": "ffgrpg",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Edge_of_the_Empire"
+ },
+ {
+  "qid": "ffgrpg",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Edge_of_the_Empire"
+ },
+ {
+  "qid": "ffgrpg",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Edge_of_the_Empire"
+ },
+ {
+  "qid": "ffgrpg",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Edge_of_the_Empire"
+ },
+ {
+  "qid": "ffgrpg",
+  "i": 5,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "Fully compatible",
+    "Incompatible",
+    "Sequential editions",
+    "Unrelated"
+   ]
+  },
+  "finding": "Wikipedia: the three lines 'are standalone games that can be played together', so 'Separate games' is also defensible. Replaced it with 'Incompatible'.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Edge_of_the_Empire"
+ },
+ {
+  "qid": "ffgrpg",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Edge_of_the_Empire"
+ },
+ {
+  "qid": "ffgrpg",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Edge_of_the_Empire"
+ },
+ {
+  "qid": "ffgrpg",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Edge_of_the_Empire"
+ },
+ {
+  "qid": "ffgrpg",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum (Wookieepedia mirror) lists both the Age of Rebellion (2014) and Force and Destiny (2015) core rulebooks as Legends; WP:FFG notes the Story Group never ruled on FFG material.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Force_and_Destiny_Core_Rulebook"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 0,
+  "verdict": "UNVERIFIED",
+  "source": "https://youtini.com/media/restraint-5ad1835e4c"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 1,
+  "verdict": "UNVERIFIED",
+  "source": "https://youtini.com/media/restraint-5ad1835e4c"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://youtini.com/media/restraint-5ad1835e4c"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://youtini.com/media/restraint-5ad1835e4c"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://youtini.com/media/restraint-5ad1835e4c"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://youtini.com/media/restraint-5ad1835e4c"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://youtini.com/media/restraint-5ad1835e4c"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://youtini.com/media/restraint-5ad1835e4c"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://youtini.com/media/restraint-5ad1835e4c"
+ },
+ {
+  "qid": "insidershorts",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://youtini.com/media/restraint-5ad1835e4c"
+ },
+ {
+  "qid": "battlescars",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Jedi:_Battle_Scars"
+ },
+ {
+  "qid": "battlescars",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Jedi:_Battle_Scars"
+ },
+ {
+  "qid": "battlescars",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Jedi:_Battle_Scars"
+ },
+ {
+  "qid": "battlescars",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Jedi:_Battle_Scars"
+ },
+ {
+  "qid": "battlescars",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Jedi:_Battle_Scars"
+ },
+ {
+  "qid": "battlescars",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Jedi:_Battle_Scars"
+ },
+ {
+  "qid": "battlescars",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Jedi:_Battle_Scars"
+ },
+ {
+  "qid": "battlescars",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Jedi:_Battle_Scars"
+ },
+ {
+  "qid": "battlescars",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Jedi:_Battle_Scars"
+ },
+ {
+  "qid": "battlescars",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Jedi:_Battle_Scars"
+ },
+ {
+  "qid": "solonov",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://gizmodo.com/what-the-solo-a-star-wars-story-novelization-adds-to-t-1828899250"
+ },
+ {
+  "qid": "solonov",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://gizmodo.com/what-the-solo-a-star-wars-story-novelization-adds-to-t-1828899250"
+ },
+ {
+  "qid": "solonov",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://gizmodo.com/what-the-solo-a-star-wars-story-novelization-adds-to-t-1828899250"
+ },
+ {
+  "qid": "solonov",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://gizmodo.com/what-the-solo-a-star-wars-story-novelization-adds-to-t-1828899250"
+ },
+ {
+  "qid": "solonov",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://gizmodo.com/what-the-solo-a-star-wars-story-novelization-adds-to-t-1828899250"
+ },
+ {
+  "qid": "solonov",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://gizmodo.com/what-the-solo-a-star-wars-story-novelization-adds-to-t-1828899250"
+ },
+ {
+  "qid": "solonov",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://gizmodo.com/what-the-solo-a-star-wars-story-novelization-adds-to-t-1828899250"
+ },
+ {
+  "qid": "solonov",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://gizmodo.com/what-the-solo-a-star-wars-story-novelization-adds-to-t-1828899250"
+ },
+ {
+  "qid": "solonov",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://gizmodo.com/what-the-solo-a-star-wars-story-novelization-adds-to-t-1828899250"
+ },
+ {
+  "qid": "solonov",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://gizmodo.com/what-the-solo-a-star-wars-story-novelization-adds-to-t-1828899250"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 0,
+  "verdict": "UNVERIFIED",
+  "source": "https://dorksideoftheforce.com/2016/03/04/marvel-to-debut-han-solo-miniseries-set-between-episodes-iv-and-v/"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://dorksideoftheforce.com/2016/03/04/marvel-to-debut-han-solo-miniseries-set-between-episodes-iv-and-v/"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://dorksideoftheforce.com/2016/03/04/marvel-to-debut-han-solo-miniseries-set-between-episodes-iv-and-v/"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://dorksideoftheforce.com/2016/03/04/marvel-to-debut-han-solo-miniseries-set-between-episodes-iv-and-v/"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://dorksideoftheforce.com/2016/03/04/marvel-to-debut-han-solo-miniseries-set-between-episodes-iv-and-v/"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://dorksideoftheforce.com/2016/03/04/marvel-to-debut-han-solo-miniseries-set-between-episodes-iv-and-v/"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://dorksideoftheforce.com/2016/03/04/marvel-to-debut-han-solo-miniseries-set-between-episodes-iv-and-v/"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://dorksideoftheforce.com/2016/03/04/marvel-to-debut-han-solo-miniseries-set-between-episodes-iv-and-v/"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://dorksideoftheforce.com/2016/03/04/marvel-to-debut-han-solo-miniseries-set-between-episodes-iv-and-v/"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://dorksideoftheforce.com/2016/03/04/marvel-to-debut-han-solo-miniseries-set-between-episodes-iv-and-v/"
+ },
+ {
+  "qid": "r1nov",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Rogue_One_(novel)"
+ },
+ {
+  "qid": "r1nov",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Rogue_One_(novel)"
+ },
+ {
+  "qid": "r1nov",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Rogue_One_(novel)"
+ },
+ {
+  "qid": "r1nov",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Rogue_One_(novel)"
+ },
+ {
+  "qid": "r1nov",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Rogue_One_(novel)"
+ },
+ {
+  "qid": "r1nov",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Rogue_One_(novel)"
+ },
+ {
+  "qid": "r1nov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Rogue_One_(novel)"
+ },
+ {
+  "qid": "r1nov",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Rogue_One_(novel)"
+ },
+ {
+  "qid": "r1nov",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Rogue_One_(novel)"
+ },
+ {
+  "qid": "r1nov",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Rogue_One_(novel)"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 0,
+  "verdict": "UNVERIFIED",
+  "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+ },
+ {
+  "qid": "darkdroids",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://youtini.com/article/what-you-need-to-know-before-reading-star-wars-dark-droids"
+ },
+ {
+  "qid": "shatteredempire",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://www.slashfilm.com/star-wars-shattered-empire-tree"
+ },
+ {
+  "qid": "shatteredempire",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://www.slashfilm.com/star-wars-shattered-empire-tree"
+ },
+ {
+  "qid": "shatteredempire",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://www.slashfilm.com/star-wars-shattered-empire-tree"
+ },
+ {
+  "qid": "shatteredempire",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://www.slashfilm.com/star-wars-shattered-empire-tree"
+ },
+ {
+  "qid": "shatteredempire",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://www.slashfilm.com/star-wars-shattered-empire-tree"
+ },
+ {
+  "qid": "shatteredempire",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://www.slashfilm.com/star-wars-shattered-empire-tree"
+ },
+ {
+  "qid": "shatteredempire",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://www.slashfilm.com/star-wars-shattered-empire-tree"
+ },
+ {
+  "qid": "shatteredempire",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://www.slashfilm.com/star-wars-shattered-empire-tree"
+ },
+ {
+  "qid": "shatteredempire",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://www.slashfilm.com/star-wars-shattered-empire-tree"
+ },
+ {
+  "qid": "shatteredempire",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://www.slashfilm.com/star-wars-shattered-empire-tree"
+ },
+ {
+  "qid": "forcesofdestiny",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+ },
+ {
+  "qid": "forcesofdestiny",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+ },
+ {
+  "qid": "forcesofdestiny",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+ },
+ {
+  "qid": "forcesofdestiny",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+ },
+ {
+  "qid": "forcesofdestiny",
+  "i": 4,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "Hera and Sabine",
+    "Kanan and Zeb",
+    "Kanan Jarrus",
+    "No Rebels crew at all"
+   ]
+  },
+  "finding": "Ezra appears in episode 31 'A Disarming Lesson' (with Ahsoka), so the distractor 'Ezra and Zeb' is half true. Replaced with Kanan and Zeb, neither of whom appears in the episode list.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+ },
+ {
+  "qid": "forcesofdestiny",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+ },
+ {
+  "qid": "forcesofdestiny",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+ },
+ {
+  "qid": "forcesofdestiny",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+ },
+ {
+  "qid": "forcesofdestiny",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+ },
+ {
+  "qid": "forcesofdestiny",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+ },
+ {
+  "qid": "poefreefall",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Poe_Dameron:_Free_Fall"
+ },
+ {
+  "qid": "poefreefall",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Poe_Dameron:_Free_Fall"
+ },
+ {
+  "qid": "poefreefall",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Poe_Dameron:_Free_Fall"
+ },
+ {
+  "qid": "poefreefall",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Poe_Dameron:_Free_Fall"
+ },
+ {
+  "qid": "poefreefall",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Poe_Dameron:_Free_Fall"
+ },
+ {
+  "qid": "poefreefall",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Poe_Dameron:_Free_Fall"
+ },
+ {
+  "qid": "poefreefall",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Poe_Dameron:_Free_Fall"
+ },
+ {
+  "qid": "poefreefall",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Poe_Dameron:_Free_Fall"
+ },
+ {
+  "qid": "poefreefall",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Poe_Dameron:_Free_Fall"
+ },
+ {
+  "qid": "poefreefall",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Poe_Dameron:_Free_Fall"
+ },
+ {
+  "qid": "legendsluke",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Legends_of_Luke_Skywalker"
+ },
+ {
+  "qid": "legendsluke",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Legends_of_Luke_Skywalker"
+ },
+ {
+  "qid": "legendsluke",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Legends_of_Luke_Skywalker"
+ },
+ {
+  "qid": "legendsluke",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_Legends_of_Luke_Skywalker"
+ },
+ {
+  "qid": "legendsluke",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Legends_of_Luke_Skywalker"
+ },
+ {
+  "qid": "legendsluke",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_Legends_of_Luke_Skywalker"
+ },
+ {
+  "qid": "legendsluke",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Legends_of_Luke_Skywalker"
+ },
+ {
+  "qid": "legendsluke",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Legends_of_Luke_Skywalker"
+ },
+ {
+  "qid": "legendsluke",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_Legends_of_Luke_Skywalker"
+ },
+ {
+  "qid": "legendsluke",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_Legends_of_Luke_Skywalker"
+ },
+ {
+  "qid": "tfanov",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens_(novel)"
+ },
+ {
+  "qid": "tfanov",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens_(novel)"
+ },
+ {
+  "qid": "tfanov",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens_(novel)"
+ },
+ {
+  "qid": "tfanov",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens_(novel)"
+ },
+ {
+  "qid": "tfanov",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens_(novel)"
+ },
+ {
+  "qid": "tfanov",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens_(novel)"
+ },
+ {
+  "qid": "tfanov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens_(novel)"
+ },
+ {
+  "qid": "tfanov",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens_(novel)"
+ },
+ {
+  "qid": "tfanov",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens_(novel)"
+ },
+ {
+  "qid": "tfanov",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens_(novel)"
+ },
+ {
+  "qid": "tljnov",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://www.denofgeek.com/movies/star-wars-the-last-jedi-what-the-novelization-adds-to-the-movie/"
+ },
+ {
+  "qid": "tljnov",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://www.denofgeek.com/movies/star-wars-the-last-jedi-what-the-novelization-adds-to-the-movie/"
+ },
+ {
+  "qid": "tljnov",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://www.denofgeek.com/movies/star-wars-the-last-jedi-what-the-novelization-adds-to-the-movie/"
+ },
+ {
+  "qid": "tljnov",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://www.denofgeek.com/movies/star-wars-the-last-jedi-what-the-novelization-adds-to-the-movie/"
+ },
+ {
+  "qid": "tljnov",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://www.denofgeek.com/movies/star-wars-the-last-jedi-what-the-novelization-adds-to-the-movie/"
+ },
+ {
+  "qid": "tljnov",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://www.denofgeek.com/movies/star-wars-the-last-jedi-what-the-novelization-adds-to-the-movie/"
+ },
+ {
+  "qid": "tljnov",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://www.denofgeek.com/movies/star-wars-the-last-jedi-what-the-novelization-adds-to-the-movie/"
+ },
+ {
+  "qid": "tljnov",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://www.denofgeek.com/movies/star-wars-the-last-jedi-what-the-novelization-adds-to-the-movie/"
+ },
+ {
+  "qid": "tljnov",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://www.denofgeek.com/movies/star-wars-the-last-jedi-what-the-novelization-adds-to-the-movie/"
+ },
+ {
+  "qid": "tljnov",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://www.denofgeek.com/movies/star-wars-the-last-jedi-what-the-novelization-adds-to-the-movie/"
+ },
+ {
+  "qid": "cantobight",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://mynockmanor.com/canon-novel-review-canto-bight"
+ },
+ {
+  "qid": "cantobight",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://mynockmanor.com/canon-novel-review-canto-bight"
+ },
+ {
+  "qid": "cantobight",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://mynockmanor.com/canon-novel-review-canto-bight"
+ },
+ {
+  "qid": "cantobight",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://mynockmanor.com/canon-novel-review-canto-bight"
+ },
+ {
+  "qid": "cantobight",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://mynockmanor.com/canon-novel-review-canto-bight"
+ },
+ {
+  "qid": "cantobight",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://mynockmanor.com/canon-novel-review-canto-bight"
+ },
+ {
+  "qid": "cantobight",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://mynockmanor.com/canon-novel-review-canto-bight"
+ },
+ {
+  "qid": "cantobight",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://mynockmanor.com/canon-novel-review-canto-bight"
+ },
+ {
+  "qid": "cantobight",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://mynockmanor.com/canon-novel-review-canto-bight"
+ },
+ {
+  "qid": "cantobight",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://mynockmanor.com/canon-novel-review-canto-bight"
+ },
+ {
+  "qid": "trosnov",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://www.denofgeek.com/?p=571935"
+ },
+ {
+  "qid": "trosnov",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://www.denofgeek.com/?p=571935"
+ },
+ {
+  "qid": "trosnov",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://www.denofgeek.com/?p=571935"
+ },
+ {
+  "qid": "trosnov",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://www.denofgeek.com/?p=571935"
+ },
+ {
+  "qid": "trosnov",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://www.denofgeek.com/?p=571935"
+ },
+ {
+  "qid": "trosnov",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://www.denofgeek.com/?p=571935"
+ },
+ {
+  "qid": "trosnov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://www.denofgeek.com/?p=571935"
+ },
+ {
+  "qid": "trosnov",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://www.denofgeek.com/?p=571935"
+ },
+ {
+  "qid": "trosnov",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://www.denofgeek.com/?p=571935"
+ },
+ {
+  "qid": "trosnov",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://www.denofgeek.com/?p=571935"
+ },
+ {
+  "qid": "timelines",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Timelines"
+ },
+ {
+  "qid": "timelines",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Timelines"
+ },
+ {
+  "qid": "timelines",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Timelines"
+ },
+ {
+  "qid": "timelines",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Timelines"
+ },
+ {
+  "qid": "timelines",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Timelines"
+ },
+ {
+  "qid": "timelines",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Timelines"
+ },
+ {
+  "qid": "timelines",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Timelines"
+ },
+ {
+  "qid": "timelines",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Timelines"
+ },
+ {
+  "qid": "timelines",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Timelines"
+ },
+ {
+  "qid": "timelines",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Timelines"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 1,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ }
+]

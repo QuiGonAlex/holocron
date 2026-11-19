@@ -106,3 +106,52 @@ legacywar[8]  WRONG
     -> Stasis, healing trances, and Sith arts | A cloned body grown in the Deep Core vats | Bacta immersion and Massassi blood rites | A Sith talisman looted from Korriban's tombs   (answer slot 0)
     Krayt's Yuuzhan Vong implants were what was consuming his body, not what kept him alive; he survived through long stasis, healing trances and ancient Sith life-prolonging techniques.
     https://starwars.archivum.wiki/article/Darth_Krayt
+radiodramas[0]  AMBIGUOUS
+    q: Which broadcaster produced the original radio dramatizations?
+    -> Which US network aired the original radio dramatizations?
+    c: NPR | the BBC | CBS | ABC
+    -> NPR | PBS | CBS | ABC   (answer slot 0)
+    Wikipedia: the first serial was produced by KUSC-FM and co-produced with the BBC (which also aired it on Radio 1), and aired on NPR. So the distractor 'the BBC' is also a producer, and NPR did not strictly produce it. Reworded to the US broadcaster and swapped BBC for PBS.
+    https://en.wikipedia.org/wiki/Star_Wars_(radio_series)
+infinities[4]  FALSE_STEM
+    q: What becomes of Leia in the alternate timeline?
+    -> What becomes of Leia in the Empire Strikes Back story?
+    'The alternate timeline' is undefined: there are three unrelated Infinities stories. Leia trains with Yoda only in the ESB story; in the A New Hope story she becomes a Sith apprentice and later Chancellor. Stem now names the story.
+    https://en.wikipedia.org/wiki/Star_Wars_Infinities
+infinities[5]  WRONG
+    c: Darth Vader, far earlier than in the films | Palpatine, who narrowly escapes capture | Boba Fett, hunted after Jabba's palace falls | Jabba, whose palace is destroyed by mistake
+    -> Darth Vader, who then helps hunt Palpatine | Palpatine, who narrowly escapes capture | Boba Fett, hunted after Jabba's palace falls | Jabba, whose palace is destroyed by mistake   (answer slot 0)
+    Vader's redemption in Infinities happens in the Return of the Jedi story during his duel with Luke on the second Death Star, i.e. at the same point as the film, not 'far earlier'. No redemption in the ANH story; in ESB he is killed by Han. Per Wikipedia he is redeemed and then helps the Rebels track down Palpatine.
+    https://en.wikipedia.org/wiki/Star_Wars_Infinities
+jedipath[2]  AMBIGUOUS
+    c: Yoda, Count Dooku, Ahsoka, and Luke Skywalker | Mace Windu and Kit Fisto, on the Council | Luminara Unduli, Ki-Adi-Mundi, and Even Piell | Sidious, mocking it from the shadows unnoticed
+    -> Yoda, Count Dooku, Ahsoka, and Luke Skywalker | Mace Windu and Kit Fisto, on the Council | Luminara Unduli, Ki-Adi-Mundi, and Even Piell | Revan and Bastila Shan, in the Old Republic   (answer slot 0)
+    Darth Sidious is one of the annotators (publisher summary lists Yoda, Thame Cerulian, Dooku, Qui-Gon, Obi-Wan, Anakin, Ahsoka, Darth Sidious, Luke), so the distractor about Sidious annotating it is also true. Replaced it.
+    https://starwars.fandom.com/wiki/The_Jedi_Path:_A_Manual_for_Students_of_the_Force_(real-life_book)
+bhcode[3]  FALSE_STEM
+    q: Which two other hunters add their own notes?
+    -> Which pair of hunters both add margin notes alongside Fett?
+    c: Bossk and Dengar | IG-88 and 4-LOM | Zuckuss and Aurra Sing | Jango and Cad Bane
+    -> Bossk and Dengar | IG-88 and 4-LOM | Zuckuss and Embo | Cad Bane and Latts   (answer slot 0)
+    'Which two other hunters' implies only two: per the wiki, Greedo, Bossk and Dengar annotate the Guild handbook, and Jango Fett, Aurra Sing and Hondo annotate the Death Watch volume. Distractors 'Zuckuss and Aurra Sing' and 'Jango and Cad Bane' each contained a real annotator. Reworded stem and used pairs with no annotator.
+    https://starwars.archivum.wiki/article/the_bounty_hunter_code:_from_the_files_of_boba_fett
+essentialguides[0]  WRONG
+    c: Out-of-universe reference volumes on the fiction | Novels, following one hero's journey chapter by chapter | Comics, illustrated in monthly issues | Games, played across consoles and PCs
+    -> Reference volumes cataloguing the fiction | Novels, following one hero's journey chapter by chapter | Comics, illustrated in monthly issues | Games, played across consoles and PCs   (answer slot 0)
+    Keyed 'out-of-universe' is false for the line as a whole: Wookieepedia says the Reader's Companion, 'unlike earlier entries', is written from a real-world perspective rather than as an in-universe document. Made the key neutral (reference volumes).
+    https://starwars.archivum.wiki/article/The_Essential_Reader's_Companion
+essentialguides[8]  AMBIGUOUS
+    c: Warfare, framed as a historian's study | The Atlas, mapping every hyperlane and sector | None; all guides stay out-of-universe | All of them, told as historians looking back
+    -> Warfare, framed as a historian's study | The Reader's Companion, a story digest | None; all guides stay out-of-universe | All of them, told as historians looking back   (answer slot 0)
+    Earlier Essential Guides (the Atlas included, which contains an in-universe history lecture) are written as in-universe documents per Wookieepedia, so 'The Atlas' may also be correct. Replaced it with the Reader's Companion, which the source says is real-world perspective. Warfare's in-universe framing itself was not confirmed by a fetched page.
+    https://starwars.archivum.wiki/article/The_Essential_Reader's_Companion
+ffgrpg[5]  AMBIGUOUS
+    c: Fully compatible | Separate games | Sequential editions | Unrelated
+    -> Fully compatible | Incompatible | Sequential editions | Unrelated   (answer slot 0)
+    Wikipedia: the three lines 'are standalone games that can be played together', so 'Separate games' is also defensible. Replaced it with 'Incompatible'.
+    https://en.wikipedia.org/wiki/Star_Wars:_Edge_of_the_Empire
+forcesofdestiny[4]  AMBIGUOUS
+    c: Hera and Sabine | Ezra and Zeb | Kanan Jarrus | No Rebels crew at all
+    -> Hera and Sabine | Kanan and Zeb | Kanan Jarrus | No Rebels crew at all   (answer slot 0)
+    Ezra appears in episode 31 'A Disarming Lesson' (with Ahsoka), so the distractor 'Ezra and Zeb' is half true. Replaced with Kanan and Zeb, neither of whom appears in the episode list.
+    https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny

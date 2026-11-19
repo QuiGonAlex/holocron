@@ -1,0 +1,68 @@
+[
+ {
+  "qid": "rotsnov",
+  "i": 7,
+  "why": "Subjective: Wikipedia and Slashfilm stress the Dooku duel (told from Dooku's POV) and the Windu/Yoda vs Sidious duels as heavily expanded; 'Dooku and Anakin' distractor may be equally defensible as most interior.",
+  "source": "https://www.slashfilm.com/revenge-of-the-sith-novelization"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 3,
+  "why": "Not confirmed the novel shows Luke building his saber in early chapters, and Wikipedia notes the blade is blue (not green) on the cover art; blade colour in the text unverified.",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "booksith",
+  "i": 8,
+  "why": "Wookieepedia says the texts passed among Sith AND Jedi (Yoda, Windu, Vos, Luke annotate) and the collection 'stayed hidden for years, known only as legend'; keyed 'kept in Palpatine's private collection until found' is not supported.",
+  "source": "https://starwars.fandom.com/wiki/Book_of_Sith:_Secrets_from_the_Dark_Side"
+ },
+ {
+  "qid": "booksith",
+  "i": 9,
+  "why": "Annotators include Jedi (Yoda, Mace Windu, Quinlan Vos, Luke), so distractor 'Jedi rebuttals scrawled across every margin' is partly true; only 'every margin' makes it false.",
+  "source": "https://starwars.fandom.com/wiki/Book_of_Sith:_Secrets_from_the_Dark_Side"
+ },
+ {
+  "qid": "battlescars",
+  "i": 5,
+  "why": "Reviews call Fret an Imperial deserter 'dressed as a stormtrooper'; no fetched source says she is a Purge Trooper. Q6 and Q9 lean on the same premise.",
+  "source": "https://dorksideoftheforce.com/2023/03/07/review-merrin-gets-spotlight-romantic-electrifying-star-wars-jedi-battle-scars/"
+ },
+ {
+  "qid": "battlescars",
+  "i": 8,
+  "why": "The novel's romance is between Merrin and Fret (Youtini, Dork Side reviews); none describes a Cal-Merrin relationship being developed, so the key may be wrong.",
+  "source": "https://www.youtini.com/post/star-wars-jedi-battle-scars-review"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 9,
+  "why": "Lando 5: Pavol and Korin Pers are killed, Lobot and Lando escape, Chanath's and Aleksin's fates unstated, so 'most of the crew does not survive' is not confirmed.",
+  "source": "https://starwars.archivum.wiki/article/Lando_5"
+ },
+ {
+  "qid": "r1nov",
+  "i": 3,
+  "why": "Wikipedia lists expanded POVs for Galen, Jyn, Krennic, Tarkin and Raddus, so distractors 'Jyn's father's' and 'Krennic's' may be as defensible as Cassian.",
+  "source": "https://en.wikipedia.org/wiki/Rogue_One_(novel)"
+ },
+ {
+  "qid": "tfanov",
+  "i": 4,
+  "why": "Wikipedia's list of added scenes (Whills prologue, Leia exposition, Poe leaving Jakku, Unkar Plutt on Takodana) mentions no extra Kylo material.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens_(novel)"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 1,
+  "why": "Archivum says Ultimate Star Wars is 'structured chronologically', which would make the distractor 'Strictly in chronological order' correct and the key wrong.",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Star_Wars"
+ },
+ {
+  "qid": "cantobight",
+  "i": 2,
+  "why": "The Mynock Manor review only says 'The Ride' takes place over one night; it does not establish a single night for all four novellas.",
+  "source": "https://mynockmanor.com/canon-novel-review-canto-bight"
+ }
+]

@@ -35520,10 +35520,10 @@ window.SWQUIZ = {
  "radiodramas": [
   {
    "d": 1,
-   "q": "Which broadcaster produced the original radio dramatizations?",
+   "q": "Which US network aired the original radio dramatizations?",
    "c": [
     "NPR",
-    "the BBC",
+    "PBS",
     "CBS",
     "ABC"
    ],
@@ -36460,7 +36460,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "What becomes of Leia in the alternate timeline?",
+   "q": "What becomes of Leia in the Empire Strikes Back story?",
    "c": [
     "She trains as a Jedi",
     "She dies",
@@ -36473,7 +36473,7 @@ window.SWQUIZ = {
    "d": 3,
    "q": "Which character finds an unexpected redemption in one series?",
    "c": [
-    "Darth Vader, far earlier than in the films",
+    "Darth Vader, who then helps hunt Palpatine",
     "Palpatine, who narrowly escapes capture",
     "Boba Fett, hunted after Jabba's palace falls",
     "Jabba, whose palace is destroyed by mistake"
@@ -36667,7 +36667,7 @@ window.SWQUIZ = {
     "Yoda, Count Dooku, Ahsoka, and Luke Skywalker",
     "Mace Windu and Kit Fisto, on the Council",
     "Luminara Unduli, Ki-Adi-Mundi, and Even Piell",
-    "Sidious, mocking it from the shadows unnoticed"
+    "Revan and Bastila Shan, in the Old Republic"
    ],
    "a": 0
   },
@@ -36897,12 +36897,12 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "Which two other hunters add their own notes?",
+   "q": "Which pair of hunters both add margin notes alongside Fett?",
    "c": [
     "Bossk and Dengar",
     "IG-88 and 4-LOM",
-    "Zuckuss and Aurra Sing",
-    "Jango and Cad Bane"
+    "Zuckuss and Embo",
+    "Cad Bane and Latts"
    ],
    "a": 0
   },
@@ -37202,7 +37202,7 @@ window.SWQUIZ = {
    "d": 1,
    "q": "What kind of books are the Essential Guides?",
    "c": [
-    "Out-of-universe reference volumes on the fiction",
+    "Reference volumes cataloguing the fiction",
     "Novels, following one hero's journey chapter by chapter",
     "Comics, illustrated in monthly issues",
     "Games, played across consoles and PCs"
@@ -37291,7 +37291,7 @@ window.SWQUIZ = {
    "q": "Which of these guides is written from an in-universe perspective?",
    "c": [
     "Warfare, framed as a historian's study",
-    "The Atlas, mapping every hyperlane and sector",
+    "The Reader's Companion, a story digest",
     "None; all guides stay out-of-universe",
     "All of them, told as historians looking back"
    ],
@@ -37706,7 +37706,7 @@ window.SWQUIZ = {
    "q": "How do the three lines relate?",
    "c": [
     "Fully compatible",
-    "Separate games",
+    "Incompatible",
     "Sequential editions",
     "Unrelated"
    ],
@@ -38591,7 +38591,7 @@ window.SWQUIZ = {
    "q": "Which Rebels characters appear in the shorts?",
    "c": [
     "Hera and Sabine",
-    "Ezra and Zeb",
+    "Kanan and Zeb",
     "Kanan Jarrus",
     "No Rebels crew at all"
    ],
