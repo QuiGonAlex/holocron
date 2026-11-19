@@ -1,0 +1,92 @@
+[
+ {
+  "qid": "medstar2",
+  "i": 7,
+  "why": "Summary says I-Five comes to believe he is sentient and leaves to care for Jax Pavan; it never mentions him recovering suppressed memories, so the keyed answer may be off.",
+  "source": "https://starwars.archivum.wiki/article/MedStar_II:_Jedi_Healer"
+ },
+ {
+  "qid": "darktide1",
+  "i": 1,
+  "why": "Summary only says Gavin Darklighter helps guide refugees; could not confirm he commands Rogue Squadron in this book.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Tide_I:_Onslaught"
+ },
+ {
+  "qid": "truecolors",
+  "i": 3,
+  "why": "Summary says Besany finds that clones too costly to save are left to die; no mention of a missing demobilization plan, so the keyed discovery may be the wrong one.",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_True_Colors"
+ },
+ {
+  "qid": "yodadr",
+  "i": 6,
+  "why": "Summary does not place Ventress in the Yoda-Dooku talks; she captures the Padawans and later flees with Dooku. 'Crashes the parley' may misdescribe her role.",
+  "source": "https://starwars.archivum.wiki/article/Yoda:_Dark_Rendezvous"
+ },
+ {
+  "qid": "xwiron",
+  "i": 6,
+  "why": "Summary says Zsinj's forces capture the Razor's Kiss at Kuat later in the book; unclear that a theft 'opens' his campaign or that it is a Super Star Destroyer.",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Iron_Fist"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 9,
+  "why": "Could not confirm Wedge has no romance in Solo Command; Lara Notsil's feelings and Iella are both possible readings.",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Solo_Command"
+ },
+ {
+  "qid": "xwisard",
+  "i": 5,
+  "why": "Summary says the real Isard is killed when Iella and Mirax foil her seizure of the Lusankya, but does not name who fired; Mirax distractor may also be defensible.",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Isard%27s_Revenge"
+ },
+ {
+  "qid": "eov2",
+  "i": 7,
+  "why": "Summary says Luke and Mara escaped Coruscant aboard the Errant Venture to avoid Fey'lya's arrest warrant; Coruscant was not yet 'occupied space', so the keyed wording may be inaccurate.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_II:_Rebirth"
+ },
+ {
+  "qid": "scoundrels",
+  "i": 4,
+  "why": "Summary names a core heist crew of nine (plus Rachele, Mazzic, Eanjer); the keyed count of eleven is not confirmed.",
+  "source": "https://starwars.archivum.wiki/article/Scoundrels"
+ },
+ {
+  "qid": "crucible",
+  "i": 9,
+  "why": "Summary mentions Han ambushed and captured but no hand injury; the keyed mangled-hands detail is unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/Crucible_(novel)"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 9,
+  "why": "Writer's notes say the Navy accepts Zayne as a specialist combining Jedi, soldier and freelancer, which conflicts with 'outside both armies'.",
+  "source": "https://farawaypress.com/comics/starwarsknightsoftheoldrepublicwar/starwarsknightsoftheoldrepublicwar5/"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 6,
+  "why": "Archivum calls Jyn's tie to Hadder on Skuhl a close bond, not a romance; 'first love' may overstate it.",
+  "source": "https://starwars.archivum.wiki/article/Rebel_Rising"
+ },
+ {
+  "qid": "lifedebt",
+  "i": 5,
+  "why": "Summary describes Ashmead's Lock as an Imperial prison on Kashyyyk where Chewbacca was held; the stem calls it a prison ship and the 'sleeping captives' detail is unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Life_Debt"
+ },
+ {
+  "qid": "maskfear",
+  "i": 4,
+  "why": "Reviews describe Mon's trauma from past arrests, not specifically the Delegation of 2000; keyed answer unconfirmed.",
+  "source": "https://unseenlibrary.com/tag/soujen/"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 8,
+  "why": "Summaries mention Jacen issuing arrest warrants for and firing on his parents, but not him weighing them as sacrifices.",
+  "source": "https://mynockmanor.com/legendary-adventures-legacy-of-the-force-tempest"
+ }
+]

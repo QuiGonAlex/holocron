@@ -155,3 +155,50 @@ forcesofdestiny[4]  AMBIGUOUS
     -> Hera and Sabine | Kanan and Zeb | Kanan Jarrus | No Rebels crew at all   (answer slot 0)
     Ezra appears in episode 31 'A Disarming Lesson' (with Ahsoka), so the distractor 'Ezra and Zeb' is half true. Replaced with Kanan and Zeb, neither of whom appears in the episode list.
     https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny
+intothedark[7]  WRONG
+    q: What happens to the Jedi Dez Rydan, lost before the survivors' eyes?
+    -> What really became of the Jedi Dez Rydan, whom Reath believed dead?
+    c: Swallowed by a hyperspace anomaly | Cut down by Nihil raiders boarding | Crushed as the station ring gave way | Left behind when the Vessel jumped
+    -> Taken by the Drengir and drugged into a rage | Swallowed whole by a hyperspace anomaly | Cut down by Nihil raiders who boarded | Left behind when the Vessel jumped away   (answer slot 0)
+    Dez is not swallowed by a hyperspace anomaly. Reath believes he died after being pulled into a room of helix rings, but the Drengir actually captured him and drugged him into a mindless rage; he survives and later takes the Barash Vow. Stem 'lost before the survivors' eyes' also reworded.
+    https://starwars.archivum.wiki/article/The_High_Republic:_Into_the_Dark
+xwiron[8]  WRONG
+    c: To stop hiding behind masks and lead | To avenge him on Zsinj personally | To leave the Wraiths | To find Lara's true name
+    -> To have his famous scar removed | To avenge him on Zsinj personally | To leave the Wraiths | To find Lara's true name   (answer slot 0)
+    Phanan's will required Face to have his scar removed (otherwise the money went to Face's rival Tetran Cowall); 'stop hiding behind masks and lead' is an interpretation, not what the will demands.
+    https://starwars.archivum.wiki/article/X-wing:_Iron_Fist
+bhw[7]  WRONG
+    c: A fabricated dossier tying the Emperor's court to treason | The Death Star's construction ledgers, sealed in Kuat's vaults | A holorecording of Jabba naming his heir before Hutt witnesses | Xizor's private ledgers, sliced out of a Black Sun vault
+    -> Kuat's faked proof tying Xizor to the Lars murders | The Death Star's construction ledgers, sealed in Kuat's vaults | A holorecording of Jabba naming his heir before Hutt witnesses | Xizor's private ledgers, sliced out of a Black Sun vault   (answer slot 0)
+    The evidence is Kuat of Kuat's falsified evidence implicating Prince Xizor in the murder of Luke's aunt and uncle, not a dossier tying the Emperor's court to treason.
+    https://en.wikipedia.org/wiki/The_Bounty_Hunter_Wars
+eov2[4]  FALSE_STEM
+    q: Which heretic shaper flees to the fleet with forbidden knowledge?
+    -> Which heretic shaper does Shimrra raise to Master Shaper in this book?
+    Nen Yim does not flee to the (New Republic) fleet in Rebirth: after Onimi exposes the eighth cortex truth, Shimrra makes her a Master Shaper and she agrees to serve. Stem rewritten; answer Nen Yim unchanged.
+    https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_II:_Rebirth
+eov2[8]  FALSE_STEM
+    q: What does the escaped heretic's existence promise for later books?
+    -> What does Nen Yim's heresy promise for later books?
+    Stem calls Nen Yim an 'escaped heretic'; in Rebirth she stays in Vong service as Shimrra's Master Shaper. Stem reworded; choices unchanged.
+    https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_II:_Rebirth
+lotftempest[4]  FALSE_STEM
+    q: Which stalking horror from the Dark Nest resurfaces hunting Leia?
+    -> Which stalking horror from the Dark Nest resurfaces, hunting anyone named Solo or Skywalker?
+    Alema Rar's described target in Tempest is Jacen, not Leia: she seeks the death of anybody named Skywalker or Solo, starting with Jacen. Stem broadened; answer unchanged.
+    https://mynockmanor.com/legendary-adventures-legacy-of-the-force-tempest
+hsa[5]  FALSE_STEM
+    q: Which soft-spoken gunman shadows Han across the trilogy?
+    -> Which soft-spoken gunman shadows Han through the last two books?
+    Gallandro appears only in Han Solo's Revenge and Han Solo and the Lost Legacy, not across the whole trilogy.
+    https://tvtropes.org/pmwiki/pmwiki.php/Literature/HanSoloAtStarsEnd
+deceived[7]  WRONG
+    c: Mercy — she spares Malgus and walks from the Order's ruins | Vengeance - she cuts Malgus down over Eleena's body | Duty - she hauls Malgus back to the Council to stand trial | Silence - she buries what she learned and returns to duty
+    -> Mercy - she spares Eleena, then quits the Order | Vengeance - she cuts Malgus down over Eleena's body | Duty - she hauls Malgus back to the Council to stand trial | Silence - she buries what she learned and returns to duty   (answer slot 0)
+    Aryn does not spare Malgus: she spares Eleena (rejecting revenge), Malgus then defeats Aryn and lets her go because she spared Eleena, and Aryn quits the Jedi Order to be with Zeerid.
+    https://starwars.archivum.wiki/article/The_Old_Republic:_Deceived
+bf2[1]  AMBIGUOUS
+    c: Operation: Cinder | Order 66's echo | The Contingency's fleet burn — Cinder is its blade | Project Stardust
+    -> Operation: Cinder | Order 66's echo | The Ravager directive | Project Stardust   (answer slot 0)
+    Distractor 'The Contingency's fleet burn - Cinder is its blade' itself names Operation Cinder as the operation, so it is also arguably correct. Replaced with a false option.
+    https://en.wikipedia.org/wiki/Star_Wars_Battlefront_II_(2017_video_game)

@@ -1,0 +1,75 @@
+{
+ "intothedark": {
+  "7": {
+   "q": "What really became of the Jedi Dez Rydan, whom Reath believed dead?",
+   "c": [
+    "Taken by the Drengir and drugged into a rage",
+    "Swallowed whole by a hyperspace anomaly",
+    "Cut down by Nihil raiders who boarded",
+    "Left behind when the Vessel jumped away"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "xwiron": {
+  "8": {
+   "c": [
+    "To have his famous scar removed",
+    "To avenge him on Zsinj personally",
+    "To leave the Wraiths",
+    "To find Lara's true name"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "bhw": {
+  "7": {
+   "c": [
+    "Kuat's faked proof tying Xizor to the Lars murders",
+    "The Death Star's construction ledgers, sealed in Kuat's vaults",
+    "A holorecording of Jabba naming his heir before Hutt witnesses",
+    "Xizor's private ledgers, sliced out of a Black Sun vault"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "eov2": {
+  "4": {
+   "q": "Which heretic shaper does Shimrra raise to Master Shaper in this book?"
+  },
+  "8": {
+   "q": "What does the heretic shaper’s work promise for later books?"
+  }
+ },
+ "lotftempest": {
+  "4": {
+   "q": "Which stalking horror from the Dark Nest resurfaces, hunting anyone named Solo or Skywalker?"
+  }
+ },
+ "hsa": {
+  "5": {
+   "q": "Which soft-spoken gunman shadows Han through the last two books?"
+  }
+ },
+ "deceived": {
+  "7": {
+   "c": [
+    "Mercy - she spares Eleena, then quits the Order",
+    "Vengeance - she cuts Malgus down over Eleena's body",
+    "Duty - she hauls Malgus back to the Council to stand trial",
+    "Silence - she buries what she learned and returns to duty"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "bf2": {
+  "1": {
+   "c": [
+    "Operation: Cinder",
+    "Order 66's echo",
+    "The Ravager directive",
+    "Project Stardust"
+   ]
+  }
+ }
+}

@@ -1,0 +1,2635 @@
+[
+ {
+  "qid": "medstar1",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/MedStar_I:_Battle_Surgeons"
+ },
+ {
+  "qid": "medstar1",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/MedStar_I:_Battle_Surgeons"
+ },
+ {
+  "qid": "medstar1",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/MedStar_I:_Battle_Surgeons"
+ },
+ {
+  "qid": "medstar1",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "medstar1",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/MedStar_I:_Battle_Surgeons"
+ },
+ {
+  "qid": "medstar1",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "medstar1",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/MedStar_I:_Battle_Surgeons"
+ },
+ {
+  "qid": "medstar1",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/MedStar_I:_Battle_Surgeons"
+ },
+ {
+  "qid": "medstar1",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "medstar1",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/MedStar_I:_Battle_Surgeons"
+ },
+ {
+  "qid": "medstar2",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/MedStar_II:_Jedi_Healer"
+ },
+ {
+  "qid": "medstar2",
+  "i": 1,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "medstar2",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/MedStar_II:_Jedi_Healer"
+ },
+ {
+  "qid": "medstar2",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Klo_Merit"
+ },
+ {
+  "qid": "medstar2",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "medstar2",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "medstar2",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "medstar2",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "medstar2",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "medstar2",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/MedStar_II:_Jedi_Healer"
+ },
+ {
+  "qid": "darktide1",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Tide_I:_Onslaught"
+ },
+ {
+  "qid": "darktide1",
+  "i": 1,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darktide1",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Tide_I:_Onslaught"
+ },
+ {
+  "qid": "darktide1",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Tide_I:_Onslaught"
+ },
+ {
+  "qid": "darktide1",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Tide_I:_Onslaught"
+ },
+ {
+  "qid": "darktide1",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darktide1",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darktide1",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darktide1",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darktide1",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Tide_I:_Onslaught"
+ },
+ {
+  "qid": "darktide2",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Tide_II:_Ruin"
+ },
+ {
+  "qid": "darktide2",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Tide_II:_Ruin"
+ },
+ {
+  "qid": "darktide2",
+  "i": 2,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darktide2",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Tide_II:_Ruin"
+ },
+ {
+  "qid": "darktide2",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Tide_II:_Ruin"
+ },
+ {
+  "qid": "darktide2",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Tide_II:_Ruin"
+ },
+ {
+  "qid": "darktide2",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darktide2",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darktide2",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darktide2",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "intothedark",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Into_the_Dark"
+ },
+ {
+  "qid": "intothedark",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Into_the_Dark"
+ },
+ {
+  "qid": "intothedark",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Into_the_Dark"
+ },
+ {
+  "qid": "intothedark",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "intothedark",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Into_the_Dark"
+ },
+ {
+  "qid": "intothedark",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Into_the_Dark"
+ },
+ {
+  "qid": "intothedark",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "intothedark",
+  "i": 7,
+  "verdict": "WRONG",
+  "set": {
+   "q": "What really became of the Jedi Dez Rydan, whom Reath believed dead?",
+   "c": [
+    "Taken by the Drengir and drugged into a rage",
+    "Swallowed whole by a hyperspace anomaly",
+    "Cut down by Nihil raiders who boarded",
+    "Left behind when the Vessel jumped away"
+   ]
+  },
+  "finding": "Dez is not swallowed by a hyperspace anomaly. Reath believes he died after being pulled into a room of helix rings, but the Drengir actually captured him and drugged him into a mindless rage; he survives and later takes the Barash Vow. Stem 'lost before the survivors' eyes' also reworded.",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Into_the_Dark"
+ },
+ {
+  "qid": "intothedark",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Into_the_Dark"
+ },
+ {
+  "qid": "intothedark",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Into_the_Dark"
+ },
+ {
+  "qid": "triplezero",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_Triple_Zero"
+ },
+ {
+  "qid": "triplezero",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_Triple_Zero"
+ },
+ {
+  "qid": "triplezero",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_Triple_Zero"
+ },
+ {
+  "qid": "triplezero",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_Triple_Zero"
+ },
+ {
+  "qid": "triplezero",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_Triple_Zero"
+ },
+ {
+  "qid": "triplezero",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_Triple_Zero"
+ },
+ {
+  "qid": "triplezero",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_Triple_Zero"
+ },
+ {
+  "qid": "triplezero",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "triplezero",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_Triple_Zero"
+ },
+ {
+  "qid": "triplezero",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "truecolors",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_True_Colors"
+ },
+ {
+  "qid": "truecolors",
+  "i": 1,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "truecolors",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_True_Colors"
+ },
+ {
+  "qid": "truecolors",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "truecolors",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_True_Colors"
+ },
+ {
+  "qid": "truecolors",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_True_Colors"
+ },
+ {
+  "qid": "truecolors",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_True_Colors"
+ },
+ {
+  "qid": "truecolors",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "truecolors",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "truecolors",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "rcorder66",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://kaweah.freedombox.rocks/kiwix/wikipedia_en_all_maxi_2023-10/Star_Wars_Republic_Commando%3A_Order_66"
+ },
+ {
+  "qid": "rcorder66",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://kaweah.freedombox.rocks/kiwix/wikipedia_en_all_maxi_2023-10/Star_Wars_Republic_Commando%3A_Order_66"
+ },
+ {
+  "qid": "rcorder66",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://kaweah.freedombox.rocks/kiwix/wikipedia_en_all_maxi_2023-10/Star_Wars_Republic_Commando%3A_Order_66"
+ },
+ {
+  "qid": "rcorder66",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "rcorder66",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://kaweah.freedombox.rocks/kiwix/wikipedia_en_all_maxi_2023-10/Star_Wars_Republic_Commando%3A_Order_66"
+ },
+ {
+  "qid": "rcorder66",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://kaweah.freedombox.rocks/kiwix/wikipedia_en_all_maxi_2023-10/Star_Wars_Republic_Commando%3A_Order_66"
+ },
+ {
+  "qid": "rcorder66",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://kaweah.freedombox.rocks/kiwix/wikipedia_en_all_maxi_2023-10/Star_Wars_Republic_Commando%3A_Order_66"
+ },
+ {
+  "qid": "rcorder66",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://kaweah.freedombox.rocks/kiwix/wikipedia_en_all_maxi_2023-10/Star_Wars_Republic_Commando%3A_Order_66"
+ },
+ {
+  "qid": "rcorder66",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "rcorder66",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "ic501",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Imperial_Commando:_501st"
+ },
+ {
+  "qid": "ic501",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Imperial_Commando:_501st"
+ },
+ {
+  "qid": "ic501",
+  "i": 2,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "ic501",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Imperial_Commando:_501st"
+ },
+ {
+  "qid": "ic501",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Imperial_Commando:_501st"
+ },
+ {
+  "qid": "ic501",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Imperial_Commando:_501st"
+ },
+ {
+  "qid": "ic501",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "ic501",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "ic501",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Imperial_Commando:_501st"
+ },
+ {
+  "qid": "ic501",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Imperial_Commando:_501st"
+ },
+ {
+  "qid": "jeditrial",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Trial"
+ },
+ {
+  "qid": "jeditrial",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Trial"
+ },
+ {
+  "qid": "jeditrial",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Trial"
+ },
+ {
+  "qid": "jeditrial",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Trial"
+ },
+ {
+  "qid": "jeditrial",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Trial"
+ },
+ {
+  "qid": "jeditrial",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Trial"
+ },
+ {
+  "qid": "jeditrial",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "jeditrial",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "jeditrial",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "jeditrial",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "yodadr",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Yoda:_Dark_Rendezvous"
+ },
+ {
+  "qid": "yodadr",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Yoda:_Dark_Rendezvous"
+ },
+ {
+  "qid": "yodadr",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Yoda:_Dark_Rendezvous"
+ },
+ {
+  "qid": "yodadr",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Yoda:_Dark_Rendezvous"
+ },
+ {
+  "qid": "yodadr",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Yoda:_Dark_Rendezvous"
+ },
+ {
+  "qid": "yodadr",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "yodadr",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "yodadr",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Yoda:_Dark_Rendezvous"
+ },
+ {
+  "qid": "yodadr",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Yoda:_Dark_Rendezvous"
+ },
+ {
+  "qid": "yodadr",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwiron",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Iron_Fist"
+ },
+ {
+  "qid": "xwiron",
+  "i": 1,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwiron",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Iron_Fist"
+ },
+ {
+  "qid": "xwiron",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwiron",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwiron",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Iron_Fist"
+ },
+ {
+  "qid": "xwiron",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwiron",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwiron",
+  "i": 8,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "To have his famous scar removed",
+    "To avenge him on Zsinj personally",
+    "To leave the Wraiths",
+    "To find Lara's true name"
+   ]
+  },
+  "finding": "Phanan's will required Face to have his scar removed (otherwise the money went to Face's rival Tetran Cowall); 'stop hiding behind masks and lead' is an interpretation, not what the will demands.",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Iron_Fist"
+ },
+ {
+  "qid": "xwiron",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Iron_Fist"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 0,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 1,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 2,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Solo_Command"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Solo_Command"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwsolo",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwisard",
+  "i": 0,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwisard",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Isard%27s_Revenge"
+ },
+ {
+  "qid": "xwisard",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Isard%27s_Revenge"
+ },
+ {
+  "qid": "xwisard",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Isard%27s_Revenge"
+ },
+ {
+  "qid": "xwisard",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwisard",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwisard",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwisard",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Ciutric"
+ },
+ {
+  "qid": "xwisard",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Delak_Krennel"
+ },
+ {
+  "qid": "xwisard",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Ciutric"
+ },
+ {
+  "qid": "xwmercy",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Mercy_Kill"
+ },
+ {
+  "qid": "xwmercy",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Mercy_Kill"
+ },
+ {
+  "qid": "xwmercy",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Mercy_Kill"
+ },
+ {
+  "qid": "xwmercy",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Mercy_Kill"
+ },
+ {
+  "qid": "xwmercy",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Mercy_Kill"
+ },
+ {
+  "qid": "xwmercy",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Mercy_Kill"
+ },
+ {
+  "qid": "xwmercy",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwmercy",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Mercy_Kill"
+ },
+ {
+  "qid": "xwmercy",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Mercy_Kill"
+ },
+ {
+  "qid": "xwmercy",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Mercy_Kill"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_X-wing_Rogue_Squadron_(comics)"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_X-wing_Rogue_Squadron_(comics)"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_X-wing_Rogue_Squadron_(comics)"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Delak_Krennel"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "xwcomic",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_X-wing_Rogue_Squadron_(comics)"
+ },
+ {
+  "qid": "talesbh",
+  "i": 0,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "talesbh",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Bounty_Hunters"
+ },
+ {
+  "qid": "talesbh",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Bounty_Hunters"
+ },
+ {
+  "qid": "talesbh",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Bounty_Hunters"
+ },
+ {
+  "qid": "talesbh",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Bounty_Hunters"
+ },
+ {
+  "qid": "talesbh",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "talesbh",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "talesbh",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "talesbh",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "talesbh",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "bhw",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Bounty_Hunter_Wars"
+ },
+ {
+  "qid": "bhw",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Bounty_Hunter_Wars"
+ },
+ {
+  "qid": "bhw",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Bounty_Hunter_Wars"
+ },
+ {
+  "qid": "bhw",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Bounty_Hunter_Wars"
+ },
+ {
+  "qid": "bhw",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Bounty_Hunter_Wars"
+ },
+ {
+  "qid": "bhw",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Bounty_Hunter_Wars"
+ },
+ {
+  "qid": "bhw",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Bounty_Hunter_Wars"
+ },
+ {
+  "qid": "bhw",
+  "i": 7,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "Kuat's faked proof tying Xizor to the Lars murders",
+    "The Death Star's construction ledgers, sealed in Kuat's vaults",
+    "A holorecording of Jabba naming his heir before Hutt witnesses",
+    "Xizor's private ledgers, sliced out of a Black Sun vault"
+   ]
+  },
+  "finding": "The evidence is Kuat of Kuat's falsified evidence implicating Prince Xizor in the murder of Luke's aunt and uncle, not a dossier tying the Emperor's court to treason.",
+  "source": "https://en.wikipedia.org/wiki/The_Bounty_Hunter_Wars"
+ },
+ {
+  "qid": "bhw",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Bounty_Hunter_Wars"
+ },
+ {
+  "qid": "bhw",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "eov1",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_I:_Conquest"
+ },
+ {
+  "qid": "eov1",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_I:_Conquest"
+ },
+ {
+  "qid": "eov1",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_I:_Conquest"
+ },
+ {
+  "qid": "eov1",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_I:_Conquest"
+ },
+ {
+  "qid": "eov1",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_I:_Conquest"
+ },
+ {
+  "qid": "eov1",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_I:_Conquest"
+ },
+ {
+  "qid": "eov1",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_I:_Conquest"
+ },
+ {
+  "qid": "eov1",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_I:_Conquest"
+ },
+ {
+  "qid": "eov1",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_I:_Conquest"
+ },
+ {
+  "qid": "eov1",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_I:_Conquest"
+ },
+ {
+  "qid": "eov2",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_II:_Rebirth"
+ },
+ {
+  "qid": "eov2",
+  "i": 1,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "eov2",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_II:_Rebirth"
+ },
+ {
+  "qid": "eov2",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_II:_Rebirth"
+ },
+ {
+  "qid": "eov2",
+  "i": 4,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which heretic shaper does Shimrra raise to Master Shaper in this book?"
+  },
+  "finding": "Nen Yim does not flee to the (New Republic) fleet in Rebirth: after Onimi exposes the eighth cortex truth, Shimrra makes her a Master Shaper and she agrees to serve. Stem rewritten; answer Nen Yim unchanged.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_II:_Rebirth"
+ },
+ {
+  "qid": "eov2",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_II:_Rebirth"
+ },
+ {
+  "qid": "eov2",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_II:_Rebirth"
+ },
+ {
+  "qid": "eov2",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "eov2",
+  "i": 8,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "What does Nen Yim's heresy promise for later books?"
+  },
+  "finding": "Stem calls Nen Yim an 'escaped heretic'; in Rebirth she stays in Vong service as Shimrra's Master Shaper. Stem reworded; choices unchanged.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Edge_of_Victory_II:_Rebirth"
+ },
+ {
+  "qid": "eov2",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Balance_Point"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Balance_Point"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Balance_Point"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Tsavong_Lah"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Balance_Point"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Tsavong_Lah"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Balance_Point"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "destinysway",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Destiny%27s_Way"
+ },
+ {
+  "qid": "destinysway",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Destiny%27s_Way"
+ },
+ {
+  "qid": "destinysway",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Ebaq"
+ },
+ {
+  "qid": "destinysway",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Ebaq"
+ },
+ {
+  "qid": "destinysway",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Destiny%27s_Way"
+ },
+ {
+  "qid": "destinysway",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Destiny%27s_Way"
+ },
+ {
+  "qid": "destinysway",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Ebaq"
+ },
+ {
+  "qid": "destinysway",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Destiny%27s_Way"
+ },
+ {
+  "qid": "destinysway",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Destiny%27s_Way"
+ },
+ {
+  "qid": "destinysway",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Destiny%27s_Way"
+ },
+ {
+  "qid": "joinerking",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_I:_The_Joiner_King"
+ },
+ {
+  "qid": "joinerking",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_I:_The_Joiner_King"
+ },
+ {
+  "qid": "joinerking",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_I:_The_Joiner_King"
+ },
+ {
+  "qid": "joinerking",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_I:_The_Joiner_King"
+ },
+ {
+  "qid": "joinerking",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_I:_The_Joiner_King"
+ },
+ {
+  "qid": "joinerking",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_I:_The_Joiner_King"
+ },
+ {
+  "qid": "joinerking",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_I:_The_Joiner_King"
+ },
+ {
+  "qid": "joinerking",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "joinerking",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "joinerking",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_I:_The_Joiner_King"
+ },
+ {
+  "qid": "swarmwar",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_III:_The_Swarm_War"
+ },
+ {
+  "qid": "swarmwar",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_III:_The_Swarm_War"
+ },
+ {
+  "qid": "swarmwar",
+  "i": 2,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "swarmwar",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_III:_The_Swarm_War"
+ },
+ {
+  "qid": "swarmwar",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_III:_The_Swarm_War"
+ },
+ {
+  "qid": "swarmwar",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_III:_The_Swarm_War"
+ },
+ {
+  "qid": "swarmwar",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "swarmwar",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_III:_The_Swarm_War"
+ },
+ {
+  "qid": "swarmwar",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_III:_The_Swarm_War"
+ },
+ {
+  "qid": "swarmwar",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_III:_The_Swarm_War"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Tempest"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Tempest"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Tempest"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Tempest"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 4,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which stalking horror from the Dark Nest resurfaces, hunting anyone named Solo or Skywalker?"
+  },
+  "finding": "Alema Rar's described target in Tempest is Jacen, not Leia: she seeks the death of anybody named Skywalker or Solo, starting with Jacen. Stem broadened; answer unchanged.",
+  "source": "https://mynockmanor.com/legendary-adventures-legacy-of-the-force-tempest"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Tempest"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Tempest"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "scoundrels",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Scoundrels"
+ },
+ {
+  "qid": "scoundrels",
+  "i": 1,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "scoundrels",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Scoundrels"
+ },
+ {
+  "qid": "scoundrels",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Scoundrels"
+ },
+ {
+  "qid": "scoundrels",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "scoundrels",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Scoundrels"
+ },
+ {
+  "qid": "scoundrels",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Scoundrels"
+ },
+ {
+  "qid": "scoundrels",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Scoundrels"
+ },
+ {
+  "qid": "scoundrels",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Scoundrels"
+ },
+ {
+  "qid": "scoundrels",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Scoundrels"
+ },
+ {
+  "qid": "hsa",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Han_Solo_Adventures"
+ },
+ {
+  "qid": "hsa",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Han_Solo_Adventures"
+ },
+ {
+  "qid": "hsa",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Han_Solo_Adventures"
+ },
+ {
+  "qid": "hsa",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Han_Solo_Adventures"
+ },
+ {
+  "qid": "hsa",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Han_Solo_Adventures"
+ },
+ {
+  "qid": "hsa",
+  "i": 5,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which soft-spoken gunman shadows Han through the last two books?"
+  },
+  "finding": "Gallandro appears only in Han Solo's Revenge and Han Solo and the Lost Legacy, not across the whole trilogy.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/HanSoloAtStarsEnd"
+ },
+ {
+  "qid": "hsa",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Han_Solo_Adventures"
+ },
+ {
+  "qid": "hsa",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/mission_to_dellalt"
+ },
+ {
+  "qid": "hsa",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/HanSoloAtStarsEnd"
+ },
+ {
+  "qid": "hsa",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "landoadv",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Vuffi_Raa"
+ },
+ {
+  "qid": "landoadv",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Lando_Calrissian_Adventures"
+ },
+ {
+  "qid": "landoadv",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Lando_Calrissian_Adventures"
+ },
+ {
+  "qid": "landoadv",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Rokur_Gepta"
+ },
+ {
+  "qid": "landoadv",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Lando_Calrissian_Adventures"
+ },
+ {
+  "qid": "landoadv",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Rokur_Gepta"
+ },
+ {
+  "qid": "landoadv",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Vuffi_Raa"
+ },
+ {
+  "qid": "landoadv",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Vuffi_Raa"
+ },
+ {
+  "qid": "landoadv",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Rokur_Gepta"
+ },
+ {
+  "qid": "landoadv",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "crucible",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crucible_(novel)"
+ },
+ {
+  "qid": "crucible",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crucible_(novel)"
+ },
+ {
+  "qid": "crucible",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crucible_(novel)"
+ },
+ {
+  "qid": "crucible",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crucible_(novel)"
+ },
+ {
+  "qid": "crucible",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crucible_(novel)"
+ },
+ {
+  "qid": "crucible",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crucible_(novel)"
+ },
+ {
+  "qid": "crucible",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crucible_(novel)"
+ },
+ {
+  "qid": "crucible",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "crucible",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crucible_(novel)"
+ },
+ {
+  "qid": "crucible",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "legacy1",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Legacy"
+ },
+ {
+  "qid": "legacy1",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Legacy"
+ },
+ {
+  "qid": "legacy1",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Legacy"
+ },
+ {
+  "qid": "legacy1",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "legacy1",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Legacy"
+ },
+ {
+  "qid": "legacy1",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Darth_Krayt"
+ },
+ {
+  "qid": "legacy1",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Darth_Krayt"
+ },
+ {
+  "qid": "legacy1",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Darth_Krayt"
+ },
+ {
+  "qid": "legacy1",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Darth_Krayt"
+ },
+ {
+  "qid": "legacy1",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "kotor2",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Knights_of_the_Old_Republic_II:_The_Sith_Lords"
+ },
+ {
+  "qid": "kotor2",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Knights_of_the_Old_Republic_II:_The_Sith_Lords"
+ },
+ {
+  "qid": "kotor2",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Knights_of_the_Old_Republic_II:_The_Sith_Lords"
+ },
+ {
+  "qid": "kotor2",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Knights_of_the_Old_Republic_II:_The_Sith_Lords"
+ },
+ {
+  "qid": "kotor2",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Knights_of_the_Old_Republic_II:_The_Sith_Lords"
+ },
+ {
+  "qid": "kotor2",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Knights_of_the_Old_Republic_II:_The_Sith_Lords"
+ },
+ {
+  "qid": "kotor2",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "kotor2",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Knights_of_the_Old_Republic_II:_The_Sith_Lords"
+ },
+ {
+  "qid": "kotor2",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Knights_of_the_Old_Republic_II:_The_Sith_Lords"
+ },
+ {
+  "qid": "kotor2",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "kotorcomic",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(comics)"
+ },
+ {
+  "qid": "kotorcomic",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(comics)"
+ },
+ {
+  "qid": "kotorcomic",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(comics)"
+ },
+ {
+  "qid": "kotorcomic",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(comics)"
+ },
+ {
+  "qid": "kotorcomic",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(comics)"
+ },
+ {
+  "qid": "kotorcomic",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(comics)"
+ },
+ {
+  "qid": "kotorcomic",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(comics)"
+ },
+ {
+  "qid": "kotorcomic",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "kotorcomic",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(comics)"
+ },
+ {
+  "qid": "kotorcomic",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Knights_of_the_Old_Republic:_War"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Knights_of_the_Old_Republic:_War"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://farawaypress.com/comics/starwarsknightsoftheoldrepublicwar/starwarsknightsoftheoldrepublicwar1/"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Knights_of_the_Old_Republic:_War_5"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Knights_of_the_Old_Republic:_War_5"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "deceived",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic:_Deceived"
+ },
+ {
+  "qid": "deceived",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Deceived"
+ },
+ {
+  "qid": "deceived",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Deceived"
+ },
+ {
+  "qid": "deceived",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Deceived"
+ },
+ {
+  "qid": "deceived",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Deceived"
+ },
+ {
+  "qid": "deceived",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Deceived"
+ },
+ {
+  "qid": "deceived",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Deceived"
+ },
+ {
+  "qid": "deceived",
+  "i": 7,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "Mercy - she spares Eleena, then quits the Order",
+    "Vengeance - she cuts Malgus down over Eleena's body",
+    "Duty - she hauls Malgus back to the Council to stand trial",
+    "Silence - she buries what she learned and returns to duty"
+   ]
+  },
+  "finding": "Aryn does not spare Malgus: she spares Eleena (rejecting revenge), Malgus then defeats Aryn and lets her go because she spared Eleena, and Aryn quits the Jedi Order to be with Zeerid.",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Deceived"
+ },
+ {
+  "qid": "deceived",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Deceived"
+ },
+ {
+  "qid": "deceived",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Deceived"
+ },
+ {
+  "qid": "swtorgame",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic"
+ },
+ {
+  "qid": "swtorgame",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic"
+ },
+ {
+  "qid": "swtorgame",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic"
+ },
+ {
+  "qid": "swtorgame",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic"
+ },
+ {
+  "qid": "swtorgame",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "swtorgame",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "swtorgame",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "swtorgame",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic"
+ },
+ {
+  "qid": "swtorgame",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "swtorgame",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic"
+ },
+ {
+  "qid": "fatalalliance",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Fatal_Alliance"
+ },
+ {
+  "qid": "fatalalliance",
+  "i": 1,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fatalalliance",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Fatal_Alliance"
+ },
+ {
+  "qid": "fatalalliance",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Fatal_Alliance"
+ },
+ {
+  "qid": "fatalalliance",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Fatal_Alliance"
+ },
+ {
+  "qid": "fatalalliance",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Fatal_Alliance"
+ },
+ {
+  "qid": "fatalalliance",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Fatal_Alliance"
+ },
+ {
+  "qid": "fatalalliance",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Fatal_Alliance"
+ },
+ {
+  "qid": "fatalalliance",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Fatal_Alliance"
+ },
+ {
+  "qid": "fatalalliance",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_Old_Republic:_Fatal_Alliance"
+ },
+ {
+  "qid": "annihilation",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://www.fantasybookreview.co.uk/Drew-Karpyshyn/Star-Wars-The-Old-Republic-Annihilation.html"
+ },
+ {
+  "qid": "annihilation",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://www.fantasybookreview.co.uk/Drew-Karpyshyn/Star-Wars-The-Old-Republic-Annihilation.html"
+ },
+ {
+  "qid": "annihilation",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://www.fantasybookreview.co.uk/Drew-Karpyshyn/Star-Wars-The-Old-Republic-Annihilation.html"
+ },
+ {
+  "qid": "annihilation",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "annihilation",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://www.fantasybookreview.co.uk/Drew-Karpyshyn/Star-Wars-The-Old-Republic-Annihilation.html"
+ },
+ {
+  "qid": "annihilation",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://www.fantasybookreview.co.uk/Drew-Karpyshyn/Star-Wars-The-Old-Republic-Annihilation.html"
+ },
+ {
+  "qid": "annihilation",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "annihilation",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://www.fantasybookreview.co.uk/Drew-Karpyshyn/Star-Wars-The-Old-Republic-Annihilation.html"
+ },
+ {
+  "qid": "annihilation",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "annihilation",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic:_Annihilation"
+ },
+ {
+  "qid": "maskfear",
+  "i": 0,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "maskfear",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://youtini.com/article/reign-of-the-empire-the-mask-of-fear-review"
+ },
+ {
+  "qid": "maskfear",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://youtini.com/article/reign-of-the-empire-the-mask-of-fear-review"
+ },
+ {
+  "qid": "maskfear",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://youtini.com/article/reign-of-the-empire-the-mask-of-fear-review"
+ },
+ {
+  "qid": "maskfear",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "maskfear",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://youtini.com/article/reign-of-the-empire-the-mask-of-fear-review"
+ },
+ {
+  "qid": "maskfear",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://unseenlibrary.com/tag/soujen/"
+ },
+ {
+  "qid": "maskfear",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://youtini.com/article/reign-of-the-empire-the-mask-of-fear-review"
+ },
+ {
+  "qid": "maskfear",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "maskfear",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://youtini.com/article/reign-of-the-empire-the-mask-of-fear-review"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Rebel_Rising"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Rebel_Rising"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 2,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Rebel_Rising"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Rebel_Rising"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Rebel_Rising"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/GuardiansOfTheWhills"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/GuardiansOfTheWhills"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 2,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/GuardiansOfTheWhills"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/GuardiansOfTheWhills"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/GuardiansOfTheWhills"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "bf2",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront_II_(2017_video_game)"
+ },
+ {
+  "qid": "bf2",
+  "i": 1,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "Operation: Cinder",
+    "Order 66's echo",
+    "The Ravager directive",
+    "Project Stardust"
+   ]
+  },
+  "finding": "Distractor 'The Contingency's fleet burn - Cinder is its blade' itself names Operation Cinder as the operation, so it is also arguably correct. Replaced with a false option.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront_II_(2017_video_game)"
+ },
+ {
+  "qid": "bf2",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront_II_(2017_video_game)"
+ },
+ {
+  "qid": "bf2",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront_II_(2017_video_game)"
+ },
+ {
+  "qid": "bf2",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront_II_(2017_video_game)"
+ },
+ {
+  "qid": "bf2",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront_II_(2017_video_game)"
+ },
+ {
+  "qid": "bf2",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront_II_(2017_video_game)"
+ },
+ {
+  "qid": "bf2",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront_II_(2017_video_game)"
+ },
+ {
+  "qid": "bf2",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront_II_(2017_video_game)"
+ },
+ {
+  "qid": "bf2",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront_II_(2017_video_game)"
+ },
+ {
+  "qid": "lifedebt",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Life_Debt"
+ },
+ {
+  "qid": "lifedebt",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Life_Debt"
+ },
+ {
+  "qid": "lifedebt",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Life_Debt"
+ },
+ {
+  "qid": "lifedebt",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Life_Debt"
+ },
+ {
+  "qid": "lifedebt",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Life_Debt"
+ },
+ {
+  "qid": "lifedebt",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "lifedebt",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Life_Debt"
+ },
+ {
+  "qid": "lifedebt",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Life_Debt"
+ },
+ {
+  "qid": "lifedebt",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "lifedebt",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Life_Debt"
+ },
+ {
+  "qid": "empiresend",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Empire%27s_End"
+ },
+ {
+  "qid": "empiresend",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Empire%27s_End"
+ },
+ {
+  "qid": "empiresend",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Empire%27s_End"
+ },
+ {
+  "qid": "empiresend",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Empire%27s_End"
+ },
+ {
+  "qid": "empiresend",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Empire%27s_End"
+ },
+ {
+  "qid": "empiresend",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Empire%27s_End"
+ },
+ {
+  "qid": "empiresend",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Empire%27s_End"
+ },
+ {
+  "qid": "empiresend",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Empire%27s_End"
+ },
+ {
+  "qid": "empiresend",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Empire%27s_End"
+ },
+ {
+  "qid": "empiresend",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Empire%27s_End"
+ },
+ {
+  "qid": "riseofkylo",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsTheRiseOfKyloRen"
+ },
+ {
+  "qid": "riseofkylo",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsTheRiseOfKyloRen"
+ },
+ {
+  "qid": "riseofkylo",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsTheRiseOfKyloRen"
+ },
+ {
+  "qid": "riseofkylo",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsTheRiseOfKyloRen"
+ },
+ {
+  "qid": "riseofkylo",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsTheRiseOfKyloRen"
+ },
+ {
+  "qid": "riseofkylo",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsTheRiseOfKyloRen"
+ },
+ {
+  "qid": "riseofkylo",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsTheRiseOfKyloRen"
+ },
+ {
+  "qid": "riseofkylo",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsTheRiseOfKyloRen"
+ },
+ {
+  "qid": "riseofkylo",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "riseofkylo",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://mynockmanor.com/miniseries-review-rise-of-kylo-ren/"
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(TV_series)"
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 1,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(TV_series)"
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(TV_series)"
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(TV_series)"
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(TV_series)"
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(TV_series)"
+ },
+ {
+  "qid": "talesjeditv",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ }
+]
