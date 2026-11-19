@@ -227,3 +227,47 @@ rebellioncomic[8]  FALSE_STEM
     -> Which writer scripted Rebellion's opening arc, My Brother, My Enemy?
     Rob Williams did not script the whole series: the Small Victories arc (issues #11-14) was written by Jeremy Barlow per Dark Horse. Wikipedia credits Rob Williams for the opening arcs (My Brother, My Enemy; The Ahakista Gambit).
     https://www.darkhorse.com/books/15-307/star-wars-rebellion-vol-3-small-victories-tpb
+battleofjedha[3]  WRONG
+    c: In a riot that shatters the peace | With both thrones signing the treaty | Postponed by a sudden storm | In a raid staged by the Nihil
+    -> In a bomb blast at the Second Spire | With both thrones signing the treaty | Postponed by a sudden storm | In a raid staged by the Nihil   (answer slot 0)
+    The ceremony never ends in a riot as such: per the Morton San Tekka article, the Brotherhood of the Ninth Door bombed the Second Spire (the signing venue) just as the treaty was about to be signed, killing San Tekka; the youtini recap adds the treaty was never signed and bombings hit the city. Keyed 'riot' does not describe how the ceremony ends; replaced key with the bombing.
+    https://starwars.archivum.wiki/article/Morton_San_Tekka
+trialsjedi[5]  WRONG
+    c: A climactic Republic | Instant Nihil surrender | The Zone's collapse into the Blight | Coruscant's fall
+    -> A climactic Republic offensive | Instant Nihil surrender | The Zone's collapse into the Blight | Coruscant's fall   (answer slot 0)
+    Keyed choice is truncated ('A climactic Republic' has no noun), so it is not a valid answer as written. Reviews describe the Stormwall's destruction leading into the final Battle of Eriadu (Porter Engle vs. General Viess); completed the key as 'A climactic Republic offensive'.
+    https://dominicgjones.substack.com/p/trials-of-the-jedi-review
+prisonerbogan[4]  WRONG
+    c: Ters Sendon | Daegen Lok | Tasha Ryo | Shae Koda
+    -> Tem Madog | Daegen Lok | Tasha Ryo | Shae Koda   (answer slot 0)
+    Source says the Forcesaber is tested by Tem Madog, a Temple Master from Vur Tepe (the Je'daii Forge), who later gives it to Hawk Ryo; Ters Sendon is not named. Replaced the key with Tem Madog.
+    https://starwars.archivum.wiki/article/Star_Wars:_Dawn_of_the_Jedi:_The_Prisoner_of_Bogan
+prisonerbogan[5]  FALSE_STEM
+    q: What ruined city holds the weapon of Daegen Lok's vision?
+    -> What did Daegen Lok's vision in the Chasm show him?
+    c: Kaleth | Anil Kesh | Padawan Kesh | Bogan's citadel
+    -> A dark army wielding flaming blades | Tython's moons falling from the sky | A Tho Yor rising from the Abyss | Ashla eclipsing Bogan forever   (answer slot 0)
+    Stem premise unsupported/false: Lok's vision was of a dark army wielding flaming blades (which Xesh identifies as Forcesabers), not a weapon kept in a ruined city; Kaleth is the Je'daii Temple of Knowledge/Library, where Tasha Ryo researches a Rakata skull. Rewrote the question around the vision itself.
+    https://starwars.archivum.wiki/article/Star_Wars:_Dawn_of_the_Jedi:_The_Prisoner_of_Bogan
+forcewar[6]  FALSE_STEM
+    q: Which former exile's ambition turns him against Tython's defenders?
+    -> Which former exile is brought back from Bogan to serve as a Je'daii general?
+    Stem is false for Force War: Daegen Lok is recalled from Bogan as a Je'daii general, fights the Rakata (orders the Shikaakwa airstrike, confronts Skal'nas at the Prime Gate) and is not turned against Tython's defenders. Rewrote the stem; choices unchanged.
+    https://starwars.archivum.wiki/article/Star_Wars:_Dawn_of_the_Jedi:_Force_War
+lostribe[1]  FALSE_STEM
+    q: After whose defeat are the castaways stranded?
+    -> During whose war was the Omen stranded on Kesh?
+    c: Naga Sadow's, at the end of the Great Hyperspace War | Exar Kun's, at the close of the Great Sith War | Darth Bane's, in the aftermath of the Ruusan campaign | Marka Ragnos's, in the war over his succession
+    -> Naga Sadow's, in the Great Hyperspace War | Exar Kun's, at the close of the Great Sith War | Darth Bane's, in the aftermath of the Ruusan campaign | Marka Ragnos's, in the war over his succession   (answer slot 0)
+    Stem says the castaways were stranded 'after' a defeat, but the Omen crashed during the Great Hyperspace War while carrying Lignan crystals Sadow needed for the Battle of Kirrek (Precipice; Skyborn: 'stranded during the Great Hyperspace War'). Reworded stem and key.
+    https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Skyborn
+razorsedge[8]  FALSE_STEM
+    q: Which trilogy of standalone novels does it belong to?
+    -> Which series of standalone novels does it belong to?
+    Stem calls Empire and Rebellion a 'trilogy'; the source says Razor's Edge is the first of two books in the Star Wars: Empire and Rebellion series (and the Honor Among Thieves page calls it a duology). Removed 'trilogy' from the stem.
+    https://starwars.archivum.wiki/article/Razor's_Edge
+jkdf2[0]  WRONG
+    c: His father's lightsaber | A bowcaster | The Sun Crusher | A Dark Trooper suit
+    -> A saber his father left | A bowcaster | The Sun Crusher | A Dark Trooper suit   (answer slot 0)
+    Per Wikipedia, Morgan Katarn left Qu Rahn's old lightsaber for Kyle, not a saber of his own, so 'His father's lightsaber' is inaccurate. Replaced the key with 'A saber his father left' (true, same tier).
+    https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Dark_Forces_II

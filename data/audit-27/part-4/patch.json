@@ -1,0 +1,78 @@
+{
+ "battleofjedha": {
+  "3": {
+   "c": [
+    "In a bomb blast at the Second Spire",
+    "With both thrones signing the treaty",
+    "Postponed by a sudden storm",
+    "In a raid staged by the Nihil"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "trialsjedi": {
+  "5": {
+   "c": [
+    "A climactic Republic offensive",
+    "Instant Nihil surrender",
+    "The Zone's collapse into the Blight",
+    "Coruscant's fall"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "prisonerbogan": {
+  "4": {
+   "c": [
+    "Tem Madog",
+    "Daegen Lok",
+    "Tasha Ryo",
+    "Shae Koda"
+   ],
+   "keepAnswerText": true
+  },
+  "5": {
+   "q": "What did Daegen Lok's vision in the Chasm show him?",
+   "c": [
+    "A dark army wielding flaming blades",
+    "Tython's moons falling from the sky",
+    "A Tho Yor rising from the Abyss",
+    "Ashla eclipsing Bogan forever"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "forcewar": {
+  "6": {
+   "q": "Which former exile is brought back from Bogan to serve as a Je'daii general?"
+  }
+ },
+ "lostribe": {
+  "1": {
+   "q": "During whose war was the Omen stranded on Kesh?",
+   "c": [
+    "Naga Sadow's, in the Great Hyperspace War",
+    "Exar Kun's, at the close of the Great Sith War",
+    "Darth Bane's, in the aftermath of the Ruusan campaign",
+    "Marka Ragnos's, in the war over his succession"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "razorsedge": {
+  "8": {
+   "q": "Which series of standalone novels does it belong to?"
+  }
+ },
+ "jkdf2": {
+  "0": {
+   "c": [
+    "A saber his father left",
+    "A bowcaster",
+    "The Sun Crusher",
+    "A Dark Trooper suit"
+   ],
+   "keepAnswerText": true
+  }
+ }
+}

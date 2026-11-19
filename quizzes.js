@@ -15731,7 +15731,7 @@ window.SWQUIZ = {
    "d": 2,
    "q": "How does the signing ceremony end?",
    "c": [
-    "In a riot that shatters the peace",
+    "In a bomb blast at the Second Spire",
     "With both thrones signing the treaty",
     "Postponed by a sudden storm",
     "In a raid staged by the Nihil"
@@ -16313,7 +16313,7 @@ window.SWQUIZ = {
    "d": 3,
    "q": "What does Ro's deactivation of the Stormwall trigger?",
    "c": [
-    "A climactic Republic",
+    "A climactic Republic offensive",
     "Instant Nihil surrender",
     "The Zone's collapse into the Blight",
     "Coruscant's fall"
@@ -16750,7 +16750,7 @@ window.SWQUIZ = {
    "d": 3,
    "q": "Which Je'daii Master studies the captured Forcesaber?",
    "c": [
-    "Ters Sendon",
+    "Tem Madog",
     "Daegen Lok",
     "Tasha Ryo",
     "Shae Koda"
@@ -16759,12 +16759,12 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "What ruined city holds the weapon of Daegen Lok's vision?",
+   "q": "What did Daegen Lok's vision in the Chasm show him?",
    "c": [
-    "Kaleth",
-    "Anil Kesh",
-    "Padawan Kesh",
-    "Bogan's citadel"
+    "A dark army wielding flaming blades",
+    "Tython's moons falling from the sky",
+    "A Tho Yor rising from the Abyss",
+    "Ashla eclipsing Bogan forever"
    ],
    "a": 0
   },
@@ -16882,7 +16882,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Which former exile's ambition turns him against Tython's defenders?",
+   "q": "Which former exile is brought back from Bogan to serve as a Je'daii general?",
    "c": [
     "Daegen Lok",
     "Ters Sendon",
@@ -16939,9 +16939,9 @@ window.SWQUIZ = {
   },
   {
    "d": 1,
-   "q": "After whose defeat are the castaways stranded?",
+   "q": "During whose war was the Omen stranded on Kesh?",
    "c": [
-    "Naga Sadow's, at the end of the Great Hyperspace War",
+    "Naga Sadow's, in the Great Hyperspace War",
     "Exar Kun's, at the close of the Great Sith War",
     "Darth Bane's, in the aftermath of the Ruusan campaign",
     "Marka Ragnos's, in the war over his succession"
@@ -19480,7 +19480,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Which trilogy of standalone novels does it belong to?",
+   "q": "Which series of standalone novels does it belong to?",
    "c": [
     "Empire and Rebellion",
     "The Han Solo Trilogy",
@@ -19730,7 +19730,7 @@ window.SWQUIZ = {
    "d": 1,
    "q": "Which weapon does Kyle Katarn finally take up in this game?",
    "c": [
-    "His father's lightsaber",
+    "A saber his father left",
     "A bowcaster",
     "The Sun Crusher",
     "A Dark Trooper suit"
