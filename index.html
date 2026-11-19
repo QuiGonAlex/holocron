@@ -981,7 +981,7 @@
     var m=n.match||{},out=[];
     DATA.forEach(function(era){era.items.forEach(function(it){
       var hit=false;
-      if(m.eras&&m.eras.indexOf(era.era)>=0&&!(m.notSeries&&m.notSeries.indexOf(it.series)>=0))hit=true;
+      if(m.eras&&m.eras.indexOf(era.era)>=0&&!(m.notSeries&&m.notSeries.indexOf(it.series)>=0)&&!(m.notIds&&m.notIds.indexOf(it.id)>=0))hit=true;
       if(!hit&&m.series&&m.series.indexOf(it.series)>=0)hit=true;
       if(!hit&&m.ids&&m.ids.indexOf(it.id)>=0)hit=true;
       if(hit)out.push(it);});});
@@ -1653,7 +1653,10 @@
       if(B.col<=A.col){x1=nx(A)+NW/2;y1=(B.lane>=A.lane)?ny(A)+NH:ny(A);x2=nx(B)+NW/2;y2=(B.lane>=A.lane)?ny(B):ny(B)+NH;}
       var mx=(x1+x2)/2;
       svg+='<path class="flow-edge'+(e.dashed?' dashed':'')+'" d="M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2+'"/>';
-      if(e.label)svg+='<text class="flow-elabel" x="'+((x1+x2)/2)+'" y="'+(Math.min(y1,y2)+Math.abs(y2-y1)/2-6)+'" text-anchor="middle">'+esc(e.label)+'</text>';
+      /* A same-row edge only has the 28px gap between two nodes, and the nodes
+         paint over it; lift its label above the row so it is readable. */
+      var ly=(Math.abs(y2-y1)<1)?ny(A)-6:Math.min(y1,y2)+Math.abs(y2-y1)/2-6;
+      if(e.label)svg+='<text class="flow-elabel" x="'+((x1+x2)/2)+'" y="'+ly+'" text-anchor="middle">'+esc(e.label)+'</text>';
     });
     F.nodes.forEach(function(n){
       var x=nx(n),y=ny(n);

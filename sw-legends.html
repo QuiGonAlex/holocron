@@ -47428,7 +47428,8 @@ window.SWFLOW = {
       "Republic Commando",
       "Imperial Commando",
       "Coruscant Nights",
-      "The Force Unleashed"
+      "The Force Unleashed",
+      "Darth Bane"
      ]
     }
    },
@@ -47522,10 +47523,10 @@ window.SWFLOW = {
     "to": "tor"
    },
    {
-    "from": "kotor",
+    "from": "totj",
     "to": "lost",
     "dashed": true,
-    "label": "a lost sleeper ship"
+    "label": "the Omen, stranded on Kesh"
    },
    {
     "from": "tor",
@@ -47653,6 +47654,10 @@ window.SWFLOW = {
     "match": {
      "eras": [
       "Reign of the Empire"
+     ],
+     "notIds": [
+      "c-thrawn-ascendancy",
+      "c-thrawn"
      ]
     }
    },
@@ -47664,6 +47669,10 @@ window.SWFLOW = {
     "match": {
      "eras": [
       "Age of Rebellion"
+     ],
+     "notIds": [
+      "c-thrawn-alliances",
+      "c-thrawn-treason"
      ]
     }
    },
@@ -47707,7 +47716,7 @@ window.SWFLOW = {
    {
     "from": "hr13",
     "to": "acolyte",
-    "label": "a century of quiet"
+    "label": "half a century of quiet"
    },
    {
     "from": "acolyte",
@@ -122225,7 +122234,7 @@ window.SWUSER = {};
     var m=n.match||{},out=[];
     DATA.forEach(function(era){era.items.forEach(function(it){
       var hit=false;
-      if(m.eras&&m.eras.indexOf(era.era)>=0&&!(m.notSeries&&m.notSeries.indexOf(it.series)>=0))hit=true;
+      if(m.eras&&m.eras.indexOf(era.era)>=0&&!(m.notSeries&&m.notSeries.indexOf(it.series)>=0)&&!(m.notIds&&m.notIds.indexOf(it.id)>=0))hit=true;
       if(!hit&&m.series&&m.series.indexOf(it.series)>=0)hit=true;
       if(!hit&&m.ids&&m.ids.indexOf(it.id)>=0)hit=true;
       if(hit)out.push(it);});});
@@ -122897,7 +122906,10 @@ window.SWUSER = {};
       if(B.col<=A.col){x1=nx(A)+NW/2;y1=(B.lane>=A.lane)?ny(A)+NH:ny(A);x2=nx(B)+NW/2;y2=(B.lane>=A.lane)?ny(B):ny(B)+NH;}
       var mx=(x1+x2)/2;
       svg+='<path class="flow-edge'+(e.dashed?' dashed':'')+'" d="M'+x1+' '+y1+' C'+mx+' '+y1+' '+mx+' '+y2+' '+x2+' '+y2+'"/>';
-      if(e.label)svg+='<text class="flow-elabel" x="'+((x1+x2)/2)+'" y="'+(Math.min(y1,y2)+Math.abs(y2-y1)/2-6)+'" text-anchor="middle">'+esc(e.label)+'</text>';
+      /* A same-row edge only has the 28px gap between two nodes, and the nodes
+         paint over it; lift its label above the row so it is readable. */
+      var ly=(Math.abs(y2-y1)<1)?ny(A)-6:Math.min(y1,y2)+Math.abs(y2-y1)/2-6;
+      if(e.label)svg+='<text class="flow-elabel" x="'+((x1+x2)/2)+'" y="'+ly+'" text-anchor="middle">'+esc(e.label)+'</text>';
     });
     F.nodes.forEach(function(n){
       var x=nx(n),y=ny(n);

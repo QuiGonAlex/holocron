@@ -105,7 +105,8 @@ window.SWFLOW = {
       "Republic Commando",
       "Imperial Commando",
       "Coruscant Nights",
-      "The Force Unleashed"
+      "The Force Unleashed",
+      "Darth Bane"
      ]
     }
    },
@@ -199,10 +200,10 @@ window.SWFLOW = {
     "to": "tor"
    },
    {
-    "from": "kotor",
+    "from": "totj",
     "to": "lost",
     "dashed": true,
-    "label": "a lost sleeper ship"
+    "label": "the Omen, stranded on Kesh"
    },
    {
     "from": "tor",
@@ -330,6 +331,10 @@ window.SWFLOW = {
     "match": {
      "eras": [
       "Reign of the Empire"
+     ],
+     "notIds": [
+      "c-thrawn-ascendancy",
+      "c-thrawn"
      ]
     }
    },
@@ -341,6 +346,10 @@ window.SWFLOW = {
     "match": {
      "eras": [
       "Age of Rebellion"
+     ],
+     "notIds": [
+      "c-thrawn-alliances",
+      "c-thrawn-treason"
      ]
     }
    },
@@ -384,7 +393,7 @@ window.SWFLOW = {
    {
     "from": "hr13",
     "to": "acolyte",
-    "label": "a century of quiet"
+    "label": "half a century of quiet"
    },
    {
     "from": "acolyte",

@@ -285,5 +285,28 @@ ok('atlas layer populated',(G.atlas||[]).length>6000,(G.atlas||[]).length+' syst
   ok('source-weak.json names real books and states its own coverage limit',okj,why);
 }
 
+/* 24. Every catalogue entry lands in exactly ONE flow node of its edition,
+   so the node meters neither drop nor double-count a work. Runs the app's own
+   flowResolve, extracted from index.html, rather than a copy of its rules.
+   Side lanes (Republic Commando, Dark Times, the canon Thrawn thread) must be
+   excluded from their era node with notSeries / notIds (audit-28 found
+   Dynasty of Evil and the four canon Thrawn novels counted twice). */
+{
+  const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+  const m=html.match(/function flowResolve\(n\)\{[\s\S]*?return out;\s*\}/);
+  const bad=[];
+  if(!m)bad.push('flowResolve not found in index.html');
+  else (D.editions||[]).forEach(ed=>{
+    const resolve=new Function('DATA','return '+m[0])(ed.eras);
+    const count=new Map();
+    (F[ed.key].nodes||[]).filter(n=>!n.note).forEach(n=>
+      resolve(n).forEach(it=>count.set(it,(count.get(it)||[]).concat(n.id))));
+    ed.eras.forEach(era=>era.items.forEach(it=>{
+      const c=count.get(it)||[];
+      if(c.length!==1)bad.push(ed.key+': '+it.t+' in '+(c.length?c.join('+'):'no node'));}));
+  });
+  ok('every catalogue entry sits in exactly one flow node',bad.length===0,bad.slice(0,4).join('; '));
+}
+
 console.log('\n'+pass+' passed, '+fail+' failed');
 process.exit(fail?1:0);

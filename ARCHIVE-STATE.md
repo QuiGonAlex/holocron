@@ -28,7 +28,7 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
 - `data.js` — the catalogue, **533 entries** (366 Legends / 167 Canon).
 - `paths.js` — 20 curated journeys, 195 annotated stops. **The heart**, and
   as of audit-24 fully audited (17 defects) and gated by `path-apply.js`.
-- `flow.js` — 22 saga nodes, the continuity map.
+- `flow.js` — 22 saga nodes, the continuity map; every entry sits in exactly one node (test 24).
 - `planets.js` — the gazetteer: **621 curated places**, a **6,168-system atlas
   base layer**, **91 citation aliases**, 7 hyperlanes. Prose is 100% marked
   verified, but audit-24 re-audited 306 of those records adversarially and
@@ -277,11 +277,20 @@ doubts live only there.
    the residue: unconfirmed details and month-level date splits.
 3. ~~Quiz factual pass~~ done at audit-27. Next: settle the doubts listed
    there, then give the 716 unverified a second, narrower pass.
-4. **Flow node prose** — 22 nodes, never audited.
+4. ~~Flow node prose~~ done (audit-28 side task): labels and edge
+   labels checked against the catalogue's own spans. Fixed: the Lost
+   Tribe edge came from KOTOR and called the Omen a "sleeper ship" (it
+   now comes from Tales of the Jedi: "the Omen, stranded on Kesh");
+   "a century of quiet" became "half a century" (the High Republic node
+   ends 200 BBY, the Acolyte node starts c. 150 BBY); Dynasty of Evil and
+   the four canon Thrawn novels were each counted in two nodes. The
+   matcher gained `notIds`, test 24 asserts one node per entry (suite
+   32 -> 33), and same-row edge labels are drawn above the row because
+   the nodes were painting over them.
 5. **Catalogue *Hiding from the Dark*** the moment a year is pinned (Alex
    chose to wait; evidence staged in `data/forthcoming.json`), then Edge of
    the Abyss (9/15), Star Pilots (10/6, `k=ref`), Twin Crossroads (2027-04-06).
-6. **Grow `test/run.js`** past 31 toward the lost 66.
+6. **Grow `test/run.js`** past 33 toward the lost 66.
 7. **User progress** — `user-data.js` is still a stub; Alex can export his
    real one from the app if his browser still holds it.
 8. **`aeta` expiries**: the X-Wing pair is done. Choices of One is due
