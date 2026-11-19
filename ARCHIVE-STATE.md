@@ -308,14 +308,48 @@ audit-27's).
   the catalogue, so the series is listed twice. That predates this
   audit and was left alone.
 
+## Audit-29: second pass on the unverified quiz questions (2026-11-19)
+
+The 610 questions audit-27 left UNVERIFIED (minus those audit-28 had
+settled) went to six Sonnet agents under `data/audit-29/BRIEF.md`, told
+to find a page for the specific detail and to watch for facts borrowed
+from another book in the series. Four agents hit WebFetch's hourly
+limit; the 196 questions they never reached went to three rerun agents
+told to wait out the limit (`rerun-N`). Every batch was hand-reviewed.
+**388 confirmed, 32 fixed (28 by agents, 4 by the reviewer), 194 still
+unverified.** The residue is mostly interpretive ("what does the novel
+argue"); those are listed per batch in `data/audit-29/*/weak.json`.
+
+- **Notable fixes:** the Imperial Handbook's foreword is Palpatine's
+  (the old Palpatine distractor was the true answer); Vader's Quest
+  credited the Emperor's "son of Skywalker" line to Vader; Life Debt's
+  key "That she is the mask" was nonsense; Luminara's sand-swirl vs
+  Barriss's acrobatics on Ansion; Oron Kira, not Galia, holds Onderon's
+  throne; Nick Rostu was Mace's aide, not Luke's; Ro ends in isolation.
+- **Reviewer overrides of agent fixes:** the Essential Atlas key (the
+  agent swapped one incomplete region list for another; now "Concentric
+  regions, from the Deep Core out to the Unknown Regions").
+- **Leaks:** five agent rewrites named sibling answers and were reworded
+  back. Leakcheck ends at 297 of 300.
+- **Open side questions:** `imperialhandbook` is filed Legends but the
+  book is the 2015 Becker & Mayer handbook (canon by the archive's own
+  date rule? unchecked); `cloakdeception[8]` asks about Maul's ship but
+  Maul does not appear in Cloak of Deception; possibly-wrong keys
+  balancepoint[9], riptide[6], deathstar[2] (Lemelisk is "mentioned
+  only" in the 2007 novel), darkempire[8], hrquesthidden[8].
+- **Tooling note:** the `doubts` field for UNVERIFIED items was empty
+  because audit-27's agents wrote no finding for them; harmless.
+
 ## Next, in priority order
 
 1. **Decide Friends Like These** (2016 or 2017) and the Live-Action
    Adventures `system` field; both need Alex.
 2. ~~Sourcebooks full pass~~ done at audit-26. The 111 weak records are
    the residue: unconfirmed details and month-level date splits.
-3. ~~Quiz factual pass~~ done at audit-27, doubts settled at audit-28.
-   Next: the 716 unverified questions, a second narrower pass.
+3. ~~Quiz factual pass~~ done at audit-27, doubts settled at audit-28,
+   unverified given a second pass at audit-29. What is left (194, mostly
+   interpretive) wants a human reader or the books themselves, not more
+   web fetches.
 4. ~~Flow node prose~~ done (audit-28 side task): labels and edge
    labels checked against the catalogue's own spans. Fixed: the Lost
    Tribe edge came from KOTOR and called the Omen a "sleeper ship" (it
