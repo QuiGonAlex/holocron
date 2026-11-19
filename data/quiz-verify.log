@@ -202,3 +202,28 @@ bf2[1]  AMBIGUOUS
     -> Operation: Cinder | Order 66's echo | The Ravager directive | Project Stardust   (answer slot 0)
     Distractor 'The Contingency's fleet burn - Cinder is its blade' itself names Operation Cinder as the operation, so it is also arguably correct. Replaced with a false option.
     https://en.wikipedia.org/wiki/Star_Wars_Battlefront_II_(2017_video_game)
+cwfilm[6]  FALSE_STEM
+    q: Which Sith assassin duels Anakin and Ahsoka on Teth?
+    -> Which Sith assassin duels Obi-Wan Kenobi at the monastery on Teth?
+    Stem says Ventress duels Anakin and Ahsoka on Teth. In the released film Obi-Wan fights Ventress at length in the monastery (Ahsoka only briefly crosses blades); an Anakin-Ventress duel exists only as a deleted scene. Wikipedia likewise says Obi-Wan dueled Ventress at the monastery.
+    https://starwars.archivum.wiki/article/Battle_of_Teth
+lastshot[7]  WRONG
+    c: Through what remains of her, integrated into the Falcon | As a hologram Lando keeps and talks to on the bad nights | As a new chassis Lando has had built for her on Bespin | As a voice in Lando's head that he cannot explain
+    -> As Lando's droid co-pilot in the novel's flashback thread | As a hologram Lando keeps and talks to on the bad nights | As a new chassis Lando has had built for her on Bespin | As a voice in Lando's head that he cannot explain   (answer slot 0)
+    Keyed answer says L3 appears only as remains integrated into the Falcon. TV Tropes says L3-37 appears in person in the past storyline, flying the Millennium Falcon as Lando's droid co-pilot on his first attempt to claim the Phylanx transmitter.
+    https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsLastShot
+bobafett[2]  FALSE_STEM
+    q: Who saved Fett after the Sarlacc, in the flashbacks?
+    -> Who takes Fett captive after his escape from the Sarlacc, in the flashbacks?
+    Nobody "saves" Fett after the Sarlacc: he escapes by himself, Jawas strip his armor and leave him for dead, and Tusken Raiders then capture him. The keyed answer (Tuskens) fits "takes captive", not "saved".
+    https://en.wikipedia.org/wiki/The_Book_of_Boba_Fett
+ageofresistance[7]  WRONG
+    c: Heroes in one wave, villains in another | One hero and one villain in each issue | By trilogy, one issue per film | One long arc broken into six issues
+    -> Alternating hero and villain issues | One hero and one villain in each issue | By trilogy, one issue per film | One long arc broken into six issues   (answer slot 0)
+    Keyed "heroes in one wave, villains in another" is false for the issues: they were released alternating hero/villain (Finn, Phasma, Poe, Hux, Rose, Snoke, Rey, Kylo Ren). Only the trade collections split Heroes and Villains.
+    https://starwars.fandom.com/wiki/Star_Wars:_Age_of_Resistance
+rebellioncomic[8]  FALSE_STEM
+    q: Which writer scripted the series?
+    -> Which writer scripted Rebellion's opening arc, My Brother, My Enemy?
+    Rob Williams did not script the whole series: the Small Victories arc (issues #11-14) was written by Jeremy Barlow per Dark Horse. Wikipedia credits Rob Williams for the opening arcs (My Brother, My Enemy; The Ahakista Gambit).
+    https://www.darkhorse.com/books/15-307/star-wars-rebellion-vol-3-small-victories-tpb

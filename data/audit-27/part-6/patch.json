@@ -1,0 +1,39 @@
+{
+ "cwfilm": {
+  "6": {
+   "q": "Which Sith assassin duels Obi-Wan Kenobi at the monastery on Teth?"
+  }
+ },
+ "lastshot": {
+  "7": {
+   "c": [
+    "As Lando's droid co-pilot in the novel's flashback thread",
+    "As a hologram Lando keeps and talks to on the bad nights",
+    "As a new chassis Lando has had built for her on Bespin",
+    "As a voice in Lando's head that he cannot explain"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "bobafett": {
+  "2": {
+   "q": "Who takes Fett captive after his escape from the Sarlacc, in the flashbacks?"
+  }
+ },
+ "ageofresistance": {
+  "7": {
+   "c": [
+    "Alternating hero and villain issues",
+    "One hero and one villain in each issue",
+    "By trilogy, one issue per film",
+    "One long arc broken into six issues"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "rebellioncomic": {
+  "8": {
+   "q": "Which writer scripted Rebellion's opening arc, My Brother, My Enemy?"
+  }
+ }
+}

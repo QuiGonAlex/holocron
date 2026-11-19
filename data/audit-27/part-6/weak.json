@@ -1,0 +1,98 @@
+[
+ {
+  "qid": "queensperil",
+  "i": 5,
+  "why": "Fetched Queen's Peril summaries do not give Eirtae any specialty (only Rabe's forger past and Yane's code plan are described); the 'slicer and communications expert' attribution may belong to another handmaiden.",
+  "source": "https://starwars.fandom.com/wiki/Queen%27s_Peril"
+ },
+ {
+  "qid": "queensshadow",
+  "i": 8,
+  "why": "Mina Bonteri does appear in Queen's Shadow, but as a Republic critic whom Padme ends up alienating by siding with Bail and Mon Mothma; nothing fetched confirms she is the one who tells Padme to make allies.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsQueensShadow"
+ },
+ {
+  "qid": "queenshope",
+  "i": 4,
+  "why": "In Queen's Hope Padme runs a secret mission for Bail Organa and Mon Mothma; the Delegation of 2000 is a later (ROTS-era) body, so 'the bloc that will become' it is an extrapolation not confirmed by the summary.",
+  "source": "https://starwars.fandom.com/wiki/Queen%27s_Hope"
+ },
+ {
+  "qid": "vadercomic",
+  "i": 0,
+  "why": "Stem says Marvel's Darth Vader series cover 'the years around and after A New Hope', but the 2017 Soule series (and this catalogue entry, 19 BBY) starts moments after Revenge of the Sith; the keyed era is only true for the 2015 and 2020 series.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/DarthVaderDarkLordOfTheSith"
+ },
+ {
+  "qid": "inquisitorred",
+  "i": 1,
+  "why": "Archivum summary says Iskat's faith erodes during the Clone Wars (she kills at Geonosis with satisfaction, a review says she left Tualon for dead at Order 66), so calling Order 66 the event that 'begins her fall' looks inaccurate.",
+  "source": "https://starwars.archivum.wiki/article/Inquisitor:_Rise_of_the_Red_Blade"
+ },
+ {
+  "qid": "inquisitorred",
+  "i": 9,
+  "why": "Neither fetched summary identifies Iskat's mother; a 'Feyra' who abandons a child is mentioned but not confirmed as her mother, and the review highlights a Sith artifact; the keyed 'artifact and heritage the Order kept from her' could not be confirmed.",
+  "source": "https://mynockmanor.com/review-inquisitor-rise-of-the-red-blade"
+ },
+ {
+  "qid": "talesunderworld",
+  "i": 8,
+  "why": "Bane's three episodes run from his childhood on Duro to an adult return and a final episode 'years later' after his release; no in-universe dates are given, so 'across decades before the prequels' is unconfirmed.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_of_the_Underworld"
+ },
+ {
+  "qid": "mostwanted",
+  "i": 5,
+  "why": "Archivum says the plot starts when an auction job collapses and the White Worms seek retribution for the failure; nothing says they are blamed for a theft they did not commit.",
+  "source": "https://starwars.archivum.wiki/article/Most_Wanted"
+ },
+ {
+  "qid": "mostwanted",
+  "i": 6,
+  "why": "Archivum names Tsuulo only as someone Han and Qi'ra seek help from (later shot by the Kaldana); it does not call Tsuulo a slicer or say he joins them on the run.",
+  "source": "https://starwars.archivum.wiki/article/Most_Wanted"
+ },
+ {
+  "qid": "ageofrebellion",
+  "i": 2,
+  "why": "Lando Calrissian also had an Age of Rebellion one-shot, and the issue themes were not confirmed; 'what he owes his friends' could arguably describe Lando's issue too.",
+  "source": "https://www.flickeringmyth.com/2019/01/marvel-announces-star-wars-age-of-rebellion-titles/"
+ },
+ {
+  "qid": "twilightcompany",
+  "i": 4,
+  "why": "Archivum says Chalis's expertise is Imperial logistics and the supply system (learned from Count Vidian), not 'economics'; suggest changing c[0] to 'Imperial logistics'.",
+  "source": "https://starwars.archivum.wiki/article/Battlefront:_Twilight_Company"
+ },
+ {
+  "qid": "ageofresistance",
+  "i": 5,
+  "why": "Supreme Leader Snoke also had an Age of Resistance one-shot, and no issue content was fetched; whether Hux's issue (and not Snoke's) is the one built on the Kylo Ren rivalry is unconfirmed.",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Age_of_Resistance"
+ },
+ {
+  "qid": "resistancereborn",
+  "i": 5,
+  "why": "Wikipedia says Casterfo is held as a political prisoner in the Corellian shipyards; he was jailed after Bloodline's events, years before the Hosnian Prime destruction, so 'imprisoned since the Senate's fall' may misdate it.",
+  "source": "https://en.wikipedia.org/wiki/Resistance_Reborn"
+ },
+ {
+  "qid": "rebellioncomic",
+  "i": 7,
+  "why": "Wikipedia says Sol's actions revealed the Rebel fleet's location to the Empire; nothing fetched says the sleeper plot targeted 'escape and evasion strategies'.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Rebellion_(comics)"
+ },
+ {
+  "qid": "jedistarfighter",
+  "i": 5,
+  "why": "Wikipedia says only that Nym was exiled from his Lok base in the first game; it names no campaign world, so 'Lok's liberation drives the campaign' is unconfirmed for Jedi Starfighter.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Jedi_Starfighter"
+ },
+ {
+  "qid": "jedistarfighter",
+  "i": 8,
+  "why": "Wikipedia calls the threat Captain Toth's 'Hex Missile' weapon without saying whether it is chemical or biological; if it is a bio/chemical agent, the distractor 'bioweapon' could compete with the vague keyed 'superweapon'.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Jedi_Starfighter"
+ }
+]
