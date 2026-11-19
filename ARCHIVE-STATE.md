@@ -25,7 +25,7 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
 
 - `index.html` — the engine (vanilla JS), loads seven data files. Nine views:
   Timeline, Series, A–Z, Paths, Gauntlet, Flow, Map, Audiobooks, Sourcebooks.
-- `data.js` — the catalogue, **533 entries** (366 Legends / 167 Canon).
+- `data.js` — the catalogue, **534 entries** (366 Legends / 168 Canon).
 - `paths.js` — 20 curated journeys, 195 annotated stops. **The heart**, and
   as of audit-24 fully audited (17 defects) and gated by `path-apply.js`.
 - `flow.js` — 22 saga nodes, the continuity map; every entry sits in exactly one node (test 24).
@@ -34,17 +34,18 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
   verified, but audit-24 re-audited 306 of those records adversarially and
   found 33 defects — read `v:1` as "a reviewer signed it off", not "true". Anaxes is a deliberate continuity split: canon at
   R-7/Outer Rim, legends at L-9/Core (`mapg` marks the override).
-- `sources.js` — **229 sourcebooks across 11 lines**, outside the timeline by
+- `sources.js` — **230 sourcebooks across 11 lines**, outside the timeline by
   design.
 - `quizzes.js` — 354 banks, 3,540 questions. Longest-choice exploit scores
   24.0% (chance 25); 296 sibling-answer stem leaks measured, not gated.
-- `data/audio-evidence.json` — the URL behind every audio flag; 1 entry of 533
+- `data/audio-evidence.json` — the URL behind every audio flag; 1 entry of 534
   still unverified. Six `aeta` expiries (2026-11-10/24, 2027-02-02) will fail
   verify on purpose when they pass.
 - `data/forthcoming.json` — what to catalogue next and everything needed to do
   it: **Hiding from the Dark is PUBLISHED (2026-09-01) but uncatalogued —
-  the trackers and the one reviewer who read it disagree about its era**; Edge of the Abyss 2026-09-15; Star Pilots
-  2026-10-06 (ref); Twin Crossroads 2027-04-06.
+  the trackers and the one reviewer who read it disagree about its era**;
+  Twin Crossroads 2027-04-06. Test 25 fails if a record stays here after
+  its title is catalogued.
 - `sw-legends.html` — standalone build. **Never hand-edit** (suite-enforced).
 
 ## Iron workflow
@@ -288,9 +289,14 @@ doubts live only there.
    32 -> 33), and same-row edge labels are drawn above the row because
    the nodes were painting over them.
 5. **Catalogue *Hiding from the Dark*** the moment a year is pinned (Alex
-   chose to wait; evidence staged in `data/forthcoming.json`), then Edge of
-   the Abyss (9/15), Star Pilots (10/6, `k=ref`), Twin Crossroads (2027-04-06).
-6. **Grow `test/run.js`** past 33 toward the lost 66.
+   chose to wait; evidence staged in `data/forthcoming.json`), then Twin
+   Crossroads (2027-04-06). Done 2026-11-18: *Edge of the Abyss* (6 BBY,
+   Reign of the Empire, `orig`, January LaVoy) and *Star Pilots*, which
+   went on the sourcebook shelf beside Kempshall's other in-universe
+   histories, not into the timeline as the old note guessed (new
+   `scripts/source-add.js`, gated through source-apply). Still missing:
+   an IDW *Star Wars Adventures* row (Tibrin, Marquinn).
+6. **Grow `test/run.js`** past 34 toward the lost 66.
 7. **User progress** — `user-data.js` is still a stub; Alex can export his
    real one from the app if his browser still holds it.
 8. **`aeta` expiries**: the X-Wing pair is done. Choices of One is due

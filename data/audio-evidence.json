@@ -328,6 +328,14 @@
   "note": "Random House Audio, full cast led by Orlagh Cassidy with Euan Morton, Marc Thompson, Jonathan Davis, January LaVoy, Saskia Maarleveld, Carol Monda, Robert Petkoff, Rebecca Soler and others, 2019-04-30, format_type=unabridged, 381 min, ASIN 0593102819. This is an audio-first title: the full-cast audio drama was the original edition (2019-04-30) and the printed script book followed in October 2019, so the unabridged recording is the original-release edition, not a re-record. Corroborated incidentally on a second host: OverDrive Thunder (lapl) lists Dooku: Jedi Lost, Cavan Scott, Books on Tape, 04/30/2019, Unabridged, 6h21m. NOT the elc case. Inherited claim was orig; it survives."
  },
  {
+  "id": "c-edge-of-the-abyss",
+  "t": "Edge of the Abyss",
+  "audio": "orig",
+  "src": "https://penguinrandomhouse.com/books/755774/star-wars-edge-of-the-abyss-reign-of-the-empire-by-rebecca-roanhorse",
+  "alt": "https://www.audible.co.uk/pd/B0GTQZRKL5",
+  "note": "Penguin Random House lists an unabridged audiobook download read by January LaVoy, 11 h 44 min, on sale with the hardcover on 15 September 2026; Audible UK carries it (B0GTQZRKL5)."
+ },
+ {
   "id": "c-eye-of-darkness",
   "t": "The High Republic: The Eye of Darkness",
   "audio": "orig",

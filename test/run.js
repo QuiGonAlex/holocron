@@ -308,5 +308,18 @@ ok('atlas layer populated',(G.atlas||[]).length>6000,(G.atlas||[]).length+' syst
   ok('every catalogue entry sits in exactly one flow node',bad.length===0,bad.slice(0,4).join('; '));
 }
 
+/* 25. Nothing waits in forthcoming.json once it is catalogued. The handover
+   file is how a new release gets added; a record left behind after its entry
+   or sourcebook lands invites a second, duplicate entry next session. */
+{
+  const J=JSON.parse(fs.readFileSync(path.join(root,'data/forthcoming.json'),'utf8'));
+  const norm=s=>String(s).toLowerCase().replace(/^star wars:\s*/,'').replace(/^reign of the empire:\s*/,'').replace(/[’']/g,"'").trim();
+  const have=new Set();
+  (D.editions||[]).forEach(ed=>ed.eras.forEach(era=>era.items.forEach(it=>have.add(norm(it.t)))));
+  (S.books||[]).forEach(b=>have.add(norm(b.t)));
+  const dup=J.filter(r=>have.has(norm(r.t))).map(r=>r.t);
+  ok('no forthcoming record is already catalogued',dup.length===0,dup.join(', '));
+}
+
 console.log('\n'+pass+' passed, '+fail+' failed');
 process.exit(fail?1:0);

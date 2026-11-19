@@ -92,8 +92,8 @@ window.SWSOURCES = {
    "name": "In-universe reference",
    "pub": "various",
    "system": null,
-   "span": "2002–2024",
-   "count": 18
+   "span": "2002–2026",
+   "count": 19
   },
   {
    "id": "digital",
@@ -3012,6 +3012,18 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Star_Wars:_The_Secrets_of_the_Clone_Troopers",
    "note": "By Marc Sumerak, illustrated by Alberto Buscicchio; fifth and most recent in the Star Wars Secrets series, released 8 October 2024."
+  },
+  {
+   "id": "star-wars-star-pilots",
+   "t": "Star Wars: Star Pilots",
+   "line": "inuniverse",
+   "pub": "DK",
+   "year": 2026,
+   "scope": "Military history - starfighter pilots of the Galactic Civil War",
+   "syn": "Wedge Antilles narrates an in-universe history of starfighter combat in the Galactic Civil War: the ships, tactics and pilots on both sides, and what flying cost them.",
+   "cont": "canon",
+   "src": "https://www.penguin.com.au/books/star-wars-star-pilots-9780241785164",
+   "note": "By Chris Kempshall, 416 pages. Released 6 October 2026 in the US; the Australian edition is dated 5 January 2027. Shelved beside Kempshall's other in-universe histories rather than in the timeline."
   },
   {
    "id": "star-wars-journeys-beginnings",

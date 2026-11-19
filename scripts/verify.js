@@ -13,7 +13,7 @@ const D=W.SWDATA,P=W.SWPATHS,F=W.SWFLOW,G=W.SWPLACES,SRC=W.SWSOURCES||{lines:[],
 
 console.log('\n=== 1. CATALOG ===');
 const entries=[];D.editions.forEach(e=>e.eras.forEach(er=>er.items.forEach(i=>entries.push({...i,_ed:e.key}))));
-ok('533 entries',entries.length===533,entries.length+' found');
+ok('534 entries',entries.length===534,entries.length+' found');
 ok('every entry has a title and id',entries.every(e=>e.t&&e.id));
 const noSyn=entries.filter(e=>!e.syn||!e.syn.trim());
 ok('no entry missing a synopsis',noSyn.length===0,noSyn.length+' missing');

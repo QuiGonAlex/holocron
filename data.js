@@ -5213,6 +5213,19 @@ window.SWDATA = {
        "syn": "A broken Obi-Wan, hiding on Tatooine, is pulled back into action and a reckoning with Darth Vader. Reuniting McGregor and Christensen.",
        "qid": "obiwan",
        "n": "TV (2022)"
+      },
+      {
+       "id": "c-edge-of-the-abyss",
+       "y": "6 BBY",
+       "t": "Edge of the Abyss",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Thirteen years into the Empire, Mon Mothma and Bail Organa lose ground in the Senate while Saw Gerrera feuds with rival rebels, and a captured partisan's secrets endanger them all.",
+       "series": "Reign of the Empire",
+       "sn": 2,
+       "st": 3,
+       "n": "Trilogy in progress",
+       "asrc": "https://penguinrandomhouse.com/books/755774/star-wars-edge-of-the-abyss-reign-of-the-empire-by-rebecca-roanhorse"
       }
      ]
     },

@@ -15,30 +15,6 @@
   ]
  },
  {
-  "t": "Reign of the Empire: Edge of the Abyss",
-  "author": "Rebecca Roanhorse",
-  "due": "2026-09-15",
-  "status": "forthcoming",
-  "k": "novel",
-  "cont": "canon",
-  "note": "Adult novel, set one year before Andor season 1 (so ~6 BBY, Reign of the Empire) - confirm on publication. Part of the Reign of the Empire trilogy begun with The Mask of Fear (already catalogued, 19 BBY).",
-  "srcs": [
-   "https://spacewizardbooks.substack.com/p/all-the-new-star-wars-books-revealed"
-  ]
- },
- {
-  "t": "Star Pilots",
-  "author": "Chris Kempshall",
-  "due": "2026-10-06",
-  "status": "forthcoming",
-  "k": "ref",
-  "cont": "canon",
-  "note": "In-universe galactic history of starfighter pilots, DK. Same shape as Kempshall's earlier in-universe histories; likely files as k=ref with an em-dash year or a span, like The Jedi Path.",
-  "srcs": [
-   "https://spacewizardbooks.substack.com/p/all-the-new-star-wars-books-revealed"
-  ]
- },
- {
   "t": "Twin Crossroads",
   "author": "Beth Revis",
   "due": "2027-04-06",
