@@ -1,0 +1,68 @@
+[
+ {
+  "qid": "kanancomic",
+  "i": 9,
+  "why": "Fix drops 'chip' because no comic page mentions one; if the bank wants the canon chip explanation it should be tied to The Bad Batch / TCW instead.",
+  "source": "https://starwars.archivum.wiki/article/Kanan_5"
+ },
+ {
+  "qid": "forcewar",
+  "i": 1,
+  "why": "Bank metadata dates Force War at 36,451 BBY but archivum says 25,792 BBY; worth checking the catalogue entry.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Dawn_of_the_Jedi"
+ },
+ {
+  "qid": "mostwanted",
+  "i": 6,
+  "why": "Tsuulo is described as a tech whiz who decrypts data but not literally called a slicer.",
+  "source": "https://starwars.archivum.wiki/article/Tsuulo"
+ },
+ {
+  "qid": "tfu",
+  "i": 8,
+  "why": "Novel page itself does not describe the climax; confirmed from the game's (light side) ending, which the novel adapts.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_The_Force_Unleashed"
+ },
+ {
+  "qid": "crucible",
+  "i": 9,
+  "why": "Mangled-hands injury and enforcer not found on any fetched page; reviews only say Han is tortured via sabacc stakes by the Qreph brothers. Needs the novel text or a detailed Wookieepedia summary.",
+  "source": "https://starwars.archivum.wiki/article/Crucible_(novel)"
+ },
+ {
+  "qid": "talesunderworld",
+  "i": 8,
+  "why": "In-universe dates of Bane's episodes are fan estimates (SoapCentral); no official dating found.",
+  "source": "https://www.soapcentral.com/shows/where-tales-underworld-fit-star-wars-timeline-explained"
+ },
+ {
+  "qid": "lastofthejedi",
+  "i": 7,
+  "why": "Mon Mothma not found in any of the ten book pages checked; Bail Organa confirmed. Consider rewording to 'Bail Organa' alone if no source places Mothma in the series.",
+  "source": "https://starwars.archivum.wiki/article/The_Last_of_the_Jedi:_Master_of_Deception"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 4,
+  "why": "Stem wording 'smuggler-turned-legitimate figure recurs' is loose; support is Karrde in Jade Solitaire plus a mention in Simple Tricks.",
+  "source": "https://starwars.archivum.wiki/article/Jade_Solitaire"
+ },
+ {
+  "qid": "hrmidnight",
+  "i": 5,
+  "why": "Did not verify which other listed names (Sylvestri, Avon, Chancey) are bodyguards in the book.",
+  "source": "https://starwars.fandom.com/wiki/Alys_Ongwa"
+ },
+ {
+  "qid": "empireatwar",
+  "i": 7,
+  "why": "Only Wikipedia checked for the Rebel/Empire difference; no gameplay guide fetched for other Rebel-only abilities.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 9,
+  "why": "Chanath's death is implied, not stated.",
+  "source": "https://starwars.archivum.wiki/article/Lando_5"
+ }
+]

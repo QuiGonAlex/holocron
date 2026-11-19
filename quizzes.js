@@ -1830,7 +1830,7 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "Which shadowy rebel organizer recruits Cassian under the alias Axis?",
+   "q": "Which shadowy rebel organizer, codenamed Axis by the ISB, recruits Cassian?",
    "c": [
     "Luthen Rael",
     "Saw Gerrera",
@@ -7487,9 +7487,9 @@ window.SWQUIZ = {
    "d": 4,
    "q": "What vision drives Jacen's choices from here on?",
    "c": [
-    "A dark man on a throne",
+    "A galaxy at war, with Luke slain by him",
     "Coruscant burning under Vong ships",
-    "Luke dead at Ben's feet",
+    "Tenel Ka dying in his arms",
     "Allana crowned Empress"
    ],
    "a": 0
@@ -8941,7 +8941,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Which Solo family members run rescue sorties into the burning forests?",
+   "q": "Which Solo family members help the Wookiees fight the wildfires on their homeworld?",
    "c": [
     "Han and Leia aboard the Falcon",
     "Jaina Solo and Jagged Fel",
@@ -11282,12 +11282,12 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Who crashes the parley with blades lit?",
+   "q": "Who interrupts the Yoda-Dooku parley at Chateau Malreaux?",
    "c": [
-    "Asajj Ventress",
-    "Grievous",
-    "Durge",
-    "Sora Bulq"
+    "Anakin Skywalker and Obi-Wan",
+    "Grievous and his Magnaguards",
+    "Durge and Sora Bulq",
+    "Mace Windu and Kit Fisto"
    ],
    "a": 0
   },
@@ -16827,7 +16827,7 @@ window.SWQUIZ = {
   },
   {
    "d": 1,
-   "q": "What does the Je'daii Order become by the story's end?",
+   "q": "The Je'daii Order is the forerunner of which later order?",
    "c": [
     "The Jedi Order",
     "The Sith Order",
@@ -16849,7 +16849,7 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "Whose side does Xesh fight on in the war?",
+   "q": "By the end of the war, whose side has Xesh chosen?",
    "c": [
     "Tython's — against his old masters",
     "The Rakata's, as their Force Hound",
@@ -18004,7 +18004,7 @@ window.SWQUIZ = {
    "d": 4,
    "q": "Which Whiplash allies keep the cell alive around the case?",
    "c": [
-    "Laranth Tarak and Den Dhur",
+    "Den Dhur and Dejah Duare",
     "Rahm Kota and Ferus Olin",
     "Bail Organa and Mon Mothma",
     "Nick Rostu, working alone"
@@ -19135,7 +19135,7 @@ window.SWQUIZ = {
    "d": 4,
    "q": "What complicates Mara's mission with the deserters?",
    "c": [
-    "She was sent to execute them",
+    "The governor's family has been kidnapped",
     "They have already joined the Rebels",
     "They are working for Nuso Esva",
     "They take her prisoner on landing"
@@ -22853,7 +22853,7 @@ window.SWQUIZ = {
    "d": 5,
    "q": "Who leads the Ssi-ruuvi return politically?",
    "c": [
-    "A dominant elder using the P'w'eck as a mask",
+    "A mutant Ssi-ruuk using the P'w'eck as a mask",
     "A P'w'eck council that overthrew the Ssi-ruuk",
     "Nom Anor, working the fringe under a false name",
     "Pellaeon, brokering terms from Bastion"
@@ -24601,7 +24601,7 @@ window.SWQUIZ = {
    "d": 3,
    "q": "Who ultimately leads the Jedi Order at the end?",
    "c": [
-    "Luke, restored and unexiled",
+    "Luke, back as Grand Master",
     "Saba, still Grand Master",
     "Jaina Solo as Sword of the Jedi",
     "Corran Horn, named by the Masters"
@@ -26393,7 +26393,7 @@ window.SWQUIZ = {
    "d": 3,
    "q": "What goes wrong to set the plot moving?",
    "c": [
-    "A job collapses and they are blamed for a theft they did not commit",
+    "A job collapses and every faction hunts them for the plans",
     "Han wrecks a stolen speeder in a race and owes the Worms its price",
     "They are ordered to hunt each other down to prove loyalty to Proxima",
     "An Imperial press gang sweeps the den and takes half the scrumrats"
@@ -31455,7 +31455,7 @@ window.SWQUIZ = {
    "d": 4,
    "q": "What can the Rebel player do that the Empire cannot?",
    "c": [
-    "Raid and hide",
+    "Steal technology",
     "Build Death Stars",
     "Recruit Jedi only",
     "Nothing"
@@ -32632,7 +32632,7 @@ window.SWQUIZ = {
    "d": 2,
    "q": "What is straining Obi-Wan's relationship with his master?",
    "c": [
-    "Qui-Gon's distance leaves Obi-Wan certain he is unwanted",
+    "Qui-Gon's love of meditation leaves Obi-Wan restless",
     "Open conflict that nearly ends in drawn blades",
     "A rival Padawan competing hard for Qui-Gon's own limited time",
     "The Council's own doubts about the pairing"
@@ -32641,9 +32641,9 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "What does Obi-Wan do about it?",
+   "q": "When Qui-Gon fails to show up for their planned mission, what does Obi-Wan do?",
    "c": [
-    "Takes an unsanctioned solo trip from an old mission record",
+    "Takes a ship alone to a planet from old Jedi records",
     "Resigns his post and leaves the Jedi Order for good",
     "Complains to Yoda about the assignment",
     "Nothing; he quietly buries the feeling and waits for weeks"
@@ -33223,7 +33223,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which bodyguard to a wealthy family works alongside the Jedi?",
+   "q": "Which bodyguard from a diplomat-protection agency works alongside the Jedi?",
    "c": [
     "Crash",
     "Sylvestri",
@@ -33704,10 +33704,10 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Which Rebels-era relationship frames the flashbacks?",
+   "q": "Which Rebels-era event frames the flashbacks?",
    "c": [
-    "Kanan's teaching of Ezra",
-    "Hera's command of the Ghost",
+    "The Spectres' mission to Kaller",
+    "Ezra's trial on Malachor",
     "Sabine's bond with Ezra",
     "Zeb's feud with Agent Kallus"
    ],
@@ -33717,7 +33717,7 @@ window.SWQUIZ = {
    "d": 5,
    "q": "What does the series argue about the clones?",
    "c": [
-    "That the chip made monsters of men who loved their generals",
+    "That hidden programming made them kill the generals they loved",
     "That they acted freely, and that Grey felt no guilt about it",
     "That Order 66 was a lie the clones invented afterward",
     "That the clones were bred disloyal and simply waited"
@@ -36842,7 +36842,7 @@ window.SWQUIZ = {
    "d": 5,
    "q": "What is the book's in-universe fate?",
    "c": [
-    "Kept in Palpatine's private collection until it is found",
+    "Passed between Sith and Jedi, then hidden until it is found",
     "Sealed in the Temple's holocron vault until Coruscant burns",
     "Carried by Vader aboard the Executor and lost with the ship",
     "Destroyed with Byss when the Emperor's clone fell"
@@ -36855,7 +36855,7 @@ window.SWQUIZ = {
    "c": [
     "The Sith arguing with each other across thousands of years",
     "One unbroken doctrine, handed down without any dispute",
-    "Jedi rebuttals scrawled across every margin and page",
+    "Only Jedi commentary, with no Sith voices at all",
     "The very same conclusions, echoed unchanged for a thousand years"
    ],
    "a": 0

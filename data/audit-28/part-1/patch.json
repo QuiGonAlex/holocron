@@ -1,0 +1,175 @@
+{
+ "kanancomic": {
+  "8": {
+   "q": "Which Rebels-era event frames the flashbacks?",
+   "c": [
+    "The Spectres' mission to Kaller",
+    "Ezra's trial on Malachor",
+    "Sabine's bond with Ezra",
+    "Zeb's feud with Agent Kallus"
+   ],
+   "keepAnswerText": true
+  },
+  "9": {
+   "c": [
+    "That hidden programming made them kill the generals they loved",
+    "That they acted freely, and that Grey felt no guilt about it",
+    "That Order 66 was a lie the clones invented afterward",
+    "That the clones were bred disloyal and simply waited"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "forcewar": {
+  "1": {
+   "q": "The Je'daii Order is the forerunner of which later order?"
+  },
+  "3": {
+   "q": "By the end of the war, whose side has Xesh chosen?"
+  }
+ },
+ "fhrefugee": {
+  "9": {
+   "c": [
+    "A mutant Ssi-ruuk using the P'w'eck as a mask",
+    "A P'w'eck council that overthrew the Ssi-ruuk",
+    "Nom Anor, working the fringe under a false name",
+    "Pellaeon, brokering terms from Bastion"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "mostwanted": {
+  "5": {
+   "c": [
+    "A job collapses and every faction hunts them for the plans",
+    "Han wrecks a stolen speeder in a race and owes the Worms its price",
+    "They are ordered to hunt each other down to prove loyalty to Proxima",
+    "An Imperial press gang sweeps the den and takes half the scrumrats"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "padawan": {
+  "2": {
+   "c": [
+    "Qui-Gon's love of meditation leaves Obi-Wan restless",
+    "Open conflict that nearly ends in drawn blades",
+    "A rival Padawan competing hard for Qui-Gon's own limited time",
+    "The Council's own doubts about the pairing"
+   ],
+   "keepAnswerText": true
+  },
+  "3": {
+   "q": "When Qui-Gon fails to show up for their planned mission, what does Obi-Wan do?",
+   "c": [
+    "Takes a ship alone to a planet from old Jedi records",
+    "Resigns his post and leaves the Jedi Order for good",
+    "Complains to Yoda about the assignment",
+    "Nothing; he quietly buries the feeling and waits for weeks"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "booksith": {
+  "8": {
+   "c": [
+    "Passed between Sith and Jedi, then hidden until it is found",
+    "Sealed in the Temple's holocron vault until Coruscant burns",
+    "Carried by Vader aboard the Executor and lost with the ship",
+    "Destroyed with Byss when the Emperor's clone fell"
+   ],
+   "keepAnswerText": true
+  },
+  "9": {
+   "c": [
+    "The Sith arguing with each other across thousands of years",
+    "One unbroken doctrine, handed down without any dispute",
+    "Only Jedi commentary, with no Sith voices at all",
+    "The very same conclusions, echoed unchanged for a thousand years"
+   ]
+  }
+ },
+ "andor": {
+  "2": {
+   "q": "Which shadowy rebel organizer, codenamed Axis by the ISB, recruits Cassian?"
+  }
+ },
+ "lotfbetrayal": {
+  "7": {
+   "c": [
+    "A galaxy at war, with Luke slain by him",
+    "Coruscant burning under Vong ships",
+    "Tenel Ka dying in his arms",
+    "Allana crowned Empress"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "lotfinferno": {
+  "7": {
+   "q": "Which Solo family members help the Wookiees fight the wildfires on Kashyyyk?"
+  }
+ },
+ "yodadr": {
+  "6": {
+   "q": "Who interrupts the Yoda-Dooku parley at Chateau Malreaux?",
+   "c": [
+    "Anakin Skywalker and Obi-Wan",
+    "Grievous and his Magnaguards",
+    "Durge and Sora Bulq",
+    "Mace Windu and Kit Fisto"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "choicesofone": {
+  "7": {
+   "c": [
+    "The governor's family has been kidnapped",
+    "They have already joined the Rebels",
+    "They are working for Nuso Esva",
+    "They take her prisoner on landing"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "streetshadows": {
+  "6": {
+   "c": [
+    "Den Dhur and Dejah Duare",
+    "Rahm Kota and Ferus Olin",
+    "Bail Organa and Mon Mothma",
+    "Nick Rostu, working alone"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "fotjapocalypse": {
+  "5": {
+   "c": [
+    "Luke, back as Grand Master",
+    "Saba, still Grand Master",
+    "Jaina Solo as Sword of the Jedi",
+    "Corran Horn, named by the Masters"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "hrmidnight": {
+  "5": {
+   "q": "Which Corellian bodyguard from a diplomat-protection agency works alongside the Jedi?"
+  }
+ },
+ "empireatwar": {
+  "7": {
+   "c": [
+    "Steal technology",
+    "Build Death Stars",
+    "Recruit Jedi only",
+    "Nothing"
+   ],
+   "keepAnswerText": true
+  }
+ }
+}

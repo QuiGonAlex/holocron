@@ -1,0 +1,412 @@
+[
+ {
+  "qid": "kanancomic",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Grey page: Grey carries out Order 66 ('programmed with an unwavering compulsion'), shoots Billaba, then later realizes his free will was suppressed, questions why the clones obeyed, and sacrifices his own life for Caleb. Kanan 5 has him express remorse and say he acted 'as if under a spell'. So 'obeys, and it destroys him' fits; 'feels nothing' is contradicted.",
+  "source": "https://starwars.archivum.wiki/article/grey_(clone_trooper)"
+ },
+ {
+  "qid": "kanancomic",
+  "i": 8,
+  "verdict": "WRONG",
+  "finding": "Kanan 1 and TV Tropes: the frame is the Ghost crew's supply mission to Kaller (Hera leads, Kanan reacts to the destination); Dork Side says Kanan narrates and Ezra is not the narrator; Kanan 6 and 12 never show Kanan teaching Ezra. 'Kanan's teaching of Ezra' is unsupported and 'Hera's command' also fits the mission, so the item is reframed on the Kaller mission.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/Kanan",
+  "set": {
+   "q": "Which Rebels-era event frames the flashbacks?",
+   "c": [
+    "The Spectres' mission to Kaller",
+    "Ezra's trial on Malachor",
+    "Sabine's bond with Ezra",
+    "Zeb's feud with Agent Kallus"
+   ]
+  }
+ },
+ {
+  "qid": "kanancomic",
+  "i": 9,
+  "verdict": "WRONG",
+  "finding": "Neither Kanan 2, Kanan 5, TV Tropes nor the Grey page mentions an inhibitor chip. They say Grey acted 'as if under a spell' and had 'secret programming' that suppressed his free will, and the clones had loved their Jedi. The key's 'chip' attributes a mechanism the comic does not name, so it is reworded to the programming idea the pages do support.",
+  "source": "https://starwars.archivum.wiki/article/Kanan_5",
+  "set": {
+   "c": [
+    "That hidden programming made them kill the generals they loved",
+    "That they acted freely, and that Grey felt no guilt about it",
+    "That Order 66 was a lie the clones invented afterward",
+    "That the clones were bred disloyal and simply waited"
+   ]
+  }
+ },
+ {
+  "qid": "forcewar",
+  "i": 1,
+  "verdict": "FALSE_STEM",
+  "finding": "Archivum Dawn of the Jedi page: Force War is set 25,792 BBY, the series ends with the Je'daii still on Tython, and the founding of the Jedi Order happens outside the series (Je'daii Order page: the Jedi Order replaced it around 25,783 BBY). The Je'daii are the 'forerunners' of the Jedi, so 'becomes by the story's end' is false; reworded to forerunner.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Dawn_of_the_Jedi",
+  "set": {
+   "q": "The Je'daii Order is the forerunner of which later order?"
+  }
+ },
+ {
+  "qid": "forcewar",
+  "i": 3,
+  "verdict": "AMBIGUOUS",
+  "finding": "Force War page: Xesh first fights with the Je'daii, is then restored as Skal'nas's Force Hound and stands with the Rakata at the Second Battle of Tython, and finally kills Skal'nas and declares himself Tau, staying with Koda. The 'Rakata's Force Hound' distractor is true for part of the war, so the stem is narrowed to where he ends up.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Dawn_of_the_Jedi:_Force_War",
+  "set": {
+   "q": "By the end of the war, whose side has Xesh chosen?"
+  }
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Chiss Expansionary Defense Fleet page lists 'Chiss Expansionary Defense Fleet' and 'Expansionary Defense Fleet' as names, and cites Refugee under that name. Refugee has a CEDF patrol under Commander Irolia intercept Luke's group and direct them to Csilla for permission to enter Chiss space. Key wording is valid.",
+  "source": "https://starwars.archivum.wiki/article/Chiss_Expansionary_Defense_Fleet"
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 9,
+  "verdict": "WRONG",
+  "finding": "Archivum Keeramak page: the Keeramak is a mutant Ssi-ruuk (not an elder; it rivals the Elders' Council) who plans to retake Bakura using a false claim that the Imperium fell to P'w'ecks, and is later killed by the P'w'eck Lwothin. TheForce.net review: the return is led by the Keeramak, disguised as the P'w'eck Emancipation Movement. 'Mask' is right, 'dominant elder' is wrong.",
+  "source": "https://www.theforce.net/books/reviews/r_refugee.asp",
+  "set": {
+   "c": [
+    "A mutant Ssi-ruuk using the P'w'eck as a mask",
+    "A P'w'eck council that overthrew the Ssi-ruuk",
+    "Nom Anor, working the fringe under a false name",
+    "Pellaeon, brokering terms from Bastion"
+   ]
+  }
+ },
+ {
+  "qid": "mostwanted",
+  "i": 5,
+  "verdict": "WRONG",
+  "finding": "Archivum and Fandom plot summaries: the plot starts when the auction job collapses and the Kaldana seize the plans, Han ends up holding them, and the White Worms, Kaldana, Droid Gotra and Empire all pursue Han and Qi'ra. No page says they are blamed for a theft they did not commit. Key reworded to what the pages state.",
+  "source": "https://starwars.archivum.wiki/article/Most_Wanted",
+  "set": {
+   "c": [
+    "A job collapses and every faction hunts them for the plans",
+    "Han wrecks a stolen speeder in a race and owes the Worms its price",
+    "They are ordered to hunt each other down to prove loyalty to Proxima",
+    "An Imperial press gang sweeps the den and takes half the scrumrats"
+   ]
+  }
+ },
+ {
+  "qid": "mostwanted",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Tsuulo page: a Rodian White Worms scrumrat who decrypted the datacube and used his datapad to help repair TD-H4, joins Han and Qi'ra on the run and is shot dead during the Kaldana betrayal. Retrozap calls him a Rodian technology whiz who escapes the sewers with them. He is not literally labelled 'slicer', but the description (decrypting data) fits.",
+  "source": "https://starwars.archivum.wiki/article/Tsuulo"
+ },
+ {
+  "qid": "padawan",
+  "i": 2,
+  "verdict": "WRONG",
+  "finding": "Kirkus: Qui-Gon mostly wants to meditate and the harder Obi-Wan tries to follow his guidance the more distant he feels from his purpose and the Force. Dork Side: Obi-Wan chafes at constant meditation. Archivum blurb: 'too much meditation, not enough action'. None says Qui-Gon's distance makes Obi-Wan certain he is unwanted, so the key is reworded to the strain the pages describe.",
+  "source": "https://kirkusreviews.com/book-reviews/kiersten-white/padawan",
+  "set": {
+   "c": [
+    "Qui-Gon's love of meditation leaves Obi-Wan restless",
+    "Open conflict that nearly ends in drawn blades",
+    "A rival Padawan competing hard for Qui-Gon's own limited time",
+    "The Council's own doubts about the pairing"
+   ]
+  }
+ },
+ {
+  "qid": "padawan",
+  "i": 3,
+  "verdict": "NOT_STANDALONE",
+  "finding": "'About it' refers to the previous question's strain, so the stem fails alone. Content is supported: Qui-Gon does not appear for the planned departure, and Obi-Wan takes the ship and goes alone to a planet listed in the Jedi records by a Wayseeker (Kirkus, Dork Side, Archivum blurb). 'Old mission record' is replaced by 'old Jedi records'.",
+  "source": "https://dorksideoftheforce.com/2022/07/26/review-padawan-fun-obi-wan-kenobi-story-adventure-self-discovery/",
+  "set": {
+   "q": "When Qui-Gon fails to show up for their planned mission, what does Obi-Wan do?",
+   "c": [
+    "Takes a ship alone to a planet from old Jedi records",
+    "Resigns his post and leaves the Jedi Order for good",
+    "Complains to Yoda about the assignment",
+    "Nothing; he quietly buries the feeling and waits for weeks"
+   ]
+  }
+ },
+ {
+  "qid": "booksith",
+  "i": 8,
+  "verdict": "WRONG",
+  "finding": "Wookieepedia: Sidious gathered the five surviving Sith texts and wrote a sixth; the texts were then passed among Sith and Jedi (annotated by Vader, Yoda, Windu, Vos, Luke) and the collection remained hidden, 'existing as legend only', until found. Nothing says it sat in Palpatine's private collection. Key reworded.",
+  "source": "https://starwars.fandom.com/wiki/Book_of_Sith:_Secrets_from_the_Dark_Side",
+  "set": {
+   "c": [
+    "Passed between Sith and Jedi, then hidden until it is found",
+    "Sealed in the Temple's holocron vault until Coruscant burns",
+    "Carried by Vader aboard the Executor and lost with the ship",
+    "Destroyed with Byss when the Emperor's clone fell"
+   ]
+  }
+ },
+ {
+  "qid": "booksith",
+  "i": 9,
+  "verdict": "AMBIGUOUS",
+  "finding": "Wookieepedia: the annotations include Jedi (Yoda, Mace Windu, Quinlan Vos, Luke) writing in the margins, so the 'Jedi rebuttals' distractor is partly true. The Sith texts are annotated by Sidious, Vader and Ventress across the generations, so the key stands. The distractor is replaced by one clearly false (no Sith voices).",
+  "source": "https://starwars.fandom.com/wiki/Book_of_Sith:_Secrets_from_the_Dark_Side",
+  "set": {
+   "c": [
+    "The Sith arguing with each other across thousands of years",
+    "One unbroken doctrine, handed down without any dispute",
+    "Only Jedi commentary, with no Sith voices at all",
+    "The very same conclusions, echoed unchanged for a thousand years"
+   ]
+  }
+ },
+ {
+  "qid": "andor",
+  "i": 2,
+  "verdict": "FALSE_STEM",
+  "finding": "Wikipedia's Andor article: Luthen recruits Cassian as himself on Ferrix (ep. 3 'Reckoning') and sends him on the Aldhani job; 'Axis' is the name Imperial agents (Dedra Meero) give him. Dork Side: Axis is the ISB codename for Luthen. So he does not recruit Cassian 'under the alias Axis'. Luthen remains the answer.",
+  "source": "https://en.wikipedia.org/wiki/Andor_(TV_series)",
+  "set": {
+   "q": "Which shadowy rebel organizer, codenamed Axis by the ISB, recruits Cassian?"
+  }
+ },
+ {
+  "qid": "revan",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum and Wikipedia: Revan is first shot down on Nathema and captured by Nyriss and Scourge, then freed, and the Emperor (Vitiate) places him in a stasis tank and interrogates and tortures him. The Emperor is named Vitiate. The stem is a simplification but true.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_The_Old_Republic:_Revan"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Han Solo Trilogy page (Development section): Crispin got permission to include a brief explanation of Han rescuing Chewbacca from Imperial enslavement, leading to his dismissal and the establishment of a life debt. Distractors are false.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_The_Han_Solo_Trilogy"
+ },
+ {
+  "qid": "tfu",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Force Unleashed game page: Galen Marek rescues Kota, Mon Mothma, Garm Bel Iblis and Bail Organa from the Death Star and sacrifices himself to save the Alliance leaders from Palpatine as they escape; Wikipedia adds he absorbs lightning aimed at Kota so the senators including Bail Organa escape. The novel adapts the game. The novel page itself does not describe the climax.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_The_Force_Unleashed"
+ },
+ {
+  "qid": "lotfbetrayal",
+  "i": 7,
+  "verdict": "WRONG",
+  "finding": "Wikipedia and Archivum Betrayal pages: Jacen's foresight shows that arresting Lumiya leads to endless war in which he is pitted against Luke and kills him, which pushes him toward the Sith. No 'dark man on a throne' vision appears (Allana's white-throne vision is in Invincible). Key reworded; the similar distractor 'Luke dead at Ben's feet' is replaced.",
+  "source": "https://en.wikipedia.org/wiki/Betrayal_(Star_Wars_novel)",
+  "set": {
+   "c": [
+    "A galaxy at war, with Luke slain by him",
+    "Coruscant burning under Vong ships",
+    "Tenel Ka dying in his arms",
+    "Allana crowned Empress"
+   ]
+  }
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 7,
+  "verdict": "FALSE_STEM",
+  "finding": "Archivum Battle of Kashyyyk page: Han and Leia stay on Kashyyyk to fight the fires and use the Falcon to place beacons so a Confederation cruiser can create dead zones to stop the spread; Lando joins. No page describes 'rescue sorties'. Stem reworded to helping fight the wildfires; key stands.",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Kashyyyk_(Second_Galactic_Civil_War)",
+  "set": {
+   "q": "Which Solo family members help the Wookiees fight the wildfires on Kashyyyk?"
+  }
+ },
+ {
+  "qid": "medstar2",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Fandom I-5YQ page (citing MedStar II): his memory was wiped after Lorn Pavan's death; on Drongar he regained them gradually and by the end of the Battle of Drongar remembered nearly everything, including his promise to watch over Jax Pavan. Archivum Jax Pavan page agrees. 'Suppressed' is a loose word for wiped, but fine.",
+  "source": "https://starwars.fandom.com/wiki/I-5YQ"
+ },
+ {
+  "qid": "yodadr",
+  "i": 6,
+  "verdict": "WRONG",
+  "finding": "Fandom and Mynock Manor: the meeting at Chateau Malreaux is interrupted when Whirry Malreaux tells Dooku that Anakin and Obi-Wan have arrived, and Anakin and Obi-Wan crash the parley (Mynock Manor). Ventress ambushes Chuff, captures the Padawans on Vjun and only escapes with Dooku at the end; she is not placed at the parley. 'Blades lit' could not be verified, so it is dropped.",
+  "source": "https://mynockmanor.com/legendary-adventures-yoda-dark-rendezvous",
+  "set": {
+   "q": "Who interrupts the Yoda-Dooku parley at Chateau Malreaux?",
+   "c": [
+    "Anakin Skywalker and Obi-Wan",
+    "Grievous and his Magnaguards",
+    "Durge and Sora Bulq",
+    "Mace Windu and Kit Fisto"
+   ]
+  }
+ },
+ {
+  "qid": "xwisard",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Ysanne Isard page: the real Isard tried to kill Iella Wessiri with a holdout blaster at Bilbringi; Wessiri, hit in the shoulder, fired back and shot Isard in the stomach, killing her. Mirax was not at that confrontation.",
+  "source": "https://starwars.archivum.wiki/article/Ysanne_Isard"
+ },
+ {
+  "qid": "crucible",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Searched archivum and Fandom Crucible pages, TV Tropes, Buzzy Mag, Fan That Tracks, Big Shiny Robot, Worlds Without End and the Marvid Qreph page. They say Han is captured by Mirta Gev and Savara Raine, is forced to play sabacc for torture stakes by the Qreph brothers, and escapes during the Base Prime assault. None mentions mangled hands or an enforcer who injures them, so the key is neither confirmed nor refuted.",
+  "source": "https://starwars.archivum.wiki/article/Crucible_(novel)"
+ },
+ {
+  "qid": "lifedebt",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Life Debt and Ashmead's Lock pages: Ashmead's Lock is an automated Imperial prison ship (old Predori vessel crashed on Kashyyyk) holding prisoners in stasis, including Brentin Wexley and Chewbacca; Han and Jas cut the power to the pods and free about a hundred Rebel prisoners. Key is supported.",
+  "source": "https://starwars.archivum.wiki/article/Ashmead%27s_Lock"
+ },
+ {
+  "qid": "tempestrunner",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum Lourna Dee page: at Galov Dee put her armor on the droid H7-09 so the Republic believed she died, then gave a false name (Sal Croft/Sal Krost), was sentenced to ten years on the prison ship Restitution and served it as Prisoner 134. The Starbird Files review confirms the false identity.",
+  "source": "https://starwars.archivum.wiki/article/Lourna_Dee"
+ },
+ {
+  "qid": "choicesofone",
+  "i": 7,
+  "verdict": "WRONG",
+  "finding": "Archivum Choices of One and Hand of Judgment pages: Mara does not execute the deserters. She claims the Hand of Judgment, frees them from mercenaries, and recruits them to check Governor Ferrouz of Poln; in the palace she learns Ferrouz's family was kidnapped on Nuso Esva's orders. The complication is the kidnapping, so the key is reworded.",
+  "source": "https://starwars.archivum.wiki/article/Hand_of_Judgment",
+  "set": {
+   "c": [
+    "The governor's family has been kidnapped",
+    "They have already joined the Rebels",
+    "They are working for Nuso Esva",
+    "They take her prisoner on landing"
+   ]
+  }
+ },
+ {
+  "qid": "streetshadows",
+  "i": 6,
+  "verdict": "WRONG",
+  "finding": "Archivum and Fandom Street of Shadows pages: Laranth Tarak leaves the group after the Jax and Aurra Sing fight, and Dejah Duare takes her place; Den Dhur and Dejah stay with Jax's group. The key pair is therefore wrong; Laranth is replaced by Dejah Duare. Nick Rostu is not mentioned in the fetched pages.",
+  "source": "https://starwars.fandom.com/wiki/Coruscant_Nights_II:_Street_of_Shadows",
+  "set": {
+   "c": [
+    "Den Dhur and Dejah Duare",
+    "Rahm Kota and Ferus Olin",
+    "Bail Organa and Mon Mothma",
+    "Nick Rostu, working alone"
+   ]
+  }
+ },
+ {
+  "qid": "newrebellion",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Fandom Kueller page: Leia Organa Solo killed Kueller, shooting him twice as he tried to activate his remaining bombs, with at least one shot to the head. Key is confirmed.",
+  "source": "https://starwars.fandom.com/wiki/Kueller"
+ },
+ {
+  "qid": "fotjapocalypse",
+  "i": 5,
+  "verdict": "WRONG",
+  "finding": "Archivum Saba Sebatyne page: Saba was only acting Grand Master and Luke resumed the position after Daala's overthrow. Archivum Jedi Order summary: after Apocalypse (44 ABY) Luke is Grand Master with Saba in a leadership role and the Order in exile; Archivum Apocalypse and TV Tropes say the Order is exiled (Luke agrees to leave). So 'unexiled' is false, 'Saba still Grand Master' is false; key reworded to Luke as Grand Master.",
+  "source": "https://starwars.archivum.wiki/article/Saba_Sebatyne",
+  "set": {
+   "c": [
+    "Luke, back as Grand Master",
+    "Saba, still Grand Master",
+    "Jaina Solo as Sword of the Jedi",
+    "Corran Horn, named by the Masters"
+   ]
+  }
+ },
+ {
+  "qid": "planettwilight",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Callista Ming page: in Planet of Twilight Callista leaves Luke on Nam Chorios after the Death Seed conflict, both realizing their time together was over; the archivum Planet of Twilight page notes the book concludes the Callista trilogy. Key stands.",
+  "source": "https://starwars.archivum.wiki/article/Callista_Ming"
+ },
+ {
+  "qid": "fotjoutcast",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Outcast page: Lando and Tendra run the Kessel glitterstim mines; Han and Leia secretly leave Coruscant to help, learn the groundquakes are caused by machines that will destroy the planet, and with Rogue Squadron in the Falcon destroy them. Jaina/Jag and Ben/Vestara are not part of that thread.",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Outcast"
+ },
+ {
+  "qid": "queensshadow",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Queen's Shadow plot summary: after Padme's first Senate session Mina Bonteri reassures her and tells her making allies is essential. TV Tropes confirms Padme later allies with Bail and Mon Mothma instead, alienating Bonteri; that does not conflict with the question.",
+  "source": "https://starwars.archivum.wiki/article/Queen%27s_Shadow"
+ },
+ {
+  "qid": "talesunderworld",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "SoapCentral estimates Bane's three episodes at about 52 BBY, 44-42 BBY and 33-35 BBY (born 62 BBY); Bam Smack Pow places them before the Clone Wars, just before The Phantom Menace; Wikipedia says no in-universe dates. So 'across decades before the prequels' fits, though the dates are fan estimates. 'Western fashion' is flavour only. Distractors (Clone Wars, High Republic) are false.",
+  "source": "https://www.soapcentral.com/shows/where-tales-underworld-fit-star-wars-timeline-explained"
+ },
+ {
+  "qid": "ageofresistance",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Fandom Post review: in General Hux #1, Hux and Kylo Ren are stranded after a crash and their tense relationship is central. Dork Side says Snoke #1 shows Snoke abusing Kylo rather than a rivalry. No Pryde issue exists (the villains one-shots are Phasma, Hux, Snoke, Kylo Ren). Archivum also lists Hux 1 as 'Hux's rivalry with Kylo Ren'.",
+  "source": "https://www.fandompost.com/2019/09/03/star-wars-age-of-resistance-general-hux-1-review/"
+ },
+ {
+  "qid": "lastofthejedi",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Bail Organa is confirmed in the series (Master of Deception, Against the Empire; Ferus guards the infant Leia). Mon Mothma is not mentioned in the archivum pages for Against the Empire, Reckoning, Master of Deception, Secret Weapon, Underworld, Return of the Dark Side, Death on Naboo, A Tangled Web, Dark Warning or The Desperate Mission, nor in the Ferus Olin page or the Youtini Mon Mothma book list. Absence is not proof, so the key is left unchanged.",
+  "source": "https://starwars.archivum.wiki/article/The_Last_of_the_Jedi:_Master_of_Deception"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Archivum Talon Karrde page: Karrde gradually left smuggling and kept his shipping trade legitimate; his appearances include 'Jade Solitaire' (Tales from the New Republic) in person and 'Simple Tricks' (same book) as a mention. Jade Solitaire shows Mara Jade as his associate with Karrde taking control of the rescue. So 'Karrde's circle recurs' is supported.",
+  "source": "https://starwars.archivum.wiki/article/Jade_Solitaire"
+ },
+ {
+  "qid": "hrmidnight",
+  "i": 5,
+  "verdict": "FALSE_STEM",
+  "finding": "Fandom: Alys 'Crash' Ongwa is a Corellian bodyguard who led the Supreme Coronet City Diplomat Protection agency and protected Chancellor Soh. Archivum/Youtini: a security specialist whose friend vanished, so the Jedi are called in. No page calls her a bodyguard to a wealthy family. Stem reworded to the diplomat-protection role; key unchanged.",
+  "source": "https://starwars.fandom.com/wiki/Alys_Ongwa",
+  "set": {
+   "q": "Which Corellian bodyguard from a diplomat-protection agency works alongside the Jedi?"
+  }
+ },
+ {
+  "qid": "empireatwar",
+  "i": 7,
+  "verdict": "WRONG",
+  "finding": "Wikipedia Empire at War: Rebels 'steal most of the tech using the Droid Duo' while the Empire advances technology through missions; the Death Star and Vader units belong to the Empire. No fetched page describes a 'raid and hide' mechanic. Key reworded to stealing technology.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War",
+  "set": {
+   "c": [
+    "Steal technology",
+    "Build Death Stars",
+    "Recruit Jedi only",
+    "Nothing"
+   ]
+  }
+ },
+ {
+  "qid": "marvelminis",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Lando 5: Chanath kills Pavol, Aleksin kills Korin Pers, Lando shoots Aleksin, Chanath is left aboard the exploding ship (death implied), and Lando and Lobot escape. So most of the crew does not survive. Chanath's death is implied rather than stated.",
+  "source": "https://starwars.archivum.wiki/article/Lando_5"
+ },
+ {
+  "qid": "ultimatesw",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "TheForce.net review of Ultimate Star Wars New Edition: the book is organized in sections (Characters and Creatures, Locations, Technology, Vehicles), with entries in each section arranged chronologically by first appearance. So the key holds and 'strictly in chronological order' is false. Archivum's 'structured chronologically' describes ordering within sections.",
+  "source": "https://www.theforce.net/story/front/TFN_Review_Ultimate_Star_Wars_New_Edition_From_DK_185682.asp"
+ }
+]

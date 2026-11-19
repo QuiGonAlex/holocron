@@ -20,7 +20,7 @@ window.SWDATA = {
      "items": [
       {
        "id": "force-storm",
-       "y": "36,453 BBY",
+       "y": "25,793 BBY",
        "t": "Force Storm",
        "series": "Dawn of the Jedi",
        "k": "comic",
@@ -32,7 +32,7 @@ window.SWDATA = {
       },
       {
        "id": "prisoner-of-bogan",
-       "y": "36,452 BBY",
+       "y": "25,793 BBY",
        "t": "Prisoner of Bogan",
        "series": "Dawn of the Jedi",
        "k": "comic",
@@ -43,8 +43,16 @@ window.SWDATA = {
        "qid": "prisonerbogan"
       },
       {
+       "id": "dawn-of-the-jedi",
+       "y": "25,793–25,792 BBY",
+       "t": "Dawn of the Jedi",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Millennia before the Jedi, the Je'daii of Tython balance Ashla against Bogan until a Rakatan Force Hound crashes into their world. Ostrander and Duursema's excavation of the Order's prehistory."
+      },
+      {
        "id": "force-war",
-       "y": "36,451 BBY",
+       "y": "25,792 BBY",
        "t": "Force War",
        "series": "Dawn of the Jedi",
        "k": "comic",
@@ -53,14 +61,6 @@ window.SWDATA = {
        "sn": 3,
        "st": 3,
        "qid": "forcewar"
-      },
-      {
-       "id": "dawn-of-the-jedi",
-       "y": "25,793–25,792 BBY",
-       "t": "Dawn of the Jedi",
-       "k": "comic",
-       "audio": "na",
-       "syn": "Millennia before the Jedi, the Je'daii of Tython balance Ashla against Bogan until a Rakatan Force Hound crashes into their world. Ostrander and Duursema's excavation of the Order's prehistory."
       }
      ]
     },
