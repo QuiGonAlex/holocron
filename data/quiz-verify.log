@@ -701,3 +701,14 @@ princessscoundrel[5]  FALSE_STEM
     TV Tropes: an Imperial mining station is cracking Madurs apart, and Leia's Force summons an Edont that destroys it. Paste Magazine, Laughing Place and Mynock Manor describe Madurs as an ice moon and say nothing about enslaved or forced-labor workers. The 'enslaved workers' premise is unsupported, so the stem is rebuilt around the documented mining operation.
     https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel
 2026-11-19 audit-28 reviewer  aftermath[2]  stem no longer names Akiva, aftermath[3]'s answer
+showdowncenterpoint[1]  NOT_STANDALONE
+    q: Which Solo child proves able to work its ancient controls?
+    -> Which Solo child proves able to work the ancient Corellian planetary repulsor?
+    Stem says "its ancient controls" with no antecedent. Sources: manoflabook review says Anakin controls the Drall planetary repulsor with the Force; archivum Centerpoint page says he fired Drall repulsor at the station; the same page never says he operated the station controls. Keyed Anakin is right for the repulsor reading, so reworded stem names the repulsor.
+    https://manoflabook.com/guest-review-the-corellian-trilogy-iii-showdown-at-centerpoint-star-wars-by-roger-macbride-allen/
+assaultselonia[3]  WRONG
+    c: An Overden and its queens | An elected den-speaker | A warren-lord and his sons | A Corellian governor's writ
+    -> A den mother | An elected den-speaker | A warren-lord and his sons | A Corellian governor's writ   (answer slot 0)
+    Archivum den mother page: a Selonian den is led by a den mother (female leader, matriarch). The Overden is the governing body of the world Selonia, not the ruler of a den, and the page mentions no "queens". Keyed text replaced; kept short to satisfy the length rule.
+    https://starwars.archivum.wiki/article/den_mother
+2026-11-19 audit-29 reviewer  rebelrising[9]  typo in keyed answer: 'Look up only for yourself' -> 'Look out only for yourself' (meaning unchanged; still unverified as interpretive)

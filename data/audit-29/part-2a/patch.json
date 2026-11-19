@@ -1,0 +1,18 @@
+{
+ "showdowncenterpoint": {
+  "1": {
+   "q": "Which Solo child proves able to work the ancient Corellian planetary repulsor?"
+  }
+ },
+ "assaultselonia": {
+  "3": {
+   "c": [
+    "A den mother",
+    "An elected den-speaker",
+    "A warren-lord and his sons",
+    "A Corellian governor's writ"
+   ],
+   "keepAnswerText": true
+  }
+ }
+}

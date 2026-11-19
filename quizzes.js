@@ -14453,7 +14453,7 @@ window.SWQUIZ = {
    "d": 5,
    "q": "What is Jyn's creed by the time the films find her?",
    "c": [
-    "Look up only for yourself",
+    "Look out only for yourself",
     "Rebellions are built on hope, already",
     "Serve the Empire quietly",
     "Avenge Saw at any cost"
@@ -21667,7 +21667,7 @@ window.SWQUIZ = {
    "d": 2,
    "q": "What is a Selonian den ruled by?",
    "c": [
-    "An Overden and its queens",
+    "A den mother",
     "An elected den-speaker",
     "A warren-lord and his sons",
     "A Corellian governor's writ"
@@ -21755,7 +21755,7 @@ window.SWQUIZ = {
   },
   {
    "d": 1,
-   "q": "Which Solo child proves able to work its ancient controls?",
+   "q": "Which Solo child proves able to work the ancient Corellian planetary repulsor?",
    "c": [
     "Anakin",
     "Jacen",

@@ -1,0 +1,727 @@
+[
+ {
+  "qid": "temptationhr",
+  "i": 0,
+  "verdict": "OK",
+  "finding": "Blog summary: Avar and Elzar acknowledge their love and kiss; Elzar learns caring makes him stronger. Matches the keyed pair.",
+  "source": "https://marloyonocruz.com/2026/11/10/book-notes-star-wars-temptation-of-the-force-the-high-republic-by-tessa-gratton/"
+ },
+ {
+  "qid": "temptationhr",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Blog summary: the Jedi plan to intercept Ro on a world he is likely to visit, then assemble a strike team. Hogan Reviews: the team works out the planet where Ro is and heads to the Occlusion Zone.",
+  "source": "https://marloyonocruz.com/2026/11/10/book-notes-star-wars-temptation-of-the-force-the-high-republic-by-tessa-gratton/"
+ },
+ {
+  "qid": "temptationhr",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Hogan Reviews: Ro sees the Blight as a deadlier version of his Drengir plan and plans to infect Drengir with it; blog summary: Ro infects surviving Drengir with the blight.",
+  "source": "https://hoganreviews.co.uk/2024/07/31/star-wars-the-high-republic-temptation-of-the-force-review/"
+ },
+ {
+  "qid": "temptationhr",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Hogan Reviews names the hunting team as Avar Kriss, Elzar Mann, Bell Zettifar, Burryaga and Vernestra Rwoh. Keyed trio is the non-Master part of that team.",
+  "source": "https://hoganreviews.co.uk/2024/07/31/star-wars-the-high-republic-temptation-of-the-force-review/"
+ },
+ {
+  "qid": "temptationhr",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Hogan Reviews: Avar, Elzar, Bell and Burryaga investigate a surface factory where Ro has sent a mechanically enhanced Nameless.",
+  "source": "https://hoganreviews.co.uk/2024/07/31/star-wars-the-high-republic-temptation-of-the-force-review/"
+ },
+ {
+  "qid": "temptationhr",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Hogan Reviews: Vernestra crashes her ship while trying to shoot a Drengir from the sky, then tracks it to Ro.",
+  "source": "https://hoganreviews.co.uk/2024/07/31/star-wars-the-high-republic-temptation-of-the-force-review/"
+ },
+ {
+  "qid": "temptationhr",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Porter Engle page: he is the Blade of Bardotta and has a long feud with General Abediah Viess (from Firevale, later the Nihil Minister of Protection).",
+  "source": "https://starwars.archivum.wiki/article/Porter_Engle"
+ },
+ {
+  "qid": "temptationhr",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Hogan Reviews says the Jedi go to Naboo because Cair San Tekka offers a route through the Stormwall only if they promise to retake his home planet. No page found says the reason was to show those behind the wall the Jedi had not abandoned them. Keyed reason is unsupported but not positively contradicted; the bargain may be a second or the main reason.",
+  "source": "https://hoganreviews.co.uk/2024/07/31/star-wars-the-high-republic-temptation-of-the-force-review/"
+ },
+ {
+  "qid": "timelines",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Laughing Place review: the book runs chronologically by era (Early History through the High Republic, Fall of the Jedi, Reign of the Empire, Age of Rebellion, New Republic, First Order), each broken into bullet points. Archivum: visual timelines arranged by era.",
+  "source": "https://laughingplace.com/w/articles/2023/04/26/book-review-star-wars-timelines-is-an-impressively-thorough-but-flawed-resource-for-fans-of-all-levels"
+ },
+ {
+  "qid": "timelines",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Laughing Place: canon content appears across films, series, novels, comics and games almost weekly and is hard to track; the reviewer calls the book indispensable for fitting events together. Archivum: a quick-reference tool for seeing how events fit together.",
+  "source": "https://laughingplace.com/w/articles/2023/04/26/book-review-star-wars-timelines-is-an-impressively-thorough-but-flawed-resource-for-fans-of-all-levels"
+ },
+ {
+  "qid": "timelines",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum: covers key dates plus background details and follows objects (Skywalker lightsaber, TIE fighter, Death Star plans) across time; Laughing Place: icons show the medium of each event and the voice is in-universe.",
+  "source": "https://laughingplace.com/w/articles/2023/04/26/book-review-star-wars-timelines-is-an-impressively-thorough-but-flawed-resource-for-fans-of-all-levels"
+ },
+ {
+  "qid": "timelines",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Laughing Place: new canon material appears almost weekly, and the book already feels out of date because it omits Andor. Supports the keyed reason; the distractors (no updating, collector money, trademark suits) are unsupported.",
+  "source": "https://laughingplace.com/w/articles/2023/04/26/book-review-star-wars-timelines-is-an-impressively-thorough-but-flawed-resource-for-fans-of-all-levels"
+ },
+ {
+  "qid": "timelines",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page names a Legends counterpart to Timelines. Fandom says the New Essential Chronology (2005) is an updated in-universe chronology of Expanded Universe sources, but nothing links it to Timelines. Youtini compares Timelines to The Essential Atlas (2009), so the distractor has some textual support. Interpretive.",
+  "source": "https://starwars.fandom.com/wiki/The_Essential_Chronology_(real-world_book)"
+ },
+ {
+  "qid": "timelines",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Laughing Place: suits newcomers and long-time fans trying to keep up with canon produced almost weekly; archivum calls it a must-have for enthusiasts.",
+  "source": "https://laughingplace.com/w/articles/2023/04/26/book-review-star-wars-timelines-is-an-impressively-thorough-but-flawed-resource-for-fans-of-all-levels"
+ },
+ {
+  "qid": "defythestorm",
+  "i": 0,
+  "verdict": "OK",
+  "finding": "Star Wars Lit Pod: Vernestra grieves the loss at Starlight Beacon, including her padawan Imri Cantaros, isolates herself from the Order, and learns Imri is alive when Avon recruits her.",
+  "source": "https://starwarslitpod.substack.com/p/defy-the-storm-asks-us-to-think-deeper"
+ },
+ {
+  "qid": "defythestorm",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "Kirkus: Avon Starros wants to break through the Stormwall to rescue Imri; Star Wars Lit Pod: Avon recruits Vernestra for the mission.",
+  "source": "https://kirkusreviews.com/book-reviews/tessa-gratton/defy-the-storm/print"
+ },
+ {
+  "qid": "defythestorm",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Future of the Force: Vernestra has repeated hyperspace-related Force visions of the deceased Mari San Tekka. Rogue Rebels: Mari entrusted Vernestra with hyperspace secrets. Neither says the visions steer her to hidden Paths in so many words, but Mari is the only named figure and the keyed link is consistent.",
+  "source": "https://thefutureoftheforce.com/2024/03/05/book-review-star-wars-the-high-republic-defy-the-storm/"
+ },
+ {
+  "qid": "defythestorm",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Rogue Rebels: Deva Lompop is the Nihil mercenary whose loyalties Avon depends on.",
+  "source": "https://theroguerebels.com/2024/03/05/the-high-republic-defy-the-storm-review/"
+ },
+ {
+  "qid": "defythestorm",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Five reviews and summaries fetched (Kirkus, Star Wars Lit Pod, Future of the Force, Biblio Nerd, Rogue Rebels). None mentions how Avon reaches the Jedi Archives; they say only that she attends school on Coruscant. Keyed method (a student tour of a seed vault) is unconfirmed.",
+  "source": "https://thefutureoftheforce.com/2024/03/05/book-review-star-wars-the-high-republic-defy-the-storm/"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 1,
+  "verdict": "NOT_STANDALONE",
+  "set": {
+   "q": "Which Solo child proves able to work the ancient Corellian planetary repulsor?"
+  },
+  "finding": "Stem says \"its ancient controls\" with no antecedent. Sources: manoflabook review says Anakin controls the Drall planetary repulsor with the Force; archivum Centerpoint page says he fired Drall repulsor at the station; the same page never says he operated the station controls. Keyed Anakin is right for the repulsor reading, so reworded stem names the repulsor.",
+  "source": "https://manoflabook.com/guest-review-the-corellian-trilogy-iii-showdown-at-centerpoint-star-wars-by-roger-macbride-allen/"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Centerpoint pages describe the stakes of firing (stars destroyed, Hollowtown incinerated, next shot aimed at the 12-million-person Bovo Yagen system) but give no statement that crude aim, explosion, a Jedi sacrifice or an untested weapon is the risk. Keyed \"aim is crude\" unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/Centerpoint_Station"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Kleyvits page: she spoke for the Overden, which secretly allied with the Selonians of the Sacorrian Triad (the plotters) and confessed it after Han exposed her. Dracmus belongs to the opposing Hunchuzuc Den.",
+  "source": "https://starwars.archivum.wiki/article/Kleyvits"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Centerpoint page: the interdiction field covering the sector was deactivated once the Sacorrian Triad was defeated; Battle of Centerpoint Station page: Bakuran HIMS neutralised it and the New Republic fleet entered.",
+  "source": "https://starwars.archivum.wiki/article/Centerpoint_Station"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum: Battle of Centerpoint Station (Second Galactic Civil War) is in Legacy of the Force (Fury); the Galactic Alliance wanted to capture the station while the Jedi wanted it destroyed.",
+  "source": "https://starwars.archivum.wiki/article/battle_of_centerpoint_station_(second_galactic_civil_war)"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum: play as the Rebellion or the Empire.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum: Rebels have a mobile headquarters and are outgunned; the Empire hunts it and the Rebels prepare to relocate after Yavin.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Archivum: major characters (Luke, Han, Leia, Mon Mothma, Vader, Emperor) run missions such as diplomacy, espionage, recruitment, Jedi training.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum: Imperial victory is capturing the Rebel HQ plus Luke and Mon Mothma; an alternative mode is to locate and destroy it. Keyed answer matches the alternative mode and is the closest option; no distractor is true. Minor imprecision: the standard condition is capture.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "rebellionsupremacy",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum: the game begins directly after the Battle of Yavin.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Rebellion_(video_game)"
+ },
+ {
+  "qid": "truecolors",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "Archivum True Colors page: Skirata wants Ko Sai to reverse the clones accelerated aging.",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_True_Colors"
+ },
+ {
+  "qid": "truecolors",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum: Ko Sai is captured on Dorumaa, gives Etain the aging data, then hangs herself.",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_True_Colors"
+ },
+ {
+  "qid": "truecolors",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum: Sull deserts after learning the truth; Besany learns clones too costly to save are left to die. Supports the keyed reading (interpretive).",
+  "source": "https://starwars.archivum.wiki/article/Republic_Commando:_True_Colors"
+ },
+ {
+  "qid": "truecolors",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Looper: Kyrimorut is a remote Mandalore settlement introduced in True Colors, which Skirata turns into a refuge for clone deserters.",
+  "source": "https://looper.com/1235902/the-mandalorian-season-3-clone-wars-location-canon-again-kyrimorut"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Sci-fi Chick: Jyn learns skills for subverting the Empire and Saw trusts no one; Fan That Tracks: trained in combat and forging Imperial documents.",
+  "source": "https://scifichick.com/2017/05/11/scifi-book-review-star-wars-rebel-rising"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Imaginerding says Jyn as the child of an Imperial officer is a risk to Saw cells and companions grow suspicious. That partly fits distractor 4 (partisans hold Galen against her) as much as the keyed \"prize to every side\"; no source frames it either way. Interpretive.",
+  "source": "https://www.imaginerding.com/?p=9699"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Reviews show war hardening Jyn and making Saw paranoid, but none states that the novel says war \"consumes\" people. Interpretive.",
+  "source": "https://www.fanthatracks.com/?p=29769"
+ },
+ {
+  "qid": "rebelrising",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No review states Jyn's creed at the start of Rogue One. Reviews call her cynical and mistrustful. The keyed text \"Look up only for yourself\" is probably a typo for \"Look out\"; worth editing.",
+  "source": "https://www.fanthatracks.com/?p=29769"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Geeky Guide: the Vong hold Coruscant and their terraforming has begun; theforce.net: they are reshaping it to suit their needs.",
+  "source": "https://www.geeky-guide.com/2011/08/books-star-wars-enemy-lines-ii-rebel.html"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum places Wedge on Borleias, defending it and crashing the Lusankya into a worldship, but no source states the \"knows what he is spending and why\" characterisation. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/the_new_jedi_order:_enemy_lines_ii:_rebel_stand"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page mentions captured populations as labour or sacrifice in shaping Coruscant.",
+  "source": "https://www.theforce.net/books/reviews/r_rebel-stand.asp"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum: after the Borleias win the New Republic abandons it and the series continues with Traitor; theforce.net: Han and Leia form rebel cells on future invasion targets. Neither mentions a galaxy-wide Jedi-centred counteroffensive. Keyed answer looks doubtful but is not positively contradicted.",
+  "source": "https://starwars.archivum.wiki/article/the_new_jedi_order:_enemy_lines_ii:_rebel_stand"
+ },
+ {
+  "qid": "xwingtiegames",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Wikipedia X-Wing: the Farlander Papers novella presents Keyan Farlander as the player character for most operations.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_X-Wing_(video_game)"
+ },
+ {
+  "qid": "xwingtiegames",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum X-Wing Alliance: in the Battle of Endor mission the player pilots the Millennium Falcon into the Death Star; TV Tropes: the campaign culminates in the Battle of Endor where you fly the Falcon.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_X-Wing_Alliance"
+ },
+ {
+  "qid": "xwingtiegames",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum TIE Fighter: first game from the Empire side, shows the Empire keeping peace and order, missions mostly against pirates and rogue Imperials; Wikipedia: reviewers noted moral queasiness.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_TIE_Fighter"
+ },
+ {
+  "qid": "xwingtiegames",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum TIE Fighter: starts with TIE Fighter, bomber, interceptor and moves to later craft; Missile Boat appears in the expansions. Keyed answer holds; the stem wording \"across the line\" is loose.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_TIE_Fighter"
+ },
+ {
+  "qid": "tljnov",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Den of Geek: the novelization adds Luke's reluctance to teach and why he began his academy; keyed answer fits.",
+  "source": "https://www.denofgeek.com/movies/star-wars-the-last-jedi-what-the-novelization-adds-to-the-movie/"
+ },
+ {
+  "qid": "tljnov",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Kidadl quote list: Luke says \"the legacy of the Jedi is failure. Hypocrisy, hubris.\" (film line; not checked word for word in the novel).",
+  "source": "https://kidadl.com/facts/quotes/the-last-jedi-quotes-that-all-star-wars-fans-should-know"
+ },
+ {
+  "qid": "tljnov",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Star Wars Report: in the novel Kylo uses Snoke misreading of his struggle as loyalty to hide his intent and kill him; fits \"more of Kylo's calculation\".",
+  "source": "https://starwarsreport.com/2018/04/07/18-reveals-from-the-last-jedi-novelization/"
+ },
+ {
+  "qid": "tljnov",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Star Wars Report says Luke repeatedly tried to burn the Jedi texts to end the Order, which supports the idea, but no source states the question the book poses. Interpretive.",
+  "source": "https://starwarsreport.com/2018/04/07/18-reveals-from-the-last-jedi-novelization/"
+ },
+ {
+  "qid": "cataclysmhr",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "cataclysmhr",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "cataclysmhr",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "assaultselonia",
+  "i": 0,
+  "verdict": "OK",
+  "finding": "TV Tropes: Assault at Selonia centres on Selonian society and politics (Overden, Dracmus, Selonian repulsor).",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/TheCorellianTrilogy"
+ },
+ {
+  "qid": "assaultselonia",
+  "i": 3,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "A den mother",
+    "An elected den-speaker",
+    "A warren-lord and his sons",
+    "A Corellian governor's writ"
+   ]
+  },
+  "finding": "Archivum den mother page: a Selonian den is led by a den mother (female leader, matriarch). The Overden is the governing body of the world Selonia, not the ruler of a den, and the page mentions no \"queens\". Keyed text replaced; kept short to satisfy the length rule.",
+  "source": "https://starwars.archivum.wiki/article/den_mother"
+ },
+ {
+  "qid": "assaultselonia",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Storygraph review of Assault at Selonia: Chewbacca and the children go to Drall and find an underground chamber that is a planet-sized repulsor; Reviews From My Couch: Anakin uncovers the repulsor on Drall.",
+  "source": "https://assets.thestorygraph.com/reviews/53a5cbff-d637-4933-a7be-57ad1eef7eb8"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Purge"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Purge"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Purge"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb/print"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb/print"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb/print"
+ },
+ {
+  "qid": "bhcode",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.archivum.wiki/article/the_bounty_hunter_code:_from_the_files_of_boba_fett"
+ },
+ {
+  "qid": "bhcode",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.archivum.wiki/article/the_bounty_hunter_code:_from_the_files_of_boba_fett"
+ },
+ {
+  "qid": "bhcode",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.archivum.wiki/article/the_bounty_hunter_code:_from_the_files_of_boba_fett"
+ },
+ {
+  "qid": "darklord",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://en.wikipedia.org/wiki/Dark_Lord:_The_Rise_of_Darth_Vader"
+ },
+ {
+  "qid": "darklord",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://en.wikipedia.org/wiki/Dark_Lord:_The_Rise_of_Darth_Vader"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.archivum.wiki/article/Survivor's_Quest"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.archivum.wiki/article/Survivor's_Quest"
+ },
+ {
+  "qid": "cestus",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.fandom.com/wiki/The_Cestus_Deception"
+ },
+ {
+  "qid": "cestus",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.fandom.com/wiki/The_Cestus_Deception"
+ },
+ {
+  "qid": "swarmwar",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "swarmwar",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "convergence",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "convergence",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "darkempire2",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "darkempire2",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "millenniumfalcon",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "millenniumfalcon",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "twilightcompany",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.archivum.wiki/article/Battlefront:_Twilight_Company"
+ },
+ {
+  "qid": "twilightcompany",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.archivum.wiki/article/Battlefront:_Twilight_Company"
+ },
+ {
+  "qid": "juniorjedi",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.fandom.com/wiki/Ikrit"
+ },
+ {
+  "qid": "juniorjedi",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.fandom.com/wiki/Ikrit"
+ },
+ {
+  "qid": "anhnov",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker"
+ },
+ {
+  "qid": "anhnov",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker"
+ },
+ {
+  "qid": "forcesofdestiny",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+ },
+ {
+  "qid": "forcesofdestiny",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+ },
+ {
+  "qid": "shadows",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://en.wikipedia.org/wiki/Shadows_of_the_Empire_(novel)"
+ },
+ {
+  "qid": "tarkin",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.fandom.com/wiki/Tarkin_(novel)"
+ },
+ {
+  "qid": "banerule",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane:_Rule_of_Two"
+ },
+ {
+  "qid": "redemption",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "crucible",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "threatofpeace",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "jeditwilight",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "darkempire",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "newrebellion",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "fotjallies",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": ""
+ },
+ {
+  "qid": "queensperil",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.fandom.com/wiki/Queen%27s_Peril"
+ },
+ {
+  "qid": "lostsuns",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://transparentasawindow.blogspot.com/2018/02/swtor-09.html"
+ },
+ {
+  "qid": "noprisoners",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.fandom.com/wiki/The_Clone_Wars:_No_Prisoners"
+ },
+ {
+  "qid": "hroutofshadows",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows"
+ },
+ {
+  "qid": "vaderimmortal",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://en.wikipedia.org/wiki/Vader_Immortal"
+ },
+ {
+  "qid": "darkforcesnovellas",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was hit partway through, and WebSearch returns only titles. No page covering this detail was read for this bank.",
+  "source": "https://starwars.archivum.wiki/article/Dark_Forces:_Soldier_for_the_Empire"
+ }
+]
