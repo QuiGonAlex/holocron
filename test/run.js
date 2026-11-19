@@ -267,5 +267,23 @@ ok('atlas layer populated',(G.atlas||[]).length>6000,(G.atlas||[]).length+' syst
   ok('every flow edge joins two real nodes',bad.length===0,bad.slice(0,3).join('; '));
 }
 
+/* 23. source-weak.json is the sourcebook audit ledger (audit-26). Every
+   record must name a book that exists, say why, and cite a URL; the file
+   must keep stating its own coverage limit. */
+{
+  const f=path.join(root,'data/source-weak.json');
+  let okj=true,why='';
+  try{
+    const J=JSON.parse(fs.readFileSync(f,'utf8'));
+    const titles=new Set((S.books||[]).map(b=>b.t));
+    if(!Array.isArray(J.weak)||!J.weak.length){okj=false;why='no weak array';}
+    if(!J.what||!/NOT yet covered/i.test(J.what)){okj=false;why='coverage caveat missing';}
+    (J.weak||[]).forEach(r=>{
+      if(!titles.has(r.t)){okj=false;why='names no sourcebook: '+r.t;}
+      else if(!r.why||r.why.length<40||!/^https?:\/\//.test(r.source||'')){okj=false;why='thin record: '+r.t;}});
+  }catch(e){okj=false;why=e.message;}
+  ok('source-weak.json names real books and states its own coverage limit',okj,why);
+}
+
 console.log('\n'+pass+' passed, '+fail+' failed');
 process.exit(fail?1:0);

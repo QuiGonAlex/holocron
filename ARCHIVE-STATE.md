@@ -198,10 +198,45 @@ Every record from Kiros to Zygerria (305) had one adversarial pass, so all
 - **Not done:** the 132 weak records are unconfirmed, not refuted. A
   second pass when Wookieepedia answers reliably would settle many.
 
+## Audit-26: the sourcebook shelf (2026-11-18)
+
+All 229 sourcebooks had one adversarial pass, fanned out to five agents
+under `data/audit-26/BRIEF.md` and hand-adjudicated. **No publication year
+or publisher was shown wrong**; the earlier sample's date defect had
+already been fixed. 186 confirmed, 24 changed (synopses, notes, one
+continuity), 111 weak in the new `data/source-weak.json`.
+
+- **New tools:** `scripts/source-patch.js` (field-level corrections that
+  go back through source-apply, refuse title changes and restore the
+  file if an id moves; an unchanged round trip is byte-identical) and
+  `scripts/source-weak-add.js`. Corrections log to
+  `data/source-verify.log`.
+- **Real corrections:** the Millennium Falcon Owners' Workshop Manual
+  (2018) is canon, not Legends; Crisis on Cloud City's deck is 84 cards;
+  Classic Adventures Vol. 4 reprints Adventure Journal material; three
+  authorless or plotless West End adventures now carry plot and author.
+- **Year disputes logged, years NOT changed:** Friends Like These (2017
+  by audit-23's choice vs 8 Dec 2016 on Wookieepedia and Wikipedia,
+  FLAGGED FOR ALEX), Galaxy Guide 10 (1993/1994), Operation: Elrood
+  (1996/1997), Classic Campaigns (1994/1995), Instant Adventures,
+  Galaxy Guides 3, 4 and 12.
+- **Overruled:** Rise and Fall of the Galactic Empire ("in-world" is
+  ambiguous, so neither reading is asserted).
+- **Open:** Star Wars Live-Action Adventures carries system d6 while its
+  note says null; source-patch cannot change `system` by design.
+- **Test 23** guards the new ledger (suite 31 -> 32). A second test
+  (does a note silently contradict its year?) was written and REMOVED:
+  its word-list exemptions missed the very case it was for and flagged
+  two legitimate edition notes. Do not bring it back as a regex.
+- FFG's site now redirects every product page to its homepage;
+  penguin.com.au, insighteditions.com and youtini.com load reliably.
+
 ## Next, in priority order
 
-1. **Sourcebooks full pass** — 229 records, only 15 ever sampled, and that
-   sample found a wrong publication year.
+1. **Decide Friends Like These** (2016 or 2017) and the Live-Action
+   Adventures `system` field; both need Alex.
+2. ~~Sourcebooks full pass~~ done at audit-26. The 111 weak records are
+   the residue: unconfirmed details and month-level date splits.
 3. **Quiz factual pass at scale** — a 30-question sample found 3 defects
    (~10%) across 3,540 questions.
 4. **Flow node prose** — 22 nodes, never audited.
