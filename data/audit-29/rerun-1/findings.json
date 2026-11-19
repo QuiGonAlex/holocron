@@ -1,0 +1,464 @@
+[
+ {
+  "qid": "talesnewrepublic",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum shows New Republic Intelligence agent Selby Jarrad in \"Conflict of Interest\" (7 ABY) and Garm Bel Iblis facing an Imperial agent in the novella, but no page shows NRI agents RECURRING across stories. Distractors (Jedi Masters, Hutts, Sith cultists) are not featured per the story summaries fetched. Open: the word \"recurring\".",
+  "source": "https://starwars.archivum.wiki/article/selby_jarrad"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum/Wikipedia: eleven short stories by several authors, set between 0 BBY and 18 ABY, several first printed in the Adventure Journal. A short-story anthology filling in moments between larger works; distractors (multi-book arcs, films, game tie-ins) are not what the book is.",
+  "source": "https://starwars.archivum.wiki/article/tales_from_the_new_republic"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Only partial support: Archivum shows Imperial-held worlds being liberated (Verkuyl, 7 ABY) and Imperial captors (Zelos II), but no fetched page says a \"mopping-up of warlords\" looms over many stories. Open: interpretive framing; Yuuzhan Vong/Clone Wars/Great Sith War distractors are clearly outside the 0 BBY-18 ABY span.",
+  "source": "https://starwars.archivum.wiki/article/tales_from_the_new_republic"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Wikipedia (Tales from the Empire) lists Mos Eisley Cantina, Jabba's Palace and Bounty Hunters as earlier anthologies in the series; Archivum says New Republic follows Tales from the Empire. Tales of the Jedi is a comic series, From a Certain Point of View is 2017, so distractors are false.",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_Empire"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Publisher summary on Archivum: mercenaries, smugglers, gangsters and warriors; Conflict of Interest follows undercover agent Selby Jarrad; Ryloth story follows Fenig Nabon. No Skywalker-led story is listed, and the distractors (Jedi Masters, Imperial officers, droid narrators) do not match.",
+  "source": "https://starwars.archivum.wiki/article/tales_from_the_new_republic"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Interpretive: the anthology does add named, motivated minor characters (Jarrad, Nabon, Adalric Cessius Brandl) but no source states that as its contribution to Legends. Distractors are clearly false.",
+  "source": "https://starwars.archivum.wiki/article/tales_from_the_new_republic"
+ },
+ {
+  "qid": "bhcode",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Archivum Bounty Hunters' Guild page: the Guild Code bars killing fellow hunters and stealing their bounties and bars asking about a bounty after delivery; Code violators become valid targets. Distractors (ship maintenance, taxes, nothing beyond payment) are not supported. Caveat: source describes the Guild Code in canon, not the book text itself.",
+  "source": "https://starwars.archivum.wiki/article/bounty_hunters'_guild"
+ },
+ {
+  "qid": "bhcode",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Bounty Hunter Wars: Boba Fett's operations split the Guild into the True Guild and the Guild Reform Committee, both later destroyed and the Guild dissolved. \"Shattered into rival factions\" fits; \"still rules\", \"Imperial control\" (canon only) and \"outlawed\" are not supported.",
+  "source": "https://starwars.archivum.wiki/article/bounty_hunter_wars"
+ },
+ {
+  "qid": "bhcode",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Publisher text (FictionDB) says Fett wrote margin commentary (and annotated the Death Watch booklet to educate his daughter) but no page describes the attitude as contempt for code-breakers. Open: interpretive.",
+  "source": "https://www.fictiondb.com/book/the-bounty-hunter-code-from-the-files-of-boba-fett~daniel-wallace-ryder-windham-jason-fry~673211.htm"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum: set about two months after Yavin, Vader learns the name \"Skywalker\" (Centares) and hides the connection from Palpatine, so it plausibly adds the moment the hunt becomes personal, but no page says so. Distractors (superweapon blueprints, Jedi survivor, romance) are not in the plot. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/Vader%27s_Quest"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum plot: Vader uses his Interdictor cruiser, stormtroopers, torture/interrogation, a bounty hunter network and reports to Palpatine; so he draws on many resources, making \"none at all\", \"a lone spy\" and \"just the ISB\" false.",
+  "source": "https://starwars.archivum.wiki/article/Vader%27s_Quest"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum: Palpatine learns the name \"Skywalker\" and plans to greet Vader with it, hinting at the father-son reveal; the page does not discuss the Empire Strikes Back. Keyed wording is vague and the film payoff is interpretive.",
+  "source": "https://starwars.archivum.wiki/article/Vader%27s_Quest"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum: Sekot asks whether Luke and Jacen want it to join the war; Luke says yes and Sekot agrees to his terms, but the terms are not stated. Other reviews do not state a demand to \"understand both sides\". Open.",
+  "source": "https://starwars.archivum.wiki/article/the_new_jedi_order:_force_heretic_iii:_reunion"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Zonama Sekot: Zonama Sekot was seeded from Yuuzhan'tar, the living homeworld of the Yuuzhan Vong; Rakata, Jedi-experiment and Celestial claims are not supported.",
+  "source": "https://starwars.archivum.wiki/article/zonama_sekot"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page (Archivum, review, publisher blurbs, Wikipedia mirror) explains the title; Archivum only describes Nom Anor's heresy and Shoon-mi Esh's planned heresy among the Vong. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/the_new_jedi_order:_force_heretic_iii:_reunion"
+ },
+ {
+  "qid": "battlescars",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Mynock Manor review: Cere Junda, still troubled by failing Trilla, stays level-headed as leader and wants to make amends without turning dark; she is the former Jedi on the Mantis crew. Depa Billaba, Luminara and Jocasta are not crew.",
+  "source": "https://mynockmanor.com/novel-review-jedi-battle-scars/"
+ },
+ {
+  "qid": "battlescars",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "GamesRadar synopsis: Fret poses as a stormtrooper defector but is really an Imperial analyst and never truly defected (Cere spots the code discrepancy). The stem premise (\"deserter\") and the keyed complication are therefore not confirmed. Open: whether \"trusting someone who served the Empire\" is the intended complication.",
+  "source": "https://www.gamesradar.com/star-wars-jedi-battle-scars-synopsis"
+ },
+ {
+  "qid": "battlescars",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Purge trooper division: exceptionally skilled stormtroopers in a branch of the Inquisitorius trained to hunt surviving Jedi; Battle Scars is listed among their appearances. ScreenRant agrees (elite Inquisitorius death squad trained to fight Jedi). The droid version is Legends.",
+  "source": "https://starwars.archivum.wiki/article/Purge_trooper_division"
+ },
+ {
+  "qid": "inquisitorred",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Culture Slate/Dork Side: Palpatine groomed discontented Jedi (via Temple spies, a holomessage) and the Inquisitors serve Palpatine and Vader; Vader appears among the Inquisitors. Tarkin/ISB, Thrawn and Royal Guard are not recruiters. Note Palpatine is the actual recruiter.",
+  "source": "https://www.cultureslate.com/explained/the-new-star-wars-novel-rise-of-the-red-blade-reveals-the-truth-about-the-inquisitors"
+ },
+ {
+  "qid": "inquisitorred",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Vulkk review and Archivum: Iskat's peers ostracised her, the Order hid her origins and forbade her questions about them, so isolation from secrecy and suspicion contributed. No censure, accusation before the Council or archive duty is reported.",
+  "source": "https://vulkk.com/2023/08/08/star-wars-inquisitor-rise-of-the-red-blade-book-review/"
+ },
+ {
+  "qid": "inquisitorred",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Vulkk review: Vader treated her bond with Tualon as a weakness and forced them to impale each other; her first assignment was to hunt her former Master and a former tormentor. Supports \"killing what remains of old attachments\". No vow of silence, Nur year, or Tarkin oath mentioned.",
+  "source": "https://vulkk.com/2023/08/08/star-wars-inquisitor-rise-of-the-red-blade-book-review/"
+ },
+ {
+  "qid": "cantobight",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "TV Tropes: none of the Resistance heroes appear as characters in the four novellas; the stories follow Canto Bight's own people. \"Barely\" is consistent; Rey/Poe options are false.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsCantoBight"
+ },
+ {
+  "qid": "cantobight",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Mynock Manor: the book adds nuance to the idea that everyone in Canto Bight profits from selling weapons to both sides; Archivum calls visitors \"war profiteers\". Fits \"wealth has faces\". No new crime-boss villain or battle.",
+  "source": "https://mynockmanor.com/canon-novel-review-canto-bight"
+ },
+ {
+  "qid": "cantobight",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Canto Bight: at the races child laborers rode fathiers; rathtars, porgs and vulptices are not mentioned for the city. TV Tropes confirms fathiers central to the stories.",
+  "source": "https://starwars.archivum.wiki/article/canto_bight"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Dean Jinzler and Lorana Jinzler pages: Dean was Lorana's younger brother; she was a Jedi lost on Outbound Flight, and he joined the expedition to its wreckage.",
+  "source": "https://starwars.archivum.wiki/article/dean_jinzler"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia/Fandom summaries: the survivors are put in the Empire of the Hand's care after the Vagaari are beaten; nothing fetched states a long-buried truth they must hear, or that it concerns what doomed Outbound Flight. Open.",
+  "source": "https://en.wikipedia.org/wiki/Survivor%27s_Quest"
+ },
+ {
+  "qid": "convergence",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Path of the Open Hand: believed Jedi use of the Force was an abuse; Vulkk and StarWarsNewsNet: Convergence features the Path and its leader the Mother striking from the shadows.",
+  "source": "https://starwars.archivum.wiki/article/path_of_the_open_hand"
+ },
+ {
+  "qid": "convergence",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "TV Tropes: Supreme Chancellor Orlen Mollo and Co-Chancellor Kyong Greylark; StarWarsNewsNet describes the Republic's two chancellors as Mollo and Greylark.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsConvergence"
+ },
+ {
+  "qid": "twilightcompany",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Speculative Herald: Namir is \"not a fully committed rebel\", a jaded soldier whose goal is to survive and protect his company. Archivum does not call him a mercenary, so \"mercenary at heart\" is unconfirmed. Suggested rewording of the key: \"He is a jaded soldier, unsure he believes any of it\".",
+  "source": "https://speculativeherald.com/?p=1223"
+ },
+ {
+  "qid": "twilightcompany",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "SWNZ review: soldiers die and are briefly commemorated, new recruits replace them, \"unglamorous\" realistic pragmatism; Archivum: grim, costly war with heavy losses. Matches attrition and replacements, not destiny.",
+  "source": "https://swnz.co.nz/?p=5029"
+ },
+ {
+  "qid": "forcesofdestiny",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Wikipedia: 2-3 minute vignettes focused on small moments between larger events (e.g. Leia and R2 searching for Chewbacca before TESB).",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Forces_of_Destiny"
+ },
+ {
+  "qid": "forcesofdestiny",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum calls it a canon animated micro-series spanning all eras; the toy line is a companion, not the reason it is non-canon.",
+  "source": "https://starwars.archivum.wiki/article/star_wars_forces_of_destiny"
+ },
+ {
+  "qid": "xwwedge",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Zekka Thyne: nickname Patches; largest blotch ran from nose bridge to left ear; blamed Corran for Kessel, hunted him on Coruscant at Loor's direction. \"Shadows\" loosely fits.",
+  "source": "https://starwars.archivum.wiki/article/Zekka_Thyne"
+ },
+ {
+  "qid": "xwwedge",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Fliry Vorru: former Imperial official (Grand Moff of the Corellian Oversector) and crime lord, freed from Kessel by the Rogues to divert Imperial attention; Kirtan Loor played both sides but opposed the Rogues. No page says Vorru helped \"from inside the bureaucracy\", so the stem premise is unsettled.",
+  "source": "https://starwars.archivum.wiki/article/fliry_vorru"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "TV Tropes (whole Black Fleet Crisis page) says the Yevetha use captured prisoners as living shields, but no fetched page ties it to Shield of Lies versus Tyrant's Test (the battle of N'zoth page mentions hostages in a different book). Series-borrow risk.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/BlackFleetCrisis"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Akanah page: she told Luke Nashira was his mother, he was \"completely fooled\" at first and she confessed after N'zoth (book 3 timing). Nothing fetched shows Luke beginning to suspect in Shield of Lies.",
+  "source": "https://starwars.archivum.wiki/article/akanah_norand_goss_pell"
+ },
+ {
+  "qid": "padawan",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Dork Side review: Obi-Wan rigidly adheres to the Jedi code; StarWars.com interview: he is anxious, terrified he will not live up to his potential. Fits \"rule-following and anxious to be perfect\"; he is not \"always improvising\".",
+  "source": "https://dorksideoftheforce.com/2022/07/26/review-padawan-fun-obi-wan-kenobi-story-adventure-self-discovery/"
+ },
+ {
+  "qid": "padawan",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Mynock Manor review: arc moves from self-doubt to understanding, \"well-earned\" growth leading to the familiar Kenobi, but the link to his later composure is the reviewer's suggestion, not a stated argument. Interpretive.",
+  "source": "https://mynockmanor.com/canon-novel-review-padawan"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia: Essential Guides are adult-oriented descriptive reference books; third generation covered almost every Legends work. No page states the purpose was keeping continuity consistent. Interpretive.",
+  "source": "https://en.wikipedia.org/wiki/List_of_Star_Wars_reference_books"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "April 2014 rebrand of the EU as Legends (Space Wizard Books); Wikipedia: third-generation guides covered Legends works, the planned third Characters guide was cancelled, and only later new titles got canon editions. So the line ended as Legends, not continued as canon, Marvel or movie expanded canon.",
+  "source": "https://spacewizardbooks.substack.com/p/10-years-ago-the-expanded-universe"
+ },
+ {
+  "qid": "legacy1",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum Roan Fel: deposed by Darth Krayt, led loyalists in exile and tried to reclaim the throne; Imperial Knights stayed loyal. Jagged Fel was his grandfather, not the claimant.",
+  "source": "https://starwars.archivum.wiki/article/Roan_Fel"
+ },
+ {
+  "qid": "legacy1",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Marasiah Fel: she is Roan's daughter and Cade's ally; page does not say she keeps pushing him toward his Skywalker destiny, and her appearance in Vol. 1 specifically is unconfirmed. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/marasiah_fel"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Mynock Manor: Abeloth, in the disguise of Rokari Kem, kills the Chief of State and is elected leader of the Alliance.",
+  "source": "https://mynockmanor.com/legendary-adventures-fate-of-the-jedi-ascension"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Mynock Manor: Luke plans to defeat Abeloth first and then the Sith infiltrators in government; the recap frames an endgame dismantling the Sith leadership. No civil war or Vong invasion.",
+  "source": "https://mynockmanor.com/legendary-adventures-fate-of-the-jedi-ascension"
+ },
+ {
+  "qid": "infinities",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Wikipedia: Infinities are non-canon alternate versions of the original films where a divergence changes the outcome (e.g. Luke freezes on Hoth).",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+ },
+ {
+  "qid": "infinities",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia describes Infinities as non-canon what-ifs but states no reason fans value them; keyed reading is interpretive. Distractors (canon status, art, length) are contradicted or unsupported.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+ },
+ {
+  "qid": "yodadr",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "TV Tropes: Scout is weak in the Force, powers come intermittently, and she compensates with skills, tricks and deception.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/DarkRendezvous"
+ },
+ {
+  "qid": "yodadr",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "TV Tropes: mixes witty and dark elements (Yoda's antics plus Ventress's killings); Fanthatracks: impish humour with philosophical, solemn weight; Mynock Manor: dialogue-driven. Grimdark horror, courtroom procedural and military thriller do not fit.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/DarkRendezvous"
+ },
+ {
+  "qid": "redemption",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Redemption 2: Vima asks Nomi about training, is told \"not today\" while Nomi is busy at the Great Jedi Convocation, sneaks aboard Hoggon's ship and asks to be taken to Ulic. Not assigned by the Council, not a lure by Sylvar.",
+  "source": "https://starwars.archivum.wiki/article/Tales_of_the_Jedi_%E2%80%93_Redemption_2"
+ },
+ {
+  "qid": "jeditwilight",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Jedi Twilight page: Vader wants Jax Pavan delivered and sets a trap, threatening Haruun Kal; it does not say he wants Jax alive, and does not mention a holocron. Open: \"taken alive\".",
+  "source": "https://starwars.archivum.wiki/article/coruscant_nights_i:_jedi_twilight"
+ },
+ {
+  "qid": "fotjallies",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Allies: Luke knows the Sith are deceiving him (recorded Vestara and Gavar), the alliance is limited (\"to study Abeloth's corpse\") and warning signs appear. Daala is not part of it; nothing suggests everyone expects it to last.",
+  "source": "https://starwars.archivum.wiki/article/fate_of_the_jedi:_allies"
+ },
+ {
+  "qid": "noprisoners",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum No Prisoners page shows clone themes of duty and loyalty to the company (Rex, Torrent Company) but nothing about clones as \"property with opinions\" or being bred to replace Jedi. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/the_clone_wars:_no_prisoners"
+ },
+ {
+  "qid": "darkforcesnovellas",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Dark Forces: Jedi Knight: Kyle Katarn found the Valley of the Jedi and Jerec leads an Imperial invasion of the planet hiding it. Fits the Jedi Knight novella of the three works.",
+  "source": "https://starwars.archivum.wiki/article/dark_forces:_jedi_knight"
+ },
+ {
+  "qid": "xwmercy",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Jesmin Ackbar: Mon Calamari Wraith comms specialist killed in action; Jesmin Tainer, daughter of Kell and Tyria Sarkin Tainer, was named after her. Myri Antilles was named after Mirax.",
+  "source": "https://starwars.archivum.wiki/article/Jesmin_Ackbar"
+ },
+ {
+  "qid": "patternsforce",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Patterns of Force: I-5 kills (via modifications), generates a Force signature and has emotions Vader senses, but the page says it mentions no grief from him. Keyed \"grieves and acts on it\" unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/coruscant_nights_iii:_patterns_of_force"
+ },
+ {
+  "qid": "fotjconviction",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Conviction: Daala is ousted by a coalition after harsh policies; the page itself says no political lesson is stated outright. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/fate_of_the_jedi:_conviction"
+ },
+ {
+  "qid": "gambitstealth",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "TheForce.Net review: Anakin sides with the kidnapped scientist while Obi-Wan opposes him, and Clubjade calls their dynamic a war of values. Padme only appears at Organa's residence (not on Lanteeb), and no hidden wound or Yoda abort order is reported.",
+  "source": "https://theforce.net/books/reviews/r_gstealth.asp"
+ },
+ {
+  "qid": "galaxies",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Kill Screen: SWG is remembered as a living world where players filled everyday roles (shopkeeper, entertainer, crafter) rather than being the chosen one.",
+  "source": "https://killscreen.com/articles/remembering-the-beautifully-boring-mmo-star-wars-galaxies/"
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Inferno is a placeholder; Powell's and the Wikipedia mirror do not describe whose loyalty the Kashyyyk order shatters (mirror mentions Tenel Ka handing over her fleet). Open.",
+  "source": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Inferno_(Star_Wars_novel).html"
+ },
+ {
+  "qid": "prisonerbogan",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Prisoner of Bogan: Xesh is a Force Hound with implanted memory blocks, the Rakata are heading to Tython, and the Je'daii learn parts of his past, but no page states what they fear in his mind. Plausible but not confirmed.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_dawn_of_the_jedi:_the_prisoner_of_bogan"
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Mynock Manor: after Chewbacca's death Han ostracizes himself from his family and succumbs to alcohol; Archivum: he turns down Leia and Luke.",
+  "source": "https://mynockmanor.com/legendary-adventures-new-jedi-order-agents-of-chaos-heros-trial"
+ },
+ {
+  "qid": "secretsjedi",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "TheForce.Net review: centres on forbidden love versus Jedi duty and the reasons for the attachment ban; the keyed \"real people, quietly, for a principle that may still be right\" is interpretive and not stated.",
+  "source": "https://theforce.net/books/reviews/r_secretsofthejedi.asp"
+ },
+ {
+  "qid": "talesgalaxysedge",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum: main story set in 34 ABY between The Last Jedi and Rise of Skywalker, on Batuu.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_tales_from_the_galaxy's_edge"
+ },
+ {
+  "qid": "riseofkylo",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "We Got This Covered: Kylo is built from letters of his family names, \"KY\" from Skywalker and \"LO\" from Solo, splitting his lineages into a new identity.",
+  "source": "https://wegotthiscovered.com/news/rise-kylo-ren-explains-ben-solos-chosen/"
+ },
+ {
+  "qid": "empiresendcomic",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Empire's End pages do not describe post-Palpatine factions; Archivum Xandel Carivus says he was a bureaucrat/financier who later declared himself Emperor after Jax, not a warlord, and ties him to other stories. Open: whether he appears in this comic.",
+  "source": "https://starwars.archivum.wiki/article/xandel_carivus"
+ },
+ {
+  "qid": "kanancomic",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Dork Side: Kanan treats Caleb as dead, saying he died with Depa Billaba, and adopts Kanan as a fugitive identity; he does not keep Caleb Dume.",
+  "source": "https://dorksideoftheforce.com/2021/09/03/why-did-kanan-jarrus-change-name-caleb-dume/"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "qid": "talesnewrepublic",
+  "i": 2,
+  "why": "Archivum shows New Republic Intelligence agent Selby Jarrad in \"Conflict of Interest\" (7 ABY) and Garm Bel Iblis facing an Imperial agent in the novella, but no page shows NRI agents RECURRING across stories. Distractors (Jedi Masters, Hutts, Sith cultists) are not featured per the story summaries fetched. Open: the word \"recurring\".",
+  "source": "https://starwars.archivum.wiki/article/selby_jarrad"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 5,
+  "why": "Interpretive; no page states a warlord-mop-up theme across the stories.",
+  "source": "https://starwars.archivum.wiki/article/tales_from_the_new_republic"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 8,
+  "why": "Interpretive; keyed reading defensible but unsourced.",
+  "source": "https://starwars.archivum.wiki/article/tales_from_the_new_republic"
+ },
+ {
+  "qid": "bhcode",
+  "i": 9,
+  "why": "Interpretive; tone of Fett's marginalia not described in any fetched page. Also the book is a 2014-era Chronicle title; catalogue labels it legends.",
+  "source": "https://www.fictiondb.com/book/the-bounty-hunter-code-from-the-files-of-boba-fett~daniel-wallace-ryder-windham-jason-fry~673211.htm"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 6,
+  "why": "Interpretive \"personal\" framing unsourced.",
+  "source": "https://starwars.archivum.wiki/article/Vader%27s_Quest"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 9,
+  "why": "Interpretive film payoff; page does not mention TESB.",
+  "source": "https://starwars.archivum.wiki/article/Vader%27s_Quest"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 5,
+  "why": "Archivum: Sekot asks whether Luke and Jacen want it to join the war; Luke says yes and Sekot agrees to his terms, but the terms are not stated. Other reviews do not state a demand to \"understand both sides\". Open.",
+  "source": "https://starwars.archivum.wiki/article/the_new_jedi_order:_force_heretic_iii:_reunion"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 9,
+  "why": "Title meaning unsourced.",
+  "source": "https://starwars.archivum.wiki/article/the_new_jedi_order:_force_heretic_iii:_reunion"
+ },
+ {
+  "qid": "battlescars",
+  "i": 6,
+  "why": "Fret's defection was feigned per GamesRadar; stem/key need rewording if kept.",
+  "source": "https://www.gamesradar.com/star-wars-jedi-battle-scars-synopsis"
+ },
+ {
+  "qid": "survivorsquest",
+  "i": 9,
+  "why": "Wikipedia/Fandom summaries: the survivors are put in the Empire of the Hand's care after the Vagaari are beaten; nothing fetched states a long-buried truth they must hear, or that it concerns what doomed Outbound Flight. Open.",
+  "source": "https://en.wikipedia.org/wiki/Survivor%27s_Quest"
+ },
+ {
+  "qid": "twilightcompany",
+  "i": 6,
+  "why": "Key wording \"mercenary\" unsourced; substance (not a true believer) supported.",
+  "source": "https://speculativeherald.com/?p=1223"
+ },
+ {
+  "qid": "xwwedge",
+  "i": 9,
+  "why": "Stem premise (official helping Rogues from inside the bureaucracy) not confirmed for any candidate.",
+  "source": "https://starwars.archivum.wiki/article/fliry_vorru"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 5,
+  "why": "TV Tropes (whole Black Fleet Crisis page) says the Yevetha use captured prisoners as living shields, but no fetched page ties it to Shield of Lies versus Tyrant's Test (the battle of N'zoth page mentions hostages in a different book). Series-borrow risk.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/BlackFleetCrisis"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 7,
+  "why": "Archivum Akanah page: she told Luke Nashira was his mother, he was \"completely fooled\" at first and she confessed after N'zoth (book 3 timing). Nothing fetched shows Luke beginning to suspect in Shield of Lies.",
+  "source": "https://starwars.archivum.wiki/article/akanah_norand_goss_pell"
+ },
+ {
+  "qid": "padawan",
+  "i": 8,
+  "why": "Interpretive.",
+  "source": "https://mynockmanor.com/canon-novel-review-padawan"
+ },
+ {
+  "qid": "essentialguides",
+  "i": 4,
+  "why": "Purpose unsourced.",
+  "source": "https://en.wikipedia.org/wiki/List_of_Star_Wars_reference_books"
+ },
+ {
+  "qid": "legacy1",
+  "i": 9,
+  "why": "Archivum Marasiah Fel: she is Roan's daughter and Cade's ally; page does not say she keeps pushing him toward his Skywalker destiny, and her appearance in Vol. 1 specifically is unconfirmed. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/marasiah_fel"
+ },
+ {
+  "qid": "infinities",
+  "i": 9,
+  "why": "Interpretive.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+ },
+ {
+  "qid": "jeditwilight",
+  "i": 6,
+  "why": "Archivum Jedi Twilight page: Vader wants Jax Pavan delivered and sets a trap, threatening Haruun Kal; it does not say he wants Jax alive, and does not mention a holocron. Open: \"taken alive\".",
+  "source": "https://starwars.archivum.wiki/article/coruscant_nights_i:_jedi_twilight"
+ },
+ {
+  "qid": "noprisoners",
+  "i": 9,
+  "why": "Archivum No Prisoners page shows clone themes of duty and loyalty to the company (Rex, Torrent Company) but nothing about clones as \"property with opinions\" or being bred to replace Jedi. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/the_clone_wars:_no_prisoners"
+ },
+ {
+  "qid": "patternsforce",
+  "i": 6,
+  "why": "Archivum Patterns of Force: I-5 kills (via modifications), generates a Force signature and has emotions Vader senses, but the page says it mentions no grief from him. Keyed \"grieves and acts on it\" unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/coruscant_nights_iii:_patterns_of_force"
+ },
+ {
+  "qid": "fotjconviction",
+  "i": 9,
+  "why": "Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/fate_of_the_jedi:_conviction"
+ },
+ {
+  "qid": "lotfinferno",
+  "i": 6,
+  "why": "Archivum Inferno is a placeholder; Powell's and the Wikipedia mirror do not describe whose loyalty the Kashyyyk order shatters (mirror mentions Tenel Ka handing over her fleet). Open.",
+  "source": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Inferno_(Star_Wars_novel).html"
+ },
+ {
+  "qid": "prisonerbogan",
+  "i": 2,
+  "why": "Archivum Prisoner of Bogan: Xesh is a Force Hound with implanted memory blocks, the Rakata are heading to Tython, and the Je'daii learn parts of his past, but no page states what they fear in his mind. Plausible but not confirmed.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_dawn_of_the_jedi:_the_prisoner_of_bogan"
+ },
+ {
+  "qid": "secretsjedi",
+  "i": 9,
+  "why": "Interpretive.",
+  "source": "https://theforce.net/books/reviews/r_secretsofthejedi.asp"
+ },
+ {
+  "qid": "empiresendcomic",
+  "i": 6,
+  "why": "Archivum Empire's End pages do not describe post-Palpatine factions; Archivum Xandel Carivus says he was a bureaucrat/financier who later declared himself Emperor after Jax, not a warlord, and ties him to other stories. Open: whether he appears in this comic.",
+  "source": "https://starwars.archivum.wiki/article/xandel_carivus"
+ }
+]

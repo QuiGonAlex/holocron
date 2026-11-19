@@ -1,0 +1,1495 @@
+[
+ {
+  "qid": "talesnewrepublic",
+  "works": [
+   "legends: Tales from the New Republic (17 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "Which recurring intelligence agents appear in its stories?",
+    "c": [
+     "New Republic Intelligence operatives on quiet missions",
+     "Jedi Masters closely guarding the fledgling new Jedi Order",
+     "Hutt crime lords running their own private networks",
+     "Sith cultists operating in the Coruscant shadows"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "d": 2,
+    "q": "What does the anthology form allow?",
+    "c": [
+     "Small stories in the gaps between the novels",
+     "Long multi-book arcs across whole trilogies",
+     "New theatrical feature films for the wider saga",
+     "Game tie-ins bundled with software releases"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which conflict looms over many of the stories?",
+    "c": [
+     "The long mopping-up of Imperial warlords",
+     "The Yuuzhan Vong's invasion of the galaxy",
+     "The Clone Wars against the Separatists",
+     "The ancient Great Sith War of legend"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Which earlier anthologies does it follow?",
+    "c": [
+     "Tales from the Mos Eisley Cantina and Tales from Jabba's Palace",
+     "Tales of the Jedi, an earlier Dark Horse comic series",
+     "From a Certain Point of View, which was published decades later",
+     "No earlier anthology at all — it began the whole tradition"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What kind of protagonists dominate?",
+    "c": [
+     "Ordinary operatives and civilians rather than the Skywalkers",
+     "Jedi Masters, deep in the High Council's politics",
+     "Imperial officers, plotting quietly in the capital's shadows",
+     "Droids, narrating the adventures of their many masters"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What did these anthologies do for the Legends universe?",
+    "c": [
+     "Filled the galaxy's corners with named, motivated people",
+     "Established the timeline's official canon dates for fans",
+     "Created the entire Jedi Order out of whole cloth",
+     "Added nothing at all beyond genre background noise"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "bhcode",
+  "works": [
+   "legends: The Bounty Hunter Code (—, ref)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "What does the Code govern besides payment?",
+    "c": [
+     "When a hunter may kill, and who is off-limits",
+     "Routine ship maintenance and docking schedules",
+     "Guild membership taxes, dues, and fees owed",
+     "Nothing beyond the payment terms and fees"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "d": 3,
+    "q": "What became of the old Guild in Legends?",
+    "c": [
+     "It shattered into rival factions",
+     "It still rules the underworld",
+     "It came under direct Imperial control",
+     "It was outlawed for a time"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What does Fett's marginalia reveal?",
+    "c": [
+     "A professional's contempt for those who break the code",
+     "Warmth toward his fellow hunters and old friends alike",
+     "Regret over the harsh methods he has used for years",
+     "Nothing out of the ordinary, notable, or new"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "vadersquest",
+  "works": [
+   "legends: Vader’s Quest (0 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What does the story add to the gap between the first two films?",
+    "c": [
+     "The specific moment Vader's hunt becomes personal",
+     "Blueprints for a brand-new Imperial superweapon",
+     "A previously unknown Jedi survivor in hiding",
+     "An unexpected romance subplot between two Rebel pilots"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What Imperial resources does Vader turn to the hunt?",
+    "c": [
+     "Whatever he wants",
+     "None at all, ever",
+     "A lone spy undercover",
+     "Just the ISB alone"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "How does this story pay off in the films?",
+    "c": [
+     "The Emperor and Vader on the son of Skywalker",
+     "The Death Star II's long, secretive construction",
+     "Bespin's elaborate carbon-freezing trap set for Han Solo",
+     "Nothing; the story stands entirely alone in the timeline"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "fhreunion",
+  "works": [
+   "legends: Force Heretic III: Reunion (28 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "What does Sekot demand before it will help?",
+    "c": [
+     "To understand the war and both sides in it",
+     "That the Jedi lay down their weapons",
+     "A binding pledge from the Galactic Alliance",
+     "That Jacen Solo stay behind as its student"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What is the significance of Sekot's own origin?",
+    "c": [
+     "It is bound up with the Yuuzhan Vong's lost homeworld",
+     "It was built by the Rakata before their empire fell",
+     "It is a Jedi experiment out of the Old Republic",
+     "It is a Celestial machine still running itself"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What does the trilogy's title, Force Heretic, refer to?",
+    "c": [
+     "Believers on both sides breaking with their orthodoxies",
+     "Jacen's captivity, and the doctrine he carries out of it",
+     "Luke's long exile from the Order he helped rebuild",
+     "The Ryn network's refusal to take either side"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "battlescars",
+  "works": [
+   "canon: Star Wars Jedi: Battle Scars (9 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Which former Jedi serves as the crew's conscience?",
+    "c": [
+     "Cere Junda",
+     "Depa Billaba",
+     "Luminara",
+     "Jocasta"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What complicates the Imperial deserter Fret's defection to the Mantis crew?",
+    "c": [
+     "Trusting someone who served the Empire",
+     "An Inquisitor already shadowing her",
+     "The bounty her old unit put on her",
+     "Cal's refusal to take her aboard"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What are Purge Troopers?",
+    "c": [
+     "Elite Imperial soldiers trained specifically against Jedi",
+     "Force-sensitive recruits washed out of the Inquisitor program",
+     "Battle droids salvaged and rebuilt to garrison Jedi ruins",
+     "Bounty hunters licensed by the Empire to hunt Jedi survivors"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "inquisitorred",
+  "works": [
+   "canon: Inquisitor: Rise of the Red Blade (18 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 3,
+    "d": 2,
+    "q": "Who recruits Inquisitors from the survivors?",
+    "c": [
+     "Darth Vader and the Emperor's program",
+     "Tarkin and the Imperial Security Bureau",
+     "Thrawn's intelligence arm on Coruscant",
+     "The Emperor's Royal Guard trainers"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What does the Order's own conduct contribute to her fall?",
+    "c": [
+     "Suspicion and secrecy about her nature that isolated her for years",
+     "A formal censure that stripped her rank and kept her out of the war",
+     "Her Master's accusation, made before the Council, that she had turned",
+     "Years of archive duty while her agemates were given field commands"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What does the Inquisitorius demand of new recruits?",
+    "c": [
+     "Killing what remains of their old attachments",
+     "A vow of silence kept until their first kill",
+     "A year of interrogation training in the fortress on Nur",
+     "Swearing personal loyalty to Grand Moff Tarkin first"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "cantobight",
+  "works": [
+   "canon: Canto Bight (34 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "Do the Resistance heroes appear?",
+    "c": [
+     "Barely — the city's own people carry the stories",
+     "They lead every major thread in all four stories",
+     "Rey, training under Luke on Ahch-To",
+     "Poe Dameron, leading the Resistance fleet"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does the collection add to The Last Jedi's argument?",
+    "c": [
+     "That the arms trade's wealth has faces and a whole society",
+     "Nothing beyond what the film had already clearly shown",
+     "A new named crime-boss villain, introduced late for drama",
+     "One more large-scale starfighter battle staged for spectacle"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "Which creatures of the city feature in the film?",
+    "c": [
+     "Fathiers, raced for sport",
+     "Rathtars, from Maz's freighter",
+     "Porgs, native to Ahch-To",
+     "Vulptices, the crystal foxes of Crait"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "survivorsquest",
+  "works": [
+   "legends: Survivor's Quest (22 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Ambassador Dean Jinzler's real link to Outbound Flight is what?",
+    "c": [
+     "His sister Lorana was one of its Jedi",
+     "His father tuned its Dreadnaught cores",
+     "He served as Jorus C'baoth's aide",
+     "He pushed its funding through the Senate"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What long-buried truth must the colony finally hear?",
+    "c": [
+     "What really doomed Outbound Flight",
+     "That Thrawn tried to spare them",
+     "That C'baoth survived the disaster",
+     "That they were cloned from the crew"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "convergence",
+  "works": [
+   "canon: The High Republic: Convergence (382 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Which creed works the wars from the shadows, hating the Jedi's 'abuse' of the Force?",
+    "c": [
+     "The Path of the Open Hand",
+     "The Nihil raiders of the Rim",
+     "The Sorcerers of Tund",
+     "The Brotherhood of Darkness"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "Which two co-chancellors share the Republic's throne-era politics here?",
+    "c": [
+     "Kyong Greylark and Orlen Mollo",
+     "Lina Soh and her chosen heir",
+     "Two Sohs ruling in a later age",
+     "Valorum's ancestors on Coruscant"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "twilightcompany",
+  "works": [
+   "canon: Battlefront: Twilight Company (3 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What does Namir think of the Rebellion's ideals?",
+    "c": [
+     "He is a mercenary at heart, unsure he believes any of it",
+     "He is a true believer who can recite Mon Mothma's speeches",
+     "He is angling quietly for a commission in the Imperial ranks",
+     "He wants only to get back to Crucival and rule what is left"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What does the book insist about war in this galaxy?",
+    "c": [
+     "That it is mud, attrition, and replacement soldiers, not destiny",
+     "That it is won by the few the Force has already chosen",
+     "That it is clean and surgical, settled from orbit by great fleets",
+     "That it is glorious, and that its dead are remembered by name"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "forcesofdestiny",
+  "works": [
+   "canon: Forces of Destiny (—, tv)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What kinds of moments do the shorts prefer?",
+    "c": [
+     "Small choices between the big events",
+     "Large battles",
+     "Lightsaber duels, choreographed for action",
+     "Politics, debated in the Senate chamber"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What is their canon status?",
+    "c": [
+     "Canon, sitting alongside the films and series",
+     "Non-canon, produced to promote a toy line",
+     "Legends, retired from canon in 2014",
+     "Undecided, pending an official Story Group ruling"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "xwwedge",
+  "works": [
+   "legends: X-Wing: Wedge's Gamble (7 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which freed criminal, marked by a distinctive facial blotch, shadows Corran?",
+    "c": [
+     "Zekka Thyne, called 'Patches'",
+     "Fliry Vorru, freed from Kessel",
+     "Zsinj's cousin, a hired blaster",
+     "Moruth Doole, Kessel's warden"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "Which Imperial official, playing both sides, helps the Rogues from inside the bureaucracy?",
+    "c": [
+     "Fliry Vorru, the freed ex-Moff",
+     "General Derricote, the scientist",
+     "Loor's own Intelligence aide",
+     "Director Isard, in disguise"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "shieldoflies",
+  "works": [
+   "legends: Shield of Lies (17 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "What tactic makes the Yevetha so hard to fight?",
+    "c": [
+     "Human shields",
+     "Cloaking",
+     "Superweapons",
+     "Suicide fleets"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What does Luke begin to suspect about Akanah?",
+    "c": [
+     "That her story about his mother may be a lie",
+     "That she is an Imperial plant watching him",
+     "That she cannot touch the Force at all",
+     "That she is steering him toward the Yevetha"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "padawan",
+  "works": [
+   "canon: Padawan (c. 41 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What kind of Padawan is Obi-Wan here?",
+    "c": [
+     "Rule-following and anxious to be perfect",
+     "Reckless like Anakin, always improvising",
+     "Indifferent to rules and reputation",
+     "A prodigy duelist, bored by lessons"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does the book reframe about the Kenobi we know?",
+    "c": [
+     "That his steadiness was learned, not innate",
+     "That he was always a Master, calm from the start",
+     "That he secretly hated Qui-Gon for years",
+     "Nothing at all; the legend outlives the truth untouched"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "essentialguides",
+  "works": [
+   "legends: The Essential Guide to Characters (—, ref)",
+   "legends: The Essential Guide to Vehicles and Vessels (—, ref)",
+   "legends: The Essential Guide to Planets and Moons (—, ref)",
+   "legends: The Essential Guide to Droids (—, ref)",
+   "legends: The Essential Guide to Weapons and Technology (—, ref)",
+   "legends: The Essential Guide to Alien Species (—, ref)",
+   "legends: The Essential Guide to Warfare (—, ref)",
+   "legends: The Essential Reader’s Companion (—, ref)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "What problem did the line exist to solve?",
+    "c": [
+     "Keeping decades of novels, comics, and games consistent",
+     "Selling toys through cross-promotional tie-ins",
+     "Replacing the films as the story's official canon source",
+     "Teaching the RPG's dice and character-creation rules"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What became of the line after 2014?",
+    "c": [
+     "It ended with the continuity reset, becoming Legends",
+     "It continued unchanged, still labeled canon",
+     "It moved to Marvel, under a new logo",
+     "It was rewritten as part of the new films' expanded canon"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "legacy1",
+  "works": [
+   "legends: Legacy (Vol. 1 — Cade Skywalker) (130 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 3,
+    "d": 2,
+    "q": "Which deposed emperor fights to reclaim his throne — flanked by his own Force order?",
+    "c": [
+     "Roan Fel and his Imperial Knights",
+     "Jagged Fel, his own grandfather",
+     "A Pellaeon heir commanding the fleet",
+     "Cade's uncle, a stranger to the throne"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "Which princess keeps dragging Cade back toward the man he refuses to be?",
+    "c": [
+     "Marasiah Fel",
+     "Deliah",
+     "A Hapan envoy",
+     "Krayt's Hand"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "fotjascension",
+  "works": [
+   "legends: Ascension (44 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What makes Abeloth's political disguise so effective?",
+    "c": [
+     "She can wear a trusted face and be believed absolutely",
+     "Bribery spread quietly across the Senate's committees",
+     "An army massed secretly and quietly just outside the Core",
+     "Blackmail gathered patiently over many long years"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What is the series building toward by this point?",
+    "c": [
+     "A final reckoning with Abeloth and the Tribe together",
+     "A Jedi civil war that splits the whole Order in two",
+     "Daala's return to power as Chief of State once again",
+     "A second Yuuzhan Vong invasion of the entire galactic Core"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "infinities",
+  "works": [
+   "legends: Star Wars: Infinities (—, comic)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What kind of stories does the format allow?",
+    "c": [
+     "Consequences the real continuity could never permit",
+     "Sequels that extend the saga many years forward in time",
+     "Origin stories for background characters",
+     "Adaptations that match the films exactly"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "Why do fans value the line?",
+    "c": [
+     "It makes the films' turning points visible by removing them",
+     "Its detailed artwork, quite unlike anything else on the shelves",
+     "Its length, longer than a typical miniseries",
+     "Its canon status within the wider saga"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "yodadr",
+  "works": [
+   "legends: Yoda: Dark Rendezvous (19.5 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "What is Scout's distinction among Padawans?",
+    "c": [
+     "Weak in the Force, she wins through grit, cunning, and refusing to quit",
+     "The strongest telekinetic in her class, and the one Yoda watches closest",
+     "Dooku's grandniece, kept close so the Council can watch what she becomes",
+     "A freed slave brought to the Temple years past the usual age"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What tone sets this novel apart from its Clone Wars shelf-mates?",
+    "c": [
+     "Warm wit and interiority",
+     "Grimdark horror",
+     "Courtroom procedural",
+     "Pure military thriller"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "redemption",
+  "works": [
+   "legends: Redemption (3,986 BBY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Why does Vima run from her mother to Ulic, of all teachers?",
+    "c": [
+     "Nomi's duties leave no room to train her",
+     "The Jedi Council assigned her to his care",
+     "She blames Nomi for her father's death",
+     "Sylvar sends her to lure Ulic from hiding"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "jeditwilight",
+  "works": [
+   "legends: Coruscant Nights I: Jedi Twilight (19 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What does Vader personally want in Jedi Twilight?",
+    "c": [
+     "Jax Pavan himself, taken alive",
+     "The droid I-Five's hidden memories",
+     "A holocron from the Temple vaults",
+     "A Jedi to bait out other survivors"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "fotjallies",
+  "works": [
+   "legends: Allies (44 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "What does everyone know about the alliance from the start?",
+    "c": [
+     "That it will end in betrayal",
+     "That it will last",
+     "That the Jedi will betray first",
+     "That Daala arranged it"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "noprisoners",
+  "works": [
+   "legends: The Clone Wars: No Prisoners (21 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What tension runs through the clone characters here?",
+    "c": [
+     "That they are property with opinions",
+     "That they were bred to replace the Jedi",
+     "That their memories are copied from Fett",
+     "That they answer to droid officers"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "darkforcesnovellas",
+  "works": [
+   "legends: Dark Forces: Soldier for the Empire (0–5 ABY, comic)",
+   "legends: Dark Forces: Rebel Agent (0–5 ABY, comic)",
+   "legends: Dark Forces: Jedi Knight (0–5 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "Which ancient site do the villains seek?",
+    "c": [
+     "The Valley of the Jedi",
+     "The lost tombs of Korriban",
+     "The Star Forge of Rakata",
+     "The temple ruins on Yavin 4"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "xwmercy",
+  "works": [
+   "legends: X-Wing: Mercy Kill (44 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Which young Wraith bears the name of the squadron's first fallen comm officer?",
+    "c": [
+     "Jesmin Tainer, Kell's daughter",
+     "Myri Antilles, Tycho's ward",
+     "Turman Durra, Falynn's son",
+     "Trey Courser, Castin's nephew"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "patternsforce",
+  "works": [
+   "legends: Coruscant Nights III: Patterns of Force (19 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What does I-Five do that no droid should?",
+    "c": [
+     "Grieves — and acts on it, as a person would",
+     "Sells Jax to the Inquisitorius for credits",
+     "Self-destructs to bring down the safehouse",
+     "Rewrites his memory to forget Lorn Pavan"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "fotjconviction",
+  "works": [
+   "legends: Conviction (44 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What political lesson does the series draw from Daala?",
+    "c": [
+     "That a strongman installed to fix a crisis becomes the crisis",
+     "That democracy fails without strong central leadership",
+     "That Jedi should rule the galaxy instead of politicians",
+     "That the Empire was right about keeping firm, lasting control"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "gambitstealth",
+  "works": [
+   "legends: Clone Wars Gambit: Stealth (21 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What strains the two Jedi throughout?",
+    "c": [
+     "Anakin's willingness to do what Obi-Wan will not",
+     "Padme's insistence on coming with them to Lanteeb",
+     "A wound Obi-Wan hides from Anakin for weeks",
+     "Yoda's standing order to abandon the mission if seen"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "galaxies",
+  "works": [
+   "legends: Star Wars Galaxies (0–4 ABY, game)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What is the game remembered for above all?",
+    "c": [
+     "A living galaxy where most players were not heroes",
+     "Its graphics, impressive for its 2003 release",
+     "Its combat, praised as fast and highly skill-based",
+     "Its story, told through tightly scripted missions"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "lotfinferno",
+  "works": [
+   "legends: Inferno (40 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Whose loyalty does Jacen's Kashyyyk order finally shatter within his own fleet?",
+    "c": [
+     "Officers who signed on for order, not atrocity",
+     "The Moffs' loyalty to what remains of the old Empire",
+     "Niathal's alone, after years of quiet doubt",
+     "The GAG rank and file's fading faith in Jacen"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "prisonerbogan",
+  "works": [
+   "legends: Prisoner of Bogan (36,452 BBY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "What do the Je'daii most fear inside Xesh's mind?",
+    "c": [
+     "Knowledge that will bring the Rakata down on Tython",
+     "A plan to make Je'daii children into Force Hounds",
+     "A dark spirit that has ridden him since birth",
+     "The coordinates of a Sith fleet massing beyond the Rim"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "agentschaos1",
+  "works": [
+   "legends: Agents of Chaos I: Hero's Trial (25 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "What has Han been doing since Sernpidal?",
+    "c": [
+     "Drinking and running from everyone who loves him",
+     "Rebuilding the Falcon in Lando's Bespin yards",
+     "Sitting on the war council beside Leia on Coruscant",
+     "Training at Luke's praxeum on Yavin 4"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "secretsjedi",
+  "works": [
+   "legends: Secrets of the Jedi (44–21 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What does the novel argue the Code costs?",
+    "c": [
+     "Real people, quietly, for a principle that may still be right",
+     "The Republic's trust, traded away to protect the Order's secrecy",
+     "A generation of Padawans who leave the Order and marry",
+     "Its own future, as fewer worlds send children to the Temple"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "talesgalaxysedge",
+  "works": [
+   "canon: Tales from the Galaxy’s Edge (34 ABY, game)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Which era does it sit in?",
+    "c": [
+     "Around the sequel trilogy",
+     "The original trilogy",
+     "The prequel trilogy's Clone Wars",
+     "The High Republic, centuries earlier"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "riseofkylo",
+  "works": [
+   "canon: The Rise of Kylo Ren (28 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does the new name mean, assembled from what he shed?",
+    "c": [
+     "Kylo Ren — Solo and Skywalker melted down into something else",
+     "An old Sith title he takes from the private records Vader left",
+     "A code name the Knights assign to each new recruit",
+     "A word out of the Jedi texts Luke kept hidden from him"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "empiresendcomic",
+  "works": [
+   "legends: Empire's End (11 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What Imperial faction squabbles over the wreckage afterward?",
+    "c": [
+     "Warlords carving up the remnant, with Xandel Carivus among them",
+     "The Yevetha, seizing the shipyards at N'zoth for their own purge",
+     "Black Sun's vigos, buying Star Destroyers off bankrupt Moffs",
+     "Ysanne Isard's loyalists, holding Coruscant against the fleet"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "kanancomic",
+  "works": [
+   "canon: Kanan (19 BBY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What does Caleb do with his identity afterward?",
+    "c": [
+     "Buries it — becoming Kanan Jarrus",
+     "Keeps using the name Caleb Dume",
+     "Takes his fallen master's name Billaba",
+     "Poses as a clone army deserter"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not yet researched: an earlier agent ran out of web fetches before reaching it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ }
+]
