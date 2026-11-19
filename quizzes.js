@@ -16939,7 +16939,7 @@ window.SWQUIZ = {
   },
   {
    "d": 1,
-   "q": "During whose war was the Omen stranded on Kesh?",
+   "q": "During whose war were the castaways stranded on Kesh?",
    "c": [
     "Naga Sadow's, in the Great Hyperspace War",
     "Exar Kun's, at the close of the Great Sith War",
@@ -30504,7 +30504,7 @@ window.SWQUIZ = {
    "d": 2,
    "q": "What has Ferus been doing since leaving the Order?",
    "c": [
-    "Living quietly outside the Jedi, until the purge finds him",
+    "Running a business on Bellassa, then a resistance cell there",
     "Running weapons to the earliest Rebel cells out of Alderaan",
     "Hunting bounties across the Outer Rim under a false name",
     "Training under Djinn Altis with his roving band of Jedi survivors"
@@ -30785,7 +30785,7 @@ window.SWQUIZ = {
    "c": [
     "Debts and bad luck with the wrong employers",
     "An Imperial travel ban on Bith musicians",
-    "A lifetime contract signed with Jabba's court",
+    "A Bith clan feud that barred them from flying home",
     "Their ship impounded by the Mos Eisley port office"
    ],
    "a": 0
@@ -31209,7 +31209,7 @@ window.SWQUIZ = {
    "d": 3,
    "q": "Which secret order recruits the player in TIE Fighter?",
    "c": [
-    "The Emperor's Hand's network",
+    "The Secret Order of the Emperor",
     "The Inquisitorius under Vader",
     "Ysanne Isard's Intelligence arm",
     "Prince Xizor's Black Sun"
@@ -32990,7 +32990,7 @@ window.SWQUIZ = {
    "d": 3,
    "q": "Which two factions fight there?",
    "c": [
-    "Rival sky-city societies who cannot remember why",
+    "The Open and the Closed, left from an old war",
     "Republic and Separatists, mid-Clone Wars",
     "Jedi and Sith, dueling for control of the planet itself",
     "Hutts and pirates fighting over the salvage rights"
@@ -32999,7 +32999,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which senator's attention is Anakin already drawing?",
+   "q": "Which politician's attention is Anakin already drawing?",
    "c": [
     "Palpatine's",
     "Bail Organa's",
@@ -33313,7 +33313,7 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "What does that creed believe about the Force?",
+   "q": "What does the Path of the Open Hand believe about the Force?",
    "c": [
     "That no one should use it",
     "That only they may use it",
@@ -33906,9 +33906,9 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "What does Leia's pathfinding and charity work double as?",
+   "q": "What does Leia's humanitarian relief work double as?",
    "c": [
-    "Cover for Rebel contacts across the galaxy",
+    "Cover for gathering Rebel intelligence",
     "A survey of Imperial garrisons for the Senate",
     "Training for her Apprentice Legislature term",
     "A search for records of her birth mother"
@@ -34323,10 +34323,10 @@ window.SWQUIZ = {
    "d": 2,
    "q": "Who officiates the wedding on Endor?",
    "c": [
-    "Luke Skywalker, at Bright Tree Village",
+    "C-3PO, at the Ewoks' insistence",
     "Mon Mothma, before the Rebel command",
     "Lando Calrissian, as an old friend",
-    "Logray, the Ewok shaman of the village"
+    "Admiral Ackbar, aboard Home One"
    ],
    "a": 0
   },
@@ -34837,9 +34837,9 @@ window.SWQUIZ = {
    "d": 5,
    "q": "What must Vi build with almost nothing?",
    "c": [
-    "A cell of locals willing to resist",
-    "A hidden landing field among the ruins",
-    "A relay to call the Resistance fleet home",
+    "A new Resistance base in the ruins",
+    "A shipyard for new X-wing fighters",
+    "A droid army to defend the outpost",
     "A stockpile of weapons for the Outer Rim"
    ],
    "a": 0
@@ -34903,7 +34903,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which pirate's crew menaces the outpost?",
+   "q": "Which criminal gang menaces the outpost?",
    "c": [
     "The Guavian and local raider gangs",
     "The First Order's patrol squads",
@@ -34927,7 +34927,7 @@ window.SWQUIZ = {
    "d": 4,
    "q": "Which legendary Jedi appears in one of the tales?",
    "c": [
-    "A story of a Jedi from an earlier age",
+    "Yoda, in a tale of an earlier age",
     "Luke Skywalker, seen face-to-face",
     "Mace Windu, recalling the Clone Wars campaign",
     "Rey, on her first visit to Batuu"
@@ -35105,7 +35105,7 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "Which Jedi pair opens the story?",
+   "q": "Which Jedi pair is sent to negotiate with the Trade Federation?",
    "c": [
     "Qui-Gon Jinn and Obi-Wan Kenobi",
     "Yoda and Mace Windu on Coruscant",

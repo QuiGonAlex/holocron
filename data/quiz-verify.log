@@ -271,3 +271,66 @@ jkdf2[0]  WRONG
     -> A saber his father left | A bowcaster | The Sun Crusher | A Dark Trooper suit   (answer slot 0)
     Per Wikipedia, Morgan Katarn left Qu Rahn's old lightsaber for Kyle, not a saber of his own, so 'His father's lightsaber' is inaccurate. Replaced the key with 'A saber his father left' (true, same tier).
     https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Dark_Forces_II
+lastofthejedi[2]  WRONG
+    c: Living quietly outside the Jedi, until the purge finds him | Running weapons to the earliest Rebel cells out of Alderaan | Hunting bounties across the Outer Rim under a false name | Training under Djinn Altis with his roving band of Jedi survivors
+    -> Running a business on Bellassa, then a resistance cell there | Running weapons to the earliest Rebel cells out of Alderaan | Hunting bounties across the Outer Rim under a false name | Training under Djinn Altis with his roving band of Jedi survivors   (answer slot 0)
+    Ferus was not 'living quietly': after leaving the Order he co-founded the firm Olin and Lands on Bellassa, served as a GAR officer, and after Order 66 founded the Bellassan resistance group the Eleven; Obi-Wan found him hiding at Telamark's cabin.
+    https://starwars.fandom.com/wiki/Ferus_Olin
+talesmoseisley[7]  AMBIGUOUS
+    c: Debts and bad luck with the wrong employers | An Imperial travel ban on Bith musicians | A lifetime contract signed with Jabba's court | Their ship impounded by the Mos Eisley port office
+    -> Debts and bad luck with the wrong employers | An Imperial travel ban on Bith musicians | A Bith clan feud that barred them from flying home | Their ship impounded by the Mos Eisley port office   (answer slot 0)
+    Distractor 'A lifetime contract signed with Jabba's court' is close to true: the band 'had entered into an exclusive contract' with Jabba and feared he would kill them, which is why they were stuck. Replaced with a false distractor.
+    https://starwars.fandom.com/wiki/Figrin_D%27an/Legends
+xwingtiegames[5]  WRONG
+    c: The Emperor's Hand's network | The Inquisitorius under Vader | Ysanne Isard's Intelligence arm | Prince Xizor's Black Sun
+    -> The Secret Order of the Emperor | The Inquisitorius under Vader | Ysanne Isard's Intelligence arm | Prince Xizor's Black Sun   (answer slot 0)
+    The order that recruits Maarek Stele in TIE Fighter is the Secret Order of the Emperor; he only became an Emperor's Hand later. 'The Emperor's Hand's network' misnames it.
+    https://starwars.fandom.com/wiki/Maarek_Stele/Legends
+obiwananakin[4]  WRONG
+    c: Rival sky-city societies who cannot remember why | Republic and Separatists, mid-Clone Wars | Jedi and Sith, dueling for control of the planet itself | Hutts and pirates fighting over the salvage rights
+    -> The Open and the Closed, left from an old war | Republic and Separatists, mid-Clone Wars | Jedi and Sith, dueling for control of the planet itself | Hutts and pirates fighting over the salvage rights   (answer slot 0)
+    Carnelion IV's factions are the Open and the Closed. Their war destroyed the surface cities and they now live in the mountains, travelling by airship; nothing makes them 'sky-city societies', and the 'cannot remember why' claim is unsupported.
+    https://starwars.fandom.com/wiki/Carnelion_IV
+obiwananakin[5]  FALSE_STEM
+    q: Which senator's attention is Anakin already drawing?
+    -> Which politician's attention is Anakin already drawing?
+    The stem calls Palpatine a senator, but the comic is set three years after the Invasion of Naboo (Carnelion IV page), by which time Palpatine had been elected Chancellor at the end of The Phantom Menace (Wikipedia). Reworded the stem; the keyed answer itself was not checked.
+    https://en.wikipedia.org/wiki/Palpatine
+hrquesthidden[3]  NOT_STANDALONE
+    q: What does that creed believe about the Force?
+    -> What does the Path of the Open Hand believe about the Force?
+    'that creed' refers back to the previous question (the Path of the Open Hand). Named the creed in the stem. The archivum page on Path of Vengeance confirms the Path 'preaches against using the Force'.
+    https://starwars.archivum.wiki/article/The_High_Republic:_Path_of_Vengeance
+leiaprincess[6]  FALSE_STEM
+    q: What does Leia's pathfinding and charity work double as?
+    -> What does Leia's humanitarian relief work double as?
+    c: Cover for Rebel contacts across the galaxy | A survey of Imperial garrisons for the Senate | Training for her Apprentice Legislature term | A search for records of her birth mother
+    -> Cover for gathering Rebel intelligence | A survey of Imperial garrisons for the Senate | Training for her Apprentice Legislature term | A search for records of her birth mother   (answer slot 0)
+    Per Wikipedia, Leia's relief missions give her cover to gather intelligence (Calderos Station, Paucris Major), but her 'pathfinding class' is a training course and not a cover. The stem lumped pathfinding in with the cover work; reworded the stem and made the keyed answer more precise.
+    https://en.wikipedia.org/wiki/Leia,_Princess_of_Alderaan
+princessscoundrel[3]  WRONG
+    c: Luke Skywalker, at Bright Tree Village | Mon Mothma, before the Rebel command | Lando Calrissian, as an old friend | Logray, the Ewok shaman of the village
+    -> C-3PO, at the Ewoks' insistence | Mon Mothma, before the Rebel command | Lando Calrissian, as an old friend | Admiral Ackbar, aboard Home One   (answer slot 0)
+    Luke does not officiate. Per TV Tropes, the Ewok shaman (the one who nearly sacrificed Han) insists that C-3PO, whom the Ewoks treat as a deity, perform the ceremony. The old distractor 'Logray, the Ewok shaman' was also close to true, so it was replaced.
+    https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel
+blackspire[9]  AMBIGUOUS
+    c: A cell of locals willing to resist | A hidden landing field among the ruins | A relay to call the Resistance fleet home | A stockpile of weapons for the Outer Rim
+    -> A new Resistance base in the ruins | A shipyard for new X-wing fighters | A droid army to defend the outpost | A stockpile of weapons for the Outer Rim   (answer slot 0)
+    Leia sends Vi to Batuu to build a new Resistance base inside the ruins, which later serves as a fleet waypoint. That makes the distractors 'A hidden landing field among the ruins' and 'A relay to call the Resistance fleet home' close to true, and the source says nothing about a 'cell of locals'. Keyed the base and replaced both distractors.
+    https://starwars.archivum.wiki/article/Galaxy's_Edge:_Black_Spire
+talesgalaxysedge[5]  FALSE_STEM
+    q: Which pirate's crew menaces the outpost?
+    -> Which criminal gang menaces the outpost?
+    The stem asks 'Which pirate's crew', but the antagonists are the Guavian Death Gang led by Tara Rashin (Wikipedia), and the keyed answer names a gang, not a pirate. Reworded the stem to fit the keyed answer.
+    https://en.wikipedia.org/wiki/Star_Wars:_Tales_from_the_Galaxy%27s_Edge
+talesgalaxysedge[7]  WRONG
+    c: A story of a Jedi from an earlier age | Luke Skywalker, seen face-to-face | Mace Windu, recalling the Clone Wars campaign | Rey, on her first visit to Batuu
+    -> Yoda, in a tale of an earlier age | Luke Skywalker, seen face-to-face | Mace Windu, recalling the Clone Wars campaign | Rey, on her first visit to Batuu   (answer slot 0)
+    The keyed answer 'A story of a Jedi from an earlier age' names no Jedi, so it does not answer 'Which legendary Jedi'. The Wikipedia page cites an article about meeting Master Yoda in the game; Yoda is now the keyed answer (Last Call / Temple of Darkness tale).
+    https://en.wikipedia.org/wiki/Star_Wars:_Tales_from_the_Galaxy%27s_Edge
+tpmnov[3]  FALSE_STEM
+    q: Which Jedi pair opens the story?
+    -> Which Jedi pair is sent to negotiate with the Trade Federation?
+    Per Wikipedia, the novel opens with a podrace on Tatooine in which Anakin crashes Watto's racer, so the story does not open with a Jedi pair (question 2 of the same bank even says so). Reworded the stem.
+    https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)
+2026-11-19 audit-27 reviewer  lostribe[1]  stem reworded to "castaways" so it no longer names lostribe[0]'s answer (The Omen)

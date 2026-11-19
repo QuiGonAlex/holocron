@@ -1,0 +1,2791 @@
+[
+ {
+  "qid": "gambitsiege",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lok_Durd/Legends"
+ },
+ {
+  "qid": "gambitsiege",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lok_Durd/Legends"
+ },
+ {
+  "qid": "gambitsiege",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lok_Durd/Legends"
+ },
+ {
+  "qid": "gambitsiege",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Lok_Durd/Legends"
+ },
+ {
+  "qid": "gambitsiege",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lok_Durd/Legends"
+ },
+ {
+  "qid": "gambitsiege",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Lok_Durd/Legends"
+ },
+ {
+  "qid": "gambitsiege",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Lok_Durd/Legends"
+ },
+ {
+  "qid": "gambitsiege",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Lok_Durd/Legends"
+ },
+ {
+  "qid": "gambitsiege",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Lok_Durd/Legends"
+ },
+ {
+  "qid": "gambitsiege",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Lok_Durd/Legends"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Purge"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Purge"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Purge"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Purge"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Purge"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Purge"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Purge"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Purge"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Purge"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Purge"
+ },
+ {
+  "qid": "lastofthejedi",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ferus_Olin"
+ },
+ {
+  "qid": "lastofthejedi",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ferus_Olin"
+ },
+ {
+  "qid": "lastofthejedi",
+  "i": 2,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "Running a business on Bellassa, then a resistance cell there",
+    "Running weapons to the earliest Rebel cells out of Alderaan",
+    "Hunting bounties across the Outer Rim under a false name",
+    "Training under Djinn Altis with his roving band of Jedi survivors"
+   ]
+  },
+  "finding": "Ferus was not 'living quietly': after leaving the Order he co-founded the firm Olin and Lands on Bellassa, served as a GAR officer, and after Order 66 founded the Bellassan resistance group the Eleven; Obi-Wan found him hiding at Telamark's cabin.",
+  "source": "https://starwars.fandom.com/wiki/Ferus_Olin"
+ },
+ {
+  "qid": "lastofthejedi",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ferus_Olin"
+ },
+ {
+  "qid": "lastofthejedi",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ferus_Olin"
+ },
+ {
+  "qid": "lastofthejedi",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ferus_Olin"
+ },
+ {
+  "qid": "lastofthejedi",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ferus_Olin"
+ },
+ {
+  "qid": "lastofthejedi",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Ferus_Olin"
+ },
+ {
+  "qid": "lastofthejedi",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Ferus_Olin"
+ },
+ {
+  "qid": "lastofthejedi",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ferus_Olin"
+ },
+ {
+  "qid": "shadowgames",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Javul_Charn"
+ },
+ {
+  "qid": "shadowgames",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Javul_Charn"
+ },
+ {
+  "qid": "shadowgames",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Javul_Charn"
+ },
+ {
+  "qid": "shadowgames",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Javul_Charn"
+ },
+ {
+  "qid": "shadowgames",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Javul_Charn"
+ },
+ {
+  "qid": "shadowgames",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Javul_Charn"
+ },
+ {
+  "qid": "shadowgames",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Javul_Charn"
+ },
+ {
+  "qid": "shadowgames",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Javul_Charn"
+ },
+ {
+  "qid": "shadowgames",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Javul_Charn"
+ },
+ {
+  "qid": "shadowgames",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Javul_Charn"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_Mos_Eisley_Cantina"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_Mos_Eisley_Cantina"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_Mos_Eisley_Cantina"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_Mos_Eisley_Cantina"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_Mos_Eisley_Cantina"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_Mos_Eisley_Cantina"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_Mos_Eisley_Cantina"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 7,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "Debts and bad luck with the wrong employers",
+    "An Imperial travel ban on Bith musicians",
+    "A Bith clan feud that barred them from flying home",
+    "Their ship impounded by the Mos Eisley port office"
+   ]
+  },
+  "finding": "Distractor 'A lifetime contract signed with Jabba's court' is close to true: the band 'had entered into an exclusive contract' with Jabba and feared he would kill them, which is why they were stuck. Replaced with a false distractor.",
+  "source": "https://starwars.fandom.com/wiki/Figrin_D%27an/Legends"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_Mos_Eisley_Cantina"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_Mos_Eisley_Cantina"
+ },
+ {
+  "qid": "starwarstales",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+ },
+ {
+  "qid": "starwarstales",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+ },
+ {
+  "qid": "starwarstales",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+ },
+ {
+  "qid": "starwarstales",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+ },
+ {
+  "qid": "starwarstales",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+ },
+ {
+  "qid": "starwarstales",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+ },
+ {
+  "qid": "starwarstales",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+ },
+ {
+  "qid": "starwarstales",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+ },
+ {
+  "qid": "starwarstales",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+ },
+ {
+  "qid": "starwarstales",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+ },
+ {
+  "qid": "galaxyoffear",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Galaxy_of_Fear"
+ },
+ {
+  "qid": "galaxyoffear",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Galaxy_of_Fear"
+ },
+ {
+  "qid": "galaxyoffear",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Galaxy_of_Fear"
+ },
+ {
+  "qid": "galaxyoffear",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Galaxy_of_Fear"
+ },
+ {
+  "qid": "galaxyoffear",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Galaxy_of_Fear"
+ },
+ {
+  "qid": "galaxyoffear",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Galaxy_of_Fear"
+ },
+ {
+  "qid": "galaxyoffear",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Galaxy_of_Fear"
+ },
+ {
+  "qid": "galaxyoffear",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Galaxy_of_Fear"
+ },
+ {
+  "qid": "galaxyoffear",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Galaxy_of_Fear"
+ },
+ {
+  "qid": "galaxyoffear",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Galaxy_of_Fear"
+ },
+ {
+  "qid": "rebelforce",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/X-7"
+ },
+ {
+  "qid": "rebelforce",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/X-7"
+ },
+ {
+  "qid": "rebelforce",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/X-7"
+ },
+ {
+  "qid": "rebelforce",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/X-7"
+ },
+ {
+  "qid": "rebelforce",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/X-7"
+ },
+ {
+  "qid": "rebelforce",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/X-7"
+ },
+ {
+  "qid": "rebelforce",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/X-7"
+ },
+ {
+  "qid": "rebelforce",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/X-7"
+ },
+ {
+  "qid": "rebelforce",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/X-7"
+ },
+ {
+  "qid": "rebelforce",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/X-7"
+ },
+ {
+  "qid": "xwingtiegames",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_TIE_Fighter"
+ },
+ {
+  "qid": "xwingtiegames",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_TIE_Fighter"
+ },
+ {
+  "qid": "xwingtiegames",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_TIE_Fighter"
+ },
+ {
+  "qid": "xwingtiegames",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_TIE_Fighter"
+ },
+ {
+  "qid": "xwingtiegames",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_TIE_Fighter"
+ },
+ {
+  "qid": "xwingtiegames",
+  "i": 5,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "The Secret Order of the Emperor",
+    "The Inquisitorius under Vader",
+    "Ysanne Isard's Intelligence arm",
+    "Prince Xizor's Black Sun"
+   ]
+  },
+  "finding": "The order that recruits Maarek Stele in TIE Fighter is the Secret Order of the Emperor; he only became an Emperor's Hand later. 'The Emperor's Hand's network' misnames it.",
+  "source": "https://starwars.fandom.com/wiki/Maarek_Stele/Legends"
+ },
+ {
+  "qid": "xwingtiegames",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_TIE_Fighter"
+ },
+ {
+  "qid": "xwingtiegames",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_TIE_Fighter"
+ },
+ {
+  "qid": "xwingtiegames",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_TIE_Fighter"
+ },
+ {
+  "qid": "xwingtiegames",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_TIE_Fighter"
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 1,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+ },
+ {
+  "qid": "empireatwar",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War"
+ },
+ {
+  "qid": "empireatwar",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War"
+ },
+ {
+  "qid": "empireatwar",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War"
+ },
+ {
+  "qid": "empireatwar",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War"
+ },
+ {
+  "qid": "empireatwar",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War"
+ },
+ {
+  "qid": "empireatwar",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War"
+ },
+ {
+  "qid": "empireatwar",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War"
+ },
+ {
+  "qid": "empireatwar",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War"
+ },
+ {
+  "qid": "empireatwar",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War"
+ },
+ {
+  "qid": "empireatwar",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+ },
+ {
+  "qid": "vadersquest",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Vader%27s_Quest"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "soegame",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+ },
+ {
+  "qid": "soegame",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+ },
+ {
+  "qid": "soegame",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+ },
+ {
+  "qid": "soegame",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+ },
+ {
+  "qid": "soegame",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+ },
+ {
+  "qid": "soegame",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+ },
+ {
+  "qid": "soegame",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+ },
+ {
+  "qid": "soegame",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+ },
+ {
+  "qid": "soegame",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+ },
+ {
+  "qid": "soegame",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+ },
+ {
+  "qid": "jediprince",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Trioculus"
+ },
+ {
+  "qid": "jediprince",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Trioculus"
+ },
+ {
+  "qid": "jediprince",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Trioculus"
+ },
+ {
+  "qid": "jediprince",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Trioculus"
+ },
+ {
+  "qid": "jediprince",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Trioculus"
+ },
+ {
+  "qid": "jediprince",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Trioculus"
+ },
+ {
+  "qid": "jediprince",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Trioculus"
+ },
+ {
+  "qid": "jediprince",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Trioculus"
+ },
+ {
+  "qid": "jediprince",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Trioculus"
+ },
+ {
+  "qid": "jediprince",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Trioculus"
+ },
+ {
+  "qid": "crimsonempire",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kir_Kanos"
+ },
+ {
+  "qid": "crimsonempire",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kir_Kanos"
+ },
+ {
+  "qid": "crimsonempire",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kir_Kanos"
+ },
+ {
+  "qid": "crimsonempire",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kir_Kanos"
+ },
+ {
+  "qid": "crimsonempire",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kir_Kanos"
+ },
+ {
+  "qid": "crimsonempire",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kir_Kanos"
+ },
+ {
+  "qid": "crimsonempire",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kir_Kanos"
+ },
+ {
+  "qid": "crimsonempire",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kir_Kanos"
+ },
+ {
+  "qid": "crimsonempire",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kir_Kanos"
+ },
+ {
+  "qid": "crimsonempire",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kir_Kanos"
+ },
+ {
+  "qid": "unioncomic",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wedding_of_Luke_Skywalker_and_Mara_Jade"
+ },
+ {
+  "qid": "unioncomic",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wedding_of_Luke_Skywalker_and_Mara_Jade"
+ },
+ {
+  "qid": "unioncomic",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Wedding_of_Luke_Skywalker_and_Mara_Jade"
+ },
+ {
+  "qid": "unioncomic",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wedding_of_Luke_Skywalker_and_Mara_Jade"
+ },
+ {
+  "qid": "unioncomic",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Wedding_of_Luke_Skywalker_and_Mara_Jade"
+ },
+ {
+  "qid": "unioncomic",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Wedding_of_Luke_Skywalker_and_Mara_Jade"
+ },
+ {
+  "qid": "unioncomic",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wedding_of_Luke_Skywalker_and_Mara_Jade"
+ },
+ {
+  "qid": "unioncomic",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wedding_of_Luke_Skywalker_and_Mara_Jade"
+ },
+ {
+  "qid": "unioncomic",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Wedding_of_Luke_Skywalker_and_Mara_Jade"
+ },
+ {
+  "qid": "unioncomic",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Wedding_of_Luke_Skywalker_and_Mara_Jade"
+ },
+ {
+  "qid": "scourge",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://mikevangerpen.blogspot.com/2012/05/book-review-star-wars-scourge-spoilers.html"
+ },
+ {
+  "qid": "scourge",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://mikevangerpen.blogspot.com/2012/05/book-review-star-wars-scourge-spoilers.html"
+ },
+ {
+  "qid": "scourge",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://mikevangerpen.blogspot.com/2012/05/book-review-star-wars-scourge-spoilers.html"
+ },
+ {
+  "qid": "scourge",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://mikevangerpen.blogspot.com/2012/05/book-review-star-wars-scourge-spoilers.html"
+ },
+ {
+  "qid": "scourge",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://mikevangerpen.blogspot.com/2012/05/book-review-star-wars-scourge-spoilers.html"
+ },
+ {
+  "qid": "scourge",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://mikevangerpen.blogspot.com/2012/05/book-review-star-wars-scourge-spoilers.html"
+ },
+ {
+  "qid": "scourge",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://mikevangerpen.blogspot.com/2012/05/book-review-star-wars-scourge-spoilers.html"
+ },
+ {
+  "qid": "scourge",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://mikevangerpen.blogspot.com/2012/05/book-review-star-wars-scourge-spoilers.html"
+ },
+ {
+  "qid": "scourge",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://mikevangerpen.blogspot.com/2012/05/book-review-star-wars-scourge-spoilers.html"
+ },
+ {
+  "qid": "scourge",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://mikevangerpen.blogspot.com/2012/05/book-review-star-wars-scourge-spoilers.html"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+ },
+ {
+  "qid": "talesnewrepublic",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic"
+ },
+ {
+  "qid": "juniorjedi",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ikrit"
+ },
+ {
+  "qid": "juniorjedi",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ikrit"
+ },
+ {
+  "qid": "juniorjedi",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ikrit"
+ },
+ {
+  "qid": "juniorjedi",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ikrit"
+ },
+ {
+  "qid": "juniorjedi",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ikrit"
+ },
+ {
+  "qid": "juniorjedi",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ikrit"
+ },
+ {
+  "qid": "juniorjedi",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ikrit"
+ },
+ {
+  "qid": "juniorjedi",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Ikrit"
+ },
+ {
+  "qid": "juniorjedi",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ikrit"
+ },
+ {
+  "qid": "juniorjedi",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Ikrit"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3330"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3330"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3330"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3330"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://reviewsfrommycouch.com/?p=3330"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://reviewsfrommycouch.com/?p=3330"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3330"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://reviewsfrommycouch.com/?p=3330"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://reviewsfrommycouch.com/?p=3330"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://reviewsfrommycouch.com/?p=3330"
+ },
+ {
+  "qid": "padawan",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Padawan_(novel)"
+ },
+ {
+  "qid": "padawan",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Padawan_(novel)"
+ },
+ {
+  "qid": "padawan",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Padawan_(novel)"
+ },
+ {
+  "qid": "padawan",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Padawan_(novel)"
+ },
+ {
+  "qid": "padawan",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Padawan_(novel)"
+ },
+ {
+  "qid": "padawan",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Padawan_(novel)"
+ },
+ {
+  "qid": "padawan",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Padawan_(novel)"
+ },
+ {
+  "qid": "padawan",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Padawan_(novel)"
+ },
+ {
+  "qid": "padawan",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Padawan_(novel)"
+ },
+ {
+  "qid": "padawan",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Padawan_(novel)"
+ },
+ {
+  "qid": "livingforce",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=2120757"
+ },
+ {
+  "qid": "livingforce",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=2120757"
+ },
+ {
+  "qid": "livingforce",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=2120757"
+ },
+ {
+  "qid": "livingforce",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=2120757"
+ },
+ {
+  "qid": "livingforce",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://laughingplace.com/w/?p=2120757"
+ },
+ {
+  "qid": "livingforce",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=2120757"
+ },
+ {
+  "qid": "livingforce",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://laughingplace.com/w/?p=2120757"
+ },
+ {
+  "qid": "livingforce",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=2120757"
+ },
+ {
+  "qid": "livingforce",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=2120757"
+ },
+ {
+  "qid": "livingforce",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://laughingplace.com/w/?p=2120757"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://www.space.com/star-wars-novel-mace-windu-glass-abyss-preview"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://www.space.com/star-wars-novel-mace-windu-glass-abyss-preview"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://www.space.com/star-wars-novel-mace-windu-glass-abyss-preview"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://www.space.com/star-wars-novel-mace-windu-glass-abyss-preview"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://www.space.com/star-wars-novel-mace-windu-glass-abyss-preview"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://www.space.com/star-wars-novel-mace-windu-glass-abyss-preview"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://www.space.com/star-wars-novel-mace-windu-glass-abyss-preview"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://www.space.com/star-wars-novel-mace-windu-glass-abyss-preview"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://www.space.com/star-wars-novel-mace-windu-glass-abyss-preview"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://www.space.com/star-wars-novel-mace-windu-glass-abyss-preview"
+ },
+ {
+  "qid": "obiwananakin",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Carnelion_IV"
+ },
+ {
+  "qid": "obiwananakin",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Carnelion_IV"
+ },
+ {
+  "qid": "obiwananakin",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Carnelion_IV"
+ },
+ {
+  "qid": "obiwananakin",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Carnelion_IV"
+ },
+ {
+  "qid": "obiwananakin",
+  "i": 4,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "The Open and the Closed, left from an old war",
+    "Republic and Separatists, mid-Clone Wars",
+    "Jedi and Sith, dueling for control of the planet itself",
+    "Hutts and pirates fighting over the salvage rights"
+   ]
+  },
+  "finding": "Carnelion IV's factions are the Open and the Closed. Their war destroyed the surface cities and they now live in the mountains, travelling by airship; nothing makes them 'sky-city societies', and the 'cannot remember why' claim is unsupported.",
+  "source": "https://starwars.fandom.com/wiki/Carnelion_IV"
+ },
+ {
+  "qid": "obiwananakin",
+  "i": 5,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which politician's attention is Anakin already drawing?"
+  },
+  "finding": "The stem calls Palpatine a senator, but the comic is set three years after the Invasion of Naboo (Carnelion IV page), by which time Palpatine had been elected Chancellor at the end of The Phantom Menace (Wikipedia). Reworded the stem; the keyed answer itself was not checked.",
+  "source": "https://en.wikipedia.org/wiki/Palpatine"
+ },
+ {
+  "qid": "obiwananakin",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Carnelion_IV"
+ },
+ {
+  "qid": "obiwananakin",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Carnelion_IV"
+ },
+ {
+  "qid": "obiwananakin",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Carnelion_IV"
+ },
+ {
+  "qid": "obiwananakin",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Carnelion_IV"
+ },
+ {
+  "qid": "hroutofshadows",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows"
+ },
+ {
+  "qid": "hroutofshadows",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows"
+ },
+ {
+  "qid": "hroutofshadows",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows"
+ },
+ {
+  "qid": "hroutofshadows",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows"
+ },
+ {
+  "qid": "hroutofshadows",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows"
+ },
+ {
+  "qid": "hroutofshadows",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows"
+ },
+ {
+  "qid": "hroutofshadows",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows"
+ },
+ {
+  "qid": "hroutofshadows",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows"
+ },
+ {
+  "qid": "hroutofshadows",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows"
+ },
+ {
+  "qid": "hroutofshadows",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows"
+ },
+ {
+  "qid": "hrmidnight",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Midnight_Horizon"
+ },
+ {
+  "qid": "hrmidnight",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Midnight_Horizon"
+ },
+ {
+  "qid": "hrmidnight",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Midnight_Horizon"
+ },
+ {
+  "qid": "hrmidnight",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Midnight_Horizon"
+ },
+ {
+  "qid": "hrmidnight",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Midnight_Horizon"
+ },
+ {
+  "qid": "hrmidnight",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Midnight_Horizon"
+ },
+ {
+  "qid": "hrmidnight",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Midnight_Horizon"
+ },
+ {
+  "qid": "hrmidnight",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Midnight_Horizon"
+ },
+ {
+  "qid": "hrmidnight",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Midnight_Horizon"
+ },
+ {
+  "qid": "hrmidnight",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Midnight_Horizon"
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Quest_for_the_Hidden_City"
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 1,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Quest_for_the_Hidden_City"
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Quest_for_the_Hidden_City"
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 3,
+  "verdict": "NOT_STANDALONE",
+  "set": {
+   "q": "What does the Path of the Open Hand believe about the Force?"
+  },
+  "finding": "'that creed' refers back to the previous question (the Path of the Open Hand). Named the creed in the stem. The archivum page on Path of Vengeance confirms the Path 'preaches against using the Force'.",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Path_of_Vengeance"
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Quest_for_the_Hidden_City"
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Quest_for_the_Hidden_City"
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Quest_for_the_Hidden_City"
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Quest_for_the_Hidden_City"
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Quest_for_the_Hidden_City"
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Quest_for_the_Hidden_City"
+ },
+ {
+  "qid": "hrpathvengeance",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Path_of_Vengeance"
+ },
+ {
+  "qid": "hrpathvengeance",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Path_of_Vengeance"
+ },
+ {
+  "qid": "hrpathvengeance",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Path_of_Vengeance"
+ },
+ {
+  "qid": "hrpathvengeance",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Path_of_Vengeance"
+ },
+ {
+  "qid": "hrpathvengeance",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Path_of_Vengeance"
+ },
+ {
+  "qid": "hrpathvengeance",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Path_of_Vengeance"
+ },
+ {
+  "qid": "hrpathvengeance",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Path_of_Vengeance"
+ },
+ {
+  "qid": "hrpathvengeance",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Path_of_Vengeance"
+ },
+ {
+  "qid": "hrpathvengeance",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Path_of_Vengeance"
+ },
+ {
+  "qid": "hrpathvengeance",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Path_of_Vengeance"
+ },
+ {
+  "qid": "youngjediadv",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+ },
+ {
+  "qid": "youngjediadv",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+ },
+ {
+  "qid": "youngjediadv",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+ },
+ {
+  "qid": "youngjediadv",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+ },
+ {
+  "qid": "youngjediadv",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+ },
+ {
+  "qid": "youngjediadv",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+ },
+ {
+  "qid": "youngjediadv",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+ },
+ {
+  "qid": "youngjediadv",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+ },
+ {
+  "qid": "youngjediadv",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+ },
+ {
+  "qid": "youngjediadv",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+ },
+ {
+  "qid": "kanancomic",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Kanan_2"
+ },
+ {
+  "qid": "kanancomic",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Kanan_2"
+ },
+ {
+  "qid": "kanancomic",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Kanan_2"
+ },
+ {
+  "qid": "kanancomic",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Kanan_2"
+ },
+ {
+  "qid": "kanancomic",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Kanan_2"
+ },
+ {
+  "qid": "kanancomic",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Kanan_2"
+ },
+ {
+  "qid": "kanancomic",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Kanan_2"
+ },
+ {
+  "qid": "kanancomic",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Kanan_2"
+ },
+ {
+  "qid": "kanancomic",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Kanan_2"
+ },
+ {
+  "qid": "kanancomic",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Kanan_2"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb/print"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb/print"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb/print"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb/print"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb/print"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb/print"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb/print"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb/print"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb/print"
+ },
+ {
+  "qid": "crimsonclimb",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb/print"
+ },
+ {
+  "qid": "leiaprincess",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Leia,_Princess_of_Alderaan"
+ },
+ {
+  "qid": "leiaprincess",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Leia,_Princess_of_Alderaan"
+ },
+ {
+  "qid": "leiaprincess",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Leia,_Princess_of_Alderaan"
+ },
+ {
+  "qid": "leiaprincess",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Leia,_Princess_of_Alderaan"
+ },
+ {
+  "qid": "leiaprincess",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Leia,_Princess_of_Alderaan"
+ },
+ {
+  "qid": "leiaprincess",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Leia,_Princess_of_Alderaan"
+ },
+ {
+  "qid": "leiaprincess",
+  "i": 6,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "What does Leia's humanitarian relief work double as?",
+   "c": [
+    "Cover for gathering Rebel intelligence",
+    "A survey of Imperial garrisons for the Senate",
+    "Training for her Apprentice Legislature term",
+    "A search for records of her birth mother"
+   ]
+  },
+  "finding": "Per Wikipedia, Leia's relief missions give her cover to gather intelligence (Calderos Station, Paucris Major), but her 'pathfinding class' is a training course and not a cover. The stem lumped pathfinding in with the cover work; reworded the stem and made the keyed answer more precise.",
+  "source": "https://en.wikipedia.org/wiki/Leia,_Princess_of_Alderaan"
+ },
+ {
+  "qid": "leiaprincess",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Leia,_Princess_of_Alderaan"
+ },
+ {
+  "qid": "leiaprincess",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Leia,_Princess_of_Alderaan"
+ },
+ {
+  "qid": "leiaprincess",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Leia,_Princess_of_Alderaan"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Bounty_Hunters"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Bounty_Hunters"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Bounty_Hunters"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Bounty_Hunters"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Bounty_Hunters"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Bounty_Hunters"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Bounty_Hunters"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Bounty_Hunters"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Bounty_Hunters"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Bounty_Hunters"
+ },
+ {
+  "qid": "warbountyhunters",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Qi%27ra"
+ },
+ {
+  "qid": "warbountyhunters",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Qi%27ra"
+ },
+ {
+  "qid": "warbountyhunters",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Qi%27ra"
+ },
+ {
+  "qid": "warbountyhunters",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Qi%27ra"
+ },
+ {
+  "qid": "warbountyhunters",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Qi%27ra"
+ },
+ {
+  "qid": "warbountyhunters",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Qi%27ra"
+ },
+ {
+  "qid": "warbountyhunters",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Qi%27ra"
+ },
+ {
+  "qid": "warbountyhunters",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Qi%27ra"
+ },
+ {
+  "qid": "warbountyhunters",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Qi%27ra"
+ },
+ {
+  "qid": "warbountyhunters",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Qi%27ra"
+ },
+ {
+  "qid": "vaderimmortal",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Vader_Immortal"
+ },
+ {
+  "qid": "vaderimmortal",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Vader_Immortal"
+ },
+ {
+  "qid": "vaderimmortal",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Vader_Immortal"
+ },
+ {
+  "qid": "vaderimmortal",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Vader_Immortal"
+ },
+ {
+  "qid": "vaderimmortal",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Vader_Immortal"
+ },
+ {
+  "qid": "vaderimmortal",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Vader_Immortal"
+ },
+ {
+  "qid": "vaderimmortal",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Vader_Immortal"
+ },
+ {
+  "qid": "vaderimmortal",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Vader_Immortal"
+ },
+ {
+  "qid": "vaderimmortal",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Vader_Immortal"
+ },
+ {
+  "qid": "vaderimmortal",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Vader_Immortal"
+ },
+ {
+  "qid": "princessscoundrel",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel"
+ },
+ {
+  "qid": "princessscoundrel",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel"
+ },
+ {
+  "qid": "princessscoundrel",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel"
+ },
+ {
+  "qid": "princessscoundrel",
+  "i": 3,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "C-3PO, at the Ewoks' insistence",
+    "Mon Mothma, before the Rebel command",
+    "Lando Calrissian, as an old friend",
+    "Admiral Ackbar, aboard Home One"
+   ]
+  },
+  "finding": "Luke does not officiate. Per TV Tropes, the Ewok shaman (the one who nearly sacrificed Han) insists that C-3PO, whom the Ewoks treat as a deity, perform the ceremony. The old distractor 'Logray, the Ewok shaman' was also close to true, so it was replaced.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel"
+ },
+ {
+  "qid": "princessscoundrel",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel"
+ },
+ {
+  "qid": "princessscoundrel",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel"
+ },
+ {
+  "qid": "princessscoundrel",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel"
+ },
+ {
+  "qid": "princessscoundrel",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel"
+ },
+ {
+  "qid": "princessscoundrel",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel"
+ },
+ {
+  "qid": "princessscoundrel",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel"
+ },
+ {
+  "qid": "shadowfall",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=1065715"
+ },
+ {
+  "qid": "shadowfall",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=1065715"
+ },
+ {
+  "qid": "shadowfall",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://laughingplace.com/w/?p=1065715"
+ },
+ {
+  "qid": "shadowfall",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=1065715"
+ },
+ {
+  "qid": "shadowfall",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=1065715"
+ },
+ {
+  "qid": "shadowfall",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=1065715"
+ },
+ {
+  "qid": "shadowfall",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://laughingplace.com/w/?p=1065715"
+ },
+ {
+  "qid": "shadowfall",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=1065715"
+ },
+ {
+  "qid": "shadowfall",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=1065715"
+ },
+ {
+  "qid": "shadowfall",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://laughingplace.com/w/?p=1065715"
+ },
+ {
+  "qid": "victorysprice",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://mynockmanor.com/review-alphabet-squadron-victorys-price/"
+ },
+ {
+  "qid": "victorysprice",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://mynockmanor.com/review-alphabet-squadron-victorys-price/"
+ },
+ {
+  "qid": "victorysprice",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://mynockmanor.com/review-alphabet-squadron-victorys-price/"
+ },
+ {
+  "qid": "victorysprice",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://mynockmanor.com/review-alphabet-squadron-victorys-price/"
+ },
+ {
+  "qid": "victorysprice",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://mynockmanor.com/review-alphabet-squadron-victorys-price/"
+ },
+ {
+  "qid": "victorysprice",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://mynockmanor.com/review-alphabet-squadron-victorys-price/"
+ },
+ {
+  "qid": "victorysprice",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://mynockmanor.com/review-alphabet-squadron-victorys-price/"
+ },
+ {
+  "qid": "victorysprice",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://mynockmanor.com/review-alphabet-squadron-victorys-price/"
+ },
+ {
+  "qid": "victorysprice",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://mynockmanor.com/review-alphabet-squadron-victorys-price/"
+ },
+ {
+  "qid": "victorysprice",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://mynockmanor.com/review-alphabet-squadron-victorys-price/"
+ },
+ {
+  "qid": "poedameron",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Terex"
+ },
+ {
+  "qid": "poedameron",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Terex"
+ },
+ {
+  "qid": "poedameron",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Terex"
+ },
+ {
+  "qid": "poedameron",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Terex"
+ },
+ {
+  "qid": "poedameron",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Terex"
+ },
+ {
+  "qid": "poedameron",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Terex"
+ },
+ {
+  "qid": "poedameron",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Terex"
+ },
+ {
+  "qid": "poedameron",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Terex"
+ },
+ {
+  "qid": "poedameron",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Terex"
+ },
+ {
+  "qid": "poedameron",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Terex"
+ },
+ {
+  "qid": "blackspire",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Galaxy's_Edge:_Black_Spire"
+ },
+ {
+  "qid": "blackspire",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Galaxy's_Edge:_Black_Spire"
+ },
+ {
+  "qid": "blackspire",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Galaxy's_Edge:_Black_Spire"
+ },
+ {
+  "qid": "blackspire",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Galaxy's_Edge:_Black_Spire"
+ },
+ {
+  "qid": "blackspire",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Galaxy's_Edge:_Black_Spire"
+ },
+ {
+  "qid": "blackspire",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Galaxy's_Edge:_Black_Spire"
+ },
+ {
+  "qid": "blackspire",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Galaxy's_Edge:_Black_Spire"
+ },
+ {
+  "qid": "blackspire",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Galaxy's_Edge:_Black_Spire"
+ },
+ {
+  "qid": "blackspire",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Galaxy's_Edge:_Black_Spire"
+ },
+ {
+  "qid": "blackspire",
+  "i": 9,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "A new Resistance base in the ruins",
+    "A shipyard for new X-wing fighters",
+    "A droid army to defend the outpost",
+    "A stockpile of weapons for the Outer Rim"
+   ]
+  },
+  "finding": "Leia sends Vi to Batuu to build a new Resistance base inside the ruins, which later serves as a fleet waypoint. That makes the distractors 'A hidden landing field among the ruins' and 'A relay to call the Resistance fleet home' close to true, and the source says nothing about a 'cell of locals'. Keyed the base and replaced both distractors.",
+  "source": "https://starwars.archivum.wiki/article/Galaxy's_Edge:_Black_Spire"
+ },
+ {
+  "qid": "talesgalaxysedge",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_from_the_Galaxy%27s_Edge"
+ },
+ {
+  "qid": "talesgalaxysedge",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_from_the_Galaxy%27s_Edge"
+ },
+ {
+  "qid": "talesgalaxysedge",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_from_the_Galaxy%27s_Edge"
+ },
+ {
+  "qid": "talesgalaxysedge",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_from_the_Galaxy%27s_Edge"
+ },
+ {
+  "qid": "talesgalaxysedge",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_from_the_Galaxy%27s_Edge"
+ },
+ {
+  "qid": "talesgalaxysedge",
+  "i": 5,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which criminal gang menaces the outpost?"
+  },
+  "finding": "The stem asks 'Which pirate's crew', but the antagonists are the Guavian Death Gang led by Tara Rashin (Wikipedia), and the keyed answer names a gang, not a pirate. Reworded the stem to fit the keyed answer.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_from_the_Galaxy%27s_Edge"
+ },
+ {
+  "qid": "talesgalaxysedge",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_from_the_Galaxy%27s_Edge"
+ },
+ {
+  "qid": "talesgalaxysedge",
+  "i": 7,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "Yoda, in a tale of an earlier age",
+    "Luke Skywalker, seen face-to-face",
+    "Mace Windu, recalling the Clone Wars campaign",
+    "Rey, on her first visit to Batuu"
+   ]
+  },
+  "finding": "The keyed answer 'A story of a Jedi from an earlier age' names no Jedi, so it does not answer 'Which legendary Jedi'. The Wikipedia page cites an article about meeting Master Yoda in the game; Yoda is now the keyed answer (Last Call / Temple of Darkness tale).",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_from_the_Galaxy%27s_Edge"
+ },
+ {
+  "qid": "talesgalaxysedge",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_from_the_Galaxy%27s_Edge"
+ },
+ {
+  "qid": "talesgalaxysedge",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_from_the_Galaxy%27s_Edge"
+ },
+ {
+  "qid": "visions",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+ },
+ {
+  "qid": "visions",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+ },
+ {
+  "qid": "visions",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+ },
+ {
+  "qid": "visions",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+ },
+ {
+  "qid": "visions",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+ },
+ {
+  "qid": "visions",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+ },
+ {
+  "qid": "visions",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+ },
+ {
+  "qid": "visions",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+ },
+ {
+  "qid": "visions",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+ },
+ {
+  "qid": "visions",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 3,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which Jedi pair is sent to negotiate with the Trade Federation?"
+  },
+  "finding": "Per Wikipedia, the novel opens with a podrace on Tatooine in which Anakin crashes Watto's racer, so the story does not open with a Jedi pair (question 2 of the same bank even says so). Reworded the stem.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones_(novel)"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones_(novel)"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones_(novel)"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones_(novel)"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones_(novel)"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones_(novel)"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones_(novel)"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones_(novel)"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones_(novel)"
+ },
+ {
+  "qid": "aotcnov",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones_(novel)"
+ }
+]

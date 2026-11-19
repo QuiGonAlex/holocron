@@ -1,0 +1,106 @@
+{
+ "lastofthejedi": {
+  "2": {
+   "c": [
+    "Running a business on Bellassa, then a resistance cell there",
+    "Running weapons to the earliest Rebel cells out of Alderaan",
+    "Hunting bounties across the Outer Rim under a false name",
+    "Training under Djinn Altis with his roving band of Jedi survivors"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "talesmoseisley": {
+  "7": {
+   "c": [
+    "Debts and bad luck with the wrong employers",
+    "An Imperial travel ban on Bith musicians",
+    "A Bith clan feud that barred them from flying home",
+    "Their ship impounded by the Mos Eisley port office"
+   ]
+  }
+ },
+ "xwingtiegames": {
+  "5": {
+   "c": [
+    "The Secret Order of the Emperor",
+    "The Inquisitorius under Vader",
+    "Ysanne Isard's Intelligence arm",
+    "Prince Xizor's Black Sun"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "obiwananakin": {
+  "4": {
+   "c": [
+    "The Open and the Closed, left from an old war",
+    "Republic and Separatists, mid-Clone Wars",
+    "Jedi and Sith, dueling for control of the planet itself",
+    "Hutts and pirates fighting over the salvage rights"
+   ],
+   "keepAnswerText": true
+  },
+  "5": {
+   "q": "Which politician's attention is Anakin already drawing?"
+  }
+ },
+ "hrquesthidden": {
+  "3": {
+   "q": "What does the Path of the Open Hand believe about the Force?"
+  }
+ },
+ "leiaprincess": {
+  "6": {
+   "q": "What does Leia's humanitarian relief work double as?",
+   "c": [
+    "Cover for gathering Rebel intelligence",
+    "A survey of Imperial garrisons for the Senate",
+    "Training for her Apprentice Legislature term",
+    "A search for records of her birth mother"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "princessscoundrel": {
+  "3": {
+   "c": [
+    "C-3PO, at the Ewoks' insistence",
+    "Mon Mothma, before the Rebel command",
+    "Lando Calrissian, as an old friend",
+    "Admiral Ackbar, aboard Home One"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "blackspire": {
+  "9": {
+   "c": [
+    "A new Resistance base in the ruins",
+    "A shipyard for new X-wing fighters",
+    "A droid army to defend the outpost",
+    "A stockpile of weapons for the Outer Rim"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "talesgalaxysedge": {
+  "5": {
+   "q": "Which criminal gang menaces the outpost?"
+  },
+  "7": {
+   "c": [
+    "Yoda, in a tale of an earlier age",
+    "Luke Skywalker, seen face-to-face",
+    "Mace Windu, recalling the Clone Wars campaign",
+    "Rey, on her first visit to Batuu"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "tpmnov": {
+  "3": {
+   "q": "Which Jedi pair is sent to negotiate with the Trade Federation?"
+  }
+ }
+}
