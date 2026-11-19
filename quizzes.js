@@ -20354,12 +20354,12 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Which Jedi student sacrifices himself against Daala's assault?",
+   "q": "Which Imperial administrator is pulled into a black hole chasing the Sun Crusher?",
    "c": [
-    "Dorsk 81",
-    "Gantoris",
-    "Streen",
-    "Kirana Ti"
+    "Tol Sivron",
+    "Moruth Doole",
+    "Bevel Lemelisk",
+    "Gilad Pellaeon"
    ],
    "a": 0
   },
@@ -20376,7 +20376,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Which Hutt-run world's spice mines feature across the trilogy?",
+   "q": "Which world's spice mines feature across the trilogy?",
    "c": [
     "Kessel",
     "Nal Hutta",
@@ -20927,7 +20927,7 @@ window.SWQUIZ = {
    "d": 4,
    "q": "Why is the Force difficult to use in the region?",
    "c": [
-    "A crystal-star cluster of black holes warps it",
+    "A crystallizing white dwarf disrupts it",
     "A ysalamiri infestation spread through the whole cluster",
     "An ancient Sith talisman buried on the moon",
     "A Hutt-built Force-damping array in orbit"
@@ -21231,7 +21231,7 @@ window.SWQUIZ = {
    "q": "Which world do Luke and Akanah search for the Fallanassi?",
    "c": [
     "J't'p'tan",
-    "Atzerri only",
+    "Kashyyyk",
     "Dathomir",
     "Bakura"
    ],
@@ -21452,7 +21452,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which former academy student supplies the novel's dark-side warlord with knowledge?",
+   "q": "Which former academy student runs the droid factory behind Kueller's bombs?",
    "c": [
     "Brakiss",
     "Kyp",
@@ -22168,7 +22168,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Which artist's painted style defined the whole Dark Empire cycle?",
+   "q": "Which artist's painted style defined Dark Empire and Dark Empire II?",
    "c": [
     "Cam Kennedy's",
     "Jan Duursema's",
@@ -22801,7 +22801,7 @@ window.SWQUIZ = {
     "Han and Leia",
     "Jacen and Jaina",
     "Anakin and Tahiri",
-    "Jaina and Jag"
+    "Jacen and Ben"
    ],
    "a": 0
   },
@@ -23725,11 +23725,11 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Which Solo pair takes on Coruscant's politics in his absence?",
+   "q": "Which Solo pair helps Lando save Kessel's mines in this novel?",
    "c": [
     "Han and Leia",
     "Jaina and Jag",
-    "Lando and Tendra",
+    "Ben and Vestara",
     "Wedge and Iella"
    ],
    "a": 0
@@ -24050,12 +24050,12 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Which Dathomiri faction reforms around a new leader in the story?",
+   "q": "Which new clan forms on Dathomir as the novel closes?",
    "c": [
-    "The Nightsisters, gathering strength again",
-    "The Singing Mountain Clan, newly united",
-    "The Raining Leaves Clan, sworn to the Jedi",
-    "The Broken Columns Clan, freshly reformed"
+    "The Bright Sun Clan",
+    "The Singing Mountain Clan",
+    "The Frenzied River Clan",
+    "The Misty Falls Clan"
    ],
    "a": 0
   },
@@ -24610,12 +24610,12 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "What position does Jagged Fel hold?",
+   "q": "Who becomes Imperial Head of State after Jag withdraws from the vote?",
    "c": [
-    "Head of state of the Imperial Remnant",
-    "Chiss syndic and fleet officer at Csilla",
-    "Jedi liaison holding no formal office",
-    "Senator for Corellia in the Senate"
+    "Vitor Reige",
+    "Wynn Dorvan",
+    "Gilad Pellaeon",
+    "Merratt Jaxton"
    ],
    "a": 0
   },
@@ -24735,7 +24735,7 @@ window.SWQUIZ = {
    "d": 4,
    "q": "Which era do these two novels sit in?",
    "c": [
-    "Alongside Fate of the Jedi, about forty years after Endor",
+    "Soon after Legacy of the Force, some forty years after Yavin",
     "Just after the Battle of Endor, as the New Republic forms",
     "Amid the Yuuzhan Vong invasion, twenty-five years after Endor",
     "In the Legacy comics era, more than a century after Endor"
@@ -24858,7 +24858,7 @@ window.SWQUIZ = {
    "d": 5,
    "q": "What had kept Krayt alive despite his ruined body?",
    "c": [
-    "Yuuzhan Vong implants and Sith alchemy",
+    "Stasis, healing trances, and Sith arts",
     "A cloned body grown in the Deep Core vats",
     "Bacta immersion and Massassi blood rites",
     "A Sith talisman looted from Korriban's tombs"

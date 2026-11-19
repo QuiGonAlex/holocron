@@ -1,0 +1,2717 @@
+[
+ {
+  "qid": "darkapprentice",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Apprentice_(novel)"
+ },
+ {
+  "qid": "darkapprentice",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darksaber_(novel)"
+ },
+ {
+  "qid": "darkapprentice",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Apprentice_(novel)"
+ },
+ {
+  "qid": "darkapprentice",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Apprentice_(novel)"
+ },
+ {
+  "qid": "darkapprentice",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Apprentice_(novel)"
+ },
+ {
+  "qid": "darkapprentice",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darkapprentice",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Apprentice_(novel)"
+ },
+ {
+  "qid": "darkapprentice",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darkapprentice",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darkapprentice",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "championsforce",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Champions_of_the_Force"
+ },
+ {
+  "qid": "championsforce",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Champions_of_the_Force"
+ },
+ {
+  "qid": "championsforce",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Jedi_Academy_Trilogy"
+ },
+ {
+  "qid": "championsforce",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Champions_of_the_Force"
+ },
+ {
+  "qid": "championsforce",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Jedi_Academy_Trilogy"
+ },
+ {
+  "qid": "championsforce",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Champions_of_the_Force"
+ },
+ {
+  "qid": "championsforce",
+  "i": 6,
+  "verdict": "WRONG",
+  "source": "https://starwars.fandom.com/wiki/Champions_of_the_Force",
+  "set": {
+   "q": "Which Imperial administrator is pulled into a black hole chasing the Sun Crusher?",
+   "c": [
+    "Tol Sivron",
+    "Moruth Doole",
+    "Bevel Lemelisk",
+    "Gilad Pellaeon"
+   ]
+  },
+  "finding": "No student dies against Daala in this book; Dorsk 81's sacrifice against the Imperial strike on Yavin 4 is in Darksaber. In Champions the Maw battle's death named is Tol Sivron, pulled into the black hole chasing the Sun Crusher."
+ },
+ {
+  "qid": "championsforce",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "championsforce",
+  "i": 8,
+  "verdict": "FALSE_STEM",
+  "source": "https://starwars.fandom.com/wiki/Champions_of_the_Force",
+  "set": {
+   "q": "Which world's spice mines feature across the trilogy?"
+  },
+  "finding": "Kessel is not Hutt-run: in the trilogy it is held by the Rybet Moruth Doole (later Lando and the Smugglers' Alliance). Removed 'Hutt-run' from the stem."
+ },
+ {
+  "qid": "championsforce",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Jedi_Academy_Trilogy"
+ },
+ {
+  "qid": "childrenjedi",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Children_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "childrenjedi",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Children_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "childrenjedi",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Children_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "childrenjedi",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Children_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "childrenjedi",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "childrenjedi",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Children_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "childrenjedi",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Children_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "childrenjedi",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Children_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "childrenjedi",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Children_of_the_Jedi"
+ },
+ {
+  "qid": "childrenjedi",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Children_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "darksaber",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darksaber_(novel)"
+ },
+ {
+  "qid": "darksaber",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darksaber_(novel)"
+ },
+ {
+  "qid": "darksaber",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darksaber_(novel)"
+ },
+ {
+  "qid": "darksaber",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darksaber_(novel)"
+ },
+ {
+  "qid": "darksaber",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darksaber",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darksaber_(novel)"
+ },
+ {
+  "qid": "darksaber",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darksaber_(novel)"
+ },
+ {
+  "qid": "darksaber",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darksaber_(novel)"
+ },
+ {
+  "qid": "darksaber",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darksaber_(novel)"
+ },
+ {
+  "qid": "darksaber",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darksaber_(novel)"
+ },
+ {
+  "qid": "jk2outcast",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight_II:_Jedi_Outcast"
+ },
+ {
+  "qid": "jk2outcast",
+  "i": 1,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "jk2outcast",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight_II:_Jedi_Outcast"
+ },
+ {
+  "qid": "jk2outcast",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight_II:_Jedi_Outcast"
+ },
+ {
+  "qid": "jk2outcast",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight_II:_Jedi_Outcast"
+ },
+ {
+  "qid": "jk2outcast",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight_II:_Jedi_Outcast"
+ },
+ {
+  "qid": "jk2outcast",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight_II:_Jedi_Outcast"
+ },
+ {
+  "qid": "jk2outcast",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight_II:_Jedi_Outcast"
+ },
+ {
+  "qid": "jk2outcast",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Jedi_Academy"
+ },
+ {
+  "qid": "jk2outcast",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight_II:_Jedi_Outcast"
+ },
+ {
+  "qid": "planettwilight",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Planet_of_Twilight"
+ },
+ {
+  "qid": "planettwilight",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Planet_of_Twilight"
+ },
+ {
+  "qid": "planettwilight",
+  "i": 2,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "planettwilight",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Planet_of_Twilight"
+ },
+ {
+  "qid": "planettwilight",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "planettwilight",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "planettwilight",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Planet_of_Twilight"
+ },
+ {
+  "qid": "planettwilight",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Planet_of_Twilight"
+ },
+ {
+  "qid": "planettwilight",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Planet_of_Twilight"
+ },
+ {
+  "qid": "planettwilight",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "crystalstar",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Crystal_Star"
+ },
+ {
+  "qid": "crystalstar",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Crystal_Star"
+ },
+ {
+  "qid": "crystalstar",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Hethrir"
+ },
+ {
+  "qid": "crystalstar",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "crystalstar",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Hethrir"
+ },
+ {
+  "qid": "crystalstar",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Hethrir"
+ },
+ {
+  "qid": "crystalstar",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Hethrir"
+ },
+ {
+  "qid": "crystalstar",
+  "i": 7,
+  "verdict": "WRONG",
+  "source": "https://starwars.fandom.com/wiki/Hethrir",
+  "set": {
+   "c": [
+    "A crystallizing white dwarf disrupts it",
+    "A ysalamiri infestation spread through the whole cluster",
+    "An ancient Sith talisman buried on the moon",
+    "A Hutt-built Force-damping array in orbit"
+   ]
+  },
+  "finding": "The keyed 'crystal-star cluster of black holes' is garbled: Crseih Station orbits one black hole and a crystallizing white dwarf, and it is the crystallizing star whose resonance disrupts the Force and weakens Luke."
+ },
+ {
+  "qid": "crystalstar",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Hethrir"
+ },
+ {
+  "qid": "crystalstar",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Crystal_Star"
+ },
+ {
+  "qid": "jkacademy",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Jedi_Academy"
+ },
+ {
+  "qid": "jkacademy",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Jedi_Academy"
+ },
+ {
+  "qid": "jkacademy",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Jedi_Academy"
+ },
+ {
+  "qid": "jkacademy",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Jedi_Academy"
+ },
+ {
+  "qid": "jkacademy",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Jedi_Academy"
+ },
+ {
+  "qid": "jkacademy",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Jedi_Academy"
+ },
+ {
+  "qid": "jkacademy",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Jedi_Academy"
+ },
+ {
+  "qid": "jkacademy",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Jedi_Academy"
+ },
+ {
+  "qid": "jkacademy",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Jedi_Academy"
+ },
+ {
+  "qid": "jkacademy",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Jedi_Academy"
+ },
+ {
+  "qid": "beforestorm",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Black_Fleet_Crisis"
+ },
+ {
+  "qid": "beforestorm",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Nil_Spaar"
+ },
+ {
+  "qid": "beforestorm",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Nil_Spaar"
+ },
+ {
+  "qid": "beforestorm",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Tyrant%27s_Test"
+ },
+ {
+  "qid": "beforestorm",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Akanah_Norand_Goss_Pell"
+ },
+ {
+  "qid": "beforestorm",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Akanah_Norand_Goss_Pell"
+ },
+ {
+  "qid": "beforestorm",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Tyrant%27s_Test"
+ },
+ {
+  "qid": "beforestorm",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Nil_Spaar"
+ },
+ {
+  "qid": "beforestorm",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Akanah_Norand_Goss_Pell"
+ },
+ {
+  "qid": "beforestorm",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Before_the_Storm"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Nil_Spaar"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Nil_Spaar"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Tyrant%27s_Test"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 4,
+  "verdict": "AMBIGUOUS",
+  "source": "https://starwars.fandom.com/wiki/Akanah_Norand_Goss_Pell",
+  "set": {
+   "c": [
+    "J't'p'tan",
+    "Kashyyyk",
+    "Dathomir",
+    "Bakura"
+   ]
+  },
+  "finding": "Luke and Akanah also travelled to Atzerri looking for the Fallanassi (Akanah falsely said they were there), so the 'Atzerri only' distractor is partly true and confusing; replaced it with 'Kashyyyk'. Note: J't'p'tan may only be reached in Tyrant's Test."
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Tyrant%27s_Test"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Nil_Spaar"
+ },
+ {
+  "qid": "tyrantstest",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Tyrant%27s_Test"
+ },
+ {
+  "qid": "tyrantstest",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Tyrant%27s_Test"
+ },
+ {
+  "qid": "tyrantstest",
+  "i": 2,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "tyrantstest",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Nil_Spaar"
+ },
+ {
+  "qid": "tyrantstest",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Akanah_Norand_Goss_Pell"
+ },
+ {
+  "qid": "tyrantstest",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Nil_Spaar"
+ },
+ {
+  "qid": "tyrantstest",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "tyrantstest",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "tyrantstest",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Nil_Spaar"
+ },
+ {
+  "qid": "tyrantstest",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "newrebellion",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kueller"
+ },
+ {
+  "qid": "newrebellion",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kueller"
+ },
+ {
+  "qid": "newrebellion",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kueller"
+ },
+ {
+  "qid": "newrebellion",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kueller"
+ },
+ {
+  "qid": "newrebellion",
+  "i": 4,
+  "verdict": "FALSE_STEM",
+  "source": "https://starwars.fandom.com/wiki/Kueller",
+  "set": {
+   "q": "Which former academy student runs the droid factory behind Kueller's bombs?"
+  },
+  "finding": "Brakiss does not supply Kueller with knowledge; he runs the Telti droid factory where the rigged bomb droids are built, and hands Kueller the detonation remote."
+ },
+ {
+  "qid": "newrebellion",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kueller"
+ },
+ {
+  "qid": "newrebellion",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kueller"
+ },
+ {
+  "qid": "newrebellion",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "newrebellion",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kueller"
+ },
+ {
+  "qid": "newrebellion",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ambush_at_Corellia"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ambush_at_Corellia"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 2,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ambush_at_Corellia"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ambush_at_Corellia"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ambush_at_Corellia"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ambush_at_Corellia"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ambush_at_Corellia"
+ },
+ {
+  "qid": "assaultselonia",
+  "i": 0,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "assaultselonia",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Assault_at_Selonia"
+ },
+ {
+  "qid": "assaultselonia",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Assault_at_Selonia"
+ },
+ {
+  "qid": "assaultselonia",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "assaultselonia",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ambush_at_Corellia"
+ },
+ {
+  "qid": "assaultselonia",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "assaultselonia",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Centerpoint_Station"
+ },
+ {
+  "qid": "assaultselonia",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Hortel_Ossilege"
+ },
+ {
+  "qid": "assaultselonia",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Hortel_Ossilege"
+ },
+ {
+  "qid": "assaultselonia",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrackan_Sal-Solo"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Centerpoint_Station"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 1,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Centerpoint_Station"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Hortel_Ossilege"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Centerpoint_Station"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrackan_Sal-Solo"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "showdowncenterpoint",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "youngjediknights",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Young_Jedi_Knights"
+ },
+ {
+  "qid": "youngjediknights",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Young_Jedi_Knights"
+ },
+ {
+  "qid": "youngjediknights",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Young_Jedi_Knights"
+ },
+ {
+  "qid": "youngjediknights",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Young_Jedi_Knights"
+ },
+ {
+  "qid": "youngjediknights",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Young_Jedi_Knights"
+ },
+ {
+  "qid": "youngjediknights",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Young_Jedi_Knights"
+ },
+ {
+  "qid": "youngjediknights",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Young_Jedi_Knights"
+ },
+ {
+  "qid": "youngjediknights",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Young_Jedi_Knights"
+ },
+ {
+  "qid": "youngjediknights",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Young_Jedi_Knights"
+ },
+ {
+  "qid": "youngjediknights",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero%27s_Trial"
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 1,
+  "verdict": "WRONG",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero%27s_Trial",
+  "set": {
+   "q": "Which former ally of Han's, now working for the enemy, does Han hunt?",
+   "c": [
+    "Reck Desh",
+    "Nom Anor",
+    "Tsavong Lah",
+    "Viqi Shesh"
+   ]
+  },
+  "finding": "Han's hunt in Hero's Trial targets Reck Desh, a former smuggling ally turned mercenary for the Vong; Nom Anor does not figure in the plot summary and Han is not hunting a Vong executor."
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero%27s_Trial"
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero%27s_Trial"
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero%27s_Trial"
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero%27s_Trial"
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero%27s_Trial"
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero%27s_Trial"
+ },
+ {
+  "qid": "empiresendcomic",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Empire"
+ },
+ {
+  "qid": "empiresendcomic",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Empire"
+ },
+ {
+  "qid": "empiresendcomic",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Empire"
+ },
+ {
+  "qid": "empiresendcomic",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Empire"
+ },
+ {
+  "qid": "empiresendcomic",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Empire"
+ },
+ {
+  "qid": "empiresendcomic",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Empire"
+ },
+ {
+  "qid": "empiresendcomic",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "empiresendcomic",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Empire"
+ },
+ {
+  "qid": "empiresendcomic",
+  "i": 8,
+  "verdict": "FALSE_STEM",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Empire",
+  "set": {
+   "q": "Which artist's painted style defined Dark Empire and Dark Empire II?"
+  },
+  "finding": "Cam Kennedy painted Dark Empire I and II, but Empire's End was drawn by Jim Baikie, so he did not define 'the whole Dark Empire cycle'."
+ },
+ {
+  "qid": "empiresendcomic",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Empire"
+ },
+ {
+  "qid": "agentschaos2",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_II:_Jedi_Eclipse"
+ },
+ {
+  "qid": "agentschaos2",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_II:_Jedi_Eclipse"
+ },
+ {
+  "qid": "agentschaos2",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_II:_Jedi_Eclipse"
+ },
+ {
+  "qid": "agentschaos2",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_II:_Jedi_Eclipse"
+ },
+ {
+  "qid": "agentschaos2",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_II:_Jedi_Eclipse"
+ },
+ {
+  "qid": "agentschaos2",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_II:_Jedi_Eclipse"
+ },
+ {
+  "qid": "agentschaos2",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "agentschaos2",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_II:_Jedi_Eclipse"
+ },
+ {
+  "qid": "agentschaos2",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_II:_Jedi_Eclipse"
+ },
+ {
+  "qid": "agentschaos2",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darkjourney",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Journey"
+ },
+ {
+  "qid": "darkjourney",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Journey"
+ },
+ {
+  "qid": "darkjourney",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Journey"
+ },
+ {
+  "qid": "darkjourney",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Journey"
+ },
+ {
+  "qid": "darkjourney",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Journey"
+ },
+ {
+  "qid": "darkjourney",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "darkjourney",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Journey"
+ },
+ {
+  "qid": "darkjourney",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Journey"
+ },
+ {
+  "qid": "darkjourney",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Journey"
+ },
+ {
+  "qid": "darkjourney",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "rebeldream",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_I:_Rebel_Dream"
+ },
+ {
+  "qid": "rebeldream",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_I:_Rebel_Dream"
+ },
+ {
+  "qid": "rebeldream",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_I:_Rebel_Dream"
+ },
+ {
+  "qid": "rebeldream",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_I:_Rebel_Dream"
+ },
+ {
+  "qid": "rebeldream",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_I:_Rebel_Dream"
+ },
+ {
+  "qid": "rebeldream",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_I:_Rebel_Dream"
+ },
+ {
+  "qid": "rebeldream",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_I:_Rebel_Dream"
+ },
+ {
+  "qid": "rebeldream",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_I:_Rebel_Dream"
+ },
+ {
+  "qid": "rebeldream",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_I:_Rebel_Dream"
+ },
+ {
+  "qid": "rebeldream",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_II:_Rebel_Stand"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_II:_Rebel_Stand"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_II:_Rebel_Stand"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_II:_Rebel_Stand"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_II:_Rebel_Stand"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fhremnant",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+ },
+ {
+  "qid": "fhremnant",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+ },
+ {
+  "qid": "fhremnant",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+ },
+ {
+  "qid": "fhremnant",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+ },
+ {
+  "qid": "fhremnant",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+ },
+ {
+  "qid": "fhremnant",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+ },
+ {
+  "qid": "fhremnant",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+ },
+ {
+  "qid": "fhremnant",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+ },
+ {
+  "qid": "fhremnant",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+ },
+ {
+  "qid": "fhremnant",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_II:_Refugee"
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_II:_Refugee"
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 2,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_II:_Refugee"
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 4,
+  "verdict": "AMBIGUOUS",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_II:_Refugee",
+  "set": {
+   "c": [
+    "Han and Leia",
+    "Jacen and Jaina",
+    "Anakin and Tahiri",
+    "Jacen and Ben"
+   ]
+  },
+  "finding": "Jaina and Jagged Fel are also on Bakura and central to the crisis (Jaina frees Malinza and exposes Cundertol as a replica droid), so the 'Jaina and Jag' distractor is arguably correct; replaced it."
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_II:_Refugee"
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_II:_Refugee"
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_III:_Reunion"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_III:_Reunion"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_III:_Reunion"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_III:_Reunion"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_III:_Reunion"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_III:_Reunion"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_III:_Reunion"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fhreunion",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "finalprophecy",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_The_Final_Prophecy"
+ },
+ {
+  "qid": "finalprophecy",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_The_Final_Prophecy"
+ },
+ {
+  "qid": "finalprophecy",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_The_Final_Prophecy"
+ },
+ {
+  "qid": "finalprophecy",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_The_Final_Prophecy"
+ },
+ {
+  "qid": "finalprophecy",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_The_Final_Prophecy"
+ },
+ {
+  "qid": "finalprophecy",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_The_Final_Prophecy"
+ },
+ {
+  "qid": "finalprophecy",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_The_Final_Prophecy"
+ },
+ {
+  "qid": "finalprophecy",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_The_Final_Prophecy"
+ },
+ {
+  "qid": "finalprophecy",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_The_Final_Prophecy"
+ },
+ {
+  "qid": "finalprophecy",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_The_Final_Prophecy"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_II:_The_Unseen_Queen"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_II:_The_Unseen_Queen"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_II:_The_Unseen_Queen"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_II:_The_Unseen_Queen"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_II:_The_Unseen_Queen"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_II:_The_Unseen_Queen"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "unseenqueen",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "lotfexile",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Exile"
+ },
+ {
+  "qid": "lotfexile",
+  "i": 1,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "lotfexile",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Exile"
+ },
+ {
+  "qid": "lotfexile",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Exile"
+ },
+ {
+  "qid": "lotfexile",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Exile"
+ },
+ {
+  "qid": "lotfexile",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrackan_Sal-Solo"
+ },
+ {
+  "qid": "lotfexile",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Exile"
+ },
+ {
+  "qid": "lotfexile",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Exile"
+ },
+ {
+  "qid": "lotfexile",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Exile"
+ },
+ {
+  "qid": "lotfexile",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Exile"
+ },
+ {
+  "qid": "lotffury",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Fury"
+ },
+ {
+  "qid": "lotffury",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Fury"
+ },
+ {
+  "qid": "lotffury",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Fury"
+ },
+ {
+  "qid": "lotffury",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Fury"
+ },
+ {
+  "qid": "lotffury",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "lotffury",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Fury"
+ },
+ {
+  "qid": "lotffury",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "lotffury",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Fury"
+ },
+ {
+  "qid": "lotffury",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Fury"
+ },
+ {
+  "qid": "lotffury",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "crosscurrent",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crosscurrent"
+ },
+ {
+  "qid": "crosscurrent",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crosscurrent"
+ },
+ {
+  "qid": "crosscurrent",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crosscurrent"
+ },
+ {
+  "qid": "crosscurrent",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crosscurrent"
+ },
+ {
+  "qid": "crosscurrent",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crosscurrent"
+ },
+ {
+  "qid": "crosscurrent",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crosscurrent"
+ },
+ {
+  "qid": "crosscurrent",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crosscurrent"
+ },
+ {
+  "qid": "crosscurrent",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crosscurrent"
+ },
+ {
+  "qid": "crosscurrent",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crosscurrent"
+ },
+ {
+  "qid": "crosscurrent",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Crosscurrent"
+ },
+ {
+  "qid": "millenniumfalcon",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)"
+ },
+ {
+  "qid": "millenniumfalcon",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)"
+ },
+ {
+  "qid": "millenniumfalcon",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)"
+ },
+ {
+  "qid": "millenniumfalcon",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)"
+ },
+ {
+  "qid": "millenniumfalcon",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)"
+ },
+ {
+  "qid": "millenniumfalcon",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "millenniumfalcon",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)"
+ },
+ {
+  "qid": "millenniumfalcon",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)"
+ },
+ {
+  "qid": "millenniumfalcon",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)"
+ },
+ {
+  "qid": "millenniumfalcon",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjoutcast",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Outcast"
+ },
+ {
+  "qid": "fotjoutcast",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Outcast"
+ },
+ {
+  "qid": "fotjoutcast",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Outcast"
+ },
+ {
+  "qid": "fotjoutcast",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Outcast"
+ },
+ {
+  "qid": "fotjoutcast",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Outcast"
+ },
+ {
+  "qid": "fotjoutcast",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Outcast"
+ },
+ {
+  "qid": "fotjoutcast",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Outcast"
+ },
+ {
+  "qid": "fotjoutcast",
+  "i": 7,
+  "verdict": "FALSE_STEM",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Outcast",
+  "set": {
+   "q": "Which Solo pair helps Lando save Kessel's mines in this novel?",
+   "c": [
+    "Han and Leia",
+    "Jaina and Jag",
+    "Ben and Vestara",
+    "Wedge and Iella"
+   ]
+  },
+  "finding": "Han and Leia do not stay to run Coruscant politics in Outcast: they secretly leave with Allana to help Lando and Tendra on Kessel, where they destroy machines causing quakes. Rewrote stem; replaced 'Lando and Tendra' (who are on Kessel) with a false pair."
+ },
+ {
+  "qid": "fotjoutcast",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Outcast"
+ },
+ {
+  "qid": "fotjoutcast",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Outcast"
+ },
+ {
+  "qid": "fotjomen",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Omen"
+ },
+ {
+  "qid": "fotjomen",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Omen"
+ },
+ {
+  "qid": "fotjomen",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Omen"
+ },
+ {
+  "qid": "fotjomen",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Omen"
+ },
+ {
+  "qid": "fotjomen",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Omen"
+ },
+ {
+  "qid": "fotjomen",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Omen"
+ },
+ {
+  "qid": "fotjomen",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Omen"
+ },
+ {
+  "qid": "fotjomen",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Omen"
+ },
+ {
+  "qid": "fotjomen",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Omen"
+ },
+ {
+  "qid": "fotjomen",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Omen"
+ },
+ {
+  "qid": "fotjabyss",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Abyss"
+ },
+ {
+  "qid": "fotjabyss",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Abyss"
+ },
+ {
+  "qid": "fotjabyss",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Abyss"
+ },
+ {
+  "qid": "fotjabyss",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjabyss",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjabyss",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjabyss",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Abyss"
+ },
+ {
+  "qid": "fotjabyss",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Abyss"
+ },
+ {
+  "qid": "fotjabyss",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Abyss"
+ },
+ {
+  "qid": "fotjabyss",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Backlash"
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Backlash"
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Backlash"
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Backlash"
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Backlash"
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Backlash"
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 6,
+  "verdict": "WRONG",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Backlash",
+  "set": {
+   "q": "Which new clan forms on Dathomir as the novel closes?",
+   "c": [
+    "The Bright Sun Clan",
+    "The Singing Mountain Clan",
+    "The Frenzied River Clan",
+    "The Misty Falls Clan"
+   ]
+  },
+  "finding": "The Nightsisters do not regather: they are defeated and the survivors are abducted by the Sith. The faction that re-forms is the Bright Sun Clan, created when the Raining Leaves and Broken Columns unite."
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Backlash"
+ },
+ {
+  "qid": "fotjbacklash",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjallies",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Allies"
+ },
+ {
+  "qid": "fotjallies",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Allies"
+ },
+ {
+  "qid": "fotjallies",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Allies"
+ },
+ {
+  "qid": "fotjallies",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Allies"
+ },
+ {
+  "qid": "fotjallies",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Allies"
+ },
+ {
+  "qid": "fotjallies",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjallies",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Allies"
+ },
+ {
+  "qid": "fotjallies",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Outcast"
+ },
+ {
+  "qid": "fotjallies",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Allies"
+ },
+ {
+  "qid": "fotjallies",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Allies"
+ },
+ {
+  "qid": "fotjvortex",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Vortex"
+ },
+ {
+  "qid": "fotjvortex",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Vortex"
+ },
+ {
+  "qid": "fotjvortex",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Vortex"
+ },
+ {
+  "qid": "fotjvortex",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Vortex"
+ },
+ {
+  "qid": "fotjvortex",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Vortex"
+ },
+ {
+  "qid": "fotjvortex",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Vortex"
+ },
+ {
+  "qid": "fotjvortex",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Vortex"
+ },
+ {
+  "qid": "fotjvortex",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Vortex"
+ },
+ {
+  "qid": "fotjvortex",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Vortex"
+ },
+ {
+  "qid": "fotjvortex",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Vortex"
+ },
+ {
+  "qid": "fotjconviction",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Conviction"
+ },
+ {
+  "qid": "fotjconviction",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Conviction"
+ },
+ {
+  "qid": "fotjconviction",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Conviction"
+ },
+ {
+  "qid": "fotjconviction",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Conviction"
+ },
+ {
+  "qid": "fotjconviction",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Conviction"
+ },
+ {
+  "qid": "fotjconviction",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Conviction"
+ },
+ {
+  "qid": "fotjconviction",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Conviction"
+ },
+ {
+  "qid": "fotjconviction",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Conviction"
+ },
+ {
+  "qid": "fotjconviction",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Conviction"
+ },
+ {
+  "qid": "fotjconviction",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Ascension"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Ascension"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Ascension"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Ascension"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Ascension"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Ascension"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjapocalypse",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Apocalypse"
+ },
+ {
+  "qid": "fotjapocalypse",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Apocalypse"
+ },
+ {
+  "qid": "fotjapocalypse",
+  "i": 2,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjapocalypse",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Apocalypse"
+ },
+ {
+  "qid": "fotjapocalypse",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Apocalypse"
+ },
+ {
+  "qid": "fotjapocalypse",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "fotjapocalypse",
+  "i": 6,
+  "verdict": "WRONG",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Apocalypse",
+  "set": {
+   "q": "Who becomes Imperial Head of State after Jag withdraws from the vote?",
+   "c": [
+    "Vitor Reige",
+    "Wynn Dorvan",
+    "Gilad Pellaeon",
+    "Merratt Jaxton"
+   ]
+  },
+  "finding": "In Apocalypse Jag withdraws from the Imperial vote and Vitor Reige becomes Imperial Head of State, so 'Head of state of the Imperial Remnant' is not Jag's position at the novel's close."
+ },
+ {
+  "qid": "fotjapocalypse",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Apocalypse"
+ },
+ {
+  "qid": "fotjapocalypse",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Apocalypse"
+ },
+ {
+  "qid": "fotjapocalypse",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Apocalypse"
+ },
+ {
+  "qid": "riptide",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Riptide_(novel)"
+ },
+ {
+  "qid": "riptide",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Riptide_(novel)"
+ },
+ {
+  "qid": "riptide",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Riptide_(novel)"
+ },
+ {
+  "qid": "riptide",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Riptide_(novel)"
+ },
+ {
+  "qid": "riptide",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "riptide",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Riptide_(novel)"
+ },
+ {
+  "qid": "riptide",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "riptide",
+  "i": 7,
+  "verdict": "WRONG",
+  "source": "https://starwars.archivum.wiki/article/Riptide_(novel)",
+  "set": {
+   "c": [
+    "Soon after Legacy of the Force, some forty years after Yavin",
+    "Just after the Battle of Endor, as the New Republic forms",
+    "Amid the Yuuzhan Vong invasion, twenty-five years after Endor",
+    "In the Legacy comics era, more than a century after Endor"
+   ]
+  },
+  "finding": "Riptide (and Crosscurrent) are set in 41 ABY, right after Legacy of the Force; Fate of the Jedi runs 43-44 ABY, so 'alongside Fate of the Jedi' is wrong. Note the catalogue dates Riptide 44 ABY."
+ },
+ {
+  "qid": "riptide",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Riptide_(novel)"
+ },
+ {
+  "qid": "riptide",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "legacywar",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Darth_Krayt"
+ },
+ {
+  "qid": "legacywar",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Darth_Krayt"
+ },
+ {
+  "qid": "legacywar",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Darth_Krayt"
+ },
+ {
+  "qid": "legacywar",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Legacy%E2%80%94War"
+ },
+ {
+  "qid": "legacywar",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Darth_Krayt"
+ },
+ {
+  "qid": "legacywar",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Legacy%E2%80%94War"
+ },
+ {
+  "qid": "legacywar",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Darth_Krayt"
+ },
+ {
+  "qid": "legacywar",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "legacywar",
+  "i": 8,
+  "verdict": "WRONG",
+  "source": "https://starwars.archivum.wiki/article/Darth_Krayt",
+  "set": {
+   "c": [
+    "Stasis, healing trances, and Sith arts",
+    "A cloned body grown in the Deep Core vats",
+    "Bacta immersion and Massassi blood rites",
+    "A Sith talisman looted from Korriban's tombs"
+   ]
+  },
+  "finding": "Krayt's Yuuzhan Vong implants were what was consuming his body, not what kept him alive; he survived through long stasis, healing trances and ancient Sith life-prolonging techniques."
+ },
+ {
+  "qid": "legacywar",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "legacyania",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ania_Solo"
+ },
+ {
+  "qid": "legacyania",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ania_Solo"
+ },
+ {
+  "qid": "legacyania",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ania_Solo"
+ },
+ {
+  "qid": "legacyania",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ania_Solo"
+ },
+ {
+  "qid": "legacyania",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ania_Solo"
+ },
+ {
+  "qid": "legacyania",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ania_Solo"
+ },
+ {
+  "qid": "legacyania",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ania_Solo"
+ },
+ {
+  "qid": "legacyania",
+  "i": 7,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "legacyania",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ania_Solo"
+ },
+ {
+  "qid": "legacyania",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ania_Solo"
+ },
+ {
+  "qid": "thrcomic",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_High_Republic"
+ },
+ {
+  "qid": "thrcomic",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Keeve_Trennis"
+ },
+ {
+  "qid": "thrcomic",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Keeve_Trennis"
+ },
+ {
+  "qid": "thrcomic",
+  "i": 3,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "thrcomic",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Keeve_Trennis"
+ },
+ {
+  "qid": "thrcomic",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Keeve_Trennis"
+ },
+ {
+  "qid": "thrcomic",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Keeve_Trennis"
+ },
+ {
+  "qid": "thrcomic",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Keeve_Trennis"
+ },
+ {
+  "qid": "thrcomic",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Keeve_Trennis"
+ },
+ {
+  "qid": "thrcomic",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "hradventures",
+  "i": 0,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "hradventures",
+  "i": 1,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "hradventures",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Zeen_Mrala"
+ },
+ {
+  "qid": "hradventures",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Zeen_Mrala"
+ },
+ {
+  "qid": "hradventures",
+  "i": 4,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "hradventures",
+  "i": 5,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "hradventures",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Zeen_Mrala"
+ },
+ {
+  "qid": "hradventures",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Zeen_Mrala"
+ },
+ {
+  "qid": "hradventures",
+  "i": 8,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "hradventures",
+  "i": 9,
+  "verdict": "UNVERIFIED"
+ }
+]

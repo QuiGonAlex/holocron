@@ -38,3 +38,71 @@ traitor[4]  WRONG
     -> The years just before the Clone Wars | The final months of the Clone Wars | The early years of the Rebellion | The Great Sith War, millennia earlier   (answer slot 0)
     Vergere disappeared in 30 BBY on the Zonama Sekot mission, about 8 years before the Clone Wars (22 BBY), not "decades" before. Rewrote the keyed choice.
     https://starwars.fandom.com/wiki/Vergere
+championsforce[6]  WRONG
+    q: Which Jedi student sacrifices himself against Daala's assault?
+    -> Which Imperial administrator is pulled into a black hole chasing the Sun Crusher?
+    c: Dorsk 81 | Gantoris | Streen | Kirana Ti
+    -> Tol Sivron | Moruth Doole | Bevel Lemelisk | Gilad Pellaeon   (answer slot 0)
+    No student dies against Daala in this book; Dorsk 81's sacrifice against the Imperial strike on Yavin 4 is in Darksaber. In Champions the Maw battle's death named is Tol Sivron, pulled into the black hole chasing the Sun Crusher.
+    https://starwars.fandom.com/wiki/Champions_of_the_Force
+championsforce[8]  FALSE_STEM
+    q: Which Hutt-run world's spice mines feature across the trilogy?
+    -> Which world's spice mines feature across the trilogy?
+    Kessel is not Hutt-run: in the trilogy it is held by the Rybet Moruth Doole (later Lando and the Smugglers' Alliance). Removed 'Hutt-run' from the stem.
+    https://starwars.fandom.com/wiki/Champions_of_the_Force
+crystalstar[7]  WRONG
+    c: A crystal-star cluster of black holes warps it | A ysalamiri infestation spread through the whole cluster | An ancient Sith talisman buried on the moon | A Hutt-built Force-damping array in orbit
+    -> A crystallizing white dwarf disrupts it | A ysalamiri infestation spread through the whole cluster | An ancient Sith talisman buried on the moon | A Hutt-built Force-damping array in orbit   (answer slot 0)
+    The keyed 'crystal-star cluster of black holes' is garbled: Crseih Station orbits one black hole and a crystallizing white dwarf, and it is the crystallizing star whose resonance disrupts the Force and weakens Luke.
+    https://starwars.fandom.com/wiki/Hethrir
+shieldoflies[4]  AMBIGUOUS
+    c: J't'p'tan | Atzerri only | Dathomir | Bakura
+    -> J't'p'tan | Kashyyyk | Dathomir | Bakura   (answer slot 0)
+    Luke and Akanah also travelled to Atzerri looking for the Fallanassi (Akanah falsely said they were there), so the 'Atzerri only' distractor is partly true and confusing; replaced it with 'Kashyyyk'. Note: J't'p'tan may only be reached in Tyrant's Test.
+    https://starwars.fandom.com/wiki/Akanah_Norand_Goss_Pell
+newrebellion[4]  FALSE_STEM
+    q: Which former academy student supplies the novel's dark-side warlord with knowledge?
+    -> Which former academy student runs the droid factory behind Kueller's bombs?
+    Brakiss does not supply Kueller with knowledge; he runs the Telti droid factory where the rigged bomb droids are built, and hands Kueller the detonation remote.
+    https://starwars.fandom.com/wiki/Kueller
+empiresendcomic[8]  FALSE_STEM
+    q: Which artist's painted style defined the whole Dark Empire cycle?
+    -> Which artist's painted style defined Dark Empire and Dark Empire II?
+    Cam Kennedy painted Dark Empire I and II, but Empire's End was drawn by Jim Baikie, so he did not define 'the whole Dark Empire cycle'.
+    https://en.wikipedia.org/wiki/Star_Wars:_Dark_Empire
+fhrefugee[4]  AMBIGUOUS
+    c: Han and Leia | Jacen and Jaina | Anakin and Tahiri | Jaina and Jag
+    -> Han and Leia | Jacen and Jaina | Anakin and Tahiri | Jacen and Ben   (answer slot 0)
+    Jaina and Jagged Fel are also on Bakura and central to the crisis (Jaina frees Malinza and exposes Cundertol as a replica droid), so the 'Jaina and Jag' distractor is arguably correct; replaced it.
+    https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_II:_Refugee
+fotjoutcast[7]  FALSE_STEM
+    q: Which Solo pair takes on Coruscant's politics in his absence?
+    -> Which Solo pair helps Lando save Kessel's mines in this novel?
+    c: Han and Leia | Jaina and Jag | Lando and Tendra | Wedge and Iella
+    -> Han and Leia | Jaina and Jag | Ben and Vestara | Wedge and Iella   (answer slot 0)
+    Han and Leia do not stay to run Coruscant politics in Outcast: they secretly leave with Allana to help Lando and Tendra on Kessel, where they destroy machines causing quakes. Rewrote stem; replaced 'Lando and Tendra' (who are on Kessel) with a false pair.
+    https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Outcast
+fotjbacklash[6]  WRONG
+    q: Which Dathomiri faction reforms around a new leader in the story?
+    -> Which new clan forms on Dathomir as the novel closes?
+    c: The Nightsisters, gathering strength again | The Singing Mountain Clan, newly united | The Raining Leaves Clan, sworn to the Jedi | The Broken Columns Clan, freshly reformed
+    -> The Bright Sun Clan | The Singing Mountain Clan | The Frenzied River Clan | The Misty Falls Clan   (answer slot 0)
+    The Nightsisters do not regather: they are defeated and the survivors are abducted by the Sith. The faction that re-forms is the Bright Sun Clan, created when the Raining Leaves and Broken Columns unite.
+    https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Backlash
+fotjapocalypse[6]  WRONG
+    q: What position does Jagged Fel hold?
+    -> Who becomes Imperial Head of State after Jag withdraws from the vote?
+    c: Head of state of the Imperial Remnant | Chiss syndic and fleet officer at Csilla | Jedi liaison holding no formal office | Senator for Corellia in the Senate
+    -> Vitor Reige | Wynn Dorvan | Gilad Pellaeon | Merratt Jaxton   (answer slot 0)
+    In Apocalypse Jag withdraws from the Imperial vote and Vitor Reige becomes Imperial Head of State, so 'Head of state of the Imperial Remnant' is not Jag's position at the novel's close.
+    https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Apocalypse
+riptide[7]  WRONG
+    c: Alongside Fate of the Jedi, about forty years after Endor | Just after the Battle of Endor, as the New Republic forms | Amid the Yuuzhan Vong invasion, twenty-five years after Endor | In the Legacy comics era, more than a century after Endor
+    -> Soon after Legacy of the Force, some forty years after Yavin | Just after the Battle of Endor, as the New Republic forms | Amid the Yuuzhan Vong invasion, twenty-five years after Endor | In the Legacy comics era, more than a century after Endor   (answer slot 0)
+    Riptide (and Crosscurrent) are set in 41 ABY, right after Legacy of the Force; Fate of the Jedi runs 43-44 ABY, so 'alongside Fate of the Jedi' is wrong. Note the catalogue dates Riptide 44 ABY.
+    https://starwars.archivum.wiki/article/Riptide_(novel)
+legacywar[8]  WRONG
+    c: Yuuzhan Vong implants and Sith alchemy | A cloned body grown in the Deep Core vats | Bacta immersion and Massassi blood rites | A Sith talisman looted from Korriban's tombs
+    -> Stasis, healing trances, and Sith arts | A cloned body grown in the Deep Core vats | Bacta immersion and Massassi blood rites | A Sith talisman looted from Korriban's tombs   (answer slot 0)
+    Krayt's Yuuzhan Vong implants were what was consuming his body, not what kept him alive; he survived through long stasis, healing trances and ancient Sith life-prolonging techniques.
+    https://starwars.archivum.wiki/article/Darth_Krayt

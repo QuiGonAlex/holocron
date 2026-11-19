@@ -1,0 +1,128 @@
+[
+ {
+  "qid": "tyrantstest",
+  "i": 2,
+  "why": "Nil Spaar article says the Battle of N'zoth was decided by Imperial slave crews seizing the Yevethan ships, while the Akanah article credits Fallanassi illusions of a false fleet; the keyed 'Fallanassi illusions' may not be what decided it.",
+  "source": "https://starwars.fandom.com/wiki/Nil_Spaar"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 8,
+  "why": "The Qella nature of the Teljkon vagabond seems to be revealed in Tyrant's Test, not Shield of Lies; question may be attached to the wrong volume.",
+  "source": "https://starwars.fandom.com/wiki/Tyrant%27s_Test"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 3,
+  "why": "The recall/no-confidence petition against Leia is described on the Tyrant's Test page; unclear whether the confidence vote belongs to Shield of Lies.",
+  "source": "https://starwars.fandom.com/wiki/Tyrant%27s_Test"
+ },
+ {
+  "qid": "newrebellion",
+  "i": 7,
+  "why": "Kueller article says Leia shot him with at least one blast to the head; the specific 'two fatal blaster shots' detail is unconfirmed.",
+  "source": "https://starwars.fandom.com/wiki/Kueller"
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 6,
+  "why": "Plot summary of Hero's Trial does not feature Nom Anor at all; refugee-riot fomenting is his Vector Prime (Rhommamool) tactic, so the question may not belong to this novel.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero%27s_Trial"
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 1,
+  "why": "Fix proposes Reck Desh as the answer; he is obscure for a tier-1 question, the caller may prefer to rewrite the question entirely.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero%27s_Trial"
+ },
+ {
+  "qid": "agentschaos2",
+  "i": 6,
+  "why": "Jedi Eclipse summary says the Hutts secretly fed Vong plans to the Republic and then openly broke with the Vong; the Vong reprisal burning Hutt worlds may occur in a later book.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_II:_Jedi_Eclipse"
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 9,
+  "why": "Summary says the Keeramak led the consecration and the P'w'eck were slaves who rebelled; 'a dominant elder using the P'w'eck as a mask' is not confirmed and may misdescribe the Keeramak.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_II:_Refugee"
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 6,
+  "why": "Archivum names the Chiss Expansionary Defense Force rather than 'Fleet'; wording of the keyed answer may be off.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_II:_Refugee"
+ },
+ {
+  "qid": "lotffury",
+  "i": 4,
+  "why": "Fury summary gives Ben an advisory role; his investigation of Mara's murder belongs to earlier books (Sacrifice/Inferno), so 'has begun quietly investigating' may be out of place in Fury.",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Fury"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 4,
+  "why": "Allies says Jaina ended her engagement to Jag and the Ascension summary mentions no wedding plans; the wedding appears only at the end of Apocalypse.",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Ascension"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 5,
+  "why": "Ascension summary has Vestara confessing love for Ben, asking to be a Jedi apprentice and turning on her father; keyed 'Her own ambition' fits Apocalypse better than this book.",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Ascension"
+ },
+ {
+  "qid": "fotjapocalypse",
+  "i": 5,
+  "why": "Summary does not say who leads the Order at the end; Saba was acting Grand Master in Vortex/Conviction, so 'Luke, restored' vs 'Saba, still Grand Master' needs checking.",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Apocalypse"
+ },
+ {
+  "qid": "riptide",
+  "i": 4,
+  "why": "Summary describes the clones' shared illness, madness and faith in 'Mother', not shared visions; keyed 'They share visions' unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/Riptide_(novel)"
+ },
+ {
+  "qid": "legacywar",
+  "i": 7,
+  "why": "Darth Krayt article says the Empire collapsed and a Galactic Federation Triumvirate formed; whether Marasiah or Roan Fel holds the throne at War's end is unconfirmed, and 'Roan Fel, crowned again' could be true.",
+  "source": "https://starwars.archivum.wiki/article/Darth_Krayt"
+ },
+ {
+  "qid": "planettwilight",
+  "i": 9,
+  "why": "Planet of Twilight summary says Callista's messages were faked by Liegeus Vorn; whether her arc is actually 'ended' in this book is unclear.",
+  "source": "https://starwars.archivum.wiki/article/Planet_of_Twilight"
+ },
+ {
+  "qid": "hradventures",
+  "i": 8,
+  "why": "Wikipedia says the first arcs center on Yoda mentoring the Padawans; Kantam Sy is confirmed but Cohmac Vitus is not. 'Master Yoda and Kantam Sy among them' would be safer.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_High_Republic"
+ },
+ {
+  "qid": "rebelstand",
+  "i": 6,
+  "why": "Borleias was given up after the victory as planned; the distractor 'The Vong outnumber them' is also arguably true, making the question soft.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_II:_Rebel_Stand"
+ },
+ {
+  "qid": "fotjoutcast",
+  "i": 7,
+  "why": "Proposed fix rewrites stem; Han and Leia do appear on Coruscant later in the series (Abyss), so the original stem is wrong only for this volume.",
+  "source": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Outcast"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 7,
+  "why": "Han is imprisoned twice on Corellia in this book; 'He is wanted there' may be arguable versus keyed 'It is home'.",
+  "source": "https://starwars.archivum.wiki/article/Ambush_at_Corellia"
+ },
+ {
+  "qid": "agentschaos1",
+  "i": 1,
+  "why": "Reviewer proposed replacing the keyed answer Nom Anor with Reck Desh because Nom Anor did not appear in the fetched plot summary. REJECTED by the adjudicator: an absence from one summary is not a contradiction, and Reck Desh is far too obscure for a tier-1 question. Needs a source that says who Han actually hunts.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero%27s_Trial"
+ }
+]

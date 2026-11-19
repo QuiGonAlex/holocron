@@ -1,0 +1,115 @@
+{
+ "championsforce": {
+  "6": {
+   "q": "Which Imperial administrator is pulled into a black hole chasing the Sun Crusher?",
+   "c": [
+    "Tol Sivron",
+    "Moruth Doole",
+    "Bevel Lemelisk",
+    "Gilad Pellaeon"
+   ],
+   "keepAnswerText": true
+  },
+  "8": {
+   "q": "Which world's spice mines feature across the trilogy?"
+  }
+ },
+ "crystalstar": {
+  "7": {
+   "c": [
+    "A crystallizing white dwarf disrupts it",
+    "A ysalamiri infestation spread through the whole cluster",
+    "An ancient Sith talisman buried on the moon",
+    "A Hutt-built Force-damping array in orbit"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "shieldoflies": {
+  "4": {
+   "c": [
+    "J't'p'tan",
+    "Kashyyyk",
+    "Dathomir",
+    "Bakura"
+   ]
+  }
+ },
+ "newrebellion": {
+  "4": {
+   "q": "Which former academy student runs the droid factory behind Kueller's bombs?"
+  }
+ },
+ "empiresendcomic": {
+  "8": {
+   "q": "Which artist's painted style defined Dark Empire and Dark Empire II?"
+  }
+ },
+ "fhrefugee": {
+  "4": {
+   "c": [
+    "Han and Leia",
+    "Jacen and Jaina",
+    "Anakin and Tahiri",
+    "Jacen and Ben"
+   ]
+  }
+ },
+ "fotjoutcast": {
+  "7": {
+   "q": "Which Solo pair helps Lando save Kessel's mines in this novel?",
+   "c": [
+    "Han and Leia",
+    "Jaina and Jag",
+    "Ben and Vestara",
+    "Wedge and Iella"
+   ]
+  }
+ },
+ "fotjbacklash": {
+  "6": {
+   "q": "Which new clan forms on Dathomir as the novel closes?",
+   "c": [
+    "The Bright Sun Clan",
+    "The Singing Mountain Clan",
+    "The Frenzied River Clan",
+    "The Misty Falls Clan"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "fotjapocalypse": {
+  "6": {
+   "q": "Who becomes Imperial Head of State after Jag withdraws from the vote?",
+   "c": [
+    "Vitor Reige",
+    "Wynn Dorvan",
+    "Gilad Pellaeon",
+    "Merratt Jaxton"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "riptide": {
+  "7": {
+   "c": [
+    "Soon after Legacy of the Force, some forty years after Yavin",
+    "Just after the Battle of Endor, as the New Republic forms",
+    "Amid the Yuuzhan Vong invasion, twenty-five years after Endor",
+    "In the Legacy comics era, more than a century after Endor"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "legacywar": {
+  "8": {
+   "c": [
+    "Stasis, healing trances, and Sith arts",
+    "A cloned body grown in the Deep Core vats",
+    "Bacta immersion and Massassi blood rites",
+    "A Sith talisman looted from Korriban's tombs"
+   ],
+   "keepAnswerText": true
+  }
+ }
+}

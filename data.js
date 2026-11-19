@@ -3990,6 +3990,17 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Paul%20S.%20Kemp&keywords=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
       {
+       "id": "riptide",
+       "y": "41 ABY",
+       "t": "Riptide",
+       "k": "novel",
+       "audio": "none",
+       "syn": "A direct sequel to Crosscurrent, as the menace of cloned warriors and a dangerous Sith continues to ripple outward. A fast-moving standalone follow-up.",
+       "n": "Sequel to Crosscurrent",
+       "qid": "riptide",
+       "asrc": "https://api.audible.com/1.0/catalog/products?author=Paul%20S.%20Kemp&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
+      },
+      {
        "id": "millennium-falcon",
        "y": "43 ABY",
        "t": "Millennium Falcon",
@@ -4115,17 +4126,6 @@ window.SWDATA = {
        "st": 9,
        "qid": "fotjapocalypse",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Troy%20Denning&response_groups=product_desc,product_attrs,contributors&num_results=50&products_sort_by=Title"
-      },
-      {
-       "id": "riptide",
-       "y": "44 ABY",
-       "t": "Riptide",
-       "k": "novel",
-       "audio": "none",
-       "syn": "A direct sequel to Crosscurrent, as the menace of cloned warriors and a dangerous Sith continues to ripple outward. A fast-moving standalone follow-up.",
-       "n": "Sequel to Crosscurrent",
-       "qid": "riptide",
-       "asrc": "https://api.audible.com/1.0/catalog/products?author=Paul%20S.%20Kemp&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
       },
       {
        "id": "x-wing-mercy-kill",
