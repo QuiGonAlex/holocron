@@ -25,11 +25,14 @@ function manifest(){
       if(f.endsWith('.js'))files.push('test/'+f);
   for(const f of ['package.json','sw.js','manifest.webmanifest','user-data.js','data/forthcoming.json','data/weak-claims.json','data/syn-verify.log','data/prose-verify.log','data/path-verify.log','data/source-verify.log','data/source-weak.json','data/quiz-verify.log'])
     if(fs.existsSync(path.join(root,f)))files.push(f);
-  /* audit-27's quiz doubts have no ledger of their own yet; mirror them */
-  const a27=path.join(root,'data/audit-27');
-  if(fs.existsSync(a27))
-    for(const d of fs.readdirSync(a27).sort())
-      if(fs.existsSync(path.join(a27,d,'weak.json')))files.push('data/audit-27/'+d+'/weak.json');
+  /* The quiz audits' doubts have no ledger of their own yet; mirror every
+     per-batch weak.json under data/audit-27 and data/audit-28. */
+  for(const a of ['audit-27','audit-28']){
+    const dir=path.join(root,'data',a);
+    if(fs.existsSync(dir))
+      for(const d of fs.readdirSync(dir).sort())
+        if(fs.existsSync(path.join(dir,d,'weak.json')))files.push('data/'+a+'/'+d+'/weak.json');
+  }
   for(const f of fs.readdirSync(root).sort())
     if(f.endsWith('.md'))files.push(f);
   return files;

@@ -270,14 +270,52 @@ doubts live only there.
 - **Sources:** Wookieepedia often fails with client errors; the
   starwars.archivum.wiki mirror, Wikipedia and TV Tropes load reliably.
 
+## Audit-28: settling the quiz doubts (2026-11-19)
+
+The 119 distinct questions audit-27 had doubts about went to three
+Sonnet agents under `data/audit-28/BRIEF.md`, told to go to the
+specific character or event page rather than the book summary. Every
+batch was hand-reviewed with audit-27's `review.js` before `patch-quiz`.
+**54 fixed, 52 confirmed, 13 still unverified**; 38 residual doubts in
+`data/audit-28/part-N/weak.json` (now in the script bundle, with
+audit-27's).
+
+- **The commonest defect was a fact borrowed from the next book in the
+  series:** Jaina and Jag's wedding and Vestara's betrayal (Apocalypse,
+  not Ascension), Ben's investigation of Mara's death (Inferno, not
+  Fury), Lok and Xesh's alliance (Prisoner of Bogan, not Force Storm),
+  Norra's husband (Life Debt, not Aftermath), the Vagabond reveal
+  (Tyrant's Test), the Nal Hutta reprisal (after Jedi Eclipse). Worth
+  checking for in any bank that belongs to a series.
+- **Catalogue error found:** Force Storm, Prisoner of Bogan and Force War
+  were dated 36,453 / 36,452 / 36,451 BBY. 36,453 BBY is only the Tho
+  Yor arrival in the first issue's opening pages; the arcs are set in
+  25,793 / 25,793 / 25,792 BBY. Re-dated and reordered.
+- **Audit-27's one overrule was reversed:** agentschaos1[1] now keys
+  Reck Desh. The first agent had only an absence; this pass had
+  positive evidence. Rejecting a thin claim was right, and so is
+  accepting a sourced one later.
+- **Reviewer fixes on top of the agents':** battlescars[6] carried the
+  same false Purge Trooper premise; fallsith[5] was rewritten a second
+  time (to Ooroo's cyanogen gas at Kirrek) because the agent's version
+  gave away two sibling answers. Six other rewrites named sibling
+  answers and were reworded back. Leakcheck ends at 297.
+- **Open, worth a human look:** hrquesthidden[2-3] (no source puts the
+  Path of the Open Hand in Quest for the Hidden City), lastofthejedi[7]
+  (Mon Mothma), unioncomic[4] (Luke's best man), visionfuture[4],
+  crucible[9].
+- The *Dawn of the Jedi* umbrella entry and its three arcs are both in
+  the catalogue, so the series is listed twice. That predates this
+  audit and was left alone.
+
 ## Next, in priority order
 
 1. **Decide Friends Like These** (2016 or 2017) and the Live-Action
    Adventures `system` field; both need Alex.
 2. ~~Sourcebooks full pass~~ done at audit-26. The 111 weak records are
    the residue: unconfirmed details and month-level date splits.
-3. ~~Quiz factual pass~~ done at audit-27. Next: settle the doubts listed
-   there, then give the 716 unverified a second, narrower pass.
+3. ~~Quiz factual pass~~ done at audit-27, doubts settled at audit-28.
+   Next: the 716 unverified questions, a second narrower pass.
 4. ~~Flow node prose~~ done (audit-28 side task): labels and edge
    labels checked against the catalogue's own spans. Fixed: the Lost
    Tribe edge came from KOTOR and called the Omen a "sleeper ship" (it
