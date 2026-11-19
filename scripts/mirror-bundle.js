@@ -27,7 +27,7 @@ function manifest(){
     if(fs.existsSync(path.join(root,f)))files.push(f);
   /* The quiz audits' doubts have no ledger of their own yet; mirror every
      per-batch weak.json under data/audit-27 and data/audit-28. */
-  for(const a of ['audit-27','audit-28']){
+  for(const a of ['audit-27','audit-28','audit-29']){
     const dir=path.join(root,'data',a);
     if(fs.existsSync(dir))
       for(const d of fs.readdirSync(dir).sort())
