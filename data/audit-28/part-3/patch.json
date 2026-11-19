@@ -1,0 +1,155 @@
+{
+ "agentschaos1": {
+  "1": {
+   "q": "Which former smuggling associate turned Peace Brigade leader does Han hunt?",
+   "c": [
+    "Reck Desh",
+    "Talon Karrde",
+    "Lando Calrissian",
+    "Boba Fett"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "inquisitorred": {
+  "1": {
+   "q": "What event finally pushes her to choose the dark side?"
+  }
+ },
+ "scourge": {
+  "4": {
+   "c": [
+    "Drives them into uncontrollable rage",
+    "Severs their connection to the Force",
+    "Turns their visions into Sith nightmares",
+    "Hides them from other Force users"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "warbountyhunters": {
+  "6": {
+   "c": [
+    "The Knights of Ren and the poisoner Ochi",
+    "Death Watch exiles and Mandalorian guns",
+    "Black Sun's vigos and their assassins",
+    "Pyke chemists and Nightsister spies"
+   ],
+   "keepAnswerText": true
+  },
+  "8": {
+   "c": [
+    "Maul taught her how, and the Fermata Cage can trap them",
+    "Crimson Dawn's fleet now outguns anything the Empire can send",
+    "She has the Rebel fleet promised to her by Leia herself",
+    "Vader's injuries have left him unable to answer a real attack"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "aftermath": {
+  "2": {
+   "q": "Which former Rebel pilot is a central hero, returning to Akiva to reunite with her son?"
+  }
+ },
+ "goldenage": {
+  "9": {
+   "c": [
+    "Their route-finding business failed and creditors seized everything",
+    "Empress Teta's magistrates seized their ship for running contraband",
+    "A Jedi tribunal had ordered them out of the Republic",
+    "A killing on Cinnagar left them running from Teta's guard"
+   ]
+  }
+ },
+ "truecolors": {
+  "3": {
+   "q": "What does Besany's Treasury digging reveal about how the Republic treats its clones?",
+   "c": [
+    "Clones too costly to save are left to die",
+    "A secret pension fund set up for veterans",
+    "Kamino's second army hidden in the budget",
+    "Dooku's personal accounts frozen by Senate auditors"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "rebelrising": {
+  "6": {
+   "c": [
+    "A home and a romance on the planet Skuhl",
+    "A quiet farm on Lah'mu with her mother's kin",
+    "An Imperial school place under a borrowed name",
+    "A quiet post in an Imperial records office"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "forcestorm": {
+  "6": {
+   "q": "Which Je'daii, exiled to Bogan for his madness, shares Xesh's vision?"
+  }
+ },
+ "lotffury": {
+  "4": {
+   "q": "How does Ben help Luke through his grief over Mara?",
+   "c": [
+    "Advises him to let go of his attachment",
+    "Urges him to hunt Alema Rar alone",
+    "Tells him to rejoin Jacen at the GAG",
+    "Asks him to abandon the Jedi Order"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "rebelstand": {
+  "6": {
+   "c": [
+    "The Vong will return in overwhelming force",
+    "It is destroyed",
+    "The fleet mutinies",
+    "Imperial Remnant forces claim the world"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "vadercomic": {
+  "0": {
+   "q": "Which era does Marvel's Darth Vader: Dark Lord of the Sith series pick up in?",
+   "c": [
+    "Right after Revenge of the Sith",
+    "The Clone Wars, Geonosis to Utapau",
+    "The High Republic, centuries earlier",
+    "The New Republic era after Endor"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "twilightcompany": {
+  "4": {
+   "c": [
+    "Imperial logistics",
+    "Fleet tactics",
+    "Cloning",
+    "Espionage"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "rebellioncomic": {
+  "7": {
+   "c": [
+    "Their trust in a comrade they thought loyal",
+    "Its dependence on the Bothan spy network",
+    "The bacta supply keeping its wounded alive",
+    "The single yard building its fighters"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "princessscoundrel": {
+  "5": {
+   "q": "Which world do they end up saving from an Imperial mining operation?"
+  }
+ }
+}

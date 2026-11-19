@@ -77,7 +77,7 @@ const OK=new Set([
  "lifedebt[2]", "marvelminis[7]", "maskfear[5]", "medstar1[5]",
  "outlaws[4]", "planettwilight[0]", "planettwilight[2]", "poedameron[1]",
  "poedameron[2]", "poefreefall[1]", "poefreefall[5]", "poefreefall[9]",
- "princessscoundrel[1]", "princessscoundrel[5]", "queensshadow[1]",
+ "princessscoundrel[1]", "queensshadow[1]",
  "queensshadow[2]", "queensshadow[5]", "queensshadow[6]", "radiodramas[1]",
  "radiodramas[2]", "rcgame[8]", "rcorder66[0]", "rebellionsupremacy[8]",
  "rebellionsupremacy[9]", "rebelrising[1]", "riseofkylo[2]",

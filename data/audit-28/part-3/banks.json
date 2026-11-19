@@ -1,0 +1,976 @@
+[
+ {
+  "qid": "jedisearch",
+  "works": [
+   "legends: Jedi Search (11 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 1,
+    "d": 1,
+    "q": "On which jungle moon does Luke locate his academy?",
+    "c": [
+     "Yavin 4",
+     "Dagobah",
+     "Endor",
+     "Ossus"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Wikipedia summary of Jedi Search does not name the academy site; Yavin 4 may only be chosen or established in the following book, Dark Apprentice.",
+      "source": "https://en.wikipedia.org/wiki/Jedi_Search"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "That Maw-built superweapon is capable of destroying what?",
+    "c": [
+     "An entire star, triggering a supernova",
+     "A planet's shields from far outside range",
+     "A fleet at anchor in a single volley",
+     "A moon, leaving only a ring of dust"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Keyed 'entire star, triggering a supernova' marked OK, but the fandom page only says the Sun Crusher can wipe out an entire solar system.",
+      "source": "https://starwars.fandom.com/wiki/Jedi_Search"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "trialsjedi",
+  "works": [
+   "canon: The High Republic: Trials of the Jedi (229 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "What are the expedition's nine called?",
+    "c": [
+     "The Luminous Nine",
+     "The Starlight Nine",
+     "The Last Circle",
+     "The Wayfinders"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Reviews call the expedition simply 'the Nine' (the Jedi chosen to return the Nameless to Planet X); no source found for the keyed name 'The Luminous Nine'.",
+      "source": "https://mynockmanor.com/canon-novel-review-by-chris-the-high-republic-trials-of-the-jedi/"
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "d": 3,
+    "q": "What does Ro do with the Rod of Power at his lowest?",
+    "c": [
+     "Turns the Nameless on one another, feeding the Blight",
+     "Hands it to Baron Boolan to finish the Blight experiments",
+     "Uses it to summon the Leveler onto Avar Kriss's ship",
+     "Breaks it apart and lets the caged Nameless scatter"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Stem names the 'Rod of Power', but the review calls the artifact the 'Rod of Ages' (used by Reath, Azlin and Ty to free the Nameless from Ro). The stem may use the wrong name.",
+      "source": "https://dominicgjones.substack.com/p/trials-of-the-jedi-review"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "agentschaos1",
+  "works": [
+   "legends: Agents of Chaos I: Hero's Trial (25 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 1,
+    "d": 1,
+    "q": "Which Yuuzhan Vong executor does Han hunt?",
+    "c": [
+     "Nom Anor",
+     "Tsavong Lah",
+     "Shimrra",
+     "Onimi"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Fix proposes Reck Desh as the answer; he is obscure for a tier-1 question, the caller may prefer to rewrite the question entirely.",
+      "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero%27s_Trial"
+     },
+     {
+      "why": "Reviewer proposed replacing the keyed answer Nom Anor with Reck Desh because Nom Anor did not appear in the fetched plot summary. REJECTED by the adjudicator: an absence from one summary is not a contradiction, and Reck Desh is far too obscure for a tier-1 question. Needs a source that says who Han actually hunts.",
+      "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero%27s_Trial"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What tactic makes Nom Anor so dangerous in this period?",
+    "c": [
+     "Fomenting rebellion and riots among refugee populations",
+     "Commanding the Vong war fleet from his own worldship",
+     "Seeding voxyn through the Jedi's hidden training bases",
+     "Buying New Republic senators with Hutt spice money"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Plot summary of Hero's Trial does not feature Nom Anor at all; refugee-riot fomenting is his Vector Prime (Rhommamool) tactic, so the question may not belong to this novel.",
+      "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero%27s_Trial"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "inquisitorred",
+  "works": [
+   "canon: Inquisitor: Rise of the Red Blade (18 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 1,
+    "d": 1,
+    "q": "What event begins her fall?",
+    "c": [
+     "Order 66 and the massacre of everyone she knew",
+     "Her master's death on Christophsis during the war",
+     "A Sith holocron opened in the Temple archives",
+     "Exile from the Order for failing her Trials"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Archivum summary says Iskat's faith erodes during the Clone Wars (she kills at Geonosis with satisfaction, a review says she left Tualon for dead at Order 66), so calling Order 66 the event that 'begins her fall' looks inaccurate.",
+      "source": "https://starwars.archivum.wiki/article/Inquisitor:_Rise_of_the_Red_Blade"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What was Iskat's mother's connection to her buried past?",
+    "c": [
+     "An artifact and a heritage the Order kept from her",
+     "A Sith Lord in hiding whose holocron Iskat later found",
+     "A Council member who resigned the year she was born",
+     "A Separatist scientist the Order quietly erased"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Neither fetched summary identifies Iskat's mother; a 'Feyra' who abandons a child is mentioned but not confirmed as her mother, and the review highlights a Sith artifact; the keyed 'artifact and heritage the Order kept from her' could not be confirmed.",
+      "source": "https://mynockmanor.com/review-inquisitor-rise-of-the-red-blade"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "scourge",
+  "works": [
+   "legends: Scourge (19 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 3,
+    "d": 2,
+    "q": "What is the drug at the center of the plot?",
+    "c": [
+     "Tempest spice",
+     "Glitterstim only",
+     "Ryll",
+     "Death sticks"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "A review names the drug as Tempest spice, but the Wookieepedia Mander Zuma page calls the drug 'Scourge'; Tempest is probably correct, but the two sources should be reconciled.",
+      "source": "https://starwars.fandom.com/wiki/Mander_Zuma"
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "d": 3,
+    "q": "What does that spice do to Force-sensitives?",
+    "c": [
+     "Amplifies their power at ruinous cost",
+     "Severs their connection to the Force",
+     "Turns their visions into Sith nightmares",
+     "Hides them from other Force users"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "No source describes Tempest as amplifying Force powers. The apprentice Toro Irana was poisoned with it; the keyed effect may be invented.",
+      "source": "https://mikevangerpen.blogspot.com/2012/05/book-review-star-wars-scourge-spoilers.html"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "warbountyhunters",
+  "works": [
+   "canon: War of the Bounty Hunters / Crimson Reign / Hidden Empire (3 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Which agents does Qi'ra deploy against her enemies?",
+    "c": [
+     "A network of Archivists and hired knives",
+     "Death Watch exiles and Mandalorian guns",
+     "Black Sun's vigos and their assassins",
+     "Pyke chemists and Nightsister spies"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Wookieepedia names 'the Archivist' as one person and lists the Knights of Ren, Madelin Sun and Ochi as Qi'ra's allies; 'a network of Archivists' is unconfirmed.",
+      "source": "https://starwars.fandom.com/wiki/Qi%27ra"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "Why does Qi'ra believe the Sith can be beaten now?",
+    "c": [
+     "Their attention is on the Rebellion, not their own shadows",
+     "Crimson Dawn's fleet now outguns anything the Empire can send",
+     "She has the Rebel fleet promised to her by Leia herself",
+     "Vader's injuries have left him unable to answer a real attack"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Wookieepedia gives Qi'ra's reasons as Maul's training, the Rule of Two and the Fermata Cage, not 'their attention is on the Rebellion'; the keyed answer may be invented.",
+      "source": "https://starwars.fandom.com/wiki/Qi%27ra"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "labyrinth",
+  "works": [
+   "legends: Labyrinth of Evil (19 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "Which fallen Jedi serves as a Dark Acolyte in this era?",
+    "c": [
+     "Sora Bulq",
+     "Kyle Katarn",
+     "Corran Horn",
+     "Ulic Qel-Droma"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Sora Bulq does not appear in the Labyrinth of Evil summary; the question may be about the era rather than the novel, and could not be confirmed for this book.",
+      "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+     },
+     {
+      "why": "Sora Bulq as a Dark Acolyte 'in this era' is not found on the Labyrinth of Evil pages; the question may not be about this novel's content at all.",
+      "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "fallenorder",
+  "works": [
+   "canon: Jedi: Fallen Order (14 BBY, game)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Who is the former Jedi Knight who mentors Cal aboard the Mantis?",
+    "c": [
+     "Cere Junda",
+     "Greez Dritus",
+     "Merrin",
+     "Eno Cordova"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Stem says 'former Jedi captain'. Cere Junda page calls her a former Jedi Knight, not a captain; Greez Dritus is the one called captain of the Stinger Mantis. Keyed answer is right but wording is loose.",
+      "source": "https://starwars.fandom.com/wiki/Cere_Junda"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "traitor",
+  "works": [
+   "legends: Traitor (27 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Vergere had been missing as a Jedi since roughly which era?",
+    "c": [
+     "The years just before the Clone Wars",
+     "The final months of the Clone Wars",
+     "The early years of the Rebellion",
+     "The Great Sith War, millennia earlier"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Vergere disappeared in 30 BBY per Wookieepedia, about eight years before the Clone Wars start, so 'the years just before the Clone Wars' is loose (marked OK as best-fitting choice).",
+      "source": "https://starwars.fandom.com/wiki/Vergere"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "outbound",
+  "works": [
+   "legends: Outbound Flight (27 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 3,
+    "d": 2,
+    "q": "How many Dreadnaught-class cruisers make up Outbound Flight?",
+    "c": [
+     "Six",
+     "One",
+     "Twelve",
+     "Three"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Page gives no Dreadnaught count; keyed 'Six' unverified and the summary mentions a Trade Federation battle fleet instead.",
+      "source": "https://starwars.fandom.com/wiki/Outbound_Flight_(novel)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "aftermath",
+  "works": [
+   "canon: Aftermath (4 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "Which former Rebel pilot is a central hero, searching for her missing husband?",
+    "c": [
+     "Norra Wexley",
+     "Hera Syndulla",
+     "Jyn Erso",
+     "Leia Organa"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Aftermath (book 1) summary says Norra returns to Akiva to reunite with her son Temmin; the search for her imprisoned husband Brentin belongs to Life Debt, so the stem may be false for this book.",
+      "source": "https://starwars.fandom.com/wiki/Aftermath_(novel)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "visionfuture",
+  "works": [
+   "legends: Vision of the Future (19 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "The elite pilots defending Nirauan are clones of which Imperial ace?",
+    "c": [
+     "Baron Soontir Fel",
+     "Turr Phennir",
+     "Maarek Stele",
+     "Tycho Celchu"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "The only Fel clones in the fetched sources are the Devist sleeper cell on a farm world. It is unclear whether the Nirauan defender pilots are Fel clones.",
+      "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/HandOfThrawn"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "goldenage",
+  "works": [
+   "legends: The Golden Age of the Sith (5,000 BBY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "Why are the Daragons desperate enough to risk an untested route at all?",
+    "c": [
+     "Their route-finding business failed and creditors seized everything",
+     "Empress Teta's magistrates seized their ship for running contraband",
+     "They owed a Hutt syndicate more than any salvage run could cover",
+     "A killing on Cinnagar left them running from Teta's guard"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "The source says the Daragons lost their parents and had to reclaim Starbreaker 12 from Aarrba the Hutt. Who seized the ship, and why, is not confirmed, and the Teta-magistrates distractor might be partly true.",
+      "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "truecolors",
+  "works": [
+   "legends: Republic Commando: True Colors (21 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 3,
+    "d": 2,
+    "q": "What does Besany's Treasury digging reveal about the Republic's plans?",
+    "c": [
+     "There is no demobilization plan for the clones",
+     "A secret pension fund set up for veterans",
+     "Kamino's second army hidden in the budget",
+     "Dooku's personal accounts frozen by Senate auditors"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Summary says Besany finds that clones too costly to save are left to die; no mention of a missing demobilization plan, so the keyed discovery may be the wrong one.",
+      "source": "https://starwars.archivum.wiki/article/Republic_Commando:_True_Colors"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "xwsolo",
+  "works": [
+   "legends: X-Wing: Solo Command (7 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What quiet romance steadies Wedge through the campaign's grind?",
+    "c": [
+     "None yet — his heart's answer waits years for Adumar",
+     "Iella Wessiri, openly, ever since the Coruscant campaign",
+     "Qwi Xux, rekindled after her memory was wiped",
+     "Lara Notsil, kept secret from the whole squadron"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Could not confirm Wedge has no romance in Solo Command; Lara Notsil's feelings and Iella are both possible readings.",
+      "source": "https://starwars.archivum.wiki/article/X-wing:_Solo_Command"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "scoundrels",
+  "works": [
+   "legends: Scoundrels (0 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "How many does Han's crew number — the tale's running joke of scale?",
+    "c": [
+     "Eleven",
+     "Three",
+     "Seven",
+     "Thirteen"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Summary names a core heist crew of nine (plus Rachele, Mazzic, Eanjer); the keyed count of eleven is not confirmed.",
+      "source": "https://starwars.archivum.wiki/article/Scoundrels"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "rebelrising",
+  "works": [
+   "canon: Rebel Rising (3 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What brief almost-life does the middle of Rebel Rising give Jyn Erso?",
+    "c": [
+     "A home and first love on the planet Skuhl",
+     "A quiet farm on Lah'mu with her mother's kin",
+     "An Imperial school place under a borrowed name",
+     "A quiet post in an Imperial records office"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Archivum calls Jyn's tie to Hadder on Skuhl a close bond, not a romance; 'first love' may overstate it.",
+      "source": "https://starwars.archivum.wiki/article/Rebel_Rising"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "lotftempest",
+  "works": [
+   "legends: Tempest (40 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does Jacen contemplate aboard the Anakin Solo that chills the reader?",
+    "c": [
+     "His parents, weighed as acceptable sacrifices",
+     "Abdication, handing all his power to Luke",
+     "Confessing everything to the Jedi Council",
+     "Killing Lumiya before she can turn on him first"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Summaries mention Jacen issuing arrest warrants for and firing on his parents, but not him weighing them as sacrifices.",
+      "source": "https://mynockmanor.com/legendary-adventures-legacy-of-the-force-tempest"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "forcestorm",
+  "works": [
+   "legends: Force Storm (36,453 BBY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Which exiled Je'daii, half-mad with visions of a weapon, makes common cause with Xesh?",
+    "c": [
+     "Daegen Lok",
+     "Ters Sendon",
+     "Sek'nos Rath",
+     "Hawk Ryo"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "In Force Storm, Daegen Lok only shares the vision of Xesh; his alliance with Xesh (freeing him and fleeing Tython) happens in Prisoner of Bogan, so the stem may misattribute the event to this arc.",
+      "source": "https://starwars.archivum.wiki/article/Daegen_Lok"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "talesjabba",
+  "works": [
+   "legends: Tales from Jabba's Palace (4 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Who is Ephant Mon?",
+    "c": [
+     "The only being Jabba ever truly counted a friend",
+     "The Twi'lek majordomo who ran the palace staff",
+     "The keeper who raised the rancor in its pit",
+     "Jabba's accountant and keeper of the ledgers"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Key calls Ephant Mon the only being Jabba truly counted a friend, but the archivum summary describes a life debt that Ephant Mon declares fulfilled before breaking with Jabba.",
+      "source": "https://starwars.archivum.wiki/article/Tales_from_Jabba's_Palace"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "tyrantstest",
+  "works": [
+   "legends: Tyrant's Test (17 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "What decides the great battle in the Cluster?",
+    "c": [
+     "Fallanassi illusions blinding the Yevethan fleet",
+     "A last-minute superweapon deployed against the fleet",
+     "An intervention by the long-dead Grand Admiral Thrawn",
+     "The Yevetha's sudden surrender without a fight"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Nil Spaar article says the Battle of N'zoth was decided by Imperial slave crews seizing the Yevethan ships, while the Akanah article credits Fallanassi illusions of a false fleet; the keyed 'Fallanassi illusions' may not be what decided it.",
+      "source": "https://starwars.fandom.com/wiki/Nil_Spaar"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "lotffury",
+  "works": [
+   "legends: Fury (40 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "What has Ben begun quietly doing?",
+    "c": [
+     "Investigating who really killed his mother",
+     "Passing GAG intelligence to the Hapans",
+     "Taking quiet lessons from Lumiya",
+     "Planning to resign from the GAG in secret"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Fury summary gives Ben an advisory role; his investigation of Mara's murder belongs to earlier books (Sacrifice/Inferno), so 'has begun quietly investigating' may be out of place in Fury.",
+      "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Fury"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "legacywar",
+  "works": [
+   "legends: Legacy — War (138 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "Which Fel takes the throne as the dust settles?",
+    "c": [
+     "Empress Marasiah Fel",
+     "Roan Fel, crowned again",
+     "Emperor Jagged Fel",
+     "Regent Antares Draco"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Darth Krayt article says the Empire collapsed and a Galactic Federation Triumvirate formed; whether Marasiah or Roan Fel holds the throne at War's end is unconfirmed, and 'Roan Fel, crowned again' could be true.",
+      "source": "https://starwars.archivum.wiki/article/Darth_Krayt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "rebelstand",
+  "works": [
+   "legends: Enemy Lines II: Rebel Stand (27 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Why must Borleias be abandoned even in victory?",
+    "c": [
+     "It was always a feint",
+     "It is destroyed",
+     "The fleet mutinies",
+     "The Vong outnumber them"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Borleias was given up after the victory as planned; the distractor 'The Vong outnumber them' is also arguably true, making the question soft.",
+      "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Enemy_Lines_II:_Rebel_Stand"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "queensperil",
+  "works": [
+   "canon: Queen's Peril (32 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which handmaiden is the queen's slicer and communications expert?",
+    "c": [
+     "Eirtae",
+     "Yane",
+     "Rabe",
+     "Sache"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Fetched Queen's Peril summaries do not give Eirtae any specialty (only Rabe's forger past and Yane's code plan are described); the 'slicer and communications expert' attribution may belong to another handmaiden.",
+      "source": "https://starwars.fandom.com/wiki/Queen%27s_Peril"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "vadercomic",
+  "works": [
+   "canon: Darth Vader (19 BBY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 0,
+    "d": 1,
+    "q": "Which era do Marvel's Darth Vader series cover?",
+    "c": [
+     "The years around and after A New Hope",
+     "The Clone Wars, Geonosis to Utapau",
+     "The High Republic, centuries earlier",
+     "The New Republic era after Endor"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Stem says Marvel's Darth Vader series cover 'the years around and after A New Hope', but the 2017 Soule series (and this catalogue entry, 19 BBY) starts moments after Revenge of the Sith; the keyed era is only true for the 2015 and 2020 series.",
+      "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/DarthVaderDarkLordOfTheSith"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "twilightcompany",
+  "works": [
+   "canon: Battlefront: Twilight Company (3 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "What is Chalis's particular expertise?",
+    "c": [
+     "Imperial economics",
+     "Fleet tactics",
+     "Cloning",
+     "Espionage"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Archivum says Chalis's expertise is Imperial logistics and the supply system (learned from Count Vidian), not 'economics'; suggest changing c[0] to 'Imperial logistics'.",
+      "source": "https://starwars.archivum.wiki/article/Battlefront:_Twilight_Company"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "rebellioncomic",
+  "works": [
+   "legends: Rebellion (2 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What Rebel weakness does the sleeper plot aim to exploit?",
+    "c": [
+     "The fleet's escape and evasion strategies",
+     "Its dependence on the Bothan spy network",
+     "The bacta supply keeping its wounded alive",
+     "The single yard building its fighters"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Wikipedia says Sol's actions revealed the Rebel fleet's location to the Empire; nothing fetched says the sleeper plot targeted 'escape and evasion strategies'.",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Rebellion_(comics)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "unioncomic",
+  "works": [
+   "legends: Union (19 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Who serves as best man?",
+    "c": [
+     "Lando Calrissian",
+     "Han Solo, an old friend",
+     "Wedge Antilles",
+     "Kyle Katarn, Jedi Knight"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "No fetched source names Luke's best man. Han and Wedge organized the bachelor party, so 'Han Solo' as a distractor could be the true best man; needs the comic or a full Wookieepedia summary.",
+      "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsUnion"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "hroutofshadows",
+  "works": [
+   "canon: The High Republic: Out of the Shadows (231 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Which brilliant young inventor assists the Jedi?",
+    "c": [
+     "Avon Starros",
+     "Ram Jomaram",
+     "Bell Zettifar",
+     "Imri Cantaros"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "The Out of the Shadows summary names Senator Ghirra Starros but not Avon Starros; Avon may not appear in this novel (she is from A Test of Courage).",
+      "source": "https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "princessscoundrel",
+  "works": [
+   "canon: The Princess and the Scoundrel (4 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which world's enslaved workers do they end up helping?",
+    "c": [
+     "Madurs, where the Empire is still extracting",
+     "Kashyyyk, where Wookiees are still enslaved by the Empire",
+     "Ryloth, where Twi'leks are enslaved",
+     "Kessel, where prisoners mine spice"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "TV Tropes describes an Imperial mining operation cracking Madurs apart plus local resistance, but no enslaved workers; the stem's 'enslaved workers' is unconfirmed.",
+      "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "rotjnov",
+  "works": [
+   "legends: Return of the Jedi (novelization) (4 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 3,
+    "d": 2,
+    "q": "Which weapon does Luke build in the novel's early chapters?",
+    "c": [
+     "His green-bladed lightsaber",
+     "A modified blaster",
+     "A speeder to reach Jabba's palace",
+     "A droid to sneak into the palace"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Not confirmed the novel shows Luke building his saber in early chapters, and Wikipedia notes the blade is blue (not green) on the cover art; blade colour in the text unverified.",
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "tfanov",
+  "works": [
+   "canon: The Force Awakens (novelization) (34 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "What extra material does the novelization include?",
+    "c": [
+     "Scenes cut from the film, including additional Kylo material",
+     "Chapters told from Captain Phasma's view inside Starkiller Base",
+     "An epilogue following Poe and Finn on their first mission",
+     "A closing scene in which Luke agrees to train Rey on Ahch-To"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Wikipedia's list of added scenes (Whills prologue, Leia exposition, Poe leaving Jakku, Unkar Plutt on Takodana) mentions no extra Kylo material.",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Awakens_(novel)"
+     }
+    ]
+   }
+  ]
+ }
+]

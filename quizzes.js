@@ -6422,7 +6422,7 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "Which former Rebel pilot is a central hero, searching for her missing husband?",
+   "q": "Which former Rebel pilot is a central hero, returning to her homeworld to reunite with her son?",
    "c": [
     "Norra Wexley",
     "Hera Syndulla",
@@ -9415,7 +9415,7 @@ window.SWQUIZ = {
    "c": [
     "Their route-finding business failed and creditors seized everything",
     "Empress Teta's magistrates seized their ship for running contraband",
-    "They owed a Hutt syndicate more than any salvage run could cover",
+    "A Jedi tribunal had ordered them out of the Republic",
     "A killing on Cinnagar left them running from Teta's guard"
    ],
    "a": 0
@@ -10801,9 +10801,9 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "What does Besany's Treasury digging reveal about the Republic's plans?",
+   "q": "What does Besany's Treasury digging reveal about how the Republic treats its clones?",
    "c": [
-    "There is no demobilization plan for the clones",
+    "Clones too costly to save are left to die",
     "A secret pension fund set up for veterans",
     "Kamino's second army hidden in the budget",
     "Dooku's personal accounts frozen by Senate auditors"
@@ -14420,7 +14420,7 @@ window.SWQUIZ = {
    "d": 4,
    "q": "What brief almost-life does the middle of Rebel Rising give Jyn Erso?",
    "c": [
-    "A home and first love on the planet Skuhl",
+    "A home and a romance on the planet Skuhl",
     "A quiet farm on Lah'mu with her mother's kin",
     "An Imperial school place under a borrowed name",
     "A quiet post in an Imperial records office"
@@ -16658,7 +16658,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Which exiled Je'daii, half-mad with visions of a weapon, makes common cause with Xesh?",
+   "q": "Which Je'daii, exiled to Bogan for his madness, shares Xesh's vision?",
    "c": [
     "Daegen Lok",
     "Ters Sendon",
@@ -21979,12 +21979,12 @@ window.SWQUIZ = {
   },
   {
    "d": 1,
-   "q": "Which Yuuzhan Vong executor does Han hunt?",
+   "q": "Which former smuggling associate turned Peace Brigade leader does Han hunt?",
    "c": [
-    "Nom Anor",
-    "Tsavong Lah",
-    "Shimrra",
-    "Onimi"
+    "Reck Desh",
+    "Talon Karrde",
+    "Lando Calrissian",
+    "Boba Fett"
    ],
    "a": 0
   },
@@ -22596,10 +22596,10 @@ window.SWQUIZ = {
    "d": 4,
    "q": "Why must Borleias be abandoned even in victory?",
    "c": [
-    "It was always a feint",
+    "The Vong will return in overwhelming force",
     "It is destroyed",
     "The fleet mutinies",
-    "The Vong outnumber them"
+    "Imperial Remnant forces claim the world"
    ],
    "a": 0
   },
@@ -23356,12 +23356,12 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "What has Ben begun quietly doing?",
+   "q": "How does Ben help Luke through his grief over Mara?",
    "c": [
-    "Investigating who really killed his mother",
-    "Passing GAG intelligence to the Hapans",
-    "Taking quiet lessons from Lumiya",
-    "Planning to resign from the GAG in secret"
+    "Advises him to let go of his attachment",
+    "Urges him to hunt Alema Rar alone",
+    "Tells him to rejoin Jacen at the GAG",
+    "Asks him to abandon the Jedi Order"
    ],
    "a": 0
   },
@@ -25888,9 +25888,9 @@ window.SWQUIZ = {
  "vadercomic": [
   {
    "d": 1,
-   "q": "Which era do Marvel's Darth Vader series cover?",
+   "q": "Which era does Marvel's Darth Vader: Dark Lord of the Sith series pick up in?",
    "c": [
-    "The years around and after A New Hope",
+    "Right after Revenge of the Sith",
     "The Clone Wars, Geonosis to Utapau",
     "The High Republic, centuries earlier",
     "The New Republic era after Endor"
@@ -26123,7 +26123,7 @@ window.SWQUIZ = {
   },
   {
    "d": 1,
-   "q": "What event begins her fall?",
+   "q": "What event finally pushes her to choose the dark side?",
    "c": [
     "Order 66 and the massacre of everyone she knew",
     "Her master's death on Christophsis during the war",
@@ -27054,7 +27054,7 @@ window.SWQUIZ = {
    "d": 3,
    "q": "What is Chalis's particular expertise?",
    "c": [
-    "Imperial economics",
+    "Imperial logistics",
     "Fleet tactics",
     "Cloning",
     "Espionage"
@@ -28431,7 +28431,7 @@ window.SWQUIZ = {
    "d": 4,
    "q": "What Rebel weakness does the sleeper plot aim to exploit?",
    "c": [
-    "The fleet's escape and evasion strategies",
+    "Their trust in a comrade they thought loyal",
     "Its dependence on the Bothan spy network",
     "The bacta supply keeping its wounded alive",
     "The single yard building its fighters"
@@ -32206,7 +32206,7 @@ window.SWQUIZ = {
    "d": 3,
    "q": "What does that spice do to Force-sensitives?",
    "c": [
-    "Amplifies their power at ruinous cost",
+    "Drives them into uncontrollable rage",
     "Severs their connection to the Force",
     "Turns their visions into Sith nightmares",
     "Hides them from other Force users"
@@ -34132,7 +34132,7 @@ window.SWQUIZ = {
    "d": 4,
    "q": "Which agents does Qi'ra deploy against her enemies?",
    "c": [
-    "A network of Archivists and hired knives",
+    "The Knights of Ren and the poisoner Ochi",
     "Death Watch exiles and Mandalorian guns",
     "Black Sun's vigos and their assassins",
     "Pyke chemists and Nightsister spies"
@@ -34154,7 +34154,7 @@ window.SWQUIZ = {
    "d": 5,
    "q": "Why does Qi'ra believe the Sith can be beaten now?",
    "c": [
-    "Their attention is on the Rebellion, not their own shadows",
+    "Maul taught her how, and the Fermata Cage can trap them",
     "Crimson Dawn's fleet now outguns anything the Empire can send",
     "She has the Rebel fleet promised to her by Leia herself",
     "Vader's injuries have left him unable to answer a real attack"
@@ -34343,7 +34343,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which world's enslaved workers do they end up helping?",
+   "q": "Which world do they end up saving from an Imperial mining operation?",
    "c": [
     "Madurs, where the Empire is still extracting",
     "Kashyyyk, where Wookiees are still enslaved by the Empire",

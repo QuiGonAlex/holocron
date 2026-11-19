@@ -612,3 +612,92 @@ empireatwar[7]  WRONG
     Wikipedia Empire at War: Rebels 'steal most of the tech using the Droid Duo' while the Empire advances technology through missions; the Death Star and Vader units belong to the Empire. No fetched page describes a 'raid and hide' mechanic. Key reworded to stealing technology.
     https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War
 2026-11-19 audit-28 reviewer  lotfinferno[7], hrmidnight[5]  agent rewrites named sibling answers (Kashyyyk, Corellia); reworded
+agentschaos1[1]  FALSE_STEM
+    q: Which Yuuzhan Vong executor does Han hunt?
+    -> Which former smuggling associate turned Peace Brigade leader does Han hunt?
+    c: Nom Anor | Tsavong Lah | Shimrra | Onimi
+    -> Reck Desh | Talon Karrde | Lando Calrissian | Boba Fett   (answer slot 0)
+    Mynock Manor says Han is 're-joining the search for Reck Desh'; Wikipedia-derived plot summary says Han and Roa track Desh to the Jubilee Wheel and Bilbringi. Archivum's Reck Desh article calls him a human smuggler who led the Peace Brigade (Vong sympathizers), not a Vong executor. Nom Anor appears at Bilbringi (Archivum Nom Anor article) but nothing says Han hunts him. So 'Yuuzhan Vong executor' and the keyed Nom Anor are false; the fix keys Reck Desh. Note he is obscure for d1; caller may prefer to retire the question.
+    https://mynockmanor.com/legendary-adventures-new-jedi-order-agents-of-chaos-heros-trial
+inquisitorred[1]  FALSE_STEM
+    q: What event begins her fall?
+    -> What event finally pushes her to choose the dark side?
+    Slashfilm review: her disillusionment builds over time and 'the decisive moment comes when Darth Sidious gives her a choice during Order 66'. Archivum summary says her doubts grow through the Clone Wars. So Order 66 is the culminating event, not the event that 'begins' her fall; the stem is reworded and the keyed answer stays. Archivum's Iskat page puts the Frong mission (clones turning on Jedi) just before her recruitment, so 'massacre of everyone she knew' is loosely supported.
+    https://slashfilm.com/1342261/star-wars-inquisitor-rise-of-the-red-blade-review
+scourge[4]  WRONG
+    c: Amplifies their power at ruinous cost | Severs their connection to the Force | Turns their visions into Sith nightmares | Hides them from other Force users
+    -> Drives them into uncontrollable rage | Severs their connection to the Force | Turns their visions into Sith nightmares | Hides them from other Force users   (answer slot 0)
+    TV Tropes and AllTheTropes give Tempest's main effect as drug-induced, unstoppable rage; Jedi apprentice Toro Irana is overcome by sudden rage and falls forty stories. Archivum's Toro Irana article says the substance drove him insane. No fetched page says it amplifies Force power. Keyed answer replaced with the documented effect.
+    https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsScourge
+warbountyhunters[6]  WRONG
+    c: A network of Archivists and hired knives | Death Watch exiles and Mandalorian guns | Black Sun's vigos and their assassins | Pyke chemists and Nightsister spies
+    -> The Knights of Ren and the poisoner Ochi | Death Watch exiles and Mandalorian guns | Black Sun's vigos and their assassins | Pyke chemists and Nightsister spies   (answer slot 0)
+    Archivum's Qi'ra article says Madelin Sun is the only Archivist the text names; the agents she deploys include the Knights of Ren (recruited to steal the Screaming Key and later open the Cage) and Ochi of Bestoon (poison assassin sent to kill the Royal Guard). No 'network of Archivists'. Keyed answer replaced with documented agents.
+    https://starwars.archivum.wiki/article/Qi%27ra
+warbountyhunters[8]  WRONG
+    c: Their attention is on the Rebellion, not their own shadows | Crimson Dawn's fleet now outguns anything the Empire can send | She has the Rebel fleet promised to her by Leia herself | Vader's injuries have left him unable to answer a real attack
+    -> Maul taught her how, and the Fermata Cage can trap them | Crimson Dawn's fleet now outguns anything the Empire can send | She has the Rebel fleet promised to her by Leia herself | Vader's injuries have left him unable to answer a real attack   (answer slot 0)
+    Archivum's Qi'ra article gives her confidence as Maul's teaching (the Rule of Two and how to combat Sith) and the Fermata Cage, which she planned to use to lock both Sith inside, 'succeed[ing] where he had failed'. Nothing says the Sith are distracted by the Rebellion. Keyed answer replaced.
+    https://starwars.archivum.wiki/article/Qi%27ra
+aftermath[2]  FALSE_STEM
+    q: Which former Rebel pilot is a central hero, searching for her missing husband?
+    -> Which former Rebel pilot is a central hero, returning to Akiva to reunite with her son?
+    Archivum's Aftermath (novel) article says Norra returns to Akiva to reunite with her son Temmin and never mentions a husband. Wikipedia's Aftermath trilogy page says Brentin first appears in Life Debt. The 'searching for her missing husband' premise is false for this book; reworded to the true premise with the same answer.
+    https://en.wikipedia.org/wiki/Star_Wars:_Aftermath_trilogy
+goldenage[9]  AMBIGUOUS
+    c: Their route-finding business failed and creditors seized everything | Empress Teta's magistrates seized their ship for running contraband | They owed a Hutt syndicate more than any salvage run could cover | A killing on Cinnagar left them running from Teta's guard
+    -> Their route-finding business failed and creditors seized everything | Empress Teta's magistrates seized their ship for running contraband | A Jedi tribunal had ordered them out of the Republic | A killing on Cinnagar left them running from Teta's guard   (answer slot 0)
+    Archivum's Gav Daragon article: the siblings struggled as hyperspace explorers and built debts to creditors including the Hutt Aarrba, who held the Starbreaker 12 as collateral; Ssk Kahorr sent assassins after the failed Goluud Corridor run. That supports the keyed answer, but 'They owed a Hutt syndicate more than any salvage run could cover' is also essentially true (Aarrba is a Hutt per Wikipedia), so that distractor is replaced with a clearly false one.
+    https://starwars.archivum.wiki/article/Gav_Daragon
+truecolors[3]  WRONG
+    q: What does Besany's Treasury digging reveal about the Republic's plans?
+    -> What does Besany's Treasury digging reveal about how the Republic treats its clones?
+    c: There is no demobilization plan for the clones | A secret pension fund set up for veterans | Kamino's second army hidden in the budget | Dooku's personal accounts frozen by Senate auditors
+    -> Clones too costly to save are left to die | A secret pension fund set up for veterans | Kamino's second army hidden in the budget | Dooku's personal accounts frozen by Senate auditors   (answer slot 0)
+    Archivum's True Colors article says Besany discovers 'clones deemed too difficult or costly to save are left to die' and that care goes to clones who can quickly return to combat; it says nothing about a missing demobilization plan. The Clone Retirement Fund is something Vau funds with stolen money, not a Republic fund. Archivum's Besany Wennen page confirms she gave Skirata her Treasury codes. Keyed answer replaced.
+    https://starwars.archivum.wiki/article/Republic_Commando:_True_Colors
+rebelrising[6]  WRONG
+    c: A home and first love on the planet Skuhl | A quiet farm on Lah'mu with her mother's kin | An Imperial school place under a borrowed name | A quiet post in an Imperial records office
+    -> A home and a romance on the planet Skuhl | A quiet farm on Lah'mu with her mother's kin | An Imperial school place under a borrowed name | A quiet post in an Imperial records office   (answer slot 0)
+    Archivum's Hadder Ponta article says Jyn lived with Hadder and his mother Akshaya on Skuhl, 'a mutual affection began to develop', and they kissed and began a relationship; Hadder and his mother died when their ship was shot down. It does not say 'first love', so that word is dropped; the rest holds.
+    https://starwars.archivum.wiki/article/Hadder_Ponta
+forcestorm[6]  FALSE_STEM
+    q: Which exiled Je'daii, half-mad with visions of a weapon, makes common cause with Xesh?
+    -> Which Je'daii, exiled to Bogan for his madness, shares Xesh's vision?
+    Archivum's Force Storm article says Daegen Lok was exiled to Bogan for seven years for his descent into madness and shares Xesh's vision, with no alliance described. Archivum's Prisoner of Bogan article says Lok frees Xesh and they escape together in that second arc. The alliance belongs to the next arc, so the stem is reworded to what happens in Force Storm.
+    https://starwars.archivum.wiki/article/Star_Wars:_Dawn_of_the_Jedi:_Force_Storm
+lotffury[4]  FALSE_STEM
+    q: What has Ben begun quietly doing?
+    -> How does Ben help Luke through his grief over Mara?
+    c: Investigating who really killed his mother | Passing GAG intelligence to the Hapans | Taking quiet lessons from Lumiya | Planning to resign from the GAG in secret
+    -> Advises him to let go of his attachment | Urges him to hunt Alema Rar alone | Tells him to rejoin Jacen at the GAG | Asks him to abandon the Jedi Order   (answer slot 0)
+    Archivum's Fury article says Ben advises Luke to confront his feelings over Mara and let go of attachment; Mynock Manor says Ben isn't investigating her murder in Fury and Luke begins training him hands-on. Archivum's Inferno article places Ben's investigation of Mara's killing in that earlier book. The keyed premise belongs to Inferno, so the question is rewritten around what Fury shows. Distractors are invented and unsupported but not matching any summary.
+    https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Fury
+rebelstand[6]  WRONG
+    c: It was always a feint | It is destroyed | The fleet mutinies | The Vong outnumber them
+    -> The Vong will return in overwhelming force | It is destroyed | The fleet mutinies | Imperial Remnant forces claim the world   (answer slot 0)
+    Archivum's Battle of Borleias article: Antilles expected the Yuuzhan Vong to return with a larger force and could not withstand a full-scale assault, so he chose 'to inflict heavy losses and then retreat'. It never calls the withdrawal a feint. Keyed 'always a feint' is replaced with the stated reason, and the old 'Vong outnumber them' distractor, which was arguably true, is dropped.
+    https://starwars.archivum.wiki/article/Battle_of_Borleias_(Yuuzhan_Vong_War)
+vadercomic[0]  WRONG
+    q: Which era do Marvel's Darth Vader series cover?
+    -> Which era does Marvel's Darth Vader: Dark Lord of the Sith series pick up in?
+    c: The years around and after A New Hope | The Clone Wars, Geonosis to Utapau | The High Republic, centuries earlier | The New Republic era after Endor
+    -> Right after Revenge of the Sith | The Clone Wars, Geonosis to Utapau | The High Republic, centuries earlier | The New Republic era after Endor   (answer slot 0)
+    TV Tropes calls Dark Lord of the Sith (the 2017 series) 'an immediate sequel to Revenge of the Sith'. This catalogue entry is dated 19 BBY, so the keyed 'around and after A New Hope' is false for it (true only of the 2015 and 2020 series). Stem narrowed to this series, keyed answer corrected.
+    https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/DarthVaderDarkLordOfTheSith
+twilightcompany[4]  WRONG
+    c: Imperial economics | Fleet tactics | Cloning | Espionage
+    -> Imperial logistics | Fleet tactics | Cloning | Espionage   (answer slot 0)
+    Archivum's Twilight Company article: Chalis has 'extensive knowledge of the Empire's supply system', trained personally by Count Vidian; it never mentions economics. Keyed wording corrected to 'Imperial logistics'.
+    https://starwars.archivum.wiki/article/Battlefront:_Twilight_Company
+rebellioncomic[7]  WRONG
+    c: The fleet's escape and evasion strategies | Its dependence on the Bothan spy network | The bacta supply keeping its wounded alive | The single yard building its fighters
+    -> Their trust in a comrade they thought loyal | Its dependence on the Bothan spy network | The bacta supply keeping its wounded alive | The single yard building its fighters   (answer slot 0)
+    Archivum's Rebellion #4 article: the Empire wanted Sol to 'transmit the Rebel Fleet's location and eliminate as many rebels as possible'; Star Destroyers then ambushed the fleet. The Rebels' trust in Sol was what was exploited. Nothing mentions escape and evasion strategies. Keyed answer replaced.
+    https://starwars.archivum.wiki/article/Rebellion_4
+princessscoundrel[5]  FALSE_STEM
+    q: Which world's enslaved workers do they end up helping?
+    -> Which world do they end up saving from an Imperial mining operation?
+    TV Tropes: an Imperial mining station is cracking Madurs apart, and Leia's Force summons an Edont that destroys it. Paste Magazine, Laughing Place and Mynock Manor describe Madurs as an ice moon and say nothing about enslaved or forced-labor workers. The 'enslaved workers' premise is unsupported, so the stem is rebuilt around the documented mining operation.
+    https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel
+2026-11-19 audit-28 reviewer  aftermath[2]  stem no longer names Akiva, aftermath[3]'s answer
