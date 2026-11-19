@@ -1,0 +1,56 @@
+{
+ "rots": {
+  "6": {
+   "c": [
+    "Mace Windu",
+    "Ki-Adi-Mundi",
+    "Plo Koon",
+    "Shaak Ti"
+   ]
+  }
+ },
+ "andor": {
+  "6": {
+   "q": "What is the name of Cassian's adopted home world, whose people rise up at a funeral?"
+  }
+ },
+ "badbatch": {
+  "7": {
+   "c": [
+    "Fennec Shand",
+    "Boba Fett",
+    "Aurra Sing",
+    "Bossk"
+   ]
+  }
+ },
+ "revan": {
+  "5": {
+   "q": "Which Jedi, known as the Exile, joins Revan's quest?"
+  },
+  "8": {
+   "q": "Revan is captured and imprisoned by the Sith Emperor, who goes by what name?"
+  }
+ },
+ "tfu": {
+  "5": {
+   "q": "Which former Jedi General, blinded in their duel, does Starkiller hunt early on?"
+  }
+ },
+ "ijedi": {
+  "7": {
+   "q": "The pirate leader, a self-declared Imperial Moff, is named?"
+  }
+ },
+ "traitor": {
+  "4": {
+   "c": [
+    "The years just before the Clone Wars",
+    "The final months of the Clone Wars",
+    "The early years of the Rebellion",
+    "The Great Sith War, millennia earlier"
+   ],
+   "keepAnswerText": true
+  }
+ }
+}

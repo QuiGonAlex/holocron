@@ -421,9 +421,9 @@ window.SWQUIZ = {
    "q": "Which Jedi Master confronts Palpatine in his office and is killed there?",
    "c": [
     "Mace Windu",
-    "Kit Fisto",
+    "Ki-Adi-Mundi",
     "Plo Koon",
-    "Saesee Tiin"
+    "Shaak Ti"
    ],
    "a": 0
   },
@@ -1874,7 +1874,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "What is the name of Cassian's home world, whose people rise up at a funeral?",
+   "q": "What is the name of Cassian's adopted home world, whose people rise up at a funeral?",
    "c": [
     "Ferrix",
     "Kenari",
@@ -2000,7 +2000,7 @@ window.SWQUIZ = {
    "q": "Which bounty hunter is repeatedly hired to capture Omega?",
    "c": [
     "Fennec Shand",
-    "Cad Bane",
+    "Boba Fett",
     "Aurra Sing",
     "Bossk"
    ],
@@ -3207,7 +3207,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which fellow former-Sith ally (the Exile) joins Revan's quest?",
+   "q": "Which Jedi, known as the Exile, joins Revan's quest?",
    "c": [
     "Meetra Surik",
     "Bastila Shan",
@@ -3240,7 +3240,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Revan is captured and drained for centuries by the Sith Emperor, whose true name is?",
+   "q": "Revan is captured and imprisoned by the Sith Emperor, who goes by what name?",
    "c": [
     "Vitiate",
     "Naga Sadow",
@@ -3991,7 +3991,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which blind former Jedi General does Starkiller hunt early on?",
+   "q": "Which former Jedi General, blinded in their duel, does Starkiller hunt early on?",
    "c": [
     "Rahm Kota",
     "Roan Shryne",
@@ -4573,7 +4573,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "The pirate leader, a former noblewoman with Force ability, is named?",
+   "q": "The pirate leader, a self-declared Imperial Moff, is named?",
    "c": [
     "Leonia Tavira",
     "Ysanne Isard",
@@ -4878,7 +4878,7 @@ window.SWQUIZ = {
    "d": 3,
    "q": "Vergere had been missing as a Jedi since roughly which era?",
    "c": [
-    "The decades before the Clone Wars",
+    "The years just before the Clone Wars",
     "The final months of the Clone Wars",
     "The early years of the Rebellion",
     "The Great Sith War, millennia earlier"

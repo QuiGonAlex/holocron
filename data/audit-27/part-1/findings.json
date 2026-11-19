@@ -1,0 +1,2375 @@
+[
+ {
+  "qid": "anh",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "anh",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "anh",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "anh",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "anh",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "anh",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "anh",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "anh",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "anh",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "anh",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hte",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hte",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hte",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hte",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hte",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hte",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hte",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hte",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hte",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hte",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "esb",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "esb",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "esb",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "esb",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "esb",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "esb",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "esb",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "esb",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "esb",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "esb",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rots",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 6,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "Mace Windu",
+    "Ki-Adi-Mundi",
+    "Plo Koon",
+    "Shaak Ti"
+   ]
+  },
+  "finding": "Kit Fisto and Saesee Tiin (two of the distractors) also went with Windu to arrest Palpatine and were killed in his office, so three choices fit the stem. Replaced them with Jedi who did not die there.",
+  "source": "https://starwars.fandom.com/wiki/Kit_Fisto"
+ },
+ {
+  "qid": "rots",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_–_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "kotor",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "kotor",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "kotor",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "kotor",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "kotor",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "kotor",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "kotor",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "kotor",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "kotor",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "kotor",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tpm",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tpm",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tpm",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tpm",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tpm",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tpm",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tpm",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tpm",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tpm",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tpm",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "aotc",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "aotc",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "aotc",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "aotc",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "aotc",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "aotc",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "aotc",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "aotc",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "aotc",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "aotc",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rotj",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rotj",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rotj",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rotj",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rotj",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rotj",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rotj",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rotj",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rotj",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rotj",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfa",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfa",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfa",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfa",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfa",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfa",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfa",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfa",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfa",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfa",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlj",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlj",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlj",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlj",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlj",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlj",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlj",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlj",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlj",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlj",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tros",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tros",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tros",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tros",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tros",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tros",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tros",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tros",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tros",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tros",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rogueone",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rogueone",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rogueone",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rogueone",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rogueone",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rogueone",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rogueone",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rogueone",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rogueone",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rogueone",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "solo",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "solo",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "solo",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "solo",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "solo",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "solo",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "solo",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "solo",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "solo",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "solo",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "clonewars",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "clonewars",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "clonewars",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "clonewars",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "clonewars",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "clonewars",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "clonewars",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "clonewars",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "clonewars",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "clonewars",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rebels",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rebels",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rebels",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rebels",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rebels",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rebels",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rebels",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rebels",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rebels",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "rebels",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "andor",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Cassian_Andor"
+ },
+ {
+  "qid": "andor",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Cassian_Andor"
+ },
+ {
+  "qid": "andor",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Cassian_Andor"
+ },
+ {
+  "qid": "andor",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Cassian_Andor"
+ },
+ {
+  "qid": "andor",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Cassian_Andor"
+ },
+ {
+  "qid": "andor",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Cassian_Andor"
+ },
+ {
+  "qid": "andor",
+  "i": 6,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "q": "What is the name of Cassian's adopted home world, whose people rise up at a funeral?"
+  },
+  "finding": "Cassian was born on Kenari (a distractor), and his falsified papers list Fest (another distractor); Ferrix is his adoptive home. Stem now says \"adopted home world\" so only Ferrix fits.",
+  "source": "https://en.wikipedia.org/wiki/Cassian_Andor"
+ },
+ {
+  "qid": "andor",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Cassian_Andor"
+ },
+ {
+  "qid": "andor",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Cassian_Andor"
+ },
+ {
+  "qid": "andor",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Cassian_Andor"
+ },
+ {
+  "qid": "badbatch",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "badbatch",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "badbatch",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "badbatch",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "badbatch",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "badbatch",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "badbatch",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "badbatch",
+  "i": 7,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "Fennec Shand",
+    "Boba Fett",
+    "Aurra Sing",
+    "Bossk"
+   ]
+  },
+  "finding": "Cad Bane (a distractor) was hired by the Kaminoans via Lama Su to capture Omega in \"Bounty Lost\", just as Nala Se hired Fennec Shand. Replaced Cad Bane with Boba Fett.",
+  "source": "https://starwars.archivum.wiki/article/Bounty_Lost"
+ },
+ {
+  "qid": "badbatch",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "badbatch",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "obiwan",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "obiwan",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "obiwan",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "obiwan",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "obiwan",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "obiwan",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "obiwan",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "obiwan",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "obiwan",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "obiwan",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "survivor",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "dfr",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "dfr",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "dfr",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "dfr",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "dfr",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "dfr",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "dfr",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "dfr",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "dfr",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "dfr",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlc",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlc",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlc",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlc",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlc",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlc",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlc",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlc",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlc",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tlc",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "shadows",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "shadows",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "shadows",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "shadows",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "shadows",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "shadows",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "shadows",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "shadows",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "shadows",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "shadows",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "plagueis",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "plagueis",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "plagueis",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "plagueis",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "plagueis",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "plagueis",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "plagueis",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "plagueis",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "plagueis",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "plagueis",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "banepath",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "banepath",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "banepath",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "banepath",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "banepath",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "banepath",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "banepath",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "banepath",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "banepath",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "banepath",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "revan",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "revan",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "revan",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "revan",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "revan",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "revan",
+  "i": 5,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which Jedi, known as the Exile, joins Revan's quest?"
+  },
+  "finding": "Stem calls the Exile a \"fellow former-Sith\"; Meetra Surik never became Sith. She was a Jedi exiled for following Revan to war and was the only one under him who turned away from the dark side.",
+  "source": "https://starwars.fandom.com/wiki/Meetra_Surik"
+ },
+ {
+  "qid": "revan",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "revan",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "revan",
+  "i": 8,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Revan is captured and imprisoned by the Sith Emperor, who goes by what name?"
+  },
+  "finding": "Vitiate is not the Emperor's \"true name\": he was Tenebrae before he became Vitiate (\"Tenebrae becomes Vitiate, becomes Emperor of the Sith\"). Keyed answer stays, stem reworded.",
+  "source": "https://vulkk.com/2017/07/01/swtor-history-archives-legend-vitiate-tenebrae-aka-valkorion/"
+ },
+ {
+  "qid": "revan",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "maulsh",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "maulsh",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "maulsh",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "maulsh",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "maulsh",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "maulsh",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "maulsh",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "maulsh",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "maulsh",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "maulsh",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "outbound",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "outbound",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "outbound",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "outbound",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "outbound",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "outbound",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "outbound",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "outbound",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "outbound",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "outbound",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Shatterpoint_(novel)"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Shatterpoint_(novel)"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Shatterpoint_(novel)"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Shatterpoint_(novel)"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Shatterpoint_(novel)"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Shatterpoint_(novel)"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Shatterpoint_(novel)"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Shatterpoint_(novel)"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Shatterpoint_(novel)"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Shatterpoint_(novel)"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "darklord",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "darklord",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "darklord",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "darklord",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "darklord",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "darklord",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "darklord",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "darklord",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "darklord",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "darklord",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfu",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfu",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfu",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfu",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfu",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfu",
+  "i": 5,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which former Jedi General, blinded in their duel, does Starkiller hunt early on?"
+  },
+  "finding": "Rahm Kota was not blind when the apprentice hunted him; he was blinded during their duel at the TIE facility over Nar Shaddaa.",
+  "source": "https://starwars.fandom.com/wiki/Rahm_Kota"
+ },
+ {
+  "qid": "tfu",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfu",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfu",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "tfu",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 6,
+  "verdict": "UNVERIFIED"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "splinter",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "splinter",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "splinter",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "splinter",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "splinter",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "splinter",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "splinter",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "splinter",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "splinter",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "splinter",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "bakura",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "bakura",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "bakura",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "bakura",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "bakura",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "bakura",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "bakura",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "bakura",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "bakura",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "bakura",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "courtship",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "courtship",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "courtship",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "courtship",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "courtship",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "courtship",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "courtship",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "courtship",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "courtship",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "courtship",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ijedi",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ijedi",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ijedi",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ijedi",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ijedi",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ijedi",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ijedi",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ijedi",
+  "i": 7,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "The pirate leader, a self-declared Imperial Moff, is named?"
+  },
+  "finding": "Stem calls Leonia Tavira \"a former noblewoman with Force ability\". Per Wookieepedia she was born in poverty on Eiattu 6, declared herself Moff after her husband, and is not described as Force-sensitive.",
+  "source": "https://starwars.fandom.com/wiki/Leonia_Tavira"
+ },
+ {
+  "qid": "ijedi",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "ijedi",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 1,
+  "verdict": "UNVERIFIED",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Search"
+ },
+ {
+  "qid": "starbystar",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "starbystar",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "starbystar",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "starbystar",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "starbystar",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "starbystar",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "starbystar",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "starbystar",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "starbystar",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "starbystar",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "traitor",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "traitor",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "traitor",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "traitor",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "traitor",
+  "i": 4,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "The years just before the Clone Wars",
+    "The final months of the Clone Wars",
+    "The early years of the Rebellion",
+    "The Great Sith War, millennia earlier"
+   ]
+  },
+  "finding": "Vergere disappeared in 30 BBY on the Zonama Sekot mission, about 8 years before the Clone Wars (22 BBY), not \"decades\" before. Rewrote the keyed choice.",
+  "source": "https://starwars.fandom.com/wiki/Vergere"
+ },
+ {
+  "qid": "traitor",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "traitor",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "traitor",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "traitor",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "traitor",
+  "i": 9,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 0,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 1,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 2,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 3,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 4,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 5,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 6,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 7,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 8,
+  "verdict": "OK"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 9,
+  "verdict": "OK"
+ }
+]

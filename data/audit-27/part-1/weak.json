@@ -1,0 +1,38 @@
+[
+ {
+  "qid": "labyrinth",
+  "i": 9,
+  "why": "Keyed answer says the title alludes to the Jedi descending into Coruscant's underworld, but the Wookieepedia summary only ties the title to a Yoda quote calling the war itself a labyrinth of evil.",
+  "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 8,
+  "why": "Sora Bulq does not appear in the Labyrinth of Evil summary; the question may be about the era rather than the novel, and could not be confirmed for this book.",
+  "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 8,
+  "why": "Keyed answer says the jungle is lethal mainly from fungal hazards; the Wookieepedia summary names wasp larvae in thyssel bark and gunship attacks, never fungus.",
+  "source": "https://starwars.fandom.com/wiki/Shatterpoint_(novel)"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 9,
+  "why": "Wookieepedia says Mace keeps a journal during the mission but not that much of the novel is presented as his journal; \"much of\" may overstate it.",
+  "source": "https://starwars.fandom.com/wiki/Shatterpoint_(novel)"
+ },
+ {
+  "qid": "andor",
+  "i": 2,
+  "why": "Axis is the ISB codename for Luthen, not an alias he uses to recruit Cassian, and some commentary suggests Kleya is the real Axis; the stem wording is loose though Luthen is the only fitting choice.",
+  "source": "https://dorksideoftheforce.com/2022/11/19/andor-is-kleya-the-real-axis"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 1,
+  "why": "Wikipedia summary of Jedi Search does not name the academy site; Yavin 4 may only be chosen or established in the following book, Dark Apprentice.",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Search"
+ }
+]
