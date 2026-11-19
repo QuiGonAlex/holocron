@@ -231,14 +231,52 @@ continuity), 111 weak in the new `data/source-weak.json`.
 - FFG's site now redirects every product page to its homepage;
   penguin.com.au, insighteditions.com and youtini.com load reliably.
 
+## Audit-27: the quiz factual pass (2026-11-18)
+
+All 3,540 questions had one adversarial pass, fanned out to eight agents
+under `data/audit-27/BRIEF.md` (copied from `/home/claude/audit27`), each
+batch hand-reviewed with `review.js` before `patch-quiz` applied it.
+**78 questions fixed** (wrong keys, false stems, near-true distractors,
+one truncated key, one stem that leaned on its neighbour); every fix is
+in `data/quiz-verify.log` with its source. 2,757 confirmed against a
+fetched page, 716 unverified (the pages did not cover the detail; mostly
+"what does the work argue" questions and small facts), 117 doubts in
+`data/audit-27/part-N/weak.json`. There is no quiz weak ledger yet: the
+doubts live only there.
+
+- **Part 1's first pass rated OKs from memory** (26 fetches for 450
+  questions). Its 8 fixes stand, but the bank set was re-run under the
+  stricter standard as `part-1b` (Sonnet): 429 OK, 21 unverified, no new
+  fixes. Part 6 admits nine OKs lean partly on memory; they are named in
+  its commit message.
+- **Thinnest fixes:** princessscoundrel[3] (C-3PO officiates; TV Tropes
+  only), talesgalaxysedge[7] (Yoda; one cited article title),
+  trialsjedi[5] (a truncated key completed as "offensive").
+- **Overruled:** agentschaos1[1] (part 5): an absence from a plot summary
+  is not proof the keyed answer is wrong.
+- **Catalogue error found by the quiz pass:** Riptide was dated 44 ABY;
+  two sources give 41 ABY. Re-dated and reordered after Crosscurrent.
+- **Leaks:** four fixes named a sibling question's answer; three were
+  reworded back ("the castaways", "his mentor", "his attack"), and
+  hrquesthidden[3] was kept because the stand-alone rule outranks the
+  leak measure. leakcheck sits at 298 against a ceiling of 300: the next
+  stem rewrite that names a sibling answer will need the same care.
+- **Doubts worth a human look first:** ultimatesw[1] (archivum says the
+  book is chronological, which would make the key wrong), battlescars[8],
+  booksith[8], unioncomic[4] (Luke's best man), scourge[3-4] (Tempest vs
+  Scourge spice), eov2[7] ("occupied" Coruscant), twilightcompany[4]
+  (logistics vs economics).
+- **Sources:** Wookieepedia often fails with client errors; the
+  starwars.archivum.wiki mirror, Wikipedia and TV Tropes load reliably.
+
 ## Next, in priority order
 
 1. **Decide Friends Like These** (2016 or 2017) and the Live-Action
    Adventures `system` field; both need Alex.
 2. ~~Sourcebooks full pass~~ done at audit-26. The 111 weak records are
    the residue: unconfirmed details and month-level date splits.
-3. **Quiz factual pass at scale** — a 30-question sample found 3 defects
-   (~10%) across 3,540 questions.
+3. ~~Quiz factual pass~~ done at audit-27. Next: settle the doubts listed
+   there, then give the 716 unverified a second, narrower pass.
 4. **Flow node prose** — 22 nodes, never audited.
 5. **Catalogue *Hiding from the Dark*** the moment a year is pinned (Alex
    chose to wait; evidence staged in `data/forthcoming.json`), then Edge of
@@ -249,5 +287,5 @@ continuity), 111 weak in the new `data/source-weak.json`.
 8. **`aeta` expiries**: the X-Wing pair is done. Choices of One is due
    2026-11-24 (expected to become `elc`); the three original-trilogy
    novelizations are due 2027-02-02.
-9. Opportunistically: drive leakcheck's 296 down; trim the 53 over-210
+9. Opportunistically: drive leakcheck's 298 down; trim the 53 over-210
    synopses; the other Legends comic runs at arc level.
