@@ -2300,7 +2300,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Who is the former Jedi captain who mentors Cal aboard the Mantis?",
+   "q": "Who is the former Jedi Knight who mentors Cal aboard the Mantis?",
    "c": [
     "Cere Junda",
     "Greez Dritus",
@@ -3811,11 +3811,11 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "The title alludes to the Jedi descending into what?",
+   "q": "The title echoes Yoda's verdict on what?",
    "c": [
+    "The war itself",
     "Coruscant's underworld",
-    "The Geonosis catacombs",
-    "The Death Star",
+    "The Jedi Temple archives",
     "Mustafar's mines"
    ],
    "a": 0

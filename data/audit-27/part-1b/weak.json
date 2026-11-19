@@ -1,0 +1,68 @@
+[
+ {
+  "qid": "labyrinth",
+  "i": 9,
+  "why": "Keyed 'Coruscant's underworld' is the premise that the title alludes to the Jedi descending into it, but Wookieepedia says the title comes from Yoda's line 'A labyrinth of evil, this war has become'. Stem may be inventing an allusion; consider rewording.",
+  "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 8,
+  "why": "Sora Bulq as a Dark Acolyte 'in this era' is not found on the Labyrinth of Evil pages; the question may not be about this novel's content at all.",
+  "source": "https://starwars.fandom.com/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 4,
+  "why": "Stem says 'former Jedi captain'. Cere Junda page calls her a former Jedi Knight, not a captain; Greez Dritus is the one called captain of the Stinger Mantis. Keyed answer is right but wording is loose.",
+  "source": "https://starwars.fandom.com/wiki/Cere_Junda"
+ },
+ {
+  "qid": "revan",
+  "i": 8,
+  "why": "Summary says Revan is captured by Nyriss and Scourge on Nathema and later held by the Emperor, so 'captured and imprisoned by the Sith Emperor' is imprecise; Vitiate name unverified on fetched page.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic:_Revan"
+ },
+ {
+  "qid": "courtship",
+  "i": 7,
+  "why": "Stem says Gethzerion is 'imprisoned on the world'; Wookieepedia says Palpatine kept her trapped on Dathomir but she was not held in a prison. Keyed answer fine, wording loose.",
+  "source": "https://starwars.fandom.com/wiki/Gethzerion"
+ },
+ {
+  "qid": "traitor",
+  "i": 4,
+  "why": "Vergere disappeared in 30 BBY per Wookieepedia, about eight years before the Clone Wars start, so 'the years just before the Clone Wars' is loose (marked OK as best-fitting choice).",
+  "source": "https://starwars.fandom.com/wiki/Vergere"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 7,
+  "why": "Fetched pages never state the Wookiee life debt arising from Han's rescue of Chewbacca; Paradise Snare page says that meeting is not depicted there.",
+  "source": "https://en.wikipedia.org/wiki/The_Paradise_Snare"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 7,
+  "why": "Keyed 'entire star, triggering a supernova' marked OK, but the fandom page only says the Sun Crusher can wipe out an entire solar system.",
+  "source": "https://starwars.fandom.com/wiki/Jedi_Search"
+ },
+ {
+  "qid": "shadows",
+  "i": 9,
+  "why": "IG-88 competing with Boba Fett for Han is not stated on the Wikipedia summary, which only says IG-88 leads Dash to Fett.",
+  "source": "https://en.wikipedia.org/wiki/Shadows_of_the_Empire_(novel)"
+ },
+ {
+  "qid": "outbound",
+  "i": 3,
+  "why": "Page gives no Dreadnaught count; keyed 'Six' unverified and the summary mentions a Trade Federation battle fleet instead.",
+  "source": "https://starwars.fandom.com/wiki/Outbound_Flight_(novel)"
+ },
+ {
+  "qid": "tfu",
+  "i": 8,
+  "why": "Wikipedia describes the light-side ending as absorbing lightning aimed at Kota so others escape; keyed answer about 'rebel leaders including Bail Organa' follows the novel and was not directly confirmed.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed"
+ }
+]

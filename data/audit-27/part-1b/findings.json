@@ -1,0 +1,2723 @@
+[
+ {
+  "qid": "anh",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Episode_IV_A_New_Hope"
+ },
+ {
+  "qid": "anh",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Episode_IV_A_New_Hope"
+ },
+ {
+  "qid": "anh",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Episode_IV_A_New_Hope"
+ },
+ {
+  "qid": "anh",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Episode_IV_A_New_Hope"
+ },
+ {
+  "qid": "anh",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Episode_IV_A_New_Hope"
+ },
+ {
+  "qid": "anh",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Episode_IV_A_New_Hope"
+ },
+ {
+  "qid": "anh",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Episode_IV_A_New_Hope"
+ },
+ {
+  "qid": "anh",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/X-34_landspeeder"
+ },
+ {
+  "qid": "anh",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Cell_2187"
+ },
+ {
+  "qid": "anh",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Motti"
+ },
+ {
+  "qid": "hte",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Heir_to_the_Empire"
+ },
+ {
+  "qid": "hte",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Heir_to_the_Empire"
+ },
+ {
+  "qid": "hte",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Talon_Karrde"
+ },
+ {
+  "qid": "hte",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Heir_to_the_Empire"
+ },
+ {
+  "qid": "hte",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Joruus_C'baoth"
+ },
+ {
+  "qid": "hte",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Talon_Karrde"
+ },
+ {
+  "qid": "hte",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ysalamiri"
+ },
+ {
+  "qid": "hte",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Talon_Karrde"
+ },
+ {
+  "qid": "hte",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Mount_Tantiss"
+ },
+ {
+  "qid": "hte",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Joruus_C'baoth"
+ },
+ {
+  "qid": "esb",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back"
+ },
+ {
+  "qid": "esb",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back"
+ },
+ {
+  "qid": "esb",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back"
+ },
+ {
+  "qid": "esb",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back"
+ },
+ {
+  "qid": "esb",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back"
+ },
+ {
+  "qid": "esb",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back"
+ },
+ {
+  "qid": "esb",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back"
+ },
+ {
+  "qid": "esb",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Lando_Calrissian"
+ },
+ {
+  "qid": "esb",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Firmus_Piett"
+ },
+ {
+  "qid": "esb",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back"
+ },
+ {
+  "qid": "rots",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Padm%C3%A9_Amidala"
+ },
+ {
+  "qid": "rots",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "rots",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Cody"
+ },
+ {
+  "qid": "rots",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith"
+ },
+ {
+  "qid": "kotor",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic"
+ },
+ {
+  "qid": "kotor",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic"
+ },
+ {
+  "qid": "kotor",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Mission_Vao"
+ },
+ {
+  "qid": "kotor",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic"
+ },
+ {
+  "qid": "kotor",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic"
+ },
+ {
+  "qid": "kotor",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic"
+ },
+ {
+  "qid": "kotor",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/HK-47"
+ },
+ {
+  "qid": "kotor",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic"
+ },
+ {
+  "qid": "kotor",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic"
+ },
+ {
+  "qid": "kotor",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic"
+ },
+ {
+  "qid": "tpm",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace"
+ },
+ {
+  "qid": "tpm",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace"
+ },
+ {
+  "qid": "tpm",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace"
+ },
+ {
+  "qid": "tpm",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace"
+ },
+ {
+  "qid": "tpm",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace"
+ },
+ {
+  "qid": "tpm",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace"
+ },
+ {
+  "qid": "tpm",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Padm%C3%A9_Amidala"
+ },
+ {
+  "qid": "tpm",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace"
+ },
+ {
+  "qid": "tpm",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace"
+ },
+ {
+  "qid": "tpm",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.com/databank/qui-gons-lightsaber"
+ },
+ {
+  "qid": "aotc",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones"
+ },
+ {
+  "qid": "aotc",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones"
+ },
+ {
+  "qid": "aotc",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones"
+ },
+ {
+  "qid": "aotc",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones"
+ },
+ {
+  "qid": "aotc",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones"
+ },
+ {
+  "qid": "aotc",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones"
+ },
+ {
+  "qid": "aotc",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones"
+ },
+ {
+  "qid": "aotc",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dexter_Jettster"
+ },
+ {
+  "qid": "aotc",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Zam_Wesell"
+ },
+ {
+  "qid": "aotc",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones"
+ },
+ {
+  "qid": "rotj",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi"
+ },
+ {
+  "qid": "rotj",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi"
+ },
+ {
+  "qid": "rotj",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi"
+ },
+ {
+  "qid": "rotj",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi"
+ },
+ {
+  "qid": "rotj",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi"
+ },
+ {
+  "qid": "rotj",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi"
+ },
+ {
+  "qid": "rotj",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi"
+ },
+ {
+  "qid": "rotj",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi"
+ },
+ {
+  "qid": "rotj",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Lando_Calrissian"
+ },
+ {
+  "qid": "rotj",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Nien_Nunb"
+ },
+ {
+  "qid": "tfa",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens"
+ },
+ {
+  "qid": "tfa",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens"
+ },
+ {
+  "qid": "tfa",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens"
+ },
+ {
+  "qid": "tfa",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens"
+ },
+ {
+  "qid": "tfa",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens"
+ },
+ {
+  "qid": "tfa",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens"
+ },
+ {
+  "qid": "tfa",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens"
+ },
+ {
+  "qid": "tfa",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens"
+ },
+ {
+  "qid": "tfa",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens"
+ },
+ {
+  "qid": "tfa",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens"
+ },
+ {
+  "qid": "tlj",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi"
+ },
+ {
+  "qid": "tlj",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi"
+ },
+ {
+  "qid": "tlj",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi"
+ },
+ {
+  "qid": "tlj",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi"
+ },
+ {
+  "qid": "tlj",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi"
+ },
+ {
+  "qid": "tlj",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi"
+ },
+ {
+  "qid": "tlj",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi"
+ },
+ {
+  "qid": "tlj",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi"
+ },
+ {
+  "qid": "tlj",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Last_Jedi"
+ },
+ {
+  "qid": "tlj",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi"
+ },
+ {
+  "qid": "tros",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker"
+ },
+ {
+  "qid": "tros",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker"
+ },
+ {
+  "qid": "tros",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker"
+ },
+ {
+  "qid": "tros",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker"
+ },
+ {
+  "qid": "tros",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker"
+ },
+ {
+  "qid": "tros",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker"
+ },
+ {
+  "qid": "tros",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker"
+ },
+ {
+  "qid": "tros",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker"
+ },
+ {
+  "qid": "tros",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker"
+ },
+ {
+  "qid": "tros",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker"
+ },
+ {
+  "qid": "rogueone",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "rogueone",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "rogueone",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "rogueone",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "rogueone",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "rogueone",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "rogueone",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "rogueone",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "rogueone",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "rogueone",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "solo",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "solo",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "solo",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "solo",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "solo",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "solo",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "solo",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "solo",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "solo",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "solo",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story"
+ },
+ {
+  "qid": "clonewars",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(2008_TV_series)"
+ },
+ {
+  "qid": "clonewars",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(2008_TV_series)"
+ },
+ {
+  "qid": "clonewars",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Rex"
+ },
+ {
+  "qid": "clonewars",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Maul"
+ },
+ {
+  "qid": "clonewars",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Grievous"
+ },
+ {
+  "qid": "clonewars",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Asajj_Ventress"
+ },
+ {
+  "qid": "clonewars",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Barriss_Offee"
+ },
+ {
+  "qid": "clonewars",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Talzin"
+ },
+ {
+  "qid": "clonewars",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Savage_Opress"
+ },
+ {
+  "qid": "clonewars",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Pong_Krell"
+ },
+ {
+  "qid": "rebels",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Rebels"
+ },
+ {
+  "qid": "rebels",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rebels"
+ },
+ {
+  "qid": "rebels",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rebels"
+ },
+ {
+  "qid": "rebels",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Rebels"
+ },
+ {
+  "qid": "rebels",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Rebels"
+ },
+ {
+  "qid": "rebels",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Rebels"
+ },
+ {
+  "qid": "rebels",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rebels"
+ },
+ {
+  "qid": "rebels",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Malachor"
+ },
+ {
+  "qid": "rebels",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rebels"
+ },
+ {
+  "qid": "rebels",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Alexsandr_Kallus"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Mandalorian"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Mandalorian"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Only a reference title ('This Is the Way') seen on Wikipedia; no fetched page describes it as the Mandalorian creed.",
+  "source": "https://en.wikipedia.org/wiki/The_Mandalorian"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Chapter_14:_The_Tragedy"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Cara_Dune"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Greef_Karga"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Moff_Gideon"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Moff_Gideon"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Mandalorian"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Chapter_16:_The_Rescue"
+ },
+ {
+  "qid": "andor",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Andor_(TV_series)"
+ },
+ {
+  "qid": "andor",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Andor_(TV_series)"
+ },
+ {
+  "qid": "andor",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Andor_(TV_series)"
+ },
+ {
+  "qid": "andor",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Andor_(TV_series)"
+ },
+ {
+  "qid": "andor",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Andor_(TV_series)"
+ },
+ {
+  "qid": "andor",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Andor_(TV_series)"
+ },
+ {
+  "qid": "andor",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Andor_(TV_series)"
+ },
+ {
+  "qid": "andor",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Andor_(TV_series)"
+ },
+ {
+  "qid": "andor",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Andor_(TV_series)"
+ },
+ {
+  "qid": "andor",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Andor_(TV_series)"
+ },
+ {
+  "qid": "badbatch",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Bad_Batch"
+ },
+ {
+  "qid": "badbatch",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Bad_Batch"
+ },
+ {
+  "qid": "badbatch",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Bad_Batch"
+ },
+ {
+  "qid": "badbatch",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Bad_Batch"
+ },
+ {
+  "qid": "badbatch",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Bad_Batch"
+ },
+ {
+  "qid": "badbatch",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Bad_Batch"
+ },
+ {
+  "qid": "badbatch",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Bad_Batch"
+ },
+ {
+  "qid": "badbatch",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Bad_Batch"
+ },
+ {
+  "qid": "badbatch",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Bad_Batch"
+ },
+ {
+  "qid": "badbatch",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Bad_Batch"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Ahsoka_Tano"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ahsoka_(TV_series)"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ahsoka_(TV_series)"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ahsoka_(TV_series)"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ahsoka_(TV_series)"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ahsoka_(TV_series)"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ahsoka_(TV_series)"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ahsoka_(TV_series)"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Purrgil"
+ },
+ {
+  "qid": "ahsokatv",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Ahsoka_(TV_series)"
+ },
+ {
+  "qid": "obiwan",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Obi-Wan_Kenobi_(TV_series)"
+ },
+ {
+  "qid": "obiwan",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Obi-Wan_Kenobi_(TV_series)"
+ },
+ {
+  "qid": "obiwan",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Obi-Wan_Kenobi_(TV_series)"
+ },
+ {
+  "qid": "obiwan",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Obi-Wan_Kenobi_(TV_series)"
+ },
+ {
+  "qid": "obiwan",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Obi-Wan_Kenobi_(TV_series)"
+ },
+ {
+  "qid": "obiwan",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Obi-Wan_Kenobi_(TV_series)"
+ },
+ {
+  "qid": "obiwan",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Obi-Wan_Kenobi_(TV_series)"
+ },
+ {
+  "qid": "obiwan",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Obi-Wan_Kenobi_(TV_series)"
+ },
+ {
+  "qid": "obiwan",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Obi-Wan_Kenobi_(TV_series)"
+ },
+ {
+  "qid": "obiwan",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Obi-Wan_Kenobi_(TV_series)"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Fallen_Order"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Fallen_Order"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Fallen_Order"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Fallen_Order"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Fallen_Order"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Greez_Dritus"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Fallen_Order"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Cere_Junda"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Fallen_Order"
+ },
+ {
+  "qid": "fallenorder",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Zeffo"
+ },
+ {
+  "qid": "survivor",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "survivor",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Survivor"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "Fetched Thrawn (novel) pages do not mention Thrawn studying art.",
+  "source": "https://starwars.fandom.com/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Thrawn_(novel)"
+ },
+ {
+  "qid": "thrawncanon",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Chimaera"
+ },
+ {
+  "qid": "dfr",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Force_Rising"
+ },
+ {
+  "qid": "dfr",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Force_Rising"
+ },
+ {
+  "qid": "dfr",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Force_Rising"
+ },
+ {
+  "qid": "dfr",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Force_Rising"
+ },
+ {
+  "qid": "dfr",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Ysalamiri"
+ },
+ {
+  "qid": "dfr",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Force_Rising"
+ },
+ {
+  "qid": "dfr",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Heir_to_the_Empire"
+ },
+ {
+  "qid": "dfr",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Force_Rising"
+ },
+ {
+  "qid": "dfr",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Dark_Force_Rising"
+ },
+ {
+  "qid": "dfr",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Joruus_C'baoth"
+ },
+ {
+  "qid": "tlc",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Last_Command"
+ },
+ {
+  "qid": "tlc",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Last_Command"
+ },
+ {
+  "qid": "tlc",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Last_Command"
+ },
+ {
+  "qid": "tlc",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Last_Command"
+ },
+ {
+  "qid": "tlc",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Last_Command"
+ },
+ {
+  "qid": "tlc",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Last_Command"
+ },
+ {
+  "qid": "tlc",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Last_Command"
+ },
+ {
+  "qid": "tlc",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Last_Command"
+ },
+ {
+  "qid": "tlc",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Last_Command"
+ },
+ {
+  "qid": "tlc",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Last_Command"
+ },
+ {
+  "qid": "shadows",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Shadows_of_the_Empire_(novel)"
+ },
+ {
+  "qid": "shadows",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Shadows_of_the_Empire_(novel)"
+ },
+ {
+  "qid": "shadows",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Shadows_of_the_Empire_(novel)"
+ },
+ {
+  "qid": "shadows",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Shadows_of_the_Empire_(novel)"
+ },
+ {
+  "qid": "shadows",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Shadows_of_the_Empire_(novel)"
+ },
+ {
+  "qid": "shadows",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Shadows_of_the_Empire_(novel)"
+ },
+ {
+  "qid": "shadows",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Shadows_of_the_Empire_(novel)"
+ },
+ {
+  "qid": "shadows",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia novel summary says heroes try to free Han from Boba Fett's ship; delivery to Jabba not stated.",
+  "source": "https://en.wikipedia.org/wiki/Shadows_of_the_Empire_(novel)"
+ },
+ {
+  "qid": "shadows",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Shadows_of_the_Empire_(novel)"
+ },
+ {
+  "qid": "shadows",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Page says Dash confronts IG-88 who leads him to Boba Fett; no statement that IG-88 competes with Fett for Han.",
+  "source": "https://en.wikipedia.org/wiki/Shadows_of_the_Empire_(novel)"
+ },
+ {
+  "qid": "plagueis",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)"
+ },
+ {
+  "qid": "plagueis",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)"
+ },
+ {
+  "qid": "plagueis",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)"
+ },
+ {
+  "qid": "plagueis",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)"
+ },
+ {
+  "qid": "plagueis",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)"
+ },
+ {
+  "qid": "plagueis",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)"
+ },
+ {
+  "qid": "plagueis",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)"
+ },
+ {
+  "qid": "plagueis",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)"
+ },
+ {
+  "qid": "plagueis",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)"
+ },
+ {
+  "qid": "plagueis",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)"
+ },
+ {
+  "qid": "banepath",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Bane:_Path_of_Destruction"
+ },
+ {
+  "qid": "banepath",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Bane:_Path_of_Destruction"
+ },
+ {
+  "qid": "banepath",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Bane:_Path_of_Destruction"
+ },
+ {
+  "qid": "banepath",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Bane:_Path_of_Destruction"
+ },
+ {
+  "qid": "banepath",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Bane:_Path_of_Destruction"
+ },
+ {
+  "qid": "banepath",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Bane:_Path_of_Destruction"
+ },
+ {
+  "qid": "banepath",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Bane:_Path_of_Destruction"
+ },
+ {
+  "qid": "banepath",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Bane:_Path_of_Destruction"
+ },
+ {
+  "qid": "banepath",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Bane"
+ },
+ {
+  "qid": "banepath",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Bane:_Path_of_Destruction"
+ },
+ {
+  "qid": "revan",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic"
+ },
+ {
+  "qid": "revan",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic:_Revan"
+ },
+ {
+  "qid": "revan",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic"
+ },
+ {
+  "qid": "revan",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia Revan summary does not mention the Unknown Regions.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic:_Revan"
+ },
+ {
+  "qid": "revan",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic:_Revan"
+ },
+ {
+  "qid": "revan",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic:_Revan"
+ },
+ {
+  "qid": "revan",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic:_Revan"
+ },
+ {
+  "qid": "revan",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic:_Revan"
+ },
+ {
+  "qid": "revan",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Summary says Nyriss and Scourge capture Revan on Nathema and the Emperor later holds him; the name Vitiate is not on the fetched page.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic:_Revan"
+ },
+ {
+  "qid": "revan",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Knights_of_the_Old_Republic_II:_The_Sith_Lords"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 0,
+  "verdict": "UNVERIFIED",
+  "finding": "Fetched pages do not say Vector Prime launches the NJO.",
+  "source": "https://en.wikipedia.org/wiki/Vector_Prime"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Nom_Anor"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Vector_Prime"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Yuuzhan_Vong"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Vector_Prime"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Vector_Prime"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Yuuzhan_Vong"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page says Anakin Solo was at Sernpidal or blamed himself.",
+  "source": "https://en.wikipedia.org/wiki/Vector_Prime"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Nom_Anor"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Yuuzhan_Vong"
+ },
+ {
+  "qid": "maulsh",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Maul:_Shadow_Hunter"
+ },
+ {
+  "qid": "maulsh",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Maul:_Shadow_Hunter"
+ },
+ {
+  "qid": "maulsh",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Darth_Maul:_Shadow_Hunter"
+ },
+ {
+  "qid": "maulsh",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Maul:_Shadow_Hunter"
+ },
+ {
+  "qid": "maulsh",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Maul:_Shadow_Hunter"
+ },
+ {
+  "qid": "maulsh",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Maul:_Shadow_Hunter"
+ },
+ {
+  "qid": "maulsh",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Maul:_Shadow_Hunter"
+ },
+ {
+  "qid": "maulsh",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Maul:_Shadow_Hunter"
+ },
+ {
+  "qid": "maulsh",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Darth_Maul:_Shadow_Hunter"
+ },
+ {
+  "qid": "maulsh",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "I-5YQ self-awareness not stated on fetched pages.",
+  "source": "https://starwars.fandom.com/wiki/Darth_Maul:_Shadow_Hunter"
+ },
+ {
+  "qid": "outbound",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Outbound_Flight_(novel)"
+ },
+ {
+  "qid": "outbound",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Outbound_Flight_(novel)"
+ },
+ {
+  "qid": "outbound",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Outbound_Flight_(novel)"
+ },
+ {
+  "qid": "outbound",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "Fandom summary does not give the Dreadnaught count.",
+  "source": "https://starwars.fandom.com/wiki/Outbound_Flight_(novel)"
+ },
+ {
+  "qid": "outbound",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Outbound_Flight_(novel)"
+ },
+ {
+  "qid": "outbound",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Summary only says Thrawn is a Chiss commander; the 'Chiss Ascendancy' naming is not on the page.",
+  "source": "https://starwars.fandom.com/wiki/Outbound_Flight_(novel)"
+ },
+ {
+  "qid": "outbound",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Outbound_Flight_(novel)"
+ },
+ {
+  "qid": "outbound",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Summary says C'baoth falls to the dark side but does not name arrogance and lust for control.",
+  "source": "https://starwars.fandom.com/wiki/Outbound_Flight_(novel)"
+ },
+ {
+  "qid": "outbound",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Outbound_Flight_(novel)"
+ },
+ {
+  "qid": "outbound",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Outbound_Flight_(novel)"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Shatterpoint"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Shatterpoint"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Shatterpoint"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Shatterpoint"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Shatterpoint"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Shatterpoint"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Kar_Vastor"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Korunnai as the name of the native Force-sensitive humans not confirmed (Kar Vastor page calls him a Korunnai leader).",
+  "source": "https://en.wikipedia.org/wiki/Shatterpoint"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Cause of the jungle's lethality not found on fetched pages.",
+  "source": "https://en.wikipedia.org/wiki/Shatterpoint"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Journal/recordings framing not found on fetched pages.",
+  "source": "https://en.wikipedia.org/wiki/Shatterpoint"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Sora Bulq not mentioned on fetched Labyrinth of Evil pages.",
+  "source": "https://en.wikipedia.org/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Fandom says the title is from Yoda's line 'A labyrinth of evil, this war has become'; nothing found about descending into the underworld.",
+  "source": "https://en.wikipedia.org/wiki/Labyrinth_of_Evil"
+ },
+ {
+  "qid": "darklord",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Dark_Lord:_The_Rise_of_Darth_Vader"
+ },
+ {
+  "qid": "darklord",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Dark_Lord:_The_Rise_of_Darth_Vader"
+ },
+ {
+  "qid": "darklord",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Dark_Lord:_The_Rise_of_Darth_Vader"
+ },
+ {
+  "qid": "darklord",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Dark_Lord:_The_Rise_of_Darth_Vader"
+ },
+ {
+  "qid": "darklord",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Dark_Lord:_The_Rise_of_Darth_Vader"
+ },
+ {
+  "qid": "darklord",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Dark_Lord:_The_Rise_of_Darth_Vader"
+ },
+ {
+  "qid": "darklord",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Fandom page does not describe burns or lost limbs as complicating the hunt.",
+  "source": "https://en.wikipedia.org/wiki/Dark_Lord:_The_Rise_of_Darth_Vader"
+ },
+ {
+  "qid": "darklord",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Dark_Lord:_The_Rise_of_Darth_Vader"
+ },
+ {
+  "qid": "darklord",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Fandom page does not say Shryne lost faith.",
+  "source": "https://en.wikipedia.org/wiki/Dark_Lord:_The_Rise_of_Darth_Vader"
+ },
+ {
+  "qid": "darklord",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Dark_Lord:_The_Rise_of_Darth_Vader"
+ },
+ {
+  "qid": "tfu",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed"
+ },
+ {
+  "qid": "tfu",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed"
+ },
+ {
+  "qid": "tfu",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed"
+ },
+ {
+  "qid": "tfu",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed"
+ },
+ {
+  "qid": "tfu",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed"
+ },
+ {
+  "qid": "tfu",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed"
+ },
+ {
+  "qid": "tfu",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed"
+ },
+ {
+  "qid": "tfu",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed"
+ },
+ {
+  "qid": "tfu",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed"
+ },
+ {
+  "qid": "tfu",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Death_Troopers"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Death_Troopers"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Death_Troopers"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Death_Troopers"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Death_Troopers"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Death_Troopers"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Death_Troopers"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Death_Troopers"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Death_Troopers"
+ },
+ {
+  "qid": "deathtroopers",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Death_Troopers"
+ },
+ {
+  "qid": "splinter",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Splinter_of_the_Mind%27s_Eye"
+ },
+ {
+  "qid": "splinter",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Splinter_of_the_Mind%27s_Eye"
+ },
+ {
+  "qid": "splinter",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Splinter_of_the_Mind%27s_Eye"
+ },
+ {
+  "qid": "splinter",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Splinter_of_the_Mind%27s_Eye"
+ },
+ {
+  "qid": "splinter",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Splinter_of_the_Mind%27s_Eye"
+ },
+ {
+  "qid": "splinter",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Splinter_of_the_Mind%27s_Eye"
+ },
+ {
+  "qid": "splinter",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Splinter_of_the_Mind%27s_Eye"
+ },
+ {
+  "qid": "splinter",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Splinter_of_the_Mind%27s_Eye"
+ },
+ {
+  "qid": "splinter",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Splinter_of_the_Mind%27s_Eye"
+ },
+ {
+  "qid": "splinter",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Splinter_of_the_Mind%27s_Eye"
+ },
+ {
+  "qid": "bakura",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Truce_at_Bakura"
+ },
+ {
+  "qid": "bakura",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Truce_at_Bakura"
+ },
+ {
+  "qid": "bakura",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Truce_at_Bakura"
+ },
+ {
+  "qid": "bakura",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Truce_at_Bakura"
+ },
+ {
+  "qid": "bakura",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Truce_at_Bakura"
+ },
+ {
+  "qid": "bakura",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Truce_at_Bakura"
+ },
+ {
+  "qid": "bakura",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Truce_at_Bakura"
+ },
+ {
+  "qid": "bakura",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Truce_at_Bakura"
+ },
+ {
+  "qid": "bakura",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Truce_at_Bakura"
+ },
+ {
+  "qid": "bakura",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Truce_at_Bakura"
+ },
+ {
+  "qid": "courtship",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Courtship_of_Princess_Leia"
+ },
+ {
+  "qid": "courtship",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Courtship_of_Princess_Leia"
+ },
+ {
+  "qid": "courtship",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Courtship_of_Princess_Leia"
+ },
+ {
+  "qid": "courtship",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Teneniel_Djo"
+ },
+ {
+  "qid": "courtship",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Courtship_of_Princess_Leia"
+ },
+ {
+  "qid": "courtship",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Courtship_of_Princess_Leia"
+ },
+ {
+  "qid": "courtship",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Teneniel_Djo"
+ },
+ {
+  "qid": "courtship",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Gethzerion"
+ },
+ {
+  "qid": "courtship",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Courtship_of_Princess_Leia"
+ },
+ {
+  "qid": "courtship",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Teneniel_Djo"
+ },
+ {
+  "qid": "ijedi",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/I,_Jedi"
+ },
+ {
+  "qid": "ijedi",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/I,_Jedi"
+ },
+ {
+  "qid": "ijedi",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/I,_Jedi"
+ },
+ {
+  "qid": "ijedi",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/I,_Jedi"
+ },
+ {
+  "qid": "ijedi",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Nejaa_Halcyon"
+ },
+ {
+  "qid": "ijedi",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/I,_Jedi"
+ },
+ {
+  "qid": "ijedi",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/I,_Jedi"
+ },
+ {
+  "qid": "ijedi",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Leonia_Tavira"
+ },
+ {
+  "qid": "ijedi",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page covers Corran's difficulty with telekinesis (Nejaa page says Nejaa had little natural telekinesis).",
+  "source": "https://en.wikipedia.org/wiki/I,_Jedi"
+ },
+ {
+  "qid": "ijedi",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/I,_Jedi"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Maw_Installation"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Jedi_Search"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Qwi_Xux"
+ },
+ {
+  "qid": "jedisearch",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Tol_Sivron"
+ },
+ {
+  "qid": "starbystar",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_by_Star"
+ },
+ {
+  "qid": "starbystar",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_by_Star"
+ },
+ {
+  "qid": "starbystar",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_by_Star"
+ },
+ {
+  "qid": "starbystar",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_by_Star"
+ },
+ {
+  "qid": "starbystar",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_by_Star"
+ },
+ {
+  "qid": "starbystar",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_by_Star"
+ },
+ {
+  "qid": "starbystar",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_by_Star"
+ },
+ {
+  "qid": "starbystar",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Yuuzhan_Vong"
+ },
+ {
+  "qid": "starbystar",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Talon_Karrde"
+ },
+ {
+  "qid": "starbystar",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Star_by_Star"
+ },
+ {
+  "qid": "traitor",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Traitor_(Star_Wars_novel)"
+ },
+ {
+  "qid": "traitor",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Traitor_(Star_Wars_novel)"
+ },
+ {
+  "qid": "traitor",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Traitor_(Star_Wars_novel)"
+ },
+ {
+  "qid": "traitor",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Traitor_(Star_Wars_novel)"
+ },
+ {
+  "qid": "traitor",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Vergere"
+ },
+ {
+  "qid": "traitor",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Traitor_(Star_Wars_novel)"
+ },
+ {
+  "qid": "traitor",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Traitor_(Star_Wars_novel)"
+ },
+ {
+  "qid": "traitor",
+  "i": 7,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Traitor_(Star_Wars_novel)"
+ },
+ {
+  "qid": "traitor",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Traitor_(Star_Wars_novel)"
+ },
+ {
+  "qid": "traitor",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Traitor_(Star_Wars_novel)"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 0,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Paradise_Snare"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 1,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Paradise_Snare"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 2,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Paradise_Snare"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 3,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Rebel_Dawn"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 4,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Paradise_Snare"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 5,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/The_Paradise_Snare"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 6,
+  "verdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/The_Paradise_Snare"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Paradise Snare page says the Han/Chewbacca meeting and any life debt are not depicted there; no fetched page states the life debt.",
+  "source": "https://en.wikipedia.org/wiki/The_Paradise_Snare"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 8,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Rebel_Dawn"
+ },
+ {
+  "qid": "hansolotrilogy",
+  "i": 9,
+  "verdict": "OK",
+  "source": "https://en.wikipedia.org/wiki/Rebel_Dawn"
+ }
+]
