@@ -1,0 +1,338 @@
+[
+ {
+  "qid": "empirecomic",
+  "i": 4,
+  "why": "The word first is not stated on the fetched page; Camie/Fixer staying home was not checked on a page.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Empire:_Volume_Two:_Darklighter"
+ },
+ {
+  "qid": "empirecomic",
+  "i": 7,
+  "why": "Leia arcs confirmed to exist; the wording diplomatic and underground missions is not stated by the page.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+ },
+ {
+  "qid": "empirecomic",
+  "i": 9,
+  "why": "Interpretive; no page states the series tone or the contrast with the classic Marvel run.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 1,
+  "why": "Examples Perlemian and Corellian Run not confirmed on a fetched page.",
+  "source": "https://starwars.com/news/star-wars-the-essential-atlas-mapping-a-living-book"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 2,
+  "why": "Whether the Atlas also treats Colonies as a region was not checked; the fix uses the Jedipedia contents list.",
+  "source": "https://www.jedipedia.net/wiki/Essential_Atlas"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 3,
+  "why": "Interpretive; no page states the effect on later fiction.",
+  "source": "https://starwars.com/news/star-wars-the-essential-atlas-mapping-a-living-book"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 6,
+  "why": "No fetched page links the Atlas to West End Games sourcebooks.",
+  "source": "https://www.jedipedia.net/wiki/Essential_Atlas"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 7,
+  "why": "Interpretive/background claim not found on a fetched page.",
+  "source": "https://starwars.archivum.wiki/article/The_Essential_Atlas_Online_Companion"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 4,
+  "why": "Two sisters running an orphanage confirmed; that they are Disciples is not.",
+  "source": "https://www.goodreads.com/author_blog_posts/15081935-7-reasons-why-guardians-of-the-whills-makes-chirrut-and-baze-more-awesom"
+ },
+ {
+  "qid": "mindor",
+  "i": 9,
+  "why": "Interpretive; keyed conclusion not stated on any fetched page; a page may exist stating it.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/LukeSkywalkerAndTheShadowsOfMindor"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 2,
+  "why": "Opening scene of the novelization not found.",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 4,
+  "why": "Keyed wording Anakin interior return goes slightly beyond the page (an internal monologue).",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Return_of_the_Jedi_(novelization)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 6,
+  "why": "Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Return_of_the_Jedi_(novelization)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 7,
+  "why": "Not found on fetched pages.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Return_of_the_Jedi_(novelization)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 9,
+  "why": "No page found on the three novelizations collectively.",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "darktide1",
+  "i": 6,
+  "why": "Likely a Dark Tide II: Ruin event; not confirmed for Onslaught.",
+  "source": "https://starwars.archivum.wiki/article/elegos_a'kla"
+ },
+ {
+  "qid": "darktide1",
+  "i": 7,
+  "why": "Vong attitude to machines not found on a fetched page.",
+  "source": "https://starwars.archivum.wiki/article/the_new_jedi_order:_dark_tide_i:_onslaught"
+ },
+ {
+  "qid": "darktide1",
+  "i": 8,
+  "why": "Likely a Ruin detail; training-as-soldiers not found.",
+  "source": "https://starwars.archivum.wiki/article/the_new_jedi_order:_dark_tide_ii:_ruin"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 5,
+  "why": "Keyed Honor and family not stated; Peace could compete.",
+  "source": "https://starwars.archivum.wiki/article/dorjander_kace"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 7,
+  "why": "Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/dorjander_kace"
+ },
+ {
+  "qid": "darktimescomic",
+  "i": 8,
+  "why": "Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_dark_times"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 5,
+  "why": "Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/tales_from_the_mos_eisley_cantina"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 6,
+  "why": "Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_chewbacca_(marvel)"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 3,
+  "why": "Maimed not confirmed for anyone; Leia captured and tortured per sources.",
+  "source": "https://starwars.fandom.com/wiki/The_New_Jedi_Order:_Balance_Point"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 9,
+  "why": "Refugee economy not confirmed; fandom summary suggests homes for labour, so the keyed corruption claim may be wrong.",
+  "source": "https://starwars.fandom.com/wiki/The_New_Jedi_Order:_Balance_Point"
+ },
+ {
+  "qid": "fromcertainpov",
+  "i": 9,
+  "why": "Reader-reception claim not sourced.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/FromACertainPointOfView"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 6,
+  "why": "Padawan-years distractor (index 1) not checked; vulkk mentions Mace personal history.",
+  "source": "https://vulkk.com/2024/10/26/star-wars-mace-windu-the-glass-abyss-book-review/"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 9,
+  "why": "Interpretive; not found.",
+  "source": "https://vulkk.com/2024/10/26/star-wars-mace-windu-the-glass-abyss-book-review/"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 4,
+  "why": "tor.com says the novel develops the Qui-Gon/Obi-Wan partnership and Qui-Gon paternal role but does not describe interior reasoning as the key addition.",
+  "source": "https://tor.com/2015/11/05/the-star-wars-episode-i-novelization-explains-all-the-things-the-movie-does-not"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 6,
+  "why": "Wikipedia mirror and tor.com do not mention the dream of freeing slaves.",
+  "source": "https://tor.com/2015/11/05/the-star-wars-episode-i-novelization-explains-all-the-things-the-movie-does-not"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 7,
+  "why": "tor.com mentions Chancellor Vallorum bringing in the Jedi without Senate approval but does not describe a Senate paralyzed by procedure.",
+  "source": "https://tor.com/2015/11/05/the-star-wars-episode-i-novelization-explains-all-the-things-the-movie-does-not"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 5,
+  "why": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 6,
+  "why": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 8,
+  "why": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "fallsith",
+  "i": 7,
+  "why": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "fallsith",
+  "i": 9,
+  "why": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "yodadr",
+  "i": 5,
+  "why": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": ""
+ },
+ {
+  "qid": "yodadr",
+  "i": 9,
+  "why": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": ""
+ },
+ {
+  "qid": "scoundrels",
+  "i": 1,
+  "why": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": ""
+ },
+ {
+  "qid": "riseofkylo",
+  "i": 8,
+  "why": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": ""
+ },
+ {
+  "qid": "cloakdeception",
+  "i": 8,
+  "why": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed. Archivum Scimitar page was only a placeholder.",
+  "source": "https://starwars.archivum.wiki/article/scimitar"
+ },
+ {
+  "qid": "allegiance",
+  "i": 4,
+  "why": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": ""
+ },
+ {
+  "qid": "empiresendcomic",
+  "i": 6,
+  "why": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": ""
+ },
+ {
+  "qid": "legacywar",
+  "i": 9,
+  "why": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_legacy—war"
+ },
+ {
+  "qid": "aphra",
+  "i": 7,
+  "why": "Wikipedia Doctor Aphra lists Korin Aphra as father but says nothing about the relationship or Ordu Aspectu. Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/StarWarsDrAphraAndCrew"
+ },
+ {
+  "qid": "kanancomic",
+  "i": 6,
+  "why": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/Kanan"
+ },
+ {
+  "qid": "darksaber",
+  "i": 4,
+  "why": "Cause of the superlaser failure not found.",
+  "source": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Darksaber.html"
+ },
+ {
+  "qid": "rogueplanet",
+  "i": 7,
+  "why": "Stem says human-descended; archivum says pale-blue-skinned humanoids and does not say human-descended.",
+  "source": "https://starwars.archivum.wiki/article/ferroan"
+ },
+ {
+  "qid": "darkjourney",
+  "i": 9,
+  "why": "Goddess-role choice not found.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Journey"
+ },
+ {
+  "qid": "riptide",
+  "i": 6,
+  "why": "Keyed reading unsupported; sources point to identity/cloning and a dark-side fall.",
+  "source": "https://www.theforce.net/books/reviews/r_riptide.asp"
+ },
+ {
+  "qid": "youngjediadv",
+  "i": 9,
+  "why": "Temples and Republic optimism not confirmed; only the shared era.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+ },
+ {
+  "qid": "wegd6",
+  "i": 8,
+  "why": "Keyed claim unsupported; Wikipedia supports alien names (Twi'lek, Rodian, Quarren) instead.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "qid": "trosnov",
+  "i": 6,
+  "why": "Wikipedia/Den of Geek pages fetched do not cover this: Den of Geek notes Kylo is pleasantly angsty and lists additions (Snoke clones, Leia training) but no epilogue or pull-of-the-light content.",
+  "source": "https://www.denofgeek.com/?p=571935"
+ },
+ {
+  "qid": "trosnov",
+  "i": 7,
+  "why": "Wikipedia/Den of Geek pages fetched do not cover this: Den of Geek notes Kylo is pleasantly angsty and lists additions (Snoke clones, Leia training) but no epilogue or pull-of-the-light content.",
+  "source": "https://www.denofgeek.com/?p=571935"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 7,
+  "why": "Korunnai as the native Force-sensitive humans rests on the Rostu page only.",
+  "source": "https://starwars.archivum.wiki/article/nick_rostu"
+ },
+ {
+  "qid": "ascendancy",
+  "i": 9,
+  "why": "Exile confirmed; the delivered deliberately into the Empire path wording not.",
+  "source": "https://starwars.archivum.wiki/article/thrawn_ascendancy:_lesser_evil"
+ }
+]

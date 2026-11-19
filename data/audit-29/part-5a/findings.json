@@ -1,0 +1,739 @@
+[
+ {
+  "qid": "empirecomic",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "Archivum summary of the Betrayal arc: a cabal of Imperial Moffs plots to overthrow the Sith Emperor and Vader; theforce.net review of #1 likewise says Imperial officers led by Grand Moff Trachta plot against Palpatine and Vader.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_empire:_betrayal"
+ },
+ {
+  "qid": "empirecomic",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum: the plot unravels through internal betrayals and Palpatine personally executes the last surviving Moff in the Throne Room, having known of the plot from the start. Boba Fett only saves Vader early on, he does not crush the plot.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_empire:_betrayal"
+ },
+ {
+  "qid": "empirecomic",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum for Empire Vol. 2: Darklighter follows Biggs Darklighter from leaving Tatooine to his time at the Imperial Academy, then his revolt and joining the Rebellion.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Empire:_Volume_Two:_Darklighter"
+ },
+ {
+  "qid": "empirecomic",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Same page: Biggs leaves Tatooine, goes to the Imperial Academy and later joins the Rebellion. The page does not use the word first, but none of the other options (Wedge from Corellia; Camie and Fixer shown as staying) leaves Tatooine for the Rebellion in a fetched source.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Empire:_Volume_Two:_Darklighter"
+ },
+ {
+  "qid": "empirecomic",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Wikipedia arc list for Empire: What Sin Loyalty? follows stormtrooper TK-622 and The Wrong Side of the War follows Lt. Sunber, an Imperial officer who begins to doubt his role.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+ },
+ {
+  "qid": "empirecomic",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Wikipedia arc list: A Little Piece of Home (Leia visits Raal Panteer on a Ryloth moon) and Alone Together (Leia with Han and Chewie during an evacuation) are Leia-centered arcs about the early Alliance. Padme/Mon Mothma/Winter-led arcs are not listed. The word underground/diplomatic is an interpretation.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+ },
+ {
+  "qid": "empirecomic",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Interpretive. The Wikipedia arc summaries describe violent war-story material (Imperial bombing killing civilians, soldiers questioning orders) which fits the keyed reading, but no fetched page states the series tone or contrasts it with the Marvel run.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "StarWars.com feature says the Atlas authors charted hyperspace routes over millennia, and Jedipedia lists trade routes and the Hydian Way among the book topics. Hyperlanes is the term; the Perlemian and Corellian Run examples were not on a fetched page.",
+  "source": "https://starwars.com/news/star-wars-the-essential-atlas-mapping-a-living-book"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 2,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "Deep Core, Core Worlds, Inner Rim, Expansion Region, Mid Rim, Outer Rim, Unknown",
+    "The Core and the Rim, with nothing at all officially charted in between them",
+    "Four quadrants divided evenly around Coruscant's own galactic meridian line",
+    "Twelve numbered sectors used by the Imperial fleet's official cartographers"
+   ]
+  },
+  "finding": "Jedipedia: Part I (The Political Galaxy) covers the Deep Core, Core Worlds, Inner Rim, Expansion Region, Mid Rim, Hutt Space, Outer Rim Territories, Wild Space and the Unknown Regions. Colonies is not in that list and the keyed list omits the Deep Core, which the Atlas does cover (and which the bank asks about in another question). Keyed text changed to the Atlas list (partial, with Hutt Space and Wild Space left out).",
+  "source": "https://www.jedipedia.net/wiki/Essential_Atlas"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "Interpretive. StarWars.com says the online appendix adds systems from authors works, which hints at writer use, but no page states it gave writers a consistent navigable galaxy.",
+  "source": "https://starwars.com/news/star-wars-the-essential-atlas-mapping-a-living-book"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Jedipedia and the archivum Online Companion page do not mention West End Games; searched for a page linking the Atlas to WEG sector sourcebooks and found none that loaded.",
+  "source": "https://www.jedipedia.net/wiki/Essential_Atlas"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "The Online Companion page only says Fry did not mean the companion to contradict established continuity; no fetched page says astrography is contentious because worlds were invented without a map.",
+  "source": "https://starwars.archivum.wiki/article/The_Essential_Atlas_Online_Companion"
+ },
+ {
+  "qid": "essentialatlas",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Astrography: the Deep Core is a small area at the galactic center where the gravity of many stars warped spacetime so much that hyperspace travel was very difficult.",
+  "source": "https://starwars.archivum.wiki/article/Astrography"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Wikipedia (Rogue One article): the Empire looted the Guardians Temple of the Kyber for kyber crystals; TV Tropes for the novel notes Imperial mining on Jedha.",
+  "source": "https://en.wikipedia.org/wiki/Guardians_of_the_Whills"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Goodreads post: devotion is the central theme, Chirrut is devoted to the Force and Baze to Chirrut, a friendship forged in faith. Weitz (Wikipedia) frames Chirrut as the believer against Baze guilt.",
+  "source": "https://www.goodreads.com/author_blog_posts/15081935-7-reasons-why-guardians-of-the-whills-makes-chirrut-and-baze-more-awesom"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Goodreads post: the pair help two sisters who run an orphanage; TV Tropes and Beyond the Films review confirm the orphans and that Disciples of the Whills appear in the book. The word Disciple for the sisters is not stated on a page.",
+  "source": "https://www.goodreads.com/author_blog_posts/15081935-7-reasons-why-guardians-of-the-whills-makes-chirrut-and-baze-more-awesom"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Goodreads post quotes the mantra I am one with the Force, and the Force is with me as Chirrut mantra in the novel; the beerthrillers review also says Chirrut repeats it.",
+  "source": "https://www.goodreads.com/author_blog_posts/15081935-7-reasons-why-guardians-of-the-whills-makes-chirrut-and-baze-more-awesom"
+ },
+ {
+  "qid": "guardianswhills",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Interpretive but follows from fetched facts: the novel is set about six months before Rogue One (archivum) and Wikipedia says the Death Star destroys Jedha City in the film; TV Tropes lists it as a Foregone Conclusion.",
+  "source": "https://en.wikipedia.org/wiki/Guardians_of_the_Whills"
+ },
+ {
+  "qid": "mindor",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Archivum Cronal: Cronal (the former Blackhole, Director of Imperial Intelligence and a Prophet of the Dark Side) resurfaced as the warlord Shadowspawn at Mindor. TV Tropes: Shadowspawn is a persona built by Cronal.",
+  "source": "https://starwars.archivum.wiki/article/cronal"
+ },
+ {
+  "qid": "mindor",
+  "i": 5,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which Korunnai officer from Shatterpoint, enslaved as Shadowspawn's public puppet, does Luke free on Mindor?"
+  },
+  "finding": "Archivum Nick Rostu: Mace Windu later appointed Rostu as his aide; on Mindor Luke freed him from enslavement and Rostu then parted ways with Skywalker. He is never Luke aide. Stem reworded; answer unchanged.",
+  "source": "https://starwars.archivum.wiki/article/nick_rostu"
+ },
+ {
+  "qid": "mindor",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Shadow Crown: once activated it focuses the dark side on the wearer, granting Cronal control; mynockmanor review: implanted in the heads of his subjects to augment his mind control. Keyed reading fits; the odd wording of the stem (wearer forces) is left as is.",
+  "source": "https://starwars.archivum.wiki/article/shadow_crown"
+ },
+ {
+  "qid": "mindor",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "TV Tropes: the novel is presented as Geptun report/holothriller, embellished to sell holothriller rights, an unreliable pulpy retelling; mynockmanor also describes it as a holodrama. A pulp legend is the best of the options.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/LukeSkywalkerAndTheShadowsOfMindor"
+ },
+ {
+  "qid": "mindor",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "TV Tropes says Luke rejects the Way of the Dark nihilism and concludes life is still worth fighting for; archivum says he was disgusted by the waste. No page says he concludes the dark side feeds on the will to use others (interpretive).",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/LukeSkywalkerAndTheShadowsOfMindor"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia and archivum pages for the novelization do not state its opening scene.",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Archivum: the novel adds an internal monologue for Vader about whether to kill the Emperor or let Luke die, which the film does not voice. That is an interior addition from inside Vader; keyed wording is a fair paraphrase and no source supports the other options.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Return_of_the_Jedi_(novelization)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Interpretive. Archivum says the novel expands the Emperor conversation with Luke, has him mock Yoda and order Jerjerrod to destroy Endor to provoke Luke; no page states the arrogance-built-on-foresight reading.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Return_of_the_Jedi_(novelization)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Fetched pages give Obi-Wan expanded account of Anakin, but not Luke belief that enough of Anakin is left to reach.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Return_of_the_Jedi_(novelization)"
+ },
+ {
+  "qid": "rotjnov",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia page for the Kahn novel does not mention the Foster/Glut/Kahn trio or their role before home video.",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+ },
+ {
+  "qid": "darktide1",
+  "i": 5,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which Vong commander, revealed in the epilogue to have commanded the assaults on Dubrillion and Dantooine, vows revenge on the Jedi who killed his warriors?"
+  },
+  "finding": "Archivum Deign Lian lists his first appearance in Dark Tide II: Ruin (aide to Shedao Shai), so the aide clue is borrowed from book 2. For Onslaught itself: archivum Shedao Shai says his epilogue introduction reveals he commanded the Dubrillion and Dantooine assaults, and the liquisearch summary ends with Shai finding the dead warriors and vowing revenge. Stem reworded; answer unchanged.",
+  "source": "https://starwars.archivum.wiki/article/shedao_shai"
+ },
+ {
+  "qid": "darktide1",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum A'Kla page says he went into Vong territory and surrendered to negotiate, and the Ruin article summary describes the capture to parley with Shai, so this may be a Ruin event borrowed into the Onslaught bank. No page puts it in Onslaught.",
+  "source": "https://starwars.archivum.wiki/article/elegos_a'kla"
+ },
+ {
+  "qid": "darktide1",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page states how the Vong regard machines in Onslaught (only that the ExGal facility on Belkadan holds wrecked machinery and a Vong outpost grows bioequipment).",
+  "source": "https://starwars.archivum.wiki/article/the_new_jedi_order:_dark_tide_i:_onslaught"
+ },
+ {
+  "qid": "darktide1",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Ruin article says Corran led a strike team with Noghri commandos to Garqi, which is Ruin; Onslaught pages show Corran only on Bimmiel with Ganner. No page shows Corran insisting that strike teams practise fighting as soldiers, so this may also be borrowed from Ruin.",
+  "source": "https://starwars.archivum.wiki/article/the_new_jedi_order:_dark_tide_ii:_ruin"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Dorjander Kace: he thought the Republic corrupt and believed Mandalorians guided by the Jedi would offer the galaxy a better future and be steered away from violence. Honor and family is not stated; Peace is a defensible distractor under that reading.",
+  "source": "https://starwars.archivum.wiki/article/dorjander_kace"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Kace page: Zayne thwarts Kace plan through ruses (fake disease, impersonation, rescuing the children) and the series describes him as a pacifist Jedi; no killing is described.",
+  "source": "https://starwars.archivum.wiki/article/dorjander_kace"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Interpretive; pages confirm the miniseries follows drafted Zayne during the Mandalorian Wars, but no page states its role in the era legend.",
+  "source": "https://starwars.archivum.wiki/article/dorjander_kace"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Rohlan Dyre: a Mandalorian who deserted after doubting the war strategy and motives, joined Zayne group, and vanished again to continue his search for the true purpose of the war. TV Tropes also calls him a Mandalorian who questions the war.",
+  "source": "https://starwars.archivum.wiki/article/rohlan_dyre"
+ },
+ {
+  "qid": "darktimescomic",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum Dass Jennir: on New Plympto he led Nosaurian fighters at Half-Axe Pass (the war), then his own clone troopers carried out Order 66 and tried to kill him. Other options (killing Grievous, guarding Padme) are not supported.",
+  "source": "https://starwars.archivum.wiki/article/dass_jennir"
+ },
+ {
+  "qid": "darktimescomic",
+  "i": 5,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "His wife and daughter, lost in the massacre",
+    "His lost lightsaber, taken during the purge",
+    "Revenge on Vader for the Jedi he killed",
+    "A Jedi holocron hidden before Order 66"
+   ]
+  },
+  "finding": "Archivum Bomo Greenbark: after Half-Axe he searches for his wife Mesa and daughter Resa; he learns Resa was sold into slavery and Mesa was killed. So wife and daughter sold into slavery is half false. Keyed text reworded to what the page supports.",
+  "source": "https://starwars.archivum.wiki/article/bomo_greenbark"
+ },
+ {
+  "qid": "darktimescomic",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Dass Jennir: he kills Orso Meeto and Dezono Qua, breaking the Code, and later takes morally gray work; drifting toward killing is a fair reading and no other option matches.",
+  "source": "https://starwars.archivum.wiki/article/dass_jennir"
+ },
+ {
+  "qid": "darktimescomic",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Dark Times page only places the series parallel to Dark Lord and notes an ambush of Vader on Kestavel; Vader thread theme is interpretive and unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_dark_times"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum Wuher: he refuses to serve droids and asked C-3PO and R2-D2 to wait outside the cantina.",
+  "source": "https://starwars.archivum.wiki/article/wuher"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Interpretive. The publisher summary lists the patrons and TV Tropes says the later book turns minor background figures into focal characters, but no page states the names/histories/reasons wording.",
+  "source": "https://starwars.archivum.wiki/article/tales_from_the_mos_eisley_cantina"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum: the book is the first entry in the Tales series (followed by Tales from Jabba's Palace); TV Tropes calls it the Legends predecessor of the background-character anthology approach.",
+  "source": "https://starwars.archivum.wiki/article/tales_from_the_mos_eisley_cantina"
+ },
+ {
+  "qid": "talesmoseisley",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "TV Tropes on From a Certain Point of View: like Tales from the Mos Eisley Cantina it turns minor background figures into focal characters, and it replaces that Legends book.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/FromACertainPointOfView"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 0,
+  "verdict": "OK",
+  "finding": "Archivum Chewbacca page: a five-issue miniseries and Lucasfilm saw him as significant enough for his own series, like the Princess Leia and Lando comics. The Lando page is also a limited series.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_chewbacca_(marvel)"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum Lando comic: Lando steals a spacecraft and discovers it is Emperor Palpatine's opulent yacht.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Lando_(comic_series)"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum: Star Wars: Chewbacca is a five-issue Marvel miniseries by Gerry Duggan and Phil Noto.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_chewbacca_(marvel)"
+ },
+ {
+  "qid": "marvelminis",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Interpretive; pages show the minis are in canon and spotlight one character each, but none states what they let Marvel do.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_chewbacca_(marvel)"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "Fandom summary: Leia was captured at Duro and brought before Tsavong Lah, Jacen saved her from execution; the text does not say she was maimed (theforce.net says only that the Vong torture her). Han, Mara and Danni are not described as maimed either.",
+  "source": "https://starwars.fandom.com/wiki/The_New_Jedi_Order:_Balance_Point"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Fandom: Nom Anor posed as a New Republic scientist at Gateway Dome on Duro and set the moth attack; theforce.net also has him on Duro disguised as a scientist.",
+  "source": "https://starwars.fandom.com/wiki/The_New_Jedi_Order:_Balance_Point"
+ },
+ {
+  "qid": "balancepoint",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Fandom says refugees were given new homes in exchange for helping restore Duro; none of the four options matches and none is supported.",
+  "source": "https://starwars.fandom.com/wiki/The_New_Jedi_Order:_Balance_Point"
+ },
+ {
+  "qid": "tatooineghost",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "TV Tropes and reviewsfrommycouch: Kitster (Banai) has Killik Twilight and helps Leia understand Anakin; he is Anakin's childhood friend.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TatooineGhost"
+ },
+ {
+  "qid": "tatooineghost",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Reviewsfrommycouch: Leia begins fearful of raising Force-using children and changes her mind by the end; TV Tropes: learning about Anakin family helps her overcome the fear, with Han speech.",
+  "source": "https://reviewsfrommycouch.com/?p=3058"
+ },
+ {
+  "qid": "tatooineghost",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Reviewsfrommycouch: Shmi is killed by Tusken Raiders and Leia understanding of Anakin grows from this; TV Tropes: Anakin's revenge on the Tuskens after his mother death.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TatooineGhost"
+ },
+ {
+  "qid": "fromcertainpov",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum The Luckless Rodian: told from Greedo perspective in the Mos Eisley cantina confrontation with Han Solo.",
+  "source": "https://starwars.archivum.wiki/article/the_luckless_rodian"
+ },
+ {
+  "qid": "fromcertainpov",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum: each story is told from a background character, because those characters were essential to creating the world fans love.",
+  "source": "https://starwars.archivum.wiki/article/From_a_Certain_Point_of_View"
+ },
+ {
+  "qid": "fromcertainpov",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Interpretive. TV Tropes mentions hidden depths in minor figures (Wuher, Motti) but no page ranks which viewpoints readers loved most.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/FromACertainPointOfView"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Vulkk review: the mission is personal, not Council-assigned; Mace takes it on as a favor to Qui-Gon.",
+  "source": "https://vulkk.com/2024/10/26/star-wars-mace-windu-the-glass-abyss-book-review/"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 6,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "The discipline it costs him to be the Order's hard edge",
+    "His years as a Padawan under his own master",
+    "His secret years as a bounty hunter before the Order",
+    "His feud with Dooku from their days as fellow Masters"
+   ]
+  },
+  "finding": "Inverse says the novel explains why Mace lightsaber is purple (and presents Jedi discipline as channeling emotion), so the purple-blade distractor is also true. Distractor replaced with a false one; keyed answer unchanged.",
+  "source": "https://www.inverse.com/entertainment/mace-windu-the-glass-abyss-novel-steven-barnes"
+ },
+ {
+  "qid": "glassabyss",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Reviews do not say what Jedi make of the Naboo aftermath; the vulkk review says it begins after Qui-Gon funeral and does not mention Sith concerns.",
+  "source": "https://vulkk.com/2024/10/26/star-wars-mace-windu-the-glass-abyss-book-review/"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "tor.com says the novel develops the Qui-Gon/Obi-Wan partnership and Qui-Gon paternal role but does not describe interior reasoning as the key addition.",
+  "source": "https://tor.com/2015/11/05/the-star-wars-episode-i-novelization-explains-all-the-things-the-movie-does-not"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia mirror and tor.com do not mention the dream of freeing slaves.",
+  "source": "https://tor.com/2015/11/05/the-star-wars-episode-i-novelization-explains-all-the-things-the-movie-does-not"
+ },
+ {
+  "qid": "tpmnov",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "tor.com mentions Chancellor Vallorum bringing in the Jedi without Senate approval but does not describe a Senate paralyzed by procedure.",
+  "source": "https://tor.com/2015/11/05/the-star-wars-episode-i-novelization-explains-all-the-things-the-movie-does-not"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+ },
+ {
+  "qid": "fallsith",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "fallsith",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+ },
+ {
+  "qid": "yodadr",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": ""
+ },
+ {
+  "qid": "yodadr",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": ""
+ },
+ {
+  "qid": "kotor2",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Bao-Dur: bore responsibility for conceiving, constructing and activating the Mass Shadow Generator; overwhelmed by remorse after Malachor V.",
+  "source": "https://starwars.archivum.wiki/article/bao-dur"
+ },
+ {
+  "qid": "kotor2",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Kreia: the one thing that fueled her hatred most was the Force itself.",
+  "source": "https://starwars.archivum.wiki/article/kreia"
+ },
+ {
+  "qid": "rogueplanet",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Rogue Planet: Sekotan ships are grown from seed-partners that attach to a client; the clients must have their seed-partners cultivate a ship. The living apprenticeship wording is not confirmed but the rest of the options are unsupported.",
+  "source": "https://starwars.archivum.wiki/article/rogue_planet"
+ },
+ {
+  "qid": "rogueplanet",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum: the inhabitants of Zonama Sekot are Ferroans. Archivum Ferroan describes them as pale-blue humanoids with golden eyes, so human-descended in the stem is unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/rogue_planet"
+ },
+ {
+  "qid": "darkjourney",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Reviewsfrommycouch on Dark Journey: describes a budding romance between Jag (pilot for the Chiss Ascendancy) and Jaina.",
+  "source": "https://reviewsfrommycouch.com/?p=2778"
+ },
+ {
+  "qid": "darkjourney",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum: Jaina renames the seized frigate Trickster after Yun-Harla and in the end declines the Hapes queen-mother position; no page says what she chooses about the goddess role itself.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Dark_Journey"
+ },
+ {
+  "qid": "riptide",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "TheForce.net: central theme is identity (clones, a being worshiped as Mother) and archivum: Jaden mind is moved into a clone body and he grows suspicious when his scar vanishes. That does not match whether he is a Jedi at all; the keyed answer is unsupported but not shown false.",
+  "source": "https://www.theforce.net/books/reviews/r_riptide.asp"
+ },
+ {
+  "qid": "riptide",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "TheForce.net review: calls Riptide and Crosscurrent Star Wars horror novels, a thriller about clones, with identity as the central theme.",
+  "source": "https://www.theforce.net/books/reviews/r_riptide.asp"
+ },
+ {
+  "qid": "galaxyoffear",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Reactor: Zak and Tash are Alderaanian orphans off-planet when the Empire destroyed Alderaan; Wikipedia calls them survivors of its destruction.",
+  "source": "https://reactormag.com/star-wars-galaxy-of-fear-horror-series-goosebumps/"
+ },
+ {
+  "qid": "galaxyoffear",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Reactor and Wikipedia: the series brought Goosebumps-style horror, a different horror scenario in nearly every book, with the first six forming the Project Starscream arc.",
+  "source": "https://reactormag.com/star-wars-galaxy-of-fear-horror-series-goosebumps/"
+ },
+ {
+  "qid": "youngjediadv",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Wikipedia: tone aimed at young viewers with lessons of compassion, self-discipline and teamwork; critics call it a gentle entry point.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+ },
+ {
+  "qid": "youngjediadv",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Wikipedia: the show is set in the High Republic era and lists the High Republic line as related. The temples and optimism are not stated but the era is, and the other options are Nihil elements.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+ },
+ {
+  "qid": "wegd6",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia credits the game with popularizing alien names (Twi'lek, Rodian, Quarren) and nothing about organizational vocabulary, so the keyed claim is unsupported; the other options (lightsaber, Force, Sith) are not supported either.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "qid": "wegd6",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Wikipedia: Lucasfilm sent Zahn a box of the sourcebooks for the Thrawn trilogy and the game helped establish much of the Expanded Universe.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "qid": "trosnov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia/Den of Geek pages fetched do not cover this: Den of Geek notes Kylo is pleasantly angsty and lists additions (Snoke clones, Leia training) but no epilogue or pull-of-the-light content.",
+  "source": "https://www.denofgeek.com/?p=571935"
+ },
+ {
+  "qid": "trosnov",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia/Den of Geek pages fetched do not cover this: Den of Geek notes Kylo is pleasantly angsty and lists additions (Snoke clones, Leia training) but no epilogue or pull-of-the-light content.",
+  "source": "https://www.denofgeek.com/?p=571935"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Nick Rostu: Like all Korunnai, he was Force-sensitive; archivum Cronal/Rostu pages tie Rostu to Haruun Kal with Mace Windu. The Korunnai article itself was a placeholder.",
+  "source": "https://starwars.archivum.wiki/article/nick_rostu"
+ },
+ {
+  "qid": "lotfbetrayal",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Lumiya: after her repairs she wore a triangular headdress which, along with her lightwhip, became synonymous with her name.",
+  "source": "https://starwars.archivum.wiki/article/lumiya"
+ },
+ {
+  "qid": "ascendancy",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Lesser Evil: Thrawn is exiled to Lesser Space by order of the Defense Hierarchy Council; the page does not say he is delivered into the Empire path.",
+  "source": "https://starwars.archivum.wiki/article/thrawn_ascendancy:_lesser_evil"
+ },
+ {
+  "qid": "scoundrels",
+  "i": 1,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": ""
+ },
+ {
+  "qid": "riseofkylo",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": ""
+ },
+ {
+  "qid": "cloakdeception",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed. Archivum Scimitar page was only a placeholder.",
+  "source": "https://starwars.archivum.wiki/article/scimitar"
+ },
+ {
+  "qid": "allegiance",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": ""
+ },
+ {
+  "qid": "darksaber",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia mirror (Darksaber superweapon article) says only that when it tried to fire its superlaser and escape the weapon failed and asteroids destroyed it; the cause of failure is not given. Gizmodo/archivum pages could not be fetched.",
+  "source": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Darksaber.html"
+ },
+ {
+  "qid": "empiresendcomic",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": ""
+ },
+ {
+  "qid": "legacywar",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_legacy—war"
+ },
+ {
+  "qid": "aphra",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia Doctor Aphra lists Korin Aphra as father but says nothing about the relationship or Ordu Aspectu. Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/StarWarsDrAphraAndCrew"
+ },
+ {
+  "qid": "jediquest",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Granta Omega: a Force Blank with complete lack of Force sensitivity who hated the Jedi.",
+  "source": "https://starwars.archivum.wiki/article/granta_omega"
+ },
+ {
+  "qid": "shadowgames",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Javul Charn: a holostar spy hires smuggler Dash Rendar and others as bodyguards amid sabotage and a stolen-plans delivery; a caper thriller with bodyguard paranoia is a fair description (interpretive).",
+  "source": "https://starwars.archivum.wiki/article/javul_charn"
+ },
+ {
+  "qid": "kanancomic",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Not reached: the web-fetch hourly limit was exhausted before a page could be fetched for this detail; web search returns only titles, so nothing could be confirmed.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/Kanan"
+ },
+ {
+  "qid": "visions",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Wikipedia: shorts not bound to the timeline, drawing on Japanese, Irish and Ndebele traditions so the saga mythic structure travels across cultures (interpretive; canon timeline is explicitly not required).",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+ }
+]

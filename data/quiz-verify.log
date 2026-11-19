@@ -739,3 +739,29 @@ xwiron[4]  FALSE_STEM
     Archivum Kettch page: Zsinj asked whether the group "included an Ewok starfighter pilot" and Face, as General Kargin, improvised the Ewok Kettch; it was a question, not a demand to meet a "famous" pilot. Distractor "leader dines aboard" was also true (Zsinj invited Kargin aboard), so it was replaced.
     https://starwars.archivum.wiki/article/Kettch
 2026-11-19 audit-29 reviewer  vadersquest[9]  key credited 'the son of Skywalker' to Vader; in The Empire Strikes Back it is the Emperor's line to Vader. Key now names the exchange, not the speaker.
+essentialatlas[2]  WRONG
+    c: Core, Colonies, Inner Rim, Expansion Region, Mid Rim, Outer Rim, and Unknown | The Core and the Rim, with nothing at all officially charted in between them | Four quadrants divided evenly around Coruscant's own galactic meridian line | Twelve numbered sectors used by the Imperial fleet's official cartographers
+    -> Deep Core, Core Worlds, Inner Rim, Expansion Region, Mid Rim, Outer Rim, Unknown | The Core and the Rim, with nothing at all officially charted in between them | Four quadrants divided evenly around Coruscant's own galactic meridian line | Twelve numbered sectors used by the Imperial fleet's official cartographers   (answer slot 0)
+    Jedipedia: Part I (The Political Galaxy) covers the Deep Core, Core Worlds, Inner Rim, Expansion Region, Mid Rim, Hutt Space, Outer Rim Territories, Wild Space and the Unknown Regions. Colonies is not in that list and the keyed list omits the Deep Core, which the Atlas does cover (and which the bank asks about in another question). Keyed text changed to the Atlas list (partial, with Hutt Space and Wild Space left out).
+    https://www.jedipedia.net/wiki/Essential_Atlas
+mindor[5]  FALSE_STEM
+    q: Which Korunnai officer from Shatterpoint returns as Luke's exasperated aide?
+    -> Which Korunnai officer from Shatterpoint, enslaved as Shadowspawn's public puppet, does Luke free on Mindor?
+    Archivum Nick Rostu: Mace Windu later appointed Rostu as his aide; on Mindor Luke freed him from enslavement and Rostu then parted ways with Skywalker. He is never Luke aide. Stem reworded; answer unchanged.
+    https://starwars.archivum.wiki/article/nick_rostu
+darktide1[5]  FALSE_STEM
+    q: Which Vong commander — with his resentful aide Deign Lian — directs the advance?
+    -> Which Vong commander, revealed in the epilogue to have commanded the assaults on Dubrillion and Dantooine, vows revenge on the Jedi who killed his warriors?
+    Archivum Deign Lian lists his first appearance in Dark Tide II: Ruin (aide to Shedao Shai), so the aide clue is borrowed from book 2. For Onslaught itself: archivum Shedao Shai says his epilogue introduction reveals he commanded the Dubrillion and Dantooine assaults, and the liquisearch summary ends with Shai finding the dead warriors and vowing revenge. Stem reworded; answer unchanged.
+    https://starwars.archivum.wiki/article/shedao_shai
+darktimescomic[5]  WRONG
+    c: His wife and daughter, sold into slavery | His lost lightsaber, taken during the purge | Revenge on Vader for the Jedi he killed | A Jedi holocron hidden before Order 66
+    -> His wife and daughter, lost in the massacre | His lost lightsaber, taken during the purge | Revenge on Vader for the Jedi he killed | A Jedi holocron hidden before Order 66   (answer slot 0)
+    Archivum Bomo Greenbark: after Half-Axe he searches for his wife Mesa and daughter Resa; he learns Resa was sold into slavery and Mesa was killed. So wife and daughter sold into slavery is half false. Keyed text reworded to what the page supports.
+    https://starwars.archivum.wiki/article/bomo_greenbark
+glassabyss[6]  AMBIGUOUS
+    c: The discipline it costs him to be the Order's hard edge | His years as a Padawan under his own master | Why his lightsaber blade burns purple and no other color | His feud with Dooku from their days as fellow Masters
+    -> The discipline it costs him to be the Order's hard edge | His years as a Padawan under his own master | His secret years as a bounty hunter before the Order | His feud with Dooku from their days as fellow Masters   (answer slot 0)
+    Inverse says the novel explains why Mace lightsaber is purple (and presents Jedi discipline as channeling emotion), so the purple-blade distractor is also true. Distractor replaced with a false one; keyed answer unchanged.
+    https://www.inverse.com/entertainment/mace-windu-the-glass-abyss-novel-steven-barnes
+2026-11-19 audit-29 reviewer  essentialatlas[2]  agent's replacement key listed Deep Core..Unknown without Colonies, Hutt Space or Wild Space; its own source (Jedipedia) lists more regions. Key generalised to 'Concentric regions, from the Deep Core out to the Unknown Regions', true on either list.

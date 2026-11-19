@@ -1,0 +1,44 @@
+{
+ "essentialatlas": {
+  "2": {
+   "c": [
+    "Concentric regions, from the Deep Core out to the Unknown Regions",
+    "The Core and the Rim, with nothing at all officially charted in between them",
+    "Four quadrants divided evenly around Coruscant's own galactic meridian line",
+    "Twelve numbered sectors used by the Imperial fleet's official cartographers"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "mindor": {
+  "5": {
+   "q": "Which Korunnai officer from Shatterpoint, enslaved as Shadowspawn's public puppet, does Luke free on Mindor?"
+  }
+ },
+ "darktide1": {
+  "5": {
+   "q": "Which Vong commander, revealed in the epilogue to have commanded the assaults on Dubrillion and Dantooine, vows revenge on the Jedi who killed his warriors?"
+  }
+ },
+ "darktimescomic": {
+  "5": {
+   "c": [
+    "His wife and daughter, lost in the massacre",
+    "His lost lightsaber, taken during the purge",
+    "Revenge on Vader for the Jedi he killed",
+    "A Jedi holocron hidden before Order 66"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "glassabyss": {
+  "6": {
+   "c": [
+    "The discipline it costs him to be the Order's hard edge",
+    "His years as a Padawan under his own master",
+    "His secret years as a bounty hunter before the Order",
+    "His feud with Dooku from their days as fellow Masters"
+   ]
+  }
+ }
+}

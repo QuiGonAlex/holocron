@@ -1,0 +1,2169 @@
+[
+ {
+  "qid": "empirecomic",
+  "works": [
+   "legends: Empire (1 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 1,
+    "d": 1,
+    "q": "What is the opening arc, Betrayal, about?",
+    "c": [
+     "Imperial officers plotting a coup against the Emperor",
+     "Luke's early training with a hidden Jedi mentor",
+     "Leia's capture aboard her blockade runner Tantive IV",
+     "Jabba's palace and its treacherous criminal court itself"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "d": 2,
+    "q": "Who crushes the Moffs' coup plot in the Betrayal arc?",
+    "c": [
+     "Palpatine, in his own throne room",
+     "Darth Vader, sent to break it up",
+     "Boba Fett, hunting the plotters",
+     "Grand Moff Tarkin, restoring order"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "d": 2,
+    "q": "Which farmboy's pre-Yavin life gets extended attention?",
+    "c": [
+     "Biggs Darklighter's, at the Academy",
+     "Han Solo's, on the streets of Corellia",
+     "Wedge Antilles's, back on Corellia",
+     "Luke Skywalker's, back on Tatooine"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Which of Luke's friends leaves Tatooine to join the Rebellion first?",
+    "c": [
+     "Biggs Darklighter",
+     "Wedge Antilles",
+     "Camie Marstrap, at home",
+     "Fixer Thanel, at home"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Whose perspective does the series often take that novels rarely did?",
+    "c": [
+     "Ordinary Imperial soldiers'",
+     "Hutt crime bosses' own",
+     "Jedi Masters', hiding in exile",
+     "Astromech droids' alone, mostly"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "Which princess-centered arcs show the Alliance's early networks?",
+    "c": [
+     "Leia's diplomatic and underground missions",
+     "Mon Mothma's arcs rallying the Core worlds",
+     "Padmé's, set decades before the Alliance",
+     "Winter's, running supply raids for the fleet"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What tone separates Empire from the classic Marvel run?",
+    "c": [
+     "Grounded, war-story realism instead of pulp adventure",
+     "Broad, over-the-top slapstick comedy throughout the run",
+     "Gothic horror atmosphere hanging over every single issue",
+     "Sweeping courtly romance driving nearly every subplot"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "essentialatlas",
+  "works": [
+   "legends: The Essential Atlas (—, ref)"
+  ],
+  "questions": [
+   {
+    "i": 1,
+    "d": 1,
+    "q": "What are the great trade routes it charts called?",
+    "c": [
+     "Hyperlanes, like the Perlemian and Corellian Run",
+     "Warp corridors charted by Imperial cartographers",
+     "Jump gates built at every major trade hub in the Core",
+     "Star roads marked by ancient beacons across the Rim"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "d": 2,
+    "q": "Which regions does it divide the galaxy into?",
+    "c": [
+     "Core, Colonies, Inner Rim, Expansion Region, Mid Rim, Outer Rim, and Unknown",
+     "The Core and the Rim, with nothing at all officially charted in between them",
+     "Four quadrants divided evenly around Coruscant's own galactic meridian line",
+     "Twelve numbered sectors used by the Imperial fleet's official cartographers"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "d": 2,
+    "q": "What did the book do for the fiction that came after?",
+    "c": [
+     "Gave writers a consistent, navigable galaxy",
+     "Writers largely ignored its new maps",
+     "Replaced the novels as the story source",
+     "Provided decorative art for collectors' shelves"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Which older reference tradition does it extend?",
+    "c": [
+     "West End Games' sector-building sourcebooks",
+     "The novelizations adapted from each of the six films",
+     "The comics produced by Dark Horse and Marvel",
+     "The films' own opening crawls and dialogue"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "Why is astrography contentious in Star Wars?",
+    "c": [
+     "Films and novels invented worlds without regard to a map",
+     "No one cares enough to notice the many inconsistencies",
+     "It is fully consistent across every single film and book",
+     "It was never even attempted before this atlas came out"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What is the Deep Core noted for?",
+    "c": [
+     "Crowded stars and treacherous, slow navigation",
+     "Emptiness, with few stars and even fewer worlds",
+     "Being uninhabited, avoided by every major species",
+     "Sitting entirely outside the galaxy's disk"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/The_Essential_Atlas"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "guardianswhills",
+  "works": [
+   "canon: Guardians of the Whills (1 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "What is the Empire stripping from the ground beneath the temples?",
+    "c": [
+     "Kyber crystal",
+     "Coaxium fuel",
+     "Raw doonium ore",
+     "Raw Kessel spice"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "d": 2,
+    "q": "What do the two friends embody in counterpoint?",
+    "c": [
+     "Faith that endures and love that guards it",
+     "A quiet old rivalry masked as friendship",
+     "An old Jedi master and his reluctant student",
+     "A stern temple priest and a defiant heretic"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Whose orphans pull the pair from survival into responsibility?",
+    "c": [
+     "Two Disciple sisters running a home for Jedha's war orphans",
+     "Saw's own partisan recruits, still training hard in the tunnels",
+     "The Temple's last handful of surviving armed Guardians",
+     "A smuggler clan hiding out in Jedha's lower city tunnels"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What mantra threads the novel as it will the film?",
+    "c": [
+     "I am one with the Force, and the Force is with me",
+     "The Jedi Code, recited nightly by Temple younglings",
+     "The Force will be with you, always",
+     "Your eyes can deceive you; don't trust them"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What quiet dread does the reader carry that the heroes cannot?",
+    "c": [
+     "Jedha's appointment with the Death Star",
+     "Baze's coming betrayal of his oldest friend",
+     "Chirrut's blindness, slowly worsening still",
+     "No dread at all, only quiet relief"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "mindor",
+  "works": [
+   "legends: Luke Skywalker and the Shadows of Mindor (5 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Who is Shadowspawn really?",
+    "c": [
+     "Cronal — the dark adept once called Blackhole",
+     "Kadann, the dwarf Prophet of the Dark Side",
+     "Sate Pestage, the Emperor's exiled vizier",
+     "Jerec, the blind Inquisitor who hunted Ruusan"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which Korunnai officer from Shatterpoint returns as Luke's exasperated aide?",
+    "c": [
+     "Nick Rostu",
+     "Kar Vastor",
+     "Depa Billaba",
+     "Chalk"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What is the Shadow Crown's power over its wearer's forces?",
+    "c": [
+     "Melding minds into obedient extensions of Cronal's will",
+     "Cloaking whole squadrons inside the Shadow's own dust",
+     "Sealing his troops from the Force so no Jedi can read them",
+     "Knitting wounds shut faster than blasters can open them"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What kind of storytelling frames the book, in-universe?",
+    "c": [
+     "A pulp legend",
+     "A Senate hearing",
+     "Leia's memoirs",
+     "A droid's log"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What does Luke conclude about the dark side by the end?",
+    "c": [
+     "That it feeds on the will to use others",
+     "That it is only fear wearing a mask",
+     "That it can be burned out of a person",
+     "That it must be met with greater force"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "rotjnov",
+  "works": [
+   "legends: Return of the Jedi (novelization) (4 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "Where does the Return of the Jedi novelization open?",
+    "c": [
+     "Aboard the unfinished second Death Star, as Vader lands",
+     "On Tatooine, with the plan to rescue Han already in motion",
+     "On Endor, before the shield generator is finished",
+     "On Coruscant, deep in the Imperial Senate chambers"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "d": 3,
+    "q": "What does the novel add to Vader's final moments?",
+    "c": [
+     "Anakin's interior return, from inside the mask",
+     "A final spoken apology to Obi-Wan Kenobi's ghost",
+     "A prolonged duel with the Emperor",
+     "A last vision of Padmé Amidala"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "How does the novel treat the Emperor's confidence?",
+    "c": [
+     "As arrogance built on foresight he trusts too far",
+     "As calculated caution and lingering doubt",
+     "As reckless madness with no real plan",
+     "It leaves his mindset an unexplored mystery to readers"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What does Luke understand about his father before the throne room?",
+    "c": [
+     "That there is enough of Anakin left to reach",
+     "That he must strike his father down",
+     "That Vader is truly a clone of the man",
+     "That his father is gone forever, replaced by Vader"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What did the three original-trilogy novelizations by Foster, Glut, and Kahn collectively provide?",
+    "c": [
+     "The saga in prose for a generation before home video",
+     "Three additional big-budget feature films for theaters",
+     "A tie-in comic book anthology series",
+     "Home video game adaptations for consoles"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi_(novel)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "darktide1",
+  "works": [
+   "legends: Dark Tide I: Onslaught (25 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which Vong commander — with his resentful aide Deign Lian — directs the advance?",
+    "c": [
+     "Shedao Shai",
+     "Nom Anor",
+     "Tsavong Lah",
+     "Da'Gara"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Which Caamasi senator chooses to go among the enemy as a voice of peace?",
+    "c": [
+     "Elegos A'Kla",
+     "Borsk Fey'lya",
+     "Cal Omas",
+     "Triebakk"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What do the Jedi discover the invaders feel toward machines?",
+    "c": [
+     "Blasphemy",
+     "Envy",
+     "Indifference",
+     "Secret dependence"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does Corran insist his strike teams practice that chafes younger Jedi?",
+    "c": [
+     "Fighting as soldiers",
+     "Total pacifism",
+     "Meditation before every sortie",
+     "Fighting blindfolded"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "kotorwar",
+  "works": [
+   "legends: War (3,963 BBY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "What does Kace believe the Mandalorians offer that the Republic lost?",
+    "c": [
+     "Honor and family",
+     "Immortality",
+     "The dark side purified",
+     "Peace"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What does Zayne's stubborn decency accomplish amid the war's machinery?",
+    "c": [
+     "Sabotaging Kace's grand design without becoming a killer to do it",
+     "Nothing — he flees the battlefield in shame and never once looks back",
+     "Kace's own conversion back to the Jedi Order's old teachings",
+     "A Republic rout so total that Mandalore himself sues for peace by dawn"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What role do the battles of this mini play in the era's legend?",
+    "c": [
+     "Street-level witness to the war KOTOR's veterans only reminisce about",
+     "The war's turning point that ends the whole campaign for good",
+     "Revan's public unmasking as the entire war's true hero and savior",
+     "Malachor's prelude, secretly staged by the Jedi Council years in advance"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "Which armored enigma — the questioning Mandalorian — echoes through Zayne's saga?",
+    "c": [
+     "Rohlan Dyre, the deserter who keeps asking why",
+     "Canderous Ordo, a hardened Mandalorian mercenary",
+     "Cassus Fett, Mandalore's own top strategist",
+     "Demagol, the scientist who stole his armor"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "darktimescomic",
+  "works": [
+   "legends: Dark Times (19 BBY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "What was Jennir's last act of the war?",
+    "c": [
+     "Leading clones who then turned on him under Order 66",
+     "Personally striking down Grievous in one final duel",
+     "Standing personal guard over Padmé Amidala on Coruscant",
+     "Fleeing Coruscant just ahead of the clone purge itself"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "d": 3,
+    "q": "What does Bomo search for through the series?",
+    "c": [
+     "His wife and daughter, sold into slavery",
+     "His lost lightsaber, taken during the purge",
+     "Revenge on Vader for the Jedi he killed",
+     "A Jedi holocron hidden before Order 66"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What moral shape does Jennir's arc take?",
+    "c": [
+     "A Jedi drifting toward killing as a solution",
+     "Redemption sought through the Imperial Senate",
+     "Founding a new Order to replace the fallen Jedi",
+     "Serving the Empire to survive the purge"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does Vader's own thread in these issues examine?",
+    "c": [
+     "The suit, the leash, and the ruins of Anakin Skywalker",
+     "Grand fleet strategy against the fledgling Rebellion",
+     "His long and fruitless galaxy-wide hunt for Obi-Wan Kenobi",
+     "Padmé's hidden grave and who still tends it in secret"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "talesmoseisley",
+  "works": [
+   "legends: Tales from the Mos Eisley Cantina (0 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "What does Wuher famously refuse to serve?",
+    "c": [
+     "Droids",
+     "Wookiees",
+     "Jedi",
+     "Imperials"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Tales_from_the_Mos_Eisley_Cantina"
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "d": 3,
+    "q": "What does the anthology give the cantina's aliens?",
+    "c": [
+     "Names, histories, and reasons to be there",
+     "New species names only, with no backstory",
+     "Backstories taken from the Marvel comics",
+     "One night's dialogue and nothing more"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Tales_from_the_Mos_Eisley_Cantina"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "Which Star Wars publishing tradition did this book launch?",
+    "c": [
+     "The Tales anthologies of background characters",
+     "The Thrawn trilogy's revival of the Bantam era",
+     "The Essential Guides to ships and characters",
+     "The young reader Jedi Apprentice paperbacks"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Tales_from_the_Mos_Eisley_Cantina"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "Which famous later anthology borrowed its trick?",
+    "c": [
+     "From a Certain Point of View",
+     "Tales of the Jedi",
+     "Legends of Luke Skywalker only",
+     "The Essential Guides"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Tales_from_the_Mos_Eisley_Cantina"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "marvelminis",
+  "works": [
+   "canon: Marvel character miniseries (0–3 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 0,
+    "d": 1,
+    "q": "What are these Marvel character miniseries?",
+    "c": [
+     "Short solo runs spotlighting individual characters",
+     "A single ongoing title that rotates its lead",
+     "Comic adaptations of the films, issue by issue",
+     "Anthologies of short stories by many hands"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://dorksideoftheforce.com/2016/03/04/marvel-to-debut-han-solo-miniseries-set-between-episodes-iv-and-v/"
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "d": 2,
+    "q": "What does Lando steal in his miniseries?",
+    "c": [
+     "A luxury yacht that turns out to be the Emperor's",
+     "A Hutt pleasure barge with its spice hold still full",
+     "A crate of kyber crystals bound for an Imperial lab",
+     "A prototype hyperdrive out of an Imperial shipyard"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://dorksideoftheforce.com/2016/03/04/marvel-to-debut-han-solo-miniseries-set-between-episodes-iv-and-v/"
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "d": 2,
+    "q": "Which Wookiee headlined his own miniseries?",
+    "c": [
+     "Chewbacca",
+     "Tarfful",
+     "Lowbacca",
+     "Black Krrsantan"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://dorksideoftheforce.com/2016/03/04/marvel-to-debut-han-solo-miniseries-set-between-episodes-iv-and-v/"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What do these minis let Marvel do?",
+    "c": [
+     "Give supporting characters a full arc without the main title",
+     "Retell the film trilogies panel by panel for a younger audience",
+     "Publish stories outside continuity where anything can happen",
+     "Collect the newspaper strips of the 1980s in one volume"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://dorksideoftheforce.com/2016/03/04/marvel-to-debut-han-solo-miniseries-set-between-episodes-iv-and-v/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "balancepoint",
+  "works": [
+   "legends: Balance Point (26 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 3,
+    "d": 2,
+    "q": "Who is maimed at the warmaster's hands before Jacen moves?",
+    "c": [
+     "Leia",
+     "Han",
+     "Mara",
+     "Danni"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "Which scheming executor works Duro's politics from within?",
+    "c": [
+     "Nom Anor",
+     "Harrar",
+     "Vergere",
+     "Onimi"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What grim economy governs the refugee settlements?",
+    "c": [
+     "Corrupt administration selling safety while the sky fills with enemies",
+     "Bounty payments for informers, with settlers selling each other's names",
+     "Ration credits held by the Jedi relief mission, which decides who eats",
+     "Yuuzhan Vong tithes of living captives, taken in exchange for a truce"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "tatooineghost",
+  "works": [
+   "legends: Tatooine Ghost (8 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Which of young Anakin's childhood friends do they meet, grown old?",
+    "c": [
+     "Kitster Banai",
+     "Wald only",
+     "Sebulba",
+     "Jira"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What decision do Han and Leia reach by the end?",
+    "c": [
+     "To have children",
+     "To retire",
+     "To leave the Alliance",
+     "To divorce"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "Which Tusken element of the story deepens Leia's understanding of Anakin?",
+    "c": [
+     "The raid that killed Shmi and what he did after",
+     "A childhood friendship with a Tusken boy",
+     "The war band Anakin later rode with as a Jedi",
+     "A Tusken elder who remembers his podracing"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "fromcertainpov",
+  "works": [
+   "canon: From a Certain Point of View (0 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which famous cantina moment gets retold from the other side?",
+    "c": [
+     "Greedo's",
+     "Jabba's",
+     "The trash compactor",
+     "Alderaan's destruction"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/From_a_Certain_Point_of_View"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does the format reveal about the original film?",
+    "c": [
+     "How much life crowds its edges in a single frame",
+     "Plot holes the original filmmakers tried to hide",
+     "Continuity errors scattered across the trilogy",
+     "Alternate cuts that test audiences rejected"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/From_a_Certain_Point_of_View"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "Which everyday viewpoints proved most beloved by readers?",
+    "c": [
+     "The ones that make bit players into whole people",
+     "The Jedi ones, retelling their familiar heroics",
+     "The Vader one, seen through his own mask's eyes",
+     "The droid ones, beeping their way through the drama"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/From_a_Certain_Point_of_View"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "glassabyss",
+  "works": [
+   "canon: Mace Windu: The Glass Abyss (32 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "What kind of mission does Mace take?",
+    "c": [
+     "A personal one he does not fully clear with the Council",
+     "A Council-ordered hunt for Dooku's Separatist paymasters",
+     "A fleet command given him after the losses at Geonosis",
+     "A diplomatic errand arranged by Chancellor Palpatine"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://www.space.com/star-wars-novel-mace-windu-glass-abyss-preview"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What does the novel explore about Mace specifically?",
+    "c": [
+     "The discipline it costs him to be the Order's hard edge",
+     "His years as a Padawan under his own master",
+     "Why his lightsaber blade burns purple and no other color",
+     "His feud with Dooku from their days as fellow Masters"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://www.space.com/star-wars-novel-mace-windu-glass-abyss-preview"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What does the aftermath of Naboo mean for the Jedi?",
+    "c": [
+     "An enemy is loose and they do not know where",
+     "A war to be fought openly across the Outer Rim",
+     "A clear victory, the last Sith dead on Naboo",
+     "A lasting peace bought by the Federation's defeat"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://www.space.com/star-wars-novel-mace-windu-glass-abyss-preview"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "tpmnov",
+  "works": [
+   "legends: The Phantom Menace (novelization) (32 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "What does the novel let readers hear that the film cannot?",
+    "c": [
+     "The characters' interior reasoning, especially Qui-Gon's",
+     "Brand-new dialogue that never appears in the theatrical cut",
+     "A different ending where the Trade Federation wins",
+     "The film's musical score described in prose detail"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "How does Brooks handle Anakin's dream of freeing slaves?",
+    "c": [
+     "As a recurring vision that frames who he wants to be",
+     "He cuts it from the manuscript before its final draft",
+     "As a Sith trick planted by Darth Sidious himself",
+     "As a joke Anakin makes to Padmé on Tatooine"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "Which body ruled the Republic in the novel's political passages?",
+    "c": [
+     "A Senate paralyzed by procedure",
+     "A military junta of generals",
+     "The Jedi Council, ruling in secret",
+     "The Trade Federation's directors"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(novel)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "visualdictcanon",
+  "works": [
+   "canon: Visual Dictionaries (—, ref)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which productions have received their own volumes?",
+    "c": [
+     "The films and the streaming series alike",
+     "The old 1980s radio drama adaptations",
+     "Fan-made YouTube parody video series",
+     "Independently produced fan films posted online"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What do these books frequently settle?",
+    "c": [
+     "Naming and background questions that fans argue over",
+     "Plot holes left open by the film's rushed editing",
+     "Casting decisions the director made late in production",
+     "Release dates for the next several Disney+ series"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "Which companion line shows ships in cutaway?",
+    "c": [
+     "Incredible Cross-Sections",
+     "The Essential Atlas",
+     "Timelines, the 2023 guide",
+     "Ultimate Star Wars"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.com/news/8-things-we-learned-from-star-wars-the-last-jedi-the-visual-dictionary"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "fallsith",
+  "works": [
+   "legends: The Fall of the Sith Empire (5,000 BBY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What dangerous trophy does Odan-Urr preserve from the war?",
+    "c": [
+     "A Sith holocron",
+     "Sadow's sword",
+     "Ragnos's amulet",
+     "A Massassi war-blade"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: Sith holocron not covered.",
+      "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "Sadow's exile seeds which later menace on a far world?",
+    "c": [
+     "The dark legacy that will one day school Freedon Nadd",
+     "The Mandalorian crusades that will sweep the Outer Rim",
+     "The Hundred-Year Darkness among the fallen Jedi",
+     "The rakghoul plague that would ravage Taris"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: Nadd/Sadow link not covered.",
+      "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "yodadr",
+  "works": [
+   "legends: Yoda: Dark Rendezvous (19.5 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "What is Scout's distinction among Padawans?",
+    "c": [
+     "Weak in the Force, she wins through grit, cunning, and refusing to quit",
+     "The strongest telekinetic in her class, and the one Yoda watches closest",
+     "Dooku's grandniece, kept close so the Council can watch what she becomes",
+     "A freed slave brought to the Temple years past the usual age"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What tone sets this novel apart from its Clone Wars shelf-mates?",
+    "c": [
+     "Warm wit and interiority",
+     "Grimdark horror",
+     "Courtroom procedural",
+     "Pure military thriller"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "kotor2",
+  "works": [
+   "legends: Knights of the Old Republic II: The Sith Lords (3,951 BBY, game)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Who built the Mass Shadow Generator - and carries the guilt of it still?",
+    "c": [
+     "Bao-Dur",
+     "Canderous",
+     "HK-47",
+     "Atton"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What does Kreia claim to hate above all?",
+    "c": [
+     "The Force itself",
+     "The Exile herself",
+     "The Republic, for its failures",
+     "Weakness itself"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "rogueplanet",
+  "works": [
+   "legends: Rogue Planet (29 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "How is a Sekotan ship bonded to its owner?",
+    "c": [
+     "Through seed-partners chosen in a living apprenticeship",
+     "By slave circuits keyed to the buyer's biometrics",
+     "With a kyber crystal cut to the owner's Force signature",
+     "By a ritual grafting of the pilot's blood into the hull"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What are the planet's human-descended inhabitants called?",
+    "c": [
+     "Ferroans",
+     "Ithorians",
+     "Sekotans of the Magister's line only",
+     "Yuuzhan"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "darkjourney",
+  "works": [
+   "legends: Dark Journey (27 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 5,
+    "d": 3,
+    "q": "Which Chiss-raised pilot begins his long romance with Jaina here?",
+    "c": [
+     "Jagged Fel",
+     "Zekk",
+     "Lowbacca",
+     "Ganner"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What does Jaina ultimately choose about the goddess role?",
+    "c": [
+     "To wield the deception as a weapon without believing it",
+     "To embrace the mantle of Yun-Harla as a true calling",
+     "To hand the goddess persona to Kyp Durron instead",
+     "To renounce the disguise publicly so the lie loses its force"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "riptide",
+  "works": [
+   "legends: Riptide (44 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What question torments Jaden throughout?",
+    "c": [
+     "Whether he is a Jedi at all, or just a man with a saber",
+     "Whether Kyle Katarn was right to train him in the first place",
+     "Whether the Order should be rebuilt without Luke",
+     "Whether Relin's sacrifice on the Harbinger was wasted"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What genre flavor do these two novels bring to Legends?",
+    "c": [
+     "Horror-tinged thriller with cloning and identity dread",
+     "Courtroom procedural built on a Senate war-crimes trial",
+     "Slow-burn romance set against a Corellian trade war",
+     "Sweeping military epic of fleet actions and staff rooms"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "galaxyoffear",
+  "works": [
+   "legends: Eaten Alive (0 ABY, novel)",
+   "legends: City of the Dead (0 ABY, novel)",
+   "legends: Planet Plague (0 ABY, novel)",
+   "legends: The Nightmare Machine (0 ABY, novel)",
+   "legends: Ghost of the Jedi (0 ABY, novel)",
+   "legends: Army of Terror (0 ABY, novel)",
+   "legends: The Brain Spiders (0 ABY, novel)",
+   "legends: The Swarm (0 ABY, novel)",
+   "legends: Spore (1 ABY, novel)",
+   "legends: The Doomsday Ship (1 ABY, novel)",
+   "legends: Clones (1 ABY, novel)",
+   "legends: The Hunger (1 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "What happened to the parents of the siblings who lead the series?",
+    "c": [
+     "They died with Alderaan",
+     "The Empire executed them",
+     "They abandoned them",
+     "Unknown"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Galaxy_of_Fear"
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What does the series borrow structurally from Goosebumps?",
+    "c": [
+     "A standalone horror premise per book with a running arc",
+     "Branching endings the reader chooses in the closing pages",
+     "A cursed object that carries the story from book to book",
+     "A fresh cast each book, with no one carried over"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Galaxy_of_Fear"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "youngjediadv",
+  "works": [
+   "canon: Young Jedi Adventures (232 BBY, tv)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What tone separates the series from the adult High Republic line?",
+    "c": [
+     "Gentle problem-solving instead of galactic horror",
+     "Grimdark violence across a galaxy at war",
+     "Dense political intrigue inside the Senate",
+     "High-stakes military drama across the front lines of war"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What does Young Jedi Adventures share with the adult High Republic publishing line?",
+    "c": [
+     "The era, the temples, and the Republic's optimism",
+     "The Nihil war and its marauding raiders threatening trade",
+     "The Nameless, creatures that blind the Force itself",
+     "Marchion Ro, the ruthless Eye of the Nihil"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Young_Jedi_Adventures"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "wegd6",
+  "works": [
+   "legends: Star Wars: The Roleplaying Game (West End Games) (—, ref)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "Which iconic Star Wars term was popularized through these books?",
+    "c": [
+     "Much of the Empire's and Rebellion's organizational vocabulary",
+     "The word 'lightsaber', which the films had left as laser sword",
+     "'The Force', coined for the first rulebook and adopted afterward",
+     "'Sith', which the sourcebooks invented before the films used it"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+     }
+    ]
+   },
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What is the D6 line's standing among fans today?",
+    "c": [
+     "Revered as the foundation of the Expanded Universe's texture",
+     "Dismissed as a curiosity that shaped none of the later fiction",
+     "Prized by collectors, though the novelists passed it over",
+     "Treated as apocrypha after Lucasfilm ruled its material non-canon"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "trosnov",
+  "works": [
+   "canon: The Rise of Skywalker (novelization) (35 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What extra interiority does the book supply for Kylo?",
+    "c": [
+     "The pull of the light he keeps refusing",
+     "His envy of Rey's untrained raw power",
+     "Pride at having killed Rey's parents himself",
+     "Designs for a Sith temple on Exegol"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://www.denofgeek.com/?p=571935"
+     }
+    ]
+   },
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What does the epilogue add?",
+    "c": [
+     "More on Rey's choice of the Skywalker name",
+     "A first look at Rey's new students",
+     "A hook for the Sith cult's survivors on Exegol",
+     "Poe's return to Yavin and the family he left"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://www.denofgeek.com/?p=571935"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "shatterpoint",
+  "works": [
+   "legends: Shatterpoint (21.5 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "The Force-sensitive native humans of Haruun Kal are called what?",
+    "c": [
+     "Korunnai",
+     "Ewoks",
+     "Gungans",
+     "Nightsisters"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: Korunnai as the name of the native Force-sensitive humans not confirmed (Kar Vastor page calls him a Korunnai leader).",
+      "source": "https://en.wikipedia.org/wiki/Shatterpoint"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "lotfbetrayal",
+  "works": [
+   "legends: Betrayal (40 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What is Lumiya's signature weapon?",
+    "c": [
+     "The lightwhip",
+     "A double-bladed saber",
+     "Sith poison darts",
+     "A cortosis staff"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: Lightwhip not covered.",
+      "source": "https://en.wikipedia.org/wiki/Betrayal_(Star_Wars_novel)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "ascendancy",
+  "works": [
+   "canon: Thrawn Ascendancy (19 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "How does the trilogy end for Thrawn himself?",
+    "c": [
+     "Exiled — delivered deliberately into the Empire's path",
+     "Promoted to Supreme General of the Defense Force",
+     "Killed in the fighting at Sunrise, replaced by a double",
+     "Retired into the Mitth homestead as a family elder"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: Lesser Evil ending not covered by fetched pages.",
+      "source": "https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "scoundrels",
+  "works": [
+   "legends: Scoundrels (0 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 1,
+    "d": 1,
+    "q": "What genre is it gleefully wearing?",
+    "c": [
+     "A heist — Ocean's Eleven in a galaxy far, far away",
+     "A survival horror piece, Alien aboard a Star Destroyer",
+     "A courtroom drama, all cross-examination and reversals",
+     "A locked-room mystery in the Christie mold"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "riseofkylo",
+  "works": [
+   "canon: The Rise of Kylo Ren (28 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does the new name mean, assembled from what he shed?",
+    "c": [
+     "Kylo Ren — Solo and Skywalker melted down into something else",
+     "An old Sith title he takes from the private records Vader left",
+     "A code name the Knights assign to each new recruit",
+     "A word out of the Jedi texts Luke kept hidden from him"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "cloakdeception",
+  "works": [
+   "legends: Cloak of Deception (33 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What is Maul's ship called?",
+    "c": [
+     "Scimitar",
+     "Nightbrother",
+     "Bloodfin",
+     "Scythe"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "allegiance",
+  "works": [
+   "legends: Allegiance (0 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "What are the deserters trying to prove?",
+    "c": [
+     "That they can serve the Empire's ideals better than its officers",
+     "That the Rebellion was right about the Empire from the start",
+     "That Vader has been betraying the Emperor for years",
+     "That a stormtrooper can vanish into the galaxy and stay gone"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "darksaber",
+  "works": [
+   "legends: Darksaber (12 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Why does the weapon fail so ignominiously?",
+    "c": [
+     "Shoddy Hutt construction",
+     "Republic commandos sabotage its firing controls",
+     "It runs out of fuel",
+     "Durga cancels the project under Republic pressure"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "empiresendcomic",
+  "works": [
+   "legends: Empire's End (11 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What Imperial faction squabbles over the wreckage afterward?",
+    "c": [
+     "Warlords carving up the remnant, with Xandel Carivus among them",
+     "The Yevetha, seizing the shipyards at N'zoth for their own purge",
+     "Black Sun's vigos, buying Star Destroyers off bankrupt Moffs",
+     "Ysanne Isard's loyalists, holding Coruscant against the fleet"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "legacywar",
+  "works": [
+   "legends: Legacy — War (138 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What is Cade's final choice about his heritage?",
+    "c": [
+     "Accepting what being a Skywalker demands, on his own terms",
+     "Taking Krayt's throne and ruling the Sith in his place",
+     "Rejecting the name for good and vanishing into the spice trade",
+     "Turning the family legacy over to Ania and retiring to Tatooine"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "aphra",
+  "works": [
+   "canon: Doctor Aphra (0 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "What is Aphra's relationship with her father about?",
+    "c": [
+     "His obsession with the Ordu Aspectu and her contempt for it",
+     "A long-disputed inheritance from his family's private estate",
+     "A long-planned act of revenge against him and his work",
+     "Nothing; the two have not spoken in many long years"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Doctor_Aphra"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "jediquest",
+  "works": [
+   "legends: Path to Truth (27–22 BBY, novel)",
+   "legends: The Way of the Apprentice (27–22 BBY, novel)",
+   "legends: The Trail of the Jedi (27–22 BBY, novel)",
+   "legends: The Dangerous Games (27–22 BBY, novel)",
+   "legends: The Master of Disguise (27–22 BBY, novel)",
+   "legends: The School of Fear (27–22 BBY, novel)",
+   "legends: The Shadow Trap (27–22 BBY, novel)",
+   "legends: The Moment of Truth (27–22 BBY, novel)",
+   "legends: The Changing of the Guard (27–22 BBY, novel)",
+   "legends: The False Peace (27–22 BBY, novel)",
+   "legends: The Final Showdown (27–22 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What is unusual about Granta Omega in the Force?",
+    "c": [
+     "He has no Force sensitivity at all, and hates those who do",
+     "He draws on the Force only through the Sith holocron he carries",
+     "He is a fallen Padawan who left the Order the year Ferus did",
+     "He hides his sensitivity behind a Force-damping implant"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Jedi_Quest"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "shadowgames",
+  "works": [
+   "legends: Shadow Games (18 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What kind of story is it, in tone?",
+    "c": [
+     "A caper thriller with a bodyguard's paranoia",
+     "A war epic told from inside a clone legion",
+     "A ghost story set aboard a derelict hulk",
+     "A courtroom drama built around a Senate scandal"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.fandom.com/wiki/Javul_Charn"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "kanancomic",
+  "works": [
+   "canon: Kanan (19 BBY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What does Caleb do with his identity afterward?",
+    "c": [
+     "Buries it — becoming Kanan Jarrus",
+     "Keeps using the name Caleb Dume",
+     "Takes his fallen master's name Billaba",
+     "Poses as a clone army deserter"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://starwars.archivum.wiki/article/Kanan_2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "visions",
+  "works": [
+   "canon: Star Wars: Visions (—, tv)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What does the anthology argue about the saga?",
+    "c": [
+     "That its myth belongs to every storytelling tradition",
+     "That its canon timeline is what gives it weight",
+     "That anime is the form the saga was meant for",
+     "That the Skywalker line is the only story worth telling"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Earlier pass could not verify: undefined",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+     }
+    ]
+   }
+  ]
+ }
+]
