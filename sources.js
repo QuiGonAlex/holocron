@@ -2507,7 +2507,7 @@ window.SWSOURCES = {
    "syn": "Alphabetical guide to more than one hundred species, giving homeworlds, pronunciations and a new full-color illustration for each entry.",
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_New_Essential_Guide_to_Alien_Species",
-   "note": "Successor to Ann Margaret Lewis's The Essential Guide to Alien Species (Del Rey, 2001), which the archive holds separately. It is a revised and expanded replacement rather than a reprint: same lead author, but the first edition of the guide printed in full color, with a newly commissioned illustration by Helen Keier for each of 100+ species and coverage extended to prequel-era material. Published October 31, 2006; a Del Rey eBook followed in April 2013. Cover title carries the Star Wars prefix."
+   "note": "Successor to Ann Margaret Lewis's The Essential Guide to Alien Species (Del Rey, 2001), which the archive holds separately. It is a revised and expanded replacement rather than a reprint: Lewis co-wrote it with Helen Keier, and it is the first edition of the guide printed in full color, with new illustrations by Chris Trevas and William O'Connor for each of 100+ species and coverage extended to prequel-era material. Published October 31, 2006; a Del Rey eBook followed in April 2013. Cover title carries the Star Wars prefix."
   },
   {
    "id": "the-new-essential-guide-to-droids",
@@ -2564,10 +2564,10 @@ window.SWSOURCES = {
    "pub": "DK",
    "year": 2015,
    "scope": "General reference - canon fact compendium",
-   "syn": "DK's canon fact compendium, arranged as questions and answers across the characters, worlds and technology of the films and series.",
+   "syn": "DK's canon fact compendium of lists, facts and questions and answers across the characters, worlds and technology of the films and series.",
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Absolutely_Everything_You_Need_to_Know",
-   "note": "A 256-page Updated and Expanded edition followed on 1 October 2017. Wookieepedia records that the book carries a disclaimer and that a few details were later declared non-canon."
+   "note": "An Updated and Expanded edition followed on 3 October 2017 (its page count is unconfirmed). Wookieepedia records that the book carries a disclaimer and that a few details were later declared non-canon."
   },
   {
    "id": "star-wars-character-encyclopedia-updated-and",
@@ -2853,9 +2853,9 @@ window.SWSOURCES = {
    "year": 2018,
    "scope": "In-universe technical manual - Millennium Falcon",
    "syn": "Haynes-format technical manual for the YT-1300 freighter, cutaways and systems of Han Solo's Falcon; Insight's 2018 US issue of the Haynes Falcon manual.",
-   "cont": "legends",
+   "cont": "canon",
    "src": "https://www.waterstones.com/book/star-wars-millennium-falcon/chris-reiff/chris-trevas/9781683835288",
-   "note": "Insight Editions, 27-29 November 2018, 124 pages, ISBN 9781683835288, by Ryder Windham with artists Chris Reiff and Chris Trevas - the same three creators, format and extent as the 2011 Haynes Millennium Falcon Owners' Workshop Manual, which Waterstones and Open Library both still tag as a Haynes Manual. It is therefore a reissue of Legends material, not new 2018 canon; if the archive dates records to first printing this row should read 2011, Haynes Publishing. I could not fetch a page for the 2011 edition (Wookieepedia 402s, archivum has no article), so the identity of the two texts is inferred, not verified."
+   "note": "Insight Editions US edition, November 2018, ISBN 9781683835288, by Ryder Windham with artists Chris Reiff and Chris Trevas. Haynes Publishing issued the UK edition (ISBN 9781785212222) as YT-1300 Millennium Falcon Owners' Workshop Manual. Wookieepedia's mirror calls it a canonical re-release of the 2011 Millennium Falcon Owner's Workshop Manual (Haynes UK, Del Rey US), a Legends book, updated to align with the new canon."
   },
   {
    "id": "star-wars-scum-and-villainy-case-files-on-th",
@@ -2999,7 +2999,7 @@ window.SWSOURCES = {
    "syn": "A full political history of Palpatine's Empire across its twenty-four years, from the Republic's collapse to Endor and after.",
    "cont": "canon",
    "src": "https://www.waterstones.com/book/star-wars-the-rise-and-fall-of-the-galactic-empire/chris-kempshall/9780241655047",
-   "note": "By Chris Kempshall, 432 pages. Fits neither line cleanly: it is a text-led analytical history written from outside the galaxy, not an in-universe document, and it is not an illustrated guide. Filed here per the fallback rule."
+   "note": "By Chris Kempshall, 432 pages. The publisher calls it an in-world political history of the Galactic Empire; whether that means it is narrated from inside the galaxy or is an outside history of an in-world subject is not settled by the listing. Text-led rather than an illustrated guide."
   },
   {
    "id": "star-wars-the-secrets-of-the-clone-troopers",

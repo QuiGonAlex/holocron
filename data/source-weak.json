@@ -228,6 +228,210 @@
    "why": "Archivum mirror confirms June 1992, Chuck Truett, Crying Dawn Singer the Shashay kidnapped (Rayter sector) and the Classic Adventures reprint under the full title; it notes the cover reads \"The Abduction\" while spine and interior use the full title. Wikipedia's product list (the page fetched) lists it as \"The Abduction (1992)\", so the note's statement that Wikipedia uses the full title holds only for a dedicated article not fetched here.",
    "source": "https://starwars.archivum.wiki/article/The_Abduction",
    "batch": "part-2"
+  },
+  {
+   "t": "The New Essential Guide to Alien Species",
+   "why": "Year, publisher, species count, color, pronunciations and homeworlds confirmed. Page count differs within the archivum mirror (infobox 240, intro 224); Wookieepedia says 224. Prequel-era coverage and the 2001 date of the first guide were not checked.",
+   "source": "https://starwars.archivum.wiki/article/The_New_Essential_Guide_to_Alien_Species",
+   "batch": "part-5"
+  },
+  {
+   "t": "The New Essential Guide to Droids",
+   "why": "Confirmed: Del Rey, June 27, 2006, Daniel Wallace, illustrator Ian Fullwood, 224 pages, 90 droids plus four cyborgs in five classes, history and manufacturer summary. Not confirmed: 'schematics' in syn, and the note's claims that the 1999 original covered 100 droids in two-page spreads and was published in February 1999 (the page does not give them).",
+   "source": "https://starwars.archivum.wiki/article/The_New_Essential_Guide_to_Droids",
+   "batch": "part-5"
+  },
+  {
+   "t": "The Complete Star Wars Encyclopedia",
+   "why": "Confirmed: Del Rey, December 9, 2008, three volumes A-G/H-O/P-Z, Sansweet and Hidalgo with Vitas, Wallace and others, second edition with a decade of new material (Wookieepedia). The archivum mirror gives 1,408 pages. Not confirmed: syn's 'radio dramas' (sources list films, novels, comics, video games) and 'the largest single Legends reference set' (no source says largest).",
+   "source": "https://starwars.archivum.wiki/article/The_Complete_Star_Wars_Encyclopedia",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: Episode I The Visual Dictionary",
+   "why": "Confirmed: David West Reynolds, DK Publishing, May 26, 1999, second in the Visual Dictionary series, integrated into The Complete Visual Dictionary (2006), revised as The Phantom Menace: The Expanded Visual Dictionary (2012). Not confirmed: 64 pages, and syn's 'cut-away drawings from ILM specialists' (the mirror says nothing of either). Wookieepedia (fandom) could not be fetched.",
+   "source": "https://starwars.archivum.wiki/article/Star_Wars:_Episode_I_The_Visual_Dictionary",
+   "batch": "part-5"
+  },
+  {
+   "t": "Inside the Worlds of Star Wars: Episode I",
+   "why": "Confirmed: October 2000, 48 pages, written by Kristin Lund, illustrated by Hans Jenssen and Richard Chasemore, covers Episode I locations, DK series. Not confirmed: the US subtitle, editor Cynthia O'Neill, and the specific sites Otoh Gunga and Theed palace (page names Naboo, Tatooine, Coruscant, Mos Espa Circuit, Droid Control Ship).",
+   "source": "https://starwars.fandom.com/wiki/Inside_the_Worlds_of_Star_Wars:_Episode_I",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: Absolutely Everything You Need to Know",
+   "why": "The 256-page count of the 2017 Updated and Expanded edition could not be confirmed (no fetched page gives it); the release date in a non-US market could differ from the October 3, 2017 date both wiki sources give.",
+   "source": "https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: Complete Locations",
+   "why": "Confirmed: Dorling Kindersley, September 27, 2016, reissue of the 2005 edition with Force Awakens content and 'four new cross-section spreads', cross-sections and 3-D maps, Coruscant and Death Star. Not confirmed: Maz Kanata's castle (not named on the page) and the UK 'Updated Edition' subtitle.",
+   "source": "https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations_(2016)",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: Galactic Atlas",
+   "why": "Confirmed: Egmont UK, November 3, 2016, Emil Fortune, Tim McDonagh, 80 pages; US title Star Wars Galactic Maps from Disney-Lucasfilm Press, December 20, 2016. Not confirmed: the updated edition of 6 November 2025 adding seven locations (page silent) and 'hand-drawn' plates.",
+   "source": "https://starwars.archivum.wiki/article/Star_Wars:_Galactic_Atlas",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars Encyclopedia of Starfighters and Other Vehicles",
+   "why": "Confirmed: DK, 2 April 2018 (penguin.com.au), 208 pages, 'over 200' vehicles, Landry Q. Walker (PRH Canada). Not confirmed: the September 2025 second edition by Brandon Wainerdi with 70+ new vehicles and MGLT figures; Wookieepedia and archivum (placeholder) could not supply it.",
+   "source": "https://www.penguin.com.au/books/star-wars-encyclopedia-of-starfighters-and-other-vehicles-9780241310113",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: Alien Archive",
+   "why": "Confirmed: 4 October 2018, ISBN 9781405288477, Tim McDonagh, over 200 species, Graf Archive traveller's journal restored by an archivist, Mos Eisley cantina, Maz's Castle, Jedha. Not confirmed: 160 pages, the US Disney-Lucasfilm Press edition of 29 April 2019 (Wookieepedia and archivum unavailable).",
+   "source": "https://booktopia.com.au/star-wars-alien-archive-egmont-publishing-uk/book/9781405288477.html",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: Women of the Galaxy",
+   "why": "Confirmed: Chronicle Books, October 30, 2018, Amy Ratcliffe, 75 profiles, 100+ new illustrations. Not confirmed: that profiles reach into Legends and Infinities (page only carries those tags), and the 24 April 2025 Updated and Expanded edition's date and 288 pages (page names the edition without details).",
+   "source": "https://starwars.archivum.wiki/article/Star_Wars:_Women_of_the_Galaxy",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: The Lightsaber Collection",
+   "why": "Confirmed: Insight Editions, October 20, 2020, Daniel Wallace, illustrators Lukasz Liszko and Ryan Valle, 154 pages, hilts from saga, animation, comics, novels and games. Not confirmed: syn's 'history of its builder and the hands it passed through' (page describes origins and history in general terms).",
+   "source": "https://starwars.archivum.wiki/article/Star_Wars:_The_Lightsaber_Collection",
+   "batch": "part-5"
+  },
+  {
+   "t": "The Star Wars Book",
+   "why": "Confirmed: DK, October 1, 2020 (UK), Hidalgo, Horton, Zehr, 224 pages, thematic structure (galaxy, technology, Force, Skywalkers, administrations and opposition, inhabitants). Not confirmed: the cover subtitle 'Expand Your Knowledge of a Galaxy Far, Far Away' and Legends sidebars (page only carries a Legends tag).",
+   "source": "https://starwars.archivum.wiki/article/The_Star_Wars_Book",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars Character Encyclopedia: Updated and Expanded Edition",
+   "why": "Confirmed: 2 November 2021, 288 pages, 'more than 275' characters, updated for The Rise of Skywalker and both seasons of The Mandalorian. Not confirmed: the five-author credit (listing gives only DK).",
+   "source": "https://www.penguin.com.au/books/star-wars-character-encyclopedia-updated-and-expanded-edition-9780241531624",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: The High Republic Character Encyclopedia",
+   "why": "Confirmed: 7 November 2023, 200 pages, 'more than 250 characters', Nihil. Not confirmed: authors Amy Richau and Megan Crouse (listing gives only DK), and 'mercenaries and creatures' in syn.",
+   "source": "https://www.penguin.com.au/books/star-wars-the-high-republic-character-encyclopedia-9780241605875",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: The High Republic: Chronicles of the Jedi",
+   "why": "Insight page confirms 3/21/2023, 160 pages, ISBN 9781647226442, Cole Horton and Yihyoung Li, 'ultimate in-universe guide'. Not confirmed: Titan UK edition of 28 February 2023 (penguin.com.au page failed), and syn's starships/lightsaber designs.",
+   "source": "https://insighteditions.com/products/star-wars-the-high-republic-chronicles-of-the-jedi",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy",
+   "why": "Confirmed: 448 pages, more than 2,200 entries, 'First published as Ultimate Star Wars (2015) and Ultimate Star Wars New Edition (2019)'. penguin.com.au gives a hardback date of 5 November 2024 (Australia), not the note's UK 7 November 2024; UK and US dates not independently fetched. Authors not confirmed (listing gives DK).",
+   "source": "https://www.penguin.com.au/books/star-wars-encyclopedia-9780241661628",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: The High Republic: The Lightsaber Collection",
+   "why": "Sources disagree on the US date: the note cites Wookieepedia for 29 October 2024, while the Insight Editions product page gives 11/12/2024 (ISBN 9798886630848). Year 2024 holds either way. Confirmed: Daniel Wallace, Liszko and Valle, more than 50 lightsabers, 156 pages. Titan UK edition not checked.",
+   "source": "https://insighteditions.com/products/star-wars-the-high-republic-the-lightsaber-collection",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: Complete Locations, New Edition",
+   "why": "Confirmed: 4 March 2025, 224 pages, more than 60 cross-sections and 3D maps, The Mandalorian and Andor. Not confirmed: the official galaxy map (listing does not mention it) and the Jason Fry / Emily Shkoukani credit (listing gives DK).",
+   "source": "https://www.penguin.com.au/books/star-wars-complete-locations-new-edition-9780241658055",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: The Force Awakens: Rey's Survival Guide",
+   "why": "Youtini confirms a canon Rey's Survival Guide by Jason Fry released December 18, 2015, set on Jakku with salvage and the ship graveyard. Not confirmed: the Egmont UK specifics (96 pages, hardback, ISBN 9781405280501); Wookieepedia and penguin.com.au could not be fetched. Youtini does not say which edition its Fry credit refers to.",
+   "source": "https://youtini.com/book/reys-survival-guide",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars Propaganda: A History of Persuasive Art in the Galaxy",
+   "why": "Confirmed: Harper Design with becker&mayer!, October 25, 2016, Pablo Hidalgo, 112 pages, fifty artworks, ten detachable prints, all seven episodes. Not confirmed: that the in-world artists are 'invented' (page says each artwork's history identifies the in-world artist but does not call them invented).",
+   "source": "https://starwars.archivum.wiki/article/Star_Wars_Propaganda:_A_History_of_Persuasive_Art_in_the_Galaxy",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: Millennium Falcon: Owners' Workshop Manual",
+   "why": "Sources disagree on the Insight US date (archivum November 27, 2018; TheForce.net announcement November 6, 2018) and the note's 124 pages vs the mirror's 128, so the rewritten note gives neither. The Haynes UK edition (November 5, 2018 per the mirror) predates Insight's; if pub means first-edition publisher regardless of title form, pub could be Haynes Publishing. Not changed because the record's title and ISBN are the Insight edition.",
+   "source": "https://www.theforce.net/story/front/Star_Wars_Millennium_Falcon_Owners_Workshop_Manual_182205.asp",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious",
+   "why": "Confirmed: Epic Ink, October 23, 2018, Pablo Hidalgo, 128 pages, case records kept by 'three distinct generations of galactic lawkeepers', bounty hunters and pirates. Not confirmed: 'Hutt cartels' in syn (page does not mention them).",
+   "source": "https://starwars.archivum.wiki/article/Star_Wars:_Scum_and_Villainy:_Case_Files_on_the_Galaxy%27s_Most_Notorious",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: Smuggler's Guide",
+   "why": "Wookieepedia confirms Daniel Wallace, release November 13, 2018 after a delay from October 30, 2018, and the Millennium Falcon strong-box framing. Not confirmed: the five annotators named in syn, 160 pages, the Epic Ink / becker&mayer! imprint, Titan UK July 1, 2019 and Chronicle September 17, 2019 editions (page gives no publishers or other editions).",
+   "source": "https://starwars.fandom.com/wiki/Star_Wars:_Smuggler%27s_Guide",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: The Galactic Explorer's Guide",
+   "why": "Confirmed: Jason Fry, Carlton Books, UK November 14, 2019, US December 20, 2019, guide to key planets with diagrams and an AR Holoscanner app. Not confirmed: that the text is in-universe voiced, and the Welbeck imprint mention.",
+   "source": "https://starwars.fandom.com/wiki/Star_Wars:_The_Galactic_Explorer%27s_Guide",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: The Secrets of the Jedi",
+   "why": "Confirmed: Insight Kids, November 12, 2019, Marc Sumerak, Sergio Gomez Silvan, 32 pages, Luke Skywalker's viewpoint, Star Wars Secrets series. Syn's 'fold-outs and inserts' is not how the publisher puts it ('lift-the-flaps, textures, and more'). Not confirmed: the Titan 12 May 2026 redesigned edition.",
+   "source": "https://starwars.archivum.wiki/article/Star_Wars:_The_Secrets_of_the_Jedi",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: TIE Fighter: Owners' Workshop Manual",
+   "why": "Confirmed: Insight Editions, 5/28/2019, 128 pages, Windham, Reiff, Trevas, Sienar TIE variants for Imperial and First Order forces. Not confirmed: 'pilot equipment' in syn.",
+   "source": "https://insighteditions.com/products/star-wars-tie-fighter",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: Battles that Changed the Galaxy",
+   "why": "Confirmed: DK, October 28, 2021 UK, four authors, 256 pages, in-universe perspective, newly created maps, commanders. Not confirmed: 'orders of battle' and formal 'commander profiles' in syn.",
+   "source": "https://starwars.archivum.wiki/article/Star_Wars:_Battles_That_Changed_the_Galaxy",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: The Secrets of the Sith",
+   "why": "Confirmed: Insight Kids, October 12, 2021, Sumerak, Gomez Silvan, narrated by Palpatine, Star Wars Secrets. Not confirmed: the 2026 Titan redesigned edition (The Chronicles of Emperor Palpatine).",
+   "source": "https://starwars.archivum.wiki/article/Star_Wars:_The_Secrets_of_the_Sith",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: The Secrets of the Bounty Hunters",
+   "why": "Confirmed: 11/22/2022, Marc Sumerak (Gomez Silvan also credited), 32 pages, Hondo Ohnaka narrates, Boba Fett, Fennec Shand, Din Djarin. Not confirmed: the Insight Kids imprint specifically and 'third in the series' (S&S page failed; archivum placeholder).",
+   "source": "https://insighteditions.com/products/star-wars-the-secrets-of-the-bounty-hunters",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: The Secrets of the Wookiees",
+   "why": "Confirmed: Insight, November 28, 2023, Sumerak and Alberto Buscicchio credited, in-universe, Kashyyyk and culture. Publisher lists 'pop-ups, booklets, and lift-the-flap inserts', no fold-outs. Not confirmed: fourth in series and the C-3PO disambiguation (Wookieepedia and archivum unavailable).",
+   "source": "https://insighteditions.com/products/star-wars-the-secrets-of-the-wookiees",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: The Secrets of the Clone Troopers",
+   "why": "Confirmed: 10/8/2024, Sumerak with Buscicchio credited, 32 pages, Kamino, units (501st, Clone Force 99). Not confirmed: equipment coverage, 'fifth in the series' and 'most recent' (no source on later volumes).",
+   "source": "https://insighteditions.com/products/star-wars-the-secrets-of-the-clone-troopers",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars Journeys: Beginnings",
+   "why": "Wikipedia's list confirms a 2014 iOS title; Boba Fett Fan Club confirms a free 2014 Disney mobile app retelling the prequels with podracing and an Arena, extras by in-app purchase. Not confirmed: Disney Publishing Worldwide as the named publisher (only seen in a search-result title), the absorption of Journeys: The Phantom Menace, and the profile cards.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games",
+   "batch": "part-5"
+  },
+  {
+   "t": "Star Wars: The Rise and Fall of the Galactic Empire",
+   "why": "Narrative frame unsettled. The publisher calls it an in-world political history of the Galactic Empire; the earlier note said it was written from outside the galaxy. The phrase fits either an in-universe narrator or an outside history of an in-world subject; needs the book or a review that describes its framing.",
+   "source": "https://www.penguin.com.au/books/star-wars-the-rise-and-fall-of-the-galactic-empire-9780241655047",
+   "batch": "part-5"
   }
  ]
 }
