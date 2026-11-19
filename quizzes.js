@@ -3699,9 +3699,9 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Much of the novel is presented in the form of what?",
+   "q": "Between chapters, the novel is interspersed with excerpts from what?",
    "c": [
-    "Mace's personal journal and recordings",
+    "Mace's private journal",
     "Transcripts of Depa Billaba's trial",
     "A HoloNet correspondent's dispatches",
     "Sealed Council minutes from Coruscant"
@@ -9479,12 +9479,12 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which battle-meditating monarch helps break the invasion at Cinnagar?",
+   "q": "At Kirrek, what turns the battle once Jedi battle meditation fails?",
    "c": [
-    "Empress Teta",
-    "Queen Amanoa",
-    "King Ommin",
-    "Chancellor Sidrona"
+    "Master Ooroo's cyanogen gas",
+    "Reinforcements from Coruscant",
+    "A Massassi revolt against Sadow",
+    "Sadow's recall of his fleet"
    ],
    "a": 0
   },
@@ -11394,9 +11394,9 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "What great theft opens Zsinj's campaign?",
+   "q": "What does Zsinj plan to seize in his late attack on Kuat?",
    "c": [
-    "A second Super Star Destroyer from the Kuat yards",
+    "A new Super Star Destroyer from the Kuat yards",
     "An entire bacta convoy taken on its run to Coruscant",
     "The last dreadnaughts of the lost Katana fleet",
     "A prototype Interdictor out of Bilbringi"
@@ -12301,12 +12301,12 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Where do Luke and Mara run the blockade for the birth?",
+   "q": "Which world do Luke and Mara flee to avoid an arrest warrant before Ben is born?",
    "c": [
-    "From occupied space toward the Errant Venture's shelter",
-    "To Dagobah, Yoda's old swamp retreat deep in the Outer Rim",
-    "To Kamino, the cloners' ocean world",
-    "They never move, sheltering in place the whole time"
+    "Coruscant",
+    "Dagobah",
+    "Kamino",
+    "Ithor"
    ],
    "a": 0
   },
@@ -13781,7 +13781,7 @@ window.SWQUIZ = {
    "d": 5,
    "q": "How does Zayne's whole story finally close?",
    "c": [
-    "Cleared, free, and choosing his own path outside both armies",
+    "Cleared, free, and choosing his own path forward",
     "Knighted onto the Jedi Council after his battlefield heroics",
     "Dead at Kace's feet before the story ever reaches its final act",
     "Joining Revan's own march onward toward distant Malachor V itself"
@@ -15832,9 +15832,9 @@ window.SWQUIZ = {
    "d": 2,
    "q": "How does Axel leave custody?",
    "c": [
-    "Breaking out",
+    "Taken by the Path",
     "Pardoned by his mother",
-    "A Jedi escort",
+    "Released on bail",
     "He doesn't"
    ],
    "a": 0
@@ -19900,7 +19900,7 @@ window.SWQUIZ = {
     "That Darth Vader was her father",
     "Whether to take Luke's Jedi training",
     "Han's old debts to Jabba's kajidic",
-    "The fear that Luke could fall too"
+    "Whether to quit the Senate and return to Alderaan"
    ],
    "a": 0
   },
@@ -21272,7 +21272,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "What does the vagabond turn out to be?",
+   "q": "What is the Teljkon Vagabond, the mysterious ship Lando explores?",
    "c": [
     "A living-tech vessel of the Qella, holding their world's memory",
     "A Sith seedship still bearing Naga Sadow's exiled crew",
@@ -22258,12 +22258,12 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "What happens to the Hutts for playing both sides?",
+   "q": "What choice do the Hutts finally make in the book's decisive battle?",
    "c": [
-    "The Yuuzhan Vong burn their worlds in reprisal",
-    "The New Republic blockades their trade lanes",
-    "They buy their way into a formal alliance",
-    "The Vong install one of them as a puppet governor"
+    "They openly turn on the Vong",
+    "They stay loyal to the Vong to the end",
+    "They stay neutral and sell arms to both sides",
+    "They flee into the Unknown Regions"
    ],
    "a": 0
   },
@@ -24476,23 +24476,23 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which Solo wedding is planned amid the chaos?",
+   "q": "On Dromund Kaas, whom does Vestara kill?",
    "c": [
-    "Jaina and Jagged Fel's",
-    "Ben and Vestara's",
-    "Lando's, held quietly",
-    "Allana's, arranged early"
+    "Her father, Gavar Khai",
+    "Grand Lord Vol of the Tribe",
+    "Abeloth, the false Chief",
+    "Luke Skywalker, her master"
    ],
    "a": 0
   },
   {
    "d": 3,
-   "q": "What does Vestara ultimately choose?",
+   "q": "By the end of this novel, whom does Vestara side with?",
    "c": [
-    "Her own ambition",
-    "The Jedi, wholly",
-    "Exile, far from home",
-    "Death, not betrayal"
+    "Luke and the Jedi",
+    "Grand Lord Vol",
+    "Abeloth",
+    "The Lost Tribe of Sith"
    ],
    "a": 0
   },
@@ -25194,7 +25194,7 @@ window.SWQUIZ = {
    "d": 5,
    "q": "Which older Jedi mentors the young cast aboard their ship?",
    "c": [
-    "Master Cohmac Vitus and Kantam Sy among them",
+    "Master Yoda and Torban Buck among them",
     "Master Loden Greatstorm and Indeera Stokes among them",
     "Masters Stellan Gios and Elzar Mann between them",
     "Master Avar Kriss and her padawan Bell Zettifar"
@@ -31624,7 +31624,7 @@ window.SWQUIZ = {
    "d": 2,
    "q": "What does the Emperor want retrieved?",
    "c": [
-    "An artifact he does not want Vader to control",
+    "The head of Queen Selestrine",
     "A captured Jedi Knight held in secret custody",
     "An entire Imperial fleet stationed nearby",
     "A shipment of untraceable Imperial credits and gold"
@@ -32764,7 +32764,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which Master and Padawan pair anchors much of the story?",
+   "q": "Which Master and Padawan pair sets the plot in motion?",
    "c": [
     "Qui-Gon Jinn and Obi-Wan Kenobi",
     "Mace Windu and Depa Billaba",
@@ -33293,7 +33293,7 @@ window.SWQUIZ = {
    "d": 1,
    "q": "What are the young Jedi searching for?",
    "c": [
-    "A lost city on a wilderness world",
+    "A missing Pathfinder team",
     "A Sith holocron buried on Dalna",
     "A missing Republic supply convoy",
     "A Nihil weapons cache in the Drift"
@@ -33974,7 +33974,7 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "Which mentor's death sets the plot moving?",
+   "q": "Which mentor's betrayal sets the plot moving?",
    "c": [
     "Nakano Lash's",
     "Jango Fett's",
@@ -37929,7 +37929,7 @@ window.SWQUIZ = {
    "d": 3,
    "q": "Who is the defector the crew takes in?",
    "c": [
-    "A Purge Trooper named Fret",
+    "A deserter named Fret",
     "An Inquisitor",
     "A stormtrooper captain",
     "A Jedi youngling"
@@ -37940,7 +37940,7 @@ window.SWQUIZ = {
    "d": 4,
    "q": "What complicates the Imperial deserter Fret's defection to the Mantis crew?",
    "c": [
-    "Trusting a soldier built to hunt them",
+    "Trusting someone who served the Empire",
     "An Inquisitor already shadowing her",
     "The bounty her old unit put on her",
     "Cal's refusal to take her aboard"
@@ -37960,12 +37960,12 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "What does the novel develop between Cal and Merrin?",
+   "q": "Whom does Merrin form a romantic bond with in the novel?",
    "c": [
-    "A relationship the second game builds on",
-    "A rivalry that ends with Merrin leaving the crew",
-    "A mentorship in which she teaches him magick",
-    "A betrayal that breaks up the crew"
+    "Fret, the defecting Imperial",
+    "Cal Kestis, her crewmate",
+    "Greez Dritus, the pilot",
+    "Cere Junda, the Jedi"
    ],
    "a": 0
   },
@@ -38241,12 +38241,12 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "Whose interiority does it most deepen?",
+   "q": "Whose thoughts about Tarkin's manipulation does the novelization reveal?",
    "c": [
-    "Cassian Andor's",
-    "Jyn's father's",
     "Krennic's",
-    "K-2SO's"
+    "Cassian Andor's",
+    "K-2SO's",
+    "Saw Gerrera's"
    ],
    "a": 0
   },

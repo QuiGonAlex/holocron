@@ -1,0 +1,86 @@
+[
+ {
+  "qid": "hrquesthidden",
+  "i": 2,
+  "why": "No fetched summary names any creed working against the young Jedi; the key (Path of the Open Hand) is likely unsupported. Needs a full-plot source.",
+  "source": "https://dorksideoftheforce.com/2022/11/01/star-wars-quest-for-the-hidden-city-review/"
+ },
+ {
+  "qid": "cataclysmhr",
+  "i": 7,
+  "why": "Acid burn on Xiri and stabbing of Phan-tu unconfirmed; only the youtini recap was reachable and archivum Cataclysm is a placeholder.",
+  "source": "https://youtini.com/guide/the-high-republic-phase-ii-recap"
+ },
+ {
+  "qid": "maskfear",
+  "i": 4,
+  "why": "No reachable source says what haunts Mon Mothma or mentions the Delegation of 2000; needs a full plot summary or the text.",
+  "source": "https://unseenlibrary.com/tag/soujen/"
+ },
+ {
+  "qid": "riptide",
+  "i": 4,
+  "why": "Key \"They share visions\" unsupported; sources describe disease, madness and the Mother cult. Suggest replacing key with a madness/disease answer.",
+  "source": "https://starwars.archivum.wiki/article/Riptide_(novel)"
+ },
+ {
+  "qid": "queenshope",
+  "i": 4,
+  "why": "Delegation of 2000 link is extrapolation; sources only name Bail Organa and Mon Mothma. Suggest key \"Bail Organa and Mon Mothma's circle of allies\".",
+  "source": "https://starwars.fandom.com/wiki/Queen%27s_Hope"
+ },
+ {
+  "qid": "resistancereborn",
+  "i": 5,
+  "why": "Imprisonment timing (\"since the Senate's fall\") unconfirmed; suggest key \"A political prisoner on Corellia\".",
+  "source": "https://en.wikipedia.org/wiki/Resistance_Reborn"
+ },
+ {
+  "qid": "darktide1",
+  "i": 1,
+  "why": "Gavin commanding Rogue Squadron in the war is stated on one page, but \"reactivated\" is unconfirmed and an archivum Borleias page names Wedge as commander there. Dark Tide I itself was not reached.",
+  "source": "https://starwars.fandom.com/wiki/Rogue_Squadron/Legends"
+ },
+ {
+  "qid": "ageofrebellion",
+  "i": 2,
+  "why": "Theme \"what he owes his friends\" is a loose match for Han; the Lando issue theme was not fully established.",
+  "source": "https://comic-watch.com/comic-book-reviews/star-wars-age-of-rebellion-han-solo-1-i-aint-in-it-for-your-revolution-sure"
+ },
+ {
+  "qid": "shadowsith",
+  "i": 8,
+  "why": "Exegol only appears through a Force projection; whether that counts as \"part of the climax\" is judgement.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/ShadowOfTheSith"
+ },
+ {
+  "qid": "jedistarfighter",
+  "i": 8,
+  "why": "Trihexalon mechanics are not described by fetched pages; the bioweapon distractor is not positively refuted.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Jedi_Starfighter"
+ },
+ {
+  "qid": "battlescars",
+  "i": 5,
+  "why": "Sibling questions Q6 and Q9 in the battlescars bank reportedly depend on the Purge Trooper premise and were not in this batch; they need the same fix.",
+  "source": "https://www.gamesradar.com/star-wars-jedi-battle-scars-synopsis"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 4,
+  "why": "Replacement fact (Vestara kills Gavar Khai on Dromund Kaas) rests on one archivum summary; the same page also says she kills Natua Wan, so check other Vestara questions in this bank for overlap.",
+  "source": "https://starwars.archivum.wiki/article/fate_of_the_jedi:_ascension"
+ },
+ {
+  "qid": "r1nov",
+  "i": 3,
+  "why": "Distractor \"Saw Gerrera's\" not checked for any POV expansion in the novel.",
+  "source": "https://www.denofgeek.com/movies/star-wars-what-the-rogue-one-novelization-adds-to-the-movie/"
+ },
+ {
+  "qid": "xwiron",
+  "i": 6,
+  "why": "Distractors (bacta convoy, Katana dreadnaughts, Interdictor) were not checked against the full book plot.",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Iron_Fist"
+ }
+]

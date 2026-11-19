@@ -1,0 +1,428 @@
+[
+ {
+  "qid": "shatterpoint",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "The Haruun Kal article says fungi blanket the planet and corrode metal, other fungi decompose dead tissue, and many predators and parasitic insects (fever wasps cause Wasp Fever) live there. That supports \"deadly fungal and biological hazards\"; the distractors (lightning, acid rain, Separatist droids) are not named hazards.",
+  "source": "https://starwars.fandom.com/wiki/Haruun_Kal/Legends"
+ },
+ {
+  "qid": "shatterpoint",
+  "i": 9,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Between chapters, the novel is interspersed with excerpts from what?",
+   "c": [
+    "Mace's private journal",
+    "Transcripts of Depa Billaba's trial",
+    "A HoloNet correspondent's dispatches",
+    "Sealed Council minutes from Coruscant"
+   ]
+  },
+  "finding": "SFFWorld describes the book as \"narrative of the story interspersed with outtakes from Mace Windu's private journal\". The journal is interspersed excerpts, not the form of \"much of the novel\", and no fetched page says it is recordings. Reworded the stem to \"interspersed\" and the key to the journal only.",
+  "source": "https://www.sffworld.com/2003/08/bookreview143/"
+ },
+ {
+  "qid": "cataclysmhr",
+  "i": 2,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "Taken by the Path",
+    "Pardoned by his mother",
+    "Released on bail",
+    "He doesn't"
+   ]
+  },
+  "finding": "Youtini recap: Gella and Orin Darhga were sent to transfer Axel after a Core transmission; the Path had hijacked relays so the order was false, and a Path ship intercepted them and took Axel to the Mother. That is a Path extraction on forged orders, not a breakout.",
+  "source": "https://youtini.com/guide/the-high-republic-phase-ii-recap"
+ },
+ {
+  "qid": "cataclysmhr",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Searched the youtini Phase II recap, the archivum Cataclysm/Convergence/Binnot Ullo pages (placeholders or no mention) and Rising Shadow. The recap says only that Phan-tu was gravely wounded and Binnot escaped, and that Binnot poisoned Orin Darhga. Nothing confirms or refutes acid on Xiri or a stabbing of Phan-tu, and the stem wording is odd.",
+  "source": "https://youtini.com/guide/the-high-republic-phase-ii-recap"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Count Zero Or review of Shield of Lies: Han is captured after a leak, \"which leads to a vote of no confidence against Leia, which is called as the book ends\", after the Navy lost its first battle in the Koornacht cluster. Matches \"a confidence vote as the war goes badly\".",
+  "source": "https://countzeroor.com/2022/02/20/the-black-fleet-crisis-shield-of-lies-book-review/"
+ },
+ {
+  "qid": "shieldoflies",
+  "i": 8,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "What is the Teljkon Vagabond, the mysterious ship Lando explores?"
+  },
+  "finding": "Archivum lists Tyrant's Test as the first appearance of the Qella and the Teljkon Vagabond is described as a 1,500 m biological starship built by the Qella. The Tyrant's Test review gives the genetic-ark reveal there, so \"turns out to be\" in Shield of Lies is not supported. The Shield of Lies synopsis only has Lando on an out-of-control ship of mysterious origins. Reworded stem to ask what the ship is.",
+  "source": "https://starwars.archivum.wiki/article/Teljkon_vagabond"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 4,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "On Dromund Kaas, whom does Vestara kill?",
+   "c": [
+    "Her father, Gavar Khai",
+    "Grand Lord Vol of the Tribe",
+    "Abeloth, the false Chief",
+    "Luke Skywalker, her master"
+   ]
+  },
+  "finding": "Archivum Ascension summary has no wedding plans; the Wedding of Jagged Fel and Jaina Solo article places the wedding in Apocalypse (it ends as Jaina walks down the aisle). Replaced with a fact the Ascension page states: on Dromund Kaas Vestara kills her father Gavar Khai.",
+  "source": "https://starwars.archivum.wiki/article/fate_of_the_jedi:_ascension"
+ },
+ {
+  "qid": "fotjascension",
+  "i": 5,
+  "verdict": "WRONG",
+  "set": {
+   "q": "By the end of this novel, whom does Vestara side with?",
+   "c": [
+    "Luke and the Jedi",
+    "Grand Lord Vol",
+    "Abeloth",
+    "The Lost Tribe of Sith"
+   ]
+  },
+  "finding": "Archivum: on Dromund Kaas Vestara kills her father and turns to the light side, Luke accepts her as an apprentice, and she and Ben confess love. Her turn back to the Sith is in Apocalypse (she defects). So \"her own ambition\" is true of Apocalypse, not this book. Reframed to what she does in this novel.",
+  "source": "https://starwars.archivum.wiki/article/fate_of_the_jedi:_ascension"
+ },
+ {
+  "qid": "jedistarfighter",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum: Lok was Nym's base taken over by the Trade Federation; in the campaign Nym builds forces, attacks the Federation base on Lok and retakes it, with the Khons moon cannon used in the assault on Lok.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Jedi_Starfighter"
+ },
+ {
+  "qid": "jedistarfighter",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum: Captain Cavik Toth's trihexalon is a \"weapon of mass destruction\" developed with the Trade Federation and the Confederacy (\"Hex\" weapons); Wikipedia calls it the Hex Missile threat. Neither says it is a bioweapon seeded in water, so the keyed Separatist superweapon stands. Wording is vague but not contradicted.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Jedi_Starfighter"
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 1,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "A missing Pathfinder team",
+    "A Sith holocron buried on Dalna",
+    "A missing Republic supply convoy",
+    "A Nihil weapons cache in the Drift"
+   ]
+  },
+  "finding": "Archivum and Dork Side of the Force: Sho and Nitani are sent to find a missing Pathfinder team; the hidden city beneath Gloam is where the answers lie. The city is the means, not the goal, so the key is loose. Fixed the key to the missing Pathfinder team.",
+  "source": "https://starwars.archivum.wiki/article/The_High_Republic:_Quest_for_the_Hidden_City"
+ },
+ {
+  "qid": "hrquesthidden",
+  "i": 2,
+  "verdict": "UNVERIFIED",
+  "finding": "Searched archivum, Dork Side of the Force, Future of the Force and georgemann.net summaries. None mentions the Path of the Open Hand; they cite monsters on Gloam, a shady prospector and Katikoot secrets. Absence is not proof, but no page supports the keyed creed, so the key is probably wrong.",
+  "source": "https://dorksideoftheforce.com/2022/11/01/star-wars-quest-for-the-hidden-city-review/"
+ },
+ {
+  "qid": "battlescars",
+  "i": 5,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "A deserter named Fret",
+    "An Inquisitor",
+    "A stormtrooper captain",
+    "A Jedi youngling"
+   ]
+  },
+  "finding": "GamesRadar synopsis: Fret \"isn't a Purge Trooper\"; she posed as a stormtrooper who wanted to defect and is Chellwinark Frethylrin, an Imperial data analyst (Keshiri). Dork Side calls her an Imperial deserter dressed as a stormtrooper. Note: Q6 and Q9 of this bank reportedly rely on the same Purge Trooper premise and should be checked.",
+  "source": "https://www.gamesradar.com/star-wars-jedi-battle-scars-synopsis"
+ },
+ {
+  "qid": "battlescars",
+  "i": 8,
+  "verdict": "WRONG",
+  "set": {
+   "q": "Whom does Merrin form a romantic bond with in the novel?",
+   "c": [
+    "Fret, the defecting Imperial",
+    "Cal Kestis, her crewmate",
+    "Greez Dritus, the pilot",
+    "Cere Junda, the Jedi"
+   ]
+  },
+  "finding": "GamesRadar, Mynock Manor and Dork Side all say the novel's romance is Merrin and Fret; none describes a Cal-Merrin relationship developing (Mynock Manor even says the book makes a Merrin/Cal pairing less likely). Rewrote around the confirmed Merrin-Fret romance.",
+  "source": "https://www.gamesradar.com/star-wars-jedi-battle-scars-synopsis"
+ },
+ {
+  "qid": "courtship",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Wookieepedia (fandom): Palpatine ordered Gethzerion \"kept trapped on Dathomir\" with no ships allowed to land; she later worked with Zsinj to capture Han and Leia. \"Imprisoned on the world\" is loose wording but matches being trapped there, and she is the Nightsister leader.",
+  "source": "https://starwars.fandom.com/wiki/Gethzerion"
+ },
+ {
+  "qid": "shadows",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Shadows of the Empire: Fett's ship beacon attracts IG-88D, who wants the bounty for himself; Fett outwits him, and IG-88D tracks Fett to the Zhar system, \"unwilling to let Rendar stop him from taking Solo from Fett\". Confirms the rivalry over Han.",
+  "source": "https://starwars.archivum.wiki/article/Shadows_of_the_Empire"
+ },
+ {
+  "qid": "shadowsith",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "TV Tropes lists Exegol among the climax events: Luke, projecting his Force presence there, is attacked by Sith spirits and Anakin's spirit defends him, while the Jakku/Pasaana chase resolves elsewhere. \"Part of the climax\" is acceptable. Caveat: Exegol is reached by projection only.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/ShadowOfTheSith"
+ },
+ {
+  "qid": "specter",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Wookieepedia (fandom, Grodin Tierce): the clone is a copy of Grodin Tierce, a Human Royal Guard who started as a stormtrooper and served under Thrawn; Thrawn chose him as template for a super-commando clone. Archivum agrees (Royal Guardsman). The Wikipedia \"former stormtrooper\" wording was incomplete.",
+  "source": "https://starwars.fandom.com/wiki/Grodin_Tierce"
+ },
+ {
+  "qid": "fallsith",
+  "i": 5,
+  "verdict": "WRONG",
+  "set": {
+   "q": "Which Jedi tries battle meditation at the Battle of Kirrek?",
+   "c": [
+    "Odan-Urr",
+    "Empress Teta",
+    "King Ommin",
+    "Queen Amanoa"
+   ]
+  },
+  "finding": "Wookieepedia (Empress Teta): the text does not say Teta used battle meditation; it credits Odan-Urr, who used it at Kirrek. Archivum Battle of Kirrek: Odan-Urr tried battle meditation (no effect on the Massassi) and Ooroo's gas turned the battle. Cinnagar is Teta's seat, not the battle site. Rewrote to the Kirrek attempt.",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Kirrek_(Great_Hyperspace_War)"
+ },
+ {
+  "qid": "darktide1",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "Wookieepedia (fandom, Rogue Squadron): the Rogues \"helped fight the tide of the invasion for four years under the command of Gavin Darklighter\". Caveat: the page does not say \"reactivated\", and an archivum Borleias page names Wedge Antilles as Rogue Squadron's commander at Borleias.",
+  "source": "https://starwars.fandom.com/wiki/Rogue_Squadron/Legends"
+ },
+ {
+  "qid": "xwiron",
+  "i": 6,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "What does Zsinj plan to seize in his late attack on Kuat?",
+   "c": [
+    "A new Super Star Destroyer from the Kuat yards",
+    "An entire bacta convoy taken on its run to Coruscant",
+    "The last dreadnaughts of the lost Katana fleet",
+    "A prototype Interdictor out of Bilbringi"
+   ]
+  },
+  "finding": "Archivum Iron Fist: the book opens with Wraith Squadron reassigned to Coruscant and arrested by Zsinj agents. The Razor's Kiss plot is near the end: Zsinj plans to attack Kuat and seize the new Super Star Destroyer, and the New Republic ambushes him and destroys it. So there is no opening theft. Reworded to the planned seizure.",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Iron_Fist"
+ },
+ {
+  "qid": "eov2",
+  "i": 7,
+  "verdict": "WRONG",
+  "set": {
+   "q": "Which world do Luke and Mara flee to avoid an arrest warrant before Ben is born?",
+   "c": [
+    "Coruscant",
+    "Dagobah",
+    "Kamino",
+    "Ithor"
+   ]
+  },
+  "finding": "Wookieepedia (fandom, Rebirth): Fey'lya seeks an arrest warrant for Luke and Mara, Kenth Hamner warns them and the Errant Venture lets them flee Coruscant; Ben is born during the escape. No blockade is mentioned and Coruscant is not occupied. Rewrote to the confirmed flight from Coruscant.",
+  "source": "https://starwars.fandom.com/wiki/The_New_Jedi_Order:_Edge_of_Victory_II:_Rebirth"
+ },
+ {
+  "qid": "kotorwar",
+  "i": 9,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "Cleared, free, and choosing his own path forward",
+    "Knighted onto the Jedi Council after his battlefield heroics",
+    "Dead at Kace's feet before the story ever reaches its final act",
+    "Joining Revan's own march onward toward distant Malachor V itself"
+   ]
+  },
+  "finding": "Faraway Press writer's notes: Zayne \"combines being a Jedi, a soldier, and a freelance hero\", the Navy could accept him as a specialist, and the last page shows him back at the restaurant. That conflicts with \"outside both armies\". Removed the clause.",
+  "source": "https://farawaypress.com/comics/starwarsknightsoftheoldrepublicwar/starwarsknightsoftheoldrepublicwar5/"
+ },
+ {
+  "qid": "maskfear",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Searched Unseen Library, youtini, Gizmodo, Space.com, StarWarsLitPod and Dork Side. Reviews describe Mon's trauma from past arrests and her disillusion; none mentions the Delegation of 2000 and none says what haunts her. Order 66 appears only with Bail. Neither the key nor the distractors can be confirmed.",
+  "source": "https://unseenlibrary.com/tag/soujen/"
+ },
+ {
+  "qid": "wayseeker",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Four-seven nullifier: first appearance The Rising Storm, built by Klerin Chekkat, Nihil affiliation, and Melis Shryke used one on the Cacophony. Youtini review confirms the nullifier first surfaced in The Rising Storm and Wayseeker revisits it. Wording \"Nihil's arsenal\" is loose (the prototype was built on Valo) but supported.",
+  "source": "https://starwars.archivum.wiki/article/Four-seven_nullifier"
+ },
+ {
+  "qid": "tatooineghost",
+  "i": 5,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "That Darth Vader was her father",
+    "Whether to take Luke's Jedi training",
+    "Han's old debts to Jabba's kajidic",
+    "Whether to quit the Senate and return to Alderaan"
+   ]
+  },
+  "finding": "Wikipedia: Leia is haunted by her infamous father and the fear his evil may pass on, and a Force vision of Luke turning to the dark side feeds that fear. So \"The fear that Luke could fall too\" is also supportable. Replaced that distractor with a clearly false one.",
+  "source": "https://en.wikipedia.org/wiki/Tatooine_Ghost"
+ },
+ {
+  "qid": "republiccomic",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum: Hidden Enemy is the final story arc of Republic (issues 81-83); Vos, badly injured by the clones he led, hides in the Kashyyyk jungle as they close in. Reviews From My Couch agrees it is the final arc.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_republic:_hidden_enemy"
+ },
+ {
+  "qid": "agentschaos2",
+  "i": 6,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "What choice do the Hutts make at the Battle of Fondor?",
+   "c": [
+    "They openly turn on the Vong",
+    "They stay loyal to the Vong to the end",
+    "They stay neutral and sell arms to both sides",
+    "They flee into the Unknown Regions"
+   ]
+  },
+  "finding": "Archivum Jedi Eclipse: the Hutts secretly passed Vong plans to the New Republic and at Fondor \"openly betray the Vong\", with no reprisal in the book. Archivum Battle of Nal Hutta places the Vong reprisal in later books (first mention in Balance Point). Reframed to what the Hutts do in this novel.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Agents_of_Chaos_II:_Jedi_Eclipse"
+ },
+ {
+  "qid": "riptide",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum, TheForce.Net and Reviews From My Couch describe the clones as Force-using weapons with genetic disease and violent madness, guided by Seer and seeking \"Mother\". None mentions shared visions. A supported replacement key would be \"They are riddled with disease and madness\" (not applied since the keyed answer is not positively refuted).",
+  "source": "https://starwars.archivum.wiki/article/Riptide_(novel)"
+ },
+ {
+  "qid": "hradventures",
+  "i": 8,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "Master Yoda and Torban Buck among them",
+    "Master Loden Greatstorm and Indeera Stokes among them",
+    "Masters Stellan Gios and Elzar Mann between them",
+    "Master Avar Kriss and her padawan Bell Zettifar"
+   ]
+  },
+  "finding": "Wikipedia: the comic follows Yoda mentoring young Padawans. Archivum issue 1 and Star Wars Thoughts: aboard the Star Hopper the mentors are Yoda and Master Torban Buck; neither mentions Kantam Sy or Cohmac Vitus. Fixed the key.",
+  "source": "https://starwarsthoughts.com/2021/02/20/star-wars-the-high-republic-adventures-1-review"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum: Corellia is Han's birthplace, NRI asked him to draw attention to himself, and Human League members knock out and imprison him in Coronet. \"It is home\" is supported; \"wanted there\" is not stated.",
+  "source": "https://starwars.archivum.wiki/article/Ambush_at_Corellia"
+ },
+ {
+  "qid": "queenshope",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Wookieepedia (fandom) says Bail Organa and Mon Mothma give Padme a secret mission; it does not mention the Delegation of 2000. The \"bloc that will become\" the Delegation is an extrapolation. A supported replacement key would be \"Bail Organa and Mon Mothma's circle of allies\".",
+  "source": "https://starwars.fandom.com/wiki/Queen%27s_Hope"
+ },
+ {
+  "qid": "ageofrebellion",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Comic Watch: the Han Solo issue is Han's journey from smuggler to reluctant rebel, with \"the truth is he really does care\" for his friends and the Rebellion. AIPT's Lando issue is about Cloud City's finances, not obligation to friends. Theme match is loose but Han fits best.",
+  "source": "https://comic-watch.com/comic-book-reviews/star-wars-age-of-rebellion-han-solo-1-i-aint-in-it-for-your-revolution-sure"
+ },
+ {
+  "qid": "resistancereborn",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia: Casterfo is held as a political prisoner in the Corellian shipyards and freed by the Antilles group. It does not say when he was imprisoned, so \"since the Senate's fall\" is unconfirmed. A supported replacement key would be \"A political prisoner on Corellia\".",
+  "source": "https://en.wikipedia.org/wiki/Resistance_Reborn"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 2,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "The head of Queen Selestrine",
+    "A captured Jedi Knight held in secret custody",
+    "An entire Imperial fleet stationed nearby",
+    "A shipment of untraceable Imperial credits and gold"
+   ]
+  },
+  "finding": "Wookieepedia (fandom): the Emperor wants Queen Selestrine's head; Vader hires Fett to recover it from Abal Karda, and at the end the Emperor asks Vader for the head. Nothing supports \"an artifact he does not want Vader to control\".",
+  "source": "https://starwars.fandom.com/wiki/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "livingforce",
+  "i": 4,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which Master and Padawan pair sets the plot in motion?"
+  },
+  "finding": "Laughing Place review: Qui-Gon and Obi-Wan thwart a hijacking, which leads Qui-Gon to challenge the Council, and \"the rest of the novel follows various Council members\". So they set the plot in motion rather than anchor much of it. Reworded.",
+  "source": "https://laughingplace.com/w/?p=2120757"
+ },
+ {
+  "qid": "bountyhunterscomic",
+  "i": 2,
+  "verdict": "FALSE_STEM",
+  "set": {
+   "q": "Which mentor's betrayal sets the plot moving?"
+  },
+  "finding": "Mynock Manor: the plot is set in motion by a betrayal, not a death. Nakano Lash, mentor to Beilert Valance, betrays her team and hunters pursue her afterward (she is alive). Archivum also calls her Valance's \"disloyal instructor\". Reworded to betrayal.",
+  "source": "https://mynockmanor.com/canon-comic-review-bounty-hunters-1"
+ },
+ {
+  "qid": "rotsnov",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Slashfilm: the Anakin vs Obi-Wan duel gets the most interior attention (Obi-Wan's inner perspective, \"Obi-Wan still loved him\"); the Dooku opening fight is discussed mainly for choreography.",
+  "source": "https://www.slashfilm.com/revenge-of-the-sith-novelization"
+ },
+ {
+  "qid": "r1nov",
+  "i": 3,
+  "verdict": "WRONG",
+  "set": {
+   "q": "Whose thoughts about Tarkin's manipulation does the novelization reveal?",
+   "c": [
+    "Krennic's",
+    "Cassian Andor's",
+    "K-2SO's",
+    "Saw Gerrera's"
+   ]
+  },
+  "finding": "Den of Geek: Krennic is the character whose inner life the novelization deepens most. Mynock Manor: reading Krennic's thoughts as he realizes Tarkin played him gave the film \"a brand new dimension\", with nothing deepening Cassian or K-2SO. Reframed to Krennic.",
+  "source": "https://www.denofgeek.com/movies/star-wars-what-the-rogue-one-novelization-adds-to-the-movie/"
+ },
+ {
+  "qid": "cantobight",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "AIPT review: the publisher describes the four novellas as \"Set across one fateful evening\", and the stories overlap (the power outage). Mynock Manor corroborates \"The Ride\" is one night.",
+  "source": "https://aiptcomics.com/2018/03/26/star-wars-canto-bight-review/"
+ }
+]

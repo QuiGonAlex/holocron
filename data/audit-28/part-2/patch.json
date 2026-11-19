@@ -1,0 +1,197 @@
+{
+ "shatterpoint": {
+  "9": {
+   "q": "Between chapters, the novel is interspersed with excerpts from what?",
+   "c": [
+    "Mace's private journal",
+    "Transcripts of Depa Billaba's trial",
+    "A HoloNet correspondent's dispatches",
+    "Sealed Council minutes from Coruscant"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "cataclysmhr": {
+  "2": {
+   "c": [
+    "Taken by the Path",
+    "Pardoned by his mother",
+    "Released on bail",
+    "He doesn't"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "shieldoflies": {
+  "8": {
+   "q": "What is the Teljkon Vagabond, the mysterious ship Lando explores?"
+  }
+ },
+ "fotjascension": {
+  "4": {
+   "q": "On Dromund Kaas, whom does Vestara kill?",
+   "c": [
+    "Her father, Gavar Khai",
+    "Grand Lord Vol of the Tribe",
+    "Abeloth, the false Chief",
+    "Luke Skywalker, her master"
+   ],
+   "keepAnswerText": true
+  },
+  "5": {
+   "q": "By the end of this novel, whom does Vestara side with?",
+   "c": [
+    "Luke and the Jedi",
+    "Grand Lord Vol",
+    "Abeloth",
+    "The Lost Tribe of Sith"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "hrquesthidden": {
+  "1": {
+   "c": [
+    "A missing Pathfinder team",
+    "A Sith holocron buried on Dalna",
+    "A missing Republic supply convoy",
+    "A Nihil weapons cache in the Drift"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "battlescars": {
+  "5": {
+   "c": [
+    "A deserter named Fret",
+    "An Inquisitor",
+    "A stormtrooper captain",
+    "A Jedi youngling"
+   ],
+   "keepAnswerText": true
+  },
+  "8": {
+   "q": "Whom does Merrin form a romantic bond with in the novel?",
+   "c": [
+    "Fret, the defecting Imperial",
+    "Cal Kestis, her crewmate",
+    "Greez Dritus, the pilot",
+    "Cere Junda, the Jedi"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "fallsith": {
+  "5": {
+   "q": "Which Jedi tries battle meditation at the Battle of Kirrek?",
+   "c": [
+    "Odan-Urr",
+    "Empress Teta",
+    "King Ommin",
+    "Queen Amanoa"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "xwiron": {
+  "6": {
+   "q": "What does Zsinj plan to seize in his late attack on Kuat?",
+   "c": [
+    "A new Super Star Destroyer from the Kuat yards",
+    "An entire bacta convoy taken on its run to Coruscant",
+    "The last dreadnaughts of the lost Katana fleet",
+    "A prototype Interdictor out of Bilbringi"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "eov2": {
+  "7": {
+   "q": "Which world do Luke and Mara flee to avoid an arrest warrant before Ben is born?",
+   "c": [
+    "Coruscant",
+    "Dagobah",
+    "Kamino",
+    "Ithor"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "kotorwar": {
+  "9": {
+   "c": [
+    "Cleared, free, and choosing his own path forward",
+    "Knighted onto the Jedi Council after his battlefield heroics",
+    "Dead at Kace's feet before the story ever reaches its final act",
+    "Joining Revan's own march onward toward distant Malachor V itself"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "tatooineghost": {
+  "5": {
+   "c": [
+    "That Darth Vader was her father",
+    "Whether to take Luke's Jedi training",
+    "Han's old debts to Jabba's kajidic",
+    "Whether to quit the Senate and return to Alderaan"
+   ]
+  }
+ },
+ "agentschaos2": {
+  "6": {
+   "q": "What choice do the Hutts make at the Battle of Fondor?",
+   "c": [
+    "They openly turn on the Vong",
+    "They stay loyal to the Vong to the end",
+    "They stay neutral and sell arms to both sides",
+    "They flee into the Unknown Regions"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "hradventures": {
+  "8": {
+   "c": [
+    "Master Yoda and Torban Buck among them",
+    "Master Loden Greatstorm and Indeera Stokes among them",
+    "Masters Stellan Gios and Elzar Mann between them",
+    "Master Avar Kriss and her padawan Bell Zettifar"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "bobafettenemy": {
+  "2": {
+   "c": [
+    "The head of Queen Selestrine",
+    "A captured Jedi Knight held in secret custody",
+    "An entire Imperial fleet stationed nearby",
+    "A shipment of untraceable Imperial credits and gold"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "livingforce": {
+  "4": {
+   "q": "Which Master and Padawan pair sets the plot in motion?"
+  }
+ },
+ "bountyhunterscomic": {
+  "2": {
+   "q": "Which mentor's betrayal sets the plot moving?"
+  }
+ },
+ "r1nov": {
+  "3": {
+   "q": "Whose thoughts about Tarkin's manipulation does the novelization reveal?",
+   "c": [
+    "Krennic's",
+    "Cassian Andor's",
+    "K-2SO's",
+    "Saw Gerrera's"
+   ],
+   "keepAnswerText": true
+  }
+ }
+}
