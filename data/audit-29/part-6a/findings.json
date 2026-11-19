@@ -1,0 +1,726 @@
+[
+ {
+  "qid": "talesbh",
+  "i": 0,
+  "verdict": "OK",
+  "finding": "Wikipedia lists the six hunters of the anthology (IG-88, Dengar, Bossk, Zuckuss, 4-LOM, Boba Fett) as those seen aboard Vader's ship in Empire; TV Tropes notes Vader hires Zuckuss and 4-LOM, so the stem fits.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Bounty_Hunters"
+ },
+ {
+  "qid": "talesbh",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum: the Dengar story ends with Dengar set to wed Manaroo, Fett agreeing to be best man; tor.com says he marries Manaroo. \"A bride\" fits, no source gives peace with Solo.",
+  "source": "https://starwars.archivum.wiki/article/Payback:_The_Tale_of_Dengar"
+ },
+ {
+  "qid": "talesbh",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "TV Tropes and tor.com both describe Bossk as a Wookiee-hunting pelt collector whose hatred of Wookiees drives his story and downfall.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/TalesOfTheBountyHunters"
+ },
+ {
+  "qid": "talesbh",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "TV Tropes: Zuckuss and 4-LOM approach the Rebels and are won over to the Rebel side; tor.com says they join the Rebellion (Zuckuss needs new lungs and takes Rebel help). Wikipedia/archivum summaries omit it but do not contradict.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/TalesOfTheBountyHunters"
+ },
+ {
+  "qid": "talesbh",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "TV Tropes: Zuckuss's lungs are injured and they seek money for replacements; Wikipedia: he intuits possible futures through meditation. \"Fractured\" mind is not stated anywhere I could fetch, only the mystic side.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/TalesOfTheBountyHunters"
+ },
+ {
+  "qid": "talesbh",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "TV Tropes describes Fett in this story as a hyper-moral crusader and \"Journeyman Protector\" who judges Han a criminal; tor.com: Fett sees himself as the lawman and their moral codes clash. Fits \"the code, his own iron sense of justice\".",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/TalesOfTheBountyHunters"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 3,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum and Slings & Arrows show Vader hires Fett yet secretly sends mercenaries to kill him, i.e. treats him as expendable; no page states his attitude as \"contempt\" versus \"indifference\".",
+  "source": "https://theslingsandarrows.com/star-wars-boba-fett-enemy-of-the-empire/"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Slings & Arrows calls the tone tongue-in-cheek with Fett an implacable force; nobody frames it as a \"test of who is more dangerous when the leash is off\". Interpretive.",
+  "source": "https://theslingsandarrows.com/star-wars-boba-fett-enemy-of-the-empire/"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum: four-issue Dark Horse miniseries (1999) set around 3 BBY, before A New Hope. \"Shortly before\" is loose but the other options are clearly false.",
+  "source": "https://starwars.archivum.wiki/article/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum: Fett kicks the casket off a cliff, distracting Vader, and escapes after the two fight over the casket. Other options are not supported.",
+  "source": "https://starwars.archivum.wiki/article/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum: Dark Horse Comics published the four-issue miniseries, Jan-Apr 1999, written by John Wagner.",
+  "source": "https://starwars.archivum.wiki/article/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "bobafettenemy",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum says the Emperor contacts Vader and asks for the head Selestrine foretold; no fetched page describes a \"rivalry\" or the Emperor keeping Vader uncertain and dependent.",
+  "source": "https://starwars.archivum.wiki/article/Boba_Fett:_Enemy_of_the_Empire"
+ },
+ {
+  "qid": "medstar2",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "Archivum Jos Vondar: Jos fell deeply in love with Tolk le Trene, a Lorrdian nurse, on Drongar.",
+  "source": "https://starwars.archivum.wiki/article/Jos_Vondar"
+ },
+ {
+  "qid": "medstar2",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "D20 Star Wars RPG notes bota enhances the Force connection of Force users; archivum plot: bota can enhance Force abilities toward the dark side. Other options are not in any source.",
+  "source": "https://www.d20radio.com/main/?p=16446"
+ },
+ {
+  "qid": "medstar2",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Reviews say Barriss decides bota is \"not worth the risk\" and resists it, but none says she sends the remainder to the Jedi Council versus destroys it; both options remain plausible.",
+  "source": "https://reviewsfrommycouch.com/?p=3209"
+ },
+ {
+  "qid": "medstar2",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "TheForce.net review: the Den Dhur and I-Five subplot is the book's humorous counterweight to the war drama; archivum: they travel to Coruscant together to care for Jax. \"Warmest\" is interpretive but the other pairs are not given that role.",
+  "source": "https://www.theforce.net/books/reviews/r_medstar2.asp"
+ },
+ {
+  "qid": "medstar2",
+  "i": 8,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "c": [
+    "Marrying someone not born in the Corellian system",
+    "Marrying in wartime, against Corellian military law",
+    "Loving a superior officer, barred by Corellian service custom",
+    "Wedding a widow, against his clan's burial customs"
+   ]
+  },
+  "finding": "Archivum: Jos's Ensterite background forbade marrying anyone not born in the Corellian system. Fetched pages never say \"ex-house\", and the old distractor \"marrying in wartime against Corellian tradition\" and \"without clan blessing\" overlap the real taboo, so I reworded the key to the sourced taboo and made the overlapping distractors clearly false.",
+  "source": "https://starwars.archivum.wiki/article/tolk_le_Trene"
+ },
+ {
+  "qid": "approachingstorm",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "TheForce.net: Ansion's city dwellers stay only if the Jedi win over the nomadic Alwari of the prairies.",
+  "source": "https://www.theforce.net/books/reviews/r_approaching-storm.asp"
+ },
+ {
+  "qid": "approachingstorm",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Archivum and TheForce.net: Soergg Vosadii Bezhin, a Hutt, favors the Separatists and sends assassins against the Jedi.",
+  "source": "https://starwars.archivum.wiki/article/the_approaching_storm"
+ },
+ {
+  "qid": "approachingstorm",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Kyakhta/Bulgan: former enforcers who tried to abduct Barriss, were healed, and joined the Jedi on the search for the Borokii; Tooqui page calls them the party's Alwari guides. \"Mismatched criminals\" is loose but the pair is right.",
+  "source": "https://starwars.archivum.wiki/article/Kyakhta"
+ },
+ {
+  "qid": "approachingstorm",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Tooqui: a diminutive Gwurran who persuaded Luminara (with Barriss) to let him join the party; TheForce.net calls him a comic character.",
+  "source": "https://starwars.archivum.wiki/article/Tooqui"
+ },
+ {
+  "qid": "approachingstorm",
+  "i": 9,
+  "verdict": "WRONG",
+  "set": {
+   "q": "What Force skill does Luminara demonstrate on Ansion?",
+   "c": [
+    "Making sand swirl around her in a captivating dance of light",
+    "Reading an object's past by touch, tracing its owners",
+    "Coordinating a whole battle line through battle meditation",
+    "Turning blaster bolts aside with an open hand, not a blade"
+   ]
+  },
+  "finding": "Archivum (Mission to Ansion) says Luminara used the Force to swirl sand around her \"in a captivating dance of light\"; the acrobatic compass dance that impressed Anakin and the Alwari was performed by Barriss Offee. The keyed acrobatic/rope skill belongs to Barriss. Reworded stem (page does not say Anakin was impressed by Luminara) and key.",
+  "source": "https://starwars.archivum.wiki/article/Mission_to_Ansion"
+ },
+ {
+  "qid": "gambitsiege",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum: Separatists blockade Lanteeb; reviewers say the Jedi break cover to protect the miners and their village from catastrophe.",
+  "source": "https://starwarsaficionado.blogspot.com/2013/07/classic-review-clone-wars-gambit-siege.html"
+ },
+ {
+  "qid": "gambitsiege",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Reviews (Reviews From My Couch, Aficionado, SF Crow's Nest) show Anakin-Obi-Wan friction mainly over Obi-Wan's relationship with Taria; none says Anakin uses the dark side or that Obi-Wan cannot condone a specific act. Not contradicted either.",
+  "source": "https://reviewsfrommycouch.com/?p=2271"
+ },
+ {
+  "qid": "gambitsiege",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Reviews Siege as showing human toll through the villagers' suffering, but \"center rather than the margins\" is an interpretive claim no source states.",
+  "source": "https://reviewsfrommycouch.com/?p=2271"
+ },
+ {
+  "qid": "gambitsiege",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum: Clone Wars Gambit: Siege by Karen Miller, published July 6, 2010.",
+  "source": "https://starwars.archivum.wiki/article/clone_wars_gambit:_siege"
+ },
+ {
+  "qid": "gambitsiege",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Reviews mention Anakin's growing bitterness (\"I don't think that's going to end well\") but nothing about foreshadowing \"the line he keeps crossing\". Interpretive.",
+  "source": "https://sfcrowsnest.info/star-wars-the-clone-wars-gambit-siege-by-karen-miller-book-review/"
+ },
+ {
+  "qid": "r1nov",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Den of Geek: the novel shows how Cassian grew up during wartime; Book Club review: his Rebel background is expanded. The other options (served the Empire, Force-sensitive, Ghorman) are not in any source.",
+  "source": "https://www.denofgeek.com/movies/star-wars-what-the-rogue-one-novelization-adds-to-the-movie/"
+ },
+ {
+  "qid": "r1nov",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "AIPT: most of the main characters die and the deaths hit harder than in the film; Book Club: each gets a last thought before dying. Fits \"unflinchingly\".",
+  "source": "https://aiptcomics.com/2017/09/04/rogue-one-a-star-wars-story-novelization-review-a-surprising-amount-of-depth-you-didnt-realize-the-movie-was-missing/"
+ },
+ {
+  "qid": "r1nov",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Reviews say Jyn's story gets more depth (Jedha girl, parental trauma) but no page frames it as \"rebuilding a belief she abandoned\". Interpretive.",
+  "source": "https://swbookclub.substack.com/p/rogue-one-by-alexander-freed"
+ },
+ {
+  "qid": "r1nov",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Book Club reviewer read the novel as Andor prep because it teases Cassian's past, but no source compares the novel's \"sensibility\" with Andor versus other series. Interpretive.",
+  "source": "https://swbookclub.substack.com/p/rogue-one-by-alexander-freed"
+ },
+ {
+  "qid": "r1nov",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia: Freed added \"Supplemental Data\" sections for a documentary feel, but no source says what they accomplish (bureaucracy of desperate decisions). Interpretive.",
+  "source": "https://en.wikipedia.org/wiki/Rogue_One:_A_Star_Wars_Story_(novel)"
+ },
+ {
+  "qid": "swtorgame",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "SWTOR Archive: after the Sith Emperor's presumed death Malgus declared a new Empire and proclaimed himself Emperor (\"The False Emperor\"), advocating alien alliances.",
+  "source": "https://swtor-archive.fandom.com/wiki/Darth_Malgus"
+ },
+ {
+  "qid": "swtorgame",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Battle of the Foundry: Revan is the Jedi Master at the Foundry; the Empire strikes to eliminate him while Republic forces defend. Revan is the only candidate that fits.",
+  "source": "https://starwars.archivum.wiki/article/battle_of_the_foundry"
+ },
+ {
+  "qid": "swtorgame",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Sith Emperor's ritual: the ritual devoured the life of whole worlds (Nathema, Ziost).",
+  "source": "https://starwars.archivum.wiki/article/sith_emperor's_ritual"
+ },
+ {
+  "qid": "swtorgame",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "SWTOR Galactic Timeline videos are presented as holorecords by Jedi Master Gnost-Dural (swtorista page title and description); fits \"backstory reels\".",
+  "source": "https://swtorista.com/articles/swtor-galactic-timeline-history-by-jedi-master-gnost-dural/"
+ },
+ {
+  "qid": "darkapprentice",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Natasi Daala: she waited in the Maw 11 years, then waged her own guerrilla war after learning the Empire collapsed; appears in Dark Apprentice.",
+  "source": "https://starwars.archivum.wiki/article/Natasi_Daala"
+ },
+ {
+  "qid": "darkapprentice",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Dorsk 81: Khommite clone who joined Luke's Jedi Praxeum on Yavin 4 as one of its first students.",
+  "source": "https://starwars.archivum.wiki/article/Dorsk_81"
+ },
+ {
+  "qid": "darkapprentice",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Streen: Cilghal, a Mon Calamari, joined the Yavin 4 students after Gantoris's death.",
+  "source": "https://starwars.archivum.wiki/article/Streen"
+ },
+ {
+  "qid": "darkapprentice",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Streen: potent untrained Force empathy, constantly affected by others' emotions and thoughts. Fits \"sensing others' thoughts\".",
+  "source": "https://starwars.archivum.wiki/article/Streen"
+ },
+ {
+  "qid": "starwarstales",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "TV Tropes: stories span the whole timeline from Old Republic-era tales to a far-future C-3PO story.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsTales"
+ },
+ {
+  "qid": "starwarstales",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "TV Tropes and Wikipedia: tones range from slapstick comedy to horror to melancholy; Wikipedia lists one-page gags.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+ },
+ {
+  "qid": "starwarstales",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia lists recurring contributors and guest creators from outside mainstream comics (Aragones, Sakai, Ennis) but no page says it served as a proving ground for many later Star Wars comics creators.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+ },
+ {
+  "qid": "starwarstales",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Wikipedia: each 64-page issue holds several unrelated stories; archivum says each issue collects short narratives by various authors.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+ },
+ {
+  "qid": "legendsluke",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "TV Tropes: everything in the frame story is second-hand and unreliable, and Luke's legend has grown beyond his actual abilities; fits the myth-making reading, and the other options are clearly false.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheLegendsOfLukeSkywalker"
+ },
+ {
+  "qid": "legendsluke",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Star Wars Review blog: \"Big Inside\" follows Luke and a biologist trapped inside an exogorth (a space creature).",
+  "source": "https://thestarwarsreview.blogspot.com/2018/04/the-legends-of-luke-skywalker-by-ken-liu.html"
+ },
+ {
+  "qid": "legendsluke",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Sources show deckhands trading second-hand stories and children reenacting his exploits, consistent with \"folklore\", but no page states this reading. Interpretive.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheLegendsOfLukeSkywalker"
+ },
+ {
+  "qid": "legendsluke",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Reviews say tales may not be true and the whereabouts of Luke are open, but no source states the book \"supports\" the sequel line about what is true of the Jedi. Interpretive.",
+  "source": "https://thestarwarsreview.blogspot.com/2018/04/the-legends-of-luke-skywalker-by-ken-liu.html"
+ },
+ {
+  "qid": "annihilation",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum Ascendant Spear: Darth Karrid used bionic implants to commune with and control the ship in combat; mynockmanor/Founding Fields confirm she commands it in Annihilation.",
+  "source": "https://starwars.archivum.wiki/article/Ascendant_Spear"
+ },
+ {
+  "qid": "annihilation",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum: Jace Malcom became Supreme Commander of the Republic military in 3640 BBY and fathered Theron Shan; Founding Fields calls him the overall military commander; Mynock Manor quotes \"Supreme Commander dad\".",
+  "source": "https://starwars.archivum.wiki/article/Jace_Malcom"
+ },
+ {
+  "qid": "annihilation",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Mynock Manor: the emotional core is Theron's relationship with his parents, with his father revealed in the book.",
+  "source": "https://mynockmanor.com/legendary-adventures-the-old-republic-annihilation"
+ },
+ {
+  "qid": "planettwilight",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum Theran Listeners: droch insects spread the Death Seed plague on Nam Chorios.",
+  "source": "https://starwars.archivum.wiki/article/Theran_Listener"
+ },
+ {
+  "qid": "planettwilight",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Archivum Planet of Twilight: Beldorion is an ancient corrupt Hutt who abducts Leia after Luke's ship is downed.",
+  "source": "https://starwars.archivum.wiki/article/Planet_of_Twilight"
+ },
+ {
+  "qid": "planettwilight",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum: the Theran Listeners were a Force-sensitive cult on Nam Chorios aiming to keep the droch from leaving their world; fits \"keep the world's ancient safeguards\".",
+  "source": "https://starwars.archivum.wiki/article/Theran_Listener"
+ },
+ {
+  "qid": "alphabet",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "But Why Tho review of Victory's Price: Quell \"wrestles between these two mentors\", Hera and Keize; archivum: Keize commanded the 204th Imperial Fighter Wing (Shadow Wing).",
+  "source": "https://butwhytho.net/2021/03/09/review-star-wars-victorys-price-is-a-beautiful-dirge-and-exultation/"
+ },
+ {
+  "qid": "alphabet",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Wyl Lark and TheForce.net review: Lark has a natural gift for flying and heavy costs (lost squadron), and the review calls him an optimist, but no source says he \"flies for the joy of it\". Could equally be another pilot.",
+  "source": "https://starwars.archivum.wiki/article/Wyl_Lark"
+ },
+ {
+  "qid": "alphabet",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "TheForce.net and But Why Tho: the series asks what to do with ex-Imperials and how soldiers find purpose once the war is won. Fits the keyed reading; distractors are not supported.",
+  "source": "https://www.theforce.net/story/front/Star_Wars_Alphabet_Squadron_Review_184334.asp"
+ },
+ {
+  "qid": "obiwananakin",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "TV Tropes: Obi-Wan faces Anakin's growing discontent and tries to dissuade him from leaving the Order. Fits \"reach a student who does not think like him\"; other options are not supported.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsObiWanAndAnakin"
+ },
+ {
+  "qid": "obiwananakin",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "TV Tropes: written by Charles Soule with art by Marco Checchetto.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsObiWanAndAnakin"
+ },
+ {
+  "qid": "obiwananakin",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum issue 1: the Jedi answer a distress signal that specifically requested Jedi intercession, in archaic phrasing from a looping broadcast; TV Tropes agrees.",
+  "source": "https://starwars.archivum.wiki/article/Obi-Wan_and_Anakin_1"
+ },
+ {
+  "qid": "rotsnov",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page describes how the novel renders Vader's scream. Wikipedia and reviews cover other parts of the book.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith_(novel)"
+ },
+ {
+  "qid": "rotsnov",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Wikipedia: the novel presents Vader as a self-image Anakin clings to; Critics at Large says Vader is an identity Anakin adopts. Fits \"a lie Anakin tells himself\".",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith_(novel)"
+ },
+ {
+  "qid": "rotsnov",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Wikipedia: the novel casts the Clone Wars as \"the perfect Jedi trap\" and says Yoda \"had lost before he started\".",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith_(novel)"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 0,
+  "verdict": "OK",
+  "finding": "Wikipedia: Vector Prime, published 1999, is the first book of the 19-novel New Jedi Order series.",
+  "source": "https://en.wikipedia.org/wiki/Vector_Prime"
+ },
+ {
+  "qid": "vectorprime",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Destruction of Sernpidal: Anakin Solo was present (Jacen was not) and \"blamed himself\" for Chewbacca's death; Wikipedia lists Han and Anakin there.",
+  "source": "https://starwars.archivum.wiki/article/Destruction_of_Sernpidal"
+ },
+ {
+  "qid": "xwrogue",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "Archivum Whistler: astromech companion of Corran Horn, appearing in X-Wing: Rogue Squadron.",
+  "source": "https://starwars.archivum.wiki/article/Whistler"
+ },
+ {
+  "qid": "xwrogue",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Ooryl Qrygg: a Gand (a lungless variety).",
+  "source": "https://starwars.archivum.wiki/article/Ooryl_Qrygg"
+ },
+ {
+  "qid": "darklords",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum Sith poison: Satal Keto injected Ulic with Sith poison that feeds on anger and pulls the victim toward the dark side.",
+  "source": "https://starwars.archivum.wiki/article/sith_poison"
+ },
+ {
+  "qid": "darklords",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Dark Lords of the Sith 5: in the Iron Citadel on Cinnagar, Ulic duels and strikes down Satal Keto to avenge Arca Jeth.",
+  "source": "https://starwars.archivum.wiki/article/Tales_of_the_Jedi_%E2%80%93_Dark_Lords_of_the_Sith_5"
+ },
+ {
+  "qid": "eov2",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "Wookieepedia text dump of the Ben Skywalker article: \"named for Luke's mentor Obi-Wan Kenobi\".",
+  "source": "https://huggingface.co/spaces/T-Flet/Star-Wars-Expert/blob/main/wookieepedia/Ben.txt"
+ },
+ {
+  "qid": "eov2",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Reviews describe the birth as the book's main event but none discusses what it does to Luke's thinking about the war's purpose. Interpretive.",
+  "source": "https://www.theforce.net/books/reviews/r_rebirth.asp"
+ },
+ {
+  "qid": "kotorcomic",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Darth Malak: born Alek, nicknamed \"Squint\" by fellow Padawans; first appeared in issue 0 of the 2006 KOTOR comic. TV Tropes confirms Alek is aligned with the Revanchists.",
+  "source": "https://starwars.archivum.wiki/article/Darth_Malak"
+ },
+ {
+  "qid": "kotorcomic",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Revanchist and TV Tropes: dissident Jedi who thought the Council was not doing enough against the Mandalorians and acted without full Council backing.",
+  "source": "https://starwars.archivum.wiki/article/Revanchist"
+ },
+ {
+  "qid": "honoramong",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum: Han and Chewie are sent to extract Scarlet Hark and Leia recognizes Han as the prime choice, suggesting Leia assigns him. No page names the issuer outright.",
+  "source": "https://starwars.archivum.wiki/article/Honor_Among_Thieves"
+ },
+ {
+  "qid": "honoramong",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched page (archivum, TV Tropes) explains the title; interpretive.",
+  "source": "https://starwars.archivum.wiki/article/Honor_Among_Thieves"
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum Entechment: the Ssi-ruuk technique that draws a being's life force out to power machinery, with P'w'eck as frequent victims.",
+  "source": "https://starwars.archivum.wiki/article/Entechment"
+ },
+ {
+  "qid": "fhrefugee",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Cal Omas: the New Republic transitioned into the Galactic Alliance shortly after the 28 ABY election under Omas; but archivum's Refugee page treats the Galactic Alliance as already existing and does not describe a reform in this book.",
+  "source": "https://starwars.archivum.wiki/article/cal_omas"
+ },
+ {
+  "qid": "thrcomic",
+  "i": 3,
+  "verdict": "OK",
+  "finding": "Archivum Avar Kriss: she perceived the Force as music and linked Jedi through the \"Song of the Force\".",
+  "source": "https://starwars.archivum.wiki/article/Avar_Kriss"
+ },
+ {
+  "qid": "thrcomic",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "TV Tropes summary of Keeve's role gives no theme; no page frames her arc as questioning the Republic's ideal. Interpretive.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsTheHighRepublic2021"
+ },
+ {
+  "qid": "jediprince",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Wikipedia lists six books (Glove of Darth Vader through Prophets of the Dark Side), 1992-93.",
+  "source": "https://en.wikipedia.org/wiki/The_Glove_of_Darth_Vader"
+ },
+ {
+  "qid": "jediprince",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia only cites critics (Game Rant: \"bizarre plot threads\"; Gizmodo: \"bad\") and gives no fan-reception data; \"fondly remembered\" is unsupported though \"strangest\" matches.",
+  "source": "https://en.wikipedia.org/wiki/The_Glove_of_Darth_Vader"
+ },
+ {
+  "qid": "princessscoundrel",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "TV Tropes and Mynock Manor: the honeymoon brings out doubts about how marriage fits their public duties, balancing public life with marriage.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel"
+ },
+ {
+  "qid": "princessscoundrel",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "TV Tropes: themes include that the war is not over and Endor marks a beginning rather than an ending.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsThePrincessAndTheScoundrel"
+ },
+ {
+  "qid": "wotcd20",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia lists campaign guides (Clone Wars, KOTOR) but does not say they added substantial new lore for eras the novels barely touched.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)"
+ },
+ {
+  "qid": "wotcd20",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia does not say these books are the only source for certain characters and worlds.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)"
+ },
+ {
+  "qid": "mandalorian",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum Mandalorian creed: initiates proclaim \"This is the Way\"; \"I have spoken\" is Kuiil's, not the creed, and the other choices are not creeds.",
+  "source": "https://starwars.archivum.wiki/article/Mandalorian_creed"
+ },
+ {
+  "qid": "labyrinth",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "TV Tropes Title Drop: Yoda uses \"labyrinth of evil\" to describe the state of the war.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/LabyrinthOfEvil"
+ },
+ {
+  "qid": "lotfsacrifice",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Alema Rar says she returned in 40 ABY, pursued the Skywalkers and Solos and was blamed for Mara's death, but the archivum Sacrifice page does not mention her, so her presence in this specific book is unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/Alema_Rar"
+ },
+ {
+  "qid": "goldenage",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Memit Nadill: Odan-Urr, a young Draethos Jedi Knight, dreamed of Marka Ragnos's funeral and the war it would cause.",
+  "source": "https://starwars.archivum.wiki/article/Memit_Nadill"
+ },
+ {
+  "qid": "hsa",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "The Ringer: Daley's Han Solo trilogy (1979-80) was the first major attempt to flesh out Han's past and founded his backstory; Jason Fry says \"nobody\" has written Han better. Fits \"the original Solo voice\".",
+  "source": "https://www.theringer.com/movies/2018/5/24/17389734/han-solo-novels-prequels-brian-daley"
+ },
+ {
+  "qid": "risingstorm",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Reviews found say the Nihil attack the Republic Fair but do not mention a galactic broadcast or what the attack accomplishes beyond casualties. Starlight Beacon is not a target.",
+  "source": "https://thefutureoftheforce.com/2021/06/29/book-review-star-wars-the-high-republic-the-rising-storm/"
+ },
+ {
+  "qid": "cw2003",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Fordo: ARC-77 Captain Fordo led his seven-trooper ARC team in the Battle of Muunilinst under Obi-Wan.",
+  "source": "https://starwars.archivum.wiki/article/Fordo"
+ },
+ {
+  "qid": "darkforces",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Dark Trooper says the Phase III was a larger next-generation armor with only prototypes, and lists the assault cannon under Phase II; it does not state the Phase III description either way. Other distractors look false.",
+  "source": "https://starwars.archivum.wiki/article/Dark_Trooper"
+ },
+ {
+  "qid": "jk2outcast",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "Archivum Desann: a Chistori Dark Jedi, main antagonist of Jedi Outcast.",
+  "source": "https://starwars.archivum.wiki/article/Desann"
+ },
+ {
+  "qid": "agentschaos2",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum and TheForce.net: Han and Droma search for Droma's family and Droma \"pretty much leaves\" Han by the end; none describes Han choosing family and the fight over grief. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/the_new_jedi_order:_agents_of_chaos_ii:_jedi_eclipse"
+ },
+ {
+  "qid": "legacyania",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Ania Solo: she never uses the Force, has no formal training, and runs a scrap junkyard; fits \"no Force powers, no fortune\".",
+  "source": "https://starwars.archivum.wiki/article/Ania_Solo"
+ },
+ {
+  "qid": "ageofresistance",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No Age of Resistance Kylo Ren issue page found; only the Supreme Leader Snoke issue, where Kylo's internal conflict is the theme. Interpretive and unconfirmed.",
+  "source": "https://www.nerdly.co.uk/2019/09/19/age-of-resistance-supreme-leader-snoke-1-review/"
+ },
+ {
+  "qid": "battlefrontlegends",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum 501st Journal: personal accounts by 501st veterans from the Clone Wars to Vader's Fist, first appearing in Battlefront II; page says nothing of a ground-level Order 66 account or novels referencing it.",
+  "source": "https://starwars.archivum.wiki/article/501st_Journal"
+ },
+ {
+  "qid": "rebelforce",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Rebel Force: the infobox lists 6 books.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Rebel_Force"
+ },
+ {
+  "qid": "leiaprincess",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia: Bail and Breha reveal their conspiracy, forbid Leia's involvement for her safety, and finally bring her in, but the book's framing of \"sacrifice Alderaan's safety\" is not stated.",
+  "source": "https://en.wikipedia.org/wiki/Leia,_Princess_of_Alderaan"
+ },
+ {
+  "qid": "radiodramas",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Wikipedia: the 1981 serial drew 750,000 new listeners and added original material (Daley), the ESB serial aired in February 1983 before Jedi; the dramas adapted the films with extra scenes. Other options (past ROTJ, first story outside films) are not supported.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+ }
+]

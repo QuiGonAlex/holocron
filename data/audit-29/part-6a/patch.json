@@ -1,0 +1,25 @@
+{
+ "medstar2": {
+  "8": {
+   "c": [
+    "Marrying someone not born in the Corellian system",
+    "Marrying in wartime, against Corellian military law",
+    "Loving a superior officer, barred by Corellian service custom",
+    "Wedding a widow, against his clan's burial customs"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "approachingstorm": {
+  "9": {
+   "q": "What Force skill does Luminara demonstrate on Ansion?",
+   "c": [
+    "Making sand swirl around her in a captivating dance of light",
+    "Reading an object's past by touch, tracing its owners",
+    "Coordinating a whole battle line through battle meditation",
+    "Turning blaster bolts aside with an open hand, not a blade"
+   ],
+   "keepAnswerText": true
+  }
+ }
+}

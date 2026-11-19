@@ -787,3 +787,16 @@ freedonnadd[9]  WRONG
     -> Oron Kira, the beast-lord king, with Galia at his side | King Ommin, propped up by his Naddist priests | Master Arca Jeth, holding the throne as regent | The Keto cousins, Satal and Aleema, ruling as royal heirs   (answer slot 0)
     Oron Kira article: Oron Kira became King of Onderon and was king during the Freedon Nadd Uprising; Galia is his wife (called Princess Galia), and they led the response together. So the throne is held by Kira, not by Queen Galia with Kira at her side. Key reworded.
     https://starwars.archivum.wiki/article/Oron_Kira
+medstar2[8]  AMBIGUOUS
+    c: Loving an 'ex-house' outsider his family would never accept | Marrying in wartime, against generations of Corellian tradition | Loving a superior officer, barred by Corellian service custom | Wedding without his own clan's blessing or consent
+    -> Marrying someone not born in the Corellian system | Marrying in wartime, against Corellian military law | Loving a superior officer, barred by Corellian service custom | Wedding a widow, against his clan's burial customs   (answer slot 0)
+    Archivum: Jos's Ensterite background forbade marrying anyone not born in the Corellian system. Fetched pages never say "ex-house", and the old distractor "marrying in wartime against Corellian tradition" and "without clan blessing" overlap the real taboo, so I reworded the key to the sourced taboo and made the overlapping distractors clearly false.
+    https://starwars.archivum.wiki/article/tolk_le_Trene
+approachingstorm[9]  WRONG
+    q: What Force skill does Luminara demonstrate that impresses Anakin?
+    -> What Force skill does Luminara demonstrate on Ansion?
+    c: Rope-like acrobatic mastery and calm control under pressure | Reading an object's past by touch, tracing its owners | Coordinating a whole battle line through battle meditation | Turning blaster bolts aside with an open hand, not a blade
+    -> Making sand swirl around her in a captivating dance of light | Reading an object's past by touch, tracing its owners | Coordinating a whole battle line through battle meditation | Turning blaster bolts aside with an open hand, not a blade   (answer slot 0)
+    Archivum (Mission to Ansion) says Luminara used the Force to swirl sand around her "in a captivating dance of light"; the acrobatic compass dance that impressed Anakin and the Alwari was performed by Barriss Offee. The keyed acrobatic/rope skill belongs to Barriss. Reworded stem (page does not say Anakin was impressed by Luminara) and key.
+    https://starwars.archivum.wiki/article/Mission_to_Ansion
+2026-11-19 audit-29 reviewer  darktide1[5], approachingstorm[9]  agent rewrites named sibling answers (Dantooine, Ansion); reworded
