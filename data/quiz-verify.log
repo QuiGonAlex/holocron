@@ -800,3 +800,16 @@ approachingstorm[9]  WRONG
     Archivum (Mission to Ansion) says Luminara used the Force to swirl sand around her "in a captivating dance of light"; the acrobatic compass dance that impressed Anakin and the Alwari was performed by Barriss Offee. The keyed acrobatic/rope skill belongs to Barriss. Reworded stem (page does not say Anakin was impressed by Luminara) and key.
     https://starwars.archivum.wiki/article/Mission_to_Ansion
 2026-11-19 audit-29 reviewer  darktide1[5], approachingstorm[9]  agent rewrites named sibling answers (Dantooine, Ansion); reworded
+roguesquadrongames[1]  AMBIGUOUS
+    q: Which pilot leads them?
+    -> Which pilots can the player control in the game?
+    c: Luke Skywalker, with Wedge Antilles | Han Solo, flying missions in the Falcon | Poe Dameron, decades later | Corran Horn, a later Rogue Squadron ace
+    -> Luke Skywalker and Wedge Antilles | Han Solo, flying missions in the Falcon | Poe Dameron, decades later | Corran Horn, a later Rogue Squadron ace   (answer slot 0)
+    Wikipedia Rogue Leader page: the player controls either Luke Skywalker or Wedge Antilles, and calls it the "Antilles-led Rogue Squadron"; it does not say Luke leads the squadron. Stem reworded to what the page supports (the playable pilots); keyed answer stays at index 0.
+    https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader
+lifedebt[8]  WRONG
+    c: That she is the mask | His clone banks | His defection | Nothing
+    -> His Palpatine ties | His clone banks | His planned defection | Nothing at all   (answer slot 0)
+    Archivum Life Debt: Sloane finds an image of Palpatine, Amedda and a boy; Amedda says the boy is young Gallius Rax, her Fleet Admiral, and her view of Rax changes once she learns of his ties to Palpatine. The keyed "That she is the mask" is not supported and makes no sense; rewritten as his Palpatine ties.
+    https://starwars.archivum.wiki/article/Aftermath:_Life_Debt
+2026-11-19 audit-29 reviewer  anhnov[7]  'for the same fee' unsourced; Splinter of the Mind's Eye is confirmed as the second book of Foster's contract. Stem now 'under the same contract'.

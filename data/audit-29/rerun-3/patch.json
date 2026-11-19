@@ -1,0 +1,25 @@
+{
+ "roguesquadrongames": {
+  "1": {
+   "q": "Which pilots can the player control in the game?",
+   "c": [
+    "Luke Skywalker and Wedge Antilles",
+    "Han Solo, flying missions in the Falcon",
+    "Poe Dameron, decades later",
+    "Corran Horn, a later Rogue Squadron ace"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "lifedebt": {
+  "8": {
+   "c": [
+    "His Palpatine ties",
+    "His clone banks",
+    "His planned defection",
+    "Nothing at all"
+   ],
+   "keepAnswerText": true
+  }
+ }
+}

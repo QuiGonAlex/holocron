@@ -1,0 +1,134 @@
+[
+ {
+  "qid": "purgecomic",
+  "i": 5,
+  "why": "Archivum Purge page shows Vader killing Jedi with Force power, Empire spies watching for Jedi gatherings, and Vader waiting for a trap built on rumours of Obi-Wan. That fits \"knows where they will go\" loosely but no source states the keyed reading, and \"faster and stronger than any Jedi alive\" is not ruled out. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/purge_(comic_book)"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 8,
+  "why": "Archivum Dark Times page says the Dark Times series begins right after Purge, but does not place Purge in a \"Dark Times line\"; youtini files Purge under \"Reign of the Empire\". Era labelling differs by taxonomy, so the keyed wording is not confirmed.",
+  "source": "https://starwars.archivum.wiki/article/Dark_Times"
+ },
+ {
+  "qid": "darktide2",
+  "i": 6,
+  "why": "Fetched summaries (archivum, ipfs Wikipedia mirror, fantasybookreview) show the Jedi rift in Ruin as Luke trying to hold the Order together and Daeshara'cor seeking a superweapon; none mention Kyp's war-band. Keyed reading not confirmed, and \"pacifists vs total war\" is not excluded. Interpretive.",
+  "source": "https://fantasybookreview.co.uk/Michael-A-Stackpole/Ruin-Dark-Tide-II.html"
+ },
+ {
+  "qid": "darktide2",
+  "i": 9,
+  "why": "Archivum Battle of Ithor: after the Corran-Shai duel the Vong released a bioweapon, the Legacy of Torment was dragged into Ithor and a planet-wide inferno followed. No source mentions herd ships watching from orbit as the closing image, so the keyed image is unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Ithor"
+ },
+ {
+  "qid": "ic501",
+  "i": 6,
+  "why": "Archivum 501st plot: Clan Skirata is divided over sheltering Kina Ha and Scout, Vau wants them killed, Darman sees Jedi as a threat to Kad. The division is confirmed but \"Mandalorian grudges and Etain's death\" as the stated reason is not; also Skirata does not \"forbid it outright\" (he negotiates), so the distractor is false. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/imperial_commando:_501st"
+ },
+ {
+  "qid": "ic501",
+  "i": 7,
+  "why": "Archivum 501st plot mentions only a Spaarti-grown clone (Rede) replacing a dead clone; Darman page mentions Spaarti-grown Fett clones and an expected Empire-Kamino conflict. Nothing fetched mentions conscripted troopers, and Spaarti clones could also fit \"new batches\" not from Kamino. Keyed answer unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/Darman"
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 7,
+  "why": "Wikipedia Rogue Leader page gives acclaim (Metacritic 90), best-selling GameCube launch title and awards, but no source states the \"let a generation fly the films' battles\" reading. Distractors are clearly false. Interpretive.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+ },
+ {
+  "qid": "xwisard",
+  "i": 6,
+  "why": "Archivum: the Rogues were rescued from Krennel's prison camp by Isard in exchange for their help against Krennel; Wikipedia: Wedge was assigned to take Krennel down. Neither describes a bargain that first put the Rogues in Krennel's crosshairs; the stem premise is unclear.",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Isard%27s_Revenge"
+ },
+ {
+  "qid": "unioncomic",
+  "i": 9,
+  "why": "No fetched source (TV Tropes, Slings and Arrows, archivum) says what the story \"settled\" for readers or about fandom arguing. Interpretive.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsUnion"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 6,
+  "why": "Wikipedia describes the series only as photo-based reference books; it does not say they settle name or background disputes. Interpretive.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Visual_Dictionary"
+ },
+ {
+  "qid": "swarmwar",
+  "i": 6,
+  "why": "Archivum, Mynock Manor and Reviews From My Couch say Jaina and Zekk gradually leave the Nest on their own and nothing is required of them; Luke's stated requirement is that Jedi who cannot put duty first resign (Danni Quee, Tenel Ka). No source shows Luke requiring \"un-joining\".",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_III:_The_Swarm_War"
+ },
+ {
+  "qid": "anhnov",
+  "i": 7,
+  "why": "Splinter of the Mind's Eye is confirmed as the second novel Foster's contract required (JoBlo, Wikipedia), but no fetched page gives any fee, so \"for the same fee\" is unverifiable. Suggested wording: \"under the same contract\".",
+  "source": "https://www.joblo.com/splinter-of-the-minds-eye/"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 9,
+  "why": "Archivum and Reviews From My Couch: the comic is a four-issue tribute built from friends' recollections framed by R2-D2 and C-3PO. No source states the \"life measured by the people it changed\" reading. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Chewbacca_(Dark_Horse)"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 7,
+  "why": "Archivum Tempest: Tenel Ka's forces and GA forces beat the usurping fleet, but the summary describes no lasting gain for Jacen and the book ends with him leaving her again. Wikipedia mirror says Jacen defended Tenel Ka. \"A queen's fleet in his debt\" is not stated, and \"Nothing; costs him dearly\" is not excluded.",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Tempest"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 9,
+  "why": "Wikipedia and archivum name Corellian PM Dur Gejjen as the Solos' betrayer and the Corellian-backed Hapan usurpation; neither mentions Sal-Solo's heirs or an intelligence chief, and the stem calls it a \"coup\". Keyed answer unverified.",
+  "source": "https://en.wikipedia.org/wiki/Legacy_of_the_Force"
+ },
+ {
+  "qid": "maulsaboteur",
+  "i": 7,
+  "why": "Wikipedia, youtini, anakinworld and the Wikipedia mirror say only that the scheme sets two mining companies up for Trade Federation takeover; none name an individual Federation member whose standing it advances. Searched Nute Gunray / Dod / Haako / Hill; no page settles it.",
+  "source": "https://www.anakinworld.com/romans/darth-maul-saboteur"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 6,
+  "why": "Archivum Ambush at Corellia: Anakin uses his Force sensitivity to find a hidden chamber on the dig and Jaina and Jacen follow; the Centerpoint page says nothing of the children's roles in this book. \"Instinct for machines\" and the other distractors are not confirmed.",
+  "source": "https://starwars.archivum.wiki/article/Ambush_at_Corellia"
+ },
+ {
+  "qid": "newrebellion",
+  "i": 9,
+  "why": "Wikipedia and archivum summaries cover Luke's pursuit of Brakiss and Kueller's plan against young Jedi; neither examines Luke's teaching as a \"failure\", Kam Solusar or the praxeum. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Rebellion"
+ },
+ {
+  "qid": "lostsuns",
+  "i": 8,
+  "why": "Archivum, Dark Horse and GoCollect summaries describe the Sun Razer station draining a star in the Vesla system (a world ceded to the Empire) and Zho \"lost in Sith space\", but none explain the title. The keyed meaning is a plausible reading, but \"worlds ceded in the treaty\" and \"Jedi lost\" are not excluded.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_the_old_republic—the_lost_suns"
+ },
+ {
+  "qid": "brotherhood",
+  "i": 4,
+  "why": "Archivum, Future of the Force, Starwars Thoughts and But Why Tho agree Obi-Wan was sent alone but give different reasons (to avoid bias in the search for truth; protecting the Chancellor). None calls it a gesture toward the Neimoidians.",
+  "source": "https://butwhytho.net/2022/05/03/advanced-review-star-wars-brotherhood-gives-a-story-worth-telling/"
+ },
+ {
+  "qid": "adumar",
+  "i": 9,
+  "why": "Archivum ending summary, Goodreads quotes and TV Tropes (first 200k characters) give no Janson parting line. The keyed quote is not confirmed.",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Starfighters_of_Adumar"
+ },
+ {
+  "qid": "ageofrebellion",
+  "i": 9,
+  "why": "Archivum says the series \"highlights well-known heroes and villains\" (Marvel, 2019); no source states the keyed underlying question. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Age_of_Rebellion_(comic_series)"
+ }
+]

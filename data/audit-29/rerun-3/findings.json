@@ -1,0 +1,474 @@
+[
+ {
+  "qid": "cataclysmhr",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Twin kyber crystal page: Axel stole one of Gella Nattai's two lightsabers; she used the Force link between the twin crystals to sense the stolen blade and track him to Dalna.",
+  "source": "https://starwars.archivum.wiki/article/Twin_kyber_crystal"
+ },
+ {
+  "qid": "cataclysmhr",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Axel Greylark page: after the Night of Sorrow he chose to serve the remainder of his sentence in a prison on Coruscant. No pardon is mentioned.",
+  "source": "https://starwars.archivum.wiki/article/Axel_Greylark"
+ },
+ {
+  "qid": "cataclysmhr",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Creighton Sun page: Sun and Yoda agreed to keep information about the Nameless out of the Jedi Archive so the Order's enemies could not exploit it. Sun took Enya Keen as his own Padawan (not a shared apprentice).",
+  "source": "https://starwars.archivum.wiki/article/Creighton_Sun"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Purge is a one-shot that opens a run of standalone issues; later entries are Seconds to Die, The Hidden Blade (one-shots) and the two-part The Tyrant's Fist (Wikipedia and archivum).",
+  "source": "https://en.wikipedia.org/wiki/Purge_(comic)"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 5,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Purge page shows Vader killing Jedi with Force power, Empire spies watching for Jedi gatherings, and Vader waiting for a trap built on rumours of Obi-Wan. That fits \"knows where they will go\" loosely but no source states the keyed reading, and \"faster and stronger than any Jedi alive\" is not ruled out. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/purge_(comic_book)"
+ },
+ {
+  "qid": "purgecomic",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Dark Times page says the Dark Times series begins right after Purge, but does not place Purge in a \"Dark Times line\"; youtini files Purge under \"Reign of the Empire\". Era labelling differs by taxonomy, so the keyed wording is not confirmed.",
+  "source": "https://starwars.archivum.wiki/article/Dark_Times"
+ },
+ {
+  "qid": "darktide2",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Fetched summaries (archivum, ipfs Wikipedia mirror, fantasybookreview) show the Jedi rift in Ruin as Luke trying to hold the Order together and Daeshara'cor seeking a superweapon; none mention Kyp's war-band. Keyed reading not confirmed, and \"pacifists vs total war\" is not excluded. Interpretive.",
+  "source": "https://fantasybookreview.co.uk/Michael-A-Stackpole/Ruin-Dark-Tide-II.html"
+ },
+ {
+  "qid": "darktide2",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Shedao Shai page: Shai came to Bimmiel to recover his grandfather Mongei Shai's remains, which Corran and another Jedi had taken for study; the duel with Corran was over Ithor's fate and the bones would go to the shrine aboard Legacy of Torment if Shai won. The ancestor's remains from the Bimmiel dig are what the duel is about.",
+  "source": "https://starwars.archivum.wiki/article/Shedao_Shai"
+ },
+ {
+  "qid": "darktide2",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Battle of Ithor: after the Corran-Shai duel the Vong released a bioweapon, the Legacy of Torment was dragged into Ithor and a planet-wide inferno followed. No source mentions herd ships watching from orbit as the closing image, so the keyed image is unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Ithor"
+ },
+ {
+  "qid": "ic501",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Darman page: he blocked out that Etain was dead (\"another Darman in another place\"), suppressed his beliefs to get through the new role and Etain's death, and stayed with Squad 40 to protect Kad. \"Sealing his grief\" matches; the other choices are not supported.",
+  "source": "https://starwars.archivum.wiki/article/Darman"
+ },
+ {
+  "qid": "ic501",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum 501st plot: Clan Skirata is divided over sheltering Kina Ha and Scout, Vau wants them killed, Darman sees Jedi as a threat to Kad. The division is confirmed but \"Mandalorian grudges and Etain's death\" as the stated reason is not; also Skirata does not \"forbid it outright\" (he negotiates), so the distractor is false. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/imperial_commando:_501st"
+ },
+ {
+  "qid": "ic501",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum 501st plot mentions only a Spaarti-grown clone (Rede) replacing a dead clone; Darman page mentions Spaarti-grown Fett clones and an expected Empire-Kamino conflict. Nothing fetched mentions conscripted troopers, and Spaarti clones could also fit \"new batches\" not from Kamino. Keyed answer unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/Darman"
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 1,
+  "verdict": "AMBIGUOUS",
+  "set": {
+   "q": "Which pilots can the player control in the game?",
+   "c": [
+    "Luke Skywalker and Wedge Antilles",
+    "Han Solo, flying missions in the Falcon",
+    "Poe Dameron, decades later",
+    "Corran Horn, a later Rogue Squadron ace"
+   ]
+  },
+  "finding": "Wikipedia Rogue Leader page: the player controls either Luke Skywalker or Wedge Antilles, and calls it the \"Antilles-led Rogue Squadron\"; it does not say Luke leads the squadron. Stem reworded to what the page supports (the playable pilots); keyed answer stays at index 0.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Wikipedia Rebel Strike page: it \"introduced the ability for players to step out of their starfighters in on-foot missions\"; the Rogue Leader page says every player mission involves flying a craft.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Rogue_Squadron_III:_Rebel_Strike"
+ },
+ {
+  "qid": "roguesquadrongames",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia Rogue Leader page gives acclaim (Metacritic 90), best-selling GameCube launch title and awards, but no source states the \"let a generation fly the films' battles\" reading. Distractors are clearly false. Interpretive.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Rogue_Squadron_II:_Rogue_Leader"
+ },
+ {
+  "qid": "xwisard",
+  "i": 0,
+  "verdict": "OK",
+  "finding": "Archivum Isard's Revenge page: after Thrawn died at Bilbringi the New Republic began dismantling the warlords, with Krennel the main target, so the book opens in the aftermath of Thrawn's campaign.",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Isard%27s_Revenge"
+ },
+ {
+  "qid": "xwisard",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Wikipedia: Isard offers the location of Jan Dodonna and the other Lusankya prisoners in exchange for help against Krennel; archivum says the Lusankya prisoners were freed in the final assault on Krennel.",
+  "source": "https://en.wikipedia.org/wiki/X-Wing:_Isard%27s_Revenge"
+ },
+ {
+  "qid": "xwisard",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum: the Rogues were rescued from Krennel's prison camp by Isard in exchange for their help against Krennel; Wikipedia: Wedge was assigned to take Krennel down. Neither describes a bargain that first put the Rogues in Krennel's crosshairs; the stem premise is unclear.",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Isard%27s_Revenge"
+ },
+ {
+  "qid": "unioncomic",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum publisher summary: \"both Imperial and New Republican factions will strive to prevent this union\", with the tension rooted in Mara's past as the Emperor's assassin. The keyed objectors fit the New Republic side; the other choices are not supported.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars_Union"
+ },
+ {
+  "qid": "unioncomic",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Slings and Arrows review: Leia wants the wedding to be a public event showing the galaxy the past can be put behind it in the early days of the new Republic. The power-grab reading is only press speculation.",
+  "source": "https://theslingsandarrows.com/star-wars-union/"
+ },
+ {
+  "qid": "unioncomic",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "No fetched source (TV Tropes, Slings and Arrows, archivum) says what the story \"settled\" for readers or about fandom arguing. Interpretive.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsUnion"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "DK publisher page confirms a Visual Guide for the Disney+ series The Acolyte; Wikipedia Visual Dictionary page lists films plus Rebels and Clone Wars series volumes.",
+  "source": "https://www.penguin.com.au/books/star-wars-the-acolyte-visual-guide-9780241736005"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia describes the series only as photo-based reference books; it does not say they settle name or background disputes. Interpretive.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Visual_Dictionary"
+ },
+ {
+  "qid": "visualdictcanon",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum: Incredible Cross-Sections (DK, David West Reynolds) reveals the interiors of vehicles such as the Falcon, Star Destroyer, TIE fighter and Death Star.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_incredible_cross-sections"
+ },
+ {
+  "qid": "swarmwar",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Reviews (Mynock Manor, Reviews From My Couch) say Lomi Plo preys on fear and doubt and hides behind her opponents' doubts; Luke is vulnerable after Anakin's fall. The keyed doubt/fear weapon fits; the other choices (battle meditation, pheromones, Ben as hostage) are not in any summary. \"Invisibility\" is figurative wording.",
+  "source": "https://mynockmanor.com/legendary-adventures-dark-nest-swarm-war"
+ },
+ {
+  "qid": "swarmwar",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum, Mynock Manor and Reviews From My Couch say Jaina and Zekk gradually leave the Nest on their own and nothing is required of them; Luke's stated requirement is that Jedi who cannot put duty first resign (Danni Quee, Tenel Ka). No source shows Luke requiring \"un-joining\".",
+  "source": "https://starwars.archivum.wiki/article/Dark_Nest_III:_The_Swarm_War"
+ },
+ {
+  "qid": "millenniumfalcon",
+  "i": 5,
+  "verdict": "OK",
+  "finding": "Archivum Allana page: she used the alias \"Amelia Solo\", a war orphan adopted by Han and Leia; Millennium Falcon is among her appearances and she is captioned Amelia during the Falcon-history travels.",
+  "source": "https://starwars.archivum.wiki/article/Allana_Djo_Solo"
+ },
+ {
+  "qid": "millenniumfalcon",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum summary: the ship is portrayed as having a personality of its own, a \"wild spirit, destined for trouble\", and the novel frames each generation's journey as a chapter of its history.",
+  "source": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)"
+ },
+ {
+  "qid": "anhnov",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Reactor: Biggs is \"hanging out on Tatooine\" in the novel, where his friendship with Luke is introduced in a deleted scene; Wikipedia confirms the novel includes the Tosche Station scenes.",
+  "source": "https://reactormag.com/weird-differences-between-the-first-star-wars-movie-and-its-preceding-novelization"
+ },
+ {
+  "qid": "anhnov",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Splinter of the Mind's Eye is confirmed as the second novel Foster's contract required (JoBlo, Wikipedia), but no fetched page gives any fee, so \"for the same fee\" is unverifiable. Suggested wording: \"under the same contract\".",
+  "source": "https://www.joblo.com/splinter-of-the-minds-eye/"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Wikipedia Chewbacca page: after Han (an Imperial lieutenant) rescued him, Chewbacca swore a life-debt to Han (The Hutt Gambit). The comic's Han segment shows the meeting.",
+  "source": "https://en.wikipedia.org/wiki/Chewbacca"
+ },
+ {
+  "qid": "chewbaccacomic",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum and Reviews From My Couch: the comic is a four-issue tribute built from friends' recollections framed by R2-D2 and C-3PO. No source states the \"life measured by the people it changed\" reading. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Chewbacca_(Dark_Horse)"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Tempest: Tenel Ka's forces and GA forces beat the usurping fleet, but the summary describes no lasting gain for Jacen and the book ends with him leaving her again. Wikipedia mirror says Jacen defended Tenel Ka. \"A queen's fleet in his debt\" is not stated, and \"Nothing; costs him dearly\" is not excluded.",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Force:_Tempest"
+ },
+ {
+  "qid": "lotftempest",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia and archivum name Corellian PM Dur Gejjen as the Solos' betrayer and the Corellian-backed Hapan usurpation; neither mentions Sal-Solo's heirs or an intelligence chief, and the stem calls it a \"coup\". Keyed answer unverified.",
+  "source": "https://en.wikipedia.org/wiki/Legacy_of_the_Force"
+ },
+ {
+  "qid": "maulsaboteur",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Archivum Lommite page: lommite ore was \"a specific ore employed in the creation of transparisteel\".",
+  "source": "https://starwars.archivum.wiki/article/Lommite"
+ },
+ {
+  "qid": "maulsaboteur",
+  "i": 7,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia, youtini, anakinworld and the Wikipedia mirror say only that the scheme sets two mining companies up for Trade Federation takeover; none name an individual Federation member whose standing it advances. Searched Nute Gunray / Dod / Haako / Hill; no page settles it.",
+  "source": "https://www.anakinworld.com/romans/darth-maul-saboteur"
+ },
+ {
+  "qid": "poefreefall",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Publisher page (Penguin Random House): Star Wars: Poe Dameron: Free Fall by Alex Segura (2020).",
+  "source": "https://penguinrandomhouse.com/books/728167/star-wars-poe-dameron-free-fall-by-alex-segura"
+ },
+ {
+  "qid": "poefreefall",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum: Poe is reckless (crashes his mother's A-wing, improvises risky plans), best pilot on Yavin 4 but taught by his mother not a flight school, and mostly follows others so his leadership is undeveloped.",
+  "source": "https://starwars.archivum.wiki/article/Poe_Dameron:_Free_Fall"
+ },
+ {
+  "qid": "triplezero",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Walon Vau page: Vau was almost always accompanied by his pet strill Mird. The smell detail was not on the page, but the companion is confirmed.",
+  "source": "https://starwars.archivum.wiki/article/Walon_Vau"
+ },
+ {
+  "qid": "triplezero",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "TheForce.net review: placing combat-bred clones in Coruscant's diversity highlights the gap between citizens and their defenders and lets the clones learn \"what it means to be human\". Supports the keyed reading; distractors are unsupported.",
+  "source": "https://www.theforce.net/books/reviews/r_triplezero.asp"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 2,
+  "verdict": "OK",
+  "finding": "Archivum Centerpoint Station page: the station sits at a Lagrangian point between Talus and Tralus in the Corellian system; Ambush at Corellia is among its appearances.",
+  "source": "https://starwars.archivum.wiki/article/Centerpoint_Station"
+ },
+ {
+  "qid": "ambushcorellia",
+  "i": 6,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum Ambush at Corellia: Anakin uses his Force sensitivity to find a hidden chamber on the dig and Jaina and Jacen follow; the Centerpoint page says nothing of the children's roles in this book. \"Instinct for machines\" and the other distractors are not confirmed.",
+  "source": "https://starwars.archivum.wiki/article/Ambush_at_Corellia"
+ },
+ {
+  "qid": "livingforce",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Dork Side of the Force review: all twelve Council members travel to Kwenn, paired off (Yoda with Adi Gallia, Plo with Saesee Tiin, Poof with Ki-Adi-Mundi); Windu is among those shown.",
+  "source": "https://dorksideoftheforce.com/posts/review-star-wars-the-living-force-is-the-ultimate-jedi-council-story-01hvhevy6axb"
+ },
+ {
+  "qid": "livingforce",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Same review: Qui-Gon argues the Order has lost its connection to the Living Force and the Council must look beyond the Temple; set a year before The Phantom Menace with a hint of the Sith's return.",
+  "source": "https://dorksideoftheforce.com/posts/review-star-wars-the-living-force-is-the-ultimate-jedi-council-story-01hvhevy6axb"
+ },
+ {
+  "qid": "fallsith",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Fall of the Sith Empire 5: on Koros Major Odan-Urr finds a Sith holocron aboard an abandoned Empire ship and founds the Great Jedi Library on Ossus.",
+  "source": "https://starwars.archivum.wiki/article/tales_of_the_jedi_–_the_fall_of_the_sith_empire_5"
+ },
+ {
+  "qid": "fallsith",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Freedon Nadd and FotSE 5: Sadow settled on Yavin 4 after the war, and Freedon Nadd later fought the Massassi there and was taken as Sadow's apprentice.",
+  "source": "https://starwars.archivum.wiki/article/Freedon_Nadd"
+ },
+ {
+  "qid": "shadows",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Shadows of the Empire: Boba Fett carries the carbonite-frozen Han toward Jabba and a decoy scheme lets him deliver the real block to Jabba while pursuers chase a fake.",
+  "source": "https://starwars.archivum.wiki/article/Shadows_of_the_Empire"
+ },
+ {
+  "qid": "banerule",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Archivum Johun Othone: he insisted a Sith had survived the Ruusan thought bomb and persuaded Farfalla to take it seriously; the character debuted in Rule of Two. Farfalla at first dismissed the claim.",
+  "source": "https://starwars.archivum.wiki/article/Johun_Othone"
+ },
+ {
+  "qid": "threatofpeace",
+  "i": 8,
+  "verdict": "OK",
+  "finding": "Archivum Threat of Peace Act 3: the assassination of Grand Master Zym and the bombing of the Senate Tower (with the destruction of the Envoy) pushed Republic officials toward war.",
+  "source": "https://starwars.archivum.wiki/article/the_old_republic,_threat_of_peace_act_3:_uncertain_surrender"
+ },
+ {
+  "qid": "newrebellion",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Wikipedia and archivum summaries cover Luke's pursuit of Brakiss and Kueller's plan against young Jedi; neither examines Luke's teaching as a \"failure\", Kam Solusar or the praxeum. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Rebellion"
+ },
+ {
+  "qid": "lostsuns",
+  "i": 8,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum, Dark Horse and GoCollect summaries describe the Sun Razer station draining a star in the Vesla system (a world ceded to the Empire) and Zho \"lost in Sith space\", but none explain the title. The keyed meaning is a plausible reading, but \"worlds ceded in the treaty\" and \"Jedi lost\" are not excluded.",
+  "source": "https://starwars.archivum.wiki/article/star_wars:_the_old_republic—the_lost_suns"
+ },
+ {
+  "qid": "vaderimmortal",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Archivum Fortress Vader: beneath the castle lies a Sith cave with a dark side nexus and, below it, the older Corvax Fortress, pointing to a much older civilization. \"Force vergence\" is the quiz's wording for the nexus.",
+  "source": "https://starwars.archivum.wiki/article/Fortress_Vader"
+ },
+ {
+  "qid": "brotherhood",
+  "i": 4,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum, Future of the Force, Starwars Thoughts and But Why Tho agree Obi-Wan was sent alone but give different reasons (to avoid bias in the search for truth; protecting the Chancellor). None calls it a gesture toward the Neimoidians.",
+  "source": "https://butwhytho.net/2022/05/03/advanced-review-star-wars-brotherhood-gives-a-story-worth-telling/"
+ },
+ {
+  "qid": "forcestorm",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Je'daii Order page: \"Akar Kesh, the Temple of Balance\"; Kaleth is the Temple of Knowledge, Vur Tepe the Forge, Stav Kesh the Temple of Martial Arts.",
+  "source": "https://starwars.archivum.wiki/article/Je%27daii_Order"
+ },
+ {
+  "qid": "youngjediknights",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Archivum Tenel Ka Djo: after losing her left arm she refused both a droid arm and the prosthetic her grandmother arranged.",
+  "source": "https://starwars.archivum.wiki/article/Tenel_Ka_Djo"
+ },
+ {
+  "qid": "legacyjedi",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum summary: the book traces Yoda-Dooku-Qui-Gon-Obi-Wan-Anakin Master/Padawan lines and Jedi attachment failures (Dooku and Lorian Nod). Supports the keyed reading; the other choices do not describe the book.",
+  "source": "https://starwars.archivum.wiki/article/Legacy_of_the_Jedi"
+ },
+ {
+  "qid": "blackspire",
+  "i": 6,
+  "verdict": "OK",
+  "finding": "Archivum Dok-Ondar page: antiquities dealer with a shop on Batuu, listing Black Spire among his appearances. Unkar Plutt and Maz Kanata are not antiquities dealers on Batuu.",
+  "source": "https://starwars.archivum.wiki/article/Dok-Ondar"
+ },
+ {
+  "qid": "adumar",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum ending summary, Goodreads quotes and TV Tropes (first 200k characters) give no Janson parting line. The keyed quote is not confirmed.",
+  "source": "https://starwars.archivum.wiki/article/X-wing:_Starfighters_of_Adumar"
+ },
+ {
+  "qid": "lifedebt",
+  "i": 8,
+  "verdict": "WRONG",
+  "set": {
+   "c": [
+    "His Palpatine ties",
+    "His clone banks",
+    "His planned defection",
+    "Nothing at all"
+   ]
+  },
+  "finding": "Archivum Life Debt: Sloane finds an image of Palpatine, Amedda and a boy; Amedda says the boy is young Gallius Rax, her Fleet Admiral, and her view of Rax changes once she learns of his ties to Palpatine. The keyed \"That she is the mask\" is not supported and makes no sense; rewritten as his Palpatine ties.",
+  "source": "https://starwars.archivum.wiki/article/Aftermath:_Life_Debt"
+ },
+ {
+  "qid": "childrenjedi",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Archivum Nichos Marr (droid): he contracted fatal Quannot's Syndrome and Cray Mingla used Ssi-ruuk science to transfer his life force into a droid body; the droid only imitated him. \"Copied into a droid\" fits.",
+  "source": "https://starwars.archivum.wiki/article/Nichos_Marr_(droid)"
+ },
+ {
+  "qid": "ageofrebellion",
+  "i": 9,
+  "verdict": "UNVERIFIED",
+  "finding": "Archivum says the series \"highlights well-known heroes and villains\" (Marvel, 2019); no source states the keyed underlying question. Interpretive.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Age_of_Rebellion_(comic_series)"
+ },
+ {
+  "qid": "hrpathvengeance",
+  "i": 9,
+  "verdict": "OK",
+  "finding": "Vulkk review and Dork Side explainer: Phase II shows the Nihil's origin in Marda Ro and the Path's remnants, and the Nameless as eggs the Path found on Planet X and hatched.",
+  "source": "https://dorksideoftheforce.com/posts/star-wars-the-high-republic-the-path-of-the-open-hand-explained-01hsp69rsq80"
+ },
+ {
+  "qid": "scoundrels",
+  "i": 1,
+  "verdict": "OK",
+  "finding": "Archivum Scoundrels page carries a genre note: heist, with an Ocean's Eleven comparison.",
+  "source": "https://starwars.archivum.wiki/article/Scoundrels_(novel)"
+ },
+ {
+  "qid": "allegiance",
+  "i": 4,
+  "verdict": "OK",
+  "finding": "Archivum Allegiance: LaRone's deserters, disillusioned by Alderaan, aim to restore the order and public good the Empire was meant to protect, pursuing corrupt officials and pirates.",
+  "source": "https://starwars.archivum.wiki/article/Allegiance_(novel)"
+ },
+ {
+  "qid": "aphra",
+  "i": 7,
+  "verdict": "OK",
+  "finding": "Archivum Korin Aphra: his obsession with the Ordu Aspectu led him to neglect Chelli; she burned his research and criticised him for wasting his life on it.",
+  "source": "https://starwars.archivum.wiki/article/Korin_Aphra"
+ }
+]
