@@ -11,7 +11,7 @@ thorough and complete without regard to how long it takes. If a past decision
 recorded in commit messages or state docs was deliberate, do not undo it
 without flagging it.
 
-Still **no git remote**. The best copy is the **verified git bundle delivered
+**Remote: `QuiGonAlex/holocron` (private) on GitHub**, pushed 2026-11-30 with the full history. Push after every commit; the remote is now the best copy, and the bundles and Project backups are the fallback. The best copy is the **verified git bundle delivered
 to Alex** (currently `sw-archive-2026-09-08-4c4477a.bundle`, sha256 9a5a135…);
 `npm run package` builds and *clone-tests* a fresh one — deliver it after every
 substantial run, because a bundle that only ever existed in one chat session
@@ -371,8 +371,9 @@ argue"); those are listed per batch in `data/audit-29/*/weak.json`.
 6. **Grow `test/run.js`** past 34 toward the lost 66.
 7. **User progress** — `user-data.js` is still a stub; Alex can export his
    real one from the app if his browser still holds it.
-8. **`aeta` expiries**: the X-Wing pair is done. Choices of One is due
-   2026-11-24 (expected to become `elc`); the three original-trilogy
+8. **`aeta` expiries**: the X-Wing pair and Choices of One are done (Choices
+   of One shipped 2026-11-24 as announced: Audible B0HC2PFGGK, Marc
+   Thompson, 15 h 38 min, now `elc`). The three original-trilogy
    novelizations are due 2027-02-02.
 9. Opportunistically: drive leakcheck's 298 down; trim the 53 over-210
    synopses; the other Legends comic runs at arc level.

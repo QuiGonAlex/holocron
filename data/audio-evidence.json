@@ -795,11 +795,10 @@
  {
   "id": "choices-of-one",
   "t": "Choices of One",
-  "audio": "none",
-  "src": "https://api.audible.com/1.0/catalog/products?title=Choices%20of%20One&response_groups=product_desc,product_attrs,contributors,media&num_results=50",
-  "alt": "https://thunder.api.overdrive.com/v2/libraries/kcls/media?query=Choices%20of%20One&perPage=24",
-  "aeta": "2026-11-24",
-  "note": "Dated. There is no audiobook at all today, but this is not a permanent absence: an unabridged Marc Thompson reading is announced for 2026-11-24 and the flag carries that expiry.  OVERTURNS the inherited orig claim. FORTHCOMING EDITION, NOT YET RELEASED: the only Choices of One audiobook in Audible's catalogue is Random House Audio ASIN B0HC2PFGGK, Marc Thompson, format_type unabridged, 900 min, release_date 2026-11-24 - three months after today (Aug 2026), so per the released-editions-only rule it is not an edition yet. No 2011 recording exists: Zahn's author-scoped Audible catalogue lists his 2007 abridgements, his 2011-2013 unabridged Legends titles and the 2021+ ELC, but nothing for Choices of One before 2026-11-24. OverDrive Thunder holds Choices of One (Timothy Zahn, Random House Worlds, 07/19/2011) as ebook only in four ebook formats. Del Rey skipped audio on several 2010-2011 Legends titles. Today the value is none; revisit after 2026-11-24, when it becomes elc."
+  "audio": "elc",
+  "src": "https://www.audible.com/pd/B0HC2PFGGK",
+  "alt": "https://api.audible.com/1.0/catalog/products?title=Choices%20of%20One&response_groups=product_desc,product_attrs,contributors,media&num_results=50",
+  "note": "Released as announced. Audible's product page for ASIN B0HC2PFGGK (checked 2026-11-30) gives release date 11-24-26, offers it to buy rather than pre-order, and lists it Unabridged, 15 hrs 38 mins, narrated by Marc Thompson, Random House Audio. The novel was published in 2011 with no audiobook, so this recording arrived years after the book: elc, not orig. The aeta of 2026-11-24 is satisfied and cleared."
  },
  {
   "id": "city-of-the-dead",

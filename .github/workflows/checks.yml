@@ -1,0 +1,29 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Standalone build is current
+        run: |
+          node scripts/build.js
+          git diff --exit-code sw-legends.html
+      - name: Test suite
+        run: node test/run.js
+      - name: Data integrity
+        run: node scripts/verify.js
+      - name: Gazetteer citations resolve
+        run: node scripts/linkcheck.js
+      - name: Quiz measurements
+        run: |
+          node scripts/quizcheck.js
+          node scripts/stemcheck.js
+          node scripts/leakcheck.js
