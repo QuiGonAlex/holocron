@@ -340,10 +340,40 @@ argue"); those are listed per batch in `data/audit-29/*/weak.json`.
 - **Tooling note:** the `doubts` field for UNVERIFIED items was empty
   because audit-27's agents wrote no finding for them; harmless.
 
+## Audit-30: GitHub, the open questions, half the weak gazetteer (2026-11-30)
+
+The archive moved to `QuiGonAlex/holocron` (private, GitHub Pages from
+`main`): `.nojekyll`, a README, a checks workflow, and tests 26-30 (suite
+39). Four Sonnet agents; two were partly blocked because WebFetch
+permission prompts went unanswered (see below).
+
+- **Choices of One** shipped 2026-11-24 as announced: now `elc`.
+- **IDW Star Wars Adventures** catalogued (535 entries); Tibrin and
+  Marquinn cite its issues.
+- **Gazetteer:** the second half of the weak list (gaz-2, Nirauan..
+  Zeltros) re-checked: 14 corrected, 29 cleared, ledger 132 -> 103. The
+  first half (gaz-1) did NOT run; its fetches were refused. Rerun it.
+- **Quiz:** 9 more fixes on the questions audits 27-29 left open.
+- **Friends Like These is now 2016** (overturns audit-23's 2017): FFG
+  promised Q4 2016, Bell of Lost Souls had it "on shelves now" on 11 Dec
+  2016, three references give 8 Dec 2016. 2017 came from a retailer
+  catalogue and January reviews, which postdate release.
+- **Settled without change:** The Imperial Handbook is Legends (the
+  publisher applied the label); Twin Crossroads is 2027-04-06.
+- **Still Alex's:** Hiding from the Dark (Wikipedia c. 1 ABY and youtini
+  0 ABY now lean Age of Rebellion; evidence in forthcoming.json); Live-
+  Action Adventures' `system` (the research says its own simplified
+  rules, i.e. null; source-patch cannot set `system` by design).
+- **forthcoming.json** gained 11 records from a release sweep, including
+  two canon books from before the September backup that were never
+  staged (Legacy by Madeleine Roux, The Fall of Kylo Ren). Each says its
+  fields are unresearched.
+
 ## Next, in priority order
 
-1. **Decide Friends Like These** (2016 or 2017) and the Live-Action
-   Adventures `system` field; both need Alex.
+1. **Decide the Live-Action Adventures `system` field** and Hiding from
+   the Dark's year; both need Alex. Then catalogue the 11 releases staged
+   in forthcoming.json, and rerun data/audit-30 gaz-1 (66 weak records).
 2. ~~Sourcebooks full pass~~ done at audit-26. The 111 weak records are
    the residue: unconfirmed details and month-level date splits.
 3. ~~Quiz factual pass~~ done at audit-27, doubts settled at audit-28,
