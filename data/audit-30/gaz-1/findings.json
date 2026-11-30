@@ -1,0 +1,486 @@
+[
+ {
+  "n": "Alvadorjia",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
+ },
+ {
+  "n": "Anantapar",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Anantapar"
+ },
+ {
+  "n": "Ando",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "finding": "Audit-30: Conquest is listed as the first appearance of the Invasion of Ando, so it depicts the world; subspecies and island text match https://starwars.fandom.com/wiki/Ando.",
+  "source": "https://starwars.archivum.wiki/article/Invasion_of_Ando_(Yuuzhan_Vong_War)"
+ },
+ {
+  "n": "Atravis",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Atravis"
+ },
+ {
+  "n": "Bendeluum",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/bendeluum"
+ },
+ {
+  "n": "Bestine IV",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Bestine_system/Legends"
+ },
+ {
+  "n": "Cargamalis",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Cargamalis"
+ },
+ {
+  "n": "Cassander",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Cassander"
+ },
+ {
+  "n": "Cerea",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://jedipedia.net/wiki/Cerea"
+ },
+ {
+  "n": "Cerifisis",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
+ },
+ {
+  "n": "Chardaan",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Chardaan"
+ },
+ {
+  "n": "Chazwa",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "PARTLY",
+  "newWorks": [
+   "The Last Command",
+   "Star Wars: Rebellion (mentioned)"
+  ],
+  "finding": "Audit-30: Archivum Chazwa system lists The Last Command as first appearance but Star Wars: Rebellion only as 'Mentioned only', so Rebellion is annotated.",
+  "source": "https://starwars.archivum.wiki/article/Chazwa_system"
+ },
+ {
+  "n": "Ciutric IV",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://jedipedia.net/wiki/Ciutric_IV"
+ },
+ {
+  "n": "Columex",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Columex/Legends"
+ },
+ {
+  "n": "Commenor",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Commenor/Legends"
+ },
+ {
+  "n": "Constancia",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Constancia"
+ },
+ {
+  "n": "Cusver",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
+ },
+ {
+  "n": "Derosha",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf"
+ },
+ {
+  "n": "Devaron",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Devaron"
+ },
+ {
+  "n": "Doldur",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Doldur-Sektor"
+ },
+ {
+  "n": "Dolla",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Dolla"
+ },
+ {
+  "n": "Dragon Void",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
+ },
+ {
+  "n": "Endoviara",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
+ },
+ {
+  "n": "Ephemera",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf"
+ },
+ {
+  "n": "Epo",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
+ },
+ {
+  "n": "Er'Kit",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://www.jedipedia.net/wiki/Er%27Kit_(Planet)"
+ },
+ {
+  "n": "Ertegas",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://jedipedia.net/wiki/Ertegas-System"
+ },
+ {
+  "n": "Falleen",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Falleen_(planet)"
+ },
+ {
+  "n": "Feleantor",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
+ },
+ {
+  "n": "Foless",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Foless"
+ },
+ {
+  "n": "Fornax",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf"
+ },
+ {
+  "n": "Gad",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Gad"
+ },
+ {
+  "n": "Gamor",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Gamor_system"
+ },
+ {
+  "n": "Gand",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Gand_(planet)"
+ },
+ {
+  "n": "Grizmallt",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Grizmallt"
+ },
+ {
+  "n": "Harrin",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.fandom.com/wiki/Harrin/Legends"
+ },
+ {
+  "n": "Hok",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Hok"
+ },
+ {
+  "n": "Huwaw",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Huwaw_system"
+ },
+ {
+  "n": "Iseno",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Iseno"
+ },
+ {
+  "n": "Jiroch",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://www.jedipedia.net/wiki/Jiroch-System"
+ },
+ {
+  "n": "Kabal",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Kabal"
+ },
+ {
+  "n": "Kartoosh",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Kartoosh"
+ },
+ {
+  "n": "Kessar",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Kessar"
+ },
+ {
+  "n": "Kira",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Kira"
+ },
+ {
+  "n": "Kooriva",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Kooriva"
+ },
+ {
+  "n": "Kothlis",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "PARTLY",
+  "newNote": "Bothan colony world hosting a secure Bothan Spynet location.",
+  "finding": "Audit-30: Archivum Battle of Kothlis calls it 'the Bothan colony of Kothlis' with a 'secure Bothan Spynet location' and a station Kothlis II; it never says way-station. Shadows of the Empire, Rogue Leader and X-Wing Alliance depict the battle there.",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Kothlis"
+ },
+ {
+  "n": "Kwenn",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Kwenn_Space_Station"
+ },
+ {
+  "n": "Leria Kerlsil",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Leria_Kerlsil"
+ },
+ {
+  "n": "Loronar",
+  "cont": "canon",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Loronar"
+ },
+ {
+  "n": "Lothal",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/thrawn_(novel)"
+ },
+ {
+  "n": "Lutrillia",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Lutrillia"
+ },
+ {
+  "n": "Lwhekk",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Lwhekk"
+ },
+ {
+  "n": "Makem Te",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "UNVERIFIED",
+  "newNote": "Arid, oceanless desert homeworld of the Swokes Swokes on the Perlemian Trade Route; the Tract of Makem Te graveyard was first scanned as covering ten percent of its surface.",
+  "finding": "Audit-30: Archivum Tract of Makem Te says the graveyard was identified as 'spanning 10% of the planet's area'; the word seven or 7 does not appear. Arid and oceanless could not be checked.",
+  "source": "https://starwars.archivum.wiki/article/Tract_of_Makem_Te"
+ },
+ {
+  "n": "Metellos",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Metellos_(Galactic_Civil_War)"
+ },
+ {
+  "n": "Milvayne",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Model Imperial world paraded by the Coalition for Progress as propaganda across 700 occupied worlds; later the setting of Doctor Aphra's forced hunt for a cyberneticist and the riots that followed.",
+  "finding": "Audit-30: Archivum Milvayne says 'seven hundred Imperial-occupied worlds' (not systems); Coalition for Progress is the Empire's propaganda division; Rogue One: The Ultimate Visual Guide is listed as the first canon source and Doctor Aphra 26 as first appearance.",
+  "source": "https://starwars.archivum.wiki/article/Milvayne"
+ },
+ {
+  "n": "Mimban",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Swamp world also called Circarpous V; muddy battlefield in Solo and the setting of Splinter of the Mind's Eye.",
+  "finding": "Audit-30: Archivum Mimban shows Solo as first appearance and says it first appeared in Splinter of the Mind's Eye, but nothing describes a battlefield in the novel; the note now says only setting.",
+  "source": "https://starwars.archivum.wiki/article/Mimban"
+ },
+ {
+  "n": "Mokivj",
+  "cont": "canon",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Outer Rim world bordering the Unknown Regions whose Separatist cortosis works drew Padme Amidala, who reached it via Batuu, then Anakin Skywalker and the Chiss officer Thrawn.",
+  "finding": "Audit-30: Archivum Mokivj never mentions Cermau or a hyperlane between Batuu and Cermau; it says Padme went to Batuu 'and then to Mokivj' and that the planet borders the Unknown Regions. Thrawn: Alliances is the first appearance.",
+  "source": "https://starwars.archivum.wiki/article/Mokivj"
+ },
+ {
+  "n": "Monsua Nebula",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Nebula in the Moddell sector, home to space worms and an uncharted planet, used by Han Solo as a hiding place from Imperial pursuit.",
+  "finding": "Audit-30: Archivum calls it only 'a nebula found in the Moddell sector'; nothing calls it violent. The Escape from the Monsua Nebula page has the Alliance fleeing Imperial naval forces, so Imperial pursuit stays.",
+  "source": "https://starwars.archivum.wiki/article/Monsua_Nebula"
+ },
+ {
+  "n": "Mugaar",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Mugaar"
+ },
+ {
+  "n": "Naboo",
+  "cont": "both",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Chommell_sector"
+ },
+ {
+  "n": "Nakadia",
+  "cont": "canon",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.fandom.com/wiki/Aftermath:_Empire%27s_End"
+ },
+ {
+  "n": "Nam Chorios",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "OK",
+  "source": "https://starwars.archivum.wiki/article/Nam_Chorios"
+ },
+ {
+  "n": "Namadii",
+  "cont": "both",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Namadii"
+ },
+ {
+  "n": "Nathema",
+  "cont": "legends",
+  "noteVerdict": "UNVERIFIED",
+  "worksVerdict": "UNVERIFIED",
+  "source": "https://starwars.archivum.wiki/article/Nathema"
+ },
+ {
+  "n": "Nelvaan",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Frozen world with cave walls covered in Nelvaanian markings, where Anakin Skywalker saw a dark-side vision foreshadowing his fall.",
+  "finding": "Audit-30: Archivum Battle of Nelvaan has 'perpetual winter', cave walls 'covered with Nelvaanian markings' and Anakin's vision foreshadowing Vader; the word 'totem' and 'vision quest' are not used. Clone Wars Chapters 22, 24, 25 are listed appearances. Reviewer narrowed the proposed 'during a Nelvaanian ritual', which the finding did not support.",
+  "source": "https://starwars.archivum.wiki/article/Battle_of_Nelvaan"
+ },
+ {
+  "n": "Nevarro",
+  "cont": "canon",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Volcanic world where Greef Karga ran the Bounty Hunters' Guild; site of a hidden Mandalorian covert beneath the city and an Imperial remnant base that Karga and Din Djarin destroyed.",
+  "finding": "Audit-30: Archivum Nevarro says Karga asked Djarin to help destroy the base and 'they succeeded in destroying the base'; it is not described as abandoned. The Mandalorian Chapter 1 is the first appearance.",
+  "source": "https://starwars.archivum.wiki/article/Nevarro"
+ }
+]

@@ -2043,7 +2043,7 @@ window.SWPLACES = {
    "note": "Temperate Inner Rim shipping world on the Perlemian Trade Route; an Imperial fortress world by 4 ABY and a New Republic stronghold by the Zsinj campaign, lost in 9 ABY.",
    "works": [
     "The Last Command",
-    "Star Wars: Rebellion"
+    "Star Wars: Rebellion (mentioned)"
    ],
    "v": 1
   },
@@ -5230,7 +5230,7 @@ window.SWPLACES = {
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/Kothlis",
    "sec": "Bothan",
-   "note": "Bothan colony world and spynet way-station.",
+   "note": "Bothan colony world hosting a secure Bothan Spynet location.",
    "works": [
     "Shadows of the Empire (novel)",
     "Star Wars: Rogue Squadron II: Rogue Leader",
@@ -5706,7 +5706,7 @@ window.SWPLACES = {
    "cont": "both",
    "src": "https://www.jedipedia.net/wiki/Makem_Te",
    "sec": "Nilgaard",
-   "note": "Arid, oceanless desert homeworld of the Swokes Swokes on the Perlemian Trade Route; the Tract of Makem Te graveyard covers seven percent of its surface.",
+   "note": "Arid, oceanless desert homeworld of the Swokes Swokes on the Perlemian Trade Route; the Tract of Makem Te graveyard was first scanned as covering ten percent of its surface.",
    "works": [
     "Scourge",
     "Star Wars: The Old Republic (SWTOR)",
@@ -5999,7 +5999,7 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "both",
    "src": "https://www.jedipedia.net/wiki/Milvayne",
-   "note": "Model Imperial world paraded by the Coalition for Progress as propaganda across 700 occupied systems; later the setting of Doctor Aphra's forced hunt for a cyberneticist and the riots that followed.",
+   "note": "Model Imperial world paraded by the Coalition for Progress as propaganda across 700 occupied worlds; later the setting of Doctor Aphra's forced hunt for a cyberneticist and the riots that followed.",
    "works": [
     "Doctor Aphra (2016) #26",
     "Rogue One: The Ultimate Visual Guide"
@@ -6017,7 +6017,7 @@ window.SWPLACES = {
    "cont": "both",
    "src": "https://starwars.fandom.com/wiki/Mimban",
    "sec": "Circarpous sector",
-   "note": "Swamp world also called Circarpous V; muddy battlefield in Solo and in Splinter of the Mind's Eye.",
+   "note": "Swamp world also called Circarpous V; muddy battlefield in Solo and the setting of Splinter of the Mind's Eye.",
    "works": [
     "Solo: A Star Wars Story",
     "Splinter of the Mind's Eye"
@@ -6076,7 +6076,7 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Mokivj",
-   "note": "Outer Rim world whose Separatist cortosis works drew Padme Amidala, then Anakin Skywalker and the Chiss officer Thrawn; it lies on the hyperlane between Batuu and Cermau.",
+   "note": "Outer Rim world bordering the Unknown Regions whose Separatist cortosis works drew Padme Amidala, who reached it via Batuu, then Anakin Skywalker and the Chiss officer Thrawn.",
    "works": [
     "Star Wars: Thrawn: Alliances"
    ],
@@ -6127,7 +6127,7 @@ window.SWPLACES = {
    "cont": "both",
    "src": "https://starwars.archivum.wiki/article/Monsua_Nebula",
    "sec": "Zuma (Moddell)",
-   "note": "Violent nebula in the Moddell sector, home to space worms and an uncharted planet, used by Han Solo as a hiding place from Imperial pursuit.",
+   "note": "Nebula in the Moddell sector, home to space worms and an uncharted planet, used by Han Solo as a hiding place from Imperial pursuit.",
    "works": [
     "Star Wars (2015) #5-6, #8-10"
    ],
@@ -6491,7 +6491,7 @@ window.SWPLACES = {
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/Nelvaan",
    "sec": "Savareen",
-   "note": "Frozen, totem-carved world where Anakin Skywalker underwent a dark-side vision quest.",
+   "note": "Frozen world with cave walls covered in Nelvaanian markings, where Anakin Skywalker saw a dark-side vision foreshadowing his fall.",
    "works": [
     "Star Wars: Clone Wars (2003 micro-series)"
    ],
@@ -6507,7 +6507,7 @@ window.SWPLACES = {
    "cont": "canon",
    "src": "https://www.jedipedia.net/wiki/Nevarro",
    "sec": "Dalicron",
-   "note": "Volcanic world where Greef Karga ran the Bounty Hunters' Guild; site of a hidden Mandalorian covert beneath the city and an abandoned Imperial base.",
+   "note": "Volcanic world where Greef Karga ran the Bounty Hunters' Guild; site of a hidden Mandalorian covert beneath the city and an Imperial remnant base that Karga and Din Djarin destroyed.",
    "works": [
     "The Mandalorian"
    ],

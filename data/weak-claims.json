@@ -1,6 +1,6 @@
 {
- "generated": "2026-09-08 (audit-24, wave 1); completed 2026-11-18 (audit-25, wave 2)",
- "what": "Gazetteer records that nothing refuted but whose footing is thin. This file REPLACES data/weak-claims.json, which was lost with the container in reclaim #9; it is regenerated evidence, not the old list recovered. Coverage is the 306 records audited in wave 1 (batches 01-06, alphabetical Aakaash..Kirdo III) plus the 20 sampled at audit-23. Audit-25 wave 2 (2026-11-18) covered every record from Kiros to the end of the alphabet, so all 621 records as of that date have now had one adversarial pass. Records added after audit-25 are NOT yet covered. Audit-30 (2026-11-30) gave half of these records a second pass: 29 were confirmed and removed, 37 remain with the second pass's reason. The other half were NOT re-checked (web fetches were blocked) and keep their audit-25 reason.",
+ "generated": "2026-11-30",
+ "what": "Gazetteer records that nothing refuted but whose footing is thin. This file REPLACES data/weak-claims.json, which was lost with the container in reclaim #9; it is regenerated evidence, not the old list recovered. Coverage is the 306 records audited in wave 1 (batches 01-06, alphabetical Aakaash..Kirdo III) plus the 20 sampled at audit-23. Audit-25 wave 2 (2026-11-18) covered every record from Kiros to the end of the alphabet, so all 621 records as of that date have now had one adversarial pass. Records added after audit-25 are NOT yet covered. Audit-30 (2026-11-30) gave every one of audit-25's 132 weak records a second pass in two halves: 42 were confirmed or corrected and removed, 90 remain with the second pass's reason.",
  "how": "Six independent reviewers briefed to refute, adjudicated by hand. WEAK means: nothing in the record was shown false, but it rests on a bare index line, a one-line stub, or a cited work whose appearance could not be confirmed because Wookieepedia 402d and no other authority carried the list. WEAK is NOT a defect and must not be treated as one.",
  "adjudicated_overrules": [
   {
@@ -17,462 +17,371 @@
    "n": "Alvadorjia",
    "cont": "canon",
    "batch": 1,
-   "why": "Only source reachable is the official Star Systems index: 'Alvadorjia Andirma Expansion Region L-15' — matches region and sector. No Archivum article exists and Wookieepedia could not be reached; kind 'planet' rests on the bare index listing. Nothing refuted.",
+   "why": "Exists only as an index line in the official Star Systems gazetteer (no wiki article reached); Second pass could not reach a page that settles the first-pass gap (Only source reachable is the official Star Systems index: 'Alvadorjia Andirma Expansion Region L-15' — matches region and sector. No Archivum article ); nothing refuted.",
    "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "n": "Anantapar",
    "cont": "both",
    "batch": 1,
-   "why": "Region/sector/works hold: Jedipedia Yarith-Sektor page lists Anantapar as a planet of the Yarith (sub)sector, Outer Rim, K-18, documented by The Essential Atlas (pp.183-188) and Galactic Gazetteer: Hoth and the Greater Javin; canon index: 'Anantapar Javin (Yarith) Outer Rim Territories K-18'. The descriptive claims (tropical, jungles and oceans, primitive ecosystem, no sentients, no large animals) could not be checked — Wookieepedia's Anantapar page returned 402 on every attempt. Nothing refuted.",
-   "source": "https://jedipedia.net/wiki/Yarith-Sektor; https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "n": "Ando",
-   "cont": "both",
-   "batch": 1,
-   "why": "Wookieepedia Legends: Mid Rim, Ando system, 95% ocean with mist-covered islands; Aqualish subspecies Aquala, Quara, Ualaq; Yuuzhan Vong ultimatum paragraph present. Jedipedia: Lambda-Sektor, Q-15; sources include Galaxy Guide 4, The Essential Atlas, EGtW, New Essential Guide to Alien Species, HoloNet News and the German editions of Conquest. Index: 'Ando Lambda Mid Rim Q-15'. Unconfirmed: whether Edge of Victory I: Conquest shows Ando or only mentions it — the Appearances annotation could not be fetched (402).",
-   "source": "https://starwars.fandom.com/wiki/Ando/Legends; https://jedipedia.net/wiki/Ando"
+   "why": "Archivum Anantapar is a placeholder; tropical, ocean and primitive-ecosystem claims remain unconfirmed.",
+   "source": "https://starwars.archivum.wiki/article/Anantapar"
   },
   {
    "n": "Atravis",
    "cont": "canon",
    "batch": 1,
-   "why": "Archivum: 'celestial body' in the Outer Rim / Western Reaches, Atravis sector and system, L-19; appears only on maps (High Republic Adventures 1 picture only; Galactic Starcruiser screen) — so empty works and 'known only from galactic maps' hold. Kind 'planet' is not established by any reachable source (canon calls it an astronomical object); not refuted.",
-   "source": "https://starwars.archivum.wiki/article/Atravis; https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
+   "why": "Second pass could not reach a page that settles the first-pass gap (Archivum: 'celestial body' in the Outer Rim / Western Reaches, Atravis sector and system, L-19; appears only on maps (High Republic Adventures 1 pictu); nothing refuted.",
+   "source": "https://starwars.archivum.wiki/article/Atravis"
   },
   {
    "n": "Bendeluum",
    "cont": null,
    "batch": 2,
-   "why": "Canon side holds: archivum says Outer Rim, Anoat sector planet, headquarters of the Nothoiin cartel, Star Wars: Uprising first appearance; official index 'Bendeluum Javin (Anoat) Outer Rim K-18'. Legends side unconfirmed: Wookieepedia Bendeluum/Legends 402'd on four attempts and Jedipedia has no page; Anoat sector/Legends lists Bendeluum among the sector's major worlds (consistent with the Gazetteer) but I could not confirm the Galactic Gazetteer entry or the 'every part of commerce' claim.",
-   "source": "https://starwars.archivum.wiki/article/bendeluum ; https://starwars.fandom.com/wiki/Anoat_sector/Legends"
+   "why": "Second pass could not reach a page that settles the first-pass gap (Canon side holds: archivum says Outer Rim, Anoat sector planet, headquarters of the Nothoiin cartel, Star Wars: Uprising first appearance; official index 'Bendeluum Javin (Anoat) Outer Rim K-18'. Lege); Fandom pages were blocked and archivum is canon-only or a placeholder; nothing refuted.",
+   "source": "https://starwars.archivum.wiki/article/bendeluum"
   },
   {
    "n": "Bestine IV",
    "cont": null,
    "batch": 2,
-   "why": "Note and region hold: Jedipedia Innerer Rand (Inner Rim); emigrants founded Bestine, Tatooine's capital; Wookieepedia Legends: 'Tatooine's capital, Bestine, was named by Bestinian survivors'. Works: Empire at War and Forces of Corruption listed unannotated. But 'Star Wars: X-Wing' is annotated '(First appearance) (Appears on map)' — the planet only appears on an in-game map, a thin basis for 'documented in'.",
-   "source": "https://starwars.fandom.com/wiki/Bestine_IV/Legends ; https://jedipedia.net/wiki/Bestine_IV"
+   "why": "Fandom Bestine system/Legends lists X-Wing as First appearance and Empire at War and Forces of Corruption unannotated, but I could not reach the Bestine IV/Legends page where the first pass saw X-Wing annotated 'Appears on map'; left unchanged, X-Wing may be map-only.",
+   "source": "https://starwars.fandom.com/wiki/Bestine_system/Legends"
   },
   {
    "n": "Cargamalis",
    "cont": null,
    "batch": 3,
-   "why": "Canon 'Cargamalis' page (Wookieepedia text via Archivum): 'a celestial body located within the Javin Sector of Mugaari Space', trade route Corellian Trade Spine; 'Prior to the Battle of Endor' the Street Wars pitted the human \"Happy\" Dapp against the Aqualish Bohento Splinth; sole appearance 'Star Wars: Uprising (First mentioned)' — so note holds and works=[] is right. But region 'Mid Rim' comes from a different page (Cargamalis system: 'Mid Rim, Western Reaches', Bruanii sector, K-18, endpoint of the Trade Spine BEFORE Mugaari Space), so the record mixes two placements; canon calls it only a ",
-   "source": "https://starwars.archivum.wiki/article/Cargamalis ; https://starwars.archivum.wiki/article/Cargamalis_system"
+   "why": "Not re-fetched; the first pass found the note holds but that Mid Rim comes from the Cargamalis system page while the planet page places it in Mugaari Space; works are empty and consistent.",
+   "source": "https://starwars.archivum.wiki/article/Cargamalis"
   },
   {
    "n": "Cassander",
    "cont": null,
    "batch": 3,
-   "why": "Wookieepedia 'Cassander' (Legends-only subject, stub): 'Cassander was the chief planet of the Cassandran sectors'; 'It was the sector capital of Cassander sector under the New Order'; 'became the central body of the Cassandran Worlds before the Galactic Empire took it over' — supports the note. Region 'Outer Rim' not visible in the fetched text; 'Cassander sector' page gives Legends grid K-5/L-5 and cites Geonosis and the Outer Rim Worlds (2004) and The Essential Atlas Online Companion for the SECTOR, but neither work was confirmed for the planet article itself (its Sources list was not return",
-   "source": "https://starwars.fandom.com/wiki/Cassander ; https://starwars.fandom.com/wiki/Cassander_sector"
+   "why": "Second pass could not reach a page that settles the first-pass gap (Wookieepedia 'Cassander' (Legends-only subject, stub): 'Cassander was the chief planet of the Cassandran sectors'; 'It was the sector capital of Cassander sector under the New Order'; 'became the cent); Fandom pages were blocked and archivum is canon-only or a placeholder; nothing refuted.",
+   "source": "https://starwars.fandom.com/wiki/Cassander"
   },
   {
    "n": "Cerea",
    "cont": null,
    "batch": 3,
-   "why": "Jedipedia Legends infobox: Region 'Mittlerer Rand' (=Mid Rim), Semagi-Sektor, I-16; 'Die Bewohner des Planeten lehnten technische Fortschritte und Entwicklungen stets ab' (rejected technological progress, isolation); Ki-Adi-Mundi's marriage exception; Quellen include The Essential Atlas. Archivum (canon): Mid Rim, I-16; Cereans restricted off-worlders to Outsider Citadels; 'Galaxy's Edge: Black Spire (First appearance)'. 'Republic' = Star Wars: Republic 1–6 'Prelude to Rebellion', the Ki-Adi-Mundi arc set on Cerea — that issue list was not returned by any fetched page (jedipedia's short Quelle",
-   "source": "https://jedipedia.net/wiki/Cerea ; https://starwars.archivum.wiki/article/Cerea"
+   "why": "Second pass could not reach a page that settles the first-pass gap (Jedipedia Legends infobox: Region 'Mittlerer Rand' (=Mid Rim), Semagi-Sektor, I-16; 'Die Bewohner des Planeten lehnten technische Fortschritte und Entwicklungen stets ab' (rejected technological progr); Fandom pages were blocked and archivum is canon-only or a placeholder; nothing refuted.",
+   "source": "https://jedipedia.net/wiki/Cerea"
   },
   {
    "n": "Cerifisis",
    "cont": null,
    "batch": 3,
-   "why": "2025 Star Wars Galaxy Map PDF ('STAR SYSTEMS OF THE GALAXY', columns SYSTEM/SECTOR/REGION/GRID): 'Cerifisis Varada Outer Rim Territories I-19' — region and sector hold. No Archivum article exists and Wookieepedia returned 402, so the claim 'listed only' in the gazetteer and the kind (the PDF lists systems, not planets) could not be checked beyond the bare listing.",
+   "why": "Exists only as an index line in the official Star Systems gazetteer (no wiki article reached); Second pass could not reach a page that settles the first-pass gap (2025 Star Wars Galaxy Map PDF ('STAR SYSTEMS OF THE GALAXY', columns SYSTEM/SECTOR/REGION/GRID): 'Cerifisis Varada Outer Rim Territories I-19' — regio); nothing refuted.",
    "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "n": "Chardaan",
    "cont": null,
    "batch": 3,
-   "why": "Archivum (canon): 'Chardaan is a celestial body positioned within the Chardaan system situated in the Inner Rim', N-14, trade routes Shipwrights' Trace and Hydian Way — note and region hold. Kind 'planet' is not stated (celestial body only). Sources listed are StarWars.com 'Where in the Galaxy Are the Worlds of The Force Awakens?', The Force Awakens Beginner Game, No Disintegrations, Star Wars Galaxy Map; the Edge of the Empire / Age of Rebellion / Force and Destiny core rulebooks are NOT among them (only the EotE supplement No Disintegrations is), so the cited works are unconfirmed for this c",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Archivum (canon): 'Chardaan is a celestial body positioned within the Chardaan system situated in the Inner Rim', N-14, trade routes Shipwrights' Trace and Hydian Way — note and region hold. Kind 'pla); Fandom pages were blocked and archivum is canon-only or a placeholder; nothing refuted.",
    "source": "https://starwars.archivum.wiki/article/Chardaan"
-  },
-  {
-   "n": "Chazwa",
-   "cont": null,
-   "batch": 3,
-   "why": "Wookieepedia Chazwa/Legends: 'in the Orus sector of the Inner Rim region'; 'a temperate climate, a moderate hydrosphere, and mild weather' (another source line calls it 'a cold planet'); 'situated between Joiol and the Relatta system on the Perlemian Trade Route'; 'a fortress world of the Galactic Empire by 4 ABY'; 'a New Republic stronghold during the Zsinj campaign'; 'lost in 9 ABY during the Thrawn campaign' — every note claim holds. Works: Star Wars: Rebellion (game) is the evident source of the 'cold' descriptor and sector placement; 'The Last Command' could not be confirmed on any fetche",
-   "source": "https://starwars.fandom.com/wiki/Chazwa/Legends"
   },
   {
    "n": "Ciutric IV",
    "cont": null,
    "batch": 3,
-   "why": "Jedipedia Ciutric IV (Legends): Region 'Äußerer Rand' (=Outer Rim), Ciutric-System, N-5, capital Daplona. Wookieepedia Ciutric IV: Ackbar quote 'Ciutric, which is the political and economic hub of the Hegemony'; 'By 980 BBY, the capital city of Ciutric IV was Daplona'. Wookieepedia Battle of Ciutric: 'occurred in 9 ABY. It was the final battle in a New Republic campaign against rogue Imperial warlord Delak Krennel', fought by the Rogues flying Isard's TIE Defenders (Isard's Revenge). Archivum 'Ciutric' (canon): 'Ciutric was a celestial body that existed within the Outer Rim Territories', N-5, ",
-   "source": "https://jedipedia.net/wiki/Ciutric_IV ; https://starwars.fandom.com/wiki/Ciutric_IV ; https://starwars.fandom.com/wiki/Battle_of_Ciutric ; https://starwars.archivum.wiki/article/Ciutric"
+   "why": "Second pass could not reach a page that settles the first-pass gap (Jedipedia Ciutric IV (Legends): Region 'Äußerer Rand' (=Outer Rim), Ciutric-System, N-5, capital Daplona. Wookieepedia Ciutric IV: Ackbar quote 'Ciutric, which is the political and economic hub of the); Fandom pages were blocked and archivum is canon-only or a placeholder; nothing refuted.",
+   "source": "https://jedipedia.net/wiki/Ciutric_IV"
   },
   {
    "n": "Columex",
    "cont": null,
    "batch": 3,
-   "why": "Wookieepedia Columex/Legends: 'Columex, originally known as Nardolin, was a trade planet... of the Outer Rim Territories, on the Perlemian Trade Route'; 'located in the Vorzyd sector of the Outer Rim Territories... at the intersection of two major hyperlanes: the Perlemian Trade Route and the Salin Corridor'; 'The Essential Atlas (First identified as Nardolin)'. Archivum (canon): celestial body, Outer Rim (The Slice), R-6, Perlemian + Salin Corridor; jedipedia: 'liegt an Kreuzung der Perlemianischen Handelsstraße und des Salin-Korridors'. Caveat: The Essential Guide to Warfare and the three FF",
-   "source": "https://starwars.fandom.com/wiki/Columex/Legends ; https://starwars.archivum.wiki/article/Columex ; https://jedipedia.net/wiki/Columex"
+   "why": "Fandom Columex/Legends Sources confirm The Essential Atlas and The Essential Guide to Warfare but list none of the three FFG core rulebooks; the page has no Appearances section, so the rulebooks are unconfirmed, not refuted.",
+   "source": "https://starwars.fandom.com/wiki/Columex/Legends"
   },
   {
    "n": "Commenor",
    "cont": null,
    "batch": 3,
-   "why": "Note holds on Wookieepedia Commenor/Legends: 'the Alliance to Restore the Republic established a secret base on Commenor's largest moon, Folor'; 'the Yuuzhan Vong conquered the world'; 'Commenor was later liberated from the Vong by Boba Fett's Mandalorian Supercommandos at the end of the war'; jedipedia: Region Kolonien (=Colonies), trade/gambling hub. Works: Empire — Darklighter supported by the Biggs epigraph ('Made me feel like a real rube from Tatooine'); Isard's Revenge only indirectly ('After the Liberation of Coruscant, General Bel Iblis designed an operation to conquer Commenor' beside",
-   "source": "https://starwars.fandom.com/wiki/Commenor/Legends ; https://jedipedia.net/wiki/Commenor"
+   "why": "Archivum Commenor and Commenor system list no Legends works; Isard's Revenge, Legacy of the Force: Exile and Empire: Darklighter could not be confirmed on any reachable page (fandom Commenor/Legends blocked with PROVENANCE_REQUIRED).",
+   "source": "https://starwars.fandom.com/wiki/Commenor/Legends"
   },
   {
    "n": "Constancia",
    "cont": null,
    "batch": 3,
-   "why": "Archivum (canon): 'Constancia, a celestial body, resided within the Deep Core region of the galaxy'; K-12; sole entry 'Shadow of the Sith (and audiobook) (Mentioned only)'. Region holds and works=[] is right, but k=planet is unsupported by any source (the record's own note concedes it is described only as a celestial body; the 2025 Galaxy Map lists it as a system name).",
-   "source": "https://starwars.archivum.wiki/article/Constancia ; https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
+   "why": "Second pass could not reach a page that settles the first-pass gap (Archivum (canon): 'Constancia, a celestial body, resided within the Deep Core region of the galaxy'; K-12; sole entry 'Shadow of the Sith (and audiobo); nothing refuted.",
+   "source": "https://starwars.archivum.wiki/article/Constancia"
   },
   {
    "n": "Cusver",
    "cont": null,
    "batch": 3,
-   "why": "Only usable source reached: the 2025 Galaxy Map PDF line 'Cusver Deep Core M-12' (a system listing with no sector) — region holds. No note, no works. Archivum has no article (404), Wookieepedia and jedipedia unreachable (402/404), so k=planet rests on nothing but the bare listing.",
+   "why": "Exists only as an index line in the official Star Systems gazetteer (no wiki article reached); Second pass could not reach a page that settles the first-pass gap (Only usable source reached: the 2025 Galaxy Map PDF line 'Cusver Deep Core M-12' (a system listing with no sector) — region holds. No note, no works. ); nothing refuted.",
    "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "n": "Derosha",
    "cont": null,
    "batch": 4,
-   "why": "Only the official index could be reached: 'Derosha / Wild Space / J-5' confirms region. No wiki page reached (archivum has no article; Wookieepedia returned 402 on every attempt; jedipedia 404). Wookieepedia does have an article 'Derosha Six', which suggests Derosha may be the system name rather than a planet — kind=planet is unconfirmed but not refuted. No note, no works.",
+   "why": "Exists only as an index line in the official Star Systems gazetteer (no wiki article reached); Second pass could not reach a page that settles the first-pass gap (Only the official index could be reached: 'Derosha / Wild Space / J-5' confirms region. No wiki page reached (archivum has no article; Wookieepedia re); nothing refuted.",
    "source": "https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf"
   },
   {
    "n": "Devaron",
    "cont": null,
    "batch": 4,
-   "why": "Canon page: terrestrial planet, Colonies, Duluur sector, M-13, Devaronian homeworld; Luke travels to the abandoned Temple of Eedit after Yavin and trains there. Appearances confirmed: The Clone Wars ('Rookies' flashback, 'Cargo of Doom', 'Monster'), The Weapon of a Jedi. The Legends comic 'Jedi: Aayla Secura' could not be checked against a fetched page (Wookieepedia 402, jedipedia 404); the Legends Devaron page lists neither. Not refuted.",
-   "source": "https://starwars.archivum.wiki/article/Devaron ; https://www.jedipedia.net/wiki/Devaron"
+   "why": "Archivum Devaron does not list the comic Jedi: Aayla Secura; Clone Wars and The Weapon of a Jedi are confirmed. The page is canon-only and the Legends article was unreachable, so the comic is unconfirmed.",
+   "source": "https://starwars.archivum.wiki/article/Devaron"
   },
   {
    "n": "Doldur",
    "cont": null,
    "batch": 4,
-   "why": "Only region/sector could be verified: jedipedia's Doldur-Sektor article lists Doldur as a planet of the Mittlerer Rand (Mid Rim) sector; official index 'Doldur / Doldur / Mid Rim / P-15'. The specific note claims (Human-settled, administrative capital of the sector, governed by Moff Eisen Kerioth) were not checkable — Wookieepedia /Legends returned 402 on every attempt; jedipedia has no Doldur planet article. Kerioth is confirmed as an Imperial Moff in the sector on the Druckenwell Legends page. Nothing refuted. (Record's src is archivum, a canon mirror, for a Legends record.)",
-   "source": "https://www.jedipedia.net/wiki/Doldur-Sektor ; https://starwars.fandom.com/wiki/Druckenwell/Legends"
+   "why": "Second pass could not reach a page that settles the first-pass gap (Only region/sector could be verified: jedipedia's Doldur-Sektor article lists Doldur as a planet of the Mittlerer Rand (Mid Rim) sector; official inde); nothing refuted.",
+   "source": "https://www.jedipedia.net/wiki/Doldur-Sektor"
   },
   {
    "n": "Dolla",
    "cont": null,
    "batch": 4,
-   "why": "Canon page: 'space-based'/celestial body in the Outer Rim's Western Reaches, L-18; 'Hyperspace routes linked Dolla to Karfeddion... along with the Eriadu system and Bavva'. Note holds. Sector Videnda confirmed by official index. But the page never calls it a planet (kind unconfirmed), its only appearance is 'Picture only' (High Republic Adventures 1), and it is a galaxy-map stub — thin source.",
-   "source": "https://starwars.archivum.wiki/article/Dolla ; official index (Dolla / Videnda / Outer Rim / L-18)"
+   "why": "Second pass could not reach a page that settles the first-pass gap (Canon page: 'space-based'/celestial body in the Outer Rim's Western Reaches, L-18; 'Hyperspace routes linked Dolla to Karfeddion... along with the Eri); nothing refuted.",
+   "source": "https://starwars.archivum.wiki/article/Dolla"
   },
   {
    "n": "Dragon Void",
    "cont": null,
    "batch": 4,
-   "why": "Official index confirms 'Dragon Void / Gomar / Inner Rim / K-14'. Race claims hold against a secondary source: the Dragon Void Run 'has existed for centuries at the least', is 'one of the deadliest sporting events in the galaxy', and Han enters it to secretly extract three Rebel agents (Marvel Han Solo 2016). Could not reach the Wookieepedia article (402 on every attempt; archivum has none), so kind=nebula and 'region of space' are unconfirmed; the index lists it among star systems.",
-   "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf ; https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsHanSolo"
+   "why": "Second pass could not reach a page that settles the first-pass gap (Official index confirms 'Dragon Void / Gomar / Inner Rim / K-14'. Race claims hold against a secondary source: the Dragon Void Run 'has existed for centuries at the least', is 'one of the deadliest sp); Fandom pages were blocked and archivum is canon-only or a placeholder; nothing refuted.",
+   "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "n": "Endoviara",
    "cont": null,
    "batch": 4,
-   "why": "Only the official index could be reached: 'Endoviara / Dantus / Outer Rim / J-6' — confirms the note's sector and region. No wiki page reached (archivum has no article; Wookieepedia 402). Kind=planet unconfirmed but not refuted; the note is a bare sector listing.",
+   "why": "Exists only as an index line in the official Star Systems gazetteer (no wiki article reached); Second pass could not reach a page that settles the first-pass gap (Only the official index could be reached: 'Endoviara / Dantus / Outer Rim / J-6' — confirms the note's sector and region. No wiki page reached (archiv); nothing refuted.",
    "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "n": "Ephemera",
    "cont": null,
    "batch": 4,
-   "why": "Official index confirms 'Ephemera / Inner Rim / J-14'. No wiki page could be reached (archivum has no article; Wookieepedia 402 on every attempt), so whether Resistance Reborn features the planet or only names it could not be checked. Note only claims it is named in the novel, which is not refuted.",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Official index confirms 'Ephemera / Inner Rim / J-14'. No wiki page could be reached (archivum has no article; Wookieepedia 402 on every attempt), so whether Resistance Reborn features the planet or o); Fandom pages were blocked and archivum is canon-only or a placeholder; nothing refuted.",
    "source": "https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf"
   },
   {
    "n": "Epo",
    "cont": null,
    "batch": 4,
-   "why": "Only the official index could be reached: 'Epo / Ciutric / Outer Rim / N-5' — confirms the note's sector and region. No wiki page reached (archivum has no article; Wookieepedia 402). Kind=planet unconfirmed but not refuted; the note is a bare sector listing.",
+   "why": "Exists only as an index line in the official Star Systems gazetteer (no wiki article reached); Second pass could not reach a page that settles the first-pass gap (Only the official index could be reached: 'Epo / Ciutric / Outer Rim / N-5' — confirms the note's sector and region. No wiki page reached (archivum ha); nothing refuted.",
    "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "n": "Er'Kit",
    "cont": null,
    "batch": 4,
-   "why": "Jedipedia (Er'Kit (Planet)): Äußerer Rand (Outer Rim), Noonianischer Sektor, M-6; Tatooine-like desert climate; homeworld of the Er'Kit; Quellen include the Essential Atlas appendix. Wookieepedia Legends page is a stub confirming Outer Rim, desert and homeworld only. The Braxant Run / Borgo Prime / Storinal placement could not be checked on any page (Atlas map detail). Official index: 'Er'Kit / Noonian / Outer Rim / M-6'. Nothing refuted; thin stubs.",
-   "source": "https://www.jedipedia.net/wiki/Er%27Kit_(Planet) ; https://starwars.fandom.com/wiki/Er%27Kit/Legends"
+   "why": "Second pass could not reach a page that settles the first-pass gap (Jedipedia (Er'Kit (Planet)): Äußerer Rand (Outer Rim), Noonianischer Sektor, M-6; Tatooine-like desert climate; homeworld of the Er'Kit; Quellen include the Essential Atlas appendix. Wookieepedia Lege); Fandom pages were blocked and archivum is canon-only or a placeholder; nothing refuted.",
+   "source": "https://www.jedipedia.net/wiki/Er%27Kit_(Planet)"
   },
   {
    "n": "Ertegas",
    "cont": null,
    "batch": 4,
-   "why": "Jedipedia (Ertegas-System): Äußerer Rand / Greater Javin, Anoat-Sektor, K-18, on the Corellianische Handelsstraße (Corellian Trade Spine) between Darlyn Boda and Shuxl; Quellen are The Essential Atlas and Galactic Gazetteer: Hoth and the Greater Javin — so region, sector, route and both works hold. The agriworld and crystal-mined-moon claims are not on the jedipedia page and the Wookieepedia Legends page was unreachable (402). Official index: 'Ertegas / Javin (Anoat) / Outer Rim / K-18'.",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Jedipedia (Ertegas-System): Äußerer Rand / Greater Javin, Anoat-Sektor, K-18, on the Corellianische Handelsstraße (Corellian Trade Spine) between Darlyn Boda and Shuxl; Quellen are The Essential Atlas); Fandom pages were blocked and archivum is canon-only or a placeholder; nothing refuted.",
    "source": "https://jedipedia.net/wiki/Ertegas-System"
   },
   {
    "n": "Falleen",
    "cont": null,
    "batch": 4,
-   "why": "Jedipedia (Falleen (Planet)): Mittlerer Rand (Mid Rim), Doldur-Sektor, P-15; homeworld of the Falleen species (Xizor's pheromone-using species confirmed on the Wookieepedia species page). Neither jedipedia's Quellen (Jedi Quest, The Clone Wars: The Fall of Falleen, Legacy: War, alien guides) nor any reachable page lists Shadows of the Empire as an appearance of the planet; in that story Falleen figures only in Xizor's backstory. The Wookieepedia planet page's Appearances section could not be retrieved (truncated/402), so the citation is unconfirmed rather than refuted.",
-   "source": "https://www.jedipedia.net/wiki/Falleen_(Planet) ; https://starwars.fandom.com/wiki/Falleen_(planet)/Legends"
+   "why": "Archivum Falleen (planet) lists only The Clone Wars 'Downfall of a Droid' and Tarkin and does not list Shadows of the Empire; the Legends planet article was unreachable, so whether the novel documents the planet is unconfirmed.",
+   "source": "https://starwars.archivum.wiki/article/Falleen_(planet)"
   },
   {
    "n": "Feleantor",
    "cont": null,
    "batch": 5,
-   "why": "Official Star Systems index (the record's src PDF) reads 'Feleantor  Halthor  Outer Rim Territories  L-6' — sector and region confirmed, works [] consistent. But the record rests on that bare index line: no fetched page establishes it as a planet (kind), archivum has no article and Wookieepedia 402'd.",
+   "why": "Exists only as an index line in the official Star Systems gazetteer (no wiki article reached); Second pass could not reach a page that settles the first-pass gap (Official Star Systems index (the record's src PDF) reads 'Feleantor Halthor Outer Rim Territories L-6' — sector and region confirmed, works [] cons); nothing refuted.",
    "source": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "n": "Foless",
    "cont": null,
    "batch": 5,
-   "why": "Archivum (Canon): Colonies, M-13, on both the Corellian Trade Spine and the Shipwrights' Trace — note and region hold, works [] consistent. But the article is a one-sentence stub calling Foless a 'celestial body' (planet kind unconfirmed) sourced only to Build the Millennium Falcon 52 and the galaxy map.",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Archivum (Canon): Colonies, M-13, on both the Corellian Trade Spine and the Shipwrights' Trace — note and region hold, works [] consistent. But the ar); nothing refuted.",
    "source": "https://starwars.archivum.wiki/article/Foless"
   },
   {
    "n": "Fornax",
    "cont": null,
    "batch": 5,
-   "why": "Official Star Systems index reads 'Fornax  Glythe  Mid Rim  J-7' — sector and region in the note hold; works [] consistent. Archivum's article is a stub calling Fornax an 'astronomical entity' (kind planet unconfirmed) whose only appearance is a mention in a Freemaker Adventures episode.",
+   "why": "Exists only as an index line in the official Star Systems gazetteer (no wiki article reached); Second pass could not reach a page that settles the first-pass gap (Official Star Systems index reads 'Fornax Glythe Mid Rim J-7' — sector and region in the note hold; works [] consistent. Archivum's article is a st); nothing refuted.",
    "source": "https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf"
   },
   {
    "n": "Gad",
    "cont": null,
    "batch": 5,
-   "why": "Archivum (Canon): Outer Rim, M-17; hyperspace links to Eriadu; ore traders set up on Gad after the Galactic Civil War — note holds, works [] consistent. But it is a one-paragraph stub describing Gad as a 'celestial body' (planet kind unconfirmed) whose only source is a first mention in Bloodline.",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Archivum (Canon): Outer Rim, M-17; hyperspace links to Eriadu; ore traders set up on Gad after the Galactic Civil War — note holds, works [] consisten); nothing refuted.",
    "source": "https://starwars.archivum.wiki/article/Gad"
   },
   {
    "n": "Gamor",
    "cont": null,
    "batch": 5,
-   "why": "Archivum Gamor system / Gamor (Canon): Expansion Region, Chaykin sector, O-14, on the Corellian Run, terminus of the Gamor Run to Merren — note holds; The Essential Atlas is credited with first mentioning the system. But both continuities describe Gamor only as an 'astronomical body'/system from atlas data (planet kind unconfirmed) and jedipedia's Gamor-System page is a one-line atlas-appendix stub.",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Archivum Gamor system / Gamor (Canon): Expansion Region, Chaykin sector, O-14, on the Corellian Run, terminus of the Gamor Run to Merren — note holds; The Essential Atlas is credited with first mentio); Fandom pages were blocked and archivum is canon-only or a placeholder; nothing refuted.",
    "source": "https://starwars.archivum.wiki/article/Gamor_system"
   },
   {
    "n": "Gand",
    "cont": null,
    "batch": 5,
-   "why": "Jedipedia (Legends/Kanon): Äußerer Rand = Outer Rim, Shadola-Sektor, T-8; Gand homeworld, Zuckuss a findsman from Gand. Quellen list 'Zukunftsvarianten – Die Geschichte von Zuckuss und 4-LOM' (the Tales of the Bounty Hunters story) and The New Essential Guide to Alien Species, but NOT X-Wing: Rogue Squadron; that novel very likely only mentions Gand as Ooryl Qrygg's homeworld. Wookieepedia's appearances list could not be retrieved, so the Rogue Squadron entry is unconfirmed rather than refuted.",
-   "source": "https://www.jedipedia.net/wiki/Gand_(Planet)"
+   "why": "Archivum Gand (planet) confirms Zuckuss as a Gand findsman but lists none of X-wing: Rogue Squadron, Tales of the Bounty Hunters or the New Essential Guide to Alien Species; it is a canon-only listing, and the Legends article was unreachable, so the three Legends citations stay unconfirmed.",
+   "source": "https://starwars.archivum.wiki/article/Gand_(planet)"
   },
   {
    "n": "Grizmallt",
    "cont": null,
    "batch": 5,
-   "why": "Wookieepedia Grizmallt/Legends body confirms the note: Core Worlds, L-9; Queen Tasia's expedition colonised Naboo; one of the galaxy's largest engineering facilities in the Republic's last century; Imperial fortress world until surrender to Ackbar in 6 ABY. But the two works could not be confirmed as more than mentions (SWG via quest text, Galactic Battlegrounds via Naboo history text); jedipedia's Quellen list only Dark Empire Sourcebook, New Essential Chronology and The Essential Atlas.",
-   "source": "https://starwars.fandom.com/wiki/Grizmallt/Legends"
+   "why": "Archivum Grizmallt lists neither Star Wars Galaxies: An Empire Divided nor Galactic Battlegrounds in Appearances or Sources; it is canon-only and the Legends article was unreachable, so the two game citations remain unconfirmed.",
+   "source": "https://starwars.archivum.wiki/article/Grizmallt"
   },
   {
    "n": "Harrin",
    "cont": null,
    "batch": 5,
-   "why": "Wookieepedia Harrin/Legends: Inner Rim, Harrin sector, L-15; on the Corellian Trade Spine and endpoint of the Harrin Trade Corridor; The Essential Atlas cited. The page says only that Harrin 'fell within the borders of the Confederacy' during the Clone Wars — slightly weaker than the note's 'sided with' — and the whole record rests on atlas/map data (Twin Stars of Kira first mention).",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Wookieepedia Harrin/Legends: Inner Rim, Harrin sector, L-15; on the Corellian Trade Spine and endpoint of the Harrin Trade Corridor; The Essential Atlas cited. The page says only that Harrin 'fell wit); Fandom pages were blocked and archivum is canon-only or a placeholder; nothing refuted.",
    "source": "https://starwars.fandom.com/wiki/Harrin/Legends"
   },
   {
    "n": "Hok",
    "cont": null,
    "batch": 5,
-   "why": "Archivum (Canon): Colonies, M-9; homeworld of the Gran Podracer Mawhonic — note and region hold. But the page calls Hok an 'astronomical body' (planet kind unconfirmed) and the works citation 'Visual Dictionaries' is vague; the page's only such source is Star Wars: The Complete Visual Dictionary, New Edition.",
+   "why": "Archivum Hok confirms Colonies and Mawhonic's homeworld but calls Hok an astronomical body; Appearances is empty and the Sources name Star Wars: The Complete Visual Dictionary, New Edition, so the generic 'Visual Dictionaries' citation is unconfirmed.",
    "source": "https://starwars.archivum.wiki/article/Hok"
   },
   {
    "n": "Huwaw",
    "cont": null,
    "batch": 6,
-   "why": "Only the Huwaw system page was reachable (Wookieepedia canon stub): Lahara sector, Outer Rim, M-5, 'homeworld of the Huwawan species', sourced to Jason Fry's Star Systems of the Galaxy (Oct 2025) and The Acolyte Visual Guide. Nothing refuted, but no page for a planet named Huwaw was reached (fandom Huwawan page 402 x5, archivum and jedipedia have no article), so kind=planet rests on inference from the system/species names.",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Only the Huwaw system page was reachable (Wookieepedia canon stub): Lahara sector, Outer Rim, M-5, 'homeworld of the Huwawan species', sourced to Jaso); nothing refuted.",
    "source": "https://starwars.fandom.com/wiki/Huwaw_system"
   },
   {
    "n": "Iseno",
    "cont": null,
    "batch": 6,
-   "why": "Archivum canon: Inner Rim, N-13, on the Corellian Run — matches the note. But the article is a one-line stub ('celestial body') sourced to a StarWars.com map article and the TFA Beginner Game; kind=planet and sector 'Iseno' not corroborated. Nothing refuted.",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Archivum canon: Inner Rim, N-13, on the Corellian Run — matches the note. But the article is a one-line stub ('celestial body') sourced to a StarWars.); nothing refuted.",
    "source": "https://starwars.archivum.wiki/article/Iseno"
   },
   {
    "n": "Jiroch",
    "cont": null,
    "batch": 6,
-   "why": "Jedipedia Jiroch-System: Mittlerer Rand, Yushan-Sektor, K-17; sole source is the Essential Atlas Appendix (S. 34). Every claim holds, but the record rests on a bare appendix listing.",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Jedipedia Jiroch-System: Mittlerer Rand, Yushan-Sektor, K-17; sole source is the Essential Atlas Appendix (S. 34). Every claim holds, but the record r); nothing refuted.",
    "source": "https://www.jedipedia.net/wiki/Jiroch-System"
   },
   {
    "n": "Kabal",
    "cont": null,
    "batch": 6,
-   "why": "Archivum canon: 'celestial body' in the Mayagil sector, Occlusion Zone, Outer Rim, N-18 — matches note and region. Only appearance is The High Republic Adventures (2023) 6 (Map only); kind=planet not corroborated in canon. Nothing refuted.",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Archivum canon: 'celestial body' in the Mayagil sector, Occlusion Zone, Outer Rim, N-18 — matches note and region. Only appearance is The High Republi); nothing refuted.",
    "source": "https://starwars.archivum.wiki/article/Kabal"
   },
   {
    "n": "Kartoosh",
    "cont": null,
    "batch": 6,
-   "why": "Archivum canon: 'astronomical body', Mid Rim, I-16; Catalyst: A Rogue One Novel (First appearance — a shipyard wrecked in the Clone Wars, later used by the Empire). Note holds and the work qualifies, but kind=planet is not supported (source deliberately says astronomical object) and sector Narrant is not shown.",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Archivum canon: 'astronomical body', Mid Rim, I-16; Catalyst: A Rogue One Novel (First appearance — a shipyard wrecked in the Clone Wars, later used by the Empire). Note holds and the work qualifies, ); Fandom pages were blocked and archivum is canon-only or a placeholder; nothing refuted.",
    "source": "https://starwars.archivum.wiki/article/Kartoosh"
   },
   {
    "n": "Kessar",
    "cont": null,
    "batch": 6,
-   "why": "Archivum canon: swamp-covered planet in the Outer Rim, homeworld of the Kessarine — matches note and kind. But it is a single-line stub with one appearance, The High Republic: Quest for Planet X (First mentioned); sector Grumani not shown. Nothing refuted.",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Archivum canon: swamp-covered planet in the Outer Rim, homeworld of the Kessarine — matches note and kind. But it is a single-line stub with one appea); nothing refuted.",
    "source": "https://starwars.archivum.wiki/article/Kessar"
   },
   {
    "n": "Kira",
    "cont": null,
    "batch": 6,
-   "why": "Archivum canon: 'celestial body' in the Expansion Region / Trailing Sectors, N-16 — matches note and region. Appearances are map/picture-only (High Republic Adventures 1; Galactic Starcruiser viewscreen); kind=planet and sector 'Kira' not corroborated. Nothing refuted.",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Archivum canon: 'celestial body' in the Expansion Region / Trailing Sectors, N-16 — matches note and region. Appearances are map/picture-only (High Re); nothing refuted.",
    "source": "https://starwars.archivum.wiki/article/Kira"
   },
   {
    "n": "Kooriva",
    "cont": "both",
    "batch": 7,
-   "why": "Canon side holds: archivum calls Kooriva an Inner Rim planet at M-14 represented in the Senate by Passel Argente (Tarkin first mention; Light of the Jedi mention only). The only citation is The Essential Atlas, for the Legends side, and no fetched page confirmed it. Nothing refuted.",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Canon side holds: archivum calls Kooriva an Inner Rim planet at M-14 represented in the Senate by Passel Argente (Tarkin first mention; Light of the Jedi mention only). The only citation is The Essent); Fandom pages were blocked and archivum is canon-only or a placeholder; nothing refuted.",
    "source": "https://starwars.archivum.wiki/article/Kooriva"
   },
   {
    "n": "Kothlis",
    "cont": "legends",
    "batch": 7,
-   "why": "jedipedia confirms Mid Rim, Bothan sector, R-14 and a Bothan colony, but says nothing of a spynet way-station, and its sources (X-Wing Alliance, Shadows of the Empire Sourcebook, Planets Guide, Essential Atlas appendix) do not include the Shadows of the Empire novel or comic or Rogue Leader. Those citations are unconfirmed, not refuted; Wookieepedia was not reached.",
-   "source": "https://www.jedipedia.net/wiki/Kothlis"
-  },
-  {
-   "n": "Kwenn",
-   "cont": "legends",
-   "batch": 7,
-   "why": "The station facts now in the note are confirmed by the Legends Kwenn Space Station article. The four citations (Tatooine Manhunt, Graveyard of Alderaan, Starfall, Dark Forces: Soldier for the Empire) could not be checked: the station article only summarises one adventure, and jedipedia's Kwenn page covers the canon world.",
-   "source": "https://starwars.fandom.com/wiki/Kwenn_Space_Station_system"
+   "why": "Rewrote 'spynet way-station' to what archivum says. Shadows of the Empire, Rogue Leader and X-Wing Alliance are confirmed as versions of the Battle of Kothlis, but the comic Shadows of the Empire 5 and the Legends planet article were not reachable.",
+   "source": "https://starwars.archivum.wiki/article/Battle_of_Kothlis"
   },
   {
    "n": "Leria Kerlsil",
    "cont": "legends",
    "batch": 7,
-   "why": "Note now matches Wookieepedia. Its Appearances and Sources sections came back empty in the fetch, so The Essential Atlas and Ambush at Corellia could not be confirmed. HoloNet News, the origin, calls it a Mid Rim world while the article says Core Worlds; the record follows the article.",
-   "source": "https://starwars.fandom.com/wiki/Leria_Kerlsil"
+   "why": "Archivum Leria Kerlsil confirms 300,000 inhabitants, Core Worlds, the Refugee Relief Movement in 22 BBY, Ambush at Corellia (first appearance) and HoloNet News; The Essential Atlas is not listed.",
+   "source": "https://starwars.archivum.wiki/article/Leria_Kerlsil"
   },
   {
    "n": "Loronar",
    "cont": "canon",
    "batch": 8,
-   "why": "Note now matches archivum. Disciples of Harmony is listed in the article's Sources, not its Appearances, and the article's Appearances section is empty, so whether the novella documents the world is unconfirmed. Nothing refuted.",
+   "why": "Archivum Loronar confirms the Rebel Intelligence transmitter and Torpedo Spheres text; Disciples of Harmony is only in its Sources list (Appearances is empty), so whether it documents the world is unconfirmed.",
    "source": "https://starwars.archivum.wiki/article/Loronar"
-  },
-  {
-   "n": "Lothal",
-   "cont": "canon",
-   "batch": 8,
-   "why": "Rebels and Ahsoka are confirmed. Thrawn (2017) is not in jedipedia's source list and the archivum article was a placeholder, so that citation is unconfirmed, not refuted.",
-   "source": "https://www.jedipedia.net/wiki/Lothal"
   },
   {
    "n": "Lutrillia",
    "cont": "both",
    "batch": 8,
-   "why": "The Legends Lutrillian article confirms the nomads and their wheeled platform-cities on a remarkably flat homeworld in the Yarith sector. The cold arid tundra, the equator crossing and the ochroid dust exports are in no fetched source (jedipedia failed twice; the canon article is a map stub). Nothing refuted.",
-   "source": "https://sonicgame.netlify.app/host-https-starwars.fandom.com/wiki/Lutrillian/Legends"
+   "why": "Archivum Lutrillia confirms only J-18 and the Lutrillian homeworld (dry-habitat species); cold tundra, equator crossing, ochroid dust and both works are unconfirmed.",
+   "source": "https://starwars.archivum.wiki/article/Lutrillia"
   },
   {
    "n": "Lwhekk",
    "cont": "legends",
    "batch": 8,
-   "why": "Archivum confirms Lwhekk as the Ssi-ruuk's jungle homeworld and capital, entechment, and the Bakura invasion. Whether The Truce at Bakura shows or only names Lwhekk could not be checked (Wookieepedia and jedipedia unreachable); the novel's action is at Bakura.",
-   "source": "https://starwars.archivum.wiki/article/Ssi-ruuvi_invasions"
+   "why": "Archivum Lwhekk is a placeholder page; whether The Truce at Bakura shows or only names Lwhekk could not be checked.",
+   "source": "https://starwars.archivum.wiki/article/Lwhekk"
   },
   {
    "n": "Makem Te",
    "cont": "both",
    "batch": 8,
-   "why": "Wookieepedia's canon stub confirms the Swokes Swokes homeworld on the Perlemian Trade Route. The arid oceanless desert, the Tract of Makem Te covering seven percent of the surface, and all five citations come from Legends material no fetched page reached. Nothing refuted.",
-   "source": "https://starwars.fandom.com/wiki/Makem_Te"
+   "why": "Tract percentage changed to the ten percent archivum states; arid, oceanless desert and the five Legends citations still unconfirmed (archivum Makem Te page has an empty Appearances list; Scourge is only 'mentioned only' on the Tract page).",
+   "source": "https://starwars.archivum.wiki/article/Tract_of_Makem_Te"
   },
   {
    "n": "Metellos",
    "cont": "legends",
-   "why": "Jedipedia (Dark Empire Sourcebook, Coruscant and the Core Worlds) confirms a Core World by Coruscant, the Metellos Trade Route and Delvardus's bombardment six years after Endor (10 ABY). The archivum battle page gives \"over five billion civilian deaths\", but Jedipedia says \"mehr als fünf Millionen\" (five million), so the sources disagree on the toll. The nickname \"the Coruscant that wasn't\" was on neither page.",
+   "why": "Toll resolved: archivum Battle of Metellos says 'over five billion civilian deaths' and fandom Sander Delvardus says 'killing over five billion people', so Jedipedia's five million is the outlier; the note stays. The nickname 'the Coruscant that wasn't' was found on no page and the three works could not be checked.",
    "source": "https://starwars.archivum.wiki/article/Battle_of_Metellos_(Galactic_Civil_War)",
-   "batch": 9
-  },
-  {
-   "n": "Milvayne",
-   "cont": "both",
-   "why": "Archivum confirms the model Imperial world, propaganda across 700 Imperial-occupied worlds (note says \"systems\"), Aphra's hunt for the cyberneticist Rajam Nuss and the riots; Doctor Aphra (2016) 26 is the first appearance. The \"Coalition for Progress\" label and the Rogue One: The Ultimate Visual Guide citation could not be confirmed: the page has no Sources list and the guide is not among Appearances.",
-   "source": "https://starwars.archivum.wiki/article/Milvayne",
-   "batch": 9
-  },
-  {
-   "n": "Mimban",
-   "cont": "both",
-   "why": "Archivum confirms the swamp world, the name Circarpous V, and the battlefield in Solo (first appearance). Splinter of the Mind's Eye is confirmed only as the first appearance in Legends (Development section); I could not confirm that Mimban is depicted as a \"battlefield\" in that novel.",
-   "source": "https://starwars.archivum.wiki/article/Mimban",
-   "batch": 9
-  },
-  {
-   "n": "Mokivj",
-   "cont": "canon",
-   "why": "Archivum confirms Outer Rim, the Separatist cortosis mine, Padme's search via Batuu, Anakin, and the Chiss officer (Mitth'raw'nuruodo) tracking him; Thrawn: Alliances is the first appearance. The page never mentions Cermau, so \"on the hyperlane between Batuu and Cermau\" is unconfirmed.",
-   "source": "https://starwars.archivum.wiki/article/Mokivj",
-   "batch": 9
-  },
-  {
-   "n": "Monsua Nebula",
-   "cont": "both",
-   "why": "Archivum confirms the Moddell sector (Outer Rim), space worms, an unidentified planet and Han Solo's hiding place, with Star Wars (2015) 5 first appearance and 6, 8-10 as appearances. \"Violent\" and pursuit specifically by Imperials are not stated on the page. No Legends content was found despite cont \"both\".",
-   "source": "https://starwars.archivum.wiki/article/Monsua_Nebula",
    "batch": 9
   },
   {
    "n": "Mugaar",
    "cont": "both",
-   "why": "Fandom Legends confirms Mugaar as the Mugaari homeworld (SWTOR first appearance; Galactic Gazetteer, Essential Atlas, Coruscant and the Core Worlds and both FFG rulebooks among Sources). The eleven controlled worlds, the enslavement of Gentes' Ugnaughts and its end after 1000 BBY were not in the fetched text; Jedipedia failed with a client error.",
-   "source": "https://starwars.fandom.com/wiki/Mugaar/Legends",
-   "batch": 9
-  },
-  {
-   "n": "Naboo",
-   "cont": "both",
-   "why": "Jedipedia confirms the Trade Federation blockade (32 BBY) and Padme Amidala's homeworld and places Naboo in the Chommell sector, but does not call it the sector capital. Archivum Naboo was a placeholder.",
-   "source": "https://www.jedipedia.net/wiki/Naboo",
-   "batch": 9
-  },
-  {
-   "n": "Nakadia",
-   "cont": "canon",
-   "why": "Fandom confirms an agricultural world and that after the attack on Chandrila in 5 ABY the New Republic moved its capital to Nakadia for one year cycle; Battlefront: Twilight Company is the first appearance. Aftermath: Empire's End was not named on the fetched page and archivum was a placeholder, so that citation is unconfirmed.",
-   "source": "https://starwars.fandom.com/wiki/Nakadia",
-   "batch": 9
-  },
-  {
-   "n": "Nam Chorios",
-   "cont": "legends",
-   "why": "Archivum Tsil confirms sentient mineral tsils that amplify the Force and the droch \"Death Seed plague\"; Jedipedia (Planet of Twilight) confirms a prison colony, Hweg Shul, Seti Ashgad abducting Leia and Luke coming there. Jedipedia calls the desert \"trocken\" (dry); \"cold\" could not be confirmed.",
-   "source": "https://www.jedipedia.net/wiki/Nam_Chorios",
+   "why": "Archivum Mugaar is canon-only (Javin sector, Mid Rim, K-18) with no Appearances and no eleven worlds or Gentes text; the Legends claims and six citations remain unconfirmed.",
+   "source": "https://starwars.archivum.wiki/article/Mugaar",
    "batch": 9
   },
   {
    "n": "Namadii",
    "cont": "both",
-   "why": "Archivum confirms Mid Rim, a hyperspace route to Ansion and the Namadii Corridor named for it, from canon reference sources. The Essential Atlas and Age of Rebellion Core Rulebook citations could not be checked: the Legends page was not fetched.",
+   "why": "Second pass could not reach a page that settles the first-pass gap (Archivum confirms Mid Rim, a hyperspace route to Ansion and the Namadii Corridor named for it, from canon reference sources. The Essential Atlas and Age of Rebellion Core Rulebook citations could not ); Fandom pages were blocked and archivum is canon-only or a placeholder; nothing refuted.",
    "source": "https://starwars.archivum.wiki/article/Namadii",
    "batch": 9
   },
   {
    "n": "Nathema",
    "cont": "legends",
-   "why": "Jedipedia (Revan) confirms Vitiate's dark side ritual drained the planet of all life; search results show SWTOR content set there (Nathema Conspiracy flashpoint, Mission to Nathema). \"Ash-grey\" appearance and \"ancient\" phrasing were not stated on the page.",
-   "source": "https://www.jedipedia.net/wiki/Nathema",
-   "batch": 9
-  },
-  {
-   "n": "Nelvaan",
-   "cont": "legends",
-   "why": "Jedipedia confirms a cold world of ice deserts with caves bearing cave paintings, and that Anakin and Obi-Wan went there in the Clone Wars (Clone Wars listed in Quellen). It does not describe a dark-side vision quest or \"totem\" carvings, so those details are unconfirmed.",
-   "source": "https://www.jedipedia.net/wiki/Nelvaan",
-   "batch": 9
-  },
-  {
-   "n": "Nevarro",
-   "cont": "canon",
-   "why": "Archivum confirms the volcanic world, Greef Karga and the Guild, and the Mandalorian covert in the city sewers. It describes the Imperial base as still active (destroyed by Karga, Dune and Djarin), not \"abandoned\"; not a clear refutation, but the word is unsupported.",
-   "source": "https://starwars.archivum.wiki/article/Nevarro",
+   "why": "Archivum Nathema confirms the ritual (nearly all life killed, environment drained of color, sickly brown or gray) and Revan; it annotates Star Wars: The Old Republic 'Mentioned only' for the 2011 game, which conflicts with later SWTOR content set there, so left unchanged.",
+   "source": "https://starwars.archivum.wiki/article/Nathema",
    "batch": 9
   },
   {

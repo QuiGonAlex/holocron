@@ -44,7 +44,7 @@ const CUE=[
    these has a note that names another body type for a real reason. Removing a
    name from this list is a claim that the record changed — check it. */
 const OK=new Set(['Aakaash','Concord Dawn','Cymoon','Dragon Void','Karideph','Kelada',
- 'Kothlis','Naos','Parnassos','Rydonni Prime','Shaum Hii','Shuxl',
+ 'Naos','Parnassos','Rydonni Prime','Shaum Hii','Shuxl',
  'Virgillia']);
 
 /* Real disagreements that are NOT settled. Listing one here is not a pass — it

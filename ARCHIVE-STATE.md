@@ -369,6 +369,15 @@ permission prompts went unanswered (see below).
   staged (Legacy by Madeleine Roux, The Fall of Kylo Ren). Each says its
   fields are unresearched.
 
+**gaz-1 rerun (2026-11-30).** The blocked half (Alvadorjia..Nevarro, 66
+records) ran with search-first fetching: notes 9 true, 9 partly, 48
+unverified; 9 records corrected (Chazwa, Kothlis, Makem Te, Milvayne,
+Mimban, Mokivj, Monsua Nebula, Nelvaan, Nevarro). The reviewer narrowed
+one agent rewrite (Nelvaan's "ritual" was unsupported). 13 records come
+off the weak ledger (103 -> 90). Kothlis left the kindcheck allowlist,
+since its note no longer says "station". Makem Te's 10% is the least
+certain change: archivum does not say which continuity it belongs to.
+
 ## Audit-31: catalogue the autumn releases (2026-11-30)
 
 Two Sonnet agents researched the staged releases under
