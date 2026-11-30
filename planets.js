@@ -5876,7 +5876,10 @@ window.SWPLACES = {
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Marquinn",
    "note": "Terrestrial Inner Rim world; Zefin Tuzo oversaw its resort casino, and Han Solo and Chewbacca came to trade rigged sabacc decks only to be hunted there by Vullen Candroon.",
-   "v": 1
+   "v": 1,
+   "works": [
+    "Star Wars Adventures (2017) 14"
+   ]
   },
   {
    "id": "mataou",
@@ -8847,7 +8850,9 @@ window.SWPLACES = {
    "sec": "Hadar",
    "note": "Warm ocean world of coral reefs and reef-built cities; homeworld of the beak-jawed Ishi Tib. Present in both continuities — the canon appearance is the Star Wars Adventures two-parter The Trouble at Tibrin.",
    "works": [
-    "Jedi: Count Dooku"
+    "Jedi: Count Dooku",
+    "Star Wars Adventures (2017) 4",
+    "Star Wars Adventures (2017) 5"
    ],
    "mapok": 1,
    "v": 1,
@@ -70971,6 +70976,9 @@ window.SWPLACES = {
   "Shadow Fall: An Alphabet Squadron Novel (mentioned)": "Alphabet Squadron: Shadow Fall",
   "Star Wars: Shadow Fall (mentioned)": "Alphabet Squadron: Shadow Fall",
   "Victory's Price (mentioned)": "Alphabet Squadron: Victory’s Price",
-  "Boba Fett: A Practical Man": "Uncollected short fiction"
+  "Boba Fett: A Practical Man": "Uncollected short fiction",
+  "Star Wars Adventures (2017) 4": "Star Wars Adventures",
+  "Star Wars Adventures (2017) 5": "Star Wars Adventures",
+  "Star Wars Adventures (2017) 14": "Star Wars Adventures"
  }
 };

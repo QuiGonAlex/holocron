@@ -5699,6 +5699,15 @@ window.SWDATA = {
        "audio": "na",
        "syn": "DICE's reboot of the shooter, fought over Hoth, Endor, Tatooine and Sullust with the original trilogy's heroes and hardware, and a Jakku expansion set a year after Endor.",
        "n": "Game (2015) — it has no original narrative, so the span is the era its maps and scenarios occupy rather than a story date"
+      },
+      {
+       "id": "c-star-wars-adventures",
+       "y": "—",
+       "t": "Star Wars Adventures",
+       "k": "comic",
+       "audio": "na",
+       "syn": "IDW's all-ages anthology: short self-contained stories with Luke, Leia, Han, Rey and others, set across every era, plus annuals and the Vader's Castle Halloween spin-offs.",
+       "n": "IDW, vol. 1 (32 issues, 2017–20) and vol. 2 (14 issues, 2020–22); each story is dated on its own"
       }
      ]
     },

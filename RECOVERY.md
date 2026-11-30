@@ -38,7 +38,7 @@ rolls back with everything else and would certify the rolled-back state.
 
 - `git log` tops out at an old commit, or there is no `.git` at all
 - `scripts/verify.js` is missing (`MODULE_NOT_FOUND`)
-- fewer than 621 places, an atlas other than 6,168, fewer than 534 entries,
+- fewer than 621 places, an atlas other than 6,168, fewer than 535 entries,
   fewer than 230 sourcebooks
 
 Git does not help: the reflog rolls back with the tree and `git fsck
@@ -51,8 +51,8 @@ Counts as of 2026-11-18.
 
 | Project doc | What it is |
 |---|---|
-| `claude/backup/planets-noatlas.js` | The gazetteer with the atlas stripped: 621 places, 94 aliases, 7 hyperlanes. **Rebuild the atlas after restoring it** (below). |
-| `claude/backup/data.js` | The catalogue: 534 entries (366 Legends, 168 Canon) with synopses and audio flags. |
+| `claude/backup/planets-noatlas.js` | The gazetteer with the atlas stripped: 621 places, 97 aliases, 7 hyperlanes. **Rebuild the atlas after restoring it** (below). |
+| `claude/backup/data.js` | The catalogue: 535 entries (366 Legends, 169 Canon) with synopses and audio flags. |
 | `claude/backup/quizzes.js` | 354 trial banks, 3,540 questions. |
 | `claude/backup/sources.js` | 230 sourcebooks across 11 lines. |
 | `claude/backup/paths.js`, `flow.js` | 20 reading paths (195 stops); 22 Flow nodes. |
