@@ -1,0 +1,997 @@
+[
+ {
+  "n": "New Cov",
+  "cont": "legends",
+  "g": "P-14",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Churba",
+  "src": "https://www.jedipedia.net/wiki/New_Cov",
+  "note": "Mid Rim forest world of walled corporate cities, including Ilic, where Han Solo and Lando Calrissian uncovered Garm Bel Iblis's covert resistance base.",
+  "works": [
+   "Dark Force Rising"
+  ],
+  "earlier_doubt": "Jedipedia (Dark Force Rising) confirms a Mid Rim forest world with eight walled corporate cities including Ilic, and that Han and Lando went there and were aided by Bel Iblis's forces. It does not say they \"uncovered\" his base, nor where the base was.",
+  "earlier_source": "https://www.jedipedia.net/wiki/New_Cov"
+ },
+ {
+  "n": "Nirauan",
+  "cont": "legends",
+  "g": "I-5",
+  "r": "Wild Space",
+  "k": "planet",
+  "sec": "Gradilis sector",
+  "src": "https://www.jedipedia.net/wiki/Nirauan",
+  "note": "Chiss-adjacent world hidden in Wild Space, housing the Hand of Thrawn's backup base after Mount Tantiss.",
+  "works": [
+   "Specter of the Past",
+   "Vision of the Future"
+  ],
+  "earlier_doubt": "Jedipedia confirms Wild Space and the Chiss-inhabited Hand of Thrawn fortress (Specter of the Past, Vision of the Future). It does not mention Mount Tantiss, so the \"backup base after Mount Tantiss\" framing is unconfirmed.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Nirauan"
+ },
+ {
+  "n": "Nouane",
+  "cont": "both",
+  "g": "N-8",
+  "r": "Inner Rim",
+  "k": "planet",
+  "sec": "Nouane",
+  "src": "https://starwars.archivum.wiki/article/Nouane",
+  "note": "An Inner Rim celestial body that gives its name to the Nouane system and the surrounding Nouane sector.",
+  "works": [
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Archivum confirms an Inner Rim celestial body naming the Nouane system and sector (canon: Force Awakens Beginner Game). The Essential Atlas citation (Legends) could not be checked.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Nouane"
+ },
+ {
+  "n": "Nubia",
+  "cont": "both",
+  "g": "M-11",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Corellian",
+  "src": "https://starwars.fandom.com/wiki/Nubia/Legends",
+  "note": "Small temperate Core Worlds planet in the Nubus system, site of the Nubia Star Drives, Inc. shipyards and of Industrial Automaton droid factories.",
+  "works": [
+   "The Essential Atlas",
+   "The Essential Guide to Warfare"
+  ],
+  "earlier_doubt": "Jedipedia confirms Core Worlds, the Nubus system, Nubia Star Drives and Industrial Automaton originating there, with Essential Atlas p.87 and Essential Guide to Warfare p.116 as sources; archivum confirms the shipyards and IA droid factories. \"Small\" (10,490 km diameter) and \"temperate\" are not stated.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Nubia"
+ },
+ {
+  "n": "Ord Cestus",
+  "cont": "legends",
+  "g": "O-6",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "D'Astan",
+  "src": "https://www.jedipedia.net/wiki/Ord_Cestus",
+  "note": "Manufacturing world where Cestus Cybernetics built JK Jedi-killer bio-droids for the Separatists, prompting a Republic mission by Obi-Wan Kenobi and Kit Fisto.",
+  "works": [
+   "The Cestus Deception"
+  ],
+  "earlier_doubt": "Archivum confirms JK-13 droids \"intended for sale to the CIS\" and the Kenobi/Fisto mission, and mentions Cestus Cybernetics' factory complex, but no fetched page names Cestus Cybernetics as the maker outright (inferred). Fandom failed.",
+  "earlier_source": "https://starwars.archivum.wiki/article/mission_to_ord_cestus"
+ },
+ {
+  "n": "Ord Trasi",
+  "cont": "both",
+  "g": "L-4",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Relgim",
+  "src": "https://www.jedipedia.net/wiki/Ord_Trasi",
+  "note": "Major shipbuilding world in the Relgim sector of the Outer Rim; site of a Clone Wars battle, and its yards later built Star Destroyers for Grand Admiral Thrawn.",
+  "works": [
+   "Star Wars: Rebellion",
+   "Vision of the Future",
+   "The Complete Star Wars Encyclopedia",
+   "The Thrawn Trilogy Sourcebook",
+   "The Essential Guide to Warfare"
+  ],
+  "earlier_doubt": "Jedipedia confirms Outer Rim, Relgim sector, major shipyards and three Star Destroyers being completed there in 9 ABY during the Thrawn campaign. No source reached mentions a Clone Wars battle. The canon archivum page is a placeholder and fandom/shoutwiki were blocked, so the canon side (cont both) and the Legends-only labelling could not be checked. Jedipedia's Quellen include Vision of the Future and The Last Command Sourcebook, but not Star Wars: Rebellion, the Complete Encyclopedia or the Essential Guide to Warfare.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Ord_Trasi"
+ },
+ {
+  "n": "Orinda",
+  "cont": "legends",
+  "g": "K-6",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Irishi",
+  "src": "https://www.jedipedia.net/wiki/Orinda",
+  "note": "Mid Rim trade world on the Entralla Route that became the Imperial Remnant's seat of power after Coruscant fell, and the site of the Second Battle of Orinda.",
+  "works": [
+   "Crimson Empire III: Empire Lost"
+  ],
+  "earlier_doubt": "Jedipedia confirms Mid Rim trade world, Ars Dangor setting up the Imperial ruling council there after Coruscant fell, and the Second Battle of Orinda. Entralla Route is implied only (Yuuzhan Vong followed it to Orinda). Jedipedia's Quellen list The Essential Atlas and The Essential Guide to Warfare but not Crimson Empire III: Empire Lost, and a web search found nothing tying that comic to Orinda.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Orinda"
+ },
+ {
+  "n": "Orn Kios",
+  "cont": "legends",
+  "g": "K-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Javin (Yarith)",
+  "src": "https://jedipedia.net/wiki/Orn-Kios-System",
+  "note": "World of the Yarith sector in the Greater Javin, on the Corellian Trade Spine between Darlyn Boda and Ozu.",
+  "works": [
+   "The Essential Atlas",
+   "Galactic Gazetteer: Hoth and the Greater Javin"
+  ],
+  "earlier_doubt": "Jedipedia confirms Outer Rim, Yarith sector, and the Corellian Trade Spine near Darlyn Boda and Ozu, cited to The Essential Atlas. Greater Javin is not mentioned, and the citation \"Galactic Gazetteer: Hoth and the Greater Javin\" could not be confirmed as a real work covering Orn Kios.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Orn_Kios"
+ },
+ {
+  "n": "Orron III",
+  "cont": "legends",
+  "g": "S-4",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Corporate Sector",
+  "src": "https://www.jedipedia.net/wiki/Orron_III",
+  "note": "Corporate Sector agricultural world whose Authority Data Center Han Solo and Chewbacca sliced while searching for the prison Stars' End.",
+  "works": [
+   "Han Solo at Stars' End"
+  ],
+  "earlier_doubt": "Jedipedia confirms Corporate Sector agricultural world, Authority data center, and Han and Chewbacca infiltrating it in Han Solo at Stars' End. The page does not say they were searching for Stars' End there.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Orron_III"
+ },
+ {
+  "n": "Perma",
+  "cont": "legends",
+  "g": "M-11",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Perma_system",
+  "note": "Core Worlds planet in the Perma system, a Galactic Republic world on the Corellian Run trade route.",
+  "works": [
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Archivum confirms Core Worlds, Perma system, Republic and Corellian Run. The only listed appearance is The Clone Wars \"Blue Shadow Virus\" (first mentioned). The Essential Atlas citation is plausible but not shown on any page reached.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Perma"
+ },
+ {
+  "n": "Pho Ph'eah",
+  "cont": "legends",
+  "g": "P-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Kalamith",
+  "src": "https://www.jedipedia.net/wiki/Pho-Ph%E2%80%99eah-System",
+  "note": "Cool, mountainous Outer Rim world on the Hydian Way near Toprawa; homeworld of the blue-furred, four-armed Pho Ph'eahians, exporters of hyperdrives and farm technology.",
+  "works": [
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Fandom Legends mirror confirms mountainous Outer Rim world on the Hydian Way, four-armed natives, hyperdrive exports; the species page confirms blue fur, a cool environment and agricultural-technique exports. \"Near Toprawa\" is not on any page reached.",
+  "earlier_source": "https://starwars.archivum.wiki/article/pho_ph'eahian"
+ },
+ {
+  "n": "Ploo",
+  "cont": "legends",
+  "g": "N-7",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Ploo",
+  "src": "https://starwars.archivum.wiki/article/Ploo_system",
+  "note": "system namesake; its documented worlds are Ploo II and Ploo IV",
+  "works": [
+   "Jedi Apprentice Special Edition: The Followers"
+  ],
+  "earlier_doubt": "Archivum's Ploo system page (Wookieepedia) lists Ploo II and Ploo IV as its worlds and The Followers as first appearance, matching the note. Jedipedia instead calls Ploo a planet whose moons are Ploo I to IV, and does not list The Followers.",
+  "earlier_source": "https://starwars.archivum.wiki/article/ploo_system"
+ },
+ {
+  "n": "Polis Massa",
+  "cont": "both",
+  "g": "K-20",
+  "r": "Outer Rim",
+  "k": "cluster",
+  "sec": "Subterrel",
+  "src": "https://www.jedipedia.net/wiki/Polis_Massa",
+  "note": "Remote asteroid field where the Kallidahin ran an archaeological dig and a medical base; Padme Amidala gave birth to Luke and Leia there.",
+  "works": [
+   "Episode III — Revenge of the Sith"
+  ],
+  "earlier_doubt": "Archivum confirms the asteroid field, the Kallidahin archaeological base and the twins' birth at the medical center, but says the medical center was a separate facility and does not say the Kallidahin ran it.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Polis_Massa"
+ },
+ {
+  "n": "Poln Minor",
+  "cont": "legends",
+  "g": "J-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Candoras sector",
+  "src": "https://www.jedipedia.net/wiki/Poln_Minor",
+  "note": "Poln Major's neighbour world; its Quartzedge spaceport figures in the same events.",
+  "works": [
+   "Choices of One"
+  ],
+  "earlier_doubt": "Choices of One confirms Poln Minor's role (Han and Chewbacca search its abandoned mines). Archivum lists Quartzedge Port as a major city but does not call it a spaceport or describe Poln Minor as Poln Major's neighbour.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Poln_Minor"
+ },
+ {
+  "n": "Qat Chrystac",
+  "cont": "legends",
+  "g": "L-16",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Parnabe",
+  "src": "https://www.jedipedia.net/wiki/Qat_Chrystac",
+  "note": "Volcanic, high-gravity Expansion Region world hiding a Rebel base; Garm Bel Iblis and Rogue Squadron fought Thrawn's cloned pilots there in 9 ABY.",
+  "works": [
+   "The Last Command"
+  ],
+  "earlier_doubt": "Archivum confirms the volcanic 1.4-g Expansion Region world, the hidden Rebel outpost, and Bel Iblis fighting there. It describes Rogue Squadron's fight with Thrawn's cloned pilots as an Imperial attempt on \"the system\" weeks before Bilbringi, but does not clearly place it at Qat Chrystac or give the 9 ABY date.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Qat_Chrystac"
+ },
+ {
+  "n": "Qiilura",
+  "cont": "legends",
+  "g": "L-7",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Qiilura",
+  "src": "https://www.jedipedia.net/wiki/Qiilura",
+  "note": "Rural Mid Rim farming world where Omega Squad destroyed a Separatist nanovirus lab and captured its scientist Ovolot Qail Uthan in 22 BBY, early in the Clone Wars.",
+  "works": [
+   "Republic Commando: Hard Contact"
+  ],
+  "earlier_doubt": "Jedipedia confirms Mid Rim farming world and Omega Squad destroying the Separatist nanovirus facility (Hard Contact). The capture of Ovolot Qail Uthan and the 22 BBY date are not on the page.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Qiilura"
+ },
+ {
+  "n": "Quellor",
+  "cont": "both",
+  "g": "N-12",
+  "r": "Colonies",
+  "k": "planet",
+  "sec": "Quellor",
+  "src": "https://starwars.archivum.wiki/article/Quellor",
+  "note": "Technically a planetoid rather than a full planet",
+  "works": [
+   "Victory's Price (mentioned)"
+  ],
+  "earlier_doubt": "Archivum confirms the planetoid description and both continuities. It is not clear whether the planetoid detail is canon-only, which would need an \"in canon\" label on this cont:both record.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Quellor"
+ },
+ {
+  "n": "Radnor",
+  "cont": "both",
+  "g": "Q-16",
+  "r": "Mid Rim",
+  "k": "planet",
+  "src": "https://jedipedia.net/wiki/Radnor",
+  "note": "Mid Rim world on the Corellian Run; in Legends a sea-covered world whose single small landmass holds its twin capitals, Aubendo and Tacto.",
+  "works": [
+   "The Way of the Apprentice",
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Mid Rim/Corellian Run confirmed (archivum); sea, landmass and twin cities confirmed in Legends (fandom Radnor/Legends). Could not confirm The Essential Atlas as a source: the Legends page fetched showed an empty reference list, and archivum lists only Thrawn: Treason (mentioned).",
+  "earlier_source": "https://starwars.fandom.com/wiki/Radnor/Legends"
+ },
+ {
+  "n": "Raithal",
+  "cont": "both",
+  "g": "M-9",
+  "r": "Colonies",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Raithal",
+  "note": "Site of an Imperial cadet training academy.",
+  "works": [
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Imperial academy confirmed in canon (archivum) and Legends (fandom Raithal/Legends: Raithal Academy). The Essential Atlas is cited in fandom Legends notes only for location; whether it describes the world beyond map placement could not be confirmed.",
+  "earlier_source": "https://starwars.fandom.com/wiki/Raithal/Legends"
+ },
+ {
+  "n": "Rakata Prime (Lehon)",
+  "cont": "legends",
+  "g": "G-11",
+  "r": "Unknown Regions",
+  "k": "planet",
+  "src": "https://www.jedipedia.net/wiki/Lehon",
+  "note": "Hidden Unknown Regions homeworld of the ancient Rakata and the Star Forge.",
+  "works": [
+   "Star Wars: Knights of the Old Republic"
+  ],
+  "earlier_doubt": "Fandom Lehon confirms Rakata homeworld, Star Forge in its orbit, \"remote Tempered Wastes\", and the Knights of the Old Republic origin. The fetched text did not state \"Unknown Regions\" explicitly, so the region wording is unconfirmed.",
+  "earlier_source": "https://starwars.fandom.com/wiki/Lehon"
+ },
+ {
+  "n": "Rehemsa",
+  "cont": "legends",
+  "g": "M-11",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://jedipedia.net/wiki/Rehemsa",
+  "note": "Core Worlds planet on the Corellian Run; during the Great Galactic War it held the refugee camp known as Aven's Rest.",
+  "works": [
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Jedipedia confirms Kernwelten, the Aven's Rest refugee camp in the Great Galactic War, and The Essential Atlas in Quellen. The trade route is given as \"Corellianische Schnellstraße\"; I could not confirm this is the same as the Corellian Run.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Rehemsa"
+ },
+ {
+  "n": "Rhinnal",
+  "cont": "both",
+  "g": "L-9",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Darpa",
+  "src": "https://starwars.fandom.com/wiki/Rhinnal",
+  "note": "Core World renowned for the Rhinnal State Medical Academy; in Legends it stayed under an Imperial governor until 7 ABY, then joined the New Republic and supplied medical aid during the Krytos virus and Death Seed outbreaks.",
+  "works": [
+   "Coruscant and the Core Worlds",
+   "The High Republic: The Rising Storm (mentioned)"
+  ],
+  "earlier_doubt": "Fandom notes Coruscant and the Core Worlds mistakenly used Rhinnal's picture for Ralltiir; whether it also has a proper Rhinnal entry could not be confirmed. Medical academy not confirmed for canon.",
+  "earlier_source": "https://starwars.fandom.com/wiki/Rhinnal/Legends"
+ },
+ {
+  "n": "Rhommamool",
+  "cont": "legends",
+  "g": "N-13",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Merthian",
+  "src": "https://www.jedipedia.net/wiki/Rhommamool",
+  "note": "Desert world whose feud with neighboring Osarian was manipulated by Nom Anor ahead of the Yuuzhan Vong invasion.",
+  "works": [
+   "The New Jedi Order: Vector Prime"
+  ],
+  "earlier_doubt": "Jedipedia confirms desert landscape, the Osarian conflict and Nom Anor engineering it before the Vong invasion, with Vector Prime (German \"Die Abtrünnigen\") in Quellen. Appearance type in Vector Prime not annotated on the page; not \"nur erwähnt\", so likely OK but unconfirmed.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Rhommamool"
+ },
+ {
+  "n": "Riflor",
+  "cont": "both",
+  "g": "J-16",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Narrant",
+  "src": "https://starwars.archivum.wiki/article/Riflor",
+  "note": "Volcanic Mid Rim world linked by hyperlane to Cerea and Lorta; homeworld of the Advozse, whose settlements its eruptions repeatedly destroyed.",
+  "works": [
+   "The Essential Atlas",
+   "Ultimate Alien Anthology"
+  ],
+  "earlier_doubt": "Archivum confirms volcanic Mid Rim world, links to Cerea and Lorta, Advozse homeworld, eruptions destroying settlements. Fandom Riflor/Legends cites The Essential Atlas. Ultimate Alien Anthology was not mentioned on either page reached.",
+  "earlier_source": "https://starwars.fandom.com/wiki/Riflor/Legends"
+ },
+ {
+  "n": "Roon",
+  "cont": "legends",
+  "g": "S-15",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Abrion",
+  "src": "https://www.jedipedia.net/wiki/Roon",
+  "note": "Frontier world visited by See-Threepio and Artoo-Detoo.",
+  "works": [
+   "Star Wars: Droids (1985)"
+  ],
+  "earlier_doubt": "Archivum The_Roon_Games confirms C-3PO and R2-D2 crash on and travel across Roon in Droids. \"Frontier world\" could not be confirmed; fandom Roon only says Outer Rim.",
+  "earlier_source": "https://starwars.archivum.wiki/article/the_roon_games"
+ },
+ {
+  "n": "Rori",
+  "cont": "both",
+  "g": "O-17",
+  "r": "Mid Rim",
+  "k": "moon",
+  "sec": "Chommell sector",
+  "src": "https://www.jedipedia.net/wiki/Rori",
+  "note": "Swampy, jungle-covered moon of Naboo; in Legends, Imperial-held Narmle and Restuss had Rebel bases outside them, and Restuss was devastated in battle around 1 ABY.",
+  "works": [
+   "Star Wars Galaxies"
+  ],
+  "earlier_doubt": "Not confirmed: that Narmle and Restuss were Imperial-held (archivum says Restuss control shifted) and a Rebel base outside Narmle specifically. Jedipedia gives forests, mountains and grass plains rather than jungle.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Rebel_Base_(Rori)"
+ },
+ {
+  "n": "Rutan",
+  "cont": "both",
+  "g": "L-20",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Atravis",
+  "src": "https://www.jedipedia.net/wiki/Rutan",
+  "note": "Outer Rim world on the Hydian Way; in Legends a monarchy whose child-exchange peace with its moon Senali nearly broke in 44 BBY when Prince Leed refused to come home, until Qui-Gon Jinn and Obi-Wan Kenobi defused it.",
+  "works": [
+   "The Shattered Peace",
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "The 44 BBY date and Senali being a moon were not stated in the fandom text fetched. The Essential Atlas not confirmed as a source.",
+  "earlier_source": "https://starwars.fandom.com/wiki/Rutan/Legends"
+ },
+ {
+  "n": "Ruusan",
+  "cont": "legends",
+  "g": "P-11",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Teraab",
+  "src": "https://www.jedipedia.net/wiki/Ruusan",
+  "note": "Site of the Seven Battles of Ruusan and Bane's Thought Bomb, which birthed the Rule of Two.",
+  "works": [
+   "Darth Bane: Path of Destruction"
+  ],
+  "earlier_doubt": "Jedipedia lists \"Darth Bane – Schöpfer der Dunkelheit\" (Path of Destruction) in Quellen, not marked nur erwähnt; fandom confirms the seven battles. Thought bomb and Rule of Two were not stated on the pages fetched.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Ruusan"
+ },
+ {
+  "n": "Salliche",
+  "cont": "both",
+  "g": "K-10",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Salliche",
+  "note": "Core Worlds agriworld, the region's primary source of agriculture and a crop supplier to Coruscant; home of the Sallichen and, in Legends, of the Salliche Agricultural Corporation.",
+  "works": [
+   "The Force Unleashed Campaign Guide",
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "\"Primary source of agriculture\" for the region not stated on either page. The Force Unleashed Campaign Guide and The Essential Atlas not confirmed as sources (Legends page fetched was a stub without its reference list).",
+  "earlier_source": "https://starwars.fandom.com/wiki/Salliche/Legends"
+ },
+ {
+  "n": "Sarrassia",
+  "cont": "both",
+  "g": "N-17",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Grumani",
+  "src": "https://starwars.archivum.wiki/article/Sarrassia",
+  "note": "Outer Rim world with valuable Sarrassian iron deposits; in Legends long split between the warring Grumani Hierophants and Spumani Crusaders, and invaded in 1032 BBY by Odion's forces under General Beld Yulan.",
+  "works": [
+   "Knight Errant"
+  ],
+  "earlier_doubt": "The invasion's first appearance is listed as Knight Errant: Escape 2 (comic); archivum Sarrassia says the Knight Errant novel revealed its location and iron. Whether the novel depicts the world or only mentions it could not be confirmed; Knight Errant: Escape may be the better citation.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Sarrassia"
+ },
+ {
+  "n": "Selonia",
+  "cont": "legends",
+  "g": "M-11",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Corellian sector",
+  "src": "https://www.jedipedia.net/wiki/Selonia_(Planet)",
+  "note": "Ocean world of island archipelagos and tunnel-dwelling Selonians, one of the Corellian system's Five Brothers.",
+  "works": [
+   "Ambush at Corellia",
+   "Assault at Selonia",
+   "Showdown at Centerpoint"
+  ],
+  "earlier_doubt": "Fandom confirms one of the Five Brothers and islands in a global ocean; Jedipedia confirms underground nests. The per-book appearance status of Ambush at Corellia, Assault at Selonia and Showdown at Centerpoint could not be confirmed (no appearances list reached).",
+  "earlier_source": "https://starwars.fandom.com/wiki/Selonia/Legends"
+ },
+ {
+  "n": "Shumavar",
+  "cont": "both",
+  "g": "L-19",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Atravis",
+  "src": "https://starwars.archivum.wiki/article/Shumavar_system",
+  "note": "Outer Rim world of the Atravis sector, inside Separatist space during the Clone Wars; in 4 ABY the Nagai beat an Alliance of Free Planets force in its system.",
+  "works": [
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Archivum confirms Outer Rim, Atravis sector, CIS affiliation, Essential Atlas as source; fandom Legends confirms Nagai invaders attacked in 4 ABY. Neither names the Alliance of Free Planets or says the Nagai won.",
+  "earlier_source": "https://starwars.fandom.com/wiki/Shumavar/Legends"
+ },
+ {
+  "n": "Sibensko",
+  "cont": "canon",
+  "g": "L-15",
+  "r": "Expansion Region",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Sibensko",
+  "note": "Water world in the Expansion Region whose undersea complex served as the base of Rinnrivin Di's cartel and of the Amaxine warriors.",
+  "works": [
+   "Bloodline"
+  ],
+  "earlier_doubt": "Archivum confirms water world, Expansion Region, a Sibensko complex, and one of Rinnrivin Di's cartel bases; Bloodline is first appearance. It does not say the complex is undersea or that the Amaxine warriors were based there.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Sibensko"
+ },
+ {
+  "n": "Skako Minor",
+  "cont": "canon",
+  "g": "L-9",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Skako_Minor",
+  "note": "Misty Core Worlds planet of the Poletec, held by the Techno Union, where the Bad Batch and Captain Rex rescued the ARC trooper Echo from Wat Tambor's facility at Purkoll.",
+  "works": [
+   "Star Wars: The Clone Wars (Season 7)"
+  ],
+  "earlier_doubt": "Archivum confirms misty, Core Worlds, Poletec, Techno Union Purkoll facility, Bad Batch rescuing Echo. It does not name Rex as a rescuer or Wat Tambor as running the facility.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Skako_Minor"
+ },
+ {
+  "n": "Skye",
+  "cont": "both",
+  "g": "H-19",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Varada",
+  "src": "https://starwars.archivum.wiki/article/Skye",
+  "note": "Outer Rim world; in Legends the homeworld of the S'kytri, also called Marat V, which Luke Skywalker liberated from Imperial rule in 0 ABY after defeating the Majestrix Kharys.",
+  "works": [
+   "Star Wars (Marvel 1977–86)",
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "\"Designated by the Galactic Republic\" and the exact year 0 ABY were not confirmed (fandom Kharys says \"a short time after the Battle of Yavin\").",
+  "earlier_source": "https://starwars.fandom.com/wiki/Kharys"
+ },
+ {
+  "n": "Uviuy Exen",
+  "cont": "legends",
+  "g": "L-9",
+  "r": "Colonies",
+  "k": "planet",
+  "sec": "Shwuy",
+  "src": "https://starwars.fandom.com/wiki/Uviuy_Exen/Legends",
+  "note": "Heavily populated world at the intersection of the Hydian Way and the Shwuy Exchange.",
+  "works": [
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Fandom Legends page confirms \"heavily populated world\" at \"the intersection of two hyperlanes\", the Shwuy Exchange and the Hydian Way. Its reference list did not render, so the Essential Atlas citation could not be confirmed (the only source named in text is the Imperial Sourcebook).",
+  "earlier_source": "https://starwars.fandom.com/wiki/Uviuy_Exen/Legends"
+ },
+ {
+  "n": "Vaynai",
+  "cont": "legends",
+  "g": "S-4",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Chorlian",
+  "src": "https://www.jedipedia.net/wiki/Vaynai",
+  "note": "Rainy archipelago world of shallow seas in the Chorlian sector, a resort where corrupt aristocrats and wealthy criminals keep private island estates.",
+  "earlier_doubt": "Jedipedia confirms a rainy island-group world (\"regnerischer Planet, der eine Inselgruppe beherbergt\") in the Chorlian sector with shallow oceans, islands each owned by members of high society, and rich businessmen who are often \"erfolgreiche Kriminelle\"; it calls it a smugglers' haven. It does not call Vaynai a resort or its aristocrats corrupt. Fandom page failed to load.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Vaynai"
+ },
+ {
+  "n": "Vergesso Asteroids",
+  "cont": "legends",
+  "g": "P-18",
+  "r": "Outer Rim",
+  "k": "cluster",
+  "sec": "Bajic sector",
+  "src": "https://jedipedia.net/wiki/Vergesso-Asteroiden",
+  "note": "Outer Rim asteroid field sheltering a Rebel and smuggler shipyard that Darth Vader's Death Squadron destroyed after Prince Xizor betrayed its location to the Emperor.",
+  "works": [
+   "Shadows of the Empire"
+  ],
+  "earlier_doubt": "Jedipedia confirms \"Äußerer Rand\", a \"Rebellenstation\" and stations of criminal organisations, that Xizor \"verriet den Standort der Basis an den Imperator\", and that Vader destroyed the station. It does not mention a shipyard or the Death Squadron by name. Shadows of the Empire is confirmed as the origin by the fandom (canon) page behind-the-scenes note.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Vergesso-Asteroiden"
+ },
+ {
+  "n": "Vinsoth",
+  "cont": "both",
+  "g": "N-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Quelii",
+  "src": "https://starwars.archivum.wiki/article/Vinsoth",
+  "note": "Outer Rim world; in Legends the homeworld of the Chevin and the Chev, whom the Chevin hold as slaves, with temperate grasslands, arctic ice and deserts.",
+  "works": [
+   "The New Essential Guide to Alien Species",
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Species and slavery confirmed (Legends) on fandom; the \"constantly shifting climate\" claim was not found and was replaced. The Legends page's source list did not render, so The New Essential Guide to Alien Species and The Essential Atlas citations could not be confirmed.",
+  "earlier_source": "https://starwars.fandom.com/wiki/Vinsoth/Legends"
+ },
+ {
+  "n": "Vondarc",
+  "cont": "both",
+  "g": "M-16",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Var Hagen",
+  "src": "https://starwars.archivum.wiki/article/Vondarc",
+  "note": "Mid Rim world on the Rimma Trade Route; in Legends the crew of the Uhumele docked at its city Vonport, then garrisoned by stormtroopers, searching for the Jedi Dass Jennir.",
+  "works": [
+   "Dark Times",
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Capital status and \"busy traffic hub\" for Vonport not found on the canon or Legends page. Neither page's reference list rendered, so Dark Times and The Essential Atlas citations could not be confirmed.",
+  "earlier_source": "https://starwars.fandom.com/wiki/Vondarc/Legends"
+ },
+ {
+  "n": "Vulpter",
+  "cont": "both",
+  "g": "L-10",
+  "r": "Deep Core",
+  "k": "planet",
+  "src": "https://jedipedia.net/wiki/Vulpter",
+  "note": "Deep Core homeworld of the Vulptereens; in Legends factories replaced its forests and Trade Federation waste dumped there forms orbital rings that block sunlight.",
+  "works": [
+   "Inside the Worlds of Star Wars: Episode I",
+   "Legacy of the Force: Sacrifice"
+  ],
+  "earlier_doubt": "Jedipedia Quellen confirm Legacy of the Force: Sacrifice (\"Wächter der Macht – Opfer\", Kapitel 7 ff.), but Inside the Worlds of Star Wars: Episode I is not cited on Jedipedia or archivum, so that citation could not be confirmed. Tusked/snouted Vulptereens also unconfirmed.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Vulpter"
+ },
+ {
+  "n": "Wor Tandell",
+  "cont": "both",
+  "g": "K-9",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Dolomar",
+  "src": "https://starwars.fandom.com/wiki/Wor_Tandell/Legends",
+  "note": "Core Worlds jungle world in the Dolomar sector, capital Gantra Lea; the assassination of its Imperial governor Lord Cuvir led the medical droid 2-1B to join the Rebellion.",
+  "works": [
+   "Galaxy Guide 3: The Empire Strikes Back",
+   "The Complete Star Wars Encyclopedia",
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Fandom Legends page confirms Core Worlds, \"vast jungles\", Dolomar sector, capital Gantra Lea and Lord Cuvir's assassination leading 2-1B to join the Rebellion. The canon archivum page is a placeholder, so whether these facts are Legends-only (needing a label) could not be checked, and no source list rendered to confirm the three cited works.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Wor_Tandell"
+ },
+ {
+  "n": "Wroona",
+  "cont": "both",
+  "g": "L-15",
+  "r": "Inner Rim",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Wroona_system",
+  "note": "Inner Rim world on the Rimma Trade Route, homeworld of the blue-skinned near-human Wroonians.",
+  "works": [
+   "Choices of One",
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Archivum confirms Inner Rim and Rimma Trade Route and lists Choices of One among appearances; fandom Legends confirms near-Human Wroonians but calls Wroona \"a small blue world\" without giving skin colour, so \"blue-skinned\" is unconfirmed. The Essential Atlas is not listed on either page reached.",
+  "earlier_source": "https://starwars.fandom.com/wiki/Wroona/Legends"
+ },
+ {
+  "n": "Wukkar",
+  "cont": "legends",
+  "g": "L-10",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Wukkar",
+  "note": "One of the most heavily populated Core Worlds, on the Corellian Run between Ixtlar and Kailor, and the setting of Han Solo's heist against the crime boss Avrak Villachor.",
+  "works": [
+   "Scoundrels",
+   "Dark Empire Sourcebook",
+   "The Complete Star Wars Encyclopedia",
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Fandom confirms \"one of the most highly populated worlds in the Core\" and \"along the Corellian Run between the Ixtlar and Kailor systems\", and mentions \"a heist at his estate\" against Villachor, but does not name Han Solo or Scoundrels; Wikipedia's Scoundrels page confirms a Han-and-Lando heist but not Wukkar or Villachor. Source list did not render, so the four cited works are unconfirmed.",
+  "earlier_source": "https://starwars.fandom.com/wiki/Wukkar"
+ },
+ {
+  "n": "Xagobah",
+  "cont": "legends",
+  "g": "M-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Mayagil",
+  "src": "https://jedipedia.net/wiki/Xagobah",
+  "note": "Fungal forest world of the Xamster, seized by the Techno Union in 19 BBY, where Boba Fett infiltrated Wat Tambor's citadel Mazariyan during the Clone Wars.",
+  "works": [
+   "Boba Fett: A New Threat"
+  ],
+  "earlier_doubt": "Jedipedia confirms the fungal forest world, the Xamster natives, Techno Union conquest in 19 VSY (=BBY), and Boba Fett – Eine neue Bedrohung in its Quellen. Fandom Mazariyan page says \"Boba Fett was one of the few to escape Mazariyan in 19 BBY\" but does not say he infiltrated it.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Xagobah"
+ },
+ {
+  "n": "Xala",
+  "cont": "canon",
+  "g": "H-14",
+  "r": "Wild Space",
+  "k": "planet",
+  "src": "https://starwars.archivum.wiki/article/Xala_system",
+  "note": "Wild Space world linked by hyperlane to Cermau; an Adventures in Wild Space setting.",
+  "works": [
+   "Adventures in Wild Space: The Cold"
+  ],
+  "earlier_doubt": "Wild Space and the Adventures in Wild Space: The Cold appearance are confirmed; the hyperlane link to Cermau is not on the archivum page, and the fandom page failed to load. Archivum also describes Xala's body as \"a moon whose surface was distinguished by frozen oceans\".",
+  "earlier_source": "https://starwars.archivum.wiki/article/Xala_system"
+ },
+ {
+  "n": "Xorth",
+  "cont": "legends",
+  "g": "L-10",
+  "r": "Core Worlds",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Xorth",
+  "note": "Core Worlds agriworld of rich soil, famed for the galaxy's finest farrberries, at the crossing of the Agricultural Circuit and the Corellian Run.",
+  "works": [
+   "The Essential Atlas",
+   "The Essential Guide to Warfare"
+  ],
+  "earlier_doubt": "Fandom confirms Core Worlds agriworld, \"rich soil\", \"the best farrberries available in the galaxy\" and \"the intersection of the Agricultural Circuit and the Corellian Run\". Its Sources section rendered empty, so The Essential Atlas and The Essential Guide to Warfare citations could not be confirmed.",
+  "earlier_source": "https://starwars.fandom.com/wiki/Xorth"
+ },
+ {
+  "n": "Yabol Opa",
+  "cont": "both",
+  "g": "M-9",
+  "r": "Colonies",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Yabol_Opa/Legends",
+  "note": "Colonies world on the Perlemian Trade Route whose university had spread across the entire planet by 22 BBY; it sided with Alsakan against Coruscant.",
+  "works": [
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Fandom Legends confirms Colonies, Perlemian Trade Route, the planet-wide university by 22 BBY, siding with Alsakan, and The Essential Atlas as source for name and placement. The canon archivum page is a placeholder, so whether these facts need an \"in Legends\" label on this both-continuity record could not be checked.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Yabol_Opa"
+ },
+ {
+  "n": "Yaga Minor",
+  "cont": "legends",
+  "g": "K-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Prefsbelt",
+  "src": "https://jedipedia.net/wiki/Yaga_Minor",
+  "note": "Heavily defended Imperial shipyard world with a Ubiqtorate intelligence base; it stayed in Imperial hands to the end and hosted the last battle of the Galactic Civil War in 19 ABY.",
+  "works": [
+   "The Last Command",
+   "Vision of the Future"
+  ],
+  "earlier_doubt": "Jedipedia confirms \"riesige Schiffswerften\", an orbital Ubiqtorate base, continued Imperial control, and the 19 NSY battle after which the war ended \"kurz darauf\"; Quellen include Das letzte Kommando (The Last Command). Vision of the Future (\"Blick in die Zukunft\") is cited only for a quote, so its citation as documenting the planet is unconfirmed.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Yaga_Minor"
+ },
+ {
+  "n": "Yuvern",
+  "cont": "legends",
+  "g": "M-5",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Oplovis",
+  "src": "https://jedipedia.net/wiki/Yuvern-System",
+  "note": "Outer Rim homeworld of the Yuvernians, long two-headed snakelike aliens; birthplace of Cane Adiss, a spice smuggler for Jabba the Hutt.",
+  "earlier_doubt": "Jedipedia confirms Outer Rim (Oplovis sector) and \"die Heimatwelt der Yuvernianer\"; a fandom mirror of Cane Adiss/Legends confirms he is a two-headed Yuvernian from Yuvern and a spice smuggler for Jabba. \"Long\" and \"snakelike\" were not found.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Yuvern-System"
+ },
+ {
+  "n": "Zastiga",
+  "cont": "canon",
+  "g": "K-20",
+  "r": "Outer Rim",
+  "k": "planet",
+  "src": "https://starwars.fandom.com/wiki/Zastiga",
+  "note": "Outer Rim world of rusting ruins where the Rebel Alliance leadership met in secret after the Battle of Hoth to plan against the second Death Star.",
+  "earlier_doubt": "Fandom confirms \"on the edge of the Outer Rim Territories\" and a secret meeting where Mon Mothma and Ackbar told senior Rebel leaders of the second Death Star. \"Rusting ruins\" and timing after the Battle of Hoth were not found; archivum page is a placeholder.",
+  "earlier_source": "https://starwars.fandom.com/wiki/Zastiga"
+ },
+ {
+  "n": "Zeltros",
+  "cont": "legends",
+  "g": "O-10",
+  "r": "Inner Rim",
+  "k": "planet",
+  "sec": "Stenness Node",
+  "src": "https://jedipedia.net/wiki/Zeltros",
+  "note": "Pleasure world and homeworld of the emotion-sensitive, pink-skinned Zeltrons.",
+  "works": [
+   "Star Wars (1977 Marvel comics run)",
+   "Legacy Era Campaign Guide"
+  ],
+  "earlier_doubt": "Fandom Legends confirms an \"opulent world\" of hedonism and \"empathetic Zeltrons\"; Jedipedia confirms homeworld and lists Legacy Era Campaign Guide. Pink skin is not stated on either. Archivum says the planet was \"initially referenced\" in Star Wars (1977) 73, but whether the Marvel run shows or describes Zeltros (rather than mentions it) was not confirmed.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Zeltros"
+ },
+ {
+  "n": "Smuggler's Run",
+  "cont": "both",
+  "g": "S-18",
+  "r": "Outer Rim",
+  "k": "cluster",
+  "sec": "Gaulus",
+  "src": "https://starwars.fandom.com/wiki/Smuggler%27s_Run/Legends",
+  "note": "Treacherous asteroid field near the planet Wrea; in Legends a smugglers' haven once run by the Hutts, and in canon patrolled by Imperial TIEs hunting contraband freighters.",
+  "works": [
+   "Rebel Rising",
+   "The New Rebellion"
+  ],
+  "earlier_doubt": "Location near Wrea is confirmed in both continuities. Rebel Rising is confirmed as the canon first appearance. The New Rebellion could not be confirmed as a citation: the fandom Legends page I reached has empty Appearances and Sources sections, though its prose describes the Kueller and Nandreeson events.",
+  "earlier_source": "https://starwars.fandom.com/wiki/Smuggler%27s_Run/Legends"
+ },
+ {
+  "n": "Socorro",
+  "cont": "canon",
+  "g": "Q-17",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Kibilini",
+  "src": "https://www.jedipedia.net/wiki/Socorro",
+  "note": "Lando Calrissian's homeworld; an Outer Rim mining world and shadowport on Maz Kanata's smuggling map.",
+  "works": [
+   "Star Wars: The Smuggler's Guide"
+  ],
+  "earlier_doubt": "Confirmed: Lando's original homeworld, Outer Rim, and identified as a 'shadowport' on Maz Kanata's map in the Smuggler's Guide. Not confirmed: 'mining world'. The page says only that nearby asteroid belts are rich in doonium ore and describes deserts, not mining on the planet.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Socorro"
+ },
+ {
+  "n": "Sriluur",
+  "cont": "legends",
+  "g": "S-8",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Tharin (Periphery)",
+  "src": "https://www.jedipedia.net/wiki/Sriluur",
+  "note": "Arid homeworld of the Weequay, on the edge of Hutt Space.",
+  "works": [
+   "Star Wars: The Old Republic",
+   "Geonosis and the Outer Rim Worlds"
+  ],
+  "earlier_doubt": "Confirmed: Weequay homeworld, climate 'temperate to arid' with deserts, and both works in Jedipedia's Quellen. Not confirmed: 'on the edge of Hutt Space'. Jedipedia places it on the edge of the Outer Rim in the Tharin sector and gives no position relative to Hutt Space; canon archivum puts it within Hutt Space.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Sriluur"
+ },
+ {
+  "n": "Stobar",
+  "cont": "both",
+  "g": "M-15",
+  "r": "Expansion Region",
+  "k": "planet",
+  "sec": "Boeus",
+  "src": "https://starwars.archivum.wiki/article/Stobar",
+  "note": "Expansion Region spaceport world where Savage Opress, hunting his brother Maul, attacked a waitress at the Plop Dribble's restaurant in 20 BBY.",
+  "works": [
+   "The Clone Wars"
+  ],
+  "earlier_doubt": "Confirmed: Expansion Region, Savage Opress searching for Maul attacked the waitress Sassi at Plop Dribble's, in 'Brothers'. Not confirmed: the year 20 BBY. Neither the Stobar nor the Plop Dribble's archivum page gives a year.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Plop_Dribble%27s"
+ },
+ {
+  "n": "Talus",
+  "cont": "legends",
+  "g": "M-11",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Corellian sector",
+  "src": "https://jedipedia.net/wiki/Talus_(Planet)",
+  "note": "One of the Corellian system's Five Brothers, settled by Selonians and Drall.",
+  "works": [
+   "The Corellian Trilogy",
+   "Star Wars Galaxies"
+  ],
+  "earlier_doubt": "Note confirmed: one of the Five Brothers, Selonians and Drall native. Star Wars Galaxies is in Jedipedia's Quellen. The Corellian Trilogy is not in that Quellen list (only a Fact File, Galaxies and the Atlas appendix), so the citation could not be confirmed. Absence on one wiki is not disproof.",
+  "earlier_source": "https://jedipedia.net/wiki/Talus_(Planet)"
+ },
+ {
+  "n": "Tawl",
+  "cont": "canon",
+  "g": "K-18",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Tungra",
+  "src": "https://www.starwars-holonet.com/encyclopedie/planete-tawl.html",
+  "note": "Agrarian world that took in refugees from Eiram during the Forever War; Obi-Wan Kenobi used it as a cover story, posing as a farmer from Tawl.",
+  "earlier_doubt": "Confirmed: Eiram refugees were brought to Tawl during the Forever War, and Obi-Wan claimed he and Leia were farmers from Tawl. Not confirmed: 'agrarian world'. The page only implies farming through Obi-Wan's cover story.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Tawl"
+ },
+ {
+  "n": "Terminus",
+  "cont": "both",
+  "g": "K-20",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Kallea",
+  "src": "https://starwars.fandom.com/wiki/Terminus/Legends",
+  "note": "Outer Rim shipping world in the Kallea sector where the Corellian Trade Spine meets the Hydian Way; in canon its lane was long troubled by pirates such as the Ohnaka Gang.",
+  "works": [
+   "Star Wars (Marvel 1977–86)"
+  ],
+  "earlier_doubt": "Note content confirmed (Kallea sector, Spine and Hydian junction, pirates in canon). Could not confirm 'Star Wars (Marvel 1977-86)'. The fandom Legends page has empty Appearances and Sources and does not name any Marvel issue, and the canon page lists only Bounty Hunters issues and Skeleton Crew.",
+  "earlier_source": "https://starwars.fandom.com/wiki/Terminus/Legends"
+ },
+ {
+  "n": "The Almagest",
+  "cont": "canon",
+  "g": "I-13",
+  "r": "Inner Rim",
+  "k": "nebula",
+  "src": "https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf",
+  "note": "A large nebula in the Inner Rim, named in the novel Aftermath: Life Debt. Grid conflict left open: the poster prints I-13, the official system index gives J-13; the poster value is kept per the rule that the map governs coordinates.",
+  "works": [
+   "Star Wars: Aftermath: Life Debt (mentioned)"
+  ],
+  "earlier_doubt": "The archivum 'The_Almagest' and 'Almagest' articles are placeholders and the fandom page failed. Only Life Debt mentioning an 'Almagest Imperial fleet' was confirmed. The nebula type and Inner Rim region could not be checked.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Almagest"
+ },
+ {
+  "n": "Tibrin",
+  "cont": "both",
+  "g": "L-18",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Hadar",
+  "src": "https://jedipedia.net/wiki/Tibrin",
+  "note": "Warm ocean world of coral reefs and reef-built cities; homeworld of the beak-jawed Ishi Tib. Present in both continuities — the canon appearance is the Star Wars Adventures two-parter The Trouble at Tibrin.",
+  "works": [
+   "Jedi: Count Dooku"
+  ],
+  "earlier_doubt": "Confirmed: ocean world, cities on coral reefs (Jedipedia), Ishi Tib homeworld, canon first appearance in The Trouble at Tibrin. Not confirmed: 'beak-jawed'. Neither page describes Ishi Tib anatomy. Jedi: Count Dooku is in Jedipedia's Quellen (as 'Jedi - Dooku') but is footnoted only for the planet's CIS affiliation, so whether it shows the planet is unclear.",
+  "earlier_source": "https://jedipedia.net/wiki/Tibrin"
+ },
+ {
+  "n": "Tinnel IV",
+  "cont": "both",
+  "g": "M-12",
+  "r": "Core Worlds",
+  "k": "planet",
+  "sec": "Quanta",
+  "src": "https://starwars.archivum.wiki/article/Tinnel_IV",
+  "note": "Sector capital of the Quanta sector and Moff Tiaan Jerjerrod's homeworld; his family estate stood in the capital city of Val Denn.",
+  "works": [
+   "Join the Resistance: Attack on Starkiller Base"
+  ],
+  "earlier_doubt": "Confirmed: capital of the Quanta sector (archivum Quanta sector page), Jerjerrod homeworld, Val Denn as its capital, and Join the Resistance: Attack on Starkiller Base as first appearance in flashback. Not confirmed: a Jerjerrod family estate in Val Denn. The pages mention only Jerjerrod's home on Tinnel IV and 'Jax Jerjerrod's study'. Jedipedia failed.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Tinnel_IV"
+ },
+ {
+  "n": "Trask",
+  "cont": "canon",
+  "g": "R-16",
+  "r": "Outer Rim",
+  "k": "moon",
+  "sec": "Arkanis sector",
+  "src": "https://jedipedia.net/wiki/Trask_(Mond)",
+  "note": "Ocean moon of the gas giant Kol Iben, one sector over from Tatooine; fishing settlement visited by Bo-Katan's Nite Owls.",
+  "works": [
+   "The Mandalorian"
+  ],
+  "earlier_doubt": "Confirmed: ocean/estuary moon of Kol Iben, Bo-Katan's Nite Owls encountered there, Mandalorian appearances. Not confirmed: 'one sector over from Tatooine' (page gives the Arkanis sector, no relation stated) and 'fishing settlement' (page calls it a black market port town with Quarren fishermen).",
+  "earlier_source": "https://starwars.archivum.wiki/article/Trask"
+ },
+ {
+  "n": "Tund",
+  "cont": "legends",
+  "g": "U-8",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Centrality",
+  "src": "https://jedipedia.net/wiki/Tund",
+  "note": "Ash-covered, irradiated world in the Centrality, once green; home of the Sorcerers of Tund, whose last member Rokur Gepta wiped out all life there.",
+  "works": [
+   "Lando Calrissian and the Mindharp of Sharu",
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Confirmed: Centrality, once jungle, now an ash-covered radioactive wasteland, Gepta wiped out the Sorcerers of Tund and all life. Both works in Quellen. Not confirmed: that Gepta was the Sorcerers' 'last member'. Jedipedia says only that he wiped them out.",
+  "earlier_source": "https://jedipedia.net/wiki/Tund"
+ },
+ {
+  "n": "Ukio",
+  "cont": "legends",
+  "g": "S-15",
+  "r": "Outer Rim",
+  "k": "planet",
+  "sec": "Abrion",
+  "src": "https://jedipedia.net/wiki/Ukio",
+  "note": "Major Abrion sector agriworld that Grand Admiral Thrawn took almost undamaged with a cloaked-ship deception.",
+  "works": [
+   "The Last Command",
+   "HoloNet News Vol. 531 52",
+   "The Essential Atlas"
+  ],
+  "earlier_doubt": "Sources disagree on Ukio in the Clone Wars. jedipedia says its leaders considered joining the Separatists shortly before the war and Yoda persuaded them to stay; the old record said it went over and Yoda won it back; and jedipedia itself cites a HoloNet News piece headlined Abrion Sector Secedes. The Clone Wars claim is left out of the note until a source settles it.",
+  "earlier_source": "https://www.jedipedia.net/wiki/Ukio"
+ },
+ {
+  "n": "Tibrin",
+  "cont": "both",
+  "g": "L-18",
+  "r": "Mid Rim",
+  "k": "planet",
+  "sec": "Hadar",
+  "src": "https://jedipedia.net/wiki/Tibrin",
+  "note": "Warm ocean world of coral reefs and reef-built cities; homeworld of the beak-jawed Ishi Tib. Present in both continuities — the canon appearance is the Star Wars Adventures two-parter The Trouble at Tibrin.",
+  "works": [
+   "Jedi: Count Dooku"
+  ],
+  "earlier_doubt": "CATALOGUE GAP, not a data defect: the canon appearance is The Trouble at Tibrin, Star Wars Adventures (2017) 4-5, and this archive has no catalogue row for IDW Star Wars Adventures, so it cannot be cited. Marquinn (Star Wars Adventures (2017) 14) has the same gap. Beak-jawed is not stated on either page reached.",
+  "earlier_source": "https://starwars.archivum.wiki/article/Tibrin"
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "n": "New Cov",
+  "cont": "legends",
+  "why": "Rewrite resolved the 'uncovered' doubt (Raid on New Cov page: taken to the hidden base Peregrine's Nest). Not confirmed by me: the Appearances listing of Dark Force Rising for New Cov (the Raid page did not render an appearances list), and the Mid Rim forest/eight walled cities detail.",
+  "source": "https://starwars.archivum.wiki/article/Raid_on_New_Cov"
+ },
+ {
+  "n": "Nirauan",
+  "cont": "legends",
+  "why": "Wild Space (Nirauan system page) and the Hand of Thrawn fortress on Nirauan (Hand of Thrawn page) confirmed; the Chiss link and the appearance status of Specter of the Past and Vision of the Future were not shown on any page I could reach.",
+  "source": "https://starwars.archivum.wiki/article/Hand_of_Thrawn"
+ },
+ {
+  "n": "Nubia",
+  "cont": "both",
+  "why": "Shipyards, Industrial Automaton factories and the Atlas citation confirmed. Not confirmed: 'small' and 'temperate' (no archivum page states size or climate; atmosphere only 'breathable'), and The Essential Guide to Warfare as a source (absent from the Nubia and Nubus system pages).",
+  "source": "https://starwars.archivum.wiki/article/nubus_system"
+ },
+ {
+  "n": "Orn Kios",
+  "cont": "legends",
+  "why": "Trade Spine placement between Darlyn Boda and Ozu confirmed. Not confirmed: Yarith sector, Orn Kios being in the Greater Javin, and the citation 'Galactic Gazetteer: Hoth and the Greater Javin' (no page I reached lists it for Orn Kios; the Orn Kios article itself was not reachable).",
+  "source": "https://starwars.archivum.wiki/article/Corellian_Trade_Spine"
+ },
+ {
+  "n": "Perma",
+  "cont": "legends",
+  "why": "Core Worlds confirmed on the Perma page; the Corellian Run link and Republic membership not shown on the page itself, and The Essential Atlas citation is not listed anywhere I could reach (only appearance is a mention in The Clone Wars).",
+  "source": "https://starwars.archivum.wiki/article/perma"
+ },
+ {
+  "n": "Poln Minor",
+  "cont": "legends",
+  "why": "Neighbour relation and Choices of One confirmed. Not confirmed: that Quartzedge is a spaceport that figures in the same events (Poln Minor page lists it only as a major city; the Mission to Poln system page does not mention it).",
+  "source": "https://starwars.archivum.wiki/article/poln_system"
+ },
+ {
+  "n": "Quellor",
+  "cont": "both",
+  "why": "The planetoid wording is on the merged Quellor page but not tagged canon or Legends, so whether it is canon-only (needing an 'in canon' label on this both-continuity record) cannot be settled from the page.",
+  "source": "https://starwars.archivum.wiki/article/Quellor"
+ },
+ {
+  "n": "Raithal",
+  "cont": "both",
+  "why": "Academy confirmed; The Essential Atlas is not shown as a source on the Raithal page and no other page I reached lists it for Raithal.",
+  "source": "https://starwars.archivum.wiki/article/raithal"
+ },
+ {
+  "n": "Rehemsa",
+  "cont": "legends",
+  "why": "Core Worlds, Corellian Run and The Essential Atlas confirmed on the Rehemsa system page. Aven's Rest refugee camp not seen by me on any reachable page (the Rehemsa article itself is a placeholder).",
+  "source": "https://starwars.archivum.wiki/article/rehemsa_system"
+ },
+ {
+  "n": "Rhinnal",
+  "cont": "both",
+  "why": "Rising Storm mention and Core World status confirmed. Not confirmed: Imperial governor until 7 ABY, Krytos and Death Seed aid, canon status of the medical academy, and the Coruscant and the Core Worlds citation.",
+  "source": "https://starwars.fandom.com/wiki/Rhinnal"
+ },
+ {
+  "n": "Rhommamool",
+  "cont": "legends",
+  "why": "Feud, Nom Anor and Vector Prime confirmed. 'Desert' is not stated on the archivum page (it says barren, scarcely habitable).",
+  "source": "https://starwars.archivum.wiki/article/Osarian-Rhommamool_conflict"
+ },
+ {
+  "n": "Riflor",
+  "cont": "both",
+  "why": "Note confirmed. The Essential Atlas and Ultimate Alien Anthology are not cited on the archivum Riflor page, so those two citations remain unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/riflor"
+ },
+ {
+  "n": "Rori",
+  "cont": "both",
+  "why": "Naboo moon and a Rebel base confirmed. Not confirmed: Narmle and Restuss being Imperial-held with Rebel bases outside them, 'jungle-covered' (page says swamps), Restuss devastation around 1 ABY, and the Star Wars Galaxies citation.",
+  "source": "https://starwars.archivum.wiki/article/Rebel_Base_(Rori)"
+ },
+ {
+  "n": "Salliche",
+  "cont": "both",
+  "why": "Agriworld, Coruscant crop supply, Sallichen and the Legends-only Salliche Agricultural Corporation confirmed. Not confirmed: 'primary source of agriculture' for the region, and The Force Unleashed Campaign Guide and The Essential Atlas as sources (neither page lists them).",
+  "source": "https://starwars.archivum.wiki/article/Salliche"
+ },
+ {
+  "n": "Sarrassia",
+  "cont": "both",
+  "why": "Note confirmed. The citation 'Knight Errant' (the novel) only revealed Sarrassia's location and iron; the invasion itself is first shown in Knight Errant: Escape, which may be the better citation if the catalogue has it. Not settled whether the novel depicts or merely mentions the planet.",
+  "source": "https://starwars.archivum.wiki/article/Invasion_of_Sarrassia"
+ },
+ {
+  "n": "Selonia",
+  "cont": "legends",
+  "why": "Showdown at Centerpoint could not be confirmed as depicting Selonia (no appearances list reached for it); Assault at Selonia's plot summary was empty on the fetched page.",
+  "source": "https://starwars.archivum.wiki/article/Selonia"
+ },
+ {
+  "n": "Skako Minor",
+  "cont": "canon",
+  "why": "Misty Core Worlds planet, Poletec, Techno Union Purkoll facility and the Bad Batch rescuing Echo were confirmed by the earlier pass; Rex as rescuer and Wat Tambor running the facility could not be confirmed (mission page is a placeholder).",
+  "source": "https://starwars.archivum.wiki/article/Skako_Minor"
+ },
+ {
+  "n": "Vaynai",
+  "cont": "legends",
+  "why": "Resort/vacation world with wealthy owners confirmed; 'corrupt aristocrats and wealthy criminals', rainy shallow seas and Chorlian sector were not on the archivum pages (earlier jedipedia support not rechecked). Record has no citations; the page's source is Star Wars Gamer 8.",
+  "source": "https://starwars.archivum.wiki/article/vaynai_archipelago"
+ },
+ {
+  "n": "Vinsoth",
+  "cont": "both",
+  "why": "Chevin/Chev slavery confirmed. Not confirmed: temperate grasslands, arctic ice and deserts, and The Essential Atlas / New Essential Guide to Alien Species as sources for Vinsoth itself (archivum Vinsoth page is canon only, with no terrain).",
+  "source": "https://starwars.fandom.com/wiki/Chevin/Legends"
+ },
+ {
+  "n": "Vondarc",
+  "cont": "both",
+  "why": "Dark Times and the Vonport/Dass Jennir events confirmed; The Essential Atlas citation, the Mid Rim and Rimma Trade Route detail and stormtrooper garrison were not on any page I reached.",
+  "source": "https://starwars.archivum.wiki/article/mission_to_vondarc"
+ },
+ {
+  "n": "Vulpter",
+  "cont": "both",
+  "why": "Both citations and the Deep Core, factory and waste-ring facts confirmed. 'Block sunlight' is not stated (the page only says the Orbital Advertisement Ring's shadow ruined crops).",
+  "source": "https://starwars.fandom.com/wiki/Vulpter/Legends"
+ },
+ {
+  "n": "Wor Tandell",
+  "cont": "both",
+  "why": "The three citations are listed on the Tandell system page. Gantra Lea as capital confirmed on its own page; jungle, 2-1B joining the Rebellion and whether these facts are Legends-only (record is both) could not be checked because the canon Wor Tandell page is a placeholder.",
+  "source": "https://starwars.archivum.wiki/article/tandell_system"
+ },
+ {
+  "n": "Wroona",
+  "cont": "both",
+  "why": "Inner Rim, Rimma Trade Route and Choices of One confirmed. 'Blue-skinned' and The Essential Atlas not found on any reachable page.",
+  "source": "https://starwars.archivum.wiki/article/wroona_system"
+ },
+ {
+  "n": "Wukkar",
+  "cont": "legends",
+  "why": "Wukkar link to Villachor and Han's heist in Scoundrels confirmed. Not confirmed: Dark Empire Sourcebook, Complete Encyclopedia and Atlas as sources, and the Corellian Run/Ixtlar/Kailor placement (earlier pass only).",
+  "source": "https://starwars.archivum.wiki/article/avrak_villachor"
+ },
+ {
+  "n": "Xagobah",
+  "cont": "legends",
+  "why": "Citadel and Fett's 19 BBY escape confirmed (Mazariyan page); Boba Fett: A New Threat was not shown on that page's appearances.",
+  "source": "https://starwars.archivum.wiki/article/mazariyan"
+ },
+ {
+  "n": "Xala",
+  "cont": "canon",
+  "why": "Wild Space and The Cold confirmed. The hyperlane link to Cermau is not on the page.",
+  "source": "https://starwars.archivum.wiki/article/xala_system"
+ },
+ {
+  "n": "Yaga Minor",
+  "cont": "legends",
+  "why": "Vision of the Future confirmed as the battle's first appearance. The Last Command was not listed on any Yaga Minor page I reached.",
+  "source": "https://starwars.archivum.wiki/article/battle_of_yaga_minor_(galactic_civil_war)"
+ },
+ {
+  "n": "Zastiga",
+  "cont": "canon",
+  "why": "Earlier pass confirmed Outer Rim edge and the secret meeting; rusting ruins and the after-Hoth timing could not be confirmed, and no Zastiga page was reachable this pass.",
+  "source": "https://starwars.fandom.com/wiki/Zastiga"
+ },
+ {
+  "n": "Zeltros",
+  "cont": "legends",
+  "why": "Legacy Era Campaign Guide not listed on the archivum Zeltros page (earlier pass found it in Jedipedia's sources).",
+  "source": "https://starwars.archivum.wiki/article/zeltros"
+ },
+ {
+  "n": "Smuggler's Run",
+  "cont": "both",
+  "why": "Canon side and Rebel Rising confirmed. The Legends claims (Hutt-run smugglers' haven) and The New Rebellion citation could not be confirmed on any reachable page.",
+  "source": "https://starwars.archivum.wiki/article/smuggler's_run"
+ },
+ {
+  "n": "Sriluur",
+  "cont": "legends",
+  "why": "Geonosis and the Outer Rim Worlds and The Essential Atlas are listed; Star Wars: The Old Republic as a source was not seen on the page.",
+  "source": "https://starwars.fandom.com/wiki/Sriluur/Legends"
+ },
+ {
+  "n": "Talus",
+  "cont": "legends",
+  "why": "Five Brothers and The Corellian Trilogy confirmed. Not confirmed: 'settled by Selonians and Drall', and Star Wars Galaxies as a source (not on the pages reached).",
+  "source": "https://starwars.archivum.wiki/article/talus"
+ },
+ {
+  "n": "Tawl",
+  "cont": "canon",
+  "why": "Eiram refugees and Obi-Wan's cover confirmed; 'agrarian world' is only implied by the farmer cover story.",
+  "source": "https://starwars.archivum.wiki/article/Tawl"
+ },
+ {
+  "n": "Terminus",
+  "cont": "both",
+  "why": "Note confirmed. The citation Star Wars (Marvel 1977-86) is not on the Terminus appearance list (Bounty Hunters 8-10 are mentions, Skeleton Crew shows Aurebesh only), so it remains unconfirmed.",
+  "source": "https://starwars.archivum.wiki/article/Terminus"
+ },
+ {
+  "n": "The Almagest",
+  "cont": "canon",
+  "why": "Only Life Debt mentioning an Almagest Imperial fleet was confirmed earlier; the nebula type and Inner Rim region could not be checked (archivum pages are placeholders). The citation is already annotated (mentioned).",
+  "source": "https://starwars.archivum.wiki/article/Almagest"
+ },
+ {
+  "n": "Tinnel IV",
+  "cont": "both",
+  "why": "Quanta sector capital (earlier pass), Val Denn and Join the Resistance confirmed. A Jerjerrod family estate in Val Denn is not stated on the page.",
+  "source": "https://starwars.archivum.wiki/article/tinnel_iv"
+ },
+ {
+  "n": "Ukio",
+  "cont": "legends",
+  "why": "The Last Command confirmed. HoloNet News Vol. 531 52 and The Essential Atlas are not listed on the Ukio pages reached; the Clone Wars allegiance question stays out of the note (Ukio page says it allied with the CIS then again supplied the Republic, no Yoda mention).",
+  "source": "https://starwars.archivum.wiki/article/Battle_at_Ukio"
+ },
+ {
+  "n": "Tibrin",
+  "cont": "both",
+  "why": "Catalogue gap, not a data defect: the canon appearance is The Trouble at Tibrin (Star Wars Adventures 2017, issues 4-5) and the archive has no row for IDW Star Wars Adventures, so it cannot be cited.",
+  "source": "https://starwars.fandom.com/wiki/Tibrin/Legends"
+ }
+]

@@ -1,0 +1,135 @@
+[
+ {
+  "n": "New Cov",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "UNVERIFIED",
+  "newNote": "Mid Rim forest world of walled corporate cities, including Ilic, where Han Solo and Lando Calrissian were taken to Garm Bel Iblis's hidden base and persuaded him to join the New Republic.",
+  "finding": "Audit-30: the note says Han and Lando 'uncovered' Bel Iblis's base; the Raid on New Cov page says they were 'transported by a Dreadnaught cruiser to an undisclosed location known as Peregrine's Nest', where they 'convinced Garm Bel Iblis to align himself with the New Republic'. Reworded to what the source says.",
+  "source": "https://starwars.archivum.wiki/article/Raid_on_New_Cov"
+ },
+ {
+  "n": "Nirauan",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "UNVERIFIED",
+  "newNote": "Wild Space world housing the Hand of Thrawn fortress, the capital of the Empire of the Hand.",
+  "finding": "Audit-30: no fetched page ties Nirauan to Mount Tantiss. The Hand of Thrawn page says the fortress was 'situated on the planet of Nirauan' and served as capital of the Empire of the Hand, and the Nirauan system page places it in Wild Space (grid I-5). Dropped the unsupported 'backup base after Mount Tantiss' framing.",
+  "source": "https://starwars.archivum.wiki/article/Hand_of_Thrawn"
+ },
+ {
+  "n": "Ord Trasi",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Outer Rim world in the Relgim sector; in Legends a major shipbuilding world, site of a Clone Wars battle, whose yards later built Star Destroyers for Grand Admiral Thrawn.",
+  "finding": "Audit-30: the Legends page confirms Outer Rim, Relgim sector, major shipbuilding world, a Clone Wars battle there, and Star Destroyer construction under Thrawn by 9 ABY, and lists all five cited works (Rebellion, Vision of the Future as appearances; Thrawn Trilogy Sourcebook, Complete Encyclopedia, Essential Guide to Warfare as sources). I could not check a canon page, so the facts are labelled as Legends.",
+  "source": "https://starwars.fandom.com/wiki/Ord_Trasi/Legends"
+ },
+ {
+  "n": "Pho Ph'eah",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Mountainous Outer Rim world in the Kalamith sector on the Hydian Way; homeworld of the blue-furred, four-armed Pho Ph'eahians, exporters of hyperdrives and farm technology.",
+  "finding": "Audit-30: the Legends page says the world was far from its star but geothermal heat 'kept it warm', not cool, is 'Located along the Hydian Way in the Outer Rim' in the Kalamith sector, never mentions Toprawa, and cites The Essential Atlas for the Hydian Way location. Removed 'Cool' and 'near Toprawa'. (URL is a proxy mirror of the Fandom Legends page.) (Read through a mirror of the Fandom page, sivegame.netlify.app, because Fandom itself would not load; the cited source is the Fandom page.)",
+  "source": "https://starwars.fandom.com/wiki/Pho_Ph%27eah/Legends"
+ },
+ {
+  "n": "Roon",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Outer Rim hyperlane-nexus world of the Spice Triangle, visited by See-Threepio and Artoo-Detoo in Star Wars: Droids.",
+  "finding": "Audit-30: Roon page: 'a celestial object situated in the Outer Rim Territories', a hyperlane nexus of the Spice Triangle, debuted in Droids episode 'Tail of the Roon Comets'; it never calls Roon a frontier world. Replaced 'frontier world' with what the page says.",
+  "source": "https://starwars.archivum.wiki/article/roon"
+ },
+ {
+  "n": "Selonia",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "PARTLY",
+  "newWorks": [
+   "Ambush at Corellia (mentioned)",
+   "Assault at Selonia",
+   "Showdown at Centerpoint"
+  ],
+  "finding": "Audit-30: Selonia page says the first Legends mention of Selonia is in Ambush at Corellia; Corellian system Legends page names Selonia among the five inhabited worlds 'collectively referred to as the Five Brothers'; Assault at Selonia's publisher summary has Han escape 'to Selonia'. Annotated Ambush at Corellia as mention-only.",
+  "source": "https://starwars.archivum.wiki/article/Selonia"
+ },
+ {
+  "n": "Sibensko",
+  "cont": "canon",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Water world in the Expansion Region whose undersea complex served as the base of the Amaxine warriors, who were linked to Rinnrivin Di's cartel.",
+  "finding": "Audit-30: Sibensko complex page: the structure existed 'under the sea' and was 'the central base of operations' of the Amaxine warriors; Rinnrivin Di's cartel is only linked through financial data. Reworded so the complex is the Amaxine base, linked to the cartel.",
+  "source": "https://starwars.archivum.wiki/article/Sibensko_complex"
+ },
+ {
+  "n": "Xagobah",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "UNVERIFIED",
+  "newNote": "Fungal forest world of the Xamster, seized by the Techno Union in 19 BBY, where Boba Fett escaped Wat Tambor's citadel Mazariyan during the Clone Wars.",
+  "finding": "Audit-30: Mazariyan page says 'Boba Fett escaped the fortress in 19 BBY' and that ARC troopers sent to infiltrate it were detected; it does not say Fett infiltrated it. Reworded to 'escaped'.",
+  "source": "https://starwars.archivum.wiki/article/mazariyan"
+ },
+ {
+  "n": "Yabol Opa",
+  "cont": "both",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Colonies world on the Perlemian Trade Route; in Legends its university had spread across the entire planet by 22 BBY and it sided with Alsakan against Coruscant.",
+  "finding": "Audit-30: Yabol Opa page (canon article) says the planet-wide university originated in Legends and covered the whole surface by 22 BBY, cites The Essential Atlas as Legends source; Alsakan not mentioned there. Labelled the Legends facts.",
+  "source": "https://starwars.fandom.com/wiki/Yabol_Opa"
+ },
+ {
+  "n": "Zeltros",
+  "cont": "legends",
+  "noteVerdict": "TRUE",
+  "worksVerdict": "PARTLY",
+  "newWorks": [
+   "Star Wars (1977 Marvel comics run) (mentioned)",
+   "Legacy Era Campaign Guide"
+  ],
+  "finding": "Audit-30: Zeltros page says Star Wars (1977 Marvel) 73 is where the planet was 'first referenced' (a mention); Zeltron Legends page: skin 'from pale pink to deep red', homeworld a luxury 'party planet'. Annotated the Marvel citation as mention-only.",
+  "source": "https://starwars.archivum.wiki/article/zeltros"
+ },
+ {
+  "n": "Socorro",
+  "cont": "canon",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Lando Calrissian's homeworld; an Outer Rim world in the Gold system near asteroid belts rich in doonium ore, and a shadowport on Maz Kanata's smuggling map.",
+  "finding": "Audit-30: Socorro page: Lando's original homeworld, Outer Rim in the Gold system, 'asteroid belts rich in doonium ore', shadowport on Maz Kanata's map in the Smuggler's Guide; no mining on the planet is stated. Replaced 'mining world'.",
+  "source": "https://starwars.archivum.wiki/article/socorro"
+ },
+ {
+  "n": "Sriluur",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "PARTLY",
+  "newNote": "Arid homeworld of the Weequay, in the Tharin sector of the Outer Rim and historically considered part of Hutt Space.",
+  "finding": "Audit-30: Sriluur Legends page: Tharin sector of the Outer Rim, deep in the Kreetan Narrows, 'historically considered part of Hutt Space', arid world of deserts, volcanoes and acidic seas; no 'edge of Hutt Space'. Reworded.",
+  "source": "https://starwars.fandom.com/wiki/Sriluur/Legends"
+ },
+ {
+  "n": "Trask",
+  "cont": "canon",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "OK",
+  "newNote": "Ocean moon of the gas giant Kol Iben, one system away from Tatooine; a black market port town of Quarren fishermen visited by Bo-Katan's Nite Owls.",
+  "finding": "Audit-30: Kol Iben system page: 'located one system away from the Tatoo system in the Arkanis sector', so not one sector over; Trask page: a 'black market port' town with Quarren fishermen, Bo-Katan's Nite Owls encountered there. Corrected both.",
+  "source": "https://starwars.fandom.com/wiki/Kol_Iben_system"
+ },
+ {
+  "n": "Ukio",
+  "cont": "legends",
+  "noteVerdict": "PARTLY",
+  "worksVerdict": "PARTLY",
+  "newNote": "Major Abrion sector agriworld that Grand Admiral Thrawn forced to surrender in 9 ABY with a cloaked-ship deception that destroyed two of its air bases.",
+  "finding": "Audit-30: Battle at Ukio page: 9 ABY, Thrawn's shield bombardment plus two cloaked cruisers that destroyed two air bases and made the Ukians surrender; it does not say the world was taken almost undamaged; The Last Command first appearance. Reworded.",
+  "source": "https://starwars.archivum.wiki/article/Battle_at_Ukio"
+ }
+]
