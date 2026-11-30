@@ -6,7 +6,7 @@
   "status": "PUBLISHED 2026-09-01; still uncatalogued - timeline sources CONFLICT",
   "k": "novel",
   "cont": "canon",
-  "note": "Middle-grade horror (240 pp, ages 8-12), Lucasfilm genre initiative. Bia, on Coruscant, is hunted by Darth Vader after her mother - an Imperial supply coordination specialist secretly aiding the Rebellion - goes missing. Audiobook exists at release: 5h16m, Jorjeana Marie and Marc Thompson, Listening Library (Audible ASIN B0GWTCWFZN); flag will be orig once catalogued. TIMELINE UNRESOLVED as of 2026-09-08, one week after publication, and this is Alex's call, not the archive's. starwarsbooks.info publishes '19 BBY - 4 ABY' under the era label 'Reign of the Empire', and vulkk's review card also says Reign of the Empire - but that span runs 15 years past the end of this archive's Reign of the Empire band (19-5 BBY), so it reads as a whole-Imperial-era placeholder rather than a placement. The HoloFiles reviewer, the only source derived from READING the book rather than a database default, places it 'sometime after A New Hope and before Vader's death in Return of the Jedi' - that is 0-4 ABY, i.e. Age of Rebellion - and adds that the ambiguity is deliberate, the novel being self-contained. Star Wars News Net and Penguin Random House give no year at all. Wookieepedia 402d on every attempt across two sessions. DO NOT split the difference: entry-apply keys era membership on the FIRST year in a span, so filing '19 BBY-4 ABY' would silently pass into Reign of the Empire and place a possibly-post-Yavin story fifteen years too early. Options when Alex decides: (a) Age of Rebellion at a hedged '0-4 ABY' on the HoloFiles reading; (b) Reign of the Empire if a source pins it pre-Yavin; (c) keep waiting for Wookieepedia. UPDATE 2026-11-30 (audit-30): two more sources now lean Age of Rebellion: Wikipedia's List of Star Wars books gives c. 1 ABY and youtini 0 ABY; starwarsbooks.info and tlbranson still give the 19 BBY-4 ABY span. Wookieepedia still could not be read. Still Alex's call; option (a) is now the better supported.",
+  "note": "Middle-grade horror (240 pp, ages 8-12), Lucasfilm genre initiative. Bia, on Coruscant, is hunted by Darth Vader after her mother - an Imperial supply coordination specialist secretly aiding the Rebellion - goes missing. Audiobook exists at release: 5h16m, Jorjeana Marie and Marc Thompson, Listening Library (Audible ASIN B0GWTCWFZN); flag will be orig once catalogued. TIMELINE UNRESOLVED as of 2026-09-08, one week after publication, and this is Alex's call, not the archive's. starwarsbooks.info publishes '19 BBY - 4 ABY' under the era label 'Reign of the Empire', and vulkk's review card also says Reign of the Empire - but that span runs 15 years past the end of this archive's Reign of the Empire band (19-5 BBY), so it reads as a whole-Imperial-era placeholder rather than a placement. The HoloFiles reviewer, the only source derived from READING the book rather than a database default, places it 'sometime after A New Hope and before Vader's death in Return of the Jedi' - that is 0-4 ABY, i.e. Age of Rebellion - and adds that the ambiguity is deliberate, the novel being self-contained. Star Wars News Net and Penguin Random House give no year at all. Wookieepedia 402d on every attempt across two sessions. DO NOT split the difference: entry-apply keys era membership on the FIRST year in a span, so filing '19 BBY-4 ABY' would silently pass into Reign of the Empire and place a possibly-post-Yavin story fifteen years too early. Options when Alex decides: (a) Age of Rebellion at a hedged '0-4 ABY' on the HoloFiles reading; (b) Reign of the Empire if a source pins it pre-Yavin; (c) keep waiting for Wookieepedia. UPDATE 2026-11-30 (audit-30): two more sources now lean Age of Rebellion: Wikipedia's List of Star Wars books gives c. 1 ABY and youtini 0 ABY; starwarsbooks.info and tlbranson still give the 19 BBY-4 ABY span. Wookieepedia still could not be read. Still Alex's call; option (a) is now the better supported. AUDIT-31 (2026-11-30): youtini still gives 0 ABY; the archivum page is still a placeholder; PRH gives no year.",
   "srcs": [
    "https://www.penguinrandomhouse.com/books/813448/hiding-from-the-dark-a-star-wars-horror-novel-by-kiersten-white/",
    "https://starwarsbooks.info/hiding-from-the-dark/",
@@ -27,29 +27,6 @@
   "srcs": [
    "https://spacewizardbooks.substack.com/p/all-the-new-star-wars-books-revealed",
    "https://www.penguin.co.uk/books/486051/star-wars-twin-crossroads-by-revis-beth/9781804968666"
-  ]
- },
- {
-  "t": "Legacy (Madeleine Roux, 2026)",
-  "author": "Madeleine Roux",
-  "published": "2026-07-28",
-  "status": "PUBLISHED; uncatalogued (released before the September backup but never staged)",
-  "k": "novel",
-  "cont": "canon",
-  "note": "Canon novel by Madeleine Roux, 28 July 2026 per Wikipedia's List of Star Wars books. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. Research its in-universe year, synopsis and audiobook before cataloguing; the title alone collides with the Legends Legacy era and comics.",
-  "srcs": [
-   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
-  ]
- },
- {
-  "t": "The Fall of Kylo Ren",
-  "published": "2026-08-12",
-  "status": "PUBLISHED; uncatalogued (released before the September backup but never staged)",
-  "k": "comic",
-  "cont": "canon",
-  "note": "Canon release of 12 August 2026 per the audit-30 sweep. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. Confirm format (comic or novel), author and in-universe year; it presumably follows the catalogued The Rise of Kylo Ren (28 ABY).",
-  "srcs": [
-   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
   ]
  },
  {
@@ -88,41 +65,6 @@
    "https://wearesecretmode.com/news/star-wars-galactic-racer-release-date",
    "https://gameinformer.com/review/star-wars-galactic-racer/very-fast-very-dangerous-and-very-good",
    "https://www.space.com/entertainment/space-games/star-wars-galactic-racer-release-date-trailers-gameplay-and-everything-we-know-about-the-return-of-podracing"
-  ]
- },
- {
-  "t": "Rogue One: Chirrut & Baze",
-  "published": "2026-10-14",
-  "status": "PUBLISHED per announcement; unconfirmed",
-  "k": "comic",
-  "cont": "canon",
-  "note": "Marvel one-shot, 14 October 2026, Rogue One era. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet.",
-  "srcs": [
-   "https://www.laughingplace.com/disney-entertainment/everything-announced-lucasfilm-publishing-sdcc-2026/",
-   "https://vulkk.com/2026/10/31/new-darth-vader-comic-one-off-the-simpsons-mock-disney-star-wars-weekly-news/"
-  ]
- },
- {
-  "t": "Rogue One: Darth Vader",
-  "published": "2026-10-28",
-  "status": "PUBLISHED per announcement; unconfirmed",
-  "k": "comic",
-  "cont": "canon",
-  "note": "Marvel one-shot, 28 October 2026, Rogue One era. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet.",
-  "srcs": [
-   "https://vulkk.com/2026/10/31/new-darth-vader-comic-one-off-the-simpsons-mock-disney-star-wars-weekly-news/"
-  ]
- },
- {
-  "t": "Star Wars: The Bad Batch - Rogue Agents",
-  "published": "2026-11-03",
-  "status": "PUBLISHED per announcement; unconfirmed",
-  "k": "comic",
-  "cont": "canon",
-  "note": "Dark Horse trade paperback collecting issues 1-4, 3 November 2026, Clone Wars era. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. Check whether the single issues came out earlier and should date the row.",
-  "srcs": [
-   "https://www.laughingplace.com/disney-entertainment/everything-announced-lucasfilm-publishing-sdcc-2026/",
-   "https://www.comicsbeat.com/sdcc-26-every-star-wars-book-announced-by-lucasfilm-publishing/"
   ]
  },
  {

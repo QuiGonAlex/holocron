@@ -25,7 +25,7 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
 
 - `index.html` — the engine (vanilla JS), loads seven data files. Nine views:
   Timeline, Series, A–Z, Paths, Gauntlet, Flow, Map, Audiobooks, Sourcebooks.
-- `data.js` — the catalogue, **535 entries** (366 Legends / 169 Canon).
+- `data.js` — the catalogue, **539 entries** (366 Legends / 173 Canon).
 - `paths.js` — 20 curated journeys, 195 annotated stops. **The heart**, and
   as of audit-24 fully audited (17 defects) and gated by `path-apply.js`.
 - `flow.js` — 22 saga nodes, the continuity map; every entry sits in exactly one node (test 24).
@@ -38,7 +38,7 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
   design.
 - `quizzes.js` — 354 banks, 3,540 questions. Longest-choice exploit scores
   24.0% (chance 25); 296 sibling-answer stem leaks measured, not gated.
-- `data/audio-evidence.json` — the URL behind every audio flag; 1 entry of 535
+- `data/audio-evidence.json` — the URL behind every audio flag; 1 entry of 539
   still unverified. Three `aeta` expiries remain (the original-trilogy novelizations,
   2027-02-02); verify fails on purpose when one passes unreviewed.
 - `data/forthcoming.json` — what to catalogue next and everything needed to do
@@ -368,6 +368,30 @@ permission prompts went unanswered (see below).
   two canon books from before the September backup that were never
   staged (Legacy by Madeleine Roux, The Fall of Kylo Ren). Each says its
   fields are unresearched.
+
+## Audit-31: catalogue the autumn releases (2026-11-30)
+
+Two Sonnet agents researched the staged releases under
+`data/audit-31/BRIEF.md`; every proposal hand-checked.
+
+- **Catalogued (539 entries):** The Fall of Kylo Ren (Marvel, 5 issues,
+  34–35 ABY), Rogue One: Chirrut & Baze and Rogue One: Darth Vader
+  (Marvel one-shots, 1 BBY), The Bad Batch: Rogue Agents (Dark Horse,
+  20 BBY). The agent filed the one-shots under Reign of the Empire,
+  youtini's era scheme; at 1 BBY they belong in this archive's Age of
+  Rebellion (5 BBY–4 ABY). Years for the one-shots and Rogue Agents rest
+  on youtini (plus jedi-bibliothek for Chirrut & Baze).
+- **Not catalogued, staged with findings:** Galactic Racer (no source
+  gives a year; the developers avoid one), Smugglers & Scoundrels
+  (Papercutz; three release dates in sources), Galactic Tales of Terror
+  (a reprint omnibus of three Cavan Scott anthologies that are not
+  themselves catalogued; decision for Alex). The Marvel Book of Boba
+  Fett is an adaptation and was dropped.
+- **Lesson: a staged record was already catalogued.** Roux's Legacy has
+  been `c-legacy` all along. The audit-30 sweep listed it as missing;
+  test 25 then flagged the clash, and renaming the record to dodge the
+  Legends comics also dodged the canon entry. When test 25 fires, check
+  BOTH editions before renaming.
 
 ## Next, in priority order
 
