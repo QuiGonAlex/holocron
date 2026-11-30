@@ -400,7 +400,7 @@ permission prompts went unanswered (see below).
    IDW *Star Wars Adventures* (canon, filed like *Forces of Destiny*: Age
    of Rebellion, year a dash, since each story is dated on its own); Tibrin
    and Marquinn now cite issues #4-5 and #14.
-6. **Grow `test/run.js`** past 39 toward the lost 66.
+6. **Grow `test/run.js`** past 41 toward the lost 66.
 7. **User progress** — `user-data.js` is still a stub; Alex can export his
    real one from the app if his browser still holds it.
 8. **`aeta` expiries**: the X-Wing pair and Choices of One are done (Choices

@@ -389,5 +389,25 @@ ok('atlas layer populated',(G.atlas||[]).length>6000,(G.atlas||[]).length+' syst
   ok('catalogue, shelf and gazetteer ids are unique',bad.length===0,bad.slice(0,4).join('; '));
 }
 
+/* 31. A reading path belongs to one edition, and every stop must be an entry in
+   THAT edition. Test 20 only checks that the id exists somewhere; a canon path
+   that pointed at a Legends id would render nothing for that stop. */
+{
+  const ids={};(D.editions||[]).forEach(ed=>{ids[ed.key]=new Set();ed.eras.forEach(e=>e.items.forEach(it=>ids[ed.key].add(it.id)));});
+  const bad=[];
+  Object.entries(P).forEach(([k,list])=>(list||[]).forEach(p=>p.stops.forEach(st=>{
+    if(!ids[k]||!ids[k].has(st.id))bad.push(k+'/'+p.id+': '+st.id);})));
+  ok('every path stop is an entry of the path\'s own edition',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+/* 32. Synopses are written to 90-210 characters. 53 older ones run long; that
+   is a known backlog, not a licence. This is a ratchet: the count may fall,
+   never rise. Lower the ceiling whenever the backlog shrinks. */
+{
+  const CEILING=53;let over=0;
+  (D.editions||[]).forEach(ed=>ed.eras.forEach(e=>e.items.forEach(it=>{if((it.syn||'').length>210)over++;})));
+  ok('over-long synopses do not exceed '+CEILING,over<=CEILING,over+' over 210 characters');
+}
+
 console.log('\n'+pass+' passed, '+fail+' failed');
 process.exit(fail?1:0);
