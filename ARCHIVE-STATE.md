@@ -11,13 +11,13 @@ thorough and complete without regard to how long it takes. If a past decision
 recorded in commit messages or state docs was deliberate, do not undo it
 without flagging it.
 
-**Remote: `QuiGonAlex/holocron` (private) on GitHub**, pushed 2026-11-30 with the full history. Push after every commit; the remote is now the best copy, and the bundles and Project backups are the fallback. The best copy is the **verified git bundle delivered
-to Alex** (currently `sw-archive-2026-09-08-4c4477a.bundle`, sha256 9a5a135…);
-`npm run package` builds and *clone-tests* a fresh one — deliver it after every
-substantial run, because a bundle that only ever existed in one chat session
-dies with that chat, which is exactly how the audit-22 history was lost when
-reclaim #9 took the container. The `claude/backup/*` mirrors in this Project
-are the fallback; `claude/RECOVERY.md` is the procedure. **History before
+**Remote: `QuiGonAlex/holocron` (private) on GitHub**, pushed 2026-11-30
+with the full history, and the site is served by GitHub Pages from `main`.
+Push after every commit: the remote is now the best copy. A clone-tested
+bundle from `npm run package` and the `claude/backup/*` mirrors in this
+Project are the fallbacks (a bundle that only ever existed in one chat
+session dies with that chat, which is how the audit-22 history was lost);
+`claude/RECOVERY.md` is the procedure. **History before
 2026-09-01 is gone** — the tree was rebuilt from mirrors and re-rooted; the
 reasoning from audits 1–22 survives only in the state docs' distilled rules.
 
@@ -39,8 +39,8 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
 - `quizzes.js` — 354 banks, 3,540 questions. Longest-choice exploit scores
   24.0% (chance 25); 296 sibling-answer stem leaks measured, not gated.
 - `data/audio-evidence.json` — the URL behind every audio flag; 1 entry of 534
-  still unverified. Six `aeta` expiries (2026-11-10/24, 2027-02-02) will fail
-  verify on purpose when they pass.
+  still unverified. Three `aeta` expiries remain (the original-trilogy novelizations,
+  2027-02-02); verify fails on purpose when one passes unreviewed.
 - `data/forthcoming.json` — what to catalogue next and everything needed to do
   it: **Hiding from the Dark is PUBLISHED (2026-09-01) but uncatalogued —
   the trackers and the one reviewer who read it disagree about its era**;
