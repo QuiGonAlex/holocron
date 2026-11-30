@@ -321,5 +321,73 @@ ok('atlas layer populated',(G.atlas||[]).length>6000,(G.atlas||[]).length+' syst
   ok('no forthcoming record is already catalogued',dup.length===0,dup.join(', '));
 }
 
+/* 26. The site is served from a subpath (GitHub Pages: /holocron/). A root-
+   absolute URL ("/data.js") works on a local server and 404s there, so every
+   path the shell loads must be relative, and every file the service worker
+   precaches must exist, or its install silently caches a 404. */
+{
+  const bad=[];
+  const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+  (html.match(/\b(?:src|href)="\/(?!\/)[^"]*"/g)||[]).forEach(m=>bad.push('index.html '+m));
+  const sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');
+  const shell=(/var SHELL\s*=\s*\[([\s\S]*?)\]/.exec(sw)||[])[1];
+  if(!shell)bad.push('sw.js: SHELL list not found');
+  else (shell.match(/["']([^"']+)["']/g)||[]).map(s=>s.slice(1,-1)).forEach(u=>{
+    if(/^\//.test(u)&&!/^\/\//.test(u))bad.push('sw.js root-absolute '+u);
+    const f=u.replace(/^\.\//,'');
+    if(f&&!/^https?:/.test(f)&&!fs.existsSync(path.join(root,f)))bad.push('sw.js precaches missing '+u);});
+  const man=JSON.parse(fs.readFileSync(path.join(root,'manifest.webmanifest'),'utf8'));
+  [man.start_url,man.scope].concat((man.icons||[]).map(i=>i.src)).forEach(u=>{
+    if(/^\//.test(String(u)))bad.push('manifest root-absolute '+u);});
+  (man.icons||[]).forEach(i=>{if(!fs.existsSync(path.join(root,i.src)))bad.push('manifest icon missing '+i.src);});
+  ok('every shell path is relative and every precached file exists',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+/* 27. Every audio status the archive asserts has its evidence record, and every
+   evidence record belongs to a catalogue entry. A flag without evidence is an
+   unsourced claim; evidence without an entry is a record nobody will see. */
+{
+  const ev=JSON.parse(fs.readFileSync(path.join(root,'data/audio-evidence.json'),'utf8'));
+  const evIds=new Set(ev.map(e=>e.id));
+  const items=[];(D.editions||[]).forEach(ed=>ed.eras.forEach(e=>e.items.forEach(it=>items.push(it))));
+  const ids=new Set(items.map(i=>i.id));
+  const noEv=items.filter(i=>i.audio&&i.audio!=='na'&&i.audio!=='unverified'&&!evIds.has(i.id)).map(i=>i.id);
+  const orphan=[...evIds].filter(id=>!ids.has(id));
+  ok('every audio status has evidence, and all evidence is attached',noEv.length===0&&orphan.length===0,
+    (noEv.length?'no evidence: '+noEv.slice(0,3).join(', '):'')+(orphan.length?' orphan evidence: '+orphan.slice(0,3).join(', '):''));
+}
+
+/* 28. A reading path never lists the same stop twice. */
+{
+  const bad=[];
+  Object.values(P).forEach(list=>(list||[]).forEach(p=>{
+    const seen=new Set();p.stops.forEach(st=>{if(seen.has(st.id))bad.push(p.id+': '+st.id);seen.add(st.id);});}));
+  ok('no reading path repeats a stop',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+/* 29. The shelf's per-line counts and spans are derived; if a book is added by
+   hand rather than through source-apply they go stale and the Sourcebooks
+   chips lie. */
+{
+  const bad=[];
+  (S.lines||[]).forEach(l=>{
+    const books=(S.books||[]).filter(b=>b.line===l.id);
+    if(books.length!==l.count)bad.push(l.id+' says '+l.count+', holds '+books.length);
+    if(books.length){const ys=books.map(b=>b.year),lo=Math.min(...ys),hi=Math.max(...ys);
+      const want=lo===hi?String(lo):lo+'–'+hi;if(l.span!==want)bad.push(l.id+' span '+l.span+' vs '+want);}});
+  const orphan=(S.books||[]).filter(b=>!(S.lines||[]).some(l=>l.id===b.line)).map(b=>b.id);
+  if(orphan.length)bad.push('books on no line: '+orphan.slice(0,3).join(', '));
+  ok('sourcebook line counts and spans match the shelf',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+/* 30. Ids are unique where they are keys: catalogue entries, sourcebooks, and
+   gazetteer places. A duplicate id makes two rows share one checkbox. */
+{
+  const dup=(arr,label)=>{const s=new Set(),d=[];arr.forEach(x=>{if(s.has(x))d.push(label+' '+x);s.add(x);});return d;};
+  const items=[];(D.editions||[]).forEach(ed=>ed.eras.forEach(e=>e.items.forEach(it=>items.push(it.id))));
+  const bad=[].concat(dup(items,'entry'),dup((S.books||[]).map(b=>b.id),'book'),dup((G.places||[]).map(p=>p.id),'place'));
+  ok('catalogue, shelf and gazetteer ids are unique',bad.length===0,bad.slice(0,4).join('; '));
+}
+
 console.log('\n'+pass+' passed, '+fail+' failed');
 process.exit(fail?1:0);

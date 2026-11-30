@@ -368,7 +368,7 @@ argue"); those are listed per batch in `data/audit-29/*/weak.json`.
    histories, not into the timeline as the old note guessed (new
    `scripts/source-add.js`, gated through source-apply). Still missing:
    an IDW *Star Wars Adventures* row (Tibrin, Marquinn).
-6. **Grow `test/run.js`** past 34 toward the lost 66.
+6. **Grow `test/run.js`** past 39 toward the lost 66.
 7. **User progress** — `user-data.js` is still a stub; Alex can export his
    real one from the app if his browser still holds it.
 8. **`aeta` expiries**: the X-Wing pair and Choices of One are done (Choices
