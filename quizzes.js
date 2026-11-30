@@ -8515,7 +8515,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Which Imperial official, playing both sides, helps the Rogues from inside the bureaucracy?",
+   "q": "Which former Black Sun leader, freed from the Kessel spice mines, helps the Rogues divert Imperial attention before the Coruscant infiltration?",
    "c": [
     "Fliry Vorru, the freed ex-Moff",
     "General Derricote, the scientist",
@@ -10364,7 +10364,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which two Jedi recover stranded scholars from the slashrat-infested dig on Bimmiel?",
+   "q": "Which two Jedi recover stranded scholars from a slashrat-infested dig on an Outer Rim world?",
    "c": [
     "Corran Horn and Ganner Rhysode",
     "Kyp Durron and Wurth Skidder",
@@ -10386,12 +10386,12 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Which Caamasi senator chooses to go among the enemy as a voice of peace?",
+   "q": "Which arrogant Jedi Knight is sent with Corran Horn to recover the missing scientists?",
    "c": [
-    "Elegos A'Kla",
-    "Borsk Fey'lya",
-    "Cal Omas",
-    "Triebakk"
+    "Ganner Rhysode",
+    "Kyp Durron",
+    "Kam Solusar",
+    "Tahiri Veila"
    ],
    "a": 0
   },
@@ -10408,12 +10408,12 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "What does Corran insist his strike teams practice that chafes younger Jedi?",
+   "q": "On which Outer Rim world does Corran Horn barely defeat two Yuuzhan Vong warriors while rescuing missing students?",
    "c": [
-    "Fighting as soldiers",
-    "Total pacifism",
-    "Meditation before every sortie",
-    "Fighting blindfolded"
+    "Bimmiel",
+    "Garqi",
+    "Ithor",
+    "Dantooine"
    ],
    "a": 0
   },
@@ -12437,7 +12437,7 @@ window.SWQUIZ = {
    "d": 5,
    "q": "What grim economy governs the refugee settlements?",
    "c": [
-    "Corrupt administration selling safety while the sky fills with enemies",
+    "Homes granted in exchange for labor restoring the poisoned world",
     "Bounty payments for informers, with settlers selling each other's names",
     "Ration credits held by the Jedi relief mission, which decides who eats",
     "Yuuzhan Vong tithes of living captives, taken in exchange for a truce"
@@ -17240,12 +17240,12 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Which starship, also called the Sith Infiltrator, was Darth Maul's personal ship?",
+   "q": "Which mysterious figure in the novel is secretly allied with Darth Sidious?",
    "c": [
-    "Scimitar",
-    "Nightbrother",
-    "Bloodfin",
-    "Scythe"
+    "Havac",
+    "Darth Tyranus",
+    "Bib Fortuna",
+    "Lorn Pavan"
    ],
    "a": 0
   },
@@ -18630,12 +18630,12 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "Which architect of the station reappears from earlier novels?",
+   "q": "Which political prisoner is conscripted to design interior spaces aboard the Death Star?",
    "c": [
-    "Bevel Lemelisk",
+    "Teela Kaarz",
+    "Qwi Xux",
     "Galen Erso",
-    "Raith Sienar",
-    "Qwi Xux"
+    "Nova Staath"
    ],
    "a": 0
   },
@@ -20040,12 +20040,12 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "What blade does Luke use as the Emperor's apprentice?",
+   "q": "What color are the blades Luke and Palpatine wield in their duel on Byss?",
    "c": [
-    "A red-bladed lightsaber, taken up as part of the ruse",
-    "A double-bladed saber, secretly forged for him deep on Byss",
-    "A lightwhip, coiled and cruel as Vader's own weapon",
-    "Vader's own blade, salvaged from the funeral pyre"
+    "Both wield blue blades",
+    "Luke red, Palpatine blue",
+    "Both wield red blades",
+    "Luke green, Palpatine red"
    ],
    "a": 0
   },
@@ -23132,12 +23132,12 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which Force technique does Jacen use to witness the past?",
+   "q": "Whom does Jacen mentally torture into a coma to learn why his daughter's death was ordered?",
    "c": [
-    "Flow-walking",
-    "Battle meditation",
-    "Psychometry",
-    "Force healing"
+    "Ta'a Chume",
+    "Tenel Ka",
+    "Lomi Plo",
+    "UnuThul"
    ],
    "a": 0
   },
@@ -33370,7 +33370,7 @@ window.SWQUIZ = {
    "d": 5,
    "q": "What does the hidden city turn out to involve?",
    "c": [
-    "Ancient secrets the Path would rather stayed buried",
+    "The Katikoot, bat-like folk bound to Gloam's curse",
     "A Nihil staging base dug in beneath the surface",
     "A Sith academy left standing after the Great Sith War",
     "A superweapon the Republic means to claim"

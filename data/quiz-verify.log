@@ -864,3 +864,61 @@ cloakdeception[8]  NOT_STANDALONE
     Fandom Scimitar: Darth Maul's personal ship, also the Sith Infiltrator, so the answer is true. But TV Tropes says Maul does not appear in Cloak of Deception (benched by Sidious) and the novel's plot summaries name no Maul ship, so the stem in this bank reads as being about the novel. Reworded to stand alone as lore.
     https://starwars.fandom.com/wiki/Scimitar
 2026-11-19 audit-29 reviewer  fotjbacklash[7]  rewrite named sibling answers (Vestara Khai, Dathomir); reworded
+hrquesthidden[8]  WRONG
+    c: Ancient secrets the Path would rather stayed buried | A Nihil staging base dug in beneath the surface | A Sith academy left standing after the Great Sith War | A superweapon the Republic means to claim
+    -> The Katikoot, bat-like folk bound to Gloam's curse | A Nihil staging base dug in beneath the surface | A Sith academy left standing after the Great Sith War | A superweapon the Republic means to claim   (answer slot 0)
+    No fetched page ties the hidden city to the Path. Publisher text only says the answers lie in a hidden city beneath Gloam; Mynock Manor places the hidden city on Aubadas as the home of the bat-like Katikoot, whose troubled society is tied to a curse from sister planet Gloam; StarWars News Net says Gloam's mined ore released toxic bacteria that turn the Katikoot zombie-like, and the Path is 'mostly absent'. Keyed answer replaced with what the sources do support. Caveat: sources disagree on whether the city is under Gloam or Aubadas.
+    https://mynockmanor.com/review-high-republic-quest-for-the-hidden-city/
+balancepoint[9]  WRONG
+    c: Corrupt administration selling safety while the sky fills with enemies | Bounty payments for informers, with settlers selling each other's names | Ration credits held by the Jedi relief mission, which decides who eats | Yuuzhan Vong tithes of living captives, taken in exchange for a truce
+    -> Homes granted in exchange for labor restoring the poisoned world | Bounty payments for informers, with settlers selling each other's names | Ration credits held by the Jedi relief mission, which decides who eats | Yuuzhan Vong tithes of living captives, taken in exchange for a truce   (answer slot 0)
+    Penguin Random House description and the Fandom summary: refugees fleeing the Yuuzhan Vong are allowed to settle on Duro in return for helping restore the planet to health, under Leia's supervision. Nothing about a corrupt administration selling safety. Key replaced with the documented arrangement; the other three distractors are unchanged and unsupported.
+    https://starwars.fandom.com/wiki/The_New_Jedi_Order:_Balance_Point
+deathstar[2]  FALSE_STEM
+    q: Which architect of the station reappears from earlier novels?
+    -> Which political prisoner is conscripted to design interior spaces aboard the Death Star?
+    c: Bevel Lemelisk | Galen Erso | Raith Sienar | Qwi Xux
+    -> Teela Kaarz | Qwi Xux | Galen Erso | Nova Staath   (answer slot 0)
+    Archivum's Bevel Lemelisk page lists the 2007 Death Star novel as 'Mentioned only' (his appearances were Darksaber etc.), so he does not reappear in it. Fandom's Death Star (novel) page and TV Tropes name Teela Kaarz, a new political-prisoner architect who designs interior spaces. Stem rewritten around the verified architect.
+    https://starwars.fandom.com/wiki/Death_Star_(novel)
+darkempire[8]  WRONG
+    q: What blade does Luke use as the Emperor's apprentice?
+    -> What color are the blades Luke and Palpatine wield in their duel on Byss?
+    c: A red-bladed lightsaber, taken up as part of the ruse | A double-bladed saber, secretly forged for him deep on Byss | A lightwhip, coiled and cruel as Vader's own weapon | Vader's own blade, salvaged from the funeral pyre
+    -> Both wield blue blades | Luke red, Palpatine blue | Both wield red blades | Luke green, Palpatine red   (answer slot 0)
+    Archivum's Duel on Byss page: the duel happens after Luke has become Palpatine's apprentice and openly defied him; Luke ignites a lightsaber, Palpatine grabs one from the lab wall, and the page says both wielded blue blades, with no mention of a red blade or any double-bladed saber, lightwhip or Vader's saber. A 'red blade' reading found elsewhere is fiction or a different story (Marvel Star Wars #35/#96). Rewritten to the verified duel.
+    https://starwars.archivum.wiki/article/Duel_on_Byss
+cloakdeception[8]  NOT_STANDALONE
+    q: Which starship, also called the Sith Infiltrator, was Darth Maul's personal ship?
+    -> Which mysterious figure in the novel is secretly allied with Darth Sidious?
+    c: Scimitar | Nightbrother | Bloodfin | Scythe
+    -> Havac | Darth Tyranus | Bib Fortuna | Lorn Pavan   (answer slot 0)
+    TV Tropes states Darth Maul does not appear in Cloak of Deception (only set up in the novella Saboteur), and archivum's summary mentions neither Maul nor the Scimitar. Characters listed there include Sidious, Valorum, Qui-Gon, Obi-Wan, Cohl, Boiny, Rella, Nute Gunray and Havac, 'the mysterious figure secretly allied with Darth Sidious'. Replacement question is true of this book.
+    https://starwars.archivum.wiki/article/Cloak_of_Deception
+xwwedge[9]  FALSE_STEM
+    q: Which Imperial official, playing both sides, helps the Rogues from inside the bureaucracy?
+    -> Which former Black Sun leader, freed from the Kessel spice mines, helps the Rogues divert Imperial attention before the Coruscant infiltration?
+    Archivum's Fliry Vorru page: Rogue Squadron freed him 'to aid in their strategy to divert Imperial attention while they infiltrated Coruscant'; Wedge consented as a counterbalance to Zekka Thyne; he had been Grand Moff of the Corellian Oversector, then led Black Sun's remnants and worked the Kessel mines. Fandom adds he later plays Isard, Loor and the New Republic against each other. So he does help the Rogues, but he is a freed prisoner, not an Imperial official inside the bureaucracy; stem corrected, key kept.
+    https://starwars.archivum.wiki/article/Fliry_Vorru
+darktide1[6]  FALSE_STEM
+    q: Which Caamasi senator chooses to go among the enemy as a voice of peace?
+    -> Which arrogant Jedi Knight is sent with Corran Horn to recover the missing scientists?
+    c: Elegos A'Kla | Borsk Fey'lya | Cal Omas | Triebakk
+    -> Ganner Rhysode | Kyp Durron | Kam Solusar | Tahiri Veila   (answer slot 0)
+    Archivum's Ruin summary: A'Kla seeks peace by letting himself be captured to negotiate with Shedao Shai, who kills him (Ruin plot); Archivum's Onslaught summary never mentions A'Kla, and Archivum's Shedao Shai page says Shai's story, including his relationship with A'Kla, is carried by Ruin. Fandom/Wikipedia: Onslaught has Corran and the arrogant Ganner Rhysode sent to recover missing scientists/students. Replacement uses that.
+    https://starwars.archivum.wiki/article/the_new_jedi_order:_dark_tide_ii:_ruin
+darktide1[8]  FALSE_STEM
+    q: What does Corran insist his strike teams practice that chafes younger Jedi?
+    -> On which Outer Rim world does Corran Horn barely defeat two Yuuzhan Vong warriors while rescuing missing students?
+    c: Fighting as soldiers | Total pacifism | Meditation before every sortie | Fighting blindfolded
+    -> Bimmiel | Garqi | Ithor | Dantooine   (answer slot 0)
+    Corran leading a strike team (Jacen, Ganner, Noghri commandos) to Garqi is a Ruin event per Archivum's Ruin summary; the Onslaught summary has Corran only on the Bimmiel recon with Ganner, where he barely defeats two Vong warriors. No page has Corran drilling strike teams to fight as soldiers in Onslaught. Replaced with the verified Onslaught scene.
+    https://starwars.archivum.wiki/article/the_new_jedi_order:_dark_tide_i:_onslaught
+unseenqueen[4]  FALSE_STEM
+    q: Which Force technique does Jacen use to witness the past?
+    -> Whom does Jacen mentally torture into a coma to learn why his daughter's death was ordered?
+    c: Flow-walking | Battle meditation | Psychometry | Force healing
+    -> Ta'a Chume | Tenel Ka | Lomi Plo | UnuThul   (answer slot 0)
+    Archivum's Flow-walking page lists The Joiner King as first appearance and does not list The Unseen Queen among appearances; Archivum's Unseen Queen summary has no flow-walking and says Jacen has an apocalyptic vision, mentally tortures Ta'a Chume (leaving her in a coma) to learn why she wanted his daughter dead, and leads a raid on a Chiss facility. Replaced with that verified event.
+    https://starwars.archivum.wiki/article/dark_nest_ii:_the_unseen_queen
+2026-11-30 audit-30 reviewer  darktide1[4]  stem no longer names Bimmiel, darktide1[8]'s new answer. Note: darktide1[4] and [6] now both test the Corran-Ganner Bimmiel recovery; accurate, redundant.

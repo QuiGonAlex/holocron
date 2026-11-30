@@ -1,0 +1,99 @@
+{
+ "hrquesthidden": {
+  "8": {
+   "c": [
+    "The Katikoot, bat-like folk bound to Gloam's curse",
+    "A Nihil staging base dug in beneath the surface",
+    "A Sith academy left standing after the Great Sith War",
+    "A superweapon the Republic means to claim"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "balancepoint": {
+  "9": {
+   "c": [
+    "Homes granted in exchange for labor restoring the poisoned world",
+    "Bounty payments for informers, with settlers selling each other's names",
+    "Ration credits held by the Jedi relief mission, which decides who eats",
+    "Yuuzhan Vong tithes of living captives, taken in exchange for a truce"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "deathstar": {
+  "2": {
+   "q": "Which political prisoner is conscripted to design interior spaces aboard the Death Star?",
+   "c": [
+    "Teela Kaarz",
+    "Qwi Xux",
+    "Galen Erso",
+    "Nova Staath"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "darkempire": {
+  "8": {
+   "q": "What color are the blades Luke and Palpatine wield in their duel on Byss?",
+   "c": [
+    "Both wield blue blades",
+    "Luke red, Palpatine blue",
+    "Both wield red blades",
+    "Luke green, Palpatine red"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "cloakdeception": {
+  "8": {
+   "q": "Which mysterious figure in the novel is secretly allied with Darth Sidious?",
+   "c": [
+    "Havac",
+    "Darth Tyranus",
+    "Bib Fortuna",
+    "Lorn Pavan"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "xwwedge": {
+  "9": {
+   "q": "Which former Black Sun leader, freed from the Kessel spice mines, helps the Rogues divert Imperial attention before the Coruscant infiltration?"
+  }
+ },
+ "darktide1": {
+  "6": {
+   "q": "Which arrogant Jedi Knight is sent with Corran Horn to recover the missing scientists?",
+   "c": [
+    "Ganner Rhysode",
+    "Kyp Durron",
+    "Kam Solusar",
+    "Tahiri Veila"
+   ],
+   "keepAnswerText": true
+  },
+  "8": {
+   "q": "On which Outer Rim world does Corran Horn barely defeat two Yuuzhan Vong warriors while rescuing missing students?",
+   "c": [
+    "Bimmiel",
+    "Garqi",
+    "Ithor",
+    "Dantooine"
+   ],
+   "keepAnswerText": true
+  }
+ },
+ "unseenqueen": {
+  "4": {
+   "q": "Whom does Jacen mentally torture into a coma to learn why his daughter's death was ordered?",
+   "c": [
+    "Ta'a Chume",
+    "Tenel Ka",
+    "Lomi Plo",
+    "UnuThul"
+   ],
+   "keepAnswerText": true
+  }
+ }
+}

@@ -1,0 +1,403 @@
+[
+ {
+  "qid": "hrquesthidden",
+  "works": [
+   "canon: The High Republic: Quest for the Hidden City (382 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "Which creed is quietly working against the young Jedi?",
+    "c": [
+     "The Path of the Open Hand",
+     "The Nihil",
+     "The Sith",
+     "The Trade Federation"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "No source puts the Path of the Open Hand in Quest for the Hidden City.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "d": 2,
+    "q": "What does the Path of the Open Hand believe about the Force?",
+    "c": [
+     "That no one should use it",
+     "That only they may use it",
+     "That it is a myth",
+     "That it is a machine"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Same: names the Path of the Open Hand.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does the hidden city turn out to involve?",
+    "c": [
+     "Ancient secrets the Path would rather stayed buried",
+     "A Nihil staging base dug in beneath the surface",
+     "A Sith academy left standing after the Great Sith War",
+     "A superweapon the Republic means to claim"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Publisher summary only says the answers lie in a hidden city under Gloam; 'the Path' unsupported.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "lastofthejedi",
+  "works": [
+   "legends: The Desperate Mission (18 BBY, novel)",
+   "legends: Dark Warning (18 BBY, novel)",
+   "legends: Underworld (18 BBY, novel)",
+   "legends: Death on Naboo (18 BBY, novel)",
+   "legends: A Tangled Web (18 BBY, novel)",
+   "legends: Return of the Dark Side (18 BBY, novel)",
+   "legends: Secret Weapon (18 BBY, novel)",
+   "legends: Against the Empire (18 BBY, novel)",
+   "legends: Master of Deception (18 BBY, novel)",
+   "legends: Reckoning (18 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 7,
+    "d": 4,
+    "q": "Which future Rebel leaders move in the background of the series?",
+    "c": [
+     "Bail Organa and Mon Mothma",
+     "Admiral Ackbar and Crix Madine",
+     "Wedge Antilles and Tycho Celchu",
+     "Jan Dodonna and Airen Cracken"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Mon Mothma not found in any Last of the Jedi book page.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "unioncomic",
+  "works": [
+   "legends: Union (19 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Who serves as best man?",
+    "c": [
+     "Lando Calrissian",
+     "Han Solo, an old friend",
+     "Wedge Antilles",
+     "Kyle Katarn, Jedi Knight"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "No page names Luke's best man; Han may be it.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "balancepoint",
+  "works": [
+   "legends: Balance Point (26 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What grim economy governs the refugee settlements?",
+    "c": [
+     "Corrupt administration selling safety while the sky fills with enemies",
+     "Bounty payments for informers, with settlers selling each other's names",
+     "Ration credits held by the Jedi relief mission, which decides who eats",
+     "Yuuzhan Vong tithes of living captives, taken in exchange for a truce"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "A Duro summary says refugees got homes in exchange for helping restore the planet, matching no option.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "riptide",
+  "works": [
+   "legends: Riptide (44 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "What question torments Jaden throughout?",
+    "c": [
+     "Whether he is a Jedi at all, or just a man with a saber",
+     "Whether Kyle Katarn was right to train him in the first place",
+     "Whether the Order should be rebuilt without Luke",
+     "Whether Relin's sacrifice on the Harbinger was wasted"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "TheForce.net frames Riptide's theme as identity and cloning.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "deathstar",
+  "works": [
+   "legends: Death Star (1–0 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 2,
+    "d": 2,
+    "q": "Which architect of the station reappears from earlier novels?",
+    "c": [
+     "Bevel Lemelisk",
+     "Galen Erso",
+     "Raith Sienar",
+     "Qwi Xux"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Archivum lists Bevel Lemelisk as mentioned only in the 2007 novel; reviews name Teela Kaarz as architect.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "darkempire",
+  "works": [
+   "legends: Dark Empire (10 ABY, comic)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What blade does Luke use as the Emperor's apprentice?",
+    "c": [
+     "A red-bladed lightsaber, taken up as part of the ruse",
+     "A double-bladed saber, secretly forged for him deep on Byss",
+     "A lightwhip, coiled and cruel as Vader's own weapon",
+     "Vader's own blade, salvaged from the funeral pyre"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Duel on Byss page says both used blue sabers; 'red-bladed' may be wrong.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "cloakdeception",
+  "works": [
+   "legends: Cloak of Deception (33 BBY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 8,
+    "d": 5,
+    "q": "Which starship, also called the Sith Infiltrator, was Darth Maul's personal ship?",
+    "c": [
+     "Scimitar",
+     "Nightbrother",
+     "Bloodfin",
+     "Scythe"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "TV Tropes says Maul does not appear in Cloak of Deception; question may belong to another bank.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "visionfuture",
+  "works": [
+   "legends: Vision of the Future (19 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "The elite pilots defending Nirauan are clones of which Imperial ace?",
+    "c": [
+     "Baron Soontir Fel",
+     "Turr Phennir",
+     "Maarek Stele",
+     "Tycho Celchu"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Premise about Nirauan's defenders may be false (Fel clones farmers?).",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "crucible",
+  "works": [
+   "legends: Crucible (45 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "What injury shadows Han through the story — played for both pain and comedy?",
+    "c": [
+     "Hands mangled by the brothers' enforcer, and cards he can't quite hold",
+     "A carbonite relapse that keeps blinding him at the worst moments",
+     "A cracked hip from a bad landing, which he keeps hidden from Leia for weeks",
+     "A blaster burn along the ribs that reopens every time he laughs hard"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Mangled hands / enforcer detail not found.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "xwwedge",
+  "works": [
+   "legends: X-Wing: Wedge's Gamble (7 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 9,
+    "d": 5,
+    "q": "Which Imperial official, playing both sides, helps the Rogues from inside the bureaucracy?",
+    "c": [
+     "Fliry Vorru, the freed ex-Moff",
+     "General Derricote, the scientist",
+     "Loor's own Intelligence aide",
+     "Director Isard, in disguise"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Fliry Vorru as the inside helper unconfirmed.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "darktide1",
+  "works": [
+   "legends: Dark Tide I: Onslaught (25 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 6,
+    "d": 4,
+    "q": "Which Caamasi senator chooses to go among the enemy as a voice of peace?",
+    "c": [
+     "Elegos A'Kla",
+     "Borsk Fey'lya",
+     "Cal Omas",
+     "Triebakk"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "May be a Dark Tide II: Ruin event.",
+      "source": ""
+     }
+    ]
+   },
+   {
+    "i": 8,
+    "d": 5,
+    "q": "What does Corran insist his strike teams practice that chafes younger Jedi?",
+    "c": [
+     "Fighting as soldiers",
+     "Total pacifism",
+     "Meditation before every sortie",
+     "Fighting blindfolded"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "May be a Dark Tide II: Ruin event.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "qid": "unseenqueen",
+  "works": [
+   "legends: The Unseen Queen (36 ABY, novel)"
+  ],
+  "questions": [
+   {
+    "i": 4,
+    "d": 3,
+    "q": "Which Force technique does Jacen use to witness the past?",
+    "c": [
+     "Flow-walking",
+     "Battle meditation",
+     "Psychometry",
+     "Force healing"
+    ],
+    "a": 0,
+    "doubts": [
+     {
+      "why": "Flow-walking may be from The Joiner King, not The Unseen Queen.",
+      "source": ""
+     }
+    ]
+   }
+  ]
+ }
+]
