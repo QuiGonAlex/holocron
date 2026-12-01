@@ -1,0 +1,20 @@
+[
+{"id":"c-tales-from-the-rancor-pit","cont":"canon","era":"Age of Rebellion","y":"4 ABY","t":"Tales from the Rancor Pit","k":"comic","audio":"na",
+ "syn":"A prisoner dangling over Jabba's rancor pit tries to buy his life with scary stories: clanking ghost droids, a monster in the wampa caves of Hoth, and a bounty hunter who stalks the supernatural.",
+ "n":"Dark Horse original graphic novel (Cavan Scott), one-shot; three tales inside a Jabba's Palace frame, which is set while Han is frozen in carbonite",
+ "sources":["https://youtini.com/media/tales-from-the-rancor-pit","https://starwars.fandom.com/wiki/Tales_from_the_Rancor_Pit","https://jedi-bibliothek.de/datenbank/ausgabe/tales-from-the-rancor-pit-9781506732848","https://penguinrandomhouse.com/books/827446/star-wars-galactic-tales-of-terror-library-edition-by-written-by-cavan-scott-and-illustrated-by-soo-lee-vincenzo-riccardi-fico-ossio-nick-brokenshire-juan-samu"],
+ "evidence":"y/era 4 ABY Age of Rebellion: youtini. fandom page gives no year, only that Star Wars: Timelines dates Han-in-carbonite events to 3-4 ABY; jedi-bibliothek says 3 NSY (3 ABY). Publisher Dark Horse, Cavan Scott, frame at Jabba's dungeon, three stories: fandom. Canon: youtini 'Canon graphic novel'. Synopsis: own words from fandom and PRH omnibus page.",
+ "audio_evidence":"na","confidence":"medium"},
+{"id":"c-tales-from-the-death-star","cont":"canon","era":"Rise of the First Order","y":"35 ABY","t":"Tales from the Death Star","k":"comic","audio":"na",
+ "syn":"A young rebel visits the wreck of the Death Star, and a hooded stranger tells her what haunts it: a trash compactor monster, a squadron of ghost ships, an undead workforce and Tarkin's final hour.",
+ "n":"Dark Horse one-shot graphic novel (Cavan Scott, 2023), 96 pages; frame story at Kef Bir. Not the Legends novel Death Star.",
+ "sources":["https://youtini.com/media/tales-from-the-death-star","https://goodcomicsforkids.slj.com/2023/11/09/star-wars-tales-from-the-death-star-review/","https://www.darkhorse.com/books/3012-799/star-wars-tales-from-the-death-star-hc","https://cavanscott.com/works/star-wars/star-wars-tales-from-the-death-star/","https://penguinrandomhouse.com/books/827446/star-wars-galactic-tales-of-terror-library-edition-by-written-by-cavan-scott-and-illustrated-by-soo-lee-vincenzo-riccardi-fico-ossio-nick-brokenshire-juan-samu"],
+ "evidence":"y 35 ABY and era: youtini only (no other source gave a frame year). Frame at Kef Bir, after Return of the Jedi, inner tales on the Death Stars incl. Tarkin's last moments: SLJ review. Dark Horse, 96 pp, 18 Oct 2023: darkhorse.com. Synopsis own words from SLJ review and PRH omnibus page.",
+ "audio_evidence":"na","confidence":"low"},
+{"id":"c-tales-from-the-nightlands","cont":"canon","era":"Fall of the Jedi","y":"26 BBY","t":"Tales from the Nightlands","k":"comic","audio":"na",
+ "syn":"On Ryloth, Twi'lek legend says the dead pass into the Nightlands. A boogeyman called the Nightlander slips through and stalks Anakin, then Luke and Leia, then Rey and Finn across three generations.",
+ "n":"Dark Horse three-issue miniseries (Cavan Scott, Sept-Dec 2025), also a 112-page hardcover (24 Mar 2026). Issues are dated 26 BBY, 3 ABY, 35 ABY.",
+ "sources":["https://youtini.com/media/tales-from-the-nightlands-1-5090","https://youtini.com/media/tales-from-the-nightlands-2-5099","https://youtini.com/media/tales-from-the-nightlands-3-5142","https://youtini.com/media/tales-from-the-nightlands-hardcover-5146","https://penguinrandomhouse.com/books/759709/star-wars-tales-from-the-nightlands-by-written-by-cavan-scott-illustrated-by-soo-lee-vincenzo-riccardi-and-robert-hack-lettered-by-comicraft","https://www.darkhorse.com/newsfeed/three-generations-of-star-wars-heroes-face-down-ho/"],
+ "evidence":"26 BBY Fall of the Jedi from youtini issue #1 (Anakin on Ryloth, the opening of the PRH frame description). youtini #2 = 3 ABY, #3 = 35 ABY, hardcover = 26 BBY-35 ABY labelled Rise of the First Order. Three issues, Dark Horse, Cavan Scott: Dark Horse newsfeed. Hardcover 112 pp 24 Mar 2026: PRH. No source gives one single frame year.",
+ "audio_evidence":"na","confidence":"low"}
+]

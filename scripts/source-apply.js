@@ -20,6 +20,8 @@
      - a synopsis outside 80-185 characters, or carrying markdown or a URL
      - a missing source URL
      - a duplicate title
+     - `eras` that is not an array of era names from this book's own edition
+       in data.js (a Legends book can only point at Legends eras)
 
    Usage: node scripts/source-apply.js <books.json> [--dry] */
 const fs=require('fs'),path=require('path'),root=path.join(__dirname,'..');
@@ -54,6 +56,10 @@ const SYSTEMS=['d6','d20','Saga Edition','Narrative Dice',null];
 const arg=process.argv[2],dry=process.argv.includes('--dry');
 const IN=JSON.parse(fs.readFileSync(arg,'utf8'));
 const byName={};LINES.forEach(l=>byName[l.name]=l);
+/* Era names come from the catalogue itself, so a sourcebook can only point at
+   an era the timeline actually shows. */
+const ERAS=(()=>{const w={};new Function('window',fs.readFileSync(path.join(root,'data.js'),'utf8'))(w);
+  const o={};w.SWDATA.editions.forEach(e=>o[e.key]=new Set(e.eras.map(r=>r.era)));return o;})();
 const rej=[],books=[];const seen=new Set();
 
 for(const b of IN){
@@ -70,6 +76,11 @@ for(const b of IN){
   if(/[*_`#\[\]]|https?:\/\//.test(syn)){rej.push(`${tag}: synopsis carries markdown or a URL`);continue;}
   if(!b.scope||!String(b.scope).trim()){rej.push(`${tag}: no scope`);continue;}
   if(!/^https?:\/\//.test(b.src||'')){rej.push(`${tag}: no source URL`);continue;}
+  if(b.eras!==undefined){
+    const ok=Array.isArray(b.eras)&&b.eras.length&&b.eras.every(e=>ERAS[b.cont]&&ERAS[b.cont].has(e));
+    if(!ok){rej.push(`${tag}: eras ${JSON.stringify(b.eras)} are not ${b.cont} era names`);continue;}
+    if(!/^https?:\/\//.test(b.erasrc||'')){rej.push(`${tag}: eras given without an erasrc URL`);continue;}
+  }
 
   let id=String(b.t).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,44);
   let n=2;while(books.some(x=>x.id===id))id=id.slice(0,42)+'-'+(n++);
@@ -77,6 +88,7 @@ for(const b of IN){
              scope:String(b.scope).trim(),syn,cont:b.cont,src:b.src};
   if(b.system)rec.system=b.system;
   if(b.note)rec.note=String(b.note).trim();
+  if(b.eras){rec.eras=b.eras.slice();rec.erasrc=b.erasrc;}
   books.push(rec);seen.add(rec.t.toLowerCase());
 }
 
@@ -100,7 +112,8 @@ const HEADER=`/* Star Wars sourcebooks and reference works.
    Shape: SWSOURCES = { lines:[…], books:[…] }
    line: id, name, pub, system, span (derived), count (derived)
    book: id, t, line, pub, year (PUBLICATION year), system, scope, syn,
-         cont (legends|canon), src, note
+         cont (legends|canon), src, note,
+         eras (optional: the timeline eras the book covers) + erasrc
 
    These are not stories and deliberately do not live in data.js. A sector
    guide covers four thousand years at once, so it has no in-universe year and

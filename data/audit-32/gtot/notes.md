@@ -1,0 +1,23 @@
+# Galactic Tales of Terror: notes
+
+**The brief's premise is wrong.** The omnibus does NOT collect Tales from Vader's Castle or Return to Vader's Castle (IDW). Publisher and retailer pages say it collects Tales from the Rancor Pit (Dark Horse, 2022), Tales from the Death Star (Dark Horse, 2023) and Tales from the Nightlands #1-3 (Dark Horse, 2025). Tales from the Death Star is a 2023 Dark Horse book, not 2020. Sources: https://penguinrandomhouse.com/books/827446/... (full URL in proposals.json), https://www.cavletter.com/announcing-star-wars-galactic-tales-of-terror, https://comic-watch.com/news/comic-book-news/dark-horse-set-to-telease-star-wars-galactic-tales-of-terror-library-edtion-this-fall, https://youtini.com/media/galactic-tales-of-terror-5229. Vader's Castle was not checked further and nothing is proposed for it.
+
+**Omnibus details and release.** Titled "Galactic Tales of Terror Library Edition", $59.99 hardcover. Sources conflict: PRH says 29 Sept 2026 and 240 pages; Comic Watch, Cavan Scott's newsletter, youtini and Dark Horse Direct say 22 Sept and 336 pages (Dark Horse Direct gives 336 pp and no date). Dark Horse Direct shows "Now Shipping" (https://www.darkhorsedirect.com/collections/gifts/products/star-wars-galactic-tales-of-terror-library-edition-hc), but I found no review and no confirmation of delivery, so "shipped" is likely but unverified. Not proposed (see below).
+
+**How guides treat it (which form is more commonly accepted).**
+- youtini.com: lists BOTH. Each original separately (https://youtini.com/media/tales-from-the-rancor-pit 4 ABY; https://youtini.com/media/tales-from-the-death-star 35 ABY; Nightlands issues #1 26 BBY, #2 3 ABY, #3 35 ABY, plus the Nightlands hardcover 26 BBY-35 ABY) and the omnibus (https://youtini.com/media/galactic-tales-of-terror-5229, 26 BBY-35 ABY, "Canon Omnibus").
+- Wookieepedia mirror (starwars.archivum.wiki): pages for Tales from the Rancor Pit, Tales from the Death Star, Tales from the Nightlands are only "preparing this article" placeholders; no data. I did not check an archivum page for the omnibus. Wookieepedia proper (starwars.fandom.com) has individual pages (Tales_from_the_Rancor_Pit fetched; its page does not mention any omnibus). The fandom Death Star and Nightlands pages were blocked (PROVENANCE_REQUIRED), not read.
+- jedi-bibliothek.de: lists the individual Rancor Pit book (https://jedi-bibliothek.de/datenbank/ausgabe/tales-from-the-rancor-pit-9781506732848). Its page did not mention the omnibus.
+- starwarsbooks.info: homepage fetched only; it did not mention any of these titles. No treatment found.
+- Wikipedia comics lists: the .org fetch was blocked and the wikiwand "List of Star Wars comics" page did not contain these titles. No treatment found.
+Conclusion: individual anthologies are the commonly accepted form (every guide that covers the material at all lists them; only youtini, plus retailers, adds the omnibus, which reprints without new content). Proposals are the three originals only.
+
+**Rancor Pit.** The fandom page gives no year and says Star Wars: Timelines dates Han's carbonite period to 3 and 4 ABY; youtini says 4 ABY; jedi-bibliothek says 3 NSY (3 ABY). I used 4 ABY (youtini). Medium confidence.
+
+**Tales from the Death Star.** The only source with a year is youtini (35 ABY). The SLJ review says the frame is at Kef Bir after Return of the Jedi, and PRH calls the frame character Fry a young rebel, which suggests an earlier, post-Endor date rather than 35 ABY. Unresolved; low confidence. The stories span the original Death Star (before Alderaan) to the Forest Moon, so they cross eras; I used the frame year per the brief. Not the Legends novel "Death Star" (id death-star in data.js), nor the Legends "Tales from the Empire".
+
+**Tales from the Nightlands.** There is no single dated frame. The PRH frame is Twi'lek legend on Ryloth, opening with Anakin at 26 BBY, and each issue is self-contained (youtini: #1 26 BBY, #2 3 ABY, #3 35 ABY). I used 26 BBY / Fall of the Jedi, but 35 ABY (youtini's hardcover era) is a defensible alternative. Low confidence; the catalogue owner may prefer y "—" or the Rise of the First Order era.
+
+**Catalogue check (data.js, read-only).** No entry for any of the four titles (Galactic Tales of Terror, Rancor Pit, Death Star comic, Nightlands), and none for Vader's Castle. The only near matches are the Legends novel "Death Star" (line 1889) and the Legends novel "Tales from the Empire" (line 1899), and the existing canon "Star Wars Adventures" anthology entry. The IDW Vader's Castle books are mentioned in that entry's synopsis only.
+
+**Not proposed:** the Galactic Tales of Terror omnibus (a reprint, and the less commonly catalogued form).
