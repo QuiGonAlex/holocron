@@ -1,0 +1,343 @@
+[
+ {
+  "t": "Star Wars Roleplaying Game Core Rulebook",
+  "eras": [],
+  "period": "Not stated on fetched page",
+  "basis": "Archivum page gives no period; its only era hint is a Gamemaster table-of-contents entry 'Game Play Eras' with no text. Left empty rather than assume the Revised Core's three eras apply.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars_Roleplaying_Game_Core_Rulebook",
+  "confidence": "low"
+ },
+ {
+  "t": "Star Wars: Invasion of Theed Adventure Game",
+  "eras": [
+   "Rise of the Empire"
+  ],
+  "period": "Trade Federation occupation of Theed, Naboo (Phantom Menace era); no year on page",
+  "basis": "Page: adventures unfold 'during the Trade Federation's takeover and control of Theed'; no BBY year given.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Invasion_of_Theed_Adventure_Game",
+  "confidence": "high"
+ },
+ {
+  "t": "Alien Anthology",
+  "eras": [],
+  "period": "Not stated; no BBY/ABY on page",
+  "basis": "Page has no era or dates beyond publication; treated as species catalogue.",
+  "source": "https://starwars.archivum.wiki/article/Alien_Anthology",
+  "confidence": "low"
+ },
+ {
+  "t": "Living Force Campaign Guide",
+  "eras": [
+   "Rise of the Empire"
+  ],
+  "period": "Cularin-system campaign, roughly 31-19 BBY (campaign chronology); Jedipedia says the guide covers Jedi history 232-31 BBY",
+  "basis": "Archivum Living Force campaign page: Chronology '31 BBY - 19 BBY'. Jedipedia (German): 'zwischen 232 VSY und 31 VSY', tagged Rise of the Empire era. The two ranges differ; see notes.md.",
+  "source": "https://starwars.archivum.wiki/article/Living_Force_(roleplaying_campaign)",
+  "confidence": "medium"
+ },
+ {
+  "t": "Rebellion Era Sourcebook",
+  "eras": [
+   "Rebellion"
+  ],
+  "period": "Original trilogy era (Episodes IV-VI); the 20 years between III and IV briefly discussed",
+  "basis": "Page: 'provides detailed information from the time period of the original trilogy of films'; includes storyline set during Episodes IV, V, VI; 'twenty-year period between Episode III and Episode IV is briefly discussed'. No BBY/ABY on page.",
+  "source": "https://starwars.archivum.wiki/article/Rebellion_Era_Sourcebook",
+  "confidence": "high"
+ },
+ {
+  "t": "Secrets of Naboo",
+  "eras": [
+   "Rise of the Empire"
+  ],
+  "period": "Phantom Menace timeframe (Trade Federation occupation); no year on page",
+  "basis": "ENWorld review: introduction's present situation is 'as Star Wars I' and the book lacks material on 'Naboo outside the Star Wars I timeframe'. Archivum page itself gives no period.",
+  "source": "https://www.enworld.org/threads/the-secrets-of-naboo-campaign-pack.117778",
+  "confidence": "medium"
+ },
+ {
+  "t": "Secrets of Tatooine",
+  "eras": [
+   "Rise of the Empire",
+   "Rebellion",
+   "The New Jedi Order"
+  ],
+  "period": "Tatooine across three eras (no years on page)",
+  "basis": "Archivum table of contents has sections 'The Rise of the Empire Era', 'The Rebellion Era', 'The New Jedi Order Era'. Book also has 'The Next Sixty Years' (undated) in the Settling Tatooine section.",
+  "source": "https://starwars.archivum.wiki/article/Secrets_of_Tatooine",
+  "confidence": "medium"
+ },
+ {
+  "t": "Starships of the Galaxy (2001)",
+  "eras": [],
+  "period": "Not stated",
+  "basis": "Archivum page (title 'Starships of the Galaxy', 2001 book per its dates) gives no era; 96-page starship sourcebook. Era-neutral by absence only.",
+  "source": "https://starwars.archivum.wiki/article/Starships_of_the_Galaxy",
+  "confidence": "low"
+ },
+ {
+  "t": "The Dark Side Sourcebook",
+  "eras": [
+   "The Old Republic",
+   "Rise of the Empire",
+   "Rebellion",
+   "The New Jedi Order"
+  ],
+  "period": "Four eras, no years on page",
+  "basis": "Chapter 7 titled 'Pick an Era, Any Era', contents list The Old Republic, The Rise of the Empire, The Rebellion Era, The New Jedi Order Era; Sith campaign section has 'In Earlier Eras'.",
+  "source": "https://starwars.archivum.wiki/article/The_Dark_Side_Sourcebook",
+  "confidence": "medium"
+ },
+ {
+  "t": "Arms & Equipment Guide",
+  "eras": [],
+  "period": "Not stated on fetched pages",
+  "basis": "Archivum, Jedipedia and dandwiki pages describe armaments, droids, vehicles and equipment with no era given; the Introduction has an 'Era' heading with no text.",
+  "source": "https://starwars.archivum.wiki/article/Arms_%26_Equipment_Guide",
+  "confidence": "low"
+ },
+ {
+  "t": "Power of the Jedi Sourcebook",
+  "eras": [
+   "The Old Republic",
+   "Rise of the Empire",
+   "The New Jedi Order"
+  ],
+  "period": "Old Republic Knights through Republic's end and the New Jedi Order; page cites 'around 2000 BBY' for the Brotherhood of Darkness",
+  "basis": "Page: covers 'the Jedi of both the Galactic Republic and the New Jedi Order', with 'Knights from the Old Republic Era' and 'The Jedi at the End of the Republic'. Rebellion-era coverage not confirmed.",
+  "source": "https://starwars.archivum.wiki/article/Power_of_the_Jedi_Sourcebook",
+  "confidence": "medium"
+ },
+ {
+  "t": "Star Wars Roleplaying Game Revised Core Rulebook",
+  "eras": [
+   "Rise of the Empire",
+   "Rebellion",
+   "The New Jedi Order"
+  ],
+  "period": "Three play eras: Republic, Rebellion, 'New Republic' vs Yuuzhan Vong",
+  "basis": "Publisher summary on page: maintain peace of the Republic; join the Rebellion against the Empire; 'defend the New Republic against the oppressive reign of the Yuuzhan Vong'. Contents has 'Eras of play: The three eras'. The third era is the Yuuzhan Vong war, so mapped to New Jedi Order (not the archive's 5-25 ABY New Republic).",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars_Roleplaying_Game_Revised_Core_Rulebook",
+  "confidence": "medium"
+ },
+ {
+  "t": "Tempest Feud",
+  "eras": [
+   "New Republic"
+  ],
+  "period": "19 ABY",
+  "basis": "Archivum page: the novel Scourge 'retells the Tempest Feud story in novel form, taking place in 19 ABY'; sourcebook says the adventure cannot occur while Yuuzhan Vong occupy Nar Shaddaa.",
+  "source": "https://starwars.archivum.wiki/article/Tempest_Feud",
+  "confidence": "high"
+ },
+ {
+  "t": "The New Jedi Order Sourcebook",
+  "eras": [
+   "The New Jedi Order"
+  ],
+  "period": "Vector Prime through Star by Star (about 25 ABY onward); NJO era per timeline site runs 25-34 ABY",
+  "basis": "Archivum page: 'specifically covering the events from Vector Prime up to and including The New Jedi Order: Star by Star'; no years on that page. starwarstimeline.net NJO page: '25 to 34 years after the Battle of Yavin'.",
+  "source": "https://starwars.archivum.wiki/article/The_New_Jedi_Order_Sourcebook",
+  "confidence": "high"
+ },
+ {
+  "t": "Coruscant and the Core Worlds",
+  "eras": [
+   "Rise of the Empire",
+   "Rebellion",
+   "The New Jedi Order"
+  ],
+  "period": "'All three major eras' (unnamed on page)",
+  "basis": "swbookzone summary: 'Historical information that spans all three major eras'. The three are not named; mapped to the d20 line's three eras (see Revised Core). Archivum and Jedipedia give no era.",
+  "source": "https://swbookzone.com/roleplaying/swrpg-coruscant-core-worlds.html",
+  "confidence": "low"
+ },
+ {
+  "t": "Galactic Campaign Guide",
+  "eras": [],
+  "period": "All eras",
+  "basis": "dandwiki: 'This product is for use with all Star Wars eras.' Jedipedia gives no period.",
+  "source": "https://www.dandwiki.com/wiki/Galactic_Campaign_Guide",
+  "confidence": "medium"
+ },
+ {
+  "t": "Hero's Guide",
+  "eras": [],
+  "period": "All eras",
+  "basis": "dandwiki: 'This product is for use with all Star Wars eras.' ENWorld thread mentions 'factions in different time periods'.",
+  "source": "https://www.dandwiki.com/wiki/Hero%27s_Guide",
+  "confidence": "medium"
+ },
+ {
+  "t": "Ultimate Alien Anthology",
+  "eras": [],
+  "period": "Not stated",
+  "basis": "Archivum page: scope described spatially ('from the Outer Rim to the Galactic Core'); no era.",
+  "source": "https://starwars.archivum.wiki/article/Ultimate_Alien_Anthology",
+  "confidence": "low"
+ },
+ {
+  "t": "Galactic Gazetteer: Hoth and the Greater Javin",
+  "eras": [],
+  "period": "Not stated",
+  "basis": "Archivum page: covers the Yarith, Anoat and Javin sectors; no in-universe dates.",
+  "source": "https://starwars.archivum.wiki/article/Galactic_Gazetteer:_Hoth_and_the_Greater_Javin",
+  "confidence": "low"
+ },
+ {
+  "t": "Geonosis and the Outer Rim Worlds",
+  "eras": [
+   "Rise of the Empire",
+   "Rebellion",
+   "The New Jedi Order"
+  ],
+  "period": "'All three major eras' (unnamed on page)",
+  "basis": "dandwiki: 'Historical information that spans all three major eras'; names not given, mapped to the d20 line's three eras. Archivum page gives no era.",
+  "source": "https://dandwiki.com/wiki/Geonosis_and_the_Outer_Rim_Worlds",
+  "confidence": "low"
+ },
+ {
+  "t": "Ultimate Adversaries",
+  "eras": [],
+  "period": "Not stated",
+  "basis": "Powells/dandwiki/youtini blurbs: villains, creatures, droids (incl. Episode II droids) and Yuuzhan Vong/Sithspawn templates; no era stated.",
+  "source": "https://youtini.com/media/star-wars-roleplaying-game-ultimate-adversaries",
+  "confidence": "low"
+ },
+ {
+  "t": "Dawn of Defiance",
+  "eras": [
+   "Rise of the Empire"
+  ],
+  "period": "Between Revenge of the Sith and A New Hope, starting a few months after the Clone Wars; exact dates 'intentionally kept ambiguous'",
+  "basis": "Archivum page: campaign set between ROTS and ANH; first adventure a few months after the Clone Wars ended; no BBY years.",
+  "source": "https://starwars.archivum.wiki/article/Dawn_of_Defiance",
+  "confidence": "high"
+ },
+ {
+  "t": "Star Wars Roleplaying Game Saga Edition Core Rulebook",
+  "eras": [],
+  "period": "Not stated",
+  "basis": "Archivum page says only that it includes statistics from all films and the Expanded Universe; no era.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars_Roleplaying_Game_Saga_Edition_Core_Rulebook",
+  "confidence": "low"
+ },
+ {
+  "t": "Starships of the Galaxy",
+  "eras": [],
+  "period": "Every era",
+  "basis": "Publisher synopsis on page: 'Almost 100 starships... from across every era of Star Wars'.",
+  "source": "https://starwars.archivum.wiki/article/Starships_of_the_Galaxy_(Saga_Edition)",
+  "confidence": "high"
+ },
+ {
+  "t": "Knights of the Old Republic Campaign Guide",
+  "eras": [
+   "The Old Republic"
+  ],
+  "period": "About 4,000 years before the Battle of Yavin (c. 4000 BBY); Mandalorian Wars and Jedi Civil War",
+  "basis": "Archivum: 'Travel at lightspeed back 4,000 years prior to the Battle of Yavin'; 'play during the Mandalorian Wars and the Jedi Civil War'. Jedipedia: 'nearly four thousand years before the Battle of Yavin'. Not confirmed to ~3,950 BBY on any fetched page.",
+  "source": "https://starwars.archivum.wiki/article/Knights_of_the_Old_Republic_Campaign_Guide",
+  "confidence": "high"
+ },
+ {
+  "t": "Scum and Villainy",
+  "eras": [],
+  "period": "Not stated",
+  "basis": "Archivum '(sourcebook)' page and Noble Knight listing give no era; Noble Knight blurb mentions Imperial law (hint of Empire period, not stated).",
+  "source": "https://starwars.archivum.wiki/article/scum_and_villainy_(sourcebook)",
+  "confidence": "low"
+ },
+ {
+  "t": "The Force Unleashed Campaign Guide",
+  "eras": [
+   "Rise of the Empire"
+  ],
+  "period": "Between Revenge of the Sith and A New Hope (Dark Times); can be used for Rebellion or NJO games",
+  "basis": "Archivum: 'the era bridging' ROTS and ANH, 'Prior to the Empire'. Nuketown review: Dark Times campaigns; also usable for Rebellion-era or New Jedi Order games.",
+  "source": "https://starwars.archivum.wiki/article/The_Force_Unleashed_Campaign_Guide",
+  "confidence": "high"
+ },
+ {
+  "t": "Threats of the Galaxy",
+  "eras": [],
+  "period": "All eras",
+  "basis": "youtini: characters, creatures and droids 'across all Star Wars eras'.",
+  "source": "https://youtini.com/media/star-wars-roleplaying-game-threats-of-the-galaxy",
+  "confidence": "medium"
+ },
+ {
+  "t": "Galaxy at War",
+  "eras": [
+   "Rise of the Empire",
+   "Rebellion",
+   "Legacy"
+  ],
+  "period": "Clone Wars through Galactic Civil War 'and onward to the Sith-Imperial War'; also marketed for all time periods",
+  "basis": "Archivum summary: 'From the Clone Wars era through the Galactic Civil War and onward to the Sith-Imperial War'; 'campaigns spanning across all time periods'. The Sith-Imperial War to Legacy mapping is not backed by a fetched page (Archivum article was a placeholder).",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_at_War",
+  "confidence": "low"
+ },
+ {
+  "t": "Jedi Academy Training Manual",
+  "eras": [],
+  "period": "All eras (Old Republic's beginnings to the Empire's fall and Jedi resurgence); in-universe framing just before the Sith-Imperial War",
+  "basis": "Archivum: 'definitive resource for Jedi secrets spanning all eras'; framed as an apprentice 'during the period leading up to the Sith-Imperial War' at the Ossus Jedi Academy.",
+  "source": "https://starwars.archivum.wiki/article/Jedi_Academy_Training_Manual",
+  "confidence": "medium"
+ },
+ {
+  "t": "Legacy Era Campaign Guide",
+  "eras": [
+   "Legacy"
+  ],
+  "period": "About 130 ABY",
+  "basis": "Jedipedia: 'set 130 years after the Battle of Yavin'. Archivum: 'Over one hundred years have elapsed since the Emperor perished during the Battle of Endor'. Nuketown: 'A hundred years after the Battle of Yavin'.",
+  "source": "https://jedipedia.net/wiki/Legacy_Era_Campaign_Guide",
+  "confidence": "high"
+ },
+ {
+  "t": "Rebellion Era Campaign Guide",
+  "eras": [
+   "Rebellion"
+  ],
+  "period": "Galactic Civil War, films IV-VI",
+  "basis": "Archivum: covers 'A New Hope, The Empire Strikes Back, and Return of the Jedi'; 'The Rebellion era is defined by the conflict between the Rebels and the Empire'. No years on page.",
+  "source": "https://starwars.archivum.wiki/article/Rebellion_Era_Campaign_Guide",
+  "confidence": "high"
+ },
+ {
+  "t": "Scavenger's Guide to Droids",
+  "eras": [],
+  "period": "Any time period",
+  "basis": "Publisher summary on page: droids usable in 'adventures and campaigns occurring in any Star Wars time period'.",
+  "source": "https://starwars.archivum.wiki/article/Scavenger%27s_Guide_to_Droids",
+  "confidence": "high"
+ },
+ {
+  "t": "The Clone Wars Campaign Guide",
+  "eras": [
+   "Rise of the Empire"
+  ],
+  "period": "The Clone Wars (years not given on fetched pages)",
+  "basis": "Nuketown: covers the Clone Wars; youtini: 'into the epic battles of the Clone Wars'. No years on fetched pages.",
+  "source": "https://www.nuketown.com/star-wars-the-clone-wars-campaign-guide/",
+  "confidence": "high"
+ },
+ {
+  "t": "Galaxy of Intrigue",
+  "eras": [],
+  "period": "Any era",
+  "basis": "Archivum: intrigue material can be introduced 'into any era of gameplay'.",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_of_Intrigue",
+  "confidence": "high"
+ },
+ {
+  "t": "The Unknown Regions",
+  "eras": [],
+  "period": "Not stated",
+  "basis": "Archivum page describes the Unknown Regions as remote and unexplored; no in-universe period.",
+  "source": "https://starwars.archivum.wiki/article/The_Unknown_Regions",
+  "confidence": "low"
+ }
+]

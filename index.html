@@ -217,6 +217,8 @@
   .src-worlds-lab{font-family:var(--mono);font-size:10px;letter-spacing:.06em;
     text-transform:uppercase;color:#6a7085;margin-right:2px;}
   .src-worlds .chip{font-size:10.5px;padding:2px 8px;}
+  .era-books{margin:8px 8px 6px;}
+  .src-eras{color:var(--muted);margin-top:6px;}
   .src-cited{margin-top:14px;font-family:var(--mono);font-size:10px;letter-spacing:.06em;
     text-transform:uppercase;color:var(--kyber);}
   .map-key{position:absolute;left:10px;bottom:10px;font-family:var(--mono);font-size:10px;color:var(--faint);
@@ -805,12 +807,35 @@
     sec.appendChild(body);erasEl.appendChild(sec);
   }
 
+  function eraBooks(name){
+    var B=((window.SWSOURCES&&window.SWSOURCES.books)||[]);
+    return B.filter(function(b){return b.cont===activeKey&&b.eras&&b.eras.indexOf(name)>=0;})
+            .sort(function(a,b){return a.year-b.year||a.t.localeCompare(b.t);});
+  }
   function renderTimeline(){
     var any=false;
     DATA.forEach(function(era,ei){
       var shown=era.items.filter(visible);
       if(!shown.length)return; any=true;
       section("t"+ei,String(ei+1).padStart(2,"0"),esc(era.era),era.range,era.items,shown);
+      /* The reference shelf for this stretch of time: every sourcebook whose
+         own description places it in this era. Only researched books carry
+         `eras`, so an era with no chips means nobody has mapped one yet, not
+         that none exists. */
+      var bks=eraBooks(era.era);
+      if(bks.length){
+        var body=erasEl.lastChild&&erasEl.lastChild.querySelector(".era-body");
+        if(body){
+          var r=document.createElement("div");r.className="src-worlds era-books";
+          r.appendChild(Object.assign(document.createElement("span"),
+            {className:"src-worlds-lab",textContent:"Sourcebooks for this era:"}));
+          bks.forEach(function(b){
+            var c=document.createElement("span");c.className="chip";
+            c.textContent=b.t+" · "+b.year;c.title=b.scope+"  — "+b.pub;
+            c.addEventListener("click",function(){gotoSource(b);});r.appendChild(c);});
+          body.insertBefore(r,body.firstChild);
+        }
+      }
     });
     return any;
   }
@@ -1288,7 +1313,8 @@
           ' <span class="src-cont '+esc(b.cont)+'">'+(b.cont==="canon"?"CANON":"LEGENDS")+'</span></div>'+
           '<div class="src-scope">'+esc(b.scope)+'</div>'+
           '<div class="src-syn">'+esc(b.syn)+'</div>'+
-          (b.note?'<div class="src-note">'+esc(b.note)+'</div>':'')+'</div>';
+          (b.note?'<div class="src-note">'+esc(b.note)+'</div>':'')+
+          (b.eras?'<div class="src-scope src-eras">Covers: '+b.eras.map(esc).join(' · ')+'</div>':'')+'</div>';
         /* The reciprocal of the map's citation link. A sector guide that no
            charted world cites shows nothing here; one that eleven worlds cite
            says so, and each name is a way back to the map. */

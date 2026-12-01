@@ -3,7 +3,8 @@
    Shape: SWSOURCES = { lines:[…], books:[…] }
    line: id, name, pub, system, span (derived), count (derived)
    book: id, t, line, pub, year (PUBLICATION year), system, scope, syn,
-         cont (legends|canon), src, note
+         cont (legends|canon), src, note,
+         eras (optional: the timeline eras the book covers) + erasrc
 
    These are not stories and deliberately do not live in data.js. A sector
    guide covers four thousand years at once, so it has no in-universe year and
@@ -1449,7 +1450,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Invasion_of_Theed_Adventure_Game",
    "system": "d20",
-   "note": "A boxed set rather than a book: a rulebook, an adventure, character record sheets, character markers and a Hasbro Rorworr figure. The archivum article's page figure of 96 is for the product as a whole, not for the rulebook alone, so no component page count is confirmed. Released 22 November 2000, by Bill Slavicsek. Included here because it is a published product of the d20 line; the line's other boxed accessories, a Gamemaster Screen and Deluxe Character Record Sheets, are not."
+   "note": "A boxed set rather than a book: a rulebook, an adventure, character record sheets, character markers and a Hasbro Rorworr figure. The archivum article's page figure of 96 is for the product as a whole, not for the rulebook alone, so no component page count is confirmed. Released 22 November 2000, by Bill Slavicsek. Included here because it is a published product of the d20 line; the line's other boxed accessories, a Gamemaster Screen and Deluxe Character Record Sheets, are not.",
+   "eras": [
+    "Rise of the Empire"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Star_Wars:_Invasion_of_Theed_Adventure_Game"
   },
   {
    "id": "alien-anthology",
@@ -1475,7 +1480,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/Living_Force_Campaign_Guide",
    "system": "d20",
-   "note": "The cited title 'The Living Force Campaign Guide' is wrong: the published title carries no leading 'The'. It is a real 64-page book (Wizards of the Coast, 2001, ISBN 0786919639, by Robert Wiese and Andy Collins), distinct from Living Force itself, the RPGA organised-play campaign that ran 2001-2007 and that this book supports."
+   "note": "The cited title 'The Living Force Campaign Guide' is wrong: the published title carries no leading 'The'. It is a real 64-page book (Wizards of the Coast, 2001, ISBN 0786919639, by Robert Wiese and Andy Collins), distinct from Living Force itself, the RPGA organised-play campaign that ran 2001-2007 and that this book supports.",
+   "eras": [
+    "Rise of the Empire"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Living_Force_(roleplaying_campaign)"
   },
   {
    "id": "rebellion-era-sourcebook",
@@ -1488,7 +1497,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Rebellion_Era_Sourcebook",
    "system": "d20",
-   "note": "Not the same book as the Rebellion Era Campaign Guide, which the archive already holds: that is the 2009 Saga Edition treatment of the same period. This is the 2001 d20 one - September 2001, 159 pages, ISBN 0786918373, by Bill Slavicsek, Steve Miller and Owen K.C. Stephens."
+   "note": "Not the same book as the Rebellion Era Campaign Guide, which the archive already holds: that is the 2009 Saga Edition treatment of the same period. This is the 2001 d20 one - September 2001, 159 pages, ISBN 0786918373, by Bill Slavicsek, Steve Miller and Owen K.C. Stephens.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Rebellion_Era_Sourcebook"
   },
   {
    "id": "secrets-of-naboo",
@@ -1501,7 +1514,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Secrets_of_Naboo",
    "system": "d20",
-   "note": "Published 8 February 2001, 96 pages, ISBN 0786917946. Written for the original 2000 core rules, before the 2002 revision."
+   "note": "Published 8 February 2001, 96 pages, ISBN 0786917946. Written for the original 2000 core rules, before the 2002 revision.",
+   "eras": [
+    "Rise of the Empire"
+   ],
+   "erasrc": "https://www.enworld.org/threads/the-secrets-of-naboo-campaign-pack.117778"
   },
   {
    "id": "secrets-of-tatooine",
@@ -1514,7 +1531,13 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Secrets_of_Tatooine",
    "system": "d20",
-   "note": "May 2001, ISBN 078691839X. Page count not stated by the sources fetched, so it is left unrecorded rather than guessed."
+   "note": "May 2001, ISBN 078691839X. Page count not stated by the sources fetched, so it is left unrecorded rather than guessed.",
+   "eras": [
+    "Rise of the Empire",
+    "Rebellion",
+    "The New Jedi Order"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Secrets_of_Tatooine"
   },
   {
    "id": "starships-of-the-galaxy-2001",
@@ -1540,7 +1563,14 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_Dark_Side_Sourcebook",
    "system": "d20",
-   "note": "2 August 2001, ISBN 0786918497, by Bill Slavicsek and J.D. Wiker; Wikipedia also credits Cory Herndon. Page count differs by source: Wookieepedia gives 160, Wikipedia 158."
+   "note": "2 August 2001, ISBN 0786918497, by Bill Slavicsek and J.D. Wiker; Wikipedia also credits Cory Herndon. Page count differs by source: Wookieepedia gives 160, Wikipedia 158.",
+   "eras": [
+    "The Old Republic",
+    "Rise of the Empire",
+    "Rebellion",
+    "The New Jedi Order"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/The_Dark_Side_Sourcebook"
   },
   {
    "id": "arms-equipment-guide",
@@ -1566,7 +1596,13 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Power_of_the_Jedi_Sourcebook",
    "system": "d20",
-   "note": "160 pages, ISBN 078692781X, by J.D. Wiker, Michael Mikaelian, Jeff Grubb, Owen K.C. Stephens and James Maliszewski. Day uncertain: Wookieepedia gives 7 August 2002, bookseller databases 1 August 2002; the year is agreed."
+   "note": "160 pages, ISBN 078692781X, by J.D. Wiker, Michael Mikaelian, Jeff Grubb, Owen K.C. Stephens and James Maliszewski. Day uncertain: Wookieepedia gives 7 August 2002, bookseller databases 1 August 2002; the year is agreed.",
+   "eras": [
+    "The Old Republic",
+    "Rise of the Empire",
+    "The New Jedi Order"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Power_of_the_Jedi_Sourcebook"
   },
   {
    "id": "star-wars-roleplaying-game-revised-core-rule",
@@ -1579,7 +1615,13 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Star_Wars_Roleplaying_Game_Revised_Core_Rulebook",
    "system": "d20",
-   "note": "Published May 2002, ISBN 078692876X. A revision of the 2000 core rulebook rather than a new edition of the game."
+   "note": "Published May 2002, ISBN 078692876X. A revision of the 2000 core rulebook rather than a new edition of the game.",
+   "eras": [
+    "Rise of the Empire",
+    "Rebellion",
+    "The New Jedi Order"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Star_Wars_Roleplaying_Game_Revised_Core_Rulebook"
   },
   {
    "id": "tempest-feud",
@@ -1592,7 +1634,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Tempest_Feud",
    "system": "d20",
-   "note": "March 2002, 128 pages, by Jeff Grubb and Owen K.C. Stephens; set in 19 ABY. The only standalone published adventure of the d20 line - the rest of its adventure output was RPGA Living Force material for members only. Unrelated to the 2008 novel Tempest, which the archive holds separately."
+   "note": "March 2002, 128 pages, by Jeff Grubb and Owen K.C. Stephens; set in 19 ABY. The only standalone published adventure of the d20 line - the rest of its adventure output was RPGA Living Force material for members only. Unrelated to the 2008 novel Tempest, which the archive holds separately.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Tempest_Feud"
   },
   {
    "id": "the-new-jedi-order-sourcebook",
@@ -1605,7 +1651,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_New_Jedi_Order_Sourcebook",
    "system": "d20",
-   "note": "Published February 2002, 160 pages, ISBN 0786927771, by J.D. Wiker and Steve Miller. It predates the May 2002 Revised Core Rulebook, so it is written for the original d20 rules."
+   "note": "Published February 2002, 160 pages, ISBN 0786927771, by J.D. Wiker and Steve Miller. It predates the May 2002 Revised Core Rulebook, so it is written for the original d20 rules.",
+   "eras": [
+    "The New Jedi Order"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/The_New_Jedi_Order_Sourcebook"
   },
   {
    "id": "coruscant-and-the-core-worlds",
@@ -1709,7 +1759,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Dawn_of_Defiance",
    "system": "Saga Edition",
-   "note": "Not a print book: ten adventures released free on the Wizards website, The Traitor's Gambit (November 2007) through Jaws of the Sarlacc (October 2009). Year given is the first installment. Wookieepedia's Wizards of the Coast page lists it among the Saga Edition products, which is why it is filed here rather than dropped."
+   "note": "Not a print book: ten adventures released free on the Wizards website, The Traitor's Gambit (November 2007) through Jaws of the Sarlacc (October 2009). Year given is the first installment. Wookieepedia's Wizards of the Coast page lists it among the Saga Edition products, which is why it is filed here rather than dropped.",
+   "eras": [
+    "Rise of the Empire"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Dawn_of_Defiance"
   },
   {
    "id": "star-wars-roleplaying-game-saga-edition-core",
@@ -1748,7 +1802,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Knights_of_the_Old_Republic_Campaign_Guide",
    "system": "Saga Edition",
-   "note": "Published 19 August 2008, 224 pages, ISBN 9780786949236. Draws on the KOTOR video games and the Knights of the Old Republic comics."
+   "note": "Published 19 August 2008, 224 pages, ISBN 9780786949236. Draws on the KOTOR video games and the Knights of the Old Republic comics.",
+   "eras": [
+    "The Old Republic"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Knights_of_the_Old_Republic_Campaign_Guide"
   },
   {
    "id": "scum-and-villainy",
@@ -1774,7 +1832,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_Force_Unleashed_Campaign_Guide",
    "system": "Saga Edition",
-   "note": "Published 16 September 2008, 224 pages, ISBN 0786947438. The published title carries a leading 'The'."
+   "note": "Published 16 September 2008, 224 pages, ISBN 0786947438. The published title carries a leading 'The'.",
+   "eras": [
+    "Rise of the Empire"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/The_Force_Unleashed_Campaign_Guide"
   },
   {
    "id": "threats-of-the-galaxy",
@@ -1826,7 +1888,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Legacy_Era_Campaign_Guide",
    "system": "Saga Edition",
-   "note": "Published 17 March 2009, 224 pages, ISBN 078695051X."
+   "note": "Published 17 March 2009, 224 pages, ISBN 078695051X.",
+   "eras": [
+    "Legacy"
+   ],
+   "erasrc": "https://jedipedia.net/wiki/Legacy_Era_Campaign_Guide"
   },
   {
    "id": "rebellion-era-campaign-guide",
@@ -1839,7 +1905,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Rebellion_Era_Campaign_Guide",
    "system": "Saga Edition",
-   "note": "Published 21 July 2009, 160 pages, ISBN 9780786949830. Distinct from the d20 Rebellion Era Sourcebook (2001)."
+   "note": "Published 21 July 2009, 160 pages, ISBN 9780786949830. Distinct from the d20 Rebellion Era Sourcebook (2001).",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Rebellion_Era_Campaign_Guide"
   },
   {
    "id": "scavenger-s-guide-to-droids",
@@ -1865,7 +1935,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/The_Clone_Wars_Campaign_Guide",
    "system": "Saga Edition",
-   "note": "Year corrected from 2008: Jedipedia gives 20 January 2009, and AbeBooks and Noble Knight both list 2009. 224 pages, ISBN 0786949996. Wookieepedia was unreachable to cross-check, so treat the exact day as good but not gold."
+   "note": "Year corrected from 2008: Jedipedia gives 20 January 2009, and AbeBooks and Noble Knight both list 2009. 224 pages, ISBN 0786949996. Wookieepedia was unreachable to cross-check, so treat the exact day as good but not gold.",
+   "eras": [
+    "Rise of the Empire"
+   ],
+   "erasrc": "https://www.nuketown.com/star-wars-the-clone-wars-campaign-guide/"
   },
   {
    "id": "galaxy-of-intrigue",

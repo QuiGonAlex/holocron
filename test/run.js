@@ -408,6 +408,18 @@ ok('atlas layer populated',(G.atlas||[]).length>6000,(G.atlas||[]).length+' syst
   (D.editions||[]).forEach(ed=>ed.eras.forEach(e=>e.items.forEach(it=>{if((it.syn||'').length>210)over++;})));
   ok('over-long synopses do not exceed '+CEILING,over<=CEILING,over+' over 210 characters');
 }
+/* 33. A sourcebook's `eras` link it to timeline eras. Each name must be an era
+   of the book's own edition (a Legends book cannot point at a canon era, or the
+   chip would never render) and the mapping must carry the URL it came from. */
+{
+  const eras={};(D.editions||[]).forEach(ed=>{eras[ed.key]=new Set(ed.eras.map(e=>e.era));});
+  const bad=[];
+  (S.books||[]).forEach(b=>{if(b.eras===undefined)return;
+    if(!Array.isArray(b.eras)||!b.eras.length)bad.push(b.t+': empty eras');
+    else b.eras.forEach(e=>{if(!eras[b.cont]||!eras[b.cont].has(e))bad.push(b.t+': '+e);});
+    if(!/^https?:\/\//.test(b.erasrc||''))bad.push(b.t+': no erasrc');});
+  ok('every sourcebook era link names a real era of its own edition, with a source',bad.length===0,bad.slice(0,4).join('; '));
+}
 
 console.log('\n'+pass+' passed, '+fail+' failed');
 process.exit(fail?1:0);

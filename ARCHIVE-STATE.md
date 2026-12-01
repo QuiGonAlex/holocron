@@ -25,7 +25,7 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
 
 - `index.html` — the engine (vanilla JS), loads seven data files. Nine views:
   Timeline, Series, A–Z, Paths, Gauntlet, Flow, Map, Audiobooks, Sourcebooks.
-- `data.js` — the catalogue, **539 entries** (366 Legends / 173 Canon).
+- `data.js` — the catalogue, **543 entries** (366 Legends / 177 Canon).
 - `paths.js` — 20 curated journeys, 195 annotated stops. **The heart**, and
   as of audit-24 fully audited (17 defects) and gated by `path-apply.js`.
 - `flow.js` — 22 saga nodes, the continuity map; every entry sits in exactly one node (test 24).
@@ -401,6 +401,31 @@ Two Sonnet agents researched the staged releases under
   test 25 then flagged the clash, and renaming the record to dodge the
   Legends comics also dodged the canon entry. When test 25 fires, check
   BOTH editions before renaming.
+
+## Audit-32: Alex's three calls (2026-11-30)
+
+- **Hiding from the Dark catalogued** ("use the resources"): canon Age of
+  Rebellion, c. 0-1 ABY (youtini 0, Wikipedia c. 1, HoloFiles 0-4 ABY);
+  starwarsbooks.info's 19 BBY-4 ABY is an era placeholder and was not
+  followed. Audio orig: PRH lists the unabridged Listening Library
+  download released the same day as the book.
+- **Galactic Tales of Terror** ("whichever is more commonly accepted"):
+  guides list the originals, so the three Dark Horse anthologies were
+  catalogued and the omnibus was not. My brief named the wrong books
+  (Vader's Castle); the agent corrected it from the publisher. Rancor Pit
+  3-4 ABY; Death Star 35 ABY (youtini only, low confidence); Nightlands
+  carries its 26 BBY-35 ABY span. Entries 543.
+- **Sourcebooks** ("Saga Edition readily available and referenced"):
+  Saga Edition now has its own shelf (`wotc-saga`, 15 books) apart from
+  d20 (21). Books may carry `eras` (with `erasrc`), gated by source-apply
+  and test 33 (suite 42); the Timeline shows "Sourcebooks for this era"
+  chips that open the book. 16 WotC books are mapped, high or medium
+  confidence only; 13 low-confidence mappings were left out, including
+  two that only say "all three major eras". Not added, by the same rule
+  that left out the d20 Gamemaster Screen: the Saga Gamemaster Screen
+  (2008), Galaxy Tiles, and the web columns (Jedi Counseling, Message to
+  Spacers, Strategy Showcase). Live-Action Adventures' system is now
+  empty. Next: map the WEG and FFG books to eras the same way.
 
 ## Next, in priority order
 
