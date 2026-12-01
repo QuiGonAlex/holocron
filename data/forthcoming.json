@@ -1,22 +1,5 @@
 [
  {
-  "t": "Hiding from the Dark",
-  "author": "Kiersten White",
-  "published": "2026-09-01",
-  "status": "PUBLISHED 2026-09-01; still uncatalogued - timeline sources CONFLICT",
-  "k": "novel",
-  "cont": "canon",
-  "note": "Middle-grade horror (240 pp, ages 8-12), Lucasfilm genre initiative. Bia, on Coruscant, is hunted by Darth Vader after her mother - an Imperial supply coordination specialist secretly aiding the Rebellion - goes missing. Audiobook exists at release: 5h16m, Jorjeana Marie and Marc Thompson, Listening Library (Audible ASIN B0GWTCWFZN); flag will be orig once catalogued. TIMELINE UNRESOLVED as of 2026-09-08, one week after publication, and this is Alex's call, not the archive's. starwarsbooks.info publishes '19 BBY - 4 ABY' under the era label 'Reign of the Empire', and vulkk's review card also says Reign of the Empire - but that span runs 15 years past the end of this archive's Reign of the Empire band (19-5 BBY), so it reads as a whole-Imperial-era placeholder rather than a placement. The HoloFiles reviewer, the only source derived from READING the book rather than a database default, places it 'sometime after A New Hope and before Vader's death in Return of the Jedi' - that is 0-4 ABY, i.e. Age of Rebellion - and adds that the ambiguity is deliberate, the novel being self-contained. Star Wars News Net and Penguin Random House give no year at all. Wookieepedia 402d on every attempt across two sessions. DO NOT split the difference: entry-apply keys era membership on the FIRST year in a span, so filing '19 BBY-4 ABY' would silently pass into Reign of the Empire and place a possibly-post-Yavin story fifteen years too early. Options when Alex decides: (a) Age of Rebellion at a hedged '0-4 ABY' on the HoloFiles reading; (b) Reign of the Empire if a source pins it pre-Yavin; (c) keep waiting for Wookieepedia. UPDATE 2026-11-30 (audit-30): two more sources now lean Age of Rebellion: Wikipedia's List of Star Wars books gives c. 1 ABY and youtini 0 ABY; starwarsbooks.info and tlbranson still give the 19 BBY-4 ABY span. Wookieepedia still could not be read. Still Alex's call; option (a) is now the better supported. AUDIT-31 (2026-11-30): youtini still gives 0 ABY; the archivum page is still a placeholder; PRH gives no year.",
-  "srcs": [
-   "https://www.penguinrandomhouse.com/books/813448/hiding-from-the-dark-a-star-wars-horror-novel-by-kiersten-white/",
-   "https://starwarsbooks.info/hiding-from-the-dark/",
-   "https://theholofiles.com/2026/09/02/star-wars-hiding-from-the-dark-review/",
-   "https://vulkk.com/2026/09/06/star-wars-hiding-from-the-dark-review-spoiler-free/",
-   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-   "https://youtini.com/media/hiding-from-the-dark-5217"
-  ]
- },
- {
   "t": "Twin Crossroads",
   "author": "Beth Revis",
   "due": "2027-04-06",

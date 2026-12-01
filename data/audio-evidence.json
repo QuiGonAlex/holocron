@@ -386,6 +386,14 @@
   "note": "Random House Audio, Marc Thompson, 2015-03-03 (same day as the Del Rey hardcover), format_type=unabridged, 542 min, ASIN B00RDN6628. Audible catalogue API author query for Kevin Hearne returns exactly one Star Wars product and it is unabridged. Inherited claim was orig; it survives."
  },
  {
+  "id": "c-hiding-from-the-dark",
+  "t": "Hiding from the Dark",
+  "audio": "orig",
+  "src": "https://rhcbteacherslibrarians.com/books/813448/hiding-from-the-dark-a-star-wars-horror-novel-by-kiersten-white",
+  "alt": "https://www.penguinrandomhouse.com/books/813448/hiding-from-the-dark-a-star-wars-horror-novel-by-kiersten-white/9798217347124/",
+  "note": "Penguin Random House's teachers-and-librarians catalogue lists an Unabridged Audiobook Download (ISBN 9798217347124). The PRH product page for that ISBN gives the Listening Library audiobook, narrated by Jorjeana Marie and Marc Thompson, 5 h 16 min, released 1 Sep 2026, the same day as the hardcover. Recorded with the book: orig. Checked 2026-11-30."
+ },
+ {
   "id": "c-hr-midnight-horizon",
   "t": "The High Republic: Midnight Horizon",
   "audio": "orig",

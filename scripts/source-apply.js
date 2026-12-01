@@ -38,7 +38,11 @@ const LINES=[
      novel companions and compendia go to weg-camp; scenarios go to weg-adv. */
   {id:'weg-camp',  name:'West End Games — era, faction and campaign books', pub:'West End Games', system:'d6'},
   {id:'weg-adv',   name:'West End Games — adventures',                pub:'West End Games',      system:'d6'},
-  {id:'wotc',      name:'Wizards of the Coast — d20 and Saga Edition',pub:'Wizards of the Coast',system:'d20 / Saga'},
+  /* Saga Edition (2007-2010) is a different game from the d20 line it
+     replaced, and the one Alex reaches for most, so it gets its own shelf
+     rather than sharing a heading with the 2000-2004 books. */
+  {id:'wotc',      name:'Wizards of the Coast — d20',               pub:'Wizards of the Coast',system:'d20'},
+  {id:'wotc-saga', name:'Wizards of the Coast — Saga Edition',      pub:'Wizards of the Coast',system:'Saga Edition'},
   {id:'ffg',       name:'Fantasy Flight — Narrative Dice',          pub:'Fantasy Flight Games',system:'Narrative Dice'},
   {id:'essential', name:'Essential Guides',                         pub:'Del Rey',             system:null},
   {id:'visual',    name:'Visual guides and cross-sections',         pub:'DK',                  system:null},

@@ -5606,6 +5606,16 @@ window.SWDATA = {
        "n": "Marvel #50-55, Kieron Gillen; Vol. 9 also collects Annual #4 by Cullen Bunn"
       },
       {
+       "id": "c-hiding-from-the-dark",
+       "y": "c. 0–1 ABY",
+       "t": "Hiding from the Dark",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "On Coruscant, twelve-year-old Bia is left alone when her mother vanishes on a work trip. Hunted by Imperial agents and a breathing figure in black, she flees to find her and learn what the Empire wants.",
+       "n": "Middle-grade horror novel by Kiersten White (Disney-Lucasfilm Press, 1 Sep 2026). Year per youtini (0 ABY) and Wikipedia (c. 1 ABY); a reviewer places it between A New Hope and Return of the Jedi",
+       "asrc": "https://rhcbteacherslibrarians.com/books/813448/hiding-from-the-dark-a-star-wars-horror-novel-by-kiersten-white"
+      },
+      {
        "id": "c-the-escape",
        "y": "c. 2 ABY",
        "t": "The Escape",

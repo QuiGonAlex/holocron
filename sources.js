@@ -57,11 +57,19 @@ window.SWSOURCES = {
   },
   {
    "id": "wotc",
-   "name": "Wizards of the Coast — d20 and Saga Edition",
+   "name": "Wizards of the Coast — d20",
    "pub": "Wizards of the Coast",
-   "system": "d20 / Saga",
-   "span": "2000–2010",
-   "count": 36
+   "system": "d20",
+   "span": "2000–2004",
+   "count": 21
+  },
+  {
+   "id": "wotc-saga",
+   "name": "Wizards of the Coast — Saga Edition",
+   "pub": "Wizards of the Coast",
+   "system": "Saga Edition",
+   "span": "2007–2010",
+   "count": 15
   },
   {
    "id": "ffg",
@@ -180,8 +188,7 @@ window.SWSOURCES = {
    "syn": "Rules for playing Star Wars as live-action roleplay, using a deliberately light system meant to keep players in costume rather than in the book.",
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/star-wars-live-action-adventures",
-   "system": "d6",
-   "note": "Filed under core rules because it is a rulebook, but it uses its own live-action system rather than the d6 rules, so system is null. Published August 1996; a separate Live-Action Adventures Gamemaster Toolkit accessory also exists."
+   "note": "Filed under core rules because it is a rulebook, but it uses its own simplified live-action rules rather than the d6 system, so system is left empty (decided 2026-11-30). Published August 1996; a separate Live-Action Adventures Gamemaster Toolkit accessory also exists."
   },
   {
    "id": "star-wars-the-roleplaying-game-second-edit-2",
@@ -1694,7 +1701,7 @@ window.SWSOURCES = {
   {
    "id": "dawn-of-defiance",
    "t": "Dawn of Defiance",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2007,
    "scope": "Campaign — ten-part downloadable adventure series",
@@ -1707,7 +1714,7 @@ window.SWSOURCES = {
   {
    "id": "star-wars-roleplaying-game-saga-edition-core",
    "t": "Star Wars Roleplaying Game Saga Edition Core Rulebook",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2007,
    "scope": "Core rulebook",
@@ -1720,7 +1727,7 @@ window.SWSOURCES = {
   {
    "id": "starships-of-the-galaxy",
    "t": "Starships of the Galaxy",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2007,
    "scope": "Starship sourcebook",
@@ -1733,7 +1740,7 @@ window.SWSOURCES = {
   {
    "id": "knights-of-the-old-republic-campaign-guide",
    "t": "Knights of the Old Republic Campaign Guide",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2008,
    "scope": "Campaign setting — Old Republic era",
@@ -1746,7 +1753,7 @@ window.SWSOURCES = {
   {
    "id": "scum-and-villainy",
    "t": "Scum and Villainy",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2008,
    "scope": "Fringe and criminal sourcebook",
@@ -1759,7 +1766,7 @@ window.SWSOURCES = {
   {
    "id": "the-force-unleashed-campaign-guide",
    "t": "The Force Unleashed Campaign Guide",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2008,
    "scope": "Campaign setting — rise of the Empire",
@@ -1772,7 +1779,7 @@ window.SWSOURCES = {
   {
    "id": "threats-of-the-galaxy",
    "t": "Threats of the Galaxy",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2008,
    "scope": "Adversary and NPC compendium",
@@ -1785,7 +1792,7 @@ window.SWSOURCES = {
   {
    "id": "galaxy-at-war",
    "t": "Galaxy at War",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2009,
    "scope": "Military sourcebook",
@@ -1798,7 +1805,7 @@ window.SWSOURCES = {
   {
    "id": "jedi-academy-training-manual",
    "t": "Jedi Academy Training Manual",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2009,
    "scope": "Force-user sourcebook",
@@ -1811,7 +1818,7 @@ window.SWSOURCES = {
   {
    "id": "legacy-era-campaign-guide",
    "t": "Legacy Era Campaign Guide",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2009,
    "scope": "Campaign setting — Legacy era",
@@ -1824,7 +1831,7 @@ window.SWSOURCES = {
   {
    "id": "rebellion-era-campaign-guide",
    "t": "Rebellion Era Campaign Guide",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2009,
    "scope": "Campaign setting — Rebellion era",
@@ -1837,7 +1844,7 @@ window.SWSOURCES = {
   {
    "id": "scavenger-s-guide-to-droids",
    "t": "Scavenger's Guide to Droids",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2009,
    "scope": "Droid sourcebook",
@@ -1850,7 +1857,7 @@ window.SWSOURCES = {
   {
    "id": "the-clone-wars-campaign-guide",
    "t": "The Clone Wars Campaign Guide",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2009,
    "scope": "Campaign setting — Clone Wars",
@@ -1863,7 +1870,7 @@ window.SWSOURCES = {
   {
    "id": "galaxy-of-intrigue",
    "t": "Galaxy of Intrigue",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2010,
    "scope": "Espionage and intrigue sourcebook",
@@ -1876,7 +1883,7 @@ window.SWSOURCES = {
   {
    "id": "the-unknown-regions",
    "t": "The Unknown Regions",
-   "line": "wotc",
+   "line": "wotc-saga",
    "pub": "Wizards of the Coast",
    "year": 2010,
    "scope": "Exploration sourcebook — the Unknown Regions",
