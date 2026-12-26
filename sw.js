@@ -12,7 +12,7 @@
 
    Bump VERSION whenever the shell list changes. index.html registers this only
    over https or localhost, so the double-click file:// copy never sees it. */
-var VERSION = "sw-archive-v2";
+var VERSION = "sw-archive-v3";
 var SHELL = [
   "./", "index.html", "sw-legends.html",
   "data.js", "quizzes.js", "paths.js", "flow.js", "planets.js", "sources.js", "user-data.js",
@@ -38,6 +38,9 @@ self.addEventListener("fetch", function (e) {
   var req = e.request;
   if (req.method !== "GET") return;
   if (new URL(req.url).origin !== self.location.origin) return;
+  /* Saved progress is not an app file. A cached copy, served offline, looked like
+     a fresh answer from the host and replaced newer progress in the browser. */
+  if (req.headers.has("x-progress-token")) return;
   e.respondWith(fetch(req).then(function (res) {
     if (res && res.ok) {
       var copy = res.clone();
@@ -46,7 +49,7 @@ self.addEventListener("fetch", function (e) {
     return res;
   }).catch(function () {
     return caches.match(req).then(function (hit) {
-      return hit || caches.match("index.html");
+      return hit || (req.mode === "navigate" ? caches.match("index.html") : Response.error());
     });
   }));
 });

@@ -6,6 +6,7 @@
   "scripts": {
     "build": "node scripts/build.js",
     "test": "node test/run.js",
+    "test:browser": "python3 test/browser/verify.py",
     "package": "node scripts/package.js"
   }
 }

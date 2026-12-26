@@ -372,6 +372,8 @@
     .syn{padding-left:32px;}
     .era-range{display:none;}
   }
+  /* Wrapped, the toolbar is 374px tall on a phone: pinned, it hid nearly half the list. */
+  @media (max-width:620px),(max-height:500px){.controls{position:static;}}
   @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
   /* --- in-app entry editor --- */
   .mini{font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;background:transparent;border:1px solid var(--line);color:var(--muted);padding:5px 10px;border-radius:7px;cursor:pointer;transition:.15s;}
@@ -519,6 +521,7 @@
         <label>Type<select id="f-k">
           <option value="novel">Novel</option><option value="comic">Comic</option>
           <option value="film">Film</option><option value="tv">TV</option><option value="game">Game</option>
+          <option value="ref">Reference</option>
         </select></label>
         <label>Audiobook<select id="f-audio">
           <option value="na">— not applicable</option>
@@ -586,7 +589,7 @@
     }
   }
   function deepClone(x){return JSON.parse(JSON.stringify(x));}
-  function slug(s){return (s||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}
+  function slug(s){return String(s||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}
   // Escape user-controlled text before it enters innerHTML (imports, additions, overrides).
   function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
   function setSub(){
@@ -636,7 +639,7 @@
     DATA.forEach(function(era){era.items.forEach(function(it){
       if(!it.id){var b=slug(it.t)||"entry",u=b,n=2;while(idTaken[u]){u=b+"-"+(n++);}it.id=u;}
       idTaken[it.id]=true;
-      var o=OV[it.id];if(o){for(var k in o)it[k]=o[k];}
+      var o=OV[it.id];if(o){for(var k in o)if(k!=="k"||o.k)it[k]=o[k];} /* a blank type is damage from the old editor */
       var lb=slug(era.era).slice(0,8)+"_"+slug(it.t).slice(0,28);
       if(seen[lb]){seen[lb]++;lb+="_"+seen[lb];}else{seen[lb]=1;}it.legacyId=lb;
     });});
@@ -652,13 +655,14 @@
       }
     }
     EDITIONS.forEach(function(e){var L=USER.editions[e.key];if(!L){L=USER.editions[e.key]={};}
-      if(!L.progress)L.progress={checks:{},levels:{}};if(!L.overrides)L.overrides={};if(!L.additions)L.additions=[];
+      if(!L.progress)L.progress={checks:{},levels:{}};if(!L.overrides)L.overrides={};
+      L.additions=(Array.isArray(L.additions)?L.additions:[]).filter(function(a){return a&&typeof a==="object";});
       if(!L.gauntlet)L.gauntlet={lastDay:"",streak:0,dailyBest:0,lastScore:-1,endlessBest:0};});
   }
   function setEdition(key){
     activeKey=key; edition=editionByKey(key); BASE=deepClone(edition.eras||[]); ulayer=USER.editions[key];
     state={};var c=ulayer.progress.checks||{};for(var a in c)state[a]=c[a];
-    levels={};var l=ulayer.progress.levels||{};for(var b in l)levels[b]=l[b];
+    levels={};var l=ulayer.progress.levels||{};for(var b in l)levels[b]=Math.max(0,Math.min(5,Math.floor(+l[b])||0));
     applyUser(); migrateLegacy();
     document.body.classList.toggle("ed-canon", key==="canon");
     var lab=document.getElementById("edLabel"); if(lab)lab.textContent=(edition.label||key).toUpperCase();
@@ -695,6 +699,13 @@
       setStatus("⚠ Local save FAILED — storage full. Export your layer now.","err");}
     try{localStorage.setItem(ACTKEY,activeKey);}catch(e){}
   }
+  // Another tab saved: adopt its layer, or this tab's next save would write its
+  // own older copy over it.
+  function adoptStored(raw){
+    if(!raw||localSaveFailed)return;var u=null;try{u=JSON.parse(raw);}catch(e){}
+    if(!u||!u.editions)return;USER=u;ensureSchema();setEdition(activeKey);render();}
+  window.addEventListener("storage",function(e){if(e.key===USERKEY)adoptStored(e.newValue);});
+  window.addEventListener("pageshow",function(e){if(e.persisted){try{adoptStored(localStorage.getItem(USERKEY));}catch(x){}}});
   function establishLocal(){
     var raw=null;try{raw=localStorage.getItem(USERKEY);}catch(e){}
     if(raw){try{USER=JSON.parse(raw)||USER;}
@@ -712,23 +723,59 @@
     setEdition(activeKey);
     persistLocal();
   }
+  /* "Dirty" means this browser holds edits the host has not confirmed. It is
+     stored, so it survives a closed tab. A dirty layer is merged into what the
+     host returns, never replaced by it. An uncheck made while dirty can come
+     back; nothing the reader ticked, wrote or earned is dropped. */
+  var DIRTYKEY="sw-legends-sync-dirty",remoteReady=false,editNo=0;
+  function setDirty(on){if(on)editNo++;try{on?localStorage.setItem(DIRTYKEY,"1"):localStorage.removeItem(DIRTYKEY);}catch(e){}}
+  function isDirty(){try{return !!localStorage.getItem(DIRTYKEY)||localSaveFailed;}catch(e){return true;}}
+  function mergeLayers(mine,host){
+    if(!host.profile&&mine.profile)host.profile=mine.profile;
+    for(var ek in mine.editions){
+      var m=mine.editions[ek],h=host.editions[ek],k;
+      if(!h){host.editions[ek]=m;continue;}
+      var hp=h.progress=h.progress||{},mp=m.progress||{};hp.checks=hp.checks||{};hp.levels=hp.levels||{};
+      for(k in mp.checks||{})hp.checks[k]=mp.checks[k];
+      for(k in mp.levels||{})hp.levels[k]=Math.max(+hp.levels[k]||0,+mp.levels[k]||0);
+      h.overrides=h.overrides||{};for(k in m.overrides||{})h.overrides[k]=m.overrides[k];
+      var ids={};(m.additions||[]).forEach(function(a){ids[a.id]=1;});
+      h.additions=(h.additions||[]).filter(function(a){return a&&!ids[a.id];}).concat(m.additions||[]);
+      var g=h.gauntlet,n=m.gauntlet;
+      if(!g)h.gauntlet=n;
+      else if(n){["dailyBest","endlessBest"].forEach(function(b){g[b]=Math.max(+g[b]||0,+n[b]||0);});
+        if((n.lastDay||"")>(g.lastDay||"")){g.lastDay=n.lastDay;g.streak=n.streak;g.lastScore=n.lastScore;}}
+    }
+    return host;
+  }
+  var loading=null;                      // one read at a time: a second, late answer would be stale
   function remoteLoad(){
-    return fetch(cfg.endpoint,{headers:{"x-progress-token":cfg.token}})
+    if(loading)return loading;
+    var ep=cfg.endpoint;
+    return loading=fetch(ep,{headers:{"x-progress-token":cfg.token}})
       .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
       .then(function(d){
-        if(d&&d.editions){USER=d;ensureSchema();setEdition(activeKey);setStatus("Synced","ok");}
-        else if(d&&(nonEmpty(d.checks)||nonEmpty(d.levels))){ensureSchema();USER.editions.legends.progress={checks:d.checks||{},levels:d.levels||{}};setEdition(activeKey);setStatus("Synced","ok");}
-        else{setStatus("Synced — seeded","ok");remoteSave();}
-        persistLocal();})
-      .catch(function(){setStatus("Sync error — using local","err");});}
+        loading=null;if(!isRemote()||cfg.endpoint!==ep)return false;   // disconnected meanwhile
+        if(ulayer){ulayer.progress.checks=state;ulayer.progress.levels=levels;}
+        var push=isDirty();remoteReady=true;
+        if(d&&!d.editions&&(nonEmpty(d.checks)||nonEmpty(d.levels)))   // the oldest host format: Legends progress only
+          d={profile:USER.profile,editions:Object.assign({},USER.editions,{legends:Object.assign({},USER.editions.legends,{progress:{checks:d.checks||{},levels:d.levels||{}}})})};
+        if(d&&d.editions){USER=push?mergeLayers(USER,d):d;ensureSchema();setEdition(activeKey);setStatus("Synced","ok");}
+        else{setStatus("Synced — seeded","ok");push=true;}
+        persistLocal();render();
+        return push?remoteSave():true;})
+      .catch(function(){loading=null;setStatus("Sync error — using local","err");return false;});}
   function remoteSave(){
+    setDirty(true);var sent=editNo;
+    if(!remoteReady)return remoteLoad();   // never write over a host copy that has not been read
     setStatus("Saving…","");
     if(ulayer){ulayer.progress.checks=state;ulayer.progress.levels=levels;}
     return fetch(cfg.endpoint,{method:"PUT",headers:{"x-progress-token":cfg.token,"content-type":"application/json"},
       body:JSON.stringify(USER)})
-      .then(function(r){if(!r.ok)throw new Error(r.status);setStatus("Synced","ok");return true;})
-      .catch(function(){setStatus("Save failed — will retry","err");return false;});}
-  function save(){persistLocal();clearTimeout(saveTimer);if(isRemote()){saveTimer=setTimeout(remoteSave,500);}}
+      .then(function(r){if(!r.ok)throw new Error(r.status);setStatus("Synced","ok");if(sent===editNo)setDirty(false);return true;})
+      .catch(function(){setStatus("Save failed — will retry","err");
+        clearTimeout(saveTimer);saveTimer=setTimeout(remoteSave,30000);return false;});}
+  function save(){persistLocal();clearTimeout(saveTimer);if(isRemote()){setDirty(true);saveTimer=setTimeout(remoteSave,500);}}
   function saveLevels(){save();}
   function syncNow(){
     var b=document.getElementById("syncNow");
@@ -748,7 +795,7 @@
   var PREFKEY="sw-archive-prefs-v1";
   function savePrefs(){try{localStorage.setItem(PREFKEY,JSON.stringify({view:view,density:density,filters:filters,audioOnly:audioOnly,trialOnly:trialOnly,hideDone:hideDone,path:openPath}));}catch(e){}}
   function loadPrefs(){try{var p=JSON.parse(localStorage.getItem(PREFKEY)||"null");if(!p)return;
-    if(p.view==="timeline"||p.view==="series"||p.view==="alpha"||p.view==="paths")view=p.view;
+    if([].some.call(document.querySelectorAll(".vtab"),function(b){return b.dataset.v===p.view;}))view=p.view;
     if(typeof p.path==="string")openPath=p.path;
     density=!!p.density;audioOnly=!!p.audioOnly;trialOnly=!!p.trialOnly;hideDone=!!p.hideDone;
     if(p.filters)for(var k in filters)if(k in p.filters)filters[k]=!!p.filters[k];}catch(e){}}
@@ -778,7 +825,22 @@
     return true;
   }
 
+  /* Everything here that answers a click must answer the keyboard too. */
+  function keyable(root){["span.chip",".row-main .title",".g-card .opt",".flow-node[data-node]"].forEach(function(s){
+    root.querySelectorAll(s).forEach(function(n){
+      n.setAttribute("tabindex","0");n.setAttribute("role","button");n.setAttribute("data-kbd","1");});});}
+  erasEl.addEventListener("keydown",function(e){
+    if((e.key==="Enter"||e.key===" ")&&e.target.hasAttribute("data-kbd")){
+      e.preventDefault();e.target.dispatchEvent(new MouseEvent("click",{bubbles:true}));}});
+  /* A redraw replaces the focused element; put focus back at the same position. */
+  function focusPath(){var n=document.activeElement,p=[];
+    if(!n||n===erasEl||!erasEl.contains(n))return null;
+    for(;n!==erasEl;n=n.parentNode)p.unshift([].indexOf.call(n.parentNode.children,n));return p;}
+  function refocus(p){if(!p)return;var n=erasEl;
+    for(var i=0;i<p.length&&n;i++)n=n.children[p[i]];
+    if(n&&n.focus)n.focus({preventScroll:true});}
   function render(){
+    var fp=focusPath();
     erasEl.innerHTML="";groupReg={};lastKeys=[];eraNames={};
     DATA.forEach(function(era){era.items.forEach(function(it){eraNames[it.id]=era.era;});});
     document.body.classList.toggle("in-paths",view==="paths");
@@ -787,12 +849,15 @@
     document.body.classList.toggle("in-sources",view==="sources");
     var any=(view==="paths")?renderPaths():(view==="gauntlet")?renderGauntlet():(view==="map")?renderMap():(view==="sources")?renderSources():(view==="audio")?renderAudio():(view==="flow")?renderFlow():(view==="series")?renderSeries():(view==="alpha")?renderAlpha():renderTimeline();
     if(!any)erasEl.innerHTML='<div class="empty">No entries match these filters. Loosen the search or re-enable a media type.</div>';
+    keyable(erasEl);refocus(fp);
+    document.getElementById("expandAll").textContent=(lastKeys.length&&lastKeys.every(function(k){return collapsed[k];}))?"Expand all":"Collapse all";
     if(statsOpen)renderStats();
     meter();updateRank();
   }
 
   // Generic collapsible group section shared by all three views.
   function section(key,num,titleHtml,rangeText,items,shown){
+    key=activeKey+"|"+key;              /* "t0" is a different era in each edition */
     var done=items.filter(function(it){return state[it.id];}).length;
     groupReg[key]=items;lastKeys.push(key);
     var sec=document.createElement("section");
@@ -1286,12 +1351,12 @@
   /* No private query state: the toolbar search box is the only search box on
      the page, so the sourcebook filter reads the same `query` everything else
      does. A second, invisible one was a control that looked live and was not. */
-  var srcLine=null;
+  var srcLine=null,srcJump=false; /* srcJump: gotoSource, not the reader, filled the search box */
   /* Jump from a world's card to the book that documents it. This drives the
      view through the same search box a reader would use by hand, rather than
      inventing a second selection state that only one caller can set. */
   function gotoSource(b){
-    view="sources";srcLine=null;
+    view="sources";srcLine=null;srcJump=true;
     query=String(b.t).toLowerCase();
     var box=document.getElementById("search");if(box)box.value=b.t;
     document.querySelectorAll(".vtab").forEach(function(x){
@@ -1359,7 +1424,7 @@
             var c=document.createElement("span");c.className="chip";
             c.textContent=pl.n+" · "+pl.g;
             c.addEventListener("click",function(){
-              view="map";mapSel=pl.id;mapWork=null;
+              view="map";mapSel=pl.id;mapWork=null;laneSel=null;
               document.querySelectorAll(".vtab").forEach(function(x){
                 x.setAttribute("aria-selected",String(x.dataset.v==="map"));});
               savePrefs();render();scrollSafe(0,0);});
@@ -1534,12 +1599,26 @@
       frame.querySelector("svg").outerHTML=o.join("");
       svg=frame.querySelector("svg");svg.id="galmap";hook();
     }
+    /* Dragging lives on the frame, not on the svg: paint() replaces the svg on
+       every move, and a drag kept in hook() died with the first one. Pointer
+       events cover touch as well as the mouse. */
+    var drag=null,moved=false;
+    frame.addEventListener("pointerdown",function(e){
+      if(drag||e.button||!e.target.closest("svg"))return;
+      moved=false;drag={id:e.pointerId,x:e.clientX,y:e.clientY,vx:mapView.x,vy:mapView.y};});
+    frame.addEventListener("pointermove",function(e){
+      if(!drag||e.pointerId!==drag.id)return;
+      if(!(e.buttons&1)){drag=null;svg.classList.remove("drag");return;}
+      var dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+      if(!moved){if(Math.abs(dx)+Math.abs(dy)<5)return;moved=true;tip.style.display="none";
+        try{frame.setPointerCapture(e.pointerId);}catch(x){}}
+      var sc=svg.clientWidth/mapView.w;mapView.x=drag.vx-dx/sc;mapView.y=drag.vy-dy/sc;paint();});
+    ["pointerup","pointercancel"].forEach(function(t){frame.addEventListener(t,function(e){
+      if(drag&&e.pointerId===drag.id){drag=null;svg.classList.remove("drag");}});});
     function hook(){
-      var drag=null;
-      svg.addEventListener("mousedown",function(e){drag={x:e.clientX,y:e.clientY,vx:mapView.x,vy:mapView.y};svg.classList.add("drag");});
-      window.addEventListener("mouseup",function(){drag=null;if(svg)svg.classList.remove("drag");});
+      if(drag&&moved)svg.classList.add("drag");
       svg.addEventListener("mousemove",function(e){
-        if(drag){var sc=svg.clientWidth/mapView.w;mapView.x=drag.vx-(e.clientX-drag.x)/sc;mapView.y=drag.vy-(e.clientY-drag.y)/sc;paint();return;}
+        if(drag&&moved)return;
         var lnid=e.target.getAttribute&&e.target.getAttribute("data-lane");
         if(lnid){
           var ln=LANES.filter(function(x){return x.id===lnid;})[0];
@@ -1570,6 +1649,7 @@
       });
       svg.addEventListener("mouseleave",function(){tip.style.display="none";});
       svg.addEventListener("click",function(e){
+        if(moved){moved=false;return;}          /* the end of a drag is not a click */
         var id=e.target.getAttribute&&e.target.getAttribute("data-pl");
         if(id){mapSel=(mapSel===id)?null:id;mapWork=null;laneSel=null;side();paint();return;}
         var ln=e.target.getAttribute&&e.target.getAttribute("data-lane");
@@ -1582,13 +1662,15 @@
       },{passive:false});
     }
     function zoomBy(f){var nw=Math.max(2.2,Math.min(30,mapView.w/f));
-      var cx=mapView.x+mapView.w/2,cy=mapView.y+mapView.w/2;
-      mapView.x=cx-nw/2;mapView.y=cy-nw/2;mapView.w=nw;paint();}
+      var ar=(svg.clientHeight||520)/(svg.clientWidth||900);   /* the frame is not square */
+      var cx=mapView.x+mapView.w/2,cy=mapView.y+mapView.w*ar/2;
+      mapView.x=cx-nw/2;mapView.y=cy-nw*ar/2;mapView.w=nw;paint();}
     frame.querySelector("#mIn").addEventListener("click",function(){zoomBy(1.35);});
     frame.querySelector("#mOut").addEventListener("click",function(){zoomBy(1/1.35);});
     frame.querySelector("#mReset").addEventListener("click",function(){mapView={x:CX-13.5,y:CY-13.5,w:27};mapSel=null;mapWork=null;laneSel=null;side();paint();});
 
-    function side(){
+    function side(){sideBody();keyable(panel);}
+    function sideBody(){
       panel.innerHTML="";
       if(laneSel){
         var ln=LANES.filter(function(x){return x.id===laneSel;})[0];
@@ -1625,10 +1707,12 @@
         }
       }
       if(mapSel){
-        var p=P.filter(function(x){return x.id===mapSel;})[0];
+        var is=function(x){return x.id===mapSel;};
+        var p=P.filter(is)[0]||byPlace[mapSel]||A.filter(is)[0];
+        if(!p){mapSel=null;side();return;}      /* selected in the other edition, or atlas now off */
         var h=document.createElement("h3");h.textContent=p.n;panel.appendChild(h);
         var sb=document.createElement("div");sb.className="sub";
-        sb.textContent=p.g+" · "+p.r+(p.sec?" · "+p.sec:"")+" · "+p.k+(p.note?" — "+p.note:"");
+        sb.textContent=p.g+" · "+p.r+(p.sec?" · "+p.sec:"")+(p.k?" · "+p.k:"")+(p.note?" — "+p.note:"");
         panel.appendChild(sb);
         var items=L.p2e[p.id]||[];
         var sbs=L.p2s[p.id]||[];
@@ -1640,7 +1724,7 @@
             ? "No story in the catalogue reaches this world — it is charted from reference alone."
             : "No catalogue entry is linked to this world yet.";
           panel.appendChild(e0);}
-        else items.forEach(function(it){panel.appendChild(rowEl(it));});
+        else items.forEach(function(it){panel.appendChild(rowEl(itemById(it.id)||it));}); /* L holds base items; DATA has the reader's edits */
         /* Where the coordinate came from is often a rulebook rather than a
            story, and that is worth showing: it is the difference between "no
            entry links here" and "this world is documented, in Geonosis and the
@@ -1660,6 +1744,7 @@
           panel.appendChild(sr);
         }
       }else{
+        if(mapWork&&!L.ents.some(function(x){return x.id===mapWork;}))mapWork=null;
         var h2=document.createElement("h3");h2.textContent="The galaxy, and what happens where";panel.appendChild(h2);
         var s2=document.createElement("div");s2.className="sub";
         s2.textContent=P.length+" places charted · click a world for its stories, or a story below for its worlds";
@@ -1695,6 +1780,7 @@
     return true;
   }
 
+  var flowX=0;
   function renderFlow(){
     var F=FLOWDATA[activeKey];
     if(!F){erasEl.innerHTML='<div class="empty">No flow chart for this edition yet.</div>';return true;}
@@ -1743,7 +1829,7 @@
       frame.classList.toggle("can-left",sc.scrollLeft>4);
       frame.classList.toggle("can-right",over>4&&sc.scrollLeft<over-4);
     }
-    sc.addEventListener("scroll",flowEdges);
+    sc.addEventListener("scroll",function(){flowX=sc.scrollLeft;flowEdges();});
     if(typeof requestAnimationFrame==="function")requestAnimationFrame(flowEdges);else setTimeout(flowEdges,0);
     var hint=document.createElement("div");hint.className="flow-hint";
     hint.textContent=(Wd>900?"The saga, upstream to downstream — scroll sideways for the full chart, tap any node to open its shelf."
@@ -1761,6 +1847,7 @@
       wrap.appendChild(det);
     }
     erasEl.appendChild(wrap);
+    sc.scrollLeft=flowX;               /* every tap redraws the chart; stay where the reader was */
     return true;
   }
 
@@ -1786,6 +1873,7 @@
   }
   function renderGauntlet(){
     var g=ulayer.gauntlet||(ulayer.gauntlet={lastDay:"",streak:0,dailyBest:0,lastScore:-1,endlessBest:0});
+    ["streak","dailyBest","endlessBest"].forEach(function(k){g[k]=+g[k]||0;}); /* numbers only: these reach innerHTML */
     var info=gauntletPool();
     var titleOf={};DATA.forEach(function(era){era.items.forEach(function(it){
       if(it.qid&&!titleOf[it.qid])titleOf[it.qid]=it.t;});});
@@ -1858,8 +1946,9 @@
             if(grun.idx>=10){
               var t=todayKey();
               if(g.lastDay!==t){g.streak=(daysApart(g.lastDay,t)===1)?((g.streak||0)+1):1;
-                g.lastDay=t;g.lastScore=grun.score;grun.recorded=true;}
-              g.dailyBest=Math.max(g.dailyBest||0,grun.score);save();grun.over=true;}
+                g.lastDay=t;g.lastScore=grun.score;grun.recorded=true;
+                g.dailyBest=Math.max(g.dailyBest||0,grun.score);save();}
+              grun.over=true;}
           }else{
             if(correct){grun.idx++;grun.cur=pickRandom(grun.cur);}
             else{g.endlessBest=Math.max(g.endlessBest||0,grun.idx);save();grun.over=true;}
@@ -1903,13 +1992,13 @@
     var done=flat.filter(function(it){return state[it.id];});
     function bar(label,d,t){var pc=t?Math.round(d/t*100):0;
       return '<div class="stat-row"><span>'+esc(label)+'</span><span class="sr-bar"><i style="width:'+pc+'%"></i></span><span class="sr-n">'+d+'/'+t+'</span></div>';}
-    var kindHtml="";["film","tv","novel","comic","game"].forEach(function(k){
+    var kindHtml="";["film","tv","novel","comic","game","ref"].forEach(function(k){
       var t=flat.filter(function(it){return it.k===k;}),d=t.filter(function(it){return state[it.id];});
       if(t.length)kindHtml+=bar(KIND[k],d.length,t.length);});
     var eraHtml="";DATA.forEach(function(era){
       var d=era.items.filter(function(it){return state[it.id];}).length;
       eraHtml+=bar(era.era,d,era.items.length);});
-    var banks=flat.filter(hasQuiz),tiers=0,mastered=0;
+    var bseen={},banks=flat.filter(function(it){return hasQuiz(it)&&!bseen[it.qid]&&(bseen[it.qid]=1);}),tiers=0,mastered=0;
     banks.forEach(function(it){var lv=levels[it.qid]||0;tiers+=lv;if(lv>=5)mastered++;});
     var unab=flat.filter(isUnab);
     var xp=totalXP(),nxt=null;
@@ -1948,7 +2037,7 @@
     var title=document.createElement("div");title.className="title";
     var html=esc(it.t);
     if(it.series){html+=' <span class="series">— '+esc(it.series)+
-      (it.sn?' <b class="sn" title="'+(it.st?('Book '+it.sn+' of '+it.st+' in '+esc(it.series)):('Book '+it.sn))+'">#'+it.sn+(it.st?' / '+it.st:'')+'</b>':'')+'</span>';}
+      (it.sn?' <b class="sn" title="'+(it.st?('Book '+esc(it.sn)+' of '+esc(it.st)+' in '+esc(it.series)):('Book '+esc(it.sn)))+'">#'+esc(it.sn)+(it.st?' / '+esc(it.st):'')+'</b>':'')+'</span>';}
     if(view!=="timeline"&&eraNames[it.id])html+='<span class="era-tag">'+esc(eraNames[it.id])+'</span>';
     html+=' <span class="expand">'+(open[it.id]?"▴":"▾")+'</span>';
     if(it.n)html+='<span class="note">'+esc(it.n)+'</span>';
@@ -1956,7 +2045,7 @@
     title.addEventListener("click",function(){open[it.id]=!open[it.id];render();});
 
     var badges=document.createElement("div");badges.className="badges";
-    var bh='<span class="badge b-'+it.k+'">'+KIND[it.k]+'</span>';
+    var bh='<span class="badge b-'+esc(it.k)+'">'+esc(KIND[it.k]||it.k)+'</span>';
     if(it._added)bh='<span class="badge b-added" title="Your own entry">Yours</span>'+bh;
     if(it.shared)bh+='<span class="badge b-shared" title="In both Legends and Canon — completion is linked across tabs">⇄ Both</span>';
     if(it.audio&&it.audio!=="na"&&AUDIO[it.audio]){var a=AUDIO[it.audio];
@@ -1975,14 +2064,14 @@
     if(open[it.id]){
       var syn=document.createElement("div");syn.className="syn";
       var txt=it.syn?('<span>'+esc(it.syn)+'</span>'):'<span class="pending">Synopsis not written yet — coming in a later pass.</span>';
-      if(it.sn&&it.series)txt='<div class="series-line">Book '+it.sn+(it.st?' of '+it.st:'')+' — '+esc(it.series)+'</div>'+txt;
+      if(it.sn&&it.series)txt='<div class="series-line">Book '+esc(it.sn)+(it.st?' of '+esc(it.st):'')+' — '+esc(it.series)+'</div>'+txt;
       var aline="";
       /* Where the audio flag was established rather than inherited, show where
          it came from. A status line that cannot be checked is an assertion; one
          with its source beside it is a claim a reader can audit. */
       if(it.audio&&it.audio!=="na"&&AUDIO[it.audio])aline='<div class="audio-line">'+AUDIO[it.audio][2]+
         (it.aeta?'<span class="eta"> — at this time. An unabridged edition is announced for '+esc(etaLong(it.aeta))+'.</span>':'')+
-        (it.asrc?' <a class="asrc" href="'+esc(it.asrc)+'" target="_blank" rel="noopener">source</a>':'')+'</div>';
+        (/^https?:\/\//i.test(it.asrc||"")?' <a class="asrc" href="'+esc(it.asrc)+'" target="_blank" rel="noopener">source</a>':'')+'</div>';
       syn.innerHTML=txt+aline;
       if(it.cover){var cv=document.createElement("img");cv.className="coverimg";cv.loading="lazy";
         cv.alt="Cover: "+it.t;cv.src=it.cover;cv.onerror=function(){cv.remove();};
@@ -2005,12 +2094,15 @@
     var wrap=document.createElement("div");wrap.className="quiz";
     var h=document.createElement("h4");h.textContent="Knowledge trial";wrap.appendChild(h);
 
-    if(lvl>=MAX){
+    /* Just passed: keep showing the tier that was answered. levels[qid] has
+       already moved on, and drawing lvl+1 here printed the next tier solved. */
+    var passed=!!quizOpen[qid]&&quizResult[qid]===true&&lvl>0;
+    if(lvl>=MAX&&!passed){
       var m=document.createElement("div");m.className="mastered";
       m.textContent="✦ Mastered — all five tiers cleared. Grand Master of this title.";
       wrap.appendChild(m);return wrap;
     }
-    var target=lvl+1, tierName=TIERS[target-1];
+    var target=passed?lvl:lvl+1, tierName=TIERS[target-1];
     var meta=document.createElement("div");meta.className="meta";
     meta.textContent="Level "+lvl+" / 5 · next trial: "+tierName+" (tier "+target+")";
     wrap.appendChild(meta);
@@ -2110,11 +2202,12 @@
     hideDone=!hideDone;this.setAttribute("aria-pressed",String(hideDone));
     this.textContent=hideDone?"Show done":"Hide done";savePrefs();render();});
   document.getElementById("expandAll").addEventListener("click",function(){
-    allCollapsed=!allCollapsed;lastKeys.forEach(function(k){collapsed[k]=allCollapsed;});
+    allCollapsed=lastKeys.some(function(k){return !collapsed[k];});lastKeys.forEach(function(k){collapsed[k]=allCollapsed;});
     this.textContent=allCollapsed?"Expand all":"Collapse all";render();});
   document.querySelectorAll(".vtab").forEach(function(btn){
     btn.addEventListener("click",function(){
       view=btn.dataset.v;allCollapsed=false;
+      if(srcJump&&view!=="sources"){srcJump=false;query="";document.getElementById("search").value="";}
       document.getElementById("expandAll").textContent="Collapse all";
       document.querySelectorAll(".vtab").forEach(function(b){b.setAttribute("aria-selected",String(b===btn));});
       savePrefs();render();scrollSafe(0,0);});});
@@ -2125,14 +2218,21 @@
     density=!density;document.body.classList.toggle("compact",density);
     denBtn.setAttribute("aria-pressed",String(density));
     denBtn.textContent=density?"≡ Comfortable":"≡ Compact";savePrefs();});
-  document.getElementById("search").addEventListener("input",function(){query=this.value.trim().toLowerCase();render();});
+  document.getElementById("search").addEventListener("input",function(){setQuery(this.value.trim().toLowerCase());render();});
+  // Matches inside a collapsed group would be invisible, so a search starts with
+  // everything open and the reader's own collapsing comes back when it is cleared.
+  var held={};
+  function setQuery(q){
+    if(q&&!query){held=collapsed;collapsed={};}else if(!q&&query)collapsed=held;
+    query=q;}
+  document.getElementById("search").addEventListener("input",function(){srcJump=false;});
   // "/" jumps to search from anywhere; Esc clears it.
   document.addEventListener("keydown",function(e){
     var tag=(document.activeElement&&document.activeElement.tagName)||"";
     var typing=tag==="INPUT"||tag==="TEXTAREA"||tag==="SELECT";
     var s=document.getElementById("search");
     if(e.key==="/"&&!typing){e.preventDefault();s.focus();s.select();}
-    else if(e.key==="Escape"&&document.activeElement===s&&s.value){s.value="";query="";render();}
+    else if(e.key==="Escape"&&document.activeElement===s&&s.value){s.value="";setQuery("");render();}
   });
   // Restore saved presentation preferences.
   loadPrefs();
@@ -2185,8 +2285,14 @@
   function flashImport(msg){var b=document.getElementById("importBtn");if(b){var w=b.textContent;b.textContent=msg;setTimeout(function(){b.textContent=w;},1600);}}
   function loadUserFile(obj){
     if(!obj||typeof obj!=="object"){flashImport("⚠ Bad file");return;}
+    if(!obj.editions&&!obj.progress&&(obj.checks||obj.levels))obj={progress:{checks:obj.checks||{},levels:obj.levels||{}}};
+    var eds=obj.editions,known=(eds&&typeof eds==="object")
+      ?EDITIONS.some(function(e){return eds[e.key];}):!!(obj.progress||obj.overrides||obj.additions);
+    if(!known){flashImport("⚠ Not a save file");return;}   // never replace a layer with someone else's JSON
+    persistLocal();var had=USER.editions||{};
     USER=obj;
     ensureSchema();                    // accepts both new (editions) and old (flat) files
+    for(var hk in had)if(!(eds?eds[hk]:hk==="legends"))USER.editions[hk]=had[hk]; // an edition the file does not hold is kept
     reconcileShared();                 // keep shared titles consistent across editions
     setEdition(activeKey);             // rebuild with this edition's overrides/additions + progress
     persistLocal();                    // the loaded file becomes the saved local layer
@@ -2210,7 +2316,8 @@
     byId("f-sn").value=o.sn||"";byId("f-st").value=o.st||"";byId("f-cover").value=o.cover||"";byId("coverStatus").textContent="";byId("coverPreview").style.display="none";
     byId("f-n").value=o.n||"";byId("f-syn").value=o.syn||"";byId("f-k").value=o.k||"novel";byId("f-audio").value=o.audio||"na";}
   function eraOf(id){for(var i=0;i<DATA.length;i++)for(var j=0;j<DATA[i].items.length;j++)if(DATA[i].items[j].id===id)return DATA[i].era;return null;}
-  function openEditor(it){
+  var edSeq=0;                         // a cover lookup belongs to the form that started it
+  function openEditor(it){edSeq++;
     var add=!it; ed.mode=add?"add":"edit"; ed.id=add?null:it.id; ed.isAdd=add?true:!!it._added;
     byId("editorTitle").textContent=add?"Add your own entry":(it._added?"Edit your entry":"Edit entry");
     byId("f-era").innerHTML=DATA.map(function(e){return '<option>'+e.era.replace(/</g,"&lt;")+'</option>';}).join("");
@@ -2250,11 +2357,11 @@
         if(nv!==bv)ov[key]=nv>0?nv:null;});
       if(Object.keys(ov).length)ulayer.overrides[ed.id]=ov; else delete ulayer.overrides[ed.id];
     }
-    persistLocal();applyUser();render();closeEditor();
+    save();applyUser();render();closeEditor();
   }
-  function resetOverride(){if(ulayer.overrides)delete ulayer.overrides[ed.id];persistLocal();applyUser();render();closeEditor();}
+  function resetOverride(){if(ulayer.overrides)delete ulayer.overrides[ed.id];save();applyUser();render();closeEditor();}
   function deleteAddition(id){if(!id)return;ulayer.additions=(ulayer.additions||[]).filter(function(a){return a.id!==id;});
-    delete state[id];persistLocal();applyUser();render();closeEditor();}
+    delete state[id];save();applyUser();render();closeEditor();}
   byId("editorSave").addEventListener("click",commitEditor);
   byId("editorCancel").addEventListener("click",closeEditor);
   // Cover helpers: covers are personal-layer only — the base catalog ships none.
@@ -2297,24 +2404,26 @@
   }
   function setCover(id,uri){
     var live=null;DATA.forEach(function(e){e.items.forEach(function(it){if(it.id===id)live=it;});});
+    if(!live)return;                   /* the reader changed edition mid-batch: this id is not in this layer */
     if(live&&live._added){(ulayer.additions||[]).forEach(function(a2){if(a2.id===id)a2.cover=uri;});}
     else{if(!ulayer.overrides)ulayer.overrides={};var ov=ulayer.overrides[id]||{};ov.cover=uri;ulayer.overrides[id]=ov;}
     if(live)live.cover=uri;
-    persistLocal();
+    save();
   }
   function kb(str){return Math.round(str.length/1024);}
   byId("coverOL").addEventListener("click",function(){
     var t=byId("f-t").value.trim(),st=byId("coverStatus"),pv=byId("coverPreview");
     if(!t){st.textContent="Enter a title first.";return;}
     st.textContent="Searching Open Library…";pv.style.display="none";
+    var seq=edSeq;
     fetch("https://openlibrary.org/search.json?limit=5&title="+encodeURIComponent(t+" star wars"))
       .then(function(r){return r.json();})
-      .then(function(j){
+      .then(function(j){if(seq!==edSeq)return;
         var doc=(j.docs||[]).filter(function(d){return d.cover_i;})[0];
         if(!doc){st.textContent="No cover found there — try 🔎 or 📁.";return;}
         var url="https://covers.openlibrary.org/b/id/"+doc.cover_i+"-M.jpg";
         st.textContent="Found — embedding locally…";
-        embedImage(url,function(uri){
+        embedImage(url,function(uri){if(seq!==edSeq)return;
           if(uri){byId("f-cover").value=uri;pv.src=uri;pv.style.display="inline-block";
             st.textContent="Embedded locally ✓ ("+kb(uri)+" KB) — Save to keep it.";}
           else{byId("f-cover").value="https://covers.openlibrary.org/b/id/"+doc.cover_i+"-L.jpg";
@@ -2325,7 +2434,8 @@
     if(!u){st.textContent="Paste an image URL first.";return;}
     if(u.indexOf("data:")===0){st.textContent="Already embedded ✓";return;}
     st.textContent="Embedding…";
-    embedImage(u,function(uri){
+    var seq=edSeq;
+    embedImage(u,function(uri){if(seq!==edSeq)return;
       if(uri){byId("f-cover").value=uri;pv.src=uri;pv.style.display="inline-block";
         st.textContent="Embedded locally ✓ ("+kb(uri)+" KB) — Save to keep it.";}
       else st.textContent="That host wouldn’t allow it — save it to disk and use 📁 From file.";});});
@@ -2334,7 +2444,8 @@
     var f=this.files&&this.files[0];if(!f)return;
     var st=byId("coverStatus"),pv=byId("coverPreview");
     st.textContent="Embedding file…";
-    embedBlob(f,function(uri){
+    var seq=edSeq;
+    embedBlob(f,function(uri){if(seq!==edSeq)return;
       if(uri){byId("f-cover").value=uri;pv.src=uri;pv.style.display="inline-block";
         st.textContent="Embedded locally ✓ ("+kb(uri)+" KB) — Save to keep it.";}
       else st.textContent="Couldn’t read that file.";});
@@ -2389,8 +2500,9 @@
       (size>4000?' — <span style="color:#e0a35c">large; export regularly</span>':"");
   }
   function coversBatch(targets,job,label){
-    var st=byId("coversStatus"),i=0,okN=0,miss=0;
+    var st=byId("coversStatus"),i=0,okN=0,miss=0,forEd=activeKey;
     (function step(){
+      if(activeKey!==forEd){st.textContent=label+" stopped at "+i+"/"+targets.length+" — the edition was changed.";return;}
       if(i>=targets.length){st.textContent=label+" done — "+okN+" embedded, "+miss+" not found.";coversRefresh();render();return;}
       var it=targets[i++];
       st.textContent=i+"/"+targets.length+" — "+it.t+"…";
@@ -2400,13 +2512,14 @@
   }
   byId("coversBtn").addEventListener("click",function(){coversRefresh();byId("coversStatus").textContent="";byId("coversBackdrop").hidden=false;});
   byId("coversClose").addEventListener("click",function(){byId("coversBackdrop").hidden=true;byId("coversGrid").hidden=true;});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!byId("coversBackdrop").hidden)byId("coversClose").click();});
   function clearCover(id){
     var live=null;DATA.forEach(function(e){e.items.forEach(function(it){if(it.id===id)live=it;});});
     if(live&&live._added){(ulayer.additions||[]).forEach(function(a2){if(a2.id===id)delete a2.cover;});}
     else if(ulayer.overrides&&ulayer.overrides[id]){delete ulayer.overrides[id].cover;
       if(!Object.keys(ulayer.overrides[id]).length)delete ulayer.overrides[id];}
     if(live)delete live.cover;
-    persistLocal();applyUser();
+    save();applyUser();
   }
   function renderCoverGrid(){
     var g=byId("coversGrid");g.hidden=false;g.innerHTML="";
@@ -2448,11 +2561,18 @@
     },"Embed linked");});
   byId("editorReset").addEventListener("click",resetOverride);
   byId("editorDelete").addEventListener("click",function(){if(ed.id)deleteAddition(ed.id);});
-  byId("editorBackdrop").addEventListener("click",function(e){if(e.target===byId("editorBackdrop"))closeEditor();});
+  /* A text selection that starts in a field and ends outside the box also clicks
+     the backdrop, so the press has to have started there too. */
+  var pressedBackdrop=false;
+  byId("editorBackdrop").addEventListener("mousedown",function(e){pressedBackdrop=e.target===this;});
+  byId("editorBackdrop").addEventListener("click",function(e){if(e.target===this&&pressedBackdrop)closeEditor();});
   document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!byId("editorBackdrop").hidden)closeEditor();});
   var addBtn=byId("addEntryBtn");if(addBtn)addBtn.addEventListener("click",function(){openEditor(null);});
 
-  function switchEdition(key){if(key===activeKey)return;persistLocal();setEdition(key);render();}
+  function switchEdition(key){if(key===activeKey)return;persistLocal();
+    /* These hold ids, questions or answers from the edition being left. */
+    dealt=null;grun=null;mapSel=null;mapWork=null;quizOpen={};quizAns={};quizResult={};quizOrder={};
+    setEdition(key);render();}
   function buildTabs(){
     var tb=document.getElementById("tabbar");if(!tb)return;tb.innerHTML="";
     EDITIONS.forEach(function(e){
@@ -2466,8 +2586,12 @@
   function boot(){
     establishLocal();
     buildTabs();
-    if(isRemote()){setStatus("Connecting…","");remoteLoad().then(render);}
-    else{setStatus("Local only — not synced","local");render();}
+    render();connect();                // draw first: a slow host must not leave the page empty
+  }
+  function connect(){
+    remoteReady=false;loading=null;clearTimeout(saveTimer);
+    if(isRemote()){setStatus("Connecting…","");remoteLoad();}
+    else setStatus("Local only — not synced","local");
   }
   var sBtn=document.getElementById("syncBtn"),sPanel=document.getElementById("syncPanel"),
       sEnd=document.getElementById("syncEndpoint"),sTok=document.getElementById("syncToken");
@@ -2478,11 +2602,11 @@
   if(sSave)sSave.addEventListener("click",function(){
     cfg={endpoint:(sEnd.value||"").trim(),token:(sTok.value||"").trim()};
     try{localStorage.setItem(CFGKEY,JSON.stringify(cfg));}catch(e){}
-    sPanel.hidden=true;boot();});
+    sPanel.hidden=true;setDirty(true);connect();}); // not boot(): that re-reads storage and drops anything a full disk refused
   var sClear=document.getElementById("syncClear");
   if(sClear)sClear.addEventListener("click",function(){
     cfg={};try{localStorage.removeItem(CFGKEY);}catch(e){}
-    if(sTok)sTok.value="";sPanel.hidden=true;boot();});
+    if(sTok)sTok.value="";sPanel.hidden=true;connect();});
   boot();
 })();
 </script>

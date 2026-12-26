@@ -727,5 +727,50 @@ const bootApp=require('./dom-stub.js');
   ok('sourcebook notes carry no catalogue housekeeping',bad.length===0,bad.slice(0,4).join('; '));
 }
 
+/* 54-57. The audit-34 review reproduced seven ways to lose reading progress in
+   the app. These four are the ones the stand-in DOM can hold on to; the rest
+   (sync, covers, the map) are in test/browser/verify.py. */
+const UK='sw-legends-userdata-v1';
+const firstId=k=>D.editions.find(e=>e.key===k).eras[0].items[0].id;
+const layer=()=>{const o={profile:{label:''},editions:{}};D.editions.forEach(e=>{o.editions[e.key]=
+  {progress:{checks:{[firstId(e.key)]:true},levels:{}},overrides:{},additions:[]};});return o;};
+const ticked=(app,k)=>{try{return !!JSON.parse(app.store[UK]).editions[k].progress.checks[firstId(k)];}catch(e){return false;}};
+const attempt=(name,fn)=>{let bad;try{bad=fn();}catch(e){bad=[e.message];}ok(name,bad.length===0,bad.join('; '));};
+attempt('loading a file that is not a save leaves both editions alone',()=>{
+  const bad=[];
+  ['{"name":"some-package","version":"1.0.0"}','[]','window.SWUSER = {};','{"editions":{"other":{}}}'].forEach(f=>{
+    const app=bootApp({[UK]:JSON.stringify(layer())});app.drop(f);
+    D.editions.forEach(e=>{if(!ticked(app,e.key))bad.push(f.slice(0,24)+' wiped '+e.key);});});
+  return bad;});
+attempt('an old single-edition file replaces Legends and keeps Canon',()=>{
+  const bad=[],app=bootApp({[UK]:JSON.stringify(layer())});
+  const id=D.editions.find(e=>e.key==='legends').eras[1].items[0].id;
+  app.drop(JSON.stringify({progress:{checks:{[id]:true},levels:{}}}));
+  if(!JSON.parse(app.store[UK]).editions.legends.progress.checks[id])bad.push('the old file did not load');
+  if(!ticked(app,'canon'))bad.push('Canon progress was wiped');
+  return bad;});
+attempt('a tick made in another tab survives a tick in this one',()=>{
+  const bad=[],mine=layer(),app=bootApp({[UK]:JSON.stringify(mine)});
+  const other=D.editions.find(e=>e.key==='legends').eras[1].items[0].id;
+  mine.editions.legends.progress.checks[other]=true;
+  app.fireWindow('storage',{key:UK,newValue:JSON.stringify(mine)});
+  const box=app.$('#eras .era-body .row').parentNode.children.filter(c=>c.classList.contains('row'))[1].querySelector('input');
+  box.checked=true;box.fire('change');
+  if(!JSON.parse(app.store[UK]).editions.legends.progress.checks[other])bad.push('the other tab\'s tick was overwritten');
+  return bad;});
+attempt('a malformed layer cannot stop the app from starting',()=>{
+  const bad=[],L=layer();L.editions.legends.additions=[null,{t:5,k:'novel'}];L.editions.legends.progress.levels={x:'<b>'};
+  const app=bootApp({[UK]:JSON.stringify(L)});
+  if(!app.$('#eras .row'))bad.push('blank page');if(!ticked(app,'legends'))bad.push('progress lost');
+  return bad;});
+
+/* 58. The service worker must never cache the reader's progress: an offline
+   reload served the old copy as if the host had just confirmed it. */
+{
+  const sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');
+  const guard=sw.indexOf('x-progress-token'),respond=sw.indexOf('respondWith');
+  ok('the service worker leaves sync requests alone',guard>0&&guard<respond);
+}
+
 console.log('\n'+pass+' passed, '+fail+' failed');
 process.exit(fail?1:0);

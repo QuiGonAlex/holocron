@@ -463,10 +463,40 @@ without agents; `data/audit-33/build.js` holds every decision with its basis.
   lists. Found by rehearsing a restore from the mirrors alone. When a test
   starts reading a new data file, add the file to the manifest and rehearse.
 
+## Audit-34: agents of three tiers (2026-12-26)
+
+Alex asked for agents of different tiers. Haiku did mechanical text work,
+Sonnet research and tests, Opus the app review; every result was reviewed
+by hand. Evidence is in `data/audit-34/`.
+
+- **The app could lose reading progress in seven ways**, all reproduced in a
+  browser: loading any unrelated JSON file wiped both editions; two open tabs
+  overwrote each other; editing from the Map discarded earlier edits; one
+  malformed import left the app blank for good; sync dropped unconfirmed
+  changes; the service worker cached the sync answer; cover search wrote into
+  the wrong edition. Twenty more controls were wrong or dead (the Map could
+  not be dragged at all). 26 of 27 are fixed. **Open:** two devices on one
+  sync host still overwrite each other; that needs a change on the host.
+- **Choices made, Alex may reverse:** the toolbar is not pinned on phones;
+  every view is remembered on reload; when sync merges, an untick made before
+  the host confirmed it can come back, because losing a tick is worse.
+- **`npm run test:browser`** runs the 38 browser checks. Run it after any
+  change to index.html or sw.js. The node suite went 43 -> 67.
+- **Synopses:** the 53 over-long ones were cut with `syn-trim.js`, which
+  refuses any word the original lacked. That is not enough by itself: one cut
+  moved "still in the shadows" from Sidious to Gunray using only original
+  words. Read every trim against its original.
+- **Notes readers see** no longer hold catalogue housekeeping (121 sourcebook
+  notes, 9 entries; test 53). The reasoning is in `source-verify.log`.
+- **West End adventures:** Black Ice is 0 ABY. The other 18 had two passes;
+  Archivum's pages are mostly placeholders and Wookieepedia did not answer.
+- **Unfinished:** agents for catalogue gaps (canon, Legends), new releases and
+  15 more West End guidebooks were waiting on web permission prompts.
+
 ## Next, in priority order
 
-1. **Date the 19 undated West End adventures** from their Wookieepedia era
-   tags (audit-33). Then the staged releases in forthcoming.json: Galactic
+1. **Finish audit-34's research** (gaps, releases, guidebooks). The 18 undated
+   West End adventures need the books or Wookieepedia itself. Then the staged releases in forthcoming.json: Galactic
    Racer and Smugglers & Scoundrels once a source dates them.
 2. ~~Sourcebooks full pass~~ done at audit-26. The 111 weak records are
    the residue: unconfirmed details and month-level date splits.
@@ -493,12 +523,11 @@ without agents; `data/audit-33/build.js` holds every decision with its basis.
    IDW *Star Wars Adventures* (canon, filed like *Forces of Destiny*: Age
    of Rebellion, year a dash, since each story is dated on its own); Tibrin
    and Marquinn now cite issues #4-5 and #14.
-6. **Grow `test/run.js`** past 43 toward the lost 66.
+6. ~~Grow `test/run.js` toward the lost 66~~ done: 67, plus 38 browser checks.
 7. **User progress** — `user-data.js` is still a stub; Alex can export his
    real one from the app if his browser still holds it.
 8. **`aeta` expiries**: the X-Wing pair and Choices of One are done (Choices
    of One shipped 2026-11-24 as announced: Audible B0HC2PFGGK, Marc
    Thompson, 15 h 38 min, now `elc`). The three original-trilogy
    novelizations are due 2027-02-02.
-9. Opportunistically: drive leakcheck's 298 down; trim the 53 over-210
-   synopses; the other Legends comic runs at arc level.
+9. Opportunistically: drive leakcheck's 298 down; the other Legends comic runs at arc level.

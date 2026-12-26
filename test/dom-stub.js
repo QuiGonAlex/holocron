@@ -2,7 +2,7 @@
    package. It cannot see layout or CSS, so it does not replace the browser
    pass. An id that is in no markup returns null, as in a browser. */
 const fs=require('fs'),path=require('path'),root=path.join(__dirname,'..');
-module.exports=function bootApp(){
+module.exports=function bootApp(seed){
   const vm=require('vm');
   const VOID=/^(?:input|img|br|hr|meta|link|source|area|col|wbr)$/i;
   class Text{constructor(t){this.text=t;this.parentNode=null;}get textContent(){return this.text;}}
@@ -76,19 +76,24 @@ module.exports=function bootApp(){
   const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
   const body=new El('body');
   parse(html.slice(html.indexOf('<body>')+6,html.indexOf('<script src=')),body);
-  const store={};
+  const store=Object.assign({},seed),winL={};
   const document={body,activeElement:null,createElement:t=>new El(t),createElementNS:(_,t)=>new El(t),
     createTextNode:t=>new Text(t),addEventListener(){},
     getElementById:id=>body.all().find(e=>e.id===id)||null,
     querySelector:s=>body.querySelector(s),querySelectorAll:s=>body.querySelectorAll(s)};
   const ctx={document,console,location:{protocol:'file:',hostname:''},navigator:{},
     localStorage:{getItem:k=>k in store?store[k]:null,setItem:(k,v)=>{store[k]=String(v);},removeItem:k=>{delete store[k];}},
-    setTimeout:()=>0,clearTimeout(){},requestAnimationFrame:()=>0,addEventListener(){},scrollTo(){},scrollY:0,
+    setTimeout:()=>0,clearTimeout(){},requestAnimationFrame:()=>0,
+    addEventListener(t,f){(winL[t]=winL[t]||[]).push(f);},
+    FileReader:class{readAsText(f){this.result=f.text;this.onload();}},scrollTo(){},scrollY:0,
     innerWidth:1200,innerHeight:800,matchMedia:()=>({matches:false,addEventListener(){}})};
   ctx.window=ctx;vm.createContext(ctx);
   const run=(code,f)=>vm.runInContext(code,ctx,{filename:f});
   (html.match(/<script src="[^"]+">/g)||[]).forEach(t=>{const f=/"([^"]+)"/.exec(t)[1];run(fs.readFileSync(path.join(root,f),'utf8'),f);});
   const main=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m=>m[1]).find(s=>s.includes('function boot('));
   run(main,'index.html');
-  return {body,store,$:s=>body.querySelector(s),$$:s=>body.querySelectorAll(s)};
+  return {body,store,
+    fireWindow(t,e){(winL[t]||[]).forEach(f=>f(Object.assign({preventDefault(){}},e)));},
+    drop(text){this.fireWindow('drop',{dataTransfer:{files:[{text}]}});},
+    $:s=>body.querySelector(s),$$:s=>body.querySelectorAll(s)};
 };
