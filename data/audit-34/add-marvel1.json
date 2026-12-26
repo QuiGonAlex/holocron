@@ -1,0 +1,154 @@
+[
+ {
+  "id": "c-star-wars-2020",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "3–4 ABY",
+  "t": "Star Wars (2020)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "After the defeat on Hoth, the scattered Rebels must regroup into a fleet able to face a second Death Star, while Luke, Leia and their allies plan how to get Han Solo back.",
+  "n": "Marvel series (2020–24), 50 issues, by Charles Soule; launched with art by Jesús Saiz",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://starwars.com/news/marvels-star-wars-comic-relaunch"
+  ],
+  "evidence": "y/era: List page row 'Star Wars (2020) | ... | 3–4 ABY'. t/n dates and #1–50: List page. Writer and syn: starwars.com ('between ... The Empire Strikes Back and ... Return of the Jedi'). Saiz: starwars.com.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "c-darth-vader-2015",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "0–1 ABY",
+  "t": "Darth Vader (2015)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "After the Rebels destroy the Death Star, Vader works to restore the Empire's grip, torn between his duty to the Emperor and vengeance on the young pilot responsible.",
+  "n": "Marvel series (2015–16), 25 issues and an annual, by Kieron Gillen with art by Salvador Larroca",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.penguinrandomhouse.com/books/762392/star-wars-darth-vader-modern-era-epic-collection-shadows-and-secrets-by-kieron-gillen/9781302960100/"
+  ],
+  "evidence": "y/era: List page row 'Darth Vader (2015) | ... | 0–1 ABY'. Writer, issues, dates: List page. Larroca and syn: PRH collection page (#1–12).",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "c-darth-vader-2020",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "3–4 ABY",
+  "t": "Darth Vader (2020)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Luke has refused his offer to rule together, and Darth Vader sets out to hunt down everyone who helped hide the existence of his son from him.",
+  "n": "Marvel series (2020–24), 50 issues, by Greg Pak; launched with art by Raffaele Ienco",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://marvel.com/articles/comics/greg-pak-previews-star-wars-darth-vader-1"
+  ],
+  "evidence": "y/era: List page row 'Darth Vader (2020) | ... | 3–4 ABY'. Writer, issues, dates: List page. Ienco and syn: Marvel preview article.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "c-star-wars-2025",
+  "cont": "canon",
+  "era": "The New Republic",
+  "y": "c. 6 ABY",
+  "t": "Star Wars (2025)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "With the New Republic taking shape after Jakku, Luke takes on a band of mercenaries, Han digs into an underworld mystery and Leia confronts a new alliance opposed to it.",
+  "n": "Marvel series (2025–), by Alex Segura with art by Phil Noto",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://starwars.com/news/marvel-star-wars-issue-1-announce"
+  ],
+  "evidence": "y/era: List page row 'Star Wars (2025) | May 2025– | c. 6 ABY'. Writer, artist, syn: starwars.com announcement.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-doctor-aphra-chaos-agent",
+  "cont": "canon",
+  "era": "The New Republic",
+  "y": "c. 5 ABY",
+  "t": "Doctor Aphra: Chaos Agent",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Now officially an agent of the New Republic, Chelli Aphra works alongside Luke, Han and Chewbacca on jobs ranging from a rare artifact to a threatened diplomatic mission.",
+  "n": "Marvel series (2025–), by Cherish Chen; art by Gabriel Guzman, Kieran McKeown and Steven Cummings; #1–10 collected 2026. The year is provisional in its source",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.penguinrandomhouse.com/books/777673/star-wars-doctor-aphra---chaos-agent-by-cherish-chen"
+  ],
+  "evidence": "y/era: List page row 'Doctor Aphra: Chaos Agent | June 2025– | c. 5 ABY (TBC)'. Writer, artists, syn, collection: PRH page.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-legacy-of-vader",
+  "cont": "canon",
+  "era": "Rise of the First Order",
+  "y": "34–35 ABY",
+  "t": "Legacy of Vader",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Kylo Ren, newly in command of the First Order and fixated on Darth Vader, goes to Fortress Vader on Mustafar and on to Mos Espa, retracing his grandfather's past.",
+  "n": "Marvel series (2025–), by Charles Soule; art by Luke Ross and Stefano Raffaele",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.penguinrandomhouse.com/books/777710/star-wars-legacy-of-vader---the-reign-of-kylo-ren-vol-1-by-charles-soule/"
+  ],
+  "evidence": "y/era: List page row 'Star Wars: Legacy of Vader | February 2025– | 34–35 ABY'; Marvel Comics page places it between Episodes VIII and IX. Writer, artists, Mustafar/Mos Espa: PRH page. 'newly in command of the First Order' rests on the collection subtitle 'The Reign of Kylo Ren'.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "c-jedi-knights",
+  "cont": "canon",
+  "era": "Fall of the Jedi",
+  "y": "c. 32 BBY",
+  "t": "Jedi Knights",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Before the Trade Federation's war, pairs of Jedi take on separate missions across the galaxy, while a mysterious new enemy marks Qui-Gon Jinn for death.",
+  "n": "Marvel series (2025–), by Marc Guggenheim; launched with art by Madibek Musabekov. Set in the run-up to The Phantom Menace; no earlier year is stated",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.space.com/entertainment/qui-gon-jinn-and-obi-wan-kenobi-reunite-in-marvel-comics-star-wars-jedi-knights"
+  ],
+  "evidence": "y/era: List page row 'Star Wars: Jedi Knights | March 2025– | Up to 32 BBY'; space.com says before 'The Phantom Menace'. Writer, artist, syn: space.com.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-battle-of-jakku",
+  "cont": "canon",
+  "era": "The New Republic",
+  "y": "c. 4–5 ABY",
+  "t": "The Battle of Jakku",
+  "k": "comic",
+  "audio": "na",
+  "syn": "After Endor, the scattered Empire gathers for a desperate stand on Jakku as the Rebels discover its hidden base and the dead Emperor's contingency plans come into play.",
+  "n": "Three Marvel miniseries (2024–25), four issues each: Insurgency Rising, Republic Under Siege and Last Stand, by Alex Segura; art by Leonard Kirk, Stefano Raffaele and Jethro Morales",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://marvel.com/articles/comics/the-final-battle-of-the-galactic-civil-war-three-new-star-wars-comic-series"
+  ],
+  "evidence": "y/era: List page row 'Battle of Jakku: Insurgency Rising | ... | c. 4–5 ABY' (other two rows give no year). Titles, issues, dates: List and Marvel Comics pages. Writer, artists, syn: Marvel announcement.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ }
+]

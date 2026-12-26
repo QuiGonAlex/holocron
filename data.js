@@ -4816,6 +4816,15 @@ window.SWDATA = {
        "asrc": "https://www.penguinrandomhouse.com/books/735099/star-wars-mace-windu-the-glass-abyss-by-steven-barnes/"
       },
       {
+       "id": "c-jedi-knights",
+       "y": "c. 32 BBY",
+       "t": "Jedi Knights",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Before the Trade Federation's war, pairs of Jedi take on separate missions across the galaxy, while a mysterious new enemy marks Qui-Gon Jinn for death.",
+       "n": "Marvel series (2025–), by Marc Guggenheim; launched with art by Madibek Musabekov. Set in the run-up to The Phantom Menace; no earlier year is stated"
+      },
+      {
        "id": "c-queens-shadow",
        "y": "28 BBY",
        "t": "Queen's Shadow",
@@ -5625,6 +5634,15 @@ window.SWDATA = {
        "asrc": "https://rhcbteacherslibrarians.com/books/813448/hiding-from-the-dark-a-star-wars-horror-novel-by-kiersten-white"
       },
       {
+       "id": "c-darth-vader-2015",
+       "y": "0–1 ABY",
+       "t": "Darth Vader (2015)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "After the Rebels destroy the Death Star, Vader works to restore the Empire's grip, torn between his duty to the Emperor and vengeance on the young pilot responsible.",
+       "n": "Marvel series (2015–16), 25 issues and an annual, by Kieron Gillen with art by Salvador Larroca"
+      },
+      {
        "id": "c-the-escape",
        "y": "c. 2 ABY",
        "t": "The Escape",
@@ -5763,6 +5781,24 @@ window.SWDATA = {
        "audio": "na",
        "syn": "A prisoner dangling over Jabba's rancor pit tries to buy his life with scary stories: clanking ghost droids, a monster in the wampa caves of Hoth, and a bounty hunter who stalks the supernatural.",
        "n": "Dark Horse original graphic novel (Cavan Scott), one-shot; three tales inside a Jabba's Palace frame, which is set while Han is frozen in carbonite. Year: youtini 4 ABY, jedi-bibliothek 3 ABY; set while Han is in carbonite"
+      },
+      {
+       "id": "c-star-wars-2020",
+       "y": "3–4 ABY",
+       "t": "Star Wars (2020)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "After the defeat on Hoth, the scattered Rebels must regroup into a fleet able to face a second Death Star, while Luke, Leia and their allies plan how to get Han Solo back.",
+       "n": "Marvel series (2020–24), 50 issues, by Charles Soule; launched with art by Jesús Saiz"
+      },
+      {
+       "id": "c-darth-vader-2020",
+       "y": "3–4 ABY",
+       "t": "Darth Vader (2020)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Luke has refused his offer to rule together, and Darth Vader sets out to hunt down everyone who helped hide the existence of his son from him.",
+       "n": "Marvel series (2020–24), 50 issues, by Greg Pak; launched with art by Raffaele Ienco"
       }
      ]
     },
@@ -5874,6 +5910,33 @@ window.SWDATA = {
        "st": 3,
        "qid": "victorysprice",
        "asrc": "https://www.penguinrandomhouse.com/books/609685/victorys-price-star-wars-by-alexander-freed/"
+      },
+      {
+       "id": "c-doctor-aphra-chaos-agent",
+       "y": "c. 5 ABY",
+       "t": "Doctor Aphra: Chaos Agent",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Now officially an agent of the New Republic, Chelli Aphra works alongside Luke, Han and Chewbacca on jobs ranging from a rare artifact to a threatened diplomatic mission.",
+       "n": "Marvel series (2025–), by Cherish Chen; art by Gabriel Guzman, Kieran McKeown and Steven Cummings; #1–10 collected 2026. The year is provisional in its source"
+      },
+      {
+       "id": "c-the-battle-of-jakku",
+       "y": "c. 4–5 ABY",
+       "t": "The Battle of Jakku",
+       "k": "comic",
+       "audio": "na",
+       "syn": "After Endor, the scattered Empire gathers for a desperate stand on Jakku as the Rebels discover its hidden base and the dead Emperor's contingency plans come into play.",
+       "n": "Three Marvel miniseries (2024–25), four issues each: Insurgency Rising, Republic Under Siege and Last Stand, by Alex Segura; art by Leonard Kirk, Stefano Raffaele and Jethro Morales"
+      },
+      {
+       "id": "c-star-wars-2025",
+       "y": "c. 6 ABY",
+       "t": "Star Wars (2025)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "With the New Republic taking shape after Jakku, Luke takes on a band of mercenaries, Han digs into an underworld mystery and Leia confronts a new alliance opposed to it.",
+       "n": "Marvel series (2025–), by Alex Segura with art by Phil Noto"
       },
       {
        "id": "c-last-shot",
@@ -6268,6 +6331,15 @@ window.SWDATA = {
        "audio": "na",
        "syn": "A young rebel visits the wreck of the Death Star, and a hooded stranger tells her what haunts it: a trash compactor monster, a squadron of ghost ships, an undead workforce and Tarkin's final hour.",
        "n": "Dark Horse one-shot graphic novel (Cavan Scott, 2023), 96 pages; frame story at Kef Bir. Not the Legends novel Death Star.. Year 35 ABY per youtini, the only source that dates the frame"
+      },
+      {
+       "id": "c-legacy-of-vader",
+       "y": "34–35 ABY",
+       "t": "Legacy of Vader",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Kylo Ren, newly in command of the First Order and fixated on Darth Vader, goes to Fortress Vader on Mustafar and on to Mos Espa, retracing his grandfather's past.",
+       "n": "Marvel series (2025–), by Charles Soule; art by Luke Ross and Stefano Raffaele"
       }
      ]
     }
