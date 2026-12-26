@@ -11,7 +11,7 @@ thorough and complete without regard to how long it takes. If a past decision
 recorded in commit messages or state docs was deliberate, do not undo it
 without flagging it.
 
-**Remote: `QuiGonAlex/holocron` (private) on GitHub**, pushed 2026-11-30
+**Remote: `QuiGonAlex/holocron` (public) on GitHub**, pushed 2026-11-30
 with the full history, and the site is served by GitHub Pages from `main`.
 Push after every commit: the remote is now the best copy. A clone-tested
 bundle from `npm run package` and the `claude/backup/*` mirrors in this
@@ -425,13 +425,45 @@ Two Sonnet agents researched the staged releases under
   that left out the d20 Gamemaster Screen: the Saga Gamemaster Screen
   (2008), Galaxy Tiles, and the web columns (Jedi Counseling, Message to
   Spacers, Strategy Showcase). Live-Action Adventures' system is now
-  empty. Next: map the WEG and FFG books to eras the same way.
+  empty.
+
+## Audit-33: West End and Fantasy Flight books linked to eras (2026-12-26)
+
+The 148 West End Games and Fantasy Flight books were judged one by one,
+without agents; `data/audit-33/build.js` holds every decision with its basis.
+**95 mapped, 53 left out**, each with a reason in `unmapped.json`. Test 34
+(suite 43) requires every book on those shelves to have one or the other.
+
+- **Rule:** map a book when its story, its tie-in or a dated timeline fixes
+  the period. "Rebels against the Empire" is NOT enough: the archive's
+  Legends Rebellion era starts at Yavin. Species, gear and character
+  catalogues stay out even where a timeline dates their framing.
+- **Best new source:** starwarstimeline.net (EraofRebellion.htm,
+  Newrepublic.htm) dates West End books directly. WebFetch reads it in
+  100,000-character parts, so use `offset`. Wookieepedia pages answer to
+  WebSearch when WebFetch fails, and carry an explicit era tag.
+- **Fantasy Flight:** the publisher sets Edge of the Empire just after the
+  first Death Star falls and says the three core lines share one period.
+  Books in those lines inherit it; for 31 canon books that is the line's
+  setting and not a date for the book (confidence medium). The three
+  cross-line compendia are left out.
+- **Corporate Sector Sourcebook left out on purpose:** its source novels are
+  2 BBY here, but the timeline lists the book at 10 ABY.
+- **Not dated, not refuted:** 19 West End adventures (Starfall, Black Ice,
+  Strike Force: Shantipole, Mission to Lianna, Supernova...). Their
+  Wookieepedia era tags would settle most of them.
+- `source-patch.js` can now set `eras` and `erasrc`, only together.
+- **App:** an era with more than 8 books folds them, grouped by shelf line;
+  Saga Edition stays outside the fold. Two older phone bugs fixed: titles fell
+  into the checkbox column, and the view tabs pushed the page 369px too wide.
+- `STATE.json` said 27 scripts while the repo had 28, so session-check cried
+  reclaim on an intact repo. Corrected.
 
 ## Next, in priority order
 
-1. **Decide the Live-Action Adventures `system` field** and Hiding from
-   the Dark's year; both need Alex. Then catalogue the 11 releases staged
-   in forthcoming.json, and rerun data/audit-30 gaz-1 (66 weak records).
+1. **Date the 19 undated West End adventures** from their Wookieepedia era
+   tags (audit-33). Then the staged releases in forthcoming.json: Galactic
+   Racer and Smugglers & Scoundrels once a source dates them.
 2. ~~Sourcebooks full pass~~ done at audit-26. The 111 weak records are
    the residue: unconfirmed details and month-level date splits.
 3. ~~Quiz factual pass~~ done at audit-27, doubts settled at audit-28,
@@ -448,8 +480,7 @@ Two Sonnet agents researched the staged releases under
    matcher gained `notIds`, test 24 asserts one node per entry (suite
    32 -> 33), and same-row edge labels are drawn above the row because
    the nodes were painting over them.
-5. **Catalogue *Hiding from the Dark*** the moment a year is pinned (Alex
-   chose to wait; evidence staged in `data/forthcoming.json`), then Twin
+5. ~~*Hiding from the Dark*~~ done at audit-32. Next release: Twin
    Crossroads (2027-04-06). Done 2026-11-18: *Edge of the Abyss* (6 BBY,
    Reign of the Empire, `orig`, January LaVoy) and *Star Pilots*, which
    went on the sourcebook shelf beside Kempshall's other in-universe
@@ -458,7 +489,7 @@ Two Sonnet agents researched the staged releases under
    IDW *Star Wars Adventures* (canon, filed like *Forces of Destiny*: Age
    of Rebellion, year a dash, since each story is dated on its own); Tibrin
    and Marquinn now cite issues #4-5 and #14.
-6. **Grow `test/run.js`** past 41 toward the lost 66.
+6. **Grow `test/run.js`** past 43 toward the lost 66.
 7. **User progress** — `user-data.js` is still a stub; Alex can export his
    real one from the app if his browser still holds it.
 8. **`aeta` expiries**: the X-Wing pair and Choices of One are done (Choices

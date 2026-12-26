@@ -17,7 +17,7 @@ happened.
 
 ## Where the best copy is
 
-0. **GitHub: `QuiGonAlex/holocron`** (private), with the full history since
+0. **GitHub: `QuiGonAlex/holocron`** (public), with the full history since
    2026-11-30. Clone it; nothing below is needed if it is current:
 
        git clone https://github.com/QuiGonAlex/holocron sw-legends

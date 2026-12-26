@@ -218,6 +218,12 @@
     text-transform:uppercase;color:#6a7085;margin-right:2px;}
   .src-worlds .chip{font-size:10.5px;padding:2px 8px;}
   .era-books{margin:8px 8px 6px;}
+  .era-more summary{display:inline-flex;list-style:none;}
+  .era-more summary::-webkit-details-marker{display:none;}
+  .era-more summary::before{content:"+";}
+  .era-more[open] summary::before{content:"\2212";}
+  .era-more[open]{flex-basis:100%;}
+  .era-more .src-worlds-lab{flex-basis:100%;}
   .src-eras{color:var(--muted);margin-top:6px;}
   .src-cited{margin-top:14px;font-family:var(--mono);font-size:10px;letter-spacing:.06em;
     text-transform:uppercase;color:var(--kyber);}
@@ -359,6 +365,9 @@
   @media (max-width:620px){
     .row-main{grid-template-columns:24px 1fr;gap:8px;}
     .yr{grid-column:2;padding-top:0;}
+    .row-main .title{grid-column:2;} /* else it falls into the 28px checkbox column */
+    .viewbar{max-width:100%;overflow-x:auto;scrollbar-width:none;}
+    .vtab{flex:none;white-space:nowrap;}
     .badges{grid-column:2;justify-content:flex-start;margin-top:4px;}
     .syn{padding-left:32px;}
     .era-range{display:none;}
@@ -807,6 +816,7 @@
     sec.appendChild(body);erasEl.appendChild(sec);
   }
 
+  var ERA_BOOKS_MAX=8,eraBooksOpen={};
   function eraBooks(name){
     var B=((window.SWSOURCES&&window.SWSOURCES.books)||[]);
     return B.filter(function(b){return b.cont===activeKey&&b.eras&&b.eras.indexOf(name)>=0;})
@@ -829,10 +839,31 @@
           var r=document.createElement("div");r.className="src-worlds era-books";
           r.appendChild(Object.assign(document.createElement("span"),
             {className:"src-worlds-lab",textContent:"Sourcebooks for this era:"}));
-          bks.forEach(function(b){
+          var chip=function(b){
             var c=document.createElement("span");c.className="chip";
             c.textContent=b.t+" · "+b.year;c.title=b.scope+"  — "+b.pub;
-            c.addEventListener("click",function(){gotoSource(b);});r.appendChild(c);});
+            c.addEventListener("click",function(){gotoSource(b);});return c;};
+          /* Rebellion alone has more than forty books, which would bury the
+             timeline it introduces. Past ERA_BOOKS_MAX only Saga Edition stays in
+             the open; the rest fold away, grouped by the shelf's own lines. */
+          if(bks.length<=ERA_BOOKS_MAX)bks.forEach(function(b){r.appendChild(chip(b));});
+          else{
+            var top=bks.filter(function(b){return b.line==="wotc-saga";}),
+                rest=bks.filter(function(b){return b.line!=="wotc-saga";});
+            top.forEach(function(b){r.appendChild(chip(b));});
+            var key=activeKey+"|"+era.era,d=document.createElement("details");
+            d.className="era-more";d.open=!!eraBooksOpen[key];
+            d.addEventListener("toggle",function(){eraBooksOpen[key]=d.open;});
+            var sm=document.createElement("summary");sm.className="chip";
+            sm.textContent=rest.length+(top.length?" more":" books");d.appendChild(sm);
+            window.SWSOURCES.lines.forEach(function(l){
+              var g=rest.filter(function(b){return b.line===l.id;});if(!g.length)return;
+              var row=document.createElement("div");row.className="src-worlds";
+              row.appendChild(Object.assign(document.createElement("span"),
+                {className:"src-worlds-lab",textContent:l.name}));
+              g.forEach(function(b){row.appendChild(chip(b));});d.appendChild(row);});
+            r.appendChild(d);
+          }
           body.insertBefore(r,body.firstChild);
         }
       }

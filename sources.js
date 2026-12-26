@@ -138,7 +138,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/The_Star_Wars_Sourcebook",
    "system": "d6",
-   "note": "October 1987, 144 pages, by Bill Slavicsek and Curtis Smith; won the 1988 Origins Award. A second edition by Bill Smith and Peter Schweighofer followed in June 1994. Wikipedia files it as 'Star Wars Sourcebook', without the leading article."
+   "note": "October 1987, 144 pages, by Bill Slavicsek and Curtis Smith; won the 1988 Origins Award. A second edition by Bill Smith and Peter Schweighofer followed in June 1994. Wikipedia files it as 'Star Wars Sourcebook', without the leading article.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "the-star-wars-rules-companion",
@@ -228,7 +232,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Galaxy_Guide_1:_A_New_Hope",
    "system": "d6",
-   "note": "January 1989, by Grant S. Boucher, ISBN 087431125X. A second edition in 1995 added vehicles, starships and equipment."
+   "note": "January 1989, by Grant S. Boucher, ISBN 087431125X. A second edition in 1995 added vehicles, starships and equipment.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "galaxy-guide-2-yavin-and-bespin",
@@ -241,7 +249,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Galaxy_Guide_2:_Yavin_and_Bespin",
    "system": "d6",
-   "note": "1989 (c. April-July), ISBN 0874311268; Wookieepedia credits Jonatha Caspian, Bill Slavicsek and C.J. Tramontana (Yavin) and Christopher Kubasik (Bespin). Second edition 1995, updated for the Second Edition rules."
+   "note": "1989 (c. April-July), ISBN 0874311268; Wookieepedia credits Jonatha Caspian, Bill Slavicsek and C.J. Tramontana (Yavin) and Christopher Kubasik (Bespin). Second edition 1995, updated for the Second Edition rules.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "galaxy-guide-3-the-empire-strikes-back",
@@ -254,7 +266,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Galaxy_Guide_3:_The_Empire_Strikes_Back",
    "system": "d6",
-   "note": "1989, by Michael Stern, 80 pages, product code 40039. A second edition (ISBN 0874312663, with Pablo Hidalgo) added chapters on Echo Base, the Battle of Hoth and the Hoth wastes; Wookieepedia dates it 1996, Wikipedia 1997."
+   "note": "1989, by Michael Stern, 80 pages, product code 40039. A second edition (ISBN 0874312663, with Pablo Hidalgo) added chapters on Echo Base, the Battle of Hoth and the Hoth wastes; Wookieepedia dates it 1996, Wikipedia 1997.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "galaxy-guide-4-alien-races",
@@ -280,7 +296,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Galaxy_Guide_5:_Return_of_the_Jedi",
    "system": "d6",
-   "note": "January 1990, by Michael Stern, ISBN 0874311403. A second edition followed in 1995."
+   "note": "January 1990, by Michael Stern, ISBN 0874311403. A second edition followed in 1995.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Galaxy_Guide_5:_Return_of_the_Jedi"
   },
   {
    "id": "galaxy-guide-6-tramp-freighters",
@@ -293,7 +313,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Galaxy_Guide_6:_Tramp_Freighters",
    "system": "d6",
-   "note": "1990, by Mark Rein-Hagen and Stewart Wieck. A second edition revised by Eric S. Trautmann appeared in 1994."
+   "note": "1990, by Mark Rein-Hagen and Stewart Wieck. A second edition revised by Eric S. Trautmann appeared in 1994.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "galaxy-guide-10-bounty-hunters",
@@ -332,7 +356,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Galaxy_Guide_8:_Scouts",
    "system": "d6",
-   "note": "March 1993, by Bill Smith and Bill (William) Olmesdahl, ISBN 0874311888. Set in the New Republic era, covering Wild Space and the Unknown Regions."
+   "note": "March 1993, by Bill Smith and Bill (William) Olmesdahl, ISBN 0874311888. Set in the New Republic era, covering Wild Space and the Unknown Regions.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/Newrepublic.htm"
   },
   {
    "id": "galaxy-guide-9-fragments-from-the-rim",
@@ -345,7 +373,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Galaxy_Guide_9:_Fragments_from_the_Rim",
    "system": "d6",
-   "note": "May 1993, by Simon Smith and Eric S. Trautmann, ISBN 0874311926. Deliberately fragmentary: short entries rather than a single subject."
+   "note": "May 1993, by Simon Smith and Eric S. Trautmann, ISBN 0874311926. Deliberately fragmentary: short entries rather than a single subject.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "galaxy-guide-11-criminal-organizations",
@@ -358,7 +390,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Galaxy_Guide_11%3A_Criminal_Organizations",
    "system": "d6",
-   "note": "September 1994, by Rick D. Stuart, ISBN 0874312191. Sold under West End's New Republic era banner; set about six years after Return of the Jedi."
+   "note": "September 1994, by Rick D. Stuart, ISBN 0874312191. Sold under West End's New Republic era banner; set about six years after Return of the Jedi.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Galaxy_Guide_11%3A_Criminal_Organizations"
   },
   {
    "id": "galaxy-guide-12-aliens-enemies-and-allies",
@@ -384,7 +420,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Death_Star_Technical_Companion",
    "system": "d6",
-   "note": "96 pages, October 1991. A second edition was also published; this record is the first edition."
+   "note": "96 pages, October 1991. A second edition was also published; this record is the first edition.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "planets-of-the-galaxy-volume-one",
@@ -410,7 +450,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Heir_to_the_Empire_Sourcebook",
    "system": "d6",
-   "note": "July 1992, by Bill Slavicsek, ISBN 0874311799. Later superseded by The Thrawn Trilogy Sourcebook, which folds it into a single Second Edition volume."
+   "note": "July 1992, by Bill Slavicsek, ISBN 0874311799. Later superseded by The Thrawn Trilogy Sourcebook, which folds it into a single Second Edition volume.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Heir_to_the_Empire_Sourcebook"
   },
   {
    "id": "planets-of-the-galaxy-volume-two",
@@ -423,7 +467,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Planets_of_the_Galaxy,_Volume_Two",
    "system": "d6",
-   "note": "June 1992, by John Terra, ISBN 0874311802. The count of eight planets comes from the Wikipedia article on the volume; Wookieepedia does not list them."
+   "note": "June 1992, by John Terra, ISBN 0874311802. The count of eight planets comes from the Wikipedia article on the volume; Wookieepedia does not list them.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Planets_of_the_Galaxy,_Volume_Two"
   },
   {
    "id": "dark-empire-sourcebook",
@@ -436,7 +484,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Dark_Empire_Sourcebook",
    "system": "d6",
-   "note": "June 1993, by Michael Allen Horne (with Carol Hutchings), 126-133 pages depending on source, ISBN 0874311942. Covers the Veitch and Kennedy comic series, not a planet or sector."
+   "note": "June 1993, by Michael Allen Horne (with Carol Hutchings), 126-133 pages depending on source, ISBN 0874311942. Covers the Veitch and Kennedy comic series, not a planet or sector.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/Newrepublic.htm"
   },
   {
    "id": "han-solo-and-the-corporate-sector-sourcebook",
@@ -488,7 +540,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/flashpoint-brak-sector",
    "system": "d6",
-   "note": "Year confirmed via Open Library, ISBN 0874312531; some bookseller listings misdate it to 1999."
+   "note": "Year confirmed via Open Library, ISBN 0874312531; some bookseller listings misdate it to 1999.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "goroth-slave-of-the-empire",
@@ -514,7 +570,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/platts-starport-guide",
    "system": "d6",
-   "note": "160 pages, February 1995, by Peter Schweighofer."
+   "note": "160 pages, February 1995, by Peter Schweighofer.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "the-darkstryder-campaign",
@@ -527,7 +587,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/darkstryder-campaign",
    "system": "d6",
-   "note": "Boxed set, not a single book; the campaign book includes a story by Timothy Zahn. First of four DarkStryder releases."
+   "note": "Boxed set, not a single book; the campaign book includes a story by Timothy Zahn. First of four DarkStryder releases.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/Newrepublic.htm"
   },
   {
    "id": "shadows-of-the-empire-planets-guide",
@@ -540,7 +604,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Shadows_of_the_Empire_Planets_Guide",
    "system": "d6",
-   "note": "96 pages; sometimes catalogued as Shadows of the Empire Planets Collection. Distinct from the Shadows of the Empire Sourcebook, which the archive already holds."
+   "note": "96 pages; sometimes catalogued as Shadows of the Empire Planets Collection. Distinct from the Shadows of the Empire Sourcebook, which the archive already holds.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Shadows_of_the_Empire_Planets_Guide"
   },
   {
    "id": "shadows-of-the-empire-sourcebook",
@@ -553,7 +621,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Shadows_of_the_Empire_Sourcebook",
    "system": "d6",
-   "note": "June 1996, by Peter M. Schweighofer, 127 pages, ISBN 0874312817. Title collision risk: West End Games also published a separate Shadows of the Empire Planets Guide in 1996, a short four-world guide; this entry is the full sourcebook."
+   "note": "June 1996, by Peter M. Schweighofer, 127 pages, ISBN 0874312817. Title collision risk: West End Games also published a separate Shadows of the Empire Planets Guide in 1996, a short four-world guide; this entry is the full sourcebook.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "the-kathol-outback",
@@ -566,7 +638,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/the-kathol-outback",
    "system": "d6",
-   "note": "Product code 40118. Carries The DarkStryder Campaign as a line prefix on the cover."
+   "note": "Product code 40118. Carries The DarkStryder Campaign as a line prefix on the cover.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/Newrepublic.htm"
   },
   {
    "id": "the-kathol-rift",
@@ -579,7 +655,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/the-kathol-rift",
    "system": "d6",
-   "note": "96 pages, product code 40121. Carries The DarkStryder Campaign as a line prefix on the cover."
+   "note": "96 pages, product code 40121. Carries The DarkStryder Campaign as a line prefix on the cover.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/Newrepublic.htm"
   },
   {
    "id": "the-thrawn-trilogy-sourcebook",
@@ -592,7 +672,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_Thrawn_Trilogy_Sourcebook",
    "system": "d6",
-   "note": "April 1996, by Bill Slavicsek and Eric S. Trautmann, ISBN 0874312809. Consolidates and updates the Heir to the Empire, Dark Force Rising and The Last Command Sourcebooks, so it overlaps the 1992 Heir volume."
+   "note": "April 1996, by Bill Slavicsek and Eric S. Trautmann, ISBN 0874312809. Consolidates and updates the Heir to the Empire, Dark Force Rising and The Last Command Sourcebooks, so it overlaps the 1992 Heir volume.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/The_Thrawn_Trilogy_Sourcebook"
   },
   {
    "id": "the-truce-at-bakura-sourcebook",
@@ -605,7 +689,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_Truce_at_Bakura_Sourcebook",
    "system": "d6",
-   "note": "February 1996, by Kathy Tyers and Eric S. Trautmann, 152 pages, ISBN 0874312566. Includes original short fiction alongside the game material."
+   "note": "February 1996, by Kathy Tyers and Eric S. Trautmann, 152 pages, ISBN 0874312566. Includes original short fiction alongside the game material.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "lords-of-the-expanse",
@@ -618,7 +706,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Lords_of_the_Expanse",
    "system": "d6",
-   "note": "Boxed set rather than a single book."
+   "note": "Boxed set rather than a single book.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.fandom.com/wiki/Lords_of_the_Expanse"
   },
   {
    "id": "no-disintegrations-west-end-games",
@@ -670,7 +762,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/black-sands-of-socorro",
    "system": "d6",
-   "note": "ISBN 0874315034; often catalogued without the leading The."
+   "note": "ISBN 0874315034; often catalogued without the leading The.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "the-player-s-guide-to-tapani",
@@ -683,7 +779,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/players-guide-to-tapani",
    "system": "d6",
-   "note": "Companion volume to the Lords of the Expanse boxed set. Product code 40155, ISBN 0874315057; year from the published product list."
+   "note": "Companion volume to the Lords of the Expanse boxed set. Product code 40155, ISBN 0874315057; year from the published product list.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.fandom.com/wiki/Lords_of_the_Expanse"
   },
   {
    "id": "wretched-hives-of-scum-villainy",
@@ -696,7 +796,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.abebooks.com/9780874315004/Wretched-Hives-Scum-Villainy-087431500X/plp",
    "system": "d6",
-   "note": "116 pages, by Paul Danner, ISBN 087431500X. The wiki article title uses an ampersand, matching the cover; ISBN catalogue data (AbeBooks, Wikipedia line listing) spells out and. The archive's sibling record Hideouts & Strongholds already uses an ampersand, so the spelled-out form is not a consistent house convention."
+   "note": "116 pages, by Paul Danner, ISBN 087431500X. The wiki article title uses an ampersand, matching the cover; ISBN catalogue data (AbeBooks, Wikipedia line listing) spells out and. The archive's sibling record Hideouts & Strongholds already uses an ampersand, so the spelled-out form is not a consistent house convention.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "alien-encounters",
@@ -735,7 +839,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Imperial_Sourcebook",
    "system": "d6",
-   "note": "Faction sourcebook, not a place book. 144 pages. Year settled at 1989: the wiki article gives first printing October 1989, softcover November 1991, second edition June 1994; the 1988 date comes only from a Wikipedia line listing and is refuted. Wookieepedia's article text renders the title as The Imperial Sourcebook, though the mirrored article title is the bare Imperial Sourcebook."
+   "note": "Faction sourcebook, not a place book. 144 pages. Year settled at 1989: the wiki article gives first printing October 1989, softcover November 1991, second edition June 1994; the 1988 date comes only from a Wikipedia line listing and is refuted. Wookieepedia's article text renders the title as The Imperial Sourcebook, though the mirrored article title is the bare Imperial Sourcebook.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "the-rebel-alliance-sourcebook",
@@ -748,7 +856,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_Rebel_Alliance_Sourcebook",
    "system": "d6",
-   "note": "Faction sourcebook, not a place book. 144 pages; hardcover first edition June 1990, revised printing October 1990, second edition revised by Peter M. Schweighofer in early 1994. Eleven chapters covering Alliance history, organisation, intelligence, starships and starfighters, ground combat, droids, bases, support services and recruitment. Often catalogued without the leading The."
+   "note": "Faction sourcebook, not a place book. 144 pages; hardcover first edition June 1990, revised printing October 1990, second edition revised by Peter M. Schweighofer in early 1994. Eleven chapters covering Alliance history, organisation, intelligence, starships and starfighters, ground combat, droids, bases, support services and recruitment. Often catalogued without the leading The.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "cracken-s-rebel-field-guide",
@@ -774,7 +886,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Dark_Force_Rising_Sourcebook",
    "system": "d6",
-   "note": "Novel companion rather than a place book. Distinct from the novel Dark Force Rising, which the archive already holds; later collected into The Thrawn Trilogy Sourcebook, also already held."
+   "note": "Novel companion rather than a place book. Distinct from the novel Dark Force Rising, which the archive already holds; later collected into The Thrawn Trilogy Sourcebook, also already held.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://starwars.fandom.com/wiki/Dark_Force_Rising_Sourcebook"
   },
   {
    "id": "the-movie-trilogy-sourcebook",
@@ -787,7 +903,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/The_Movie_Trilogy_Sourcebook",
    "system": "d6",
-   "note": "Era sourcebook, not a place book. Consolidates Galaxy Guides 1, 3 and 5, which the archive already holds; superseded in 1997 by the Special Edition version. Published September 1993."
+   "note": "Era sourcebook, not a place book. Consolidates Galaxy Guides 1, 3 and 5, which the archive already holds; superseded in 1997 by the Special Edition version. Published September 1993.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "wanted-by-cracken",
@@ -800,7 +920,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Wanted_by_Cracken_(sourcebook)",
    "system": "d6",
-   "note": "Character compendium, not a place book. 96 pages. Title collision: the bare title also names an in-universe document on both wikis; this record is the West End Games book."
+   "note": "Character compendium, not a place book. 96 pages. Title collision: the bare title also names an in-universe document on both wikis; this record is the West End Games book.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/Newrepublic.htm"
   },
   {
    "id": "cracken-s-rebel-operatives",
@@ -813,7 +937,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Cracken%27s_Rebel_Operatives",
    "system": "d6",
-   "note": "Character compendium, not a place book."
+   "note": "Character compendium, not a place book.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "creatures-of-the-galaxy",
@@ -839,7 +967,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/The_Last_Command_Sourcebook",
    "system": "d6",
-   "note": "Novel companion rather than a place book. Published March 1994. Distinct from the novel The Last Command, already held; later collected into The Thrawn Trilogy Sourcebook, also already held."
+   "note": "Novel companion rather than a place book. Published March 1994. Distinct from the novel The Last Command, already held; later collected into The Thrawn Trilogy Sourcebook, also already held.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://starwars.fandom.com/wiki/The_Last_Command_Sourcebook"
   },
   {
    "id": "alliance-intelligence-reports",
@@ -852,7 +984,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Alliance_Intelligence_Reports",
    "system": "d6",
-   "note": "Threat and NPC compendium, not a place book. 95 pages. Some product lists render the title in the singular, Alliance Intelligence Report."
+   "note": "Threat and NPC compendium, not a place book. 95 pages. Some product lists render the title in the singular, Alliance Intelligence Report.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.fandom.com/wiki/Alliance_Intelligence_Reports"
   },
   {
    "id": "galladinium-s-fantastic-technology",
@@ -891,7 +1027,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/darkstryder-endgame",
    "system": "d6",
-   "note": "Fourth and final DarkStryder release, by Timothy O'Brien, George R. Strayton and Eric S. Trautmann, 128 pages, ISBN 0874312876. Retailers catalogue it as DarkStryder Endgame; the bare title Endgame collides with unrelated works, so this record is specifically the West End Games supplement."
+   "note": "Fourth and final DarkStryder release, by Timothy O'Brien, George R. Strayton and Eric S. Trautmann, 128 pages, ISBN 0874312876. Retailers catalogue it as DarkStryder Endgame; the bare title Endgame collides with unrelated works, so this record is specifically the West End Games supplement.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/Newrepublic.htm"
   },
   {
    "id": "tales-of-the-jedi-companion",
@@ -904,7 +1044,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Tales_of_the_Jedi_Companion",
    "system": "d6",
-   "note": "Era sourcebook, not a place book. Published November 1996; covers the first three Tales of the Jedi comic arcs, held separately in the archive as comics."
+   "note": "Era sourcebook, not a place book. Published November 1996; covers the first three Tales of the Jedi comic arcs, held separately in the archive as comics.",
+   "eras": [
+    "The Old Republic"
+   ],
+   "erasrc": "https://starwars.fandom.com/wiki/Tales_of_the_Jedi_Companion"
   },
   {
    "id": "the-jedi-academy-sourcebook",
@@ -917,7 +1061,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/The_Jedi_Academy_Sourcebook",
    "system": "d6",
-   "note": "Novel companion rather than a place book. Unrelated to Wizards of the Coast's Jedi Academy Training Manual, which the archive already holds."
+   "note": "Novel companion rather than a place book. Unrelated to Wizards of the Coast's Jedi Academy Training Manual, which the archive already holds.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/Newrepublic.htm"
   },
   {
    "id": "cracken-s-threat-dossier",
@@ -930,7 +1078,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Cracken%27s_Threat_Dossier",
    "system": "d6",
-   "note": "Compendium, not a place book."
+   "note": "Compendium, not a place book.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/Newrepublic.htm"
   },
   {
    "id": "cynabar-s-fantastic-technology-droids",
@@ -995,7 +1147,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/rules-of-engagement",
    "system": "d6",
-   "note": "Faction and rules supplement rather than a place book. Product code 40113, ISBN 0874315018; year confirmed via Open Library."
+   "note": "Faction and rules supplement rather than a place book. Product code 40113, ISBN 0874315018; year confirmed via Open Library.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "stock-ships",
@@ -1021,7 +1177,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Star_Wars_Trilogy_Sourcebook,_Special_Edition",
    "system": "d6",
-   "note": "Era sourcebook, not a place book. Reprints and updates material from The Star Wars Sourcebook (already held) and The Movie Trilogy Sourcebook; some lists punctuate the title with a dash."
+   "note": "Era sourcebook, not a place book. Reprints and updates material from The Star Wars Sourcebook (already held) and The Movie Trilogy Sourcebook; some lists punctuate the title with a dash.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.fandom.com/wiki/Star_Wars_Trilogy_Sourcebook,_Special_Edition"
   },
   {
    "id": "the-far-orbit-project",
@@ -1073,7 +1233,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Tatooine_Manhunt",
    "system": "d6",
-   "note": "32 pages, by Bill Slavicsek and Daniel Greenberg. Reprinted, updated for second edition, in Classic Adventures: Volume Three. No title collision: the bare title serves the module on both wikis."
+   "note": "32 pages, by Bill Slavicsek and Daniel Greenberg. Reprinted, updated for second edition, in Classic Adventures: Volume Three. No title collision: the bare title serves the module on both wikis.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "the-star-wars-campaign-pack",
@@ -1112,7 +1276,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Otherspace_(adventure)",
    "system": "d6",
-   "note": "Title collision: the bare title serves the in-universe realm on both wikis. Wookieepedia files the book as Otherspace (adventure); 1989, by Bill Slavicsek."
+   "note": "Title collision: the bare title serves the in-universe realm on both wikis. Wookieepedia files the book as Otherspace (adventure); 1989, by Bill Slavicsek.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.fandom.com/wiki/Otherspace_(adventure)"
   },
   {
    "id": "otherspace-ii-invasion",
@@ -1125,7 +1293,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Otherspace_II:_Invasion",
    "system": "d6",
-   "note": "Six episodes, by Douglas Kaufman. Wookieepedia and Wikipedia's product list both date it 1989."
+   "note": "Six episodes, by Douglas Kaufman. Wookieepedia and Wikipedia's product list both date it 1989.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.fandom.com/wiki/Otherspace_(adventure)"
   },
   {
    "id": "riders-of-the-maelstrom",
@@ -1151,7 +1323,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Scavenger_Hunt",
    "system": "d6",
-   "note": "1989, 40 pages, by Brad Freeman. Release month uncertain: the Archivum mirror's infobox gives June 1989 while its article text says January 1989. The datapacks were taken by the Empire from the wrecked Rebel base on Dankayo; the hunt runs through Squib traders, hostile Ugors and Death Star debris to an Imperial transport, the Elusive, bound for Coronar. The bare title does serve the module."
+   "note": "1989, 40 pages, by Brad Freeman. Release month uncertain: the Archivum mirror's infobox gives June 1989 while its article text says January 1989. The datapacks were taken by the Empire from the wrecked Rebel base on Dankayo; the hunt runs through Squib traders, hostile Ugors and Death Star debris to an Imperial transport, the Elusive, bound for Coronar. The bare title does serve the module.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.fandom.com/wiki/Scavenger_Hunt"
   },
   {
    "id": "starfall",
@@ -1190,7 +1366,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Death_in_the_Undercity",
    "system": "d6",
-   "note": "June 1990, by Michael Nystul; includes pre-generated characters and Quarren background. Reprinted in Classic Adventures: Volume Three."
+   "note": "June 1990, by Michael Nystul; includes pre-generated characters and Quarren background. Reprinted in Classic Adventures: Volume Three.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "the-game-chambers-of-questal",
@@ -1242,7 +1422,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Graveyard_of_Alderaan",
    "system": "d6",
-   "note": "Title collision: the Graveyard of Alderaan is also the in-universe name for the shattered system, but both wikis serve the book at the bare title. 64 pages, by Bill Slavicsek."
+   "note": "Title collision: the Graveyard of Alderaan is also the in-universe name for the shattered system, but both wikis serve the book at the bare title. 64 pages, by Bill Slavicsek.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "mission-to-lianna",
@@ -1294,7 +1478,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",
-   "note": "Year from Wikipedia's West End product list; the reprint is confirmed by the Classic Adventures article on the Archivum mirror. The scenario itself is not described because the Wookieepedia page 402'd on every attempt."
+   "note": "Year from Wikipedia's West End product list; the reprint is confirmed by the Classic Adventures article on the Archivum mirror. The scenario itself is not described because the Wookieepedia page 402'd on every attempt.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://youtini.com/book/the-politics-of-contraband"
   },
   {
    "id": "supernova",
@@ -1320,7 +1508,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Twin_Stars_of_Kira_(sourcebook)",
    "system": "d6",
-   "note": "Title collision: on Wookieepedia the bare title serves the in-universe binary system and the book sits at Twin Stars of Kira (sourcebook). 96 pages, 1993."
+   "note": "Title collision: on Wookieepedia the bare title serves the in-universe binary system and the book sits at Twin Stars of Kira (sourcebook). 96 pages, 1993.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Twin_Stars_of_Kira_(sourcebook)"
   },
   {
    "id": "classic-adventures",
@@ -1333,7 +1525,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Classic_Adventures",
    "system": "d6",
-   "note": "July 1995. Volume one carries no volume number on the title; the later books are numbered Volume Two through Volume Five."
+   "note": "July 1995. Volume one carries no volume number on the title; the later books are numbered Volume Two through Volume Five.",
+   "eras": [
+    "New Republic"
+   ],
+   "erasrc": "https://youtini.com/book/the-politics-of-contraband"
   },
   {
    "id": "classic-adventures-volume-two",
@@ -1346,7 +1542,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",
-   "note": "Year from Wikipedia's West End product list; Youtini gives 1 July 1995. Contents (Graveyard of Alderaan, Domain of Evil; authors Bill Slavicsek and Jim Bambra) from Youtini."
+   "note": "Year from Wikipedia's West End product list; Youtini gives 1 July 1995. Contents (Graveyard of Alderaan, Domain of Evil; authors Bill Slavicsek and Jim Bambra) from Youtini.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "classic-campaigns",
@@ -1372,7 +1572,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars_Classic_Adventures_Volume_Three",
    "system": "d6",
-   "note": "Wikipedia titles its article Star Wars Classic Adventures Volume Three; the Wookieepedia form used here, Classic Adventures: Volume Three, matches how other West End pages cite it."
+   "note": "Wikipedia titles its article Star Wars Classic Adventures Volume Three; the Wookieepedia form used here, Classic Adventures: Volume Three, matches how other West End pages cite it.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
    "id": "classic-adventures-volume-four",
@@ -1978,7 +2182,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Edge_of_the_Empire_Beginner_Game",
    "system": "Narrative Dice",
-   "note": "Released 17 December 2012, ahead of the 2013 Core Rulebook, so Legends by publication date - earlier than the 2013-2017 window this segment nominally covers."
+   "note": "Released 17 December 2012, ahead of the 2013 Core Rulebook, so Legends by publication date - earlier than the 2013-2017 window this segment nominally covers.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
   },
   {
    "id": "the-long-arm-of-the-hutt",
@@ -1991,7 +2199,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_Long_Arm_of_the_Hutt",
    "system": "Narrative Dice",
-   "note": "Released 14 December 2012 as a free PDF download rather than a retail book; 46 pages."
+   "note": "Released 14 December 2012 as a free PDF download rather than a retail book; 46 pages.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
   },
   {
    "id": "beyond-the-rim",
@@ -2004,7 +2216,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Beyond_the_Rim",
    "system": "Narrative Dice",
-   "note": "Released 6 September 2013, before the April 2014 reset, so filed as Legends."
+   "note": "Released 6 September 2013, before the April 2014 reset, so filed as Legends.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
   },
   {
    "id": "enter-the-unknown",
@@ -2017,7 +2233,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars_Roleplaying_Game_(Fantasy_Flight_Games)",
    "system": "Narrative Dice",
-   "note": "Released 6 December 2013, before the April 2014 continuity reset, so filed as Legends."
+   "note": "Released 6 December 2013, before the April 2014 continuity reset, so filed as Legends.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
   },
   {
    "id": "star-wars-edge-of-the-empire-core-rulebook",
@@ -2030,7 +2250,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Edge_of_the_Empire_Core_Rulebook",
    "system": "Narrative Dice",
-   "note": "Published 5 July 2013, 448 pages, ISBN 9781616616571. Filed Legends because it predates the April 2014 continuity reset; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends."
+   "note": "Published 5 July 2013, 448 pages, ISBN 9781616616571. Filed Legends because it predates the April 2014 continuity reset; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
   },
   {
    "id": "star-wars-edge-of-the-empire-game-master-s-k",
@@ -2043,7 +2267,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Edge_of_the_Empire_Game_Master%27s_Kit",
    "system": "Narrative Dice",
-   "note": "Released 5 July 2013. An accessory rather than a sourcebook; include or drop depending on how the shelf treats screens."
+   "note": "Released 5 July 2013. An accessory rather than a sourcebook; include or drop depending on how the shelf treats screens.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
   },
   {
    "id": "under-a-black-sun",
@@ -2056,7 +2284,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Shadows_of_a_Black_Sun",
    "system": "Narrative Dice",
-   "note": "One product under two names. Archivum's article (filed under the original name) states it was released 15 June 2013 for Free RPG Day as 'Shadows of a Black Sun' and reissued as a free download under the title 'Under a Black Sun' on 5 September 2013; Wikipedia's line listing dates 'Under a Black Sun' to 15 June 2013. Either way the year is 2013 and the record is Legends. 42 pages, Edge of the Empire."
+   "note": "One product under two names. Archivum's article (filed under the original name) states it was released 15 June 2013 for Free RPG Day as 'Shadows of a Black Sun' and reissued as a free download under the title 'Under a Black Sun' on 5 September 2013; Wikipedia's line listing dates 'Under a Black Sun' to 15 June 2013. Either way the year is 2013 and the record is Legends. 42 pages, Edge of the Empire.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
   },
   {
    "id": "dangerous-covenants",
@@ -2069,7 +2301,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Dangerous_Covenants",
    "system": "Narrative Dice",
-   "note": "Published 28 February 2014, two months before the April 2014 reset, so filed as Legends on publication date."
+   "note": "Published 28 February 2014, two months before the April 2014 reset, so filed as Legends on publication date.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
   },
   {
    "id": "far-horizons",
@@ -2082,7 +2318,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Far_Horizons",
    "system": "Narrative Dice",
-   "note": "Published 14 August 2014, after the April 2014 reset, so filed as canon despite the 2014 year; FFG supplements do not strictly adhere to either continuity."
+   "note": "Published 14 August 2014, after the April 2014 reset, so filed as canon despite the 2014 year; FFG supplements do not strictly adhere to either continuity.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "onslaught-at-arda-i",
@@ -2095,7 +2335,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Onslaught_at_Arda_I",
    "system": "Narrative Dice",
-   "note": "Post-2014 FFG, filed canon. Published 14 August 2014."
+   "note": "Post-2014 FFG, filed canon. Published 14 August 2014.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "rescue-at-glare-peak",
@@ -2108,7 +2352,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Rescue_at_Glare_Peak",
    "system": "Narrative Dice",
-   "note": "Post-2014 FFG, filed canon. Not a retail product: printed for Fantasy Flight's Rebellion Day in-store event, 13 September 2014, so it is scarcer than the rest of the line."
+   "note": "Post-2014 FFG, filed canon. Not a retail product: printed for Fantasy Flight's Rebellion Day in-store event, 13 September 2014, so it is scarcer than the rest of the line.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "star-wars-age-of-rebellion-beginner-game",
@@ -2121,7 +2369,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Age_of_Rebellion_Beginner_Game",
    "system": "Narrative Dice",
-   "note": "Post-2014 FFG, filed canon; the line's supplements do not strictly adhere to either continuity. Dated 25 April 2014, the reset day itself, so it sits on the boundary but not before it."
+   "note": "Post-2014 FFG, filed canon; the line's supplements do not strictly adhere to either continuity. Dated 25 April 2014, the reset day itself, so it sits on the boundary but not before it.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "star-wars-age-of-rebellion-core-rulebook",
@@ -2134,7 +2386,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Age_of_Rebellion_Core_Rulebook",
    "system": "Narrative Dice",
-   "note": "Published 3 July 2014, 464 pages, ISBN 9781616617806. Filed canon as a post-April-2014 release; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends."
+   "note": "Published 3 July 2014, 464 pages, ISBN 9781616617806. Filed canon as a post-April-2014 release; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "star-wars-age-of-rebellion-game-master-s-kit",
@@ -2147,7 +2403,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Age_of_Rebellion_Game_Master%27s_Kit",
    "system": "Narrative Dice",
-   "note": "Post-2014 FFG, filed canon. A screen-and-booklet kit rather than a bound book; released 3 July 2014, the same day as the core rulebook."
+   "note": "Post-2014 FFG, filed canon. A screen-and-booklet kit rather than a bound book; released 3 July 2014, the same day as the core rulebook.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "stay-on-target",
@@ -2160,7 +2420,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Stay_on_Target_(sourcebook)",
    "system": "Narrative Dice",
-   "note": "Post-2014 FFG, filed canon. Title collision: Wookieepedia's bare 'Stay on Target' is an in-universe Rebel propaganda poster. Catalogued here is the FFG sourcebook, SKU SWA25, 96 pages, 23 December 2014."
+   "note": "Post-2014 FFG, filed canon. Title collision: Wookieepedia's bare 'Stay on Target' is an in-universe Rebel propaganda poster. Catalogued here is the FFG sourcebook, SKU SWA25, 96 pages, 23 December 2014.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "suns-of-fortune",
@@ -2173,7 +2437,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/Suns_of_Fortune",
    "system": "Narrative Dice",
-   "note": "An Edge of the Empire supplement published 24 January 2014, 144 pages, ISBN 9781616616854. Filed Legends because it predates the April 2014 reset by three months, despite the 2014 date; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either continuity."
+   "note": "An Edge of the Empire supplement published 24 January 2014, 144 pages, ISBN 9781616616854. Filed Legends because it predates the April 2014 reset by three months, despite the 2014 date; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either continuity.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
   },
   {
    "id": "the-jewel-of-yavin",
@@ -2186,7 +2454,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/The_Jewel_of_Yavin",
    "system": "Narrative Dice",
-   "note": "Published 31 March 2014, before the April 2014 reset, so filed as Legends on publication date. Published title carries the definite article; often listed as 'Jewel of Yavin'."
+   "note": "Published 31 March 2014, before the April 2014 reset, so filed as Legends on publication date. Published title carries the definite article; often listed as 'Jewel of Yavin'.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
   },
   {
    "id": "chronicles-of-the-gatekeeper",
@@ -2199,7 +2471,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Chronicles_of_the_Gatekeeper",
    "system": "Narrative Dice",
-   "note": "Post-2014 Fantasy Flight release, catalogued as canon. A 96-page adventure book, not a boxed set. Published 5 November 2015."
+   "note": "Post-2014 Fantasy Flight release, catalogued as canon. A 96-page adventure book, not a boxed set. Published 5 November 2015.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "desperate-allies",
@@ -2212,7 +2488,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/news/2015/2/6/desperate-allies/",
    "system": "Narrative Dice",
-   "note": "Post-2014 FFG, filed canon. Announced February 2015 for Q2; released 18 June 2015 per Youtini and Wikipedia's line listing."
+   "note": "Post-2014 FFG, filed canon. Announced February 2015 for Q2; released 18 June 2015 per Youtini and Wikipedia's line listing.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "fly-casual",
@@ -2225,7 +2505,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/products/star-wars-edge-of-the-empire/products/fly-casual/",
    "system": "Narrative Dice",
-   "note": "Published 23 February 2015, after the April 2014 reset, so filed as canon; Wookieepedia notes FFG supplements do not strictly adhere to either continuity."
+   "note": "Published 23 February 2015, after the April 2014 reset, so filed as canon; Wookieepedia notes FFG supplements do not strictly adhere to either continuity.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "keeping-the-peace",
@@ -2238,7 +2522,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Keeping_the_Peace",
    "system": "Narrative Dice",
-   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Cover subtitle: A Guardian Sourcebook. Published 17 December 2015."
+   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Cover subtitle: A Guardian Sourcebook. Published 17 December 2015.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "lords-of-nal-hutta",
@@ -2251,7 +2539,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/news/2015/2/5/journey-into-hutt-space/",
    "system": "Narrative Dice",
-   "note": "Year corrected from 2014: announced September 2014 but released 5 February 2015, per Fantasy Flight's own 'now available' announcement and Wookieepedia. An Edge of the Empire supplement, 144 pages, ISBN 9781616616939. Filed canon as a post-April-2014 release; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends."
+   "note": "Year corrected from 2014: announced September 2014 but released 5 February 2015, per Fantasy Flight's own 'now available' announcement and Wookieepedia. An Edge of the Empire supplement, 144 pages, ISBN 9781616616939. Filed canon as a post-April-2014 release; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "mask-of-the-pirate-queen",
@@ -2264,7 +2556,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/products/star-wars-edge-of-the-empire/products/mask-pirate-queen/",
    "system": "Narrative Dice",
-   "note": "Published 19 November 2015, after the April 2014 reset, so filed as canon; Wookieepedia notes FFG supplements do not strictly adhere to either continuity."
+   "note": "Published 19 November 2015, after the April 2014 reset, so filed as canon; Wookieepedia notes FFG supplements do not strictly adhere to either continuity.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "star-wars-force-and-destiny-beginner-game",
@@ -2277,7 +2573,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/products/star-wars-force-and-destiny/products/star-wars-force-and-destiny-beginner-game/",
    "system": "Narrative Dice",
-   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Published 18 June 2015, a month before the core rulebook. Its follow-up adventure Lure of the Lost was a free PDF download, not a published book, and is not catalogued."
+   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Published 18 June 2015, a month before the core rulebook. Its follow-up adventure Lure of the Lost was a free PDF download, not a published book, and is not catalogued.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "star-wars-force-and-destiny-core-rulebook",
@@ -2290,7 +2590,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Force_and_Destiny_Core_Rulebook",
    "system": "Narrative Dice",
-   "note": "Published 30 July 2015, 448 pages, ISBN 9781633441224. Filed canon as a post-April-2014 release; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends."
+   "note": "Published 30 July 2015, 448 pages, ISBN 9781633441224. Filed canon as a post-April-2014 release; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "star-wars-force-and-destiny-game-master-s-ki",
@@ -2303,7 +2607,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Star_Wars:_Force_and_Destiny_Game_Master%27s_Kit",
    "system": "Narrative Dice",
-   "note": "Post-2014 Fantasy Flight release, catalogued as canon. An accessory rather than a sourcebook, but it carries an original adventure, Hidden Depths, and expanded Knight-level play rules. Published 30 July 2015."
+   "note": "Post-2014 Fantasy Flight release, catalogued as canon. An accessory rather than a sourcebook, but it carries an original adventure, Hidden Depths, and expanded Knight-level play rules. Published 30 July 2015.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "strongholds-of-resistance",
@@ -2316,7 +2624,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/products/star-wars-age-of-rebellion/products/strongholds-resistance/",
    "system": "Narrative Dice",
-   "note": "An Age of Rebellion supplement published 12 November 2015, 144 pages, ISBN 9781633441385, product code SWA30. Filed canon as a post-April-2014 release; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends."
+   "note": "An Age of Rebellion supplement published 12 November 2015, 144 pages, ISBN 9781633441385, product code SWA30. Filed canon as a post-April-2014 release; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "endless-vigil",
@@ -2329,7 +2641,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Endless_Vigil",
    "system": "Narrative Dice",
-   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Cover subtitle: A Sentinel Sourcebook. Published 31 October 2016."
+   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Cover subtitle: A Sentinel Sourcebook. Published 31 October 2016.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "forged-in-battle",
@@ -2342,7 +2658,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/news/2016/5/10/forged-in-battle/",
    "system": "Narrative Dice",
-   "note": "Post-2014 FFG, filed canon. Announced May 2016 for Q3; released 18 August 2016."
+   "note": "Post-2014 FFG, filed canon. Announced May 2016 for Q3; released 18 August 2016.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "friends-like-these",
@@ -2355,7 +2675,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Friends_Like_These",
    "system": "Narrative Dice",
-   "note": "Post-2014 FFG, filed canon. 96 pages. Written for Age of Rebellion but sold as compatible with Edge of the Empire and Force and Destiny. Released December 2016: FFG's 15 August 2016 announcement promised it for the fourth quarter of that year, Bell of Lost Souls reported it 'on shelves now' on 11 December 2016, and Wookieepedia, Wikipedia and Jedi-Bibliothek give 8 December 2016. Audit-23 had dated it 2017 from Noble Knight's catalogue and first reviews in January 2017, which came after release."
+   "note": "Post-2014 FFG, filed canon. 96 pages. Written for Age of Rebellion but sold as compatible with Edge of the Empire and Force and Destiny. Released December 2016: FFG's 15 August 2016 announcement promised it for the fourth quarter of that year, Bell of Lost Souls reported it 'on shelves now' on 11 December 2016, and Wookieepedia, Wikipedia and Jedi-Bibliothek give 8 December 2016. Audit-23 had dated it 2017 from Noble Knight's catalogue and first reviews in January 2017, which came after release.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "lead-by-example",
@@ -2368,7 +2692,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Lead_by_Example",
    "system": "Narrative Dice",
-   "note": "Post-2014 FFG, filed canon. 96 pages, 4 February 2016 - later than the surrounding career books' announcement order suggests."
+   "note": "Post-2014 FFG, filed canon. 96 pages, 4 February 2016 - later than the surrounding career books' announcement order suggests.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "nexus-of-power",
@@ -2381,7 +2709,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/news/2015/11/2/nexus-of-power/",
    "system": "Narrative Dice",
-   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Announced November 2015, published March 2016; the source cited is the publisher's announcement."
+   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Announced November 2015, published March 2016; the source cited is the publisher's announcement.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "savage-spirits",
@@ -2394,7 +2726,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Savage_Spirits",
    "system": "Narrative Dice",
-   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Cover subtitle: A Seeker Sourcebook. Published 2 June 2016."
+   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Cover subtitle: A Seeker Sourcebook. Published 2 June 2016.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "special-modifications",
@@ -2407,7 +2743,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Special_Modifications",
    "system": "Narrative Dice",
-   "note": "Published 24 March 2016, after the April 2014 reset, so filed as canon; Wookieepedia notes FFG supplements do not strictly adhere to either continuity."
+   "note": "Published 24 March 2016, after the April 2014 reset, so filed as canon; Wookieepedia notes FFG supplements do not strictly adhere to either continuity.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "disciples-of-harmony",
@@ -2420,7 +2760,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/news/2017/1/13/disciples-of-harmony/",
    "system": "Narrative Dice",
-   "note": "Force and Destiny Consular sourcebook, confirmed. Announced 13 January 2017 and released 1 June 2017; sold at retail as 'Disciples of Harmony: A Sourcebook for Consulars', product code SWF35. Filed canon as a post-April-2014 release; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends."
+   "note": "Force and Destiny Consular sourcebook, confirmed. Announced 13 January 2017 and released 1 June 2017; sold at retail as 'Disciples of Harmony: A Sourcebook for Consulars', product code SWF35. Filed canon as a post-April-2014 release; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "ghosts-of-dathomir",
@@ -2433,7 +2777,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/news/2017/10/19/begin-your-search-1/",
    "system": "Narrative Dice",
-   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Published 19 October 2017. Unrelated to the comic Darth Maul: Son of Dathomir already held."
+   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Published 19 October 2017. Unrelated to the comic Darth Maul: Son of Dathomir already held.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "no-disintegrations-fantasy-flight",
@@ -2446,7 +2794,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/products/star-wars-edge-of-the-empire/products/no-disintegrations/",
    "system": "Narrative Dice",
-   "note": "Published 2 February 2017, so filed as canon. Title collision: the bare title is a Wookieepedia disambiguation page pointing at the Legends short story 'No Disintegrations, Please'; this record is the FFG sourcebook. Disambiguated on apply: West End Games published a d6 bounty-hunter adventure book under this title in 1997 and Fantasy Flight an Edge of the Empire career book in 2017. Neither holds the bare title."
+   "note": "Published 2 February 2017, so filed as canon. Title collision: the bare title is a Wookieepedia disambiguation page pointing at the Legends short story 'No Disintegrations, Please'; this record is the FFG sourcebook. Disambiguated on apply: West End Games published a d6 bounty-hunter adventure book under this title in 1997 and Fantasy Flight an Edge of the Empire career book in 2017. Neither holds the bare title.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "cyphers-and-masks",
@@ -2459,7 +2811,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/products/star-wars-age-of-rebellion/products/cyphers-and-masks/",
    "system": "Narrative Dice",
-   "note": "Post-2014 FFG, filed canon. SKU SWA53, 96 pages, 16 August 2018 - the last book in the line, released after Fully Operational despite being announced earlier."
+   "note": "Post-2014 FFG, filed canon. SKU SWA53, 96 pages, 16 August 2018 - the last book in the line, released after Fully Operational despite being announced earlier.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "dawn-of-rebellion",
@@ -2472,7 +2828,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Dawn_of_Rebellion",
    "system": "Narrative Dice",
-   "note": "Line-agnostic: branded to no single line and usable with Edge of the Empire, Age of Rebellion and Force and Destiny alike. Post-2014 Fantasy Flight release, catalogued as canon. Published 22 February 2018; 144 pages, with a foreword by Dave Filoni. Distinct from the novel A New Dawn."
+   "note": "Line-agnostic: branded to no single line and usable with Edge of the Empire, Age of Rebellion and Force and Destiny alike. Post-2014 Fantasy Flight release, catalogued as canon. Published 22 February 2018; 144 pages, with a foreword by Dave Filoni. Distinct from the novel A New Dawn.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2017/7/11/dawn-of-rebellion/"
   },
   {
    "id": "fully-operational",
@@ -2485,7 +2845,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Fully_Operational",
    "system": "Narrative Dice",
-   "note": "Post-2014 FFG, filed canon. 96 pages, 29 March 2018."
+   "note": "Post-2014 FFG, filed canon. 96 pages, 29 March 2018.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "knights-of-fate",
@@ -2498,7 +2862,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Knights_of_Fate",
    "system": "Narrative Dice",
-   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Cover subtitle: A Warrior Sourcebook. Published 21 June 2018; last of the six career books."
+   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Cover subtitle: A Warrior Sourcebook. Published 21 June 2018; last of the six career books.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "unlimited-power",
@@ -2511,7 +2879,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/products/star-wars-force-and-destiny/products/unlimited-power/",
    "system": "Narrative Dice",
-   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Title collides with the Star Wars: Unlimited card game; this is the Mystic sourcebook, published 31 May 2018."
+   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Title collides with the Star Wars: Unlimited card game; this is the Mystic sourcebook, published 31 May 2018.",
+   "eras": [
+    "Age of Rebellion"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
    "id": "allies-and-adversaries",
@@ -2537,7 +2909,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/news/2019/3/8/collapse-of-the-republic/",
    "system": "Narrative Dice",
-   "note": "Line-agnostic: an era sourcebook compatible with all three lines, and the direct sequel to Rise of the Separatists. Post-2014 Fantasy Flight release, catalogued as canon. Published 28 June 2019."
+   "note": "Line-agnostic: an era sourcebook compatible with all three lines, and the direct sequel to Rise of the Separatists. Post-2014 Fantasy Flight release, catalogued as canon. Published 28 June 2019.",
+   "eras": [
+    "Fall of the Jedi"
+   ],
+   "erasrc": "https://www.fantasyflightgames.com/en/news/2019/3/8/collapse-of-the-republic/"
   },
   {
    "id": "gadgets-and-gear",
@@ -2563,7 +2939,11 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://jedipedia.net/wiki/Rise_of_the_Separatists",
    "system": "Narrative Dice",
-   "note": "Line-agnostic: an era sourcebook compatible with all three lines. Post-2014 Fantasy Flight release, catalogued as canon. Announced August 2018 but published 9 May 2019; 144 pages."
+   "note": "Line-agnostic: an era sourcebook compatible with all three lines. Post-2014 Fantasy Flight release, catalogued as canon. Announced August 2018 but published 9 May 2019; 144 pages.",
+   "eras": [
+    "Fall of the Jedi"
+   ],
+   "erasrc": "https://jedipedia.net/wiki/Rise_of_the_Separatists"
   },
   {
    "id": "starships-and-speeders",

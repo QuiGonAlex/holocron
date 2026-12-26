@@ -421,5 +421,17 @@ ok('atlas layer populated',(G.atlas||[]).length>6000,(G.atlas||[]).length+' syst
   ok('every sourcebook era link names a real era of its own edition, with a source',bad.length===0,bad.slice(0,4).join('; '));
 }
 
+/* 34. Every West End and Fantasy Flight book is either mapped to an era or named
+   in the audit-33 ledger with the reason it is not. A new book on either shelf
+   must be decided, not forgotten; and a book mapped later must leave the ledger. */
+{
+  const un=JSON.parse(fs.readFileSync(path.join(root,'data/audit-33/unmapped.json'),'utf8'));
+  const left=new Map(un.map(u=>[u.t,u.why])),bad=[];
+  const shelf=(S.books||[]).filter(b=>/^(weg|ffg)/.test(b.line));
+  shelf.forEach(b=>{if(!!b.eras===left.has(b.t))bad.push(b.t+(b.eras?': mapped but still in the ledger':': no era and no reason'));});
+  un.forEach(u=>{if(!u.why)bad.push(u.t+': no reason');if(!shelf.some(b=>b.t===u.t))bad.push(u.t+': not on the shelf');});
+  ok('every West End and Fantasy Flight book has an era or a stated reason for none',bad.length===0,bad.slice(0,4).join('; '));
+}
+
 console.log('\n'+pass+' passed, '+fail+' failed');
 process.exit(fail?1:0);

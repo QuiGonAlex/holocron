@@ -1,0 +1,267 @@
+[
+ {
+  "t": "Star Wars: The Roleplaying Game",
+  "line": "weg-core",
+  "why": "rules, not a period"
+ },
+ {
+  "t": "The Star Wars Rules Companion",
+  "line": "weg-core",
+  "why": "rules, not a period"
+ },
+ {
+  "t": "Star Wars: The Roleplaying Game, Second Edition",
+  "line": "weg-core",
+  "why": "rules, not a period"
+ },
+ {
+  "t": "Star Wars Gamemaster Handbook",
+  "line": "weg-core",
+  "why": "rules, not a period"
+ },
+ {
+  "t": "Star Wars Live-Action Adventures",
+  "line": "weg-core",
+  "why": "rules, not a period"
+ },
+ {
+  "t": "Star Wars: The Roleplaying Game, Second Edition, Revised and Expanded",
+  "line": "weg-core",
+  "why": "rules, not a period"
+ },
+ {
+  "t": "Star Wars Introductory Adventure Game",
+  "line": "weg-core",
+  "why": "rules, not a period"
+ },
+ {
+  "t": "Galaxy Guide 4: Alien Races",
+  "line": "weg-gg",
+  "why": "species catalogue; the timeline's circa 0-2 ABY is its in-universe framing"
+ },
+ {
+  "t": "Galaxy Guide 10: Bounty Hunters",
+  "line": "weg-gg",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Galaxy Guide 7: Mos Eisley",
+  "line": "weg-gg",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Galaxy Guide 12: Aliens - Enemies and Allies",
+  "line": "weg-gg",
+  "why": "species catalogue; the timeline's circa 0-2 ABY is its in-universe framing"
+ },
+ {
+  "t": "Planets of the Galaxy, Volume One",
+  "line": "weg-world",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Han Solo and the Corporate Sector Sourcebook",
+  "line": "weg-world",
+  "why": "evidence points two ways: drawn from novels this archive dates 2 BBY, but the timeline lists the book at 10 ABY"
+ },
+ {
+  "t": "Planets of the Galaxy, Volume Three",
+  "line": "weg-world",
+  "why": "described as during the Civil War, which spans two archive eras"
+ },
+ {
+  "t": "The Star Wars Planets Collection",
+  "line": "weg-world",
+  "why": "reprints Volumes One, Two and Three; only Volume Two is dated"
+ },
+ {
+  "t": "Goroth: Slave of the Empire",
+  "line": "weg-world",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "No Disintegrations (West End Games)",
+  "line": "weg-world",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Operation: Elrood",
+  "line": "weg-world",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Secrets of the Sisar Run",
+  "line": "weg-world",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Alien Encounters",
+  "line": "weg-world",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Hideouts & Strongholds",
+  "line": "weg-world",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Cracken's Rebel Field Guide",
+  "line": "weg-camp",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Creatures of the Galaxy",
+  "line": "weg-camp",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Galladinium's Fantastic Technology",
+  "line": "weg-camp",
+  "why": "equipment catalogue; the timeline's circa 0-2 ABY is its in-universe framing"
+ },
+ {
+  "t": "Heroes & Rogues",
+  "line": "weg-camp",
+  "why": "character templates; the timeline's circa 0-2 and 4 ABY are its in-universe framing"
+ },
+ {
+  "t": "Cynabar's Fantastic Technology: Droids",
+  "line": "weg-camp",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Gundark's Fantastic Technology: Personal Gear",
+  "line": "weg-camp",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Pirates & Privateers",
+  "line": "weg-camp",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Platt's Smugglers Guide",
+  "line": "weg-camp",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Stock Ships",
+  "line": "weg-camp",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "The Far Orbit Project",
+  "line": "weg-camp",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Battle for the Golden Sun",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Strike Force: Shantipole",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "The Star Wars Campaign Pack",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Crisis on Cloud City",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Riders of the Maelstrom",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Starfall",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Black Ice",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "The Game Chambers of Questal",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "The Isis Coordinates",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Domain of Evil",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Mission to Lianna",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Planet of the Mists",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "The Abduction of Crying Dawn Singer",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Supernova",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Classic Campaigns",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Classic Adventures: Volume Four",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Instant Adventures",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Tapani Sector Instant Adventures",
+  "line": "weg-adv",
+  "why": "shares a setting with Lords of the Expanse (3 ABY) but no source dates the scenarios"
+ },
+ {
+  "t": "Classic Adventures: Volume Five",
+  "line": "weg-adv",
+  "why": "no fetched source dates it"
+ },
+ {
+  "t": "Allies and Adversaries",
+  "line": "ffg",
+  "why": "compendium across all three lines, not tied to a period"
+ },
+ {
+  "t": "Gadgets and Gear",
+  "line": "ffg",
+  "why": "compendium across all three lines, not tied to a period"
+ },
+ {
+  "t": "Starships and Speeders",
+  "line": "ffg",
+  "why": "compendium across all three lines, not tied to a period"
+ }
+]

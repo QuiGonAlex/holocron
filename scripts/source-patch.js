@@ -10,7 +10,8 @@
 
    It refuses on its own account:
      - a title that matches no book
-     - a field outside year, pub, syn, scope, note, cont, src
+     - a field outside year, pub, syn, scope, note, cont, src, eras, erasrc
+     - eras without erasrc, or the reverse: a mapping travels with its evidence
      - a change with no finding (>20 chars) or no fetched source URL
      - a value identical to the current one
    and, after source-apply has run, it checks that every book id survived
@@ -30,7 +31,7 @@ const lineName={};S.lines.forEach(l=>{lineName[l.id]=l.name;});
 const books=S.books.map(b=>({...b,line:lineName[b.line]}));
 const byT={};books.forEach(b=>{byT[b.t]=b;});
 
-const FIELDS=['year','pub','syn','scope','note','cont','src'];
+const FIELDS=['year','pub','syn','scope','note','cont','src','eras','erasrc'];
 const IN=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));
 const dry=process.argv.includes('--dry');
 const rej=[],log=[];let changed=0;
@@ -43,6 +44,7 @@ for(const f of IN){
   if(!/^https?:\/\//.test(String(f.source||''))){rej.push(tag+': no fetched source URL');continue;}
   const bad=Object.keys(f.set).filter(k=>!FIELDS.includes(k));
   if(bad.length){rej.push(tag+': cannot set '+bad.join(', '));continue;}
+  if(('eras' in f.set)!==('erasrc' in f.set)){rej.push(tag+': eras and erasrc must be set together');continue;}
   const same=Object.keys(f.set).filter(k=>String(f.set[k])===String(b[k]));
   if(same.length){rej.push(tag+': '+same.join(', ')+' identical to the current value');continue;}
   const parts=[];

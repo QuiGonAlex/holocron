@@ -113,3 +113,478 @@ Friends Like These
     note: "Post-2014 FFG, filed canon. 96 pages. Written for Age of Rebellion but sold as compatible with Edge of the Empire and Force and Destiny. RELEASE DATE DISPUTED: Wookieepedia and Wikipedia both give 8 December 2016; audit-23 dated it 2017 because FFG announced it in August 2016, Noble Knight catalogues it as 2017 and the first reviews ran in late January 2017. The year stays 2017 pending a decision; see data/source-weak.json." -> "Post-2014 FFG, filed canon. 96 pages. Written for Age of Rebellion but sold as compatible with Edge of the Empire and Force and Destiny. Released December 2016: FFG's 15 August 2016 announcement promised it for the fourth quarter of that year, Bell of Lost Souls reported it 'on shelves now' on 11 December 2016, and Wookieepedia, Wikipedia and Jedi-Bibliothek give 8 December 2016. Audit-23 had dated it 2017 from Noble Knight's catalogue and first reviews in January 2017, which came after release."
     Audit-30: year changed 2017 -> 2016. FFG news 2016-08-15 says it will be available in the fourth quarter of this year; Bell of Lost Souls, dated 2016-12-11, says it is on shelves now; Wookieepedia, Wikipedia and Jedi-Bibliothek give 8 December 2016. Audit-23's 2017 rested on a retailer catalogue and January 2017 reviews, which postdate release.
     https://belloflostsouls.net/?p=148712
+The Star Wars Sourcebook
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: covers the ships, droids and gear of the original trilogy; the dated timeline places its in-universe extracts at 0 to about 2 ABY.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Galaxy Guide 1: A New Hope
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: film sourcebook for A New Hope; the timeline places its stories from Yavin to a year after.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Galaxy Guide 2: Yavin and Bespin
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: listed under the Era of Rebellion supplements; the Yavin half is the Rebel-held moon.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Galaxy Guide 3: The Empire Strikes Back
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: film sourcebook; the timeline lists it at 3 ABY.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Galaxy Guide 5: Return of the Jedi
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://starwars.archivum.wiki/article/Galaxy_Guide_5:_Return_of_the_Jedi"
+    Audit-33: film sourcebook for Return of the Jedi (4 ABY in this archive).
+    https://starwars.archivum.wiki/article/Galaxy_Guide_5:_Return_of_the_Jedi
+Galaxy Guide 6: Tramp Freighters
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: the timeline places it at circa 0-2 ABY, under a heading marked as not in strict order.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Galaxy Guide 9: Fragments from the Rim
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: its own framing is between Yavin and Endor; the timeline says circa 3 ABY.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Death Star Technical Companion
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: the first Death Star; the timeline lists it with the Era of Rebellion supplements and dates a chapter to 7-12 months after Yavin.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Flashpoint! Brak Sector
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: the timeline lists it at 2 ABY.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+The Black Sands of Socorro
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: the timeline lists it at 2 ABY.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Platt's Starport Guide
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: the timeline places it at circa 0-2 ABY, under a heading marked as not in strict order.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Wretched Hives of Scum & Villainy
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: the timeline places it at circa 3 ABY.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Shadows of the Empire Sourcebook
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: companion to Shadows of the Empire; the timeline lists it at 3 ABY.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Shadows of the Empire Planets Guide
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://starwars.archivum.wiki/article/Shadows_of_the_Empire_Planets_Guide"
+    Audit-33: covers the worlds of the Shadows of the Empire story, 3.5 ABY in this archive.
+    https://starwars.archivum.wiki/article/Shadows_of_the_Empire_Planets_Guide
+The Truce at Bakura Sourcebook
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: companion to The Truce at Bakura; the timeline dates its material to 4 ABY, inside this archive's Rebellion era.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Lords of the Expanse
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://starwars.fandom.com/wiki/Lords_of_the_Expanse"
+    Audit-33: Wookieepedia tags it Rebellion era and says the set takes place in 3 ABY.
+    https://starwars.fandom.com/wiki/Lords_of_the_Expanse
+The Player's Guide to Tapani
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://starwars.fandom.com/wiki/Lords_of_the_Expanse"
+    Audit-33: companion volume to Lords of the Expanse, which is set in 3 ABY.
+    https://starwars.fandom.com/wiki/Lords_of_the_Expanse
+Imperial Sourcebook
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: listed with the Era of Rebellion supplements; its Chapter 4 extracts are placed around the Battle of Yavin.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+The Rebel Alliance Sourcebook
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: listed with the Era of Rebellion supplements.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+The Movie Trilogy Sourcebook
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: covers the three original films; its chapters are placed at 3 and 4 ABY. The timeline also lists the book at 9 ABY in its New Republic page, which is its framing, not its subject.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+The Star Wars Trilogy Sourcebook, Special Edition
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://starwars.fandom.com/wiki/Star_Wars_Trilogy_Sourcebook,_Special_Edition"
+    Audit-33: covers the three original films in their Special Edition form.
+    https://starwars.fandom.com/wiki/Star_Wars_Trilogy_Sourcebook,_Special_Edition
+Cracken's Rebel Operatives
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: profiles of Alliance agents; the timeline places it at circa 0-2 ABY.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Alliance Intelligence Reports
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://starwars.fandom.com/wiki/Alliance_Intelligence_Reports"
+    Audit-33: its own framing is two years after Yavin.
+    https://starwars.fandom.com/wiki/Alliance_Intelligence_Reports
+Rules of Engagement: The Rebel SpecForce Handbook
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: Rebel special forces handbook; the timeline places its story Whiskers at circa 0-2 ABY.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Graveyard of Alderaan
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: the timeline lists it at 0-6 months after A New Hope.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Tatooine Manhunt
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: the timeline lists it at 2 ABY.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Death in the Undercity
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: the timeline draws a 2 ABY entry (The History of the Quarren) from it.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Scavenger Hunt
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://starwars.fandom.com/wiki/Scavenger_Hunt"
+    Audit-33: Wookieepedia tags it Rebellion era; the hunt runs through Death Star wreckage.
+    https://starwars.fandom.com/wiki/Scavenger_Hunt
+Otherspace
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://starwars.fandom.com/wiki/Otherspace_(adventure)"
+    Audit-33: Wookieepedia tags it Rebellion era.
+    https://starwars.fandom.com/wiki/Otherspace_(adventure)
+Otherspace II: Invasion
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://starwars.fandom.com/wiki/Otherspace_(adventure)"
+    Audit-33: direct sequel to Otherspace, which Wookieepedia tags Rebellion era.
+    https://starwars.fandom.com/wiki/Otherspace_(adventure)
+Classic Adventures: Volume Two
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: reprints Graveyard of Alderaan (0-6 months after A New Hope); Domain of Evil, its other half, is undated.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Classic Adventures: Volume Three
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/EraofRebellion.htm"
+    Audit-33: reprints Tatooine Manhunt (2 ABY) and Death in the Undercity; Riders of the Maelstrom is undated.
+    https://www.starwarstimeline.net/EraofRebellion.htm
+Galaxy Guide 8: Scouts
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/Newrepublic.htm"
+    Audit-33: set in the New Republic era; the timeline lists it at 8 ABY.
+    https://www.starwarstimeline.net/Newrepublic.htm
+Galaxy Guide 11: Criminal Organizations
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://starwars.archivum.wiki/article/Galaxy_Guide_11%3A_Criminal_Organizations"
+    Audit-33: sold under the New Republic banner and set about six years after Return of the Jedi.
+    https://starwars.archivum.wiki/article/Galaxy_Guide_11%3A_Criminal_Organizations
+Planets of the Galaxy, Volume Two
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://starwars.archivum.wiki/article/Planets_of_the_Galaxy,_Volume_Two"
+    Audit-33: set two years after Endor, so about 6 ABY.
+    https://starwars.archivum.wiki/article/Planets_of_the_Galaxy,_Volume_Two
+Heir to the Empire Sourcebook
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://starwars.archivum.wiki/article/Heir_to_the_Empire_Sourcebook"
+    Audit-33: companion to Heir to the Empire, 9 ABY in this archive.
+    https://starwars.archivum.wiki/article/Heir_to_the_Empire_Sourcebook
+Dark Force Rising Sourcebook
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://starwars.fandom.com/wiki/Dark_Force_Rising_Sourcebook"
+    Audit-33: companion to Dark Force Rising, 9 ABY in this archive.
+    https://starwars.fandom.com/wiki/Dark_Force_Rising_Sourcebook
+The Last Command Sourcebook
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://starwars.fandom.com/wiki/The_Last_Command_Sourcebook"
+    Audit-33: companion to The Last Command, 9 ABY in this archive.
+    https://starwars.fandom.com/wiki/The_Last_Command_Sourcebook
+The Thrawn Trilogy Sourcebook
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://starwars.archivum.wiki/article/The_Thrawn_Trilogy_Sourcebook"
+    Audit-33: covers the three Thrawn novels, 9 ABY in this archive.
+    https://starwars.archivum.wiki/article/The_Thrawn_Trilogy_Sourcebook
+Dark Empire Sourcebook
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/Newrepublic.htm"
+    Audit-33: companion to Dark Empire; the timeline lists it at 10 ABY.
+    https://www.starwarstimeline.net/Newrepublic.htm
+The Jedi Academy Sourcebook
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/Newrepublic.htm"
+    Audit-33: companion to the Jedi Academy trilogy; the timeline lists it at 11 ABY.
+    https://www.starwarstimeline.net/Newrepublic.htm
+Cracken's Threat Dossier
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/Newrepublic.htm"
+    Audit-33: the timeline places its chapters at 8, 16 and 18 ABY.
+    https://www.starwarstimeline.net/Newrepublic.htm
+Wanted by Cracken
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/Newrepublic.htm"
+    Audit-33: criminals wanted by the New Republic; the timeline lists it at 7 ABY.
+    https://www.starwarstimeline.net/Newrepublic.htm
+The DarkStryder Campaign
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/Newrepublic.htm"
+    Audit-33: DarkStryder campaign; the timeline lists all four parts at 8 ABY.
+    https://www.starwarstimeline.net/Newrepublic.htm
+The Kathol Outback
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/Newrepublic.htm"
+    Audit-33: DarkStryder campaign; the timeline lists all four parts at 8 ABY.
+    https://www.starwarstimeline.net/Newrepublic.htm
+The Kathol Rift
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/Newrepublic.htm"
+    Audit-33: DarkStryder campaign; the timeline lists all four parts at 8 ABY.
+    https://www.starwarstimeline.net/Newrepublic.htm
+Endgame
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://www.starwarstimeline.net/Newrepublic.htm"
+    Audit-33: DarkStryder campaign; the timeline lists all four parts at 8 ABY.
+    https://www.starwarstimeline.net/Newrepublic.htm
+The Politics of Contraband
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://youtini.com/book/the-politics-of-contraband"
+    Audit-33: youtini places it in the New Republic era, 5-9 ABY.
+    https://youtini.com/book/the-politics-of-contraband
+Twin Stars of Kira
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://starwars.archivum.wiki/article/Twin_Stars_of_Kira_(sourcebook)"
+    Audit-33: its own description sets it after the Empire has fallen; no year is given.
+    https://starwars.archivum.wiki/article/Twin_Stars_of_Kira_(sourcebook)
+Classic Adventures
+    eras: undefined -> ["New Republic"]
+    erasrc: undefined -> "https://youtini.com/book/the-politics-of-contraband"
+    Audit-33: reprints The Politics of Contraband (5-9 ABY); The Abduction of Crying Dawn Singer, its other half, is undated.
+    https://youtini.com/book/the-politics-of-contraband
+Tales of the Jedi Companion
+    eras: undefined -> ["The Old Republic"]
+    erasrc: undefined -> "https://starwars.fandom.com/wiki/Tales_of_the_Jedi_Companion"
+    Audit-33: covers the first three Tales of the Jedi arcs, which this archive files under The Old Republic.
+    https://starwars.fandom.com/wiki/Tales_of_the_Jedi_Companion
+Dawn of Rebellion
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2017/7/11/dawn-of-rebellion/"
+    Audit-33: the publisher says it focuses mainly on the years before Yavin and draws on Rebels and Rogue One, both filed here under Age of Rebellion.
+    https://www.fantasyflightgames.com/en/news/2017/7/11/dawn-of-rebellion/
+Rise of the Separatists
+    eras: undefined -> ["Fall of the Jedi"]
+    erasrc: undefined -> "https://jedipedia.net/wiki/Rise_of_the_Separatists"
+    Audit-33: era sourcebook for the opening of the Clone Wars.
+    https://jedipedia.net/wiki/Rise_of_the_Separatists
+Collapse of the Republic
+    eras: undefined -> ["Fall of the Jedi"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2019/3/8/collapse-of-the-republic/"
+    Audit-33: era sourcebook for the end of the Clone Wars, through Order 66.
+    https://www.fantasyflightgames.com/en/news/2019/3/8/collapse-of-the-republic/
+Star Wars: Edge of the Empire Beginner Game
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
+    Audit-33: Edge of the Empire line: the publisher sets Edge of the Empire just after the first Death Star is destroyed, and the dated timeline lists the line at 0-4 ABY.
+    https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/
+The Long Arm of the Hutt
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
+    Audit-33: Edge of the Empire line: the publisher sets Edge of the Empire just after the first Death Star is destroyed, and the dated timeline lists the line at 0-4 ABY.
+    https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/
+Beyond the Rim
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
+    Audit-33: Edge of the Empire line: the publisher sets Edge of the Empire just after the first Death Star is destroyed, and the dated timeline lists the line at 0-4 ABY.
+    https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/
+Enter the Unknown
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
+    Audit-33: Edge of the Empire line: the publisher sets Edge of the Empire just after the first Death Star is destroyed, and the dated timeline lists the line at 0-4 ABY.
+    https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/
+Star Wars: Edge of the Empire Core Rulebook
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
+    Audit-33: Edge of the Empire line: the publisher sets Edge of the Empire just after the first Death Star is destroyed, and the dated timeline lists the line at 0-4 ABY.
+    https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/
+Star Wars: Edge of the Empire Game Master's Kit
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
+    Audit-33: Edge of the Empire line: the publisher sets Edge of the Empire just after the first Death Star is destroyed, and the dated timeline lists the line at 0-4 ABY.
+    https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/
+Under a Black Sun
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
+    Audit-33: Edge of the Empire line: the publisher sets Edge of the Empire just after the first Death Star is destroyed, and the dated timeline lists the line at 0-4 ABY.
+    https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/
+Dangerous Covenants
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
+    Audit-33: Edge of the Empire line: the publisher sets Edge of the Empire just after the first Death Star is destroyed, and the dated timeline lists the line at 0-4 ABY.
+    https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/
+Far Horizons
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Onslaught at Arda I
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Rescue at Glare Peak
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Star Wars: Age of Rebellion Beginner Game
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Star Wars: Age of Rebellion Core Rulebook
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Star Wars: Age of Rebellion Game Master's Kit
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Stay on Target
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Suns of Fortune
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
+    Audit-33: Edge of the Empire line: the publisher sets Edge of the Empire just after the first Death Star is destroyed, and the dated timeline lists the line at 0-4 ABY.
+    https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/
+The Jewel of Yavin
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/"
+    Audit-33: Edge of the Empire line: the publisher sets Edge of the Empire just after the first Death Star is destroyed, and the dated timeline lists the line at 0-4 ABY.
+    https://www.fantasyflightgames.com/en/news/2013/2/25/ten-questions-about-edge-of-the-empire/
+Chronicles of the Gatekeeper
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Desperate Allies
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Fly Casual
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Keeping the Peace
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Lords of Nal Hutta
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Mask of the Pirate Queen
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Star Wars: Force and Destiny Beginner Game
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Star Wars: Force and Destiny Core Rulebook
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Star Wars: Force and Destiny Game Master's Kit
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Strongholds of Resistance
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Endless Vigil
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Forged in Battle
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Friends Like These
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Lead by Example
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Nexus of Power
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Savage Spirits
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Special Modifications
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Disciples of Harmony
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Ghosts of Dathomir
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+No Disintegrations (Fantasy Flight)
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Cyphers and Masks
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Fully Operational
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Knights of Fate
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
+Unlimited Power
+    eras: undefined -> ["Age of Rebellion"]
+    erasrc: undefined -> "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+    Audit-33: published for one of the three core lines, which the publisher says share one time period, just after the first Death Star is destroyed. This is the line's setting, not a date for the book itself.
+    https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/
