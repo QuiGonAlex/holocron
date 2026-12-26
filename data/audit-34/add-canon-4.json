@@ -1,0 +1,159 @@
+[
+ {
+  "id": "c-obi-wan-comic",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "1 BBY",
+  "t": "Obi-Wan",
+  "k": "comic",
+  "audio": "na",
+  "syn": "In his last days on Tatooine, old Ben Kenobi writes in leather journals, recalling his life from a perilous childhood adventure on Coruscant through the Clone Wars and beyond.",
+  "n": "Marvel miniseries (2022), five issues, by Christopher Cantwell. Filed on the frame (1 BBY, weeks before A New Hope); the rest is recollection from his childhood onward",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/obi-wan-9781302947132",
+   "https://starwars.com/news/marvel-obi-wan"
+  ],
+  "evidence": "y: list Timeline cell \"1 BBY\"; second pass: starwars.com \"frame story of the entire series takes place just weeks before A New Hope\"; jedi-bibliothek gives \"2 VSY\" and the journal premise",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "c-jedi-of-the-republic-mace-windu",
+  "cont": "canon",
+  "era": "Fall of the Jedi",
+  "y": "c. 22 BBY",
+  "t": "Jedi of the Republic — Mace Windu",
+  "k": "comic",
+  "audio": "na",
+  "syn": "At the dawn of the Clone Wars, the Jedi find themselves generals in the Army of the Republic, and Mace Windu leads a small unit of them into battle.",
+  "n": "Marvel miniseries (2017), five issues, by Matt Owens and Denys Cowan — distinct from the 2024 Mace Windu series",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.starwars.com/news/mace-windu-goes-solo-in-new-marvel-comic",
+   "https://www.marvel.com/comics/collection/66306/star_wars_jedi_of_the_republic_-_mace_windu_trade_paperback"
+  ],
+  "evidence": "y: comic list row \"c. 22 BBY\" (as reported by WebFetch); author Matt Owens; second pass: starwars.com: \"picks up after the start of the Clone Wars\" (WebFetch wording); art by Denys Cowan",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "c-target-vader",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "1 BBY",
+  "t": "Target Vader",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Fallen Imperial officer Beilert Valance leads a band of bounty hunters against Darth Vader, who is himself hunting a criminal syndicate that operates beyond the Empire's rule.",
+  "n": "Marvel miniseries (2019), six issues, by Robbie Thompson; art attributed to Marc Laming",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://starwars.archivum.wiki/article/Star_Wars:_Target_Vader",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.marvel.com/comics/collection/83800/star_wars_target_vader_trade_paperback"
+  ],
+  "evidence": "y: archivum \"Timeline: 1 BBY\"; list Timeline cell \"Pre-3 ABY\"; second pass: marvel.com: \"on the hunt for a mysterious criminal syndicate\"; hunters led by Valance; page gives no in-universe year",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-jedi-fallen-order-dark-temple",
+  "cont": "canon",
+  "era": "Fall of the Jedi",
+  "y": "41 BBY",
+  "t": "Jedi: Fallen Order — Dark Temple",
+  "k": "comic",
+  "audio": "na",
+  "syn": "The Jedi Council sends Master Eno Cordova and his impulsive Padawan Cere Junda to remote Ontotho to oversee a temple dig, where local resistance fighters and security troops clash.",
+  "n": "Marvel miniseries (2019), five issues, by Matthew Rosenberg and Paolo Villanelli; prequel to the Respawn game. Filed on the Cordova and Cere story (41 BBY); it opens on a later Imperial-era scene",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.starwars.com/news/star-wars-jedi-fallen-order-comic",
+   "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsJediFallenOrderDarkTemple",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/dark-temple-9781302919955/"
+  ],
+  "evidence": "y: list timeline \"41 BBY\"; Marvel page: tied to the EA/Respawn game; second pass: tvtropes: issue #1 opens with the Second Sister, then \"cuts back several decades prior\" to the Cordova/Cere story; jedi-bibliothek dates the volume \"14 VSY\"",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-han-solo-imperial-cadet",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "13–10 BBY",
+  "t": "Han Solo: Imperial Cadet",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Young Han Solo, a thief used to the chaos of back-alley brawls, has to adjust to the order and discipline of the Imperial Navy.",
+  "n": "Marvel miniseries (2018–19), five issues, by Robbie Thompson",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.marvel.com/comics/collection/71583/star_wars_han_solo_-_imperial_cadet_trade_paperback"
+  ],
+  "evidence": "y: list \"13–10 BBY\"; Marvel page: explores Han's time in the Empire; second pass: marvel.com blurb: \"adjust to the order and discipline of the Imperial Navy\"; no year stated",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-lando-double-or-nothing",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "10 BBY",
+  "t": "Lando: Double or Nothing",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A young Lando Calrissian, before the Rebellion, before Cloud City and before he lost the Millennium Falcon, stars in a tale that leads up to his appearance in Solo.",
+  "n": "Marvel miniseries (2018), five issues, by Rodney Barnes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://marvel.com/comics/collection/69607/star_wars_lando_-_double_or_nothing_trade_paperback"
+  ],
+  "evidence": "y: list \"10 BBY\"; Marvel page: features young Lando; second pass: marvel.com: \"Before his days in the Rebellion, before he ran Cloud City\"; leads \"right up to his appearance in Solo\"; no year stated",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-han-solo-and-chewbacca",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "8–2 BBY",
+  "t": "Han Solo and Chewbacca",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Han Solo and Chewbacca work as a pair through a run of separate adventures that begin a few years before A New Hope.",
+  "n": "Marvel series (2022–23), ten issues, by Marc Guggenheim",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "evidence": "y: list: between 8 BBY and 2 BBY (WebFetch wording); Marvel page: \"starting just a few years before\" A New Hope; title, issues and dates from Wikipedia Marvel page and/or comic list; ",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-captain-phasma-comic",
+  "cont": "canon",
+  "era": "Rise of the First Order",
+  "y": "34 ABY",
+  "t": "Captain Phasma",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Starkiller Base has been destroyed, but Captain Phasma was not lost with it. The series follows what she did after The Force Awakens and how she got off the doomed world.",
+  "n": "Marvel miniseries (2017), four issues, by Kelly Thompson; illustrated by Phil Noto per the collection page",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.marvel.com/comics/collection/65132/star_wars_journey_to_star_wars_the_last_jedi_-_captain_phasma_trade_paperback",
+   "https://www.penguinrandomhouse.com/books/693093/star-wars-journey-to-star-wars-the-last-jedi---captain-phasma-by-kelly-thompson/9780785194552"
+  ],
+  "evidence": "y: list \"34 ABY\"; second pass: marvel.com: \"how she escaped the destruction of Starkiller Base\"; no year stated",
+  "audio_evidence": "na",
+  "confidence": "high"
+ }
+]

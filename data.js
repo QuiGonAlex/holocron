@@ -4744,6 +4744,15 @@ window.SWDATA = {
        "asrc": "https://www.penguinrandomhouse.com/books/727986/star-wars-padawan-by-kiersten-white/"
       },
       {
+       "id": "c-jedi-fallen-order-dark-temple",
+       "y": "41 BBY",
+       "t": "Jedi: Fallen Order — Dark Temple",
+       "k": "comic",
+       "audio": "na",
+       "syn": "The Jedi Council sends Master Eno Cordova and his impulsive Padawan Cere Junda to remote Ontotho to oversee a temple dig, where local resistance fighters and security troops clash.",
+       "n": "Marvel miniseries (2019), five issues, by Matthew Rosenberg and Paolo Villanelli; prequel to the Respawn game. Filed on the Cordova and Cere story (41 BBY); it opens on a later Imperial-era scene"
+      },
+      {
        "id": "c-master-and-apprentice",
        "y": "40 BBY",
        "t": "Master & Apprentice",
@@ -4760,6 +4769,15 @@ window.SWDATA = {
        "k": "comic",
        "audio": "na",
        "syn": "Barred from hunting Jedi, Maul defies Sidious and joins Cad Bane and Aurra Sing at a crime lord's auction to take a captured Padawan for himself. Cullen Bunn's Marvel miniseries."
+      },
+      {
+       "id": "c-jango-fett-trail-of-lost-hope",
+       "y": "33 BBY",
+       "t": "Jango Fett: Trail of Lost Hope",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Jango Fett takes on a new bounty tied to a stolen artifact at the center of a planetwide war, with Aurra Sing posing a threat along the way.",
+       "n": "Marvel miniseries (2024), four issues, by Ethan Sacks"
       },
       {
        "id": "c-tpm",
@@ -4823,6 +4841,15 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Before the Trade Federation's war, pairs of Jedi take on separate missions across the galaxy, while a mysterious new enemy marks Qui-Gon Jinn for death.",
        "n": "Marvel series (2025–), by Marc Guggenheim; launched with art by Madibek Musabekov. Set in the run-up to The Phantom Menace; no earlier year is stated"
+      },
+      {
+       "id": "c-darth-maul-black-white-red",
+       "y": "40–32 BBY",
+       "t": "Darth Maul: Black, White & Red",
+       "k": "comic",
+       "audio": "na",
+       "syn": "An anthology of Darth Maul's missions as a Sith: a silent prison ship carrying a cult, a lone conquest of a mining colony, and tests of his patience and loyalty.",
+       "n": "Marvel anthology miniseries (2024), four issues, by Benjamin Percy, Greg Pak and Erica Schultz"
       },
       {
        "id": "c-queens-shadow",
@@ -4919,6 +4946,15 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Facing what Palpatine's emergency powers have set loose, Jar Jar Binks is taken by Jedi Kelleran Beq to Urubai, a mining world where laborers are worked to exhaustion.",
        "n": "Marvel one-shot (2026) by Marc Guggenheim and Ahmed Best, art by Kieran McKeown and Laura Braga; released 11 Feb 2026"
+      },
+      {
+       "id": "c-jedi-of-the-republic-mace-windu",
+       "y": "c. 22 BBY",
+       "t": "Jedi of the Republic — Mace Windu",
+       "k": "comic",
+       "audio": "na",
+       "syn": "At the dawn of the Clone Wars, the Jedi find themselves generals in the Army of the Republic, and Mace Windu leads a small unit of them into battle.",
+       "n": "Marvel miniseries (2017), five issues, by Matt Owens and Denys Cowan — distinct from the 2024 Mace Windu series"
       },
       {
        "id": "c-dark-disciple",
@@ -5223,6 +5259,33 @@ window.SWDATA = {
        "syn": "An in-world journal kept at Fort Ypso on frozen Vandor, profiling the smugglers, gangsters and pirates passing through, Han Solo and Lando Calrissian among them."
       },
       {
+       "id": "c-beckett",
+       "y": "11–10 BBY",
+       "t": "Beckett",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Career outlaw Tobias Beckett, veteran of many heists that have cost him dearly, finds the ruthless marauder Enfys Nest determined to take him down.",
+       "n": "Marvel one-shot (2018) by Gerry Duggan, art by Marc Laming"
+      },
+      {
+       "id": "c-han-solo-imperial-cadet",
+       "y": "13–10 BBY",
+       "t": "Han Solo: Imperial Cadet",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Young Han Solo, a thief used to the chaos of back-alley brawls, has to adjust to the order and discipline of the Imperial Navy.",
+       "n": "Marvel miniseries (2018–19), five issues, by Robbie Thompson"
+      },
+      {
+       "id": "c-lando-double-or-nothing",
+       "y": "10 BBY",
+       "t": "Lando: Double or Nothing",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A young Lando Calrissian, before the Rebellion, before Cloud City and before he lost the Millennium Falcon, stars in a tale that leads up to his appearance in Solo.",
+       "n": "Marvel miniseries (2018), five issues, by Rodney Barnes"
+      },
+      {
        "id": "c-jedi-battle-scars",
        "y": "9 BBY",
        "t": "Star Wars Jedi: Battle Scars",
@@ -5257,6 +5320,15 @@ window.SWDATA = {
        "syn": "A broken Obi-Wan, hiding on Tatooine, is pulled back into action and a reckoning with Darth Vader. Reuniting McGregor and Christensen.",
        "qid": "obiwan",
        "n": "TV (2022)"
+      },
+      {
+       "id": "c-inquisitors",
+       "y": "14–9 BBY",
+       "t": "Inquisitors",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Under Darth Vader, the ruthless Inquisitors hunt the Jedi who survived Order 66, among them Tensu Run, who has faced both them and Vader before.",
+       "n": "Marvel miniseries (2024), four issues, by Rodney Barnes and Ramon Rosanas"
       },
       {
        "id": "c-edge-of-the-abyss",
@@ -5408,6 +5480,24 @@ window.SWDATA = {
        "audio": "na",
        "syn": "When Krennic's talks with the ruler of Harreld stall over the planet's kyber, the Emperor sends Darth Vader to take the crystals the Death Star's superlaser needs by any means.",
        "n": "Marvel one-shot (Rogue One 10th anniversary line) by Chris Condon and Luke Ross; released 28 Oct 2026."
+      },
+      {
+       "id": "c-obi-wan",
+       "y": "1 BBY",
+       "t": "Obi-Wan",
+       "k": "comic",
+       "audio": "na",
+       "syn": "In his last days on Tatooine, old Ben Kenobi writes in leather journals, recalling his life from a perilous childhood adventure on Coruscant through the Clone Wars and beyond.",
+       "n": "Marvel miniseries (2022), five issues, by Christopher Cantwell. Filed on the frame (1 BBY, weeks before A New Hope); the rest is recollection from his childhood onward"
+      },
+      {
+       "id": "c-target-vader",
+       "y": "1 BBY",
+       "t": "Target Vader",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Fallen Imperial officer Beilert Valance leads a band of bounty hunters against Darth Vader, who is himself hunting a criminal syndicate that operates beyond the Empire's rule.",
+       "n": "Marvel miniseries (2019), six issues, by Robbie Thompson; art attributed to Marc Laming"
       },
       {
        "id": "c-rogue-one",
@@ -5615,6 +5705,15 @@ window.SWDATA = {
        "n": "Marvel miniseries (2019), five issues, by Dennis Hopeless; artists include Paolo Villanelli and Brian Level"
       },
       {
+       "id": "c-cassian-k-2so",
+       "y": "2–0 BBY",
+       "t": "Cassian & K-2SO",
+       "k": "comic",
+       "audio": "na",
+       "syn": "The story of how Cassian Andor, a morally grey Rebel spy, and K-2SO, a blunt former Imperial droid, first became partners.",
+       "n": "Marvel one-shot, Rogue One special (2017), by Duane Swierczynski, art by Fernando Blanco and others"
+      },
+      {
        "id": "c-the-ashes-of-jedha",
        "y": "1 ABY",
        "t": "The Ashes of Jedha",
@@ -5668,6 +5767,15 @@ window.SWDATA = {
        "audio": "na",
        "syn": "After the Rebels destroy the Death Star, Vader works to restore the Empire's grip, torn between his duty to the Emperor and vengeance on the young pilot responsible.",
        "n": "Marvel series (2015–16), 25 issues and an annual, by Kieron Gillen with art by Salvador Larroca"
+      },
+      {
+       "id": "c-the-last-jedi-storms-of-crait",
+       "y": "0–1 ABY",
+       "t": "The Last Jedi: Storms of Crait",
+       "k": "comic",
+       "audio": "na",
+       "syn": "With the Death Star destroyed, Luke and Leia hunt for a new Rebel base and look to Crait, an old mining world where an ally of Leia's father comes into the story.",
+       "n": "Marvel one-shot (2017) by Ben Acker and Ben Blacker, art by Mike Mayhew"
       },
       {
        "id": "c-the-escape",
@@ -5844,6 +5952,24 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Shadow Wing, an elite squadron of Imperial TIE fighter pilots, flies for the Empire in the run-up to the Battle of Endor.",
        "n": "Marvel miniseries (2019), five issues, by Jody Houser and Rogê Antônio. Not the 1994 game"
+      },
+      {
+       "id": "c-sana-starros-family-matters",
+       "y": "3–4 ABY",
+       "t": "Sana Starros: Family Matters",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Sana Starros returns to her family's ancestral home, only for dinner there to be broken up by an attack from Imperial stormtroopers.",
+       "n": "Marvel miniseries (2023), five issues, by Justina Ireland"
+      },
+      {
+       "id": "c-ewoks",
+       "y": "4 ABY",
+       "t": "Ewoks",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Just after the Battle of Endor, Imperial-led bounty hunters and scavengers come looking for a secret weapons cache, and the Ewoks must defend their home.",
+       "n": "Marvel miniseries (2024–25), four issues, by Steve Orlando, art by Álvaro López and Laura Braga"
       }
      ]
     },
@@ -6109,6 +6235,15 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Kevin+Shinick&response_groups=product_desc,product_attrs,contributors&num_results=50"
       },
       {
+       "id": "c-c-3po-the-phantom-limb",
+       "y": "c. 31–32 ABY",
+       "t": "C-3PO: The Phantom Limb",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A crash strands C-3PO and other droids on a hostile world, and they trek toward a distant beacon with a prisoner who knows where Admiral Ackbar is held.",
+       "n": "Marvel one-shot (2016) by James Robinson, art by Tony Harris"
+      },
+      {
        "id": "c-eyes-like-stars",
        "y": "33 ABY",
        "t": "Eyes Like Stars",
@@ -6291,6 +6426,24 @@ window.SWDATA = {
        "audio": "na",
        "syn": "With the Resistance in hiding and short of options after Starkiller Base, Leia reaches out to the Mon Calamari, whose shipyards once armed the Rebel Alliance.",
        "n": "Marvel miniseries (2019), four issues, by Ethan Sacks; a Journey to The Rise of Skywalker tie-in. Not the 2007 Zahn novel"
+      },
+      {
+       "id": "c-the-last-jedi-dj-most-wanted",
+       "y": "34 ABY",
+       "t": "The Last Jedi: DJ – Most Wanted",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A day in the life of DJ, the character Benicio Del Toro plays in The Last Jedi, following him shortly before his first appearance in the film.",
+       "n": "Marvel one-shot (2018) by Ben Acker and Ben Blacker, art by Kev Walker"
+      },
+      {
+       "id": "c-captain-phasma",
+       "y": "34 ABY",
+       "t": "Captain Phasma",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Starkiller Base has been destroyed, but Captain Phasma was not lost with it. The series follows what she did after The Force Awakens and how she got off the doomed world.",
+       "n": "Marvel miniseries (2017), four issues, by Kelly Thompson; illustrated by Phil Noto per the collection page"
       },
       {
        "id": "c-tros",

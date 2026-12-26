@@ -149,5 +149,17 @@
    "https://youtini.com/release-schedule"
   ],
   "cont": "canon"
+ },
+ {
+  "t": "Empire Ascendant",
+  "author": "Charles Soule, Greg Pak, Ethan Sacks and Simon Spurrier",
+  "status": "PUBLISHED December 2019; in-universe year NOT established",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-34. Marvel one-shot, 56 pages, closing the 2015 Star Wars series. The only date found is \"Pre-3 ABY\" (Wikipedia comics list), which is not a year. No plot text was reached either.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ]
  }
 ]

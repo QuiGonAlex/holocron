@@ -1,0 +1,192 @@
+[
+ {
+  "id": "c-sana-starros-family-matters",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "3–4 ABY",
+  "t": "Sana Starros: Family Matters",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Sana Starros returns to her family's ancestral home, only for dinner there to be broken up by an attack from Imperial stormtroopers.",
+  "n": "Marvel miniseries (2023), five issues, by Justina Ireland",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://marvel.com/comics/collection/96956/star_wars_sana_starros_-_family_matters_2022"
+  ],
+  "evidence": "year: Wikipedia comics list, timeline '3–4 ABY' (read through a WebFetch summary); writer 'Justina Ireland' and dates 'Feb–June 2023': same page; era: derived from the year; syn: marvel.com collection page",
+  "audio_evidence": "na (comic)",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-jango-fett-trail-of-lost-hope",
+  "cont": "canon",
+  "era": "Fall of the Jedi",
+  "y": "33 BBY",
+  "t": "Jango Fett: Trail of Lost Hope",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Jango Fett takes on a new bounty tied to a stolen artifact at the center of a planetwide war, with Aurra Sing posing a threat along the way.",
+  "n": "Marvel miniseries (2024), four issues, by Ethan Sacks",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.marvel.com/comics/collection/114547/star_wars_jango_fett_-_trail_of_lost_hope_trade_paperback"
+  ],
+  "evidence": "year: Wikipedia comics list, timeline '33 BBY' (read through a WebFetch summary); writer 'Ethan Sacks' and dates 'Mar–June 2024': same page; era: derived from the year; syn: marvel.com collection page",
+  "audio_evidence": "na (comic)",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-inquisitors",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "14–9 BBY",
+  "t": "Inquisitors",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Under Darth Vader, the ruthless Inquisitors hunt the Jedi who survived Order 66, among them Tensu Run, who has faced both them and Vader before.",
+  "n": "Marvel miniseries (2024), four issues, by Rodney Barnes and Ramon Rosanas",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://penguinrandomhouse.com/books/762022/star-wars-inquisitors-by-rodney-barnes"
+  ],
+  "evidence": "year: Wikipedia comics list, timeline 'Between 14 and 9 BBY' (read through a WebFetch summary); writer 'Rodney Barnes' and dates 'July–Oct 2024': same page; era: derived from the year; syn and artist: Penguin Random House page",
+  "audio_evidence": "na (comic)",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-ewoks-marvel-2024",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "4 ABY",
+  "t": "Ewoks",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Just after the Battle of Endor, Imperial-led bounty hunters and scavengers come looking for a secret weapons cache, and the Ewoks must defend their home.",
+  "n": "Marvel miniseries (2024–25), four issues, by Steve Orlando, art by Álvaro López and Laura Braga",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.marvel.com/articles/comics/ewoks-comic-series-steve-orlando-alvaro-lopez-laura-braga"
+  ],
+  "evidence": "year: Wikipedia comics list, timeline '4 ABY' (read through a WebFetch summary); writer 'Steve Orlando' and dates 'Oct 2024–Jan 2025': same page; era: derived from the year; syn, artists, setting 'directly after Return of the Jedi' (agrees with 4 ABY): marvel.com article",
+  "audio_evidence": "na (comic)",
+  "confidence": "high"
+ },
+ {
+  "id": "c-darth-maul-black-white-and-red",
+  "cont": "canon",
+  "era": "Fall of the Jedi",
+  "y": "40–32 BBY",
+  "t": "Darth Maul: Black, White & Red",
+  "k": "comic",
+  "audio": "na",
+  "syn": "An anthology of Darth Maul's missions as a Sith: a silent prison ship carrying a cult, a lone conquest of a mining colony, and tests of his patience and loyalty.",
+  "n": "Marvel anthology miniseries (2024), four issues, by Benjamin Percy, Greg Pak and Erica Schultz",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.marvel.com/comics/collection/110466/star_wars_darth_maul_-_black_white_red_trade_paperback",
+   "https://www.readings.com.au/product/9781302954949"
+  ],
+  "evidence": "year: Wikipedia comics list, timeline 'Between 40 and 32 BBY' (read through a WebFetch summary); writer 'Benjamin Percy' and dates 'Apr–July 2024': same page; era: derived from the year; syn and 'anthology': marvel.com collection page; co-writers: bookseller listing title seen in search results",
+  "audio_evidence": "na (comic)",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-cassian-and-k-2so",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "2–0 BBY",
+  "t": "Cassian & K-2SO",
+  "k": "comic",
+  "audio": "na",
+  "syn": "The story of how Cassian Andor, a morally grey Rebel spy, and K-2SO, a blunt former Imperial droid, first became partners.",
+  "n": "Marvel one-shot, Rogue One special (2017), by Duane Swierczynski, art by Fernando Blanco and others",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://youtini.com/media/rogue-one-cassian-k2so-special"
+  ],
+  "evidence": "year: Wikipedia comics list, timeline '2 BBY–0 BBY' (read through a WebFetch summary); writer 'Duane Swierczynski' and dates 'Aug 2017': same page; era: derived from the year; syn and artists: youtini, which dates it 1 BBY (inside the listed 2–0 BBY)",
+  "audio_evidence": "na (comic)",
+  "confidence": "high"
+ },
+ {
+  "id": "c-c-3po-the-phantom-limb",
+  "cont": "canon",
+  "era": "Rise of the First Order",
+  "y": "c. 31–32 ABY",
+  "t": "C-3PO: The Phantom Limb",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A crash strands C-3PO and other droids on a hostile world, and they trek toward a distant beacon with a prisoner who knows where Admiral Ackbar is held.",
+  "n": "Marvel one-shot (2016) by James Robinson, art by Tony Harris",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://en.wikipedia.org/wiki/Star_Wars:_C-3PO"
+  ],
+  "evidence": "year: Wikipedia comics list, timeline 'c. 31–32 ABY' (read through a WebFetch summary); writer 'James Robinson' and dates 'Apr 2016': same page; era: derived from the year; the Marvel Comics article dates the one-shot June 2016; syn, artist, release 13 April 2016, setting 'immediately before' The Force Awakens: Wikipedia article on the comic",
+  "audio_evidence": "na (comic)",
+  "confidence": "high"
+ },
+ {
+  "id": "c-storms-of-crait",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "0–1 ABY",
+  "t": "The Last Jedi: Storms of Crait",
+  "k": "comic",
+  "audio": "na",
+  "syn": "With the Death Star destroyed, Luke and Leia hunt for a new Rebel base and look to Crait, an old mining world where an ally of Leia's father comes into the story.",
+  "n": "Marvel one-shot (2017) by Ben Acker and Ben Blacker, art by Mike Mayhew",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.marvel.com/articles/comics/star-wars-the-last-jedi-storms-of-crait"
+  ],
+  "evidence": "year: Wikipedia comics list, timeline 'Between 0 and 1 ABY' (read through a WebFetch summary); writer 'Ben Acker and Ben Blacker' and dates 'Dec 2017': same page; era: derived from the year; syn, artist, setting between A New Hope and Empire (agrees with 0–1 ABY): marvel.com article",
+  "audio_evidence": "na (comic)",
+  "confidence": "high"
+ },
+ {
+  "id": "c-dj-most-wanted",
+  "cont": "canon",
+  "era": "Rise of the First Order",
+  "y": "34 ABY",
+  "t": "The Last Jedi: DJ – Most Wanted",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A day in the life of DJ, the character Benicio Del Toro plays in The Last Jedi, following him shortly before his first appearance in the film.",
+  "n": "Marvel one-shot (2018) by Ben Acker and Ben Blacker, art by Kev Walker",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.marvel.com/comics/issue/65930/star_wars_the_last_jedi_-_dj_-_most_wanted_2018_1"
+  ],
+  "evidence": "year: Wikipedia comics list, timeline '34 ABY' (read through a WebFetch summary); writer 'Ben Acker and Ben Blacker' and dates 'Jan 2018': same page; era: derived from the year; syn and artist: marvel.com issue page",
+  "audio_evidence": "na (comic)",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-beckett",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "11–10 BBY",
+  "t": "Beckett",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Career outlaw Tobias Beckett, veteran of many heists that have cost him dearly, finds the ruthless marauder Enfys Nest determined to take him down.",
+  "n": "Marvel one-shot (2018) by Gerry Duggan, art by Marc Laming",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://youtini.com/media/beckett-1"
+  ],
+  "evidence": "year: Wikipedia comics list, timeline '11–10 BBY' (read through a WebFetch summary); writer 'Gerry Duggan' and dates 'Aug 2018': same page; era: derived from the year; syn and artist: youtini, which dates it 11 BBY (inside the listed 11–10 BBY)",
+  "audio_evidence": "na (comic)",
+  "confidence": "high"
+ }
+]
