@@ -51,6 +51,16 @@ window.SWDATA = {
        "syn": "Millennia before the Jedi, the Je'daii of Tython balance Ashla against Bogan until a Rakatan Force Hound crashes into their world. Ostrander and Duursema's excavation of the Order's prehistory."
       },
       {
+       "id": "into-the-void",
+       "y": "25,793 BBY",
+       "t": "Into the Void",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Je'daii Ranger Lanoree Brock is sent to stop a cult leader whose plan to open a cosmic gateway with dark matter could destroy the system. The target is the brother she believed dead.",
+       "n": "Novel by Tim Lebbon (2013); editions include the short story 'Eruption'. Part of the Dawn of the Jedi line",
+       "asrc": "https://www.penguinrandomhouse.com/books/222802/into-the-void-star-wars-legends-dawn-of-the-jedi-by-tim-lebbon/9780804148160"
+      },
+      {
        "id": "force-war",
        "y": "25,792 BBY",
        "t": "Force War",
@@ -828,6 +838,15 @@ window.SWDATA = {
        "syn": "The Force-resistant Yinchorri raid Republic worlds and storm the Jedi Temple itself, and the Council sends a task force into their system. Sidious pulls the strings."
       },
       {
+       "id": "maul-lockdown",
+       "y": "33 BBY",
+       "t": "Maul: Lockdown",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Darth Maul goes into a space prison where convicts fight to the death for an underworld gambling empire, on a mission from his Sith masters to seize a powerful object.",
+       "n": "Novel by Joe Schreiber (2014)"
+      },
+      {
        "id": "darth-maul-shadow-hunter",
        "y": "32.5 BBY",
        "t": "Darth Maul: Shadow Hunter",
@@ -1378,6 +1397,74 @@ window.SWDATA = {
        "n": "Game (2002), by Helixe, published by THQ for Game Boy Advance"
       },
       {
+       "id": "the-clone-wars-novelization",
+       "y": "22 BBY",
+       "t": "The Clone Wars (novelization)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Jabba the Hutt's young son has been kidnapped. Anakin Skywalker, his new Padawan Ahsoka and Obi-Wan Kenobi must find him while Count Dooku sets a trap around the rescue.",
+       "n": "Film novelization by Karen Traviss (Del Rey, 2008)",
+       "asrc": "https://www.audible.com/pd/Star-Wars-The-Clone-Wars-Audiobook/B002V8L8L4"
+      },
+      {
+       "id": "the-hive",
+       "y": "22 BBY",
+       "t": "The Hive",
+       "k": "novel",
+       "audio": "none",
+       "syn": "On Ord Cestus to stop the sale of deadly bio-droids to the Confederacy, Obi-Wan Kenobi must retrieve royal eggs from a booby-trapped chamber to reunite the divided X'Ting.",
+       "n": "eBook novella, Steven Barnes",
+       "asrc": "https://www.penguinrandomhouse.com/books/8832/the-hive-star-wars-legends-short-story-by-steven-barnes/9780345478689"
+      },
+      {
+       "id": "breakout-squad",
+       "y": "22 BBY",
+       "t": "Breakout Squad",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Stranded in Wild Space after his Jedi Master vanishes, the young Chiss Padawan Nuru leads a squad of untested clone troopers on a secret mission to free his captured Master.",
+       "series": "The Clone Wars: Secret Missions",
+       "sn": 1,
+       "st": 4,
+       "n": "Young-reader novel by Ryder Windham (2009)"
+      },
+      {
+       "id": "curse-of-the-black-hole-pirates",
+       "y": "22 BBY",
+       "t": "Curse of the Black Hole Pirates",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Nuru and the new Breakout Squad take a dangerous detour into unknown space, near a black hole that upsets navigation, where space pirates overrun them and Nuru's past comes into view.",
+       "series": "The Clone Wars: Secret Missions",
+       "sn": 2,
+       "st": 4,
+       "n": "Young-reader novel by Ryder Windham (2010)"
+      },
+      {
+       "id": "duel-at-shattered-rock",
+       "y": "22 BBY",
+       "t": "Duel at Shattered Rock",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Ordered to escort new allies across space to Coruscant, Nuru and Breakout Squad face a saboteur in their midst, while a Mandalorian assassin takes on a new job.",
+       "series": "The Clone Wars: Secret Missions",
+       "sn": 3,
+       "st": 4,
+       "n": "Young-reader novel by Ryder Windham, illustrated by Wayne Lo (2011)"
+      },
+      {
+       "id": "guardians-of-the-chiss-key",
+       "y": "22 BBY",
+       "t": "Guardians of the Chiss Key",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "An alien escape pod disappears from the Jedi Archives, and the trail draws the young Chiss Padawan Nuru Kungurama toward an encounter with his Jedi Master, Ring-Sol Ambase.",
+       "series": "The Clone Wars: Secret Missions",
+       "sn": 4,
+       "st": 4,
+       "n": "Young-reader novel by Ryder Windham, illustrated by Wayne Lo (2012); series finale"
+      },
+      {
        "id": "shatterpoint",
        "y": "21.5 BBY",
        "t": "Shatterpoint",
@@ -1467,6 +1554,15 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Anakin, Obi-Wan and Ahsoka set out to free the droid-occupied city of Kiros from a Count Dooku slaving plot, only to find its Togruta people gone, in a tie-in to the animated series.",
        "n": "Dark Horse series tied to the animated show (2008–2010), 12 issues, written by Henry Gilroy and Steven Melching"
+      },
+      {
+       "id": "the-wrath-of-darth-maul",
+       "y": "51–21 BBY",
+       "t": "The Wrath of Darth Maul",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Maul's life from a childhood of neglect and brutal training under Darth Sidious on Mustafar, through a military academy on Orsis where he must hide his powers, to The Phantom Menace.",
+       "n": "Young-reader biographical novel by Ryder Windham (2012); collected in the Lives & Adventures e-book (2014)"
       },
       {
        "id": "medstar-i-battle-surgeons",
@@ -1647,7 +1743,7 @@ window.SWDATA = {
        "t": "Coruscant Nights I: Jedi Twilight",
        "series": "Coruscant Nights",
        "sn": 1,
-       "st": 3,
+       "st": 4,
        "k": "novel",
        "audio": "none",
        "syn": "In the underlevels of Imperial Coruscant, fugitive Jedi Jax Pavan scrapes by as a private investigator until the droid I-5YQ arrives carrying his dead father's legacy — and Vader's attention.",
@@ -1660,7 +1756,7 @@ window.SWDATA = {
        "t": "Coruscant Nights II: Street of Shadows",
        "series": "Coruscant Nights",
        "sn": 2,
-       "st": 3,
+       "st": 4,
        "k": "novel",
        "audio": "none",
        "syn": "Jax takes on the murder of a celebrated Caamasi artist whose light sculptures captivated Coruscant — while the bounty hunter Aurra Sing stalks him through the underworld. A whodunit wrapped in Imperial menace.",
@@ -1673,7 +1769,7 @@ window.SWDATA = {
        "t": "Coruscant Nights III: Patterns of Force",
        "series": "Coruscant Nights",
        "sn": 3,
-       "st": 3,
+       "st": 4,
        "k": "novel",
        "audio": "none",
        "syn": "Jax shelters a raw, untrained Force prodigy as the Whiplash resistance network grows bolder and Vader's hunters finally close the distance.",
@@ -1948,6 +2044,18 @@ window.SWDATA = {
        "audio": "na",
        "syn": "As the Clone Wars enter their last year on Felucia, young padawans and known Jedi face a conflict that carries on past Order 66 into the Empire's first days and the origins of Baron Tagge.",
        "n": "Starwars.com Hyperspace web strip (2004–06) in four arcs, by Paul Ens and Tom Hodges"
+      },
+      {
+       "id": "the-last-jedi-coruscant-nights",
+       "y": "18 BBY",
+       "t": "The Last Jedi (Coruscant Nights)",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Jax Pavan, a Jedi who survived Order 66, hides in the depths of Coruscant, working against the Empire while keeping Darth Vader from learning that he is still alive.",
+       "series": "Coruscant Nights",
+       "sn": 4,
+       "st": 4,
+       "n": "Novel by Michael Reaves and Maya Kaathryn Bohnhoff (2013)"
       },
       {
        "id": "the-paradise-snare",
@@ -2320,6 +2428,33 @@ window.SWDATA = {
        "audio": "na",
        "syn": "X2, a clone trooper bred from a Jedi's DNA, serves in the Clone Wars under General Ferroda, breaks with the army after Order 66 and ends up fighting alongside the Rebels.",
        "n": "Game (2009), by Rebellion Developments (PSP) and n-Space (DS), published by LucasArts for PlayStation Portable and Nintendo DS"
+      },
+      {
+       "id": "the-rise-and-fall-of-darth-vader",
+       "y": "39 BBY–4 ABY",
+       "t": "The Rise and Fall of Darth Vader",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "A biography of Anakin Skywalker for young readers, told in the third person: from arriving on Tatooine as a small slave child through his life as Darth Vader, framed by Return of the Jedi.",
+       "n": "Young-reader biographical novel by Ryder Windham (2007); collected in the Lives & Adventures e-book (2014)"
+      },
+      {
+       "id": "the-life-and-legend-of-obi-wan-kenobi",
+       "y": "44 BBY–9 ABY",
+       "t": "The Life and Legend of Obi-Wan Kenobi",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Shortly before Return of the Jedi, Luke builds his second lightsaber in Obi-Wan's Tatooine home and reads journals that open flashbacks to Obi-Wan's life from the age of 13 onward.",
+       "n": "Young-reader biographical novel by Ryder Windham (2008); collected in the Lives & Adventures e-book (2014)"
+      },
+      {
+       "id": "a-new-hope-the-life-of-luke-skywalker",
+       "y": "15 BBY–4 ABY",
+       "t": "A New Hope: The Life of Luke Skywalker",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Back on Tatooine after Return of the Jedi, Luke grapples with his father's legacy and learns secrets kept from him, as the book retells his life from a childhood there as a supposed orphan.",
+       "n": "Young-reader biographical novel by Ryder Windham (2009); collected in the Lives & Adventures e-book (2014)"
       }
      ]
     },
@@ -2723,6 +2858,25 @@ window.SWDATA = {
        "n": "Expansion (2006) to Star Wars: Empire at War, by Petroglyph, published by LucasArts for Windows"
       },
       {
+       "id": "winner-lose-all",
+       "y": "0 ABY",
+       "t": "Winner Lose All",
+       "k": "novel",
+       "audio": "none",
+       "syn": "Lando Calrissian enters a high-stakes card tournament for a priceless sculpture and teams with twin thieves Bink and Tavia Kitik, who suspect the prize is a fake.",
+       "n": "eBook novella, Timothy Zahn",
+       "asrc": "https://www.penguinrandomhouse.com/books/225492/winner-lose-all--a-lando-calrissian-tale-star-wars-legends-novella-by-timothy-zahn/"
+      },
+      {
+       "id": "star-wars-missions",
+       "y": "0 ABY",
+       "t": "Star Wars Missions",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Interactive gamebooks for young readers: you choose cards and options as a Rebel, bounty hunter or other character and roll dice for a score, while each mission runs along a set path.",
+       "n": "Scholastic gamebook line, 20 books (1997–1999) by Ryder Windham and Dave Wolverton; choices and dice affect the score, not the outcome; one row for the line"
+      },
+      {
        "id": "spore",
        "y": "1 ABY",
        "t": "Spore",
@@ -2806,6 +2960,15 @@ window.SWDATA = {
        "st": 2,
        "qid": "honoramong",
        "asrc": "https://api.audible.com/1.0/catalog/products?title=Star%20Wars%20Honor%20Among%20Thieves&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
+      },
+      {
+       "id": "galaxies-the-ruins-of-dantooine",
+       "y": "1 ABY",
+       "t": "Galaxies: The Ruins of Dantooine",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "A holocron in Dantooine's Jedi ruins lists Rebel sympathizers. Imperial bio-engineer Dusque Mistflier agrees to help Rebel spy Finn Darktrin reach it before Darth Vader does.",
+       "n": "Novel by Voronica Whitney-Robinson and Haden Blackman (2003), tie-in to Star Wars Galaxies"
       },
       {
        "id": "rebellion",
@@ -2960,6 +3123,15 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Reeling from the loss of the Death Star, the Emperor hires the assassin Arden Lyn, a student of the Teräs Käsi fighting art, to eliminate the leaders of the Rebel Alliance.",
        "n": "Game (1997) — LucasArts; PlayStation. Sources disagree on the setting: this range, or during The Empire Strikes Back and Return of the Jedi"
+      },
+      {
+       "id": "the-star-wars-holiday-special",
+       "y": "0–3 ABY",
+       "t": "The Star Wars Holiday Special",
+       "k": "tv",
+       "audio": "na",
+       "syn": "After the events of the first film, Han Solo and Chewbacca try to get to the Wookiee homeworld, Kashyyyk, so that Chewbacca can be with his family for the holiday of Life Day.",
+       "n": "CBS television special, broadcast November 17, 1978. Set between A New Hope and The Empire Strikes Back"
       },
       {
        "id": "shadows-of-the-empire",
@@ -3413,6 +3585,16 @@ window.SWDATA = {
        "syn": "Sent to recover a code-bearing artwork on Tatooine, Leia confronts the legacy of Anakin Skywalker — and her own fears about her bloodline — before she knows the full truth.",
        "qid": "tatooineghost",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Troy%20Denning&keywords=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
+      },
+      {
+       "id": "a-forest-apart",
+       "y": "8 ABY",
+       "t": "A Forest Apart",
+       "k": "novel",
+       "audio": "none",
+       "syn": "Chewbacca brings his family to Coruscant, hoping to spend time teaching his son Lumpy. When Lumpy disobeys to impress him, the chase leads into the underlevels and a deadly secret.",
+       "n": "eBook novella, Troy Denning",
+       "asrc": "https://www.penguinrandomhouse.com/books/39506/a-forest-apart-star-wars-legends-short-story-by-troy-denning/9780345462312/"
       },
       {
        "id": "heir-to-the-empire",
@@ -3928,6 +4110,16 @@ window.SWDATA = {
        "asrc": "https://www.goodreads.com/work/editions/1558754?per_page=100"
       },
       {
+       "id": "fool-s-bargain",
+       "y": "22 ABY",
+       "t": "Fool's Bargain",
+       "k": "novel",
+       "audio": "none",
+       "syn": "Stormtroopers of the 501st, sent by the Empire of the Hand to back a revolt on Kariek and capture its Warlord, must decide whether to trust the freedom fighters who ambush them.",
+       "n": "eBook novella, Timothy Zahn; later reprinted in Survivor's Quest",
+       "asrc": "https://www.penguinrandomhouse.com/books/195396/fools-bargain-star-wars-legends-novella-by-timothy-zahn/9780345470904/"
+      },
+      {
        "id": "heirs-of-the-force",
        "y": "23 ABY",
        "t": "Heirs of the Force",
@@ -4108,6 +4300,16 @@ window.SWDATA = {
        "qid": "youngjediknights",
        "syn": "Cornered on Kessel, Black Sun’s Czethros chooses carbonite over capture, while Cilghal heals Anja’s spice addiction.",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Rebecca+Moesta&num_results=50&response_groups=product_desc,contributors,media,product_attrs"
+      },
+      {
+       "id": "boba-fett-a-practical-man",
+       "y": "24–25 ABY",
+       "t": "Boba Fett: A Practical Man",
+       "k": "novel",
+       "audio": "none",
+       "syn": "Boba Fett and his Mandalorians take a job from a mysterious client and end up serving the invading Yuuzhan Vong, while Fett looks for a way to help the resistance.",
+       "n": "eBook novella, Karen Traviss",
+       "asrc": "https://www.penguinrandomhouse.com/books/180084/boba-fett-a-practical-man-star-wars-legends-short-story-by-karen-traviss"
       }
      ]
     },
@@ -4238,6 +4440,16 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Greg%20Keyes&num_results=50&response_groups=product_desc,product_attrs,contributors"
       },
       {
+       "id": "recovery",
+       "y": "26 ABY",
+       "t": "Recovery",
+       "k": "novel",
+       "audio": "none",
+       "syn": "With Leia near death after Yuuzhan Vong torture, Han Solo searches for medical help while planets turn them away for blaming the war on the Jedi, and risks a trip to Coruscant.",
+       "n": "eBook novella, Troy Denning. Part of The New Jedi Order",
+       "asrc": "https://www.penguinrandomhouse.com/books/39516/recovery-star-wars-legends-short-story-by-troy-denning/9780345452146"
+      },
+      {
        "id": "star-by-star",
        "y": "27 ABY",
        "t": "Star by Star",
@@ -4366,6 +4578,16 @@ window.SWDATA = {
        "st": 19,
        "qid": "finalprophecy",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Greg%20Keyes&num_results=50&response_groups=product_desc,product_attrs,contributors"
+      },
+      {
+       "id": "ylesia",
+       "y": "28 ABY",
+       "t": "Ylesia",
+       "k": "novel",
+       "audio": "none",
+       "syn": "Kyp Durron wants a heavy strike on Ylesia, base of the traitorous Peace Brigade. Jacen Solo proposes a riskier raid to capture its leaders, including Thrackan Sal-Solo.",
+       "n": "eBook novella, Walter Jon Williams. Part of The New Jedi Order",
+       "asrc": "https://www.penguinrandomhouse.com/books/191481/ylesia-star-wars-legends-by-walter-jon-williams/9780345459152"
       },
       {
        "id": "the-unifying-force",
@@ -5042,6 +5264,25 @@ window.SWDATA = {
        "asrc": "https://thunder.api.overdrive.com/v2/libraries/lapl/media?query=Quest%20for%20Planet%20X&format=audiobook-overdrive,audiobook-mp3&perPage=12"
       },
       {
+       "id": "c-the-high-republic-the-blade",
+       "y": "382 BBY",
+       "t": "The High Republic: The Blade",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Jedi Knight Porter Engle, perhaps the finest lightsaber fighter of his age, and his fellow Jedi and sister Barash Silvain answer a plea for aid from a distant frontier world.",
+       "series": "The High Republic — Phase II",
+       "n": "Marvel miniseries (2022–23), four issues, by Charles Soule and Marco Castiello"
+      },
+      {
+       "id": "c-the-high-republic-adventures-pathfinders",
+       "y": "362 BBY",
+       "t": "The High Republic Adventures: Pathfinders",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A new team of Republic Pathfinders heads to a remote corner of the galaxy to look into a Jedi Master's strange death, and finds the mission is not what it seemed.",
+       "n": "Dark Horse miniseries (2026), six issues, by George Mann; art by Partha Pratim and others; part of The High Republic Adventures line"
+      },
+      {
        "id": "c-light-of-the-jedi",
        "y": "232 BBY",
        "t": "The High Republic: Light of the Jedi",
@@ -5149,6 +5390,16 @@ window.SWDATA = {
        "asrc": "https://thunder.api.overdrive.com/v2/libraries/lapl/media?query=High%20Republic%20Race%20to%20Crashpoint%20Tower&format=audiobook-overdrive,audiobook-mp3&perPage=12"
       },
       {
+       "id": "c-the-high-republic-trail-of-shadows",
+       "y": "231 BBY",
+       "t": "The High Republic: Trail of Shadows",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Jedi Emerick Caphtor and private detective Sian Holt, sent by different masters, both dig into the shocking events at the Republic Fair.",
+       "series": "The High Republic — Phase I",
+       "n": "Marvel miniseries (2021), five issues, by Daniel José Older and David Wachter"
+      },
+      {
        "id": "c-fallen-star",
        "y": "230 BBY",
        "t": "The High Republic: The Fallen Star",
@@ -5181,6 +5432,16 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products/B0D8QLSVJF?response_groups=product_desc,product_attrs,contributors,series,category_ladders,product_extended_attrs"
       },
       {
+       "id": "c-the-high-republic-eye-of-the-storm",
+       "y": "230 BBY",
+       "t": "The High Republic: Eye of the Storm",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Traces where the Nihil came from and how their leader Marchion Ro rose, in a two-issue story that closes the first phase of the High Republic.",
+       "series": "The High Republic — Phase I",
+       "n": "Marvel miniseries (2022), two issues, by Charles Soule and Guillermo Sanna"
+      },
+      {
        "id": "c-eye-of-darkness",
        "y": "229 BBY",
        "t": "The High Republic: The Eye of Darkness",
@@ -5190,40 +5451,6 @@ window.SWDATA = {
        "syn": "A year after Starlight's fall, the Jedi fight on beneath the Nihil's Stormwall as Marchion Ro tightens his grip. Phase III opens the war's final act.",
        "qid": "eyeofdarkness",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=George+Mann&response_groups=product_desc,product_attrs,contributors&num_results=50"
-      },
-      {
-       "id": "c-defy-the-storm",
-       "y": "229 BBY",
-       "t": "The High Republic: Defy the Storm",
-       "k": "novel",
-       "audio": "orig",
-       "syn": "A daring mission aims to breach the Stormwall and turn the tide as the era races toward its end. A late Phase III adventure.",
-       "series": "The High Republic — Phase III",
-       "n": "YA novel",
-       "qid": "defythestorm",
-       "asrc": "https://thunder.api.overdrive.com/v2/libraries/lapl/media?query=High%20Republic%20Defy%20the%20Storm&format=audiobook-overdrive,audiobook-mp3&perPage=12"
-      },
-      {
-       "id": "c-temptation-of-the-force",
-       "y": "229 BBY",
-       "t": "The High Republic: Temptation of the Force",
-       "k": "novel",
-       "audio": "orig",
-       "syn": "With the Republic cut off behind the Nihil's Stormwall, the Jedi take desperate risks to strike back at Marchion Ro. The middle of Phase III.",
-       "series": "The High Republic — Phase III",
-       "qid": "temptationhr",
-       "asrc": "https://api.audible.com/1.0/catalog/products?author=Tessa+Gratton&response_groups=product_desc,product_attrs,contributors&num_results=50"
-      },
-      {
-       "id": "c-trials-of-the-jedi",
-       "y": "229 BBY",
-       "t": "The High Republic: Trials of the Jedi",
-       "series": "The High Republic — Phase III",
-       "k": "novel",
-       "audio": "orig",
-       "syn": "The Jedi mount their last stand against Marchion Ro and the horror of the Nameless. The capstone of the entire High Republic publishing era.",
-       "qid": "trialsjedi",
-       "asrc": "https://thunder.api.overdrive.com/v2/libraries/lapl/media?query=High%20Republic%20Trials%20of%20the%20Jedi&format=audiobook-overdrive,audiobook-mp3&perPage=12"
       },
       {
        "id": "c-the-high-republic-shadows-of-starlight",
@@ -5255,6 +5482,102 @@ window.SWDATA = {
        "asrc": "https://thunder.api.overdrive.com/v2/libraries/lapl/media?query=Escape%20from%20Valo&format=audiobook-overdrive,audiobook-mp3&perPage=12"
       },
       {
+       "id": "c-defy-the-storm",
+       "y": "228 BBY",
+       "t": "The High Republic: Defy the Storm",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A daring mission aims to breach the Stormwall and turn the tide as the era races toward its end. A late Phase III adventure.",
+       "series": "The High Republic — Phase III",
+       "n": "YA novel",
+       "qid": "defythestorm",
+       "asrc": "https://thunder.api.overdrive.com/v2/libraries/lapl/media?query=High%20Republic%20Defy%20the%20Storm&format=audiobook-overdrive,audiobook-mp3&perPage=12"
+      },
+      {
+       "id": "c-temptation-of-the-force",
+       "y": "228 BBY",
+       "t": "The High Republic: Temptation of the Force",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "With the Republic cut off behind the Nihil's Stormwall, the Jedi take desperate risks to strike back at Marchion Ro. The middle of Phase III.",
+       "series": "The High Republic — Phase III",
+       "qid": "temptationhr",
+       "asrc": "https://api.audible.com/1.0/catalog/products?author=Tessa+Gratton&response_groups=product_desc,product_attrs,contributors&num_results=50"
+      },
+      {
+       "id": "c-trials-of-the-jedi",
+       "y": "228 BBY",
+       "t": "The High Republic: Trials of the Jedi",
+       "series": "The High Republic — Phase III",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The Jedi mount their last stand against Marchion Ro and the horror of the Nameless. The capstone of the entire High Republic publishing era.",
+       "qid": "trialsjedi",
+       "asrc": "https://thunder.api.overdrive.com/v2/libraries/lapl/media?query=High%20Republic%20Trials%20of%20the%20Jedi&format=audiobook-overdrive,audiobook-mp3&perPage=12"
+      },
+      {
+       "id": "c-the-high-republic-into-the-light",
+       "y": "228 BBY",
+       "t": "The High Republic: Into the Light",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Jedi Knights and Padawans have to pull together against the Nihil, the Nameless and a blight that turns whatever it touches to dust.",
+       "series": "The High Republic — Phase III",
+       "n": "Young adult novel by Claudia Gray"
+      },
+      {
+       "id": "c-the-high-republic-a-valiant-vow",
+       "y": "228 BBY",
+       "t": "The High Republic: A Valiant Vow",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Padawans and younglings must work as a team to halt a spreading blight while crab-like scavenger droids wreck everything in their way.",
+       "series": "The High Republic — Phase III",
+       "n": "Middle-grade novel by Justina Ireland",
+       "asrc": "https://www.audible.com/pd/B0F22GRQFB"
+      },
+      {
+       "id": "c-the-high-republic-beware-the-nameless",
+       "y": "228 BBY",
+       "t": "The High Republic: Beware the Nameless",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "A relief team in the Occlusion Zone finds young stowaways aboard, and a distress call leads them to a world where the Nameless lurk.",
+       "series": "The High Republic — Phase III",
+       "n": "Middle-grade novel by Zoraida Córdova"
+      },
+      {
+       "id": "c-the-high-republic-tears-of-the-nameless",
+       "y": "228 BBY",
+       "t": "The High Republic: Tears of the Nameless",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Over a year after Starlight Beacon fell, Reath Silas and Padawan Amadeo Azzazzo investigate the Nameless, creatures once thought a myth.",
+       "series": "The High Republic — Phase III",
+       "n": "Young adult novel by George Mann"
+      },
+      {
+       "id": "c-the-high-republic-tempest-breaker",
+       "y": "228 BBY",
+       "t": "The High Republic: Tempest Breaker",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The Jedi make an uneasy pact with Lourna Dee, a former Tempest Runner, to track down the Nihil scientist who may know how to stop the blight.",
+       "series": "The High Republic — Phase III",
+       "n": "Audio drama by Cavan Scott, released 2024; script published 2025",
+       "asrc": "https://www.starwars.com/news/star-wars-the-high-republic-tempest-breaker"
+      },
+      {
+       "id": "c-the-high-republic-fear-of-the-jedi",
+       "y": "228 BBY",
+       "t": "The High Republic: Fear of the Jedi",
+       "k": "comic",
+       "audio": "na",
+       "syn": "As the fighting in the Nihil Occlusion Zone grows fiercer, Jedi Master Keeve Trennis is set on a path that will change her life for good.",
+       "series": "The High Republic — Phase III",
+       "n": "Marvel miniseries (2025) by Cavan Scott and Marika Cresta"
+      },
+      {
        "id": "c-the-vow-of-silver-dawn",
        "y": "200 BBY",
        "t": "The Vow of Silver Dawn",
@@ -5271,6 +5594,15 @@ window.SWDATA = {
        "syn": "Jedi Master Vernestra Rwoh, now a wandering Wayseeker, is drawn back toward Coruscant and intrigue in the High Republic's final days. A tie-in to the series.",
        "qid": "wayseeker",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Justina%20Ireland&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
+      },
+      {
+       "id": "c-the-acolyte-the-crystal-crown",
+       "y": "136 BBY",
+       "t": "The Acolyte: The Crystal Crown",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Padawans Jecki Lon and Yord, who don't get along, are guests at a world's coming-of-age ritual until it is disrupted and they must protect their new friends.",
+       "n": "Young adult novel by Tessa Gratton, tie-in to The Acolyte. Sources differ on the year: 136 or 134 BBY"
       },
       {
        "id": "c-the-acolyte",
@@ -5574,6 +5906,15 @@ window.SWDATA = {
        "audio": "na",
        "syn": "On Ryloth, Twi'lek legend says the dead pass into the Nightlands. A boogeyman called the Nightlander slips through and stalks Anakin, then Luke and Leia, then Rey and Finn across three generations.",
        "n": "Dark Horse three-issue miniseries (Cavan Scott, Sept-Dec 2025), collected in hardcover 24 Mar 2026. One story per era: 26 BBY, 3 ABY and 35 ABY (youtini)"
+      },
+      {
+       "id": "c-zero-company",
+       "y": "19 BBY",
+       "t": "Zero Company",
+       "k": "game",
+       "audio": "na",
+       "syn": "Late in the Clone Wars, former Republic officer Hawks leads an elite squad of operatives for hire against an emerging threat that could consume the whole galaxy.",
+       "n": "Tactics game by Bit Reactor with Respawn, published by Electronic Arts (27 August 2026). The year comes from one source"
       }
      ]
     },
@@ -5634,6 +5975,16 @@ window.SWDATA = {
        "n": "Trilogy — one entry",
        "qid": "ascendancy",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Timothy%20Zahn&keywords=Ascendancy&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
+      },
+      {
+       "id": "c-master-of-evil",
+       "y": "19 BBY",
+       "t": "Master of Evil",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Newly made Darth Vader, watched by the Emperor, hunts for a way to conquer death, a quest that pulls him toward a dark ritual on Mustafar and a Force-wielding shaman on Diso.",
+       "n": "Adult novel by Adam Christopher (November 2025)",
+       "asrc": "https://www.audible.com/pd/Star-Wars-Master-of-Evil-Audiobook/B0F8VZTJVZ"
       },
       {
        "id": "c-tales-of-the-empire",
@@ -5719,6 +6070,82 @@ window.SWDATA = {
        "n": "Marvel miniseries (2026), five issues, by Benjamin Percy and Madibek Musabekov; prequel to Maul – Shadow Lord"
       },
       {
+       "id": "c-sanctuary-a-bad-batch-novel",
+       "y": "18 BBY",
+       "t": "Sanctuary (A Bad Batch Novel)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Hunter, Wrecker, Tech and Omega take paid jobs through Phee to help rebuild the battered island community of Pabu, and the missions lead them into danger from Imperial security.",
+       "n": "Adult novel by Lamar Giles (August 2025)",
+       "asrc": "https://www.audible.com/pd/Star-Wars-Sanctuary-Audiobook/B0F2T6S6DY"
+      },
+      {
+       "id": "c-maul-shadow-lord",
+       "y": "18 BBY",
+       "t": "Maul – Shadow Lord",
+       "k": "tv",
+       "audio": "na",
+       "syn": "During the Empire's early years, Maul sets about rebuilding his crime syndicate on the planet Janix and goes looking for a new apprentice.",
+       "n": "Disney+ animated series; season 1 is 10 episodes, 6 April to 4 May 2026; season 2 set for 2027"
+      },
+      {
+       "id": "c-adventures-in-wild-space-the-escape",
+       "y": "18 BBY",
+       "t": "Adventures in Wild Space: The Escape",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Milo and Lina Graf's parents are seized by the Empire, and the two children set out into the uncharted reaches of Wild Space to find them.",
+       "n": "Young-readers prelude (unnumbered) by Cavan Scott (February 2016)"
+      },
+      {
+       "id": "c-adventures-in-wild-space-the-snare",
+       "y": "18 BBY",
+       "t": "Adventures in Wild Space: The Snare",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Milo and Lina, with their monkey-lizard Morq and droid CR-8R, fly the Whisper Bird to Thune looking for help, only to find Captain Korda has laid a trap.",
+       "series": "Adventures in Wild Space",
+       "sn": 1,
+       "st": 6,
+       "n": "Young-readers book 1 of the series, by Cavan Scott (February 2016)"
+      },
+      {
+       "id": "c-adventures-in-wild-space-the-nest",
+       "y": "18 BBY",
+       "t": "Adventures in Wild Space: The Nest",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Having got away from Captain Korda, Milo and Lina Graf follow a rebel transmission to a jungle planet as they keep searching for their captured parents.",
+       "series": "Adventures in Wild Space",
+       "sn": 2,
+       "st": 6,
+       "n": "Young-readers book 2 of the series, by Tom Huddleston (February 2016)"
+      },
+      {
+       "id": "c-adventures-in-wild-space-the-steal",
+       "y": "18 BBY",
+       "t": "Adventures in Wild Space: The Steal",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "The Graf children head to Lothal to find an ally in the hunt for their parents, but while they are there something precious is stolen from them.",
+       "series": "Adventures in Wild Space",
+       "sn": 3,
+       "st": 6,
+       "n": "Young-readers book 3 of the series, by Cavan Scott"
+      },
+      {
+       "id": "c-adventures-in-wild-space-the-dark",
+       "y": "18 BBY",
+       "t": "Adventures in Wild Space: The Dark",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Milo and Lina are prisoners aboard the bounty hunter Shade's ship, bound for Captain Korda, when a mysterious species attacks and they must rely on fellow captives.",
+       "series": "Adventures in Wild Space",
+       "sn": 4,
+       "st": 6,
+       "n": "Young-readers book 4 of the series, by Tom Huddleston"
+      },
+      {
        "id": "c-fallen-order",
        "y": "14 BBY",
        "t": "Jedi: Fallen Order",
@@ -5795,6 +6222,16 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=John%20Jackson%20Miller&keywords=Star%20Wars&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
       },
       {
+       "id": "c-lando-s-luck",
+       "y": "11 BBY",
+       "t": "Lando's Luck",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A middle-grade adventure from the days when Lando Calrissian captained the Millennium Falcon, with the droid L3-37 alongside him. Part of the Flight of the Falcon books.",
+       "n": "Young-readers novel by Justina Ireland (October 2018)",
+       "asrc": "https://www.audible.com/pd/Star-Wars-Landos-Luck-Star-Wars-Flight-of-the-Falcon-Audiobook/1984886509"
+      },
+      {
        "id": "c-solo",
        "y": "10 BBY",
        "t": "Solo: A Star Wars Story",
@@ -5848,6 +6285,16 @@ window.SWDATA = {
        "audio": "na",
        "syn": "A young Lando Calrissian, before the Rebellion, before Cloud City and before he lost the Millennium Falcon, stars in a tale that leads up to his appearance in Solo.",
        "n": "Marvel miniseries (2018), five issues, by Rodney Barnes"
+      },
+      {
+       "id": "c-outlaws-low-red-moon",
+       "y": "19–10 BBY",
+       "t": "Outlaws: Low Red Moon",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "After the Empire destroys his family on false charges, Jaylen becomes Jaylen Vrax and makes his name in the underworld with the droid ND-5, until a clue forces a choice.",
+       "n": "Adult novel by Mike Chen (February 2026)",
+       "asrc": "https://www.audible.com/pd/Star-Wars-Outlaws-Low-Red-Moon-Audiobook/B0FK6KMP2T"
       },
       {
        "id": "c-jedi-battle-scars",
@@ -6071,6 +6518,16 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Fallen Imperial officer Beilert Valance leads a band of bounty hunters against Darth Vader, who is himself hunting a criminal syndicate that operates beyond the Empire's rule.",
        "n": "Marvel miniseries (2019), six issues, by Robbie Thompson; art attributed to Marc Laming"
+      },
+      {
+       "id": "c-the-mighty-chewbacca-in-the-forest-of-fe",
+       "y": "1 BBY",
+       "t": "The Mighty Chewbacca in the Forest of Fear!",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A job Chewbacca took for simple tooka cat ferrying proves far bigger, landing him and K-2SO in a blue forest of fear-causing mist, after a sacred book and a way to save Han Solo.",
+       "n": "Young-readers novel by Tom Angleberger (May 2018)",
+       "asrc": "https://origin-www.audible.com/pd/Star-Wars-The-Mighty-Chewbacca-in-the-Forest-of-Fear-Audiobook/B07BL5B82P"
       },
       {
        "id": "c-rogue-one",
@@ -6453,6 +6910,16 @@ window.SWDATA = {
        "n": "Marvel miniseries (2022–23), ten issues, by Cavan Scott, Jody Houser and Marc Guggenheim. Filed on the 3 ABY frame; flashbacks run from c. 384 BBY to near the end of the Clone Wars"
       },
       {
+       "id": "c-from-a-certain-point-of-view-the-empire-",
+       "y": "3 ABY",
+       "t": "From a Certain Point of View: The Empire Strikes Back",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Forty short stories tied to The Empire Strikes Back, gathered in the follow-up to the A New Hope anthology From a Certain Point of View.",
+       "n": "Anthology, Del Rey (10 November 2020)",
+       "asrc": "https://www.audible.com/pd/0593215419"
+      },
+      {
        "id": "c-rotj",
        "y": "4 ABY",
        "t": "Episode VI — Return of the Jedi",
@@ -6543,6 +7010,16 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Just after the Battle of Endor, Imperial-led bounty hunters and scavengers come looking for a secret weapons cache, and the Ewoks must defend their home.",
        "n": "Marvel miniseries (2024–25), four issues, by Steve Orlando, art by Álvaro López and Laura Braga"
+      },
+      {
+       "id": "c-from-a-certain-point-of-view-return-of-t",
+       "y": "4 ABY",
+       "t": "From a Certain Point of View: Return of the Jedi",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Forty storytellers revisit Return of the Jedi through side characters, from the rancor's trainer and a Sarlacc to Mon Mothma, Wicket and Palpatine.",
+       "n": "Anthology of stories by forty contributors (29 August 2023), including Olivie Blake, Saladin Ahmed, Charlie Jane Anders and Mike Chen",
+       "asrc": "https://audible.com/pd/From-a-Certain-Point-of-View-Return-of-the-Jedi-Star-Wars-Audiobook/B0BYF6JGFP"
       }
      ]
     },
@@ -7019,6 +7496,16 @@ window.SWDATA = {
        "n": "Marvel miniseries (2017), four issues, by Kelly Thompson; illustrated by Phil Noto per the collection page"
       },
       {
+       "id": "c-pirate-s-price",
+       "y": "34 ABY",
+       "t": "Pirate's Price",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Han Solo and Chewbacca, flying the Millennium Falcon, are caught up in new adventures that also involve the pirate Hondo Ohnaka. Part of the Flight of the Falcon books.",
+       "n": "Young-readers novel by Lou Anders (January 2019)",
+       "asrc": "https://www.audible.com/pd/Star-Wars-Pirates-Price-Audiobook/1984886525"
+      },
+      {
        "id": "c-tros",
        "y": "35 ABY",
        "t": "Episode IX — The Rise of Skywalker",
@@ -7129,6 +7616,15 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Kylo Ren, newly in command of the First Order and fixated on Darth Vader, goes to Fortress Vader on Mustafar and on to Mos Espa, retracing his grandfather's past.",
        "n": "Marvel series (2025–), by Charles Soule; art by Luke Ross and Stefano Raffaele"
+      },
+      {
+       "id": "c-tales-from-a-galaxy-far-far-away-aliens",
+       "y": "—",
+       "t": "Tales from a Galaxy Far, Far Away: Aliens",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Six short tales of alien characters around the time of The Force Awakens, among them a bank robbery for Constable Zuvio and a race for Count Dooku's lost treasure.",
+       "n": "Short-story collection by Landry Q. Walker, cover by Tyler Scarlet; Disney Lucasfilm Press (5 April 2016)"
       }
      ]
     }

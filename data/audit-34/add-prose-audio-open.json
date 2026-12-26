@@ -1,0 +1,140 @@
+[
+ {
+  "id": "maul-lockdown",
+  "audio": "unverified",
+  "src": "https://www.penguinrandomhouse.com/books/85448/lockdown-star-wars-legends-maul-by-joe-schreiber/audio/",
+  "note": "Audit-34, not settled. https://www.penguinrandomhouse.com/books/85448/lockdown-star-wars-legends-maul-by-joe-schreiber/audio/: audiobook read by Jonathan Davis, 12h20m, Random House Audio, published 2014-01-28 (release day). The page does not say whether it is unabridged, so not marked 'orig'."
+ },
+ {
+  "id": "breakout-squad",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. unverified: No recording seen. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+ },
+ {
+  "id": "curse-of-the-black-hole-pirates",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. unverified: No page for audio was read. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+ },
+ {
+  "id": "duel-at-shattered-rock",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. unverified: Goodreads book page lists no audio edition (not a full editions list). Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+ },
+ {
+  "id": "guardians-of-the-chiss-key",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. unverified: Goodreads book page lists no audio edition (not a full editions list). Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+ },
+ {
+  "id": "the-wrath-of-darth-maul",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. unverified: Disney collection page offers only an e-book, which says nothing about the single volumes. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+ },
+ {
+  "id": "the-last-jedi-coruscant-nights",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. Only one catalogue: https://en.wikipedia.org/wiki/List_of_Star_Wars_books says no audiobook. https://youtini.com/media/the-last-jedi lists no formats at all, so it does not count as a second."
+ },
+ {
+  "id": "the-rise-and-fall-of-darth-vader",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. unverified: Disney collection page offers only an e-book, which says nothing about the single volumes. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+ },
+ {
+  "id": "the-life-and-legend-of-obi-wan-kenobi",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. unverified: Disney collection page offers only an e-book, which says nothing about the single volumes. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+ },
+ {
+  "id": "a-new-hope-the-life-of-luke-skywalker",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. unverified: Disney collection page offers only an e-book, which says nothing about the single volumes. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+ },
+ {
+  "id": "star-wars-missions",
+  "audio": "unverified",
+  "src": "https://starwars.archivum.wiki/article/Star_Wars_Missions",
+  "note": "Audit-34, not settled. unverified: No audio catalogue checked. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+ },
+ {
+  "id": "galaxies-the-ruins-of-dantooine",
+  "audio": "unverified",
+  "src": "https://www.penguinrandomhouse.com/books/190140/the-ruins-of-dantooine-star-wars-galaxies-legends-by-voronica-whitney-robinson/9780345470669",
+  "note": "Audit-34, not settled. Two catalogues: the Wikipedia book list marks it with no audiobook, and the publisher page https://www.penguinrandomhouse.com/books/190140/the-ruins-of-dantooine-star-wars-galaxies-legends-by-voronica-whitney-robinson/9780345470669 lists no audio edition. Caveat: the page shows paperback and ebook, with an unclear 'See All Formats' link."
+ },
+ {
+  "id": "c-the-high-republic-into-the-light",
+  "audio": "unverified",
+  "src": "https://www.penguinrandomhouse.com/books/807186/star-wars-the-high-republic-into-the-light-by-claudia-gray/audio",
+  "note": "Audit-34, not settled. https://www.penguinrandomhouse.com/books/807186/star-wars-the-high-republic-into-the-light-by-claudia-gray/audio shows a Listening Library audiobook, narrator Amber Lee Connors, on sale 2025-04-01 (same day as the book). The page does NOT say \"unabridged\", so unabridged is not confirmed. https://www.audible.com/pd/B0F39PGVSF (narrator Amber Lee Connors) showed no \"Unabridged\" label."
+ },
+ {
+  "id": "c-the-high-republic-beware-the-nameless",
+  "audio": "unverified",
+  "src": "https://www.penguinrandomhouse.com/books/736471/star-wars-the-high-republic-beware-the-nameless-by-zoraida-cordova/audio",
+  "note": "Audit-34, not settled. https://www.penguinrandomhouse.com/books/736471/star-wars-the-high-republic-beware-the-nameless-by-zoraida-cordova/audio shows a Listening Library audiobook, narrator Todd Haberkorn, on sale 2024-10-01 (book: 2024-08-27). The page does NOT say \"unabridged\", so unabridged is not confirmed. https://audible.com/pd/B0DHW4X92S (narrator Todd Haberkorn) showed no \"Unabridged\" label."
+ },
+ {
+  "id": "c-the-high-republic-tears-of-the-nameless",
+  "audio": "unverified",
+  "src": "https://www.penguinrandomhouse.com/books/746203/star-wars-the-high-republic-tears-of-the-nameless-by-george-mann/audio",
+  "note": "Audit-34, not settled. https://www.penguinrandomhouse.com/books/746203/star-wars-the-high-republic-tears-of-the-nameless-by-george-mann/audio shows a Listening Library audiobook, narrator Amber Lee Connors, on sale 2024-10-15 (book: 2024-09-24). The page does NOT say \"unabridged\", so unabridged is not confirmed. The audible.ca listing redirected and was not read."
+ },
+ {
+  "id": "c-the-acolyte-the-crystal-crown",
+  "audio": "unverified",
+  "src": "https://starwarsbooks.info/the-acolyte-the-crystal-crown/",
+  "note": "Audit-34, not settled. No audiobook page read. youtini and starwarsbooks.info pages mention no audiobook, which does not show there is none."
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-escape",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'."
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-snare",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'."
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-nest",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'."
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-steal",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'."
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-dark",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'."
+ },
+ {
+  "id": "c-from-a-certain-point-of-view-the-empire-",
+  "audio": "unverified",
+  "src": "https://www.audible.com/pd/0593215419",
+  "note": "Audit-34, not settled. No page read states unabridged. Archivum mentions an audiobook with a diverse voice cast. Unread leads: https://www.audible.com/pd/0593215419 and https://www.starwars.com/news/empire-at-40-from-a-certain-point-of-view-the-empire-strikes-back-audiobook-cast-revealed-exclusive"
+ },
+ {
+  "id": "c-tales-from-a-galaxy-far-far-away-aliens",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-34, not settled. No page read mentions an audiobook."
+ }
+]

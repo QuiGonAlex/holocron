@@ -19,7 +19,8 @@ window.SWFLOW = {
       "Dawn of the Jedi"
      ],
      "ids": [
-      "dawn-of-the-jedi"
+      "dawn-of-the-jedi",
+      "into-the-void"
      ]
     }
    },
@@ -266,6 +267,9 @@ window.SWFLOW = {
     "match": {
      "series": [
       "The High Republic — Phase II"
+     ],
+     "ids": [
+      "c-the-high-republic-adventures-pathfinders"
      ]
     }
    },
@@ -294,7 +298,8 @@ window.SWFLOW = {
     "match": {
      "ids": [
       "c-the-acolyte",
-      "c-acolyte-wayseeker"
+      "c-acolyte-wayseeker",
+      "c-the-acolyte-the-crystal-crown"
      ]
     }
    },

@@ -1,0 +1,974 @@
+[
+ {
+  "id": "into-the-void",
+  "cont": "legends",
+  "era": "Dawn of the Jedi",
+  "y": "25,793 BBY",
+  "t": "Into the Void",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Je'daii Ranger Lanoree Brock is sent to stop a cult leader whose plan to open a cosmic gateway with dark matter could destroy the system. The target is the brother she believed dead.",
+  "n": "Novel by Tim Lebbon (2013); editions include the short story 'Eruption'",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://books.apple.com/us/audiobook/into-the-void-star-wars-legends-dawn-of-the-jedi-unabridged/id1418835618",
+   "https://www.penguinrandomhouse.com/books/222802/into-the-void-star-wars-legends-dawn-of-the-jedi-by-tim-lebbon/9780804148160"
+  ],
+  "evidence": "Year: Wikipedia List of Star Wars books, row value '25,793 BBY' (read via WebFetch summary, not verbatim cell text). syn: publisher page.",
+  "audio_evidence": "https://www.penguinrandomhouse.com/books/222802/into-the-void-star-wars-legends-dawn-of-the-jedi-by-tim-lebbon/9780804148160: audiobook read by January LaVoy, 10h24m, published 2013-05-07, same day as the ebook (page does not say 'unabridged'). Search-result title at https://books.apple.com/us/audiobook/into-the-void-star-wars-legends-dawn-of-the-jedi-unabridged/id1418835618: '(Unabridged)'.",
+  "confidence": "high"
+ },
+ {
+  "id": "maul-lockdown",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "33 BBY",
+  "t": "Maul: Lockdown",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Darth Maul goes into a space prison where convicts fight to the death for an underworld gambling empire, on a mission from his Sith masters to seize a powerful object.",
+  "n": "Novel by Joe Schreiber (2014)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://us.amazon.com/Star-Wars-Maul-Joe-Schreiber-audiobook/dp/B00HF9YD3Y",
+   "https://www.penguinrandomhouse.com/books/85448/lockdown-star-wars-legends-maul-by-joe-schreiber/audio/"
+  ],
+  "evidence": "Year: Wikipedia List of Star Wars books, row value '33 BBY' (read via WebFetch summary, not verbatim cell text). syn: publisher page.",
+  "audio_evidence": "https://www.penguinrandomhouse.com/books/85448/lockdown-star-wars-legends-maul-by-joe-schreiber/audio/: audiobook read by Jonathan Davis, 12h20m, Random House Audio, published 2014-01-28 (release day). The page does not say whether it is unabridged, so not marked 'orig'.",
+  "confidence": "medium"
+ },
+ {
+  "id": "coruscant-nights-the-last-jedi",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "18 BBY",
+  "t": "The Last Jedi (Coruscant Nights)",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Jax Pavan, a Jedi who survived Order 66, hides in the depths of Coruscant, working against the Empire while keeping Darth Vader from learning that he is still alive.",
+  "n": "Novel by Michael Reaves and Maya Kaathryn Bohnhoff (2013)",
+  "series": "Coruscant Nights",
+  "sn": 4,
+  "st": 4,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://youtini.com/media/the-last-jedi"
+  ],
+  "evidence": "Year: Wikipedia List of Star Wars books, row value '18 BBY' (read via WebFetch summary, not verbatim cell text). Youtini: Legends, 18 BBY, Coruscant Nights series, plot. It gives no book number; sn 4 and the 'IV' come only from the task input, unconfirmed.",
+  "audio_evidence": "Only one catalogue: https://en.wikipedia.org/wiki/List_of_Star_Wars_books says no audiobook. https://youtini.com/media/the-last-jedi lists no formats at all, so it does not count as a second.",
+  "confidence": "medium"
+ },
+ {
+  "id": "the-clone-wars-novelization",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22 BBY",
+  "t": "The Clone Wars (novelization)",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Jabba the Hutt's young son has been kidnapped. Anakin Skywalker, his new Padawan Ahsoka and Obi-Wan Kenobi must find him while Count Dooku sets a trap around the rescue.",
+  "n": "Film novelization by Karen Traviss (Del Rey, 2008)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://starwars.archivum.wiki/article/Star_Wars:_The_Clone_Wars_(novelization)",
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(novel)",
+   "https://www.audible.com/pd/Star-Wars-The-Clone-Wars-Audiobook/B002V8L8L4"
+  ],
+  "evidence": "Year: Wikipedia List of Star Wars books, row value '22 BBY' (read via WebFetch summary, not verbatim cell text). Year: archivum gives 22 BBY, citing The Essential Reader's Companion; Wikipedia only says between Episodes II and III. Legends: per the archive rule given by the coordinator (published before 2014-04-25 and not retained; only the film was kept). No fetched page states it.",
+  "audio_evidence": "https://starwars.archivum.wiki/article/Star_Wars:_The_Clone_Wars_(novelization): Random House Audio released unabridged CD and cassette on 2008-07-26. https://www.audible.com/pd/Star-Wars-The-Clone-Wars-Audiobook/B002V8L8L4: unabridged, Jeff Gurner, 7h47m, but shows 2008-09-16.",
+  "confidence": "medium"
+ },
+ {
+  "id": "galaxies-the-ruins-of-dantooine",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "1 ABY",
+  "t": "Galaxies: The Ruins of Dantooine",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "A holocron in Dantooine's Jedi ruins lists Rebel sympathizers. Imperial bio-engineer Dusque Mistflier agrees to help Rebel spy Finn Darktrin reach it before Darth Vader does.",
+  "n": "Novel by Voronica Whitney-Robinson and Haden Blackman (2003), tie-in to Star Wars Galaxies",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.penguinrandomhouse.com/books/190140/the-ruins-of-dantooine-star-wars-galaxies-legends-by-voronica-whitney-robinson/9780345470669"
+  ],
+  "evidence": "Year: Wikipedia List of Star Wars books, row value '1 ABY' (read via WebFetch summary, not verbatim cell text). syn: publisher page.",
+  "audio_evidence": "Two catalogues: the Wikipedia book list marks it with no audiobook, and the publisher page https://www.penguinrandomhouse.com/books/190140/the-ruins-of-dantooine-star-wars-galaxies-legends-by-voronica-whitney-robinson/9780345470669 lists no audio edition. Caveat: the page shows paperback and ebook, with an unclear 'See All Formats' link.",
+  "confidence": "medium"
+ },
+ {
+  "id": "winner-lose-all",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Winner Lose All",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Lando Calrissian enters a high-stakes card tournament for a priceless sculpture and teams with twin thieves Bink and Tavia Kitik, who suspect the prize is a fake.",
+  "n": "eBook novella, Timothy Zahn",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.penguinrandomhouse.com/books/225492/winner-lose-all--a-lando-calrissian-tale-star-wars-legends-novella-by-timothy-zahn/"
+  ],
+  "evidence": "Year: Wikipedia List of Star Wars books, row value '0 ABY' (read via WebFetch summary, not verbatim cell text). Format/release/author: same list. syn: publisher page, published 2012-12-10.",
+  "audio_evidence": "Two catalogues: the Wikipedia book list marks it with no audiobook, and the publisher page https://www.penguinrandomhouse.com/books/225492/winner-lose-all--a-lando-calrissian-tale-star-wars-legends-novella-by-timothy-zahn/ lists no audio edition.",
+  "confidence": "medium"
+ },
+ {
+  "id": "a-practical-man",
+  "cont": "legends",
+  "era": "New Republic",
+  "y": "24–25 ABY",
+  "t": "Boba Fett: A Practical Man",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Boba Fett and his Mandalorians take a job from a mysterious client and end up serving the invading Yuuzhan Vong, while Fett looks for a way to help the resistance.",
+  "n": "eBook novella, Karen Traviss",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.penguinrandomhouse.com/books/180084/boba-fett-a-practical-man-star-wars-legends-short-story-by-karen-traviss"
+  ],
+  "evidence": "Year: Wikipedia List of Star Wars books, row value '24–25 ABY' (read via WebFetch summary, not verbatim cell text). Format/release/author: same list. syn: publisher page. Release date conflict: publisher 2006-08-08, Wikipedia list 2006-08-15.",
+  "audio_evidence": "Two catalogues: the Wikipedia book list marks it with no audiobook, and the publisher page https://www.penguinrandomhouse.com/books/180084/boba-fett-a-practical-man-star-wars-legends-short-story-by-karen-traviss lists no audio edition.",
+  "confidence": "medium"
+ },
+ {
+  "id": "fools-bargain",
+  "cont": "legends",
+  "era": "New Republic",
+  "y": "22 ABY",
+  "t": "Fool's Bargain",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Stormtroopers of the 501st, sent by the Empire of the Hand to back a revolt on Kariek and capture its Warlord, must decide whether to trust the freedom fighters who ambush them.",
+  "n": "eBook novella, Timothy Zahn; later reprinted in Survivor's Quest",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.penguinrandomhouse.com/books/195396/fools-bargain-star-wars-legends-novella-by-timothy-zahn/9780345470904/"
+  ],
+  "evidence": "Year: Wikipedia List of Star Wars books, row value '22 ABY' (read via WebFetch summary, not verbatim cell text). Format/release/author: same list. syn: publisher page, published 2004-02-03.",
+  "audio_evidence": "Two catalogues: the Wikipedia book list marks it with no audiobook, and the publisher page https://www.penguinrandomhouse.com/books/195396/fools-bargain-star-wars-legends-novella-by-timothy-zahn/9780345470904/ lists no audio edition.",
+  "confidence": "medium"
+ },
+ {
+  "id": "a-forest-apart",
+  "cont": "legends",
+  "era": "New Republic",
+  "y": "8 ABY",
+  "t": "A Forest Apart",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Chewbacca brings his family to Coruscant, hoping to spend time teaching his son Lumpy. When Lumpy disobeys to impress him, the chase leads into the underlevels and a deadly secret.",
+  "n": "eBook novella, Troy Denning",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.penguinrandomhouse.com/books/39506/a-forest-apart-star-wars-legends-short-story-by-troy-denning/9780345462312/"
+  ],
+  "evidence": "Year: Wikipedia List of Star Wars books, row value '8 ABY' (read via WebFetch summary, not verbatim cell text). Format/release/author: same list. syn: publisher page, published 2003-02-11.",
+  "audio_evidence": "Two catalogues: the Wikipedia book list marks it with no audiobook, and the publisher page https://www.penguinrandomhouse.com/books/39506/a-forest-apart-star-wars-legends-short-story-by-troy-denning/9780345462312/ lists no audio edition.",
+  "confidence": "medium"
+ },
+ {
+  "id": "recovery",
+  "cont": "legends",
+  "era": "The New Jedi Order",
+  "y": "26 ABY",
+  "t": "Recovery",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "With Leia near death after Yuuzhan Vong torture, Han Solo searches for medical help while planets turn them away for blaming the war on the Jedi, and risks a trip to Coruscant.",
+  "n": "eBook novella, Troy Denning",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.penguinrandomhouse.com/books/39516/recovery-star-wars-legends-short-story-by-troy-denning/9780345452146"
+  ],
+  "evidence": "Year: Wikipedia List of Star Wars books, row value '26 ABY' (read via WebFetch summary, not verbatim cell text). Format/release/author: same list. syn: publisher page, published 2001-12-03.",
+  "audio_evidence": "Two catalogues: the Wikipedia book list marks it with no audiobook, and the publisher page https://www.penguinrandomhouse.com/books/39516/recovery-star-wars-legends-short-story-by-troy-denning/9780345452146 lists no audio edition.",
+  "confidence": "medium"
+ },
+ {
+  "id": "ylesia",
+  "cont": "legends",
+  "era": "The New Jedi Order",
+  "y": "28 ABY",
+  "t": "Ylesia",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Kyp Durron wants a heavy strike on Ylesia, base of the traitorous Peace Brigade. Jacen Solo proposes a riskier raid to capture its leaders, including Thrackan Sal-Solo.",
+  "n": "eBook novella, Walter Jon Williams",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.penguinrandomhouse.com/books/191481/ylesia-star-wars-legends-by-walter-jon-williams/9780345459152"
+  ],
+  "evidence": "Year: Wikipedia List of Star Wars books, row value '28 ABY' (read via WebFetch summary, not verbatim cell text). Format/release/author: same list. syn and author (Walter Jon Williams): publisher page, published 2002-09-03.",
+  "audio_evidence": "Two catalogues: the Wikipedia book list marks it with no audiobook, and the publisher page https://www.penguinrandomhouse.com/books/191481/ylesia-star-wars-legends-by-walter-jon-williams/9780345459152 lists no audio edition.",
+  "confidence": "medium"
+ },
+ {
+  "id": "the-hive",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22 BBY",
+  "t": "The Hive",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "On Ord Cestus to stop the sale of deadly bio-droids to the Confederacy, Obi-Wan Kenobi must retrieve royal eggs from a booby-trapped chamber to reunite the divided X'Ting.",
+  "n": "eBook novella, Steven Barnes",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.penguinrandomhouse.com/books/8832/the-hive-star-wars-legends-short-story-by-steven-barnes/9780345478689"
+  ],
+  "evidence": "Year: Wikipedia List of Star Wars books, row value '22 BBY' (read via WebFetch summary, not verbatim cell text). Format/release/author: same list. syn and author (Steven Barnes): publisher page. Release date conflict: publisher 2004-05-18, Wikipedia list 2004-05-27.",
+  "audio_evidence": "Two catalogues: the Wikipedia book list marks it with no audiobook, and the publisher page https://www.penguinrandomhouse.com/books/8832/the-hive-star-wars-legends-short-story-by-steven-barnes/9780345478689 lists no audio edition.",
+  "confidence": "medium"
+ },
+ {
+  "id": "breakout-squad",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22 BBY",
+  "t": "Breakout Squad",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Stranded in Wild Space after his Jedi Master vanishes, the young Chiss Padawan Nuru leads a squad of untested clone troopers on a secret mission to free his captured Master.",
+  "n": "Young-reader novel by Ryder Windham (2009)",
+  "series": "The Clone Wars: Secret Missions",
+  "sn": 1,
+  "st": 4,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.theforce.net/books/reviews/r_secretmiss-1.asp",
+   "https://verkisto.wordpress.com/2017/07/03/the-clone-wars-secret-missions/"
+  ],
+  "evidence": "y: Wikipedia list row \"22 BBY: The Clone Wars: Secret Missions; Breakout Squad\". syn: TheForce.Net review and blurb. author/date: Wikipedia list (2009-09-03).",
+  "audio_evidence": "unverified: No recording seen. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done.",
+  "confidence": "medium"
+ },
+ {
+  "id": "curse-of-the-black-hole-pirates",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22 BBY",
+  "t": "Curse of the Black Hole Pirates",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Nuru and the new Breakout Squad take a dangerous detour into unknown space, near a black hole that upsets navigation, where space pirates overrun them and Nuru's past comes into view.",
+  "n": "Young-reader novel by Ryder Windham (2010)",
+  "series": "The Clone Wars: Secret Missions",
+  "sn": 2,
+  "st": 4,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://verkisto.wordpress.com/2017/07/03/the-clone-wars-secret-missions/",
+   "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheCloneWarsSecretMissions",
+   "https://www.abebooks.co.uk/9780448453934/Curse-Black-Hole-Pirates-Star-0448453932/plp"
+  ],
+  "evidence": "y: Wikipedia list row \"22 BBY: Curse of the Black Hole Pirates\". syn: verkisto (unknown space, ambassador, past) and TV Tropes (black hole). date: Wikipedia list 2010-07-22. author not explicitly seen for this volume. Pass 2: author Ryder Windham and pirate detour: AbeBooks listing.",
+  "audio_evidence": "unverified: No page for audio was read. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done.",
+  "confidence": "high"
+ },
+ {
+  "id": "duel-at-shattered-rock",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22 BBY",
+  "t": "Duel at Shattered Rock",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Ordered to escort new allies across space to Coruscant, Nuru and Breakout Squad face a saboteur in their midst, while a Mandalorian assassin takes on a new job.",
+  "n": "Young-reader novel by Ryder Windham, illustrated by Wayne Lo (2011)",
+  "series": "The Clone Wars: Secret Missions",
+  "sn": 3,
+  "st": 4,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.goodreads.com/en/book/show/8712138-duel-at-shattered-rock",
+   "https://verkisto.wordpress.com/2017/07/03/the-clone-wars-secret-missions/"
+  ],
+  "evidence": "y: Wikipedia list row \"22 BBY: Duel at Shattered Rock\". syn: Goodreads description and verkisto. author: Goodreads. date: Wikipedia 2011-03-03 (Goodreads says January 1, 2011).",
+  "audio_evidence": "unverified: Goodreads book page lists no audio edition (not a full editions list). Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done.",
+  "confidence": "medium"
+ },
+ {
+  "id": "guardians-of-the-chiss-key",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22 BBY",
+  "t": "Guardians of the Chiss Key",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "An alien escape pod disappears from the Jedi Archives, and the trail draws the young Chiss Padawan Nuru Kungurama toward an encounter with his Jedi Master, Ring-Sol Ambase.",
+  "n": "Young-reader novel by Ryder Windham, illustrated by Wayne Lo (2012); series finale",
+  "series": "The Clone Wars: Secret Missions",
+  "sn": 4,
+  "st": 4,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.goodreads.com/en/book/show/11737110"
+  ],
+  "evidence": "y: Wikipedia list row \"22 BBY: Guardians of the Chiss Key\". syn, author, st=4 (concludes the series): Goodreads. date: Wikipedia 2012-03-15, Goodreads February 16, 2012.",
+  "audio_evidence": "unverified: Goodreads book page lists no audio edition (not a full editions list). Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done.",
+  "confidence": "high"
+ },
+ {
+  "id": "the-rise-and-fall-of-darth-vader",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "39 BBY–4 ABY",
+  "t": "The Rise and Fall of Darth Vader",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "A biography of Anakin Skywalker for young readers, told in the third person: from arriving on Tatooine as a small slave child through his life as Darth Vader, framed by Return of the Jedi.",
+  "n": "Young-reader biographical novel by Ryder Windham (2007); collected in the Lives & Adventures e-book (2014)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://books.disney.com/book/star-wars-lives-adventures/",
+   "https://starwarsaficionado.blogspot.com/2013/06/aficionado-classic-review-rise-and-fall.html"
+  ],
+  "evidence": "y, author, date: Wikipedia list row \"39 BBY–4 ABY: The Rise and Fall of Darth Vader; Ryder Windham\". collection: books.disney.com. syn/framing: Star Wars Aficionado review (first 100,000 characters of the page).",
+  "audio_evidence": "unverified: Disney collection page offers only an e-book, which says nothing about the single volumes. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done.",
+  "confidence": "medium"
+ },
+ {
+  "id": "the-life-and-legend-of-obi-wan-kenobi",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "44 BBY–9 ABY",
+  "t": "The Life and Legend of Obi-Wan Kenobi",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Shortly before Return of the Jedi, Luke builds his second lightsaber in Obi-Wan's Tatooine home and reads journals that open flashbacks to Obi-Wan's life from the age of 13 onward.",
+  "n": "Young-reader biographical novel by Ryder Windham (2008); collected in the Lives & Adventures e-book (2014)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://books.disney.com/book/star-wars-lives-adventures/",
+   "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheLifeAndLegendOfObiWanKenobi"
+  ],
+  "evidence": "y, author, date: Wikipedia list row \"44–9 BBY: The Life and Legend of Obi-Wan Kenobi; Ryder Windham\". collection: books.disney.com. SOURCE CONFLICT: Wikipedia row read \"44–9 BBY\", but TV Tropes says coverage runs from age 13 to \"nearly five years after Return of the Jedi\"; y follows TV Tropes' end point (nearly 5 years after 4 ABY).",
+  "audio_evidence": "unverified: Disney collection page offers only an e-book, which says nothing about the single volumes. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done.",
+  "confidence": "medium"
+ },
+ {
+  "id": "a-new-hope-the-life-of-luke-skywalker",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "15 BBY–4 ABY",
+  "t": "A New Hope: The Life of Luke Skywalker",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Back on Tatooine after Return of the Jedi, Luke grapples with his father's legacy and learns secrets kept from him, as the book retells his life from a childhood there as a supposed orphan.",
+  "n": "Young-reader biographical novel by Ryder Windham (2009); collected in the Lives & Adventures e-book (2014)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://books.disney.com/book/star-wars-lives-adventures/",
+   "https://www.theforce.net/books/reviews/r_lukelife.asp"
+  ],
+  "evidence": "y, author, date: Wikipedia list row \"15 BBY–4 ABY: A New Hope: The Life of Luke Skywalker; Ryder Windham\". collection: books.disney.com. syn/framing: TheForce.Net review and blurb.",
+  "audio_evidence": "unverified: Disney collection page offers only an e-book, which says nothing about the single volumes. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done.",
+  "confidence": "medium"
+ },
+ {
+  "id": "the-wrath-of-darth-maul",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "51–21 BBY",
+  "t": "The Wrath of Darth Maul",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Maul's life from a childhood of neglect and brutal training under Darth Sidious on Mustafar, through a military academy on Orsis where he must hide his powers, to The Phantom Menace.",
+  "n": "Young-reader biographical novel by Ryder Windham (2012); collected in the Lives & Adventures e-book (2014)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://books.disney.com/book/star-wars-lives-adventures/",
+   "https://www.theforce.net/books/reviews/r_wrathmaul.asp"
+  ],
+  "evidence": "y, author, date: Wikipedia list row \"51–21 BBY: The Wrath of Darth Maul; Ryder Windham\". collection: books.disney.com. syn: TheForce.Net review; it describes no frame story or narrator.",
+  "audio_evidence": "unverified: Disney collection page offers only an e-book, which says nothing about the single volumes. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done.",
+  "confidence": "medium"
+ },
+ {
+  "id": "the-star-wars-holiday-special",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0–3 ABY",
+  "t": "The Star Wars Holiday Special",
+  "k": "tv",
+  "audio": "na",
+  "syn": "After the events of the first film, Han Solo and Chewbacca try to get to the Wookiee homeworld, Kashyyyk, so that Chewbacca can be with his family for the holiday of Life Day.",
+  "n": "CBS television special, broadcast November 17, 1978. Set between A New Hope and The Empire Strikes Back",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Holiday_Special"
+  ],
+  "evidence": "y: none given; page only places it \"halfway between Episodes IV and V\". syn, date: same page.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "star-wars-missions",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Star Wars Missions",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Interactive gamebooks for young readers: you choose cards and options as a Rebel, bounty hunter or other character and roll dice for a score, while each mission runs along a set path.",
+  "n": "Scholastic gamebook line, 20 books (1997–1999) by Ryder Windham and Dave Wolverton; choices and dice affect the score, not the outcome; one row for the line",
+  "sources": [
+   "https://starwars.archivum.wiki/article/Star_Wars_Missions",
+   "https://www.goodreads.com/series/42185-star-wars-missions",
+   "https://gamebooks.org/Series/411/Show"
+  ],
+  "evidence": "y: archivum timeline \"0 ABY\". count/authors: archivum \"twenty adventure books penned by Ryder Windham and Dave Wolverton\"; Goodreads lists 20, 1997-1999. syn: archivum (roleplaying game, kit), Goodreads second-person blurbs. Format: Demian's Gamebook Web Page: \"linear sequence of events\", \"no choice ever leads to a premature ending\".",
+  "audio_evidence": "unverified: No audio catalogue checked. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done.",
+  "confidence": "high"
+ },
+ {
+  "id": "c-hr-into-the-light",
+  "cont": "canon",
+  "era": "The High Republic",
+  "y": "228 BBY",
+  "t": "The High Republic: Into the Light",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Jedi Knights and Padawans have to pull together against the Nihil, the Nameless and a blight that turns whatever it touches to dust.",
+  "n": "Young adult novel by Claudia Gray",
+  "series": "The High Republic — Phase III",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://www.penguinrandomhouse.com/books/807186/star-wars-the-high-republic-into-the-light-by-claudia-gray/audio"
+  ],
+  "evidence": "y: Wikipedia book list row \"Into the Light | Claudia Gray | ... 228\" (BBY column). series: starwars.com guide lists it in Phase III. syn/n: PRH page.",
+  "audio_evidence": "https://www.penguinrandomhouse.com/books/807186/star-wars-the-high-republic-into-the-light-by-claudia-gray/audio shows a Listening Library audiobook, narrator Amber Lee Connors, on sale 2025-04-01 (same day as the book). The page does NOT say \"unabridged\", so unabridged is not confirmed. https://www.audible.com/pd/B0F39PGVSF (narrator Amber Lee Connors) showed no \"Unabridged\" label.",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-hr-a-valiant-vow",
+  "cont": "canon",
+  "era": "The High Republic",
+  "y": "228 BBY",
+  "t": "The High Republic: A Valiant Vow",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Padawans and younglings must work as a team to halt a spreading blight while crab-like scavenger droids wreck everything in their way.",
+  "n": "Middle-grade novel by Justina Ireland",
+  "series": "The High Republic — Phase III",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://www.penguinrandomhouse.com/books/764050/star-wars-the-high-republic-a-valiant-vow-by-justina-ireland/audio",
+   "https://www.audible.com/pd/B0F22GRQFB"
+  ],
+  "evidence": "y: Wikipedia book list row \"A Valiant Vow | Justina Ireland | ... 228\" (BBY column). series: starwars.com guide lists it in Phase III. syn/n: PRH page.",
+  "audio_evidence": "https://www.audible.com/pd/B0F22GRQFB: \"Unabridged Audiobook\", narrator Todd Haberkorn, 05-06-25. Penguin Random House (Listening Library) gives on sale 2025-05-06, the book date.",
+  "confidence": "high"
+ },
+ {
+  "id": "c-hr-beware-the-nameless",
+  "cont": "canon",
+  "era": "The High Republic",
+  "y": "228 BBY",
+  "t": "The High Republic: Beware the Nameless",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "A relief team in the Occlusion Zone finds young stowaways aboard, and a distress call leads them to a world where the Nameless lurk.",
+  "n": "Middle-grade novel by Zoraida Córdova",
+  "series": "The High Republic — Phase III",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://www.penguinrandomhouse.com/books/736471/star-wars-the-high-republic-beware-the-nameless-by-zoraida-cordova/audio"
+  ],
+  "evidence": "y: Wikipedia book list row \"Beware the Nameless | Zoraida Cordova | ... 228\" (BBY column). series: starwars.com guide lists it in Phase III. syn/n: PRH page.",
+  "audio_evidence": "https://www.penguinrandomhouse.com/books/736471/star-wars-the-high-republic-beware-the-nameless-by-zoraida-cordova/audio shows a Listening Library audiobook, narrator Todd Haberkorn, on sale 2024-10-01 (book: 2024-08-27). The page does NOT say \"unabridged\", so unabridged is not confirmed. https://audible.com/pd/B0DHW4X92S (narrator Todd Haberkorn) showed no \"Unabridged\" label.",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-hr-tears-of-the-nameless",
+  "cont": "canon",
+  "era": "The High Republic",
+  "y": "228 BBY",
+  "t": "The High Republic: Tears of the Nameless",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Over a year after Starlight Beacon fell, Reath Silas and Padawan Amadeo Azzazzo investigate the Nameless, creatures once thought a myth.",
+  "n": "Young adult novel by George Mann",
+  "series": "The High Republic — Phase III",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://www.penguinrandomhouse.com/books/746203/star-wars-the-high-republic-tears-of-the-nameless-by-george-mann/audio"
+  ],
+  "evidence": "y: Wikipedia book list row \"Tears of the Nameless | George Mann | ... 228\" (BBY column). series: starwars.com guide lists it in Phase III. syn: PRH page.",
+  "audio_evidence": "https://www.penguinrandomhouse.com/books/746203/star-wars-the-high-republic-tears-of-the-nameless-by-george-mann/audio shows a Listening Library audiobook, narrator Amber Lee Connors, on sale 2024-10-15 (book: 2024-09-24). The page does NOT say \"unabridged\", so unabridged is not confirmed. The audible.ca listing redirected and was not read.",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-hr-tempest-breaker",
+  "cont": "canon",
+  "era": "The High Republic",
+  "y": "228 BBY",
+  "t": "The High Republic: Tempest Breaker",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "The Jedi make an uneasy pact with Lourna Dee, a former Tempest Runner, to track down the Nihil scientist who may know how to stop the blight.",
+  "n": "Audio drama by Cavan Scott, released 2024; script published 2025",
+  "series": "The High Republic — Phase III",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://youtini.com/media/the-high-republic-tempest-breaker",
+   "https://www.starwars.com/news/star-wars-the-high-republic-tempest-breaker",
+   "https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series"
+  ],
+  "evidence": "y: youtini \"Timeline: 228 BBY\"; Wikipedia list row for Tempest Breaker gives 228. format: starwars.com headline \"Audiobook Original\". series: starwars.com guide, Phase III.",
+  "audio_evidence": "Audio original: https://www.starwars.com/news/star-wars-the-high-republic-tempest-breaker (full-cast audiobook original, Random House Audio) and https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series (\"Audiobook Original\", audio released 2024-12-03, script 2025-05-13).",
+  "confidence": "high"
+ },
+ {
+  "id": "c-acolyte-crystal-crown",
+  "cont": "canon",
+  "era": "The High Republic",
+  "y": "136 BBY",
+  "t": "The Acolyte: The Crystal Crown",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Padawans Jecki Lon and Yord, who don't get along, are guests at a world's coming-of-age ritual until it is disrupted and they must protect their new friends.",
+  "n": "Young adult novel by Tessa Gratton, tie-in to The Acolyte. Sources differ on the year: 136 or 134 BBY",
+  "sources": [
+   "https://starwarsbooks.info/the-acolyte-the-crystal-crown/",
+   "https://youtini.com/media/the-acolyte-571c5"
+  ],
+  "evidence": "y: youtini \"Timeline: 136 BBY\"; the gap search reports 136 BBY from Wikipedia; starwarsbooks.info says \"134 BBY\" (disagrees). title: youtini and starwarsbooks.info. syn/n: starwarsbooks.info.",
+  "audio_evidence": "No audiobook page read. youtini and starwarsbooks.info pages mention no audiobook, which does not show there is none.",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-hr-trail-of-shadows",
+  "cont": "canon",
+  "era": "The High Republic",
+  "y": "231 BBY",
+  "t": "The High Republic: Trail of Shadows",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Jedi Emerick Caphtor and private detective Sian Holt, sent by different masters, both dig into the shocking events at the Republic Fair.",
+  "n": "Marvel miniseries (2021), five issues, by Daniel José Older and David Wachter",
+  "series": "The High Republic — Phase I",
+  "sources": [
+   "https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_High_Republic",
+   "https://youtini.com/media/the-high-republic-trail-of-shadows-1-7ad269a77f"
+  ],
+  "evidence": "series: starwars.com guide, Phase I. syn: Wikipedia High Republic page. Second pass: youtini #1 \"Timeline: 231 BBY\".",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-hr-the-blade",
+  "cont": "canon",
+  "era": "The High Republic",
+  "y": "382 BBY",
+  "t": "The High Republic: The Blade",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Jedi Knight Porter Engle, perhaps the finest lightsaber fighter of his age, and his fellow Jedi and sister Barash Silvain answer a plea for aid from a distant frontier world.",
+  "n": "Marvel miniseries (2022–23), four issues, by Charles Soule and Marco Castiello",
+  "series": "The High Republic — Phase II",
+  "sources": [
+   "https://youtini.com/timeline/canon",
+   "https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://marvel.com/comics/issue/103937/star_wars_the_high_republic_-_the_blade_trade_paperback",
+   "https://www.abebooks.fr/9781302948542/STAR-WARS-HIGH-REPUBLIC-BLADE-1302948547/plp"
+  ],
+  "evidence": "y: youtini timeline \"The High Republic: The Blade #1 ... Dec 28, 2022 ... 382 BBY\". series: starwars.com guide, Phase II. syn: no plot text read.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-hr-eye-of-the-storm",
+  "cont": "canon",
+  "era": "The High Republic",
+  "y": "230 BBY",
+  "t": "The High Republic: Eye of the Storm",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Traces where the Nihil came from and how their leader Marchion Ro rose, in a two-issue story that closes the first phase of the High Republic.",
+  "n": "Marvel miniseries (2022), two issues, by Charles Soule and Guillermo Sanna",
+  "series": "The High Republic — Phase I",
+  "sources": [
+   "https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_High_Republic",
+   "https://youtini.com/book/eye-of-the-storm-part-1-358139bb89"
+  ],
+  "evidence": "series/n: starwars.com guide, Phase I, \"2-Issue Miniseries\". syn: Wikipedia High Republic page. Second pass: youtini #1 \"Timeline: 230 BBY\".",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-hr-fear-of-the-jedi",
+  "cont": "canon",
+  "era": "The High Republic",
+  "y": "228 BBY",
+  "t": "The High Republic: Fear of the Jedi",
+  "k": "comic",
+  "audio": "na",
+  "syn": "As the fighting in the Nihil Occlusion Zone grows fiercer, Jedi Master Keeve Trennis is set on a path that will change her life for good.",
+  "n": "Marvel miniseries (2025) by Cavan Scott and Marika Cresta",
+  "series": "The High Republic — Phase III",
+  "sources": [
+   "https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://youtini.com/book/the-high-republic-fear-of-the-jedi-1"
+  ],
+  "evidence": "series/n: starwars.com guide, Phase III, \"Mini-Series\", released 2025-02-19. Second pass: youtini #1 \"228 BBY\" (\"Before Trials Of The Jedi chapter 12\"); synopsis from the same page.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-hr-adventures-pathfinders",
+  "cont": "canon",
+  "era": "The High Republic",
+  "y": "362 BBY",
+  "t": "The High Republic Adventures: Pathfinders",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A new team of Republic Pathfinders heads to a remote corner of the galaxy to look into a Jedi Master's strange death, and finds the mission is not what it seemed.",
+  "n": "Dark Horse miniseries (2026), six issues, by George Mann; art by Partha Pratim and others; part of The High Republic Adventures line",
+  "sources": [
+   "https://youtini.com/timeline/canon",
+   "https://www.darkhorse.com/newsfeed/return-to-the-high-republic-as-george-mann-and-par/"
+  ],
+  "evidence": "y: youtini timeline \"The High Republic Adventures: Pathfinders #1 ... Mar 25, 2026 ... 362 BBY\"; #2-#6 the same. Second pass: darkhorse.com: set \"about 20 years after Phase II\" (paraphrase from fetch), six issues, part of the High Republic Adventures line; synopsis from the same page.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "c-master-of-evil",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "19 BBY",
+  "t": "Master of Evil",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Newly made Darth Vader, watched by the Emperor, hunts for a way to conquer death, a quest that pulls him toward a dark ritual on Mustafar and a Force-wielding shaman on Diso.",
+  "n": "Adult novel by Adam Christopher (November 2025)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.audible.com/pd/Star-Wars-Master-of-Evil-Audiobook/B0F8VZTJVZ"
+  ],
+  "evidence": "Year, author, date, audience: Wikipedia book list, canon table, year column '19 BBY'. Syn: Audible publisher summary.",
+  "audio_evidence": "https://www.audible.com/pd/Star-Wars-Master-of-Evil-Audiobook/B0F8VZTJVZ : Unabridged, narrator Marc Thompson, released 11-11-25, same day as the book (2025-11-11, Wikipedia list).",
+  "confidence": "high"
+ },
+ {
+  "id": "c-sanctuary",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "18 BBY",
+  "t": "Sanctuary (A Bad Batch Novel)",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Hunter, Wrecker, Tech and Omega take paid jobs through Phee to help rebuild the battered island community of Pabu, and the missions lead them into danger from Imperial security.",
+  "n": "Adult novel by Lamar Giles (August 2025)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.audible.com/pd/Star-Wars-Sanctuary-Audiobook/B0F2T6S6DY",
+   "https://www.penguinrandomhouse.com/books/761124/star-wars-sanctuary-a-bad-batch-novel-by-lamar-giles/audio"
+  ],
+  "evidence": "Year, author, date, audience: Wikipedia book list, canon table, year column '18 BBY'. Syn: Audible and PRH descriptions. PRH title: 'Star Wars: Sanctuary (A Bad Batch Novel)'.",
+  "audio_evidence": "https://www.audible.com/pd/Star-Wars-Sanctuary-Audiobook/B0F2T6S6DY : Unabridged, Marc Thompson, 08-05-25. https://www.penguinrandomhouse.com/books/761124/star-wars-sanctuary-a-bad-batch-novel-by-lamar-giles/audio : audio and hardcover both August 5, 2025.",
+  "confidence": "high"
+ },
+ {
+  "id": "c-outlaws-low-red-moon",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "19–10 BBY",
+  "t": "Outlaws: Low Red Moon",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "After the Empire destroys his family on false charges, Jaylen becomes Jaylen Vrax and makes his name in the underworld with the droid ND-5, until a clue forces a choice.",
+  "n": "Adult novel by Mike Chen (February 2026)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.audible.com/pd/Star-Wars-Outlaws-Low-Red-Moon-Audiobook/B0FK6KMP2T",
+   "https://www.penguinrandomhouse.com/books/761127/star-wars-outlaws-low-red-moon-by-mike-chen/audio"
+  ],
+  "evidence": "Year, author, date, audience: Wikipedia book list, canon table, year column '19–10 BBY'. Syn: PRH description.",
+  "audio_evidence": "https://www.audible.com/pd/Star-Wars-Outlaws-Low-Red-Moon-Audiobook/B0FK6KMP2T : 'Unabridged Audiobook', narrators Jay Rincon and Eric Johnson, 02-03-26. https://www.penguinrandomhouse.com/books/761127/star-wars-outlaws-low-red-moon-by-mike-chen/audio : audio and hardcover both February 3, 2026.",
+  "confidence": "high"
+ },
+ {
+  "id": "c-landos-luck",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "11 BBY",
+  "t": "Lando's Luck",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "A middle-grade adventure from the days when Lando Calrissian captained the Millennium Falcon, with the droid L3-37 alongside him. Part of the Flight of the Falcon books.",
+  "n": "Young-readers novel by Justina Ireland (October 2018)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.audible.com/pd/Star-Wars-Landos-Luck-Star-Wars-Flight-of-the-Falcon-Audiobook/1984886509"
+  ],
+  "evidence": "Year, author, date, audience: Wikipedia book list, canon table, year column '11 BBY'. Syn: Audible publisher summary; 'Flight of the Falcon' from the Audible/PRH title.",
+  "audio_evidence": "https://www.audible.com/pd/Star-Wars-Landos-Luck-Star-Wars-Flight-of-the-Falcon-Audiobook/1984886509 : 'Unabridged Audiobook', Soneela Nankani, 10-02-18 (US month-day order, matching the book date 2018-10-02).",
+  "confidence": "high"
+ },
+ {
+  "id": "c-pirates-price",
+  "cont": "canon",
+  "era": "Rise of the First Order",
+  "y": "34 ABY",
+  "t": "Pirate's Price",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Han Solo and Chewbacca, flying the Millennium Falcon, are caught up in new adventures that also involve the pirate Hondo Ohnaka. Part of the Flight of the Falcon books.",
+  "n": "Young-readers novel by Lou Anders (January 2019)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.audible.com/pd/Star-Wars-Pirates-Price-Audiobook/1984886525"
+  ],
+  "evidence": "Year, author, date, audience: Wikipedia book list, canon table, year column '34 ABY'. Syn: Audible publisher summary (brief).",
+  "audio_evidence": "https://www.audible.com/pd/Star-Wars-Pirates-Price-Audiobook/1984886525 : Unabridged, 5 h 11 m, Jim Cummings, 01-08-19 (US order, matching the book date 2019-01-08).",
+  "confidence": "high"
+ },
+ {
+  "id": "c-chewbacca-forest-of-fear",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "1 BBY",
+  "t": "The Mighty Chewbacca in the Forest of Fear!",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "A job Chewbacca took for simple tooka cat ferrying proves far bigger, landing him and K-2SO in a blue forest of fear-causing mist, after a sacred book and a way to save Han Solo.",
+  "n": "Young-readers novel by Tom Angleberger (May 2018)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://origin-www.audible.com/pd/Star-Wars-The-Mighty-Chewbacca-in-the-Forest-of-Fear-Audiobook/B07BL5B82P",
+   "https://penguinrandomhouseaudio.com/book/576363/star-wars-the-mighty-chewbacca-in-the-forest-of-fear"
+  ],
+  "evidence": "Year, author, date, audience: Wikipedia book list, canon table, year column '1 BBY'. Syn: Audible publisher summary.",
+  "audio_evidence": "https://origin-www.audible.com/pd/Star-Wars-The-Mighty-Chewbacca-in-the-Forest-of-Fear-Audiobook/B07BL5B82P : marked 'Versión completa' (the Spanish-language page's label for the full version; the word 'unabridged' does not appear), full cast. https://penguinrandomhouseaudio.com/book/576363/star-wars-the-mighty-chewbacca-in-the-forest-of-fear : audio released May 25, 2018, matching the book date 2018-05-25.",
+  "confidence": "high"
+ },
+ {
+  "id": "c-certain-pov-empire",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "3 ABY",
+  "t": "From a Certain Point of View: The Empire Strikes Back",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Forty short stories tied to The Empire Strikes Back, gathered in the follow-up to the A New Hope anthology From a Certain Point of View.",
+  "n": "Anthology, Del Rey (10 November 2020)",
+  "sources": [
+   "https://starwars.archivum.wiki/article/From_a_Certain_Point_of_View:_The_Empire_Strikes_Back"
+  ],
+  "evidence": "Date, publisher, 40 stories, '3 ABY': archivum. Page header tags mix Canon, Legends and Infinities and no sentence states status.",
+  "audio_evidence": "No page read states unabridged. Archivum mentions an audiobook with a diverse voice cast. Unread leads: https://www.audible.com/pd/0593215419 and https://www.starwars.com/news/empire-at-40-from-a-certain-point-of-view-the-empire-strikes-back-audiobook-cast-revealed-exclusive",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-maul-shadow-lord",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "18 BBY",
+  "t": "Maul – Shadow Lord",
+  "k": "tv",
+  "audio": "na",
+  "syn": "During the Empire's early years, Maul sets about rebuilding his crime syndicate on the planet Janix and goes looking for a new apprentice.",
+  "n": "Disney+ animated series; season 1 is 10 episodes, 6 April to 4 May 2026; season 2 set for 2027",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Maul_%E2%80%93_Shadow_Lord",
+   "https://www.gamesradar.com/entertainment/star-wars-tv-shows/when-does-maul-shadow-lord-take-place-on-the-star-wars-timeline/"
+  ],
+  "evidence": "Year: GamesRadar+ (Molly Edwards, 7 April 2026) \"Maul – Shadow Lord is set in 18 BBY.\" Consistent with Wikipedia \"around a year after Maul's defeat\". Era, syn, n: Wikipedia.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "c-zero-company",
+  "cont": "canon",
+  "era": "Fall of the Jedi",
+  "y": "19 BBY",
+  "t": "Zero Company",
+  "k": "game",
+  "audio": "na",
+  "syn": "Late in the Clone Wars, former Republic officer Hawks leads an elite squad of operatives for hire against an emerging threat that could consume the whole galaxy.",
+  "n": "Tactics game by Bit Reactor with Respawn, published by Electronic Arts (27 August 2026). The year comes from one source",
+  "sources": [
+   "https://allthings.how/star-wars-zero-company-timeline-placement-and-canon-status-explained/",
+   "https://en.wikipedia.org/wiki/Star_Wars_Zero_Company",
+   "https://starwars.com/news/star-wars-zero-company"
+  ],
+  "evidence": "Year: allthings.how \"roughly around 19 BBY\" (also the gap-search input, from Wikipedia). starwars.com gives no BBY figure, only \"during the twilight of the Clone Wars\", which fits. Syn/developer: starwars.com (with Respawn and Lucasfilm Games). Canon: only allthings.how states it (\"developers have confirmed it\", none named); the starwars.com article does not use the word.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-escape",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "18 BBY",
+  "t": "Adventures in Wild Space: The Escape",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Milo and Lina Graf's parents are seized by the Empire, and the two children set out into the uncharted reaches of Wild Space to find them.",
+  "n": "Young-readers prelude (unnumbered) by Cavan Scott (February 2016)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.goodreads.com/series/176394-star-wars-adventures-in-wild-space",
+   "https://penguinrandomhousehighereducation.com/book/?isbn=9798217291908"
+  ],
+  "evidence": "Year: Wikipedia book list groups the series under '18 BBY'. Author/date: Wikipedia. Plot: PRH omnibus page. Goodreads numbers it 0.5.",
+  "audio_evidence": "Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'.",
+  "confidence": "high",
+  "writer": "Cavan Scott",
+  "artist": null,
+  "date": "2016-02-25"
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-snare",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "18 BBY",
+  "t": "Adventures in Wild Space: The Snare",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Milo and Lina, with their monkey-lizard Morq and droid CR-8R, fly the Whisper Bird to Thune looking for help, only to find Captain Korda has laid a trap.",
+  "n": "Young-readers book 1 of the series, by Cavan Scott (February 2016)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.goodreads.com/series/176394-star-wars-adventures-in-wild-space",
+   "https://penguinrandomhousehighereducation.com/book/?isbn=9798217291908"
+  ],
+  "evidence": "Year: Wikipedia book list groups the series under '18 BBY'. Number and author: Goodreads series page. Date: Wikipedia. Plot: PRH omnibus page.",
+  "audio_evidence": "Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'.",
+  "confidence": "high",
+  "series": "Adventures in Wild Space",
+  "sn": 1,
+  "st": 6,
+  "writer": "Cavan Scott",
+  "artist": null,
+  "date": "2016-02-25"
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-nest",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "18 BBY",
+  "t": "Adventures in Wild Space: The Nest",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Having got away from Captain Korda, Milo and Lina Graf follow a rebel transmission to a jungle planet as they keep searching for their captured parents.",
+  "n": "Young-readers book 2 of the series, by Tom Huddleston (February 2016)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.goodreads.com/series/176394-star-wars-adventures-in-wild-space",
+   "https://penguinrandomhousehighereducation.com/book/?isbn=9798217291908"
+  ],
+  "evidence": "Year: Wikipedia book list groups the series under '18 BBY'. Number: Goodreads. Author/date: Wikipedia. Plot: PRH omnibus page.",
+  "audio_evidence": "Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'.",
+  "confidence": "high",
+  "series": "Adventures in Wild Space",
+  "sn": 2,
+  "st": 6,
+  "writer": "Tom Huddleston",
+  "artist": null,
+  "date": "2016-02-25"
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-steal",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "18 BBY",
+  "t": "Adventures in Wild Space: The Steal",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "The Graf children head to Lothal to find an ally in the hunt for their parents, but while they are there something precious is stolen from them.",
+  "n": "Young-readers book 3 of the series, by Cavan Scott",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.goodreads.com/series/176394-star-wars-adventures-in-wild-space",
+   "https://penguinrandomhousehighereducation.com/book/?isbn=9798217291908"
+  ],
+  "evidence": "Year: Wikipedia book list groups the series under '18 BBY'. Number: Goodreads. Author: Wikipedia. Plot: PRH omnibus page, which calls book 3 'The Heist'. Wikipedia's date 2016-02-30 does not exist, so no date.",
+  "audio_evidence": "Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'.",
+  "confidence": "medium",
+  "series": "Adventures in Wild Space",
+  "sn": 3,
+  "st": 6,
+  "writer": "Cavan Scott",
+  "artist": null,
+  "date": null
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-dark",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "18 BBY",
+  "t": "Adventures in Wild Space: The Dark",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Milo and Lina are prisoners aboard the bounty hunter Shade's ship, bound for Captain Korda, when a mysterious species attacks and they must rely on fellow captives.",
+  "n": "Young-readers book 4 of the series, by Tom Huddleston",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.goodreads.com/series/176394-star-wars-adventures-in-wild-space",
+   "https://penguinrandomhouse.com/books/815761/star-wars-adventures-in-wild-space-books-4-6-by-disney-lucasfilm-press",
+   "https://youtini.com/media/adventures-in-wild-space-the-darkness-book-4"
+  ],
+  "evidence": "Year: Wikipedia book list groups the series under '18 BBY'. Youtini: timeline '18 BBY', Book 4, author Huddleston. Plot: PRH omnibus 4-6 page (US title 'The Darkness'). Youtini gives 2017-08-15 (apparently the US edition); Wikipedia's 2016-02-30 is impossible.",
+  "audio_evidence": "Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'.",
+  "confidence": "medium",
+  "series": "Adventures in Wild Space",
+  "sn": 4,
+  "st": 6,
+  "writer": "Tom Huddleston",
+  "artist": null,
+  "date": null
+ },
+ {
+  "id": "c-tales-from-a-galaxy-aliens",
+  "cont": "canon",
+  "era": "Rise of the First Order",
+  "y": "—",
+  "t": "Tales from a Galaxy Far, Far Away: Aliens",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Six short tales of alien characters around the time of The Force Awakens, among them a bank robbery for Constable Zuvio and a race for Count Dooku's lost treasure.",
+  "n": "Short-story collection by Landry Q. Walker, cover by Tyler Scarlet; Disney Lucasfilm Press (5 April 2016)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Tales_From_a_Galaxy_Far,_Far_Away:_Aliens:_Volume_I"
+  ],
+  "evidence": "Years per story (Wikipedia book list): mostly '34 ABY', one '31 ABY; flashbacks to 19 BBY', 'Pre-32 BBY' for two rows; so y is '—'. Date/plot: Wikipedia article. Era is a placement choice from the majority of stories.",
+  "audio_evidence": "No page read mentions an audiobook.",
+  "confidence": "medium",
+  "writer": "Landry Q. Walker",
+  "artist": "Tyler Scarlet (cover; PRH credits him as illustrator)",
+  "date": "2016-04-05"
+ },
+ {
+  "id": "c-certain-pov-jedi",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "4 ABY",
+  "t": "From a Certain Point of View: Return of the Jedi",
+  "k": "novel",
+  "audio": "unverified",
+  "syn": "Forty storytellers revisit Return of the Jedi through side characters, from the rancor's trainer and a Sarlacc to Mon Mothma, Wicket and Palpatine.",
+  "n": "Anthology of stories by forty contributors (29 August 2023), including Olivie Blake, Saladin Ahmed, Charlie Jane Anders and Mike Chen",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://penguinrandomhouse.com/books/714036/from-a-certain-point-of-view-return-of-the-jedi-star-wars-by-random-house-worlds",
+   "https://audible.com/pd/From-a-Certain-Point-of-View-Return-of-the-Jedi-Star-Wars-Audiobook/B0BYF6JGFP"
+  ],
+  "evidence": "Year: Wikipedia book list, FACPOV rows '4 ABY'. Date/plot/forty: PRH page.",
+  "audio_evidence": "Audible: 'Unabridged Audiobook', released 08-29-23, the same day PRH gives for the hardcover.",
+  "confidence": "high",
+  "writer": "Various (Olivie Blake, Saladin Ahmed, Charlie Jane Anders, Fran Wilde, Mary Kenney, Mike Chen and others)",
+  "artist": null,
+  "date": "2023-08-29"
+ }
+]
