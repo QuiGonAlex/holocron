@@ -38,14 +38,13 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
   design.
 - `quizzes.js` — 354 banks, 3,540 questions. Longest-choice exploit scores
   24.0% (chance 25); 296 sibling-answer stem leaks measured, not gated.
-- `data/audio-evidence.json` — the URL behind every audio flag; 1 entry of 539
-  still unverified. Three `aeta` expiries remain (the original-trilogy novelizations,
-  2027-02-02); verify fails on purpose when one passes unreviewed.
-- `data/forthcoming.json` — what to catalogue next and everything needed to do
-  it: **Hiding from the Dark is PUBLISHED (2026-09-01) but uncatalogued —
-  the trackers and the one reviewer who read it disagree about its era**;
-  Twin Crossroads 2027-04-06. Test 25 fails if a record stays here after
-  its title is catalogued.
+- `data/audio-evidence.json` — the URL behind every audio flag; 23 entries of
+  691 still unverified, each with the reason. Three `aeta` expiries remain (the
+  original-trilogy novelizations, 2027-02-02); verify fails on purpose when one
+  passes unreviewed.
+- `data/forthcoming.json` — 22 staged records: announced releases, and published
+  works no source dates in-universe. Next release: Twin Crossroads 2027-04-06.
+  Test 25 fails if a record stays here after its title is catalogued.
 - `sw-legends.html` — standalone build. **Never hand-edit** (suite-enforced).
 
 ## Iron workflow
