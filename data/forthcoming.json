@@ -161,5 +161,17 @@
    "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
    "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
   ]
+ },
+ {
+  "t": "Rebel Assault II: The Hidden Empire",
+  "author": "LucasArts",
+  "status": "PUBLISHED 1995; in-universe year NOT established",
+  "k": "game",
+  "cont": "legends",
+  "note": "Audit-34. Placed only \"after the destruction of the first Death Star\", which gives no upper bound. Synopsis ready: Rebel pilot Rookie One escapes an Imperial station and helps infiltrate the facility building cloaked TIE Phantoms, aiming to capture one for the Alliance to study.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Rebel_Assault_II:_The_Hidden_Empire",
+   "https://jedipedia.net/wiki/Rebel_Assault_II:_The_Hidden_Empire"
+  ]
  }
 ]

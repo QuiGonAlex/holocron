@@ -915,7 +915,7 @@ window.SWDATA = {
       },
       {
        "id": "the-followers",
-       "y": "39-29 BBY",
+       "y": "39–29 BBY",
        "t": "The Followers",
        "series": "Jedi Apprentice",
        "sn": 20,
@@ -925,6 +925,15 @@ window.SWDATA = {
        "qid": "jediapprentice",
        "syn": "Professor Murk Lundi’s obsessive hunt for a sunken Sith holocron on Kodai breaks his mind; ten years on, Obi-Wan and Anakin wrest the artifact from the follower Norval as its lure claims new victims.",
        "asrc": "https://openlibrary.org/works/OL2915054W/editions.json?limit=100"
+      },
+      {
+       "id": "jedi-quest-comic",
+       "y": "28 BBY",
+       "t": "Jedi Quest (comic)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Young Anakin Skywalker, training under Obi-Wan Kenobi, must take in the Jedi teachings while facing fears that centre on Darth Maul, the Sith who killed Qui-Gon.",
+       "n": "Dark Horse miniseries (2001), four issues, by Ryder Windham and Pop Mhan"
       },
       {
        "id": "outbound-flight",
@@ -1079,6 +1088,42 @@ window.SWDATA = {
        "qid": "jediquest",
        "syn": "The chase ends on Korriban, among the tombs of the ancient Sith Lords, where Omega means to help the Sith destroy the Jedi Order — and rivals Anakin and Ferus each pursue him, Anakin bent on winning.",
        "asrc": "https://starwars.archivum.wiki/article/Jedi_Quest:_The_Final_Showdown"
+      },
+      {
+       "id": "jango-fett-one-shot",
+       "y": "27 BBY",
+       "t": "Jango Fett (one-shot)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A job to recover a stolen artifact takes Jango Fett to a jungle world, where he crosses paths again with Zam Wesell and learns the prize could destroy a planet.",
+       "n": "Dark Horse 64-page one-shot (2002), by Ron Marz and Tom Fowler"
+      },
+      {
+       "id": "zam-wesell-one-shot",
+       "y": "27 BBY",
+       "t": "Zam Wesell (one-shot)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Jango Fett asks bounty hunter Zam Wesell to help destroy a dangerous artifact, but she means to sell it, and rivals are closing in on them both.",
+       "n": "Dark Horse one-shot (2002), by Ron Marz and Ted Naifeh"
+      },
+      {
+       "id": "the-bounty-hunters-aurra-sing",
+       "y": "27 BBY",
+       "t": "The Bounty Hunters: Aurra Sing",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Aurra Sing stalks a fallen Jedi who has hired two shape-changing Shi'ido to pose as him and throw any pursuer off his trail.",
+       "n": "Dark Horse one-shot (1999), by Timothy Truman"
+      },
+      {
+       "id": "starfighter-crossbones",
+       "y": "26–24 BBY",
+       "t": "Starfighter: Crossbones",
+       "k": "comic",
+       "audio": "na",
+       "syn": "An ambassador pays the pirate Nym to deal with Sol Sixxa, a rival raider who has sunk a Trade Federation ship over Maramere and made off with mysterious cargo.",
+       "n": "Dark Horse miniseries (2002), three issues, by Haden Blackman and Ramon Bachs. Sources differ on the year within this range"
       },
       {
        "id": "the-approaching-storm",
@@ -1379,6 +1424,15 @@ window.SWDATA = {
        "asrc": "https://www.penguinrandomhouse.com/series/RPC/star-wars-republic-commando---legends/"
       },
       {
+       "id": "the-clone-wars-dark-horse-comic",
+       "y": "21 BBY",
+       "t": "The Clone Wars (Dark Horse comic)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Anakin, Obi-Wan and Ahsoka set out to free the droid-occupied city of Kiros from a Count Dooku slaving plot, only to find its Togruta people gone, in a tie-in to the animated series.",
+       "n": "Dark Horse series tied to the animated show (2008–2010), 12 issues, written by Henry Gilroy and Steven Melching"
+      },
+      {
        "id": "medstar-i-battle-surgeons",
        "y": "20 BBY",
        "t": "MedStar I: Battle Surgeons",
@@ -1422,6 +1476,15 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Maul and his brother Savage Opress leave violence across the Outer Rim. With Jedi and a mine owner's hired mercenaries hunting them, Maul decides to strike back at the source of the bounty.",
        "n": "Dark Horse miniseries (2012), four issues, by Tom Taylor and Bruno Redondo; follows on from The Clone Wars"
+      },
+      {
+       "id": "general-grievous-comic",
+       "y": "20 BBY",
+       "t": "General Grievous (comic)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "After Grievous kills his master, Padawan Flynn Kybo defies the Jedi Council and gathers allies to stop the Separatist general before he can strike the planet Gentes.",
+       "n": "Dark Horse miniseries (2005), four issues, by Chuck Dixon and Rick Leonardi"
       },
       {
        "id": "yoda-dark-rendezvous",
@@ -1618,6 +1681,63 @@ window.SWDATA = {
        "n": "Comic line (2004–2007) — ten volumes; not the 2010 Sony Online browser game of the same name"
       },
       {
+       "id": "darth-vader-and-the-lost-command",
+       "y": "19 BBY",
+       "t": "Darth Vader and the Lost Command",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Still haunted by his past, Vader is sent into the Ghost Nebula with a capable co-commander to find a missing Imperial expedition and the officer who is Moff Tarkin's son.",
+       "series": "Darth Vader (Dark Horse)",
+       "sn": 1,
+       "st": 4,
+       "n": "Dark Horse miniseries (2011), five issues, written by Haden Blackman, pencilled by Rick Leonardi"
+      },
+      {
+       "id": "darth-vader-and-the-ghost-prison",
+       "y": "19 BBY",
+       "t": "Darth Vader and the Ghost Prison",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A traitorous uprising against the young Empire leaves Palpatine close to death, and Darth Vader must dig into Jedi Council secrets and find the mysterious Ghost Prison.",
+       "series": "Darth Vader (Dark Horse)",
+       "sn": 2,
+       "st": 4,
+       "n": "Dark Horse miniseries (2012), five issues, by Haden Blackman and Agustin Alessio"
+      },
+      {
+       "id": "darth-vader-and-the-ninth-assassin",
+       "y": "19 BBY",
+       "t": "Darth Vader and the Ninth Assassin",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A wealthy industrialist whose son Vader killed wants revenge. After a string of hired killers fail, he pays a high price for a masked assassin to go after the Sith Lord.",
+       "series": "Darth Vader (Dark Horse)",
+       "sn": 3,
+       "st": 4,
+       "n": "Dark Horse miniseries (2013), five issues, by Tim Siedell with pencils by Stephen Thompson and Iván Fernández"
+      },
+      {
+       "id": "darth-vader-and-the-cry-of-shadows",
+       "y": "19 BBY",
+       "t": "Darth Vader and the Cry of Shadows",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Hock, a clone trooper left for dead in the Clone Wars, has come to hate the Jedi. As a stormtrooper in the new Empire, he sets out to serve Darth Vader and earn his respect.",
+       "series": "Darth Vader (Dark Horse)",
+       "sn": 4,
+       "st": 4,
+       "n": "Dark Horse miniseries (2013–2014), five issues, by Tim Siedell and Gabriel Guzmán"
+      },
+      {
+       "id": "the-clone-wars-graphic-novellas",
+       "y": "22–19 BBY",
+       "t": "The Clone Wars (graphic novellas)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Digest-sized side stories to the animated series. In the first, Shipyards of Doom, new Padawan Ahsoka joins a plan of Anakin and Obi-Wan; later ones include Crash Course and The Sith Hunters.",
+       "n": "Dark Horse graphic novellas (2008–2013), 11 volumes, by writers including Henry Gilroy, John Ostrander, Jeremy Barlow and Justin Aclin"
+      },
+      {
        "id": "the-desperate-mission",
        "y": "18 BBY",
        "t": "The Desperate Mission",
@@ -1758,6 +1878,15 @@ window.SWDATA = {
        "asrc": "https://www.penguinrandomhouse.com/books/7869/shadow-games-star-wars-legends-by-michael-reaves-and-maya-kaathryn-bohnhoff/"
       },
       {
+       "id": "evasive-action",
+       "y": "19–18 BBY",
+       "t": "Evasive Action",
+       "k": "comic",
+       "audio": "na",
+       "syn": "As the Clone Wars enter their last year on Felucia, young padawans and known Jedi face a conflict that carries on past Order 66 into the Empire's first days and the origins of Baron Tagge.",
+       "n": "Starwars.com Hyperspace web strip (2004–06) in four arcs, by Paul Ens and Tom Hodges"
+      },
+      {
        "id": "the-paradise-snare",
        "y": "10 BBY",
        "t": "The Paradise Snare",
@@ -1771,8 +1900,17 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=A.%20C.%20Crispin&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
       },
       {
+       "id": "droids-dark-horse-comic",
+       "y": "5.5 BBY",
+       "t": "Droids (Dark Horse comic)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Years before the Rebellion, R2-D2 and C-3PO serve the Pitareeze family in the Kalarba system and stumble into trouble with pirates, bounty hunters and rock monsters.",
+       "n": "Dark Horse miniseries (1994 and 1995) and specials, by Dan Thorsland, Ryder Windham and others"
+      },
+      {
        "id": "the-hutt-gambit",
-       "y": "5-4 BBY",
+       "y": "5–4 BBY",
        "t": "The Hutt Gambit",
        "series": "The Han Solo Trilogy",
        "sn": 2,
@@ -1791,6 +1929,15 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Two Saturday-morning animated series — R2 and C-3PO between masters, and the Ewoks before the Rebellion arrived.",
        "qid": "droidsewoks"
+      },
+      {
+       "id": "jabba-the-hutt-the-art-of-the-deal",
+       "y": "5 BBY",
+       "t": "Jabba the Hutt: The Art of the Deal",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Jabba the Hutt trades in lives as readily as goods, working deals through the galaxy's seamiest corners among criminals, schemers and ravenous princesses who cross him at their peril.",
+       "n": "Four Dark Horse one-shots (1995–96) by Jim Woodring and Art Wetherell, collected in 1998"
       },
       {
        "id": "lando-calrissian-and-the-mindharp-of-sharu",
@@ -1854,6 +2001,30 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Sean%20Williams&title=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
       },
       {
+       "id": "agent-of-the-empire-iron-eclipse",
+       "y": "3 BBY",
+       "t": "Agent of the Empire: Iron Eclipse",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Imperial agent Jahan Cross and his assistant IN-GA 44 head to the wealthy Corporate Sector on the trail of stolen droid technology, mixing with diplomats and desperadoes.",
+       "series": "Agent of the Empire",
+       "sn": 1,
+       "st": 2,
+       "n": "Dark Horse miniseries (2011–2012), five issues, written by John Ostrander; art credited to Stéphane Roux and Stéphane Créty"
+      },
+      {
+       "id": "agent-of-the-empire-hard-targets",
+       "y": "3 BBY",
+       "t": "Agent of the Empire: Hard Targets",
+       "k": "comic",
+       "audio": "na",
+       "syn": "On Serenno, Imperial spy Jahan Cross tangles with Boba Fett and works to steer the Five Great Families' choice of a regent, learning the Empire may be less kind than he believed.",
+       "series": "Agent of the Empire",
+       "sn": 2,
+       "st": 2,
+       "n": "Dark Horse miniseries (2012–2013), five issues, by John Ostrander and Davidé Fabbri"
+      },
+      {
        "id": "han-solo-at-stars-end",
        "y": "2 BBY",
        "t": "Han Solo at Stars’ End",
@@ -1891,6 +2062,18 @@ window.SWDATA = {
        "qid": "hsa",
        "syn": "With Badure, Hasti and historian Skynx, Han hunts Xim the Despot's treasure ship on Dellalt — finding cultists, ancient war-robots and obsolete arms instead of riches, and Gallandro waiting to draw.",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Brian%20Daley&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
+      },
+      {
+       "id": "blood-ties-a-tale-of-jango-and-boba-fett",
+       "y": "22–2 BBY",
+       "t": "Blood Ties: A Tale of Jango and Boba Fett",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Shortly before the Clone Wars, Count Dooku sends Jango Fett to kill a masked target, and young Boba comes along. The job will reach into Boba's life some twenty years later.",
+       "series": "Blood Ties",
+       "sn": 1,
+       "st": 2,
+       "n": "Dark Horse miniseries (2010), four issues, by Tom Taylor and Chris Scalf"
       },
       {
        "id": "the-force-unleashed-ii-game",
@@ -2004,7 +2187,7 @@ window.SWDATA = {
       },
       {
        "id": "rebel-dawn",
-       "y": "2-0 BBY",
+       "y": "2–0 BBY",
        "t": "Rebel Dawn",
        "series": "The Han Solo Trilogy",
        "sn": 3,
@@ -2014,6 +2197,48 @@ window.SWDATA = {
        "qid": "hansolotrilogy",
        "syn": "The Falcon changes hands, Bria’s rebellion demands everything, and the Kessel Run gets run.",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=A.%20C.%20Crispin&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
+      },
+      {
+       "id": "blood-ties-boba-fett-is-dead",
+       "y": "1 BBY",
+       "t": "Blood Ties: Boba Fett Is Dead",
+       "k": "comic",
+       "audio": "na",
+       "syn": "After word spreads that Boba Fett is dead, an unknown avenger starts picking off the team that killed him, and Connor Freeman, son of one of Jango Fett's clones, is pulled in.",
+       "series": "Blood Ties",
+       "sn": 2,
+       "st": 2,
+       "n": "Dark Horse miniseries (2012), four issues, by Tom Taylor and Chris Scalf"
+      },
+      {
+       "id": "droids-marvel-comic",
+       "y": "15–0 BBY",
+       "t": "Droids (Marvel comic)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Before they ever join the Rebels, C-3PO and R2-D2 drift through the galaxy in search of a master, landing in new adventures along the way.",
+       "n": "Marvel/Star Comics series (1986–87), eight issues, by David Manak"
+      },
+      {
+       "id": "han-solo-and-the-hollow-moon-of-khorya",
+       "y": "1 BBY",
+       "t": "Han Solo and the Hollow Moon of Khorya",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Han Solo and Chewbacca land in a tight spot, caught between criminal organizations on one side and the Galactic Empire on the other.",
+       "series": "Star Wars Adventures",
+       "sn": 1,
+       "st": 6,
+       "n": "Dark Horse digest-size graphic novel (2009), by Jeremy Barlow"
+      },
+      {
+       "id": "underworld-the-yavin-vassilika",
+       "y": "1 BBY",
+       "t": "Underworld: The Yavin Vassilika",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Jabba and two rival Hutts bet on whose hired crew can seize a statue carved from a huge gem, drawing Han Solo, Lando Calrissian and Boba Fett into a race full of double-crosses.",
+       "n": "Dark Horse series (2000–01), by Mike Kennedy"
       }
      ]
     },
@@ -2390,6 +2615,24 @@ window.SWDATA = {
        "n": "Dark Horse miniseries (1995), four issues, by Louise Simonson and June Brigman"
       },
       {
+       "id": "star-wars-dark-horse-2013",
+       "y": "0 ABY",
+       "t": "Star Wars (Dark Horse 2013)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "With the Death Star gone, the Empire hounds the Rebels. Suspecting a spy, Leia forms a secret X-wing squadron with Luke to expose the traitor, while Han and Chewbacca take a covert mission.",
+       "n": "Dark Horse series (January 2013 – August 2014), 20 issues in five arcs, written by Brian Wood"
+      },
+      {
+       "id": "star-wars-3-d",
+       "y": "0 ABY",
+       "t": "Star Wars 3-D",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Three short 3-D tales: Luke hands on the Lars farm deed to a smuggler, the Rebels leave Yavin for Hoth, and Vader sets a Force trap for Luke on Dantooine.",
+       "n": "Blackthorne 3-D series (1987–88), three issues, by Len Wein and John Stephenson"
+      },
+      {
        "id": "spore",
        "y": "1 ABY",
        "t": "Spore",
@@ -2508,6 +2751,18 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Martha%20Wells&title=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
       },
       {
+       "id": "princess-leia-and-the-royal-ransom",
+       "y": "2 ABY",
+       "t": "Princess Leia and the Royal Ransom",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Leia, Han and Chewbacca are rushing intelligence to the Rebels when Han's side stop at a smuggling hub saddles them with a kidnapped princess and brings Imperials and gangsters after them.",
+       "series": "Star Wars Adventures",
+       "sn": 2,
+       "st": 6,
+       "n": "Dark Horse digest-size graphic novel (2009), by Jeremy Barlow and Carlo Soriano"
+      },
+      {
        "id": "episode-v-the-empire-strikes-back",
        "y": "3 ABY",
        "t": "Episode V — The Empire Strikes Back",
@@ -2537,6 +2792,66 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Two live-action television films following a family stranded among the Ewoks of Endor: the Towani children brave the Gorax to free their parents, then orphaned Cindel fights Terak’s marauders.",
        "qid": "ewokfilms"
+      },
+      {
+       "id": "rebel-heist",
+       "y": "3 ABY",
+       "t": "Rebel Heist",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Han, Luke, Leia and Chewbacca are seen through other people's eyes, each carrying out just one part of a larger plan whose details only they know.",
+       "n": "Dark Horse miniseries (2014), four issues, written by Matt Kindt, art by Marco Castiello, Dan Parsons and Gabe Eltaeb"
+      },
+      {
+       "id": "ewoks-marvel-comic",
+       "y": "3 ABY",
+       "t": "Ewoks (Marvel comic)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "On the forest moon of Endor, young Wicket, Teebo and Princess Kneesaa share all-ages adventures among their fellow Ewoks.",
+       "n": "Marvel/Star Comics series (1985–87), fourteen issues, by David Manak"
+      },
+      {
+       "id": "star-wars-newspaper-strip",
+       "y": "0–3 ABY",
+       "t": "Star Wars (newspaper strip)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Luke, Leia, Han and the droids run Rebel missions, dodge bounty hunters and face Darth Vader in serialized adventures told in daily and Sunday newspapers.",
+       "n": "Newspaper comic strip (1979–84), by Russ Manning, Steve Gerber, Archie Goodwin and Al Williamson. Set between A New Hope and The Empire Strikes Back"
+      },
+      {
+       "id": "the-bounty-hunters-scoundrel-s-wages",
+       "y": "3 ABY",
+       "t": "The Bounty Hunters: Scoundrel's Wages",
+       "k": "comic",
+       "audio": "na",
+       "syn": "On a mission for the Rebellion, Lando Calrissian crosses the Hutt Quaffag and finds bounty hunters, Bossk and Dengar among them, after him on Xokhal.",
+       "n": "Dark Horse one-shot (1999), by Mark Schultz"
+      },
+      {
+       "id": "luke-skywalker-and-the-treasure-of-the-d",
+       "y": "3 ABY",
+       "t": "Luke Skywalker and the Treasure of the Dragonsnakes",
+       "k": "comic",
+       "audio": "na",
+       "syn": "While Luke trains on Dagobah, Yoda sends him to claim a treasure guarded by the swamp's dragonsnakes, the most perilous test he has faced there.",
+       "series": "Star Wars Adventures",
+       "sn": 3,
+       "st": 6,
+       "n": "Dark Horse digest-size graphic novel (2010), by Tom Taylor"
+      },
+      {
+       "id": "the-will-of-darth-vader",
+       "y": "3 ABY",
+       "t": "The Will of Darth Vader",
+       "k": "comic",
+       "audio": "na",
+       "syn": "The Emperor sends Darth Vader to destroy a Rebel base hidden in an unstable asteroid field, forcing him into an uneasy alliance with Luca, a captured smuggler.",
+       "series": "Star Wars Adventures",
+       "sn": 4,
+       "st": 6,
+       "n": "Dark Horse digest-size graphic novel (2010), by Tom Taylor"
       },
       {
        "id": "shadows-of-the-empire",
@@ -2708,6 +3023,24 @@ window.SWDATA = {
        "n": "Dark Horse miniseries (1998–99), six issues, by Timothy Zahn, Michael A. Stackpole and Carlos Ezquerra"
       },
       {
+       "id": "x-wing-rogue-leader",
+       "y": "4 ABY",
+       "t": "X-Wing: Rogue Leader",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A week after the Battle of Endor, the Rogue pilots meet Luke Skywalker and are sent to check for Imperial activity on Corellia, where Imperials soon attack them in a Coronet cantina.",
+       "n": "Dark Horse miniseries (2005), three issues, by Haden Blackman and Tomás Giorello"
+      },
+      {
+       "id": "shadows-of-the-empire-evolution",
+       "y": "4 ABY",
+       "t": "Shadows of the Empire: Evolution",
+       "k": "comic",
+       "audio": "na",
+       "syn": "With Xizor destroyed, Guri, the human replica droid who served as his assassin, searches for traces of her own humanity, starting with the droid programmer Massad Thrumble.",
+       "n": "Dark Horse miniseries (1998), five issues, by Steve Perry and Ron Randall"
+      },
+      {
        "id": "x-wing-rogue-squadron-comic",
        "y": "4.5 ABY",
        "t": "X-Wing: Rogue Squadron",
@@ -2728,6 +3061,15 @@ window.SWDATA = {
        "sn": 2,
        "n": "Solo gamebook (Boxtree, 1994, UK only) — no source gives it an in-universe year, and the two available anchors disagree, so it is left undated; not the 2002 LucasArts game or the Bounty Hunter Wars novels",
        "asrc": "https://www.goodreads.com/work/editions/562572?per_page=100"
+      },
+      {
+       "id": "boba-fett-agent-of-doom",
+       "y": "5 ABY",
+       "t": "Boba Fett: Agent of Doom",
+       "k": "comic",
+       "audio": "na",
+       "syn": "For a paltry fee and a chance to repair his reputation, Boba Fett takes Slique Brighteyes' contract to kill Murthé and Mir Tork, targets aboard the prison ship Azgoghk.",
+       "n": "Dark Horse one-shot (2000), by John Ostrander"
       }
      ]
     },
@@ -3698,6 +4040,15 @@ window.SWDATA = {
        "st": 19,
        "qid": "agentschaos1",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=James%20Luceno&num_results=50&response_groups=product_desc,product_attrs,contributors"
+      },
+      {
+       "id": "invasion",
+       "y": "25 ABY",
+       "t": "Invasion",
+       "k": "comic",
+       "audio": "na",
+       "syn": "As the Yuuzhan Vong devastate Artorias, royal son Finn Galfridian trains as a Jedi while his sister Kaye and stepmother Nina fight the invaders from a captured Vong slave ship.",
+       "n": "Dark Horse comic by Tom Taylor: Invasion #0–5 (2009), Rescues #1–6 (2010), Revelations #1–5 (2011)"
       },
       {
        "id": "agents-of-chaos-ii-jedi-eclipse",
@@ -6610,7 +6961,7 @@ window.SWDATA = {
       },
       {
        "id": "c-legacy",
-       "y": "34-35 ABY",
+       "y": "34–35 ABY",
        "t": "Legacy",
        "k": "novel",
        "audio": "orig",

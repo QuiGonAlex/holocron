@@ -40,16 +40,6 @@
   "why": "species catalogue; the timeline's circa 0-2 ABY is its in-universe framing"
  },
  {
-  "t": "Galaxy Guide 10: Bounty Hunters",
-  "line": "weg-gg",
-  "why": "no fetched source dates it"
- },
- {
-  "t": "Galaxy Guide 7: Mos Eisley",
-  "line": "weg-gg",
-  "why": "no fetched source dates it"
- },
- {
   "t": "Galaxy Guide 12: Aliens - Enemies and Allies",
   "line": "weg-gg",
   "why": "species catalogue; the timeline's circa 0-2 ABY is its in-universe framing"
@@ -58,11 +48,6 @@
   "t": "Planets of the Galaxy, Volume One",
   "line": "weg-world",
   "why": "no fetched source dates it"
- },
- {
-  "t": "Han Solo and the Corporate Sector Sourcebook",
-  "line": "weg-world",
-  "why": "evidence points two ways: drawn from novels this archive dates 2 BBY, but the timeline lists the book at 10 ABY"
  },
  {
   "t": "Planets of the Galaxy, Volume Three",
@@ -146,11 +131,6 @@
  },
  {
   "t": "Stock Ships",
-  "line": "weg-camp",
-  "why": "no fetched source dates it"
- },
- {
-  "t": "The Far Orbit Project",
   "line": "weg-camp",
   "why": "no fetched source dates it"
  },

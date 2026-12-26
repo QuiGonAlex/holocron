@@ -1077,3 +1077,23 @@ Black Ice
     erasrc: undefined -> "https://starwars.archivum.wiki/article/Black_Ice_(adventure)"
     Audit-34: the adventure's own article gives 0 ABY in its timeline field.
     https://starwars.archivum.wiki/article/Black_Ice_(adventure)
+Galaxy Guide 10: Bounty Hunters
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://www.jedipedia.net/wiki/Galaxy_Guide_10:_Bounty_Hunters"
+    Audit-34: Jedipedia places the book between Episode IV and Episode VI, and notes it also goes into other eras besides the Rebellion (which ones is not stated).
+    https://www.jedipedia.net/wiki/Galaxy_Guide_10:_Bounty_Hunters
+Galaxy Guide 7: Mos Eisley
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://starwars.archivum.wiki/article/Galaxy_Guide_7:_Mos_Eisley"
+    Audit-34: Archivum states the guide examines the city after A New Hope. The quote was returned by the fetch tool summary.
+    https://starwars.archivum.wiki/article/Galaxy_Guide_7:_Mos_Eisley
+The Far Orbit Project
+    eras: undefined -> ["Rebellion"]
+    erasrc: undefined -> "https://starwars.archivum.wiki/article/The_Far_Orbit_Project"
+    Audit-34: The infobox timeline field reads 0 ABY (Legends). The value was reported by the fetch tool summary.
+    https://starwars.archivum.wiki/article/The_Far_Orbit_Project
+Han Solo and the Corporate Sector Sourcebook
+    eras: undefined -> ["Rise of the Empire"]
+    erasrc: undefined -> "https://youtini.com/media/han-solo-and-the-corporate-sector-sourcebook"
+    Audit-34: youtini says the book details the first two Brian Daley novels and gives 2-1 BBY, which is Rise of the Empire by the archive's boundaries despite youtini's own 'Rebellion' label. The 10 ABY listing reported in input.json was not re-checked and may be narrator framing (unverified).
+    https://youtini.com/media/han-solo-and-the-corporate-sector-sourcebook

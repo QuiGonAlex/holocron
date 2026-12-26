@@ -330,7 +330,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/Galaxy_Guide_10:_Bounty_Hunters",
    "system": "d6",
-   "note": "By Rick D. Stuart, ISBN 0-87431-207-8. Year disputed: Jedipedia gives June 1993 and Goodreads September 1993, but youtini gives March 1994 and the Wikipedia line list 1994."
+   "note": "By Rick D. Stuart, ISBN 0-87431-207-8. Year disputed: Jedipedia gives June 1993 and Goodreads September 1993, but youtini gives March 1994 and the Wikipedia line list 1994.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.jedipedia.net/wiki/Galaxy_Guide_10:_Bounty_Hunters"
   },
   {
    "id": "galaxy-guide-7-mos-eisley",
@@ -343,7 +347,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Galaxy_Guide_7:_Mos_Eisley",
    "system": "d6",
-   "note": "1993, by Martin Wixted, 94 pages, ISBN 087431187X. No second edition traced."
+   "note": "1993, by Martin Wixted, 94 pages, ISBN 087431187X. No second edition traced.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Galaxy_Guide_7:_Mos_Eisley"
   },
   {
    "id": "galaxy-guide-8-scouts",
@@ -501,7 +509,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Han_Solo_and_the_Corporate_Sector_Sourcebook",
    "system": "d6",
-   "note": "Published November 1993, by Michael Allen Horne."
+   "note": "Published November 1993, by Michael Allen Horne.",
+   "eras": [
+    "Rise of the Empire"
+   ],
+   "erasrc": "https://youtini.com/media/han-solo-and-the-corporate-sector-sourcebook"
   },
   {
    "id": "planets-of-the-galaxy-volume-three",
@@ -1192,7 +1204,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/far-orbit-project",
    "system": "d6",
-   "note": "Full title given by Open Library as The Far Orbit Project: A Star Wars Pirates & Privateers Supplement, ISBN 0874315158."
+   "note": "Full title given by Open Library as The Far Orbit Project: A Star Wars Pirates & Privateers Supplement, ISBN 0874315158.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/The_Far_Orbit_Project"
   },
   {
    "id": "battle-for-the-golden-sun",

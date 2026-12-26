@@ -1,0 +1,262 @@
+[
+ {
+  "id": "rebel-assault-game",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0–3 ABY",
+  "t": "Rebel Assault",
+  "k": "game",
+  "audio": "na",
+  "syn": "A young pilot known as Rookie One trains with the Rebel Alliance, takes on the Star Destroyer Devastator, and fights through the campaigns against the Death Star and on Hoth.",
+  "n": "Game (1993) — LucasArts; MS-DOS, Sega CD, Mac OS, 3DO",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Rebel_Assault"
+  ],
+  "evidence": "y: 'The game largely takes place during the events of Episode IV: A New Hope'; 'sequences on Hoth from The Empire Strikes Back are included'. 0 ABY = ANH and 3 ABY = Hoth are the dates of those events, not stated on the page. syn, n: same page.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "jedi-knight-mysteries-of-the-sith",
+  "cont": "legends",
+  "era": "New Republic",
+  "y": "10 ABY",
+  "t": "Jedi Knight: Mysteries of the Sith",
+  "k": "game",
+  "audio": "na",
+  "syn": "Kyle Katarn and his student Mara Jade fight Imperial forces for the New Republic. When Katarn goes missing while investigating a Sith temple on Dromund Kaas, Jade follows him.",
+  "n": "Game (1998) — LucasArts; Windows. Expansion to Jedi Knight: Dark Forces II",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Mysteries_of_the_Sith"
+  ],
+  "evidence": "y: 'set in the year 10 ABY, six years after the events of' Return of the Jedi. syn, n: same page. Expansion status: input.json.",
+  "audio_evidence": "na",
+  "confidence": "high",
+  "series": "Jedi Knight"
+ },
+ {
+  "id": "starfighter-game",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "32 BBY",
+  "t": "Starfighter",
+  "k": "game",
+  "audio": "na",
+  "syn": "As the Trade Federation moves against Naboo, rookie pilot Rhys Dallows, mercenary Vana Sage and the pirate Nym are drawn into a shared guerrilla war against its droid forces.",
+  "n": "Game (2001) — LucasArts; PlayStation 2, Xbox, Windows, arcade, PlayStation 3",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter_(video_game)"
+  ],
+  "evidence": "y: 'It takes place right before the Battle of Naboo.' 32 BBY is the date of that battle, not stated on the page. syn, n: same page.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "masters-of-teras-kasi",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0–3 ABY",
+  "t": "Masters of Teräs Käsi",
+  "k": "game",
+  "audio": "na",
+  "syn": "Reeling from the loss of the Death Star, the Emperor hires the assassin Arden Lyn, a student of the Teräs Käsi fighting art, to eliminate the leaders of the Rebel Alliance.",
+  "n": "Game (1997) — LucasArts; PlayStation. Sources disagree on the setting: this range, or during The Empire Strikes Back and Return of the Jedi",
+  "sources": [
+   "https://jedipedia.net/wiki/Masters_of_Ter%C3%A4s_K%C3%A4si",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Masters_of_Ter%C3%A4s_K%C3%A4si"
+  ],
+  "evidence": "y: jedipedia Datum '0 VSY - 3 NSY', placed between Episodes IV and V. Conflict: Wikipedia cites LucasArts that it takes place during The Empire Strikes Back and Return of the Jedi (paraphrase from fetch). syn: both pages. n: Wikipedia.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "force-commander",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0–4 ABY",
+  "t": "Force Commander",
+  "k": "game",
+  "audio": "na",
+  "syn": "Young Imperial officer Brenn Tantor rises from stormtrooper to commander during the Galactic Civil War, until what his brother uncovers about their father's death tests his loyalty.",
+  "n": "Game (2000) — LucasArts and Ronin Entertainment; Windows",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Force_Commander"
+  ],
+  "evidence": "y: 'interweaves an original story between the events of' A New Hope and Return of the Jedi. 0 and 4 ABY are the dates of those films. syn, n: same page.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "episode-i-battle-for-naboo",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "32 BBY",
+  "t": "Episode I: Battle for Naboo",
+  "k": "game",
+  "audio": "na",
+  "syn": "When the Trade Federation invades, Lieutenant Gavyn Sykes of Naboo's security forces joins the resistance, clashing with Borvo the Hutt on the way to retaking Theed.",
+  "n": "Game (2000) — Factor 5 and LucasArts; published by LucasArts, THQ in Europe on N64; Nintendo 64, Windows (2001)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Episode_I:_Battle_for_Naboo"
+  ],
+  "evidence": "y: 'All 15 missions occur during the events depicted in ... The Phantom Menace.' 32 BBY is that film's date. syn, n: same page.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "obi-wan-game",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "c. 32 BBY",
+  "t": "Obi-Wan",
+  "k": "game",
+  "audio": "na",
+  "syn": "Obi-Wan Kenobi confronts a Black Heth plot on Coruscant and trouble at a cortosis mine on Obredaan before the Trade Federation's invasion of Naboo draws him into a larger fight.",
+  "n": "Game (2001) — LucasArts; Xbox",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Obi-Wan"
+  ],
+  "evidence": "y: 'around 32 years before the Battle of Yavin, shortly prior to and during' The Phantom Menace. syn, n: same page.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "lethal-alliance",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "1 BBY",
+  "t": "Lethal Alliance",
+  "k": "game",
+  "audio": "na",
+  "syn": "Twi'lek mercenary Rianna Saren, helped by the droid Zeeo, wages her own fight against the Empire, taking jobs that lead from Coruscant to Alderaan, Mustafar and Tatooine.",
+  "n": "Game (2006), by Ubisoft Montreal (PSP) and Ubisoft Casablanca (DS), published by Ubisoft for PlayStation Portable and Nintendo DS",
+  "sources": [
+   "https://youtini.com/media/lethal-alliance",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Lethal_Alliance"
+  ],
+  "evidence": "y: youtini timeline '1 BBY'; Wikipedia 'between the events of ... Revenge of the Sith and ... A New Hope' (agrees). syn and n: Wikipedia; youtini.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "battlefront-renegade-squadron",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0–4 ABY",
+  "t": "Battlefront: Renegade Squadron",
+  "k": "game",
+  "audio": "na",
+  "syn": "Col Serra's Renegade Squadron, a covert Rebel unit that Han Solo puts together, runs missions through the Galactic Civil War from before Yavin to the Battle of Endor.",
+  "n": "Game (2007), by Rebellion Developments, published by LucasArts for PlayStation Portable",
+  "sources": [
+   "https://youtini.com/book/battlefront-renegade-squadron",
+   "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Renegade_Squadron"
+  ],
+  "evidence": "y: youtini '0 ABY - 4 ABY'. syn: Wikipedia (Han Solo forms the unit before Yavin, ends at Endor); youtini names Col Serra. n: Wikipedia.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "battlefront-elite-squadron",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY–12 ABY",
+  "t": "Battlefront: Elite Squadron",
+  "k": "game",
+  "audio": "na",
+  "syn": "X2, a clone trooper bred from a Jedi's DNA, serves in the Clone Wars under General Ferroda, breaks with the army after Order 66 and ends up fighting alongside the Rebels.",
+  "n": "Game (2009), by Rebellion Developments (PSP) and n-Space (DS), published by LucasArts for PlayStation Portable and Nintendo DS",
+  "sources": [
+   "https://youtini.com/media/battlefront-elite-squadron",
+   "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Elite_Squadron"
+  ],
+  "evidence": "y: youtini timeline '19 BBY - 12 ABY'. Wikipedia: begins around Revenge of the Sith, runs to Return of the Jedi with some events beyond. syn and n: Wikipedia; youtini.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "empire-at-war-forces-of-corruption",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 BBY",
+  "t": "Empire at War: Forces of Corruption",
+  "k": "game",
+  "audio": "na",
+  "syn": "Crime lord Tyber Zann is broken out of Kessel and rebuilds his Zann Consortium, chasing a Sith artifact while crossing Jabba, Black Sun and the Empire.",
+  "n": "Expansion (2006) to Star Wars: Empire at War, by Petroglyph, published by LucasArts for Windows",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War:_Forces_of_Corruption"
+  ],
+  "evidence": "y: Wikipedia 'The campaign story begins just prior to the Battle of Yavin'. This is the start only; no end year is stated. syn and n: Wikipedia.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "the-new-droid-army",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22 BBY",
+  "t": "The New Droid Army",
+  "k": "game",
+  "audio": "na",
+  "syn": "Anakin Skywalker follows rumors that the Separatists are building a droid lightsabers cannot harm, a trail that runs through Tatooine, Coruscant and Metalorn.",
+  "n": "Game (2002), by Helixe, published by THQ for Game Boy Advance",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_New_Droid_Army"
+  ],
+  "evidence": "y: Wikipedia 'takes place shortly after the events of' Attack of the Clones; 22 BBY is the date of that film, not stated on the fetched page. syn and n: Wikipedia.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "the-clone-wars-republic-heroes",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22–19 BBY",
+  "t": "The Clone Wars: Republic Heroes",
+  "k": "game",
+  "audio": "na",
+  "syn": "The Separatists recruit the Skakoan scientist Kul Teska to build a superweapon, and Jedi and clone troopers set out to stop him, with Dooku, Ventress and Cad Bane in the way.",
+  "n": "Game (2009), by Krome Studios (DS version by LucasArts Singapore), published by LucasArts for Windows, Xbox 360, PS3, Wii, PSP, PS2 and Nintendo DS. Set during the Clone Wars; no exact year is stated",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Republic_Heroes"
+  ],
+  "evidence": "Placement only: Wikipedia 'between the events of the series' first and second seasons'. No fetched source dates those seasons. syn and n: Wikipedia. DECIDED at review: the span of the war itself, as the archive dates the show; no year claimed.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "the-clone-wars-jedi-alliance",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22–19 BBY",
+  "t": "The Clone Wars: Jedi Alliance",
+  "k": "game",
+  "audio": "na",
+  "syn": "When Nightsisters attack Luminara Unduli's ship and its cargo of kyber crystals, Anakin and Ahsoka trace a plot linking them to Count Dooku and a Separatist mining operation.",
+  "n": "Game (2008), by LucasArts Singapore, published by LucasArts for Nintendo DS. Set during the Clone Wars; no exact year is stated",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Jedi_Alliance"
+  ],
+  "evidence": "Wikipedia says only that it is set during the Clone Wars, continuing the animated series; no year. syn and n: Wikipedia. DECIDED at review: the span of the war itself, as the archive dates the show; no year claimed.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "the-clone-wars-lightsaber-duels",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22–19 BBY",
+  "t": "The Clone Wars: Lightsaber Duels",
+  "k": "game",
+  "audio": "na",
+  "syn": "The campaign follows duels from the Clone Wars film and first-season episodes, then adds a new mission: Anakin slips into a factory to destroy EG-5, a droid built to hunt Jedi.",
+  "n": "Game (2008), by Krome Studios, published by LucasArts for Wii. Set during the Clone Wars; no exact year is stated",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Lightsaber_Duels"
+  ],
+  "evidence": "Wikipedia: Campaign Mode takes place 'during the film and select episodes from the first season'; no year. syn and n: Wikipedia. DECIDED at review: the span of the war itself, as the archive dates the show; no year claimed.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,690 @@
+[
+ {
+  "id": "star-wars-dark-horse-2013",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Star Wars (Dark Horse 2013)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "With the Death Star gone, the Empire hounds the Rebels. Suspecting a spy, Leia forms a secret X-wing squadron with Luke to expose the traitor, while Han and Chewbacca take a covert mission.",
+  "n": "Dark Horse series (January 2013 – August 2014), 20 issues in five arcs, written by Brian Wood",
+  "sources": [
+   "https://www.darkhorse.com/books/19-824/star-wars-volume-1-in-the-shadow-of-yavin-tpb",
+   "https://en.wikipedia.org/wiki/Star_Wars_(2013_comic_book)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "syn (opening arc): Dark Horse volume 1 page. n: Wikipedia article (20 issues, Brian Wood). y 0 ABY: Wikipedia list, timeline cell '0 ABY' (January 2013–August 2014), as rendered by WebFetch.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "invasion",
+  "cont": "legends",
+  "era": "The New Jedi Order",
+  "y": "25 ABY",
+  "t": "Invasion",
+  "k": "comic",
+  "audio": "na",
+  "syn": "As the Yuuzhan Vong devastate Artorias, royal son Finn Galfridian trains as a Jedi while his sister Kaye and stepmother Nina fight the invaders from a captured Vong slave ship.",
+  "n": "Dark Horse comic by Tom Taylor: Invasion #0–5 (2009), Rescues #1–6 (2010), Revelations #1–5 (2011)",
+  "sources": [
+   "https://marvel.com/comics/guides/350/star-wars-invasion",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "syn: Marvel guide (Artorias, Finn, Kaye, Nina, captured slave ship). n: guide lists Invasion (2009), Rescues (2010), Revelations (2011). y 25 ABY: Wikipedia list, timeline cell '25 ABY' (three rows: #0–5 2009, Rescues #1–6 2010, Revelations #1–5 2011), as rendered by WebFetch. Writer and issue numbering: Wikipedia list.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "vader-lost-command",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Darth Vader and the Lost Command",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Still haunted by his past, Vader is sent into the Ghost Nebula with a capable co-commander to find a missing Imperial expedition and the officer who is Moff Tarkin's son.",
+  "n": "Dark Horse miniseries (2011), five issues, written by Haden Blackman, pencilled by Rick Leonardi",
+  "series": "Darth Vader (Dark Horse)",
+  "sn": 1,
+  "st": 4,
+  "sources": [
+   "https://www.darkhorse.com/comics/17-937/star-wars-darth-vader-and-the-lost-command-1/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "syn/n: Dark Horse issue #1 page. y 19 BBY: Wikipedia list, timeline cell '19 BBY' (#1–5, January–May 2011), as rendered by WebFetch. The page places it after Revenge of the Sith, no year. Issue count #1–5: Wikipedia list.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "vader-ghost-prison",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Darth Vader and the Ghost Prison",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A traitorous uprising against the young Empire leaves Palpatine close to death, and Darth Vader must dig into Jedi Council secrets and find the mysterious Ghost Prison.",
+  "n": "Dark Horse miniseries (2012), five issues, by Haden Blackman and Agustin Alessio",
+  "series": "Darth Vader (Dark Horse)",
+  "sn": 2,
+  "st": 4,
+  "sources": [
+   "https://jedi-bibliothek.de/?p=104530",
+   "https://marvel.com/articles/comics/star-wars-spotlight-darth-vader-and-the-ghost-prison",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "syn: jedi-bibliothek publisher blurb. n: Marvel spotlight. y 19 BBY: Wikipedia list, timeline cell '19 BBY' (#1–5, May–September 2012), as rendered by WebFetch. jedi-bibliothek also gives '19 VSY' (19 BBY).",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "vader-ninth-assassin",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Darth Vader and the Ninth Assassin",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A wealthy industrialist whose son Vader killed wants revenge. After a string of hired killers fail, he pays a high price for a masked assassin to go after the Sith Lord.",
+  "n": "Dark Horse miniseries (2013), five issues, by Tim Siedell with pencils by Stephen Thompson and Iván Fernández",
+  "series": "Darth Vader (Dark Horse)",
+  "sn": 3,
+  "st": 4,
+  "sources": [
+   "https://www.marvel.com/articles/comics/explore-the-legends-of-star-wars-with-this-darth-vader-tale",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "syn/n/Legends: Marvel article (calls it a five-issue Legends miniseries). y 19 BBY: Wikipedia list, timeline cell '19 BBY' (#1–5, April–August 2013), as rendered by WebFetch. Article says only between Revenge of the Sith and A New Hope.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "vader-cry-of-shadows",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Darth Vader and the Cry of Shadows",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Hock, a clone trooper left for dead in the Clone Wars, has come to hate the Jedi. As a stormtrooper in the new Empire, he sets out to serve Darth Vader and earn his respect.",
+  "n": "Dark Horse miniseries (2013–2014), five issues, by Tim Siedell and Gabriel Guzmán",
+  "series": "Darth Vader (Dark Horse)",
+  "sn": 4,
+  "st": 4,
+  "sources": [
+   "https://www.darkhorse.com/books/23-693/star-wars-darth-vader-and-the-cry-of-shadows-hc/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "syn/n: Dark Horse hardcover page. y 19 BBY: Wikipedia list, timeline cell '19 BBY' (#1–5, December 2013–April 2014), as rendered by WebFetch.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "agent-iron-eclipse",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "3 BBY",
+  "t": "Agent of the Empire: Iron Eclipse",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Imperial agent Jahan Cross and his assistant IN-GA 44 head to the wealthy Corporate Sector on the trail of stolen droid technology, mixing with diplomats and desperadoes.",
+  "n": "Dark Horse miniseries (2011–2012), five issues, written by John Ostrander; art credited to Stéphane Roux and Stéphane Créty",
+  "series": "Agent of the Empire",
+  "sn": 1,
+  "st": 2,
+  "sources": [
+   "https://www.marvel.com/comics/issue/54010/star_wars_agent_of_the_empire_-_iron_eclipse_2011_1",
+   "https://youtini.com/media/agent-of-the-empire-volume-1",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "syn: Marvel issue #1 page. n: youtini volume 1 page (art), Wikipedia list (#1–5). y 3 BBY: Wikipedia list, timeline cell '3 BBY' (#1–5, December 2011–April 2012), as rendered by WebFetch. youtini also gives '3 BBY'.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "agent-hard-targets",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "3 BBY",
+  "t": "Agent of the Empire: Hard Targets",
+  "k": "comic",
+  "audio": "na",
+  "syn": "On Serenno, Imperial spy Jahan Cross tangles with Boba Fett and works to steer the Five Great Families' choice of a regent, learning the Empire may be less kind than he believed.",
+  "n": "Dark Horse miniseries (2012–2013), five issues, by John Ostrander and Davidé Fabbri",
+  "series": "Agent of the Empire",
+  "sn": 2,
+  "st": 2,
+  "sources": [
+   "https://marvel.com/articles/comics/star-wars-spotlight-agent-of-the-empire-hard-targets",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "syn/n: Marvel spotlight. y 3 BBY: Wikipedia list, timeline cell '3 BBY' (#1–5, October 2012–February 2013), as rendered by WebFetch.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "rebel-heist",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "3 ABY",
+  "t": "Rebel Heist",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Han, Luke, Leia and Chewbacca are seen through other people's eyes, each carrying out just one part of a larger plan whose details only they know.",
+  "n": "Dark Horse miniseries (2014), four issues, written by Matt Kindt, art by Marco Castiello, Dan Parsons and Gabe Eltaeb",
+  "sources": [
+   "https://starwars.com/news/rebel-heist-seeing-star-wars-icons-from-a-certain-point-of-view",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "syn/n: starwars.com article. y 3 ABY: Wikipedia list, timeline cell '3 ABY' (#1–4, April–July 2014), as rendered by WebFetch. input.json rates it medium; article states no year. Issue count #1–4: Wikipedia list.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "clone-wars-dark-horse",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "21 BBY",
+  "t": "The Clone Wars (Dark Horse comic)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Anakin, Obi-Wan and Ahsoka set out to free the droid-occupied city of Kiros from a Count Dooku slaving plot, only to find its Togruta people gone, in a tie-in to the animated series.",
+  "n": "Dark Horse series tied to the animated show (2008–2010), 12 issues, written by Henry Gilroy and Steven Melching",
+  "sources": [
+   "https://jedi-bibliothek.de/?p=104407",
+   "https://www.darkhorse.com/books/16-330/star-wars-the-clone-wars-vol-1-slaves-of-the-republic-tpb/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "syn (first arc, Slaves of the Republic): jedi-bibliothek blurb and Dark Horse TPB page. n: Wikipedia list (#1–12, writers). y 21 BBY: Wikipedia list, timeline cell '21 BBY' (#1–12, September 2008–January 2010), as rendered by WebFetch. jedi-bibliothek gives '21 VSY' for volume 1. Legends: coordinator's archive rule (pre-25 April 2014, only the show kept), not a page.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "clone-wars-graphic-novellas",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22–19 BBY",
+  "t": "The Clone Wars (graphic novellas)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Digest-sized side stories to the animated series. In the first, Shipyards of Doom, new Padawan Ahsoka joins a plan of Anakin and Obi-Wan; later ones include Crash Course and The Sith Hunters.",
+  "n": "Dark Horse graphic novellas (2008–2013), 11 volumes, by writers including Henry Gilroy, John Ostrander, Jeremy Barlow and Justin Aclin",
+  "sources": [
+   "https://www.goodreads.com/series/64180-star-wars-the-clone-wars-graphic-novellas",
+   "https://youtini.com/media/the-clone-wars-shipyards-of-doom",
+   "https://www.darkhorse.com/books/15-686/star-wars-the-clone-wars-shipyards-of-doom/",
+   "https://en.wikipedia.org/wiki/Clone_Wars_(comic_book)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "syn: Goodreads series page (tie-in, titles), youtini Shipyards page (Ahsoka, Anakin, Obi-Wan). n: Wikipedia Clone Wars comic article (11 volumes, 2008–2013), Goodreads (writers), Dark Horse (digest format). y 22–19 BBY: Wikipedia list, timeline cell '22–19 BBY' (September 2008–June 2013), as rendered by WebFetch. youtini gives '22 BBY' for Shipyards. Legends: coordinator's archive rule, not a page.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "x-wing-rogue-leader",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "4 ABY",
+  "t": "X-Wing: Rogue Leader",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A week after the Battle of Endor, the Rogue pilots meet Luke Skywalker and are sent to check for Imperial activity on Corellia, where Imperials soon attack them in a Coronet cantina.",
+  "n": "Dark Horse miniseries (2005), three issues, by Haden Blackman and Tomás Giorello",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://theforce.net/comics/darkhorse/cp_rogueleader1.asp"
+  ],
+  "evidence": "y: list '4 ABY'; theforce.net quotes the synopsis 'A week after the Battle of Endor'. syn, artist: theforce.net #1 page. issues: list.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "shadows-of-the-empire-evolution",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "4 ABY",
+  "t": "Shadows of the Empire: Evolution",
+  "k": "comic",
+  "audio": "na",
+  "syn": "With Xizor destroyed, Guri, the human replica droid who served as his assassin, searches for traces of her own humanity, starting with the droid programmer Massad Thrumble.",
+  "n": "Dark Horse miniseries (1998), five issues, by Steve Perry and Ron Randall",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/comics/96-977/star-wars-shadows-of-the-empire-evolution-1-of-5",
+   "https://youtini.com/book/shadows-of-the-empire-evolution-1"
+  ],
+  "evidence": "y: list '4 ABY'; youtini '4 ABY'. syn: Dark Horse #1 and youtini. artist: Dark Horse, youtini.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "blood-ties-a-tale-of-jango-and-boba-fett",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22–2 BBY",
+  "t": "Blood Ties: A Tale of Jango and Boba Fett",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Shortly before the Clone Wars, Count Dooku sends Jango Fett to kill a masked target, and young Boba comes along. The job will reach into Boba's life some twenty years later.",
+  "n": "Dark Horse miniseries (2010), four issues, by Tom Taylor and Chris Scalf",
+  "series": "Blood Ties",
+  "sn": 1,
+  "st": 2,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://youtini.com/media/blood-ties-a-tale-of-jango-and-boba-fett-1",
+   "https://jedi-bibliothek.de/datenbank/literatur/a-tale-of-jango-and-boba-fett-9781595826275/",
+   "https://www.bobafettfanclub.com/bounty/books/comics/blood-ties_1",
+   "https://www.marvel.com/articles/comics/star-wars-spotlight-blood-ties"
+  ],
+  "evidence": "y: youtini '22 BBY - 2 BBY'; jedi-bibliothek '22 VSY bis 2 VSY'; Wikipedia list '2 BBY' (the end of that span). syn: bobafettfanclub #1, marvel.com spotlight. creators: youtini, jedi-bibliothek.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "blood-ties-boba-fett-is-dead",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "1 BBY",
+  "t": "Blood Ties: Boba Fett Is Dead",
+  "k": "comic",
+  "audio": "na",
+  "syn": "After word spreads that Boba Fett is dead, an unknown avenger starts picking off the team that killed him, and Connor Freeman, son of one of Jango Fett's clones, is pulled in.",
+  "n": "Dark Horse miniseries (2012), four issues, by Tom Taylor and Chris Scalf",
+  "series": "Blood Ties",
+  "sn": 2,
+  "st": 2,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://youtini.com/media/blood-ties-boba-fett-is-dead-1",
+   "https://youtini.com/media/blood-ties-boba-fett-is-dead-2",
+   "https://jedi-bibliothek.de/?p=103457",
+   "https://www.marvel.com/comics/collection/53222/star_wars_blood_ties_-_boba_fett_is_dead_trade_paperback"
+  ],
+  "evidence": "y: SOURCES DISAGREE. youtini #1 and #2 timeline '1 BBY'; jedi-bibliothek #1 '1 VSY'; Wikipedia list '10 BBY'. syn: Marvel trade page, jedi-bibliothek #1. creators: youtini, jedi-bibliothek. sn: goodreads search-result title 'Blood Ties, Vol. 2'; darkhorse URL 'blood-ties-volume-2'. DECIDED at review: 1 BBY. Two sources agree and it follows a series that ends in 2 BBY; the list's 10 BBY would put the sequel first.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "droids-dark-horse-comic",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "5.5 BBY",
+  "t": "Droids (Dark Horse comic)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Years before the Rebellion, R2-D2 and C-3PO serve the Pitareeze family in the Kalarba system and stumble into trouble with pirates, bounty hunters and rock monsters.",
+  "n": "Dark Horse miniseries (1994 and 1995) and specials, by Dan Thorsland, Ryder Windham and others",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/44-489/star-wars-droids-the-kalarba-adventures-tpb/"
+  ],
+  "evidence": "y: Wikipedia comic list, as reported by WebFetch (a rendering, not raw page text): 'set 5.5 BBY'. syn: Dark Horse Kalarba Adventures TPB (covers the first series only), which also says 'years before A New Hope'. n: Wikipedia list; Dark Horse page.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "droids-marvel-comic",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "15–0 BBY",
+  "t": "Droids (Marvel comic)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Before they ever join the Rebels, C-3PO and R2-D2 drift through the galaxy in search of a master, landing in new adventures along the way.",
+  "n": "Marvel/Star Comics series (1986–87), eight issues, by David Manak",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.penguinrandomhouse.com/books/741985/star-wars-legends-epic-collection-the-original-marvel-years---droids-and-ewoks-by-david-manak"
+  ],
+  "evidence": "y: Wikipedia comic list, as reported by WebFetch (a rendering, not raw page text): 'set 15–0 BBY'. syn: Penguin Random House Epic Collection description. n: Wikipedia list; PRH contents.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "ewoks-marvel-comic",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "3 ABY",
+  "t": "Ewoks (Marvel comic)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "On the forest moon of Endor, young Wicket, Teebo and Princess Kneesaa share all-ages adventures among their fellow Ewoks.",
+  "n": "Marvel/Star Comics series (1985–87), fourteen issues, by David Manak",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.penguinrandomhouse.com/books/741985/star-wars-legends-epic-collection-the-original-marvel-years---droids-and-ewoks-by-david-manak"
+  ],
+  "evidence": "y: Wikipedia comic list, as reported by WebFetch (a rendering, not raw page text): 'set 3 ABY'. syn: PRH Epic Collection description. n: Wikipedia list; PRH contents.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "classic-newspaper-strips",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0–3 ABY",
+  "t": "Star Wars (newspaper strip)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Luke, Leia, Han and the droids run Rebel missions, dodge bounty hunters and face Darth Vader in serialized adventures told in daily and Sunday newspapers.",
+  "n": "Newspaper comic strip (1979–84), by Russ Manning, Steve Gerber, Archie Goodwin and Al Williamson. Set between A New Hope and The Empire Strikes Back",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(comic_strip)"
+  ],
+  "evidence": "y: Wikipedia comic list, as reported by WebFetch (a rendering, not raw page text): 'set 0 ABY'. syn and n: Wikipedia comic strip article (arc list, creators). Same article: Goodwin and Williamson kept the strip between the first two films; no page opened gives an ABY year per arc. DECIDED at review: 0–3 ABY from the strip article's placement between the first two films.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "general-grievous-comic",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "20 BBY",
+  "t": "General Grievous (comic)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "After Grievous kills his master, Padawan Flynn Kybo defies the Jedi Council and gathers allies to stop the Separatist general before he can strike the planet Gentes.",
+  "n": "Dark Horse miniseries (2005), four issues, by Chuck Dixon and Rick Leonardi",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/10-580/star-wars-general-grievous-tpb/"
+  ],
+  "evidence": "y: Wikipedia comic list, as reported by WebFetch (a rendering, not raw page text): 'set 20 BBY'. syn and n: Dark Horse TPB page, which places it before Revenge of the Sith.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "starfighter-crossbones",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "26–24 BBY",
+  "t": "Starfighter: Crossbones",
+  "k": "comic",
+  "audio": "na",
+  "syn": "An ambassador pays the pirate Nym to deal with Sol Sixxa, a rival raider who has sunk a Trade Federation ship over Maramere and made off with mysterious cargo.",
+  "n": "Dark Horse miniseries (2002), three issues, by Haden Blackman and Ramon Bachs. Sources differ on the year within this range",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.marvel.com/articles/comics/star-wars-spotlight-starfighter-crossbones"
+  ],
+  "evidence": "y: Wikipedia comic list, as reported by WebFetch (a rendering, not raw page text): 'set 24 BBY'. CONFLICT: the marvel.com article places it six years after The Phantom Menace (about 26 BBY by that reckoning). syn and n: same article. DECIDED at review: both ends kept as a range.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "jedi-quest-comic",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "28 BBY",
+  "t": "Jedi Quest (comic)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Young Anakin Skywalker, training under Obi-Wan Kenobi, must take in the Jedi teachings while facing fears that centre on Darth Maul, the Sith who killed Qui-Gon.",
+  "n": "Dark Horse miniseries (2001), four issues, by Ryder Windham and Pop Mhan",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/comics/99-309/star-wars-jedi-quest-1-of-4/"
+  ],
+  "evidence": "y: Wikipedia comic list, as reported by WebFetch (a rendering, not raw page text): 'set 28 BBY'. syn and n: Dark Horse issue 1 page, which places it between Episodes I and II.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "jango-fett-one-shot",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "27 BBY",
+  "t": "Jango Fett (one-shot)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A job to recover a stolen artifact takes Jango Fett to a jungle world, where he crosses paths again with Zam Wesell and learns the prize could destroy a planet.",
+  "n": "Dark Horse 64-page one-shot (2002), by Ron Marz and Tom Fowler",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/pressrelease/meet-the-original-star-wars-bounty-hunting-legend-in-star-wars-jango-fett/"
+  ],
+  "evidence": "y: Wikipedia comic list, as reported by WebFetch (a rendering, not raw page text): 'set 27 BBY'. syn and n: Dark Horse press release.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "zam-wesell-one-shot",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "27 BBY",
+  "t": "Zam Wesell (one-shot)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Jango Fett asks bounty hunter Zam Wesell to help destroy a dangerous artifact, but she means to sell it, and rivals are closing in on them both.",
+  "n": "Dark Horse one-shot (2002), by Ron Marz and Ted Naifeh",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/11-342/star-wars-zam-wesell-gn/"
+  ],
+  "evidence": "y: Wikipedia comic list, as reported by WebFetch (a rendering, not raw page text): 'set 27 BBY'. syn and n: Dark Horse product page.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "bounty-hunters-aurra-sing",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "27 BBY",
+  "t": "The Bounty Hunters: Aurra Sing",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Aurra Sing stalks a fallen Jedi who has hired two shape-changing Shi'ido to pose as him and throw any pursuer off his trail.",
+  "n": "Dark Horse one-shot (1999), by Timothy Truman",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.goodreads.com/en/book/show/9976289-star-wars"
+  ],
+  "evidence": "y: Wikipedia comic list, as reported by WebFetch (a rendering, not raw page text): 'set 27 BBY'. syn: Goodreads page of the Bounty Hunters collection (publisher text and reviews not distinguished). n: Wikipedia list.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "bounty-hunters-scoundrels-wages",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "3 ABY",
+  "t": "The Bounty Hunters: Scoundrel's Wages",
+  "k": "comic",
+  "audio": "na",
+  "syn": "On a mission for the Rebellion, Lando Calrissian crosses the Hutt Quaffag and finds bounty hunters, Bossk and Dengar among them, after him on Xokhal.",
+  "n": "Dark Horse one-shot (1999), by Mark Schultz",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.goodreads.com/en/book/show/9976289-star-wars"
+  ],
+  "evidence": "y: Wikipedia comic list, as reported by WebFetch (a rendering, not raw page text): 'set 3 ABY'. syn: Goodreads page of the Bounty Hunters collection. n: Wikipedia list.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "star-wars-3-d",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Star Wars 3-D",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Three short 3-D tales: Luke hands on the Lars farm deed to a smuggler, the Rebels leave Yavin for Hoth, and Vader sets a Force trap for Luke on Dantooine.",
+  "n": "Blackthorne 3-D series (1987–88), three issues, by Len Wein and John Stephenson",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://reviewsfrommycouch.com/2014/07/comic-books/star-wars-flashback-star-wars-3-d-1987-88/"
+  ],
+  "evidence": "y: Wikipedia comic list, as reported by WebFetch (a rendering, not raw page text): 'set 0 ABY'. syn and n: reviewsfrommycouch review, which puts issue 1 between Episodes IV and V and calls issue 2 non-canon ('Infinities').",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "hollow-moon-of-khorya",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "1 BBY",
+  "t": "Han Solo and the Hollow Moon of Khorya",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Han Solo and Chewbacca land in a tight spot, caught between criminal organizations on one side and the Galactic Empire on the other.",
+  "n": "Dark Horse digest-size graphic novel (2009), by Jeremy Barlow",
+  "series": "Star Wars Adventures",
+  "sn": 1,
+  "st": 6,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://starwars.archivum.wiki/article/Star_Wars_Adventures_(Dark_Horse_Comics)",
+   "https://www.goodreads.com/series/111374-star-wars-adventures-graphic-novels",
+   "https://starwars.archivum.wiki/article/Star_Wars_Adventures:_Han_Solo_and_the_Hollow_Moon_of_Khorya"
+  ],
+  "evidence": "year: Wikipedia row \"April 2009 | 1 BBY\". n: author from Wikipedia; format and series from archivum: \"Digest-sized graphic novellas\", volume order as listed there.  syn: archivum publisher summary (opening only; thin). Archivum year 1 BBY.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "leia-royal-ransom",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "2 ABY",
+  "t": "Princess Leia and the Royal Ransom",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Leia, Han and Chewbacca are rushing intelligence to the Rebels when Han's side stop at a smuggling hub saddles them with a kidnapped princess and brings Imperials and gangsters after them.",
+  "n": "Dark Horse digest-size graphic novel (2009), by Jeremy Barlow and Carlo Soriano",
+  "series": "Star Wars Adventures",
+  "sn": 2,
+  "st": 6,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://starwars.archivum.wiki/article/Star_Wars_Adventures_(Dark_Horse_Comics)",
+   "https://www.goodreads.com/series/111374-star-wars-adventures-graphic-novels",
+   "https://starwars.archivum.wiki/article/Star_Wars_Adventures:_Princess_Leia_and_the_Royal_Ransom"
+  ],
+  "evidence": "year: Wikipedia row \"August 2009 | 2 ABY\". n: author from Wikipedia; format and series from archivum: \"Digest-sized graphic novellas\", volume order as listed there. Goodreads dates it 2005, against Wikipedia's 2009. syn: archivum publisher summary. Archivum year 2 ABY.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "treasure-of-the-dragonsnakes",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "3 ABY",
+  "t": "Luke Skywalker and the Treasure of the Dragonsnakes",
+  "k": "comic",
+  "audio": "na",
+  "syn": "While Luke trains on Dagobah, Yoda sends him to claim a treasure guarded by the swamp's dragonsnakes, the most perilous test he has faced there.",
+  "n": "Dark Horse digest-size graphic novel (2010), by Tom Taylor",
+  "series": "Star Wars Adventures",
+  "sn": 3,
+  "st": 6,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://starwars.archivum.wiki/article/Star_Wars_Adventures_(Dark_Horse_Comics)",
+   "https://www.goodreads.com/series/111374-star-wars-adventures-graphic-novels",
+   "https://starwars.archivum.wiki/article/Star_Wars_Adventures:_Luke_Skywalker_and_the_Treasure_of_the_Dragonsnakes"
+  ],
+  "evidence": "year: Wikipedia row \"February 2010 | 3 ABY\". n: author from Wikipedia; format and series from archivum: \"Digest-sized graphic novellas\", volume order as listed there. Goodreads dates it 2006, against Wikipedia's 2010. syn: archivum summary. Archivum year \"3 ABY\".",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "will-of-darth-vader",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "3 ABY",
+  "t": "The Will of Darth Vader",
+  "k": "comic",
+  "audio": "na",
+  "syn": "The Emperor sends Darth Vader to destroy a Rebel base hidden in an unstable asteroid field, forcing him into an uneasy alliance with Luca, a captured smuggler.",
+  "n": "Dark Horse digest-size graphic novel (2010), by Tom Taylor",
+  "series": "Star Wars Adventures",
+  "sn": 4,
+  "st": 6,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://starwars.archivum.wiki/article/Star_Wars_Adventures_(Dark_Horse_Comics)",
+   "https://www.goodreads.com/series/111374-star-wars-adventures-graphic-novels",
+   "https://starwars.archivum.wiki/article/Star_Wars_Adventures:_The_Will_of_Darth_Vader"
+  ],
+  "evidence": "year: Wikipedia row \"July 2010 | 3 ABY\". n: author from Wikipedia; format and series from archivum: \"Digest-sized graphic novellas\", volume order as listed there.  syn: archivum publisher summary. Archivum says approximately 3 ABY.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "jabba-art-of-the-deal",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "5 BBY",
+  "t": "Jabba the Hutt: The Art of the Deal",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Jabba the Hutt trades in lives as readily as goods, working deals through the galaxy's seamiest corners among criminals, schemers and ravenous princesses who cross him at their peril.",
+  "n": "Four Dark Horse one-shots (1995–96) by Jim Woodring and Art Wetherell, collected in 1998",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://starwars.archivum.wiki/article/Jabba_the_Hutt:_The_Art_of_the_Deal"
+  ],
+  "evidence": "year: Wikipedia row \"April 1995–February 1996 | 5 BBY\". Archivum gives the collection \"5 to 0 BBY\" (conflict in end year). t, contents, artist, date, syn: archivum.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "evasive-action",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19–18 BBY",
+  "t": "Evasive Action",
+  "k": "comic",
+  "audio": "na",
+  "syn": "As the Clone Wars enter their last year on Felucia, young padawans and known Jedi face a conflict that carries on past Order 66 into the Empire's first days and the origins of Baron Tagge.",
+  "n": "Starwars.com Hyperspace web strip (2004–06) in four arcs, by Paul Ens and Tom Hodges",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.starwarstimeline.net/Evasive%20Action%20webstrips.htm"
+  ],
+  "evidence": "year: Wikipedia row \"October 2004–November 2006 | 19–18 BBY\". syn, artist, venue: starwarstimeline (\"final year of the Clone Wars\", Felucia, Order 66, Orman Tagge).",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "boba-fett-agent-of-doom",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "5 ABY",
+  "t": "Boba Fett: Agent of Doom",
+  "k": "comic",
+  "audio": "na",
+  "syn": "For a paltry fee and a chance to repair his reputation, Boba Fett takes Slique Brighteyes' contract to kill Murthé and Mir Tork, targets aboard the prison ship Azgoghk.",
+  "n": "Dark Horse one-shot (2000), by John Ostrander",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.bobafettfanclub.com/news/fans/review-boba-fett-agent-of-doom/"
+  ],
+  "evidence": "year: Wikipedia row \"November 2000 | 5 ABY\".  syn: Boba Fett Fan Club review.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "yavin-vassilika",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "1 BBY",
+  "t": "Underworld: The Yavin Vassilika",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Jabba and two rival Hutts bet on whose hired crew can seize a statue carved from a huge gem, drawing Han Solo, Lando Calrissian and Boba Fett into a race full of double-crosses.",
+  "n": "Dark Horse series (2000–01), by Mike Kennedy",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://starwars.archivum.wiki/article/Underworld:_The_Yavin_Vassilika"
+  ],
+  "evidence": "year: Wikipedia row \"December 2000–June 2001 | 1 BBY\". Issue count not checked. syn: archivum publisher summary and plot; it says \"Set before the landmark events of A New Hope\".",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "t": "Galaxy Guide 10: Bounty Hunters",
+  "set": {
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://www.jedipedia.net/wiki/Galaxy_Guide_10:_Bounty_Hunters"
+  },
+  "finding": "Audit-34: Jedipedia places the book between Episode IV and Episode VI, and notes it also goes into other eras besides the Rebellion (which ones is not stated).",
+  "source": "https://www.jedipedia.net/wiki/Galaxy_Guide_10:_Bounty_Hunters"
+ },
+ {
+  "t": "Galaxy Guide 7: Mos Eisley",
+  "set": {
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Galaxy_Guide_7:_Mos_Eisley"
+  },
+  "finding": "Audit-34: Archivum states the guide examines the city after A New Hope. The quote was returned by the fetch tool summary.",
+  "source": "https://starwars.archivum.wiki/article/Galaxy_Guide_7:_Mos_Eisley"
+ },
+ {
+  "t": "The Far Orbit Project",
+  "set": {
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/The_Far_Orbit_Project"
+  },
+  "finding": "Audit-34: The infobox timeline field reads 0 ABY (Legends). The value was reported by the fetch tool summary.",
+  "source": "https://starwars.archivum.wiki/article/The_Far_Orbit_Project"
+ },
+ {
+  "t": "Han Solo and the Corporate Sector Sourcebook",
+  "set": {
+   "eras": [
+    "Rise of the Empire"
+   ],
+   "erasrc": "https://youtini.com/media/han-solo-and-the-corporate-sector-sourcebook"
+  },
+  "finding": "Audit-34: youtini says the book details the first two Brian Daley novels and gives 2-1 BBY, which is Rise of the Empire by the archive's boundaries despite youtini's own 'Rebellion' label. The 10 ABY listing reported in input.json was not re-checked and may be narrator framing (unverified).",
+  "source": "https://youtini.com/media/han-solo-and-the-corporate-sector-sourcebook"
+ }
+]
