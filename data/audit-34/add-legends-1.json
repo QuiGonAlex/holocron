@@ -1,0 +1,171 @@
+[
+ {
+  "id": "c-han-solo-and-chewbacca",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "8–2 BBY",
+  "t": "Han Solo and Chewbacca",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Han Solo and Chewbacca work as a pair through a run of separate adventures that begin a few years before A New Hope.",
+  "n": "Marvel series (2022–23), ten issues, by Marc Guggenheim",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "evidence": "y: list: between 8 BBY and 2 BBY (WebFetch wording); Marvel page: \"starting just a few years before\" A New Hope; title, issues and dates from Wikipedia Marvel page and/or comic list; ",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "darth-maul-2000",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "32.5 BBY",
+  "t": "Darth Maul (2000)",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Shortly before the blockade of Naboo, Darth Sidious learns that the Black Sun crime syndicate threatens his plans, and he sends his apprentice Darth Maul to deal with it.",
+  "n": "Dark Horse miniseries (2000), four issues, by Ron Marz and Jan Duursema",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://youtini.com/media/darth-maul-2000-1"
+  ],
+  "evidence": "y: Wikipedia list '32.5 BBY'; youtini says '33 BBY'. syn, artist: youtini. writer: both. issues/dates: list.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "darth-maul-death-sentence",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "20 BBY",
+  "t": "Darth Maul: Death Sentence",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Maul and his brother Savage Opress leave violence across the Outer Rim. With Jedi and a mine owner's hired mercenaries hunting them, Maul decides to strike back at the source of the bounty.",
+  "n": "Dark Horse miniseries (2012), four issues, by Tom Taylor and Bruno Redondo; follows on from The Clone Wars",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://youtini.com/media/darth-maul-death-sentence",
+   "https://www.darkhorse.com/comics/21-327/star-wars-darth-mauldeath-sentence-1"
+  ],
+  "evidence": "y: Wikipedia list '20 BBY'; youtini agrees. syn, creators: Dark Horse #1. issues: list.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "jedi-the-dark-side",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "53 BBY",
+  "t": "Jedi: The Dark Side",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Qui-Gon Jinn is sent to stop a civil war on the homeworld of his Padawan Xanatos, whose father is its king. The mission draws him close to the dark side.",
+  "n": "Dark Horse miniseries (2011–12), five issues, by Scott Allie and Mahmud Asrar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/comics/18-033/star-wars-jedithe-dark-side-1-mahmud-asrar-cover/"
+  ],
+  "evidence": "y: list '53 BBY'; Dark Horse '21 years before Star Wars: Episode I'. syn, creators: Dark Horse #1. issues: list.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "qui-gon-obi-wan-last-stand-on-ord-mantell",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "37 BBY",
+  "t": "Qui-Gon and Obi-Wan: Last Stand on Ord Mantell",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Searching for a valuable freighter that never reached Coruscant, Qui-Gon and Obi-Wan come to Ord Mantell, where the native Savrips are being enslaved through mind-control devices.",
+  "n": "Dark Horse miniseries (2000–01), three issues, by Ryder Windham and Ramon F. Bachs",
+  "series": "Qui-Gon and Obi-Wan",
+  "sn": 1,
+  "st": 2,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Qui-Gon_%26_Obi-Wan"
+  ],
+  "evidence": "y: list '37 BBY'; Wikipedia article '37 years before A New Hope'. syn, creators: article.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "qui-gon-obi-wan-the-aurorient-express",
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "38 BBY",
+  "t": "Qui-Gon and Obi-Wan: The Aurorient Express",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A luxury cloud cruiser has gone out of control and is heading for a crash on Yorn Skot. Qui-Gon and Obi-Wan must board the runaway ship and take back control of it.",
+  "n": "Dark Horse miniseries (2002), two issues, by Mike Kennedy",
+  "series": "Qui-Gon and Obi-Wan",
+  "sn": 2,
+  "st": 2,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Qui-Gon_%26_Obi-Wan"
+  ],
+  "evidence": "y: list '38 BBY'; Wikipedia article '38 years before A New Hope'. syn, writer, issues: article.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "jedi-academy-leviathan",
+  "cont": "legends",
+  "era": "New Republic",
+  "y": "12–13 ABY",
+  "t": "Jedi Academy: Leviathan",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Miners on stormy Corbos send a distress call after their digging disturbs something. Luke Skywalker sends Kyp Durron and Dorsk 82, who find the colony abandoned after a disaster.",
+  "n": "Dark Horse miniseries (1998–99), four issues, by Kevin J. Anderson and Dario Carrasco Jr.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/comics/97-386/star-wars-jedi-academy-leviathan-1-of-4/"
+  ],
+  "evidence": "y: list '13 ABY'; Dark Horse #1 'Eight years after the fall of the Empire' (reads as about 12 ABY if counted from Endor). syn, creators: Dark Horse.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "mara-jade-by-the-emperors-hand",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "4 ABY",
+  "t": "Mara Jade: By the Emperor's Hand",
+  "k": "comic",
+  "audio": "na",
+  "syn": "After failing to kill the young Jedi Luke Skywalker, Mara Jade is sent to bring down a crimelord trying to revive Black Sun, while the Emperor's death draws near and will change her life.",
+  "n": "Dark Horse miniseries (1998–99), six issues, by Timothy Zahn, Michael A. Stackpole and Carlos Ezquerra",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/comics/97-638/star-wars-mara-jade-by-the-emperors-hand-1-of-6/"
+  ],
+  "evidence": "y: list '4 ABY'; Dark Horse places it before the Emperor's death ('imminent date with death'). syn, creators: Dark Horse.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "river-of-chaos",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "River of Chaos",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Months after the Death Star's destruction, the Emperor sends an Imperial pilot to spy on the governor of M'Haeli, where Rebels are active and, unknown to him, Princess Leia is present.",
+  "n": "Dark Horse miniseries (1995), four issues, by Louise Simonson and June Brigman",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Comics/94-200/Star-Wars-River-of-Chaos-1-of-4"
+  ],
+  "evidence": "y: list '0 ABY'; Dark Horse 'several months after the Death Star's destruction'. syn, creators: Dark Horse.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ }
+]

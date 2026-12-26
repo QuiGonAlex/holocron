@@ -498,6 +498,15 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=James%20Luceno&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
       {
+       "id": "jedi-the-dark-side",
+       "y": "53 BBY",
+       "t": "Jedi: The Dark Side",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Qui-Gon Jinn is sent to stop a civil war on the homeworld of his Padawan Xanatos, whose father is its king. The mission draws him close to the dark side.",
+       "n": "Dark Horse miniseries (2011–12), five issues, by Scott Allie and Mahmud Asrar"
+      },
+      {
        "id": "the-rising-force",
        "y": "44–40 BBY",
        "t": "The Rising Force",
@@ -765,6 +774,30 @@ window.SWDATA = {
        "asrc": "https://www.goodreads.com/book/editions/359830"
       },
       {
+       "id": "qui-gon-and-obi-wan-the-aurorient-expres",
+       "y": "38 BBY",
+       "t": "Qui-Gon and Obi-Wan: The Aurorient Express",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A luxury cloud cruiser has gone out of control and is heading for a crash on Yorn Skot. Qui-Gon and Obi-Wan must board the runaway ship and take back control of it.",
+       "series": "Qui-Gon and Obi-Wan",
+       "sn": 2,
+       "st": 2,
+       "n": "Dark Horse miniseries (2002), two issues, by Mike Kennedy"
+      },
+      {
+       "id": "qui-gon-and-obi-wan-last-stand-on-ord-ma",
+       "y": "37 BBY",
+       "t": "Qui-Gon and Obi-Wan: Last Stand on Ord Mantell",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Searching for a valuable freighter that never reached Coruscant, Qui-Gon and Obi-Wan come to Ord Mantell, where the native Savrips are being enslaved through mind-control devices.",
+       "series": "Qui-Gon and Obi-Wan",
+       "sn": 1,
+       "st": 2,
+       "n": "Dark Horse miniseries (2000–01), three issues, by Ryder Windham and Ramon F. Bachs"
+      },
+      {
        "id": "cloak-of-deception",
        "y": "33 BBY",
        "t": "Cloak of Deception",
@@ -803,6 +836,15 @@ window.SWDATA = {
        "syn": "Sidious sends his apprentice Maul to silence an informant who has learned too much about the coming Naboo plot. A taut chase thriller through Coruscant's underlevels, showcasing Maul at his lethal best.",
        "qid": "maulsh",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Michael%20Reaves&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
+      },
+      {
+       "id": "darth-maul-2000",
+       "y": "32.5 BBY",
+       "t": "Darth Maul (2000)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Shortly before the blockade of Naboo, Darth Sidious learns that the Black Sun crime syndicate threatens his plans, and he sends his apprentice Darth Maul to deal with it.",
+       "n": "Dark Horse miniseries (2000), four issues, by Ron Marz and Jan Duursema"
       },
       {
        "id": "episode-i-the-phantom-menace",
@@ -1371,6 +1413,15 @@ window.SWDATA = {
        "syn": "Still a Padawan, Anakin Skywalker is paired with Jedi Master Nejaa Halcyon to break a Separatist assault on the communications world of Praesitlyn. His command in the battle earns him his knighthood.",
        "qid": "jeditrial",
        "asrc": "https://api.audible.com/1.0/catalog/products?title=Jedi%20Trial&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
+      },
+      {
+       "id": "darth-maul-death-sentence",
+       "y": "20 BBY",
+       "t": "Darth Maul: Death Sentence",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Maul and his brother Savage Opress leave violence across the Outer Rim. With Jedi and a mine owner's hired mercenaries hunting them, Maul decides to strike back at the source of the bounty.",
+       "n": "Dark Horse miniseries (2012), four issues, by Tom Taylor and Bruno Redondo; follows on from The Clone Wars"
       },
       {
        "id": "yoda-dark-rendezvous",
@@ -2330,6 +2381,15 @@ window.SWDATA = {
        "n": "Game (1998), released in the UK and Ireland as Star Wars: Supremacy — one game under two names, not two games. Open-ended: the start is stated, the end is whatever the sandbox does, so no end year is claimed"
       },
       {
+       "id": "river-of-chaos",
+       "y": "0 ABY",
+       "t": "River of Chaos",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Months after the Death Star's destruction, the Emperor sends an Imperial pilot to spy on the governor of M'Haeli, where Rebels are active and, unknown to him, Princess Leia is present.",
+       "n": "Dark Horse miniseries (1995), four issues, by Louise Simonson and June Brigman"
+      },
+      {
        "id": "spore",
        "y": "1 ABY",
        "t": "Spore",
@@ -2637,6 +2697,15 @@ window.SWDATA = {
        "syn": "Ten missions retelling the Alliance starfighter war of the original trilogy, flown as Luke Skywalker and Wedge Antilles from Yavin to the second Death Star.",
        "qid": "roguesquadrongames",
        "n": "Game (2001)"
+      },
+      {
+       "id": "mara-jade-by-the-emperor-s-hand",
+       "y": "4 ABY",
+       "t": "Mara Jade: By the Emperor's Hand",
+       "k": "comic",
+       "audio": "na",
+       "syn": "After failing to kill the young Jedi Luke Skywalker, Mara Jade is sent to bring down a crimelord trying to revive Black Sun, while the Emperor's death draws near and will change her life.",
+       "n": "Dark Horse miniseries (1998–99), six issues, by Timothy Zahn, Michael A. Stackpole and Carlos Ezquerra"
       },
       {
        "id": "x-wing-rogue-squadron-comic",
@@ -3116,6 +3185,15 @@ window.SWDATA = {
        "syn": "Wedge, Tycho, Janson, and Hobbie are sent as diplomats to Adumar, a world that worships fighter pilots and settles politics with blastsword duels — opposite an Imperial delegation playing the same game.",
        "qid": "adumar",
        "asrc": "https://api.audible.com/1.0/catalog/products/B0GN6SNLCM?response_groups=product_attrs,contributors,product_desc"
+      },
+      {
+       "id": "jedi-academy-leviathan",
+       "y": "12–13 ABY",
+       "t": "Jedi Academy: Leviathan",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Miners on stormy Corbos send a distress call after their digging disturbs something. Luke Skywalker sends Kyp Durron and Dorsk 82, who find the colony abandoned after a disaster.",
+       "n": "Dark Horse miniseries (1998–99), four issues, by Kevin J. Anderson and Dario Carrasco Jr."
       },
       {
        "id": "the-crystal-star",
@@ -5406,6 +5484,15 @@ window.SWDATA = {
        "syn": "Sixteen-year-old Leia discovers what her parents have been building — and demands her place in it.",
        "qid": "leiaprincess",
        "asrc": "https://starwars.fandom.com/wiki/Leia,_Princess_of_Alderaan_(audiobook)"
+      },
+      {
+       "id": "c-han-solo-and-chewbacca",
+       "y": "8–2 BBY",
+       "t": "Han Solo and Chewbacca",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Han Solo and Chewbacca work as a pair through a run of separate adventures that begin a few years before A New Hope.",
+       "n": "Marvel series (2022–23), ten issues, by Marc Guggenheim"
       },
       {
        "id": "c-thrawn-alliances",
