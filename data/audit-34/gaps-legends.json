@@ -1,0 +1,1637 @@
+[
+ {
+  "t": "Dawn of the Jedi: Into the Void",
+  "k": "novel",
+  "published": "2013-05-07",
+  "author": "Tim Lebbon",
+  "publisher": "",
+  "y": "25,793 BBY",
+  "era": "Dawn of the Jedi",
+  "why_missing": "grep -i 'Into the Void' in every field: no match",
+  "related": "Dawn of the Jedi comics (no novel)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Maul: Lockdown",
+  "k": "novel",
+  "published": "2014-01-28",
+  "author": "Joe Schreiber",
+  "publisher": "",
+  "y": "33 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Lockdown' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Coruscant Nights IV: The Last Jedi",
+  "k": "novel",
+  "published": "2013",
+  "author": "Michael Reaves & Maya Kaathryn Bohnhoff",
+  "publisher": "",
+  "y": "18 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Last Jedi' in every field: no match; only Coruscant Nights I-III held",
+  "related": "Coruscant Nights I-III",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Clone Wars (film novelization)",
+  "k": "novel",
+  "published": "2008-07-26",
+  "author": "Karen Traviss",
+  "publisher": "Del Rey",
+  "y": null,
+  "era": "Rise of the Empire",
+  "why_missing": "titles containing 'Clone Wars' are Wild Space, No Prisoners, Gambit, comics and games; no novelization of the 2008 film",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(novel)"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Galaxies: The Ruins of Dantooine",
+  "k": "novel",
+  "published": "2003",
+  "author": "Voronica Whitney-Robinson & Haden Blackman",
+  "publisher": "",
+  "y": "1 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Dantooine' in every field: no match",
+  "related": "Star Wars Galaxies (game)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Winner Lose All",
+  "k": "novel",
+  "published": "2012-12-10",
+  "author": "Timothy Zahn",
+  "publisher": "",
+  "y": "0 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Winner Lose All' in every field: no match (e-novella)",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Boba Fett: A Practical Man",
+  "k": "novel",
+  "published": "2006-08-15",
+  "author": "Karen Traviss",
+  "publisher": "",
+  "y": "24–25 ABY",
+  "era": "New Republic",
+  "why_missing": "grep -i 'A Practical Man' in every field: no match (e-novella)",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Fool’s Bargain",
+  "k": "novel",
+  "published": "2004-02-03",
+  "author": "Timothy Zahn",
+  "publisher": "",
+  "y": "22 ABY",
+  "era": "New Republic",
+  "why_missing": "grep -i 'Fool.s Bargain' in every field: no match (e-novella)",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "A Forest Apart",
+  "k": "novel",
+  "published": "2003",
+  "author": "Troy Denning",
+  "publisher": "",
+  "y": "8 ABY",
+  "era": "New Republic",
+  "why_missing": "grep -i 'A Forest Apart' in every field: no match (e-novella)",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Recovery",
+  "k": "novel",
+  "published": "2001-12-03",
+  "author": "Troy Denning",
+  "publisher": "",
+  "y": "26 ABY",
+  "era": "The New Jedi Order",
+  "why_missing": "grep -i 'Recovery' in every field: no match (e-novella)",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Ylesia",
+  "k": "novel",
+  "published": "2002-09-03",
+  "author": "",
+  "publisher": "",
+  "y": "28 ABY",
+  "era": "The New Jedi Order",
+  "why_missing": "grep -i 'Ylesia' in every field: no match (e-novella)",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Hive",
+  "k": "novel",
+  "published": "2004-05-27",
+  "author": "",
+  "publisher": "",
+  "y": "22 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'The Hive' in every field: no match (e-novella)",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Clone Wars: Secret Missions — Breakout Squad",
+  "k": "novel",
+  "published": "2009-09-03",
+  "author": "Ryder Windham",
+  "publisher": "",
+  "y": "22 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Breakout Squad' in every field: no match; no 'Secret Missions' series",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Clone Wars: Secret Missions — Curse of the Black Hole Pirates",
+  "k": "novel",
+  "published": "2010-07-22",
+  "author": "",
+  "publisher": "",
+  "y": "22 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Curse of the Black Hole Pirates' in every field: no match; no 'Secret Missions' series",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Clone Wars: Secret Missions — Duel at Shattered Rock",
+  "k": "novel",
+  "published": "2011-03-03",
+  "author": "",
+  "publisher": "",
+  "y": "22 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Duel at Shattered Rock' in every field: no match; no 'Secret Missions' series",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Clone Wars: Secret Missions — Guardians of the Chiss Key",
+  "k": "novel",
+  "published": "2012-03-15",
+  "author": "",
+  "publisher": "",
+  "y": "22 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Guardians of the Chiss Key' in every field: no match; no 'Secret Missions' series",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Rise and Fall of Darth Vader",
+  "k": "novel",
+  "published": "2007-10-01",
+  "author": "Ryder Windham",
+  "publisher": "",
+  "y": "39 BBY–4 ABY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'The Rise and Fall of Darth Vader' in every field: no match (young-adult biographical novel)",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "The Life and Legend of Obi-Wan Kenobi",
+  "k": "novel",
+  "published": "2008-08-27",
+  "author": "Ryder Windham",
+  "publisher": "",
+  "y": "44–9 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'The Life and Legend of Obi-Wan Kenobi' in every field: no match (young-adult biographical novel)",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "A New Hope: The Life of Luke Skywalker",
+  "k": "novel",
+  "published": "2009",
+  "author": "Ryder Windham",
+  "publisher": "",
+  "y": "15 BBY–4 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'The Life of Luke Skywalker' in every field: no match (young-adult biographical novel)",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "The Wrath of Darth Maul",
+  "k": "novel",
+  "published": "2012-01-01",
+  "author": "Ryder Windham",
+  "publisher": "",
+  "y": "51–21 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'The Wrath of Darth Maul' in every field: no match (young-adult biographical novel)",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Star Wars (2013, Brian Wood)",
+  "k": "comic",
+  "published": "2013-01 to 2014-08",
+  "author": "Brian Wood",
+  "publisher": "Dark Horse",
+  "y": "0 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i '2013 / Brian Wood (only the Marvel 1977–86 run is held)' in every field: no match",
+  "related": "Star Wars (Marvel 1977–86) is a different series",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Invasion (incl. Rescues and Revelations)",
+  "k": "comic",
+  "published": "2009-10 to 2011-11",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "25 ABY",
+  "era": "The New Jedi Order",
+  "why_missing": "grep -i 'Invasion' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Darth Vader and the Lost Command",
+  "k": "comic",
+  "published": "2011-01 to 2011-05",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "19 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Lost Command' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Darth Vader and the Ghost Prison",
+  "k": "comic",
+  "published": "2012-05 to 2012-09",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "19 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Ghost Prison' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Darth Vader and the Ninth Assassin",
+  "k": "comic",
+  "published": "2013-04 to 2013-08",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "19 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Ninth Assassin' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Darth Vader and the Cry of Shadows",
+  "k": "comic",
+  "published": "2013-12 to 2014-04",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "19 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Cry of Shadows' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Agent of the Empire: Iron Eclipse",
+  "k": "comic",
+  "published": "2011-12 to 2012-04",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "3 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Agent of the Empire' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Agent of the Empire: Hard Targets",
+  "k": "comic",
+  "published": "2012-10 to 2013-02",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "3 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Agent of the Empire' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Rebel Heist",
+  "k": "comic",
+  "published": "2014-04 to 2014-07",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "3 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Heist' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "The Clone Wars (#1–12)",
+  "k": "comic",
+  "published": "2008-09 to 2010-01",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "21 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Clone Wars comics other than Adventures' in every field: no match",
+  "related": "Clone Wars Adventures is a separate line",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Clone Wars (graphic novellas)",
+  "k": "comic",
+  "published": "2008-09 to 2013-06",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "22–19 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'titles of the digest graphic novels' in every field: no match",
+  "related": "Clone Wars Adventures is a separate line",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Darth Maul (2000)",
+  "k": "comic",
+  "published": "2000-09 to 2000-12",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "32.5 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'comic titled Darth Maul' in every field: no match",
+  "related": "Darth Maul: Shadow Hunter (novel)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Darth Maul: Death Sentence",
+  "k": "comic",
+  "published": "2012-07 to 2012-10",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "20 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Death Sentence' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Jedi: The Dark Side",
+  "k": "comic",
+  "published": "2011-05 to 2012-03",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "53 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Dark Side (only two novels match)' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Qui-Gon and Obi-Wan: Last Stand on Ord Mantell",
+  "k": "comic",
+  "published": "2000-12 to 2001-03",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "37 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Last Stand / Qui-Gon' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Qui-Gon and Obi-Wan: The Aurorient Express",
+  "k": "comic",
+  "published": "2002-02 to 2002-06",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "38 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Aurorient' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Jedi Academy: Leviathan",
+  "k": "comic",
+  "published": "1998-10 to 1999-01",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "13 ABY",
+  "era": "New Republic",
+  "why_missing": "grep -i 'Leviathan' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Mara Jade: By the Emperor’s Hand",
+  "k": "comic",
+  "published": "1998-07 to 1999-02",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "4 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Mara Jade' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "X-Wing: Rogue Leader",
+  "k": "comic",
+  "published": "2005-09 to 2005-11",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "4 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Rogue Leader (matches only the game)' in every field: no match",
+  "related": "X-Wing: Rogue Squadron (comic, different series)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Shadows of the Empire: Evolution",
+  "k": "comic",
+  "published": "1998-02 to 1998-06",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "4 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Evolution' in every field: no match",
+  "related": "Shadows of the Empire",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "River of Chaos",
+  "k": "comic",
+  "published": "1995-06 to 1995-10",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "0 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'River of Chaos' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Blood Ties: A Tale of Jango and Boba Fett",
+  "k": "comic",
+  "published": "2010-08 to 2010-11",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "2 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Blood Ties' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Blood Ties: Boba Fett Is Dead",
+  "k": "comic",
+  "published": "2012-04 to 2012-07",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Blood Ties' in every field: no match. Source gives 10 BBY, which looks odd after a 2 BBY predecessor; check before use",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Droids (Dark Horse, 1994–95)",
+  "k": "comic",
+  "published": "1994-04 to 1995-12",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "5.5 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'comic Droids (only the TV row matches)' in every field: no match",
+  "related": "Droids / Ewoks (tv)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Droids (Marvel/Star Comics)",
+  "k": "comic",
+  "published": "1986-02 to 1987-03",
+  "author": "David Manak",
+  "publisher": "Marvel (Star Comics)",
+  "y": null,
+  "era": "Rise of the Empire",
+  "why_missing": "no Droids comic; only TV row",
+  "related": "Droids / Ewoks (tv)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Ewoks (Marvel/Star Comics)",
+  "k": "comic",
+  "published": "1985-05 to 1987-07",
+  "author": "David Manak",
+  "publisher": "Marvel (Star Comics)",
+  "y": "3 ABY",
+  "era": "Rebellion",
+  "why_missing": "no Ewoks comic; only TV and film rows",
+  "related": "Droids / Ewoks (tv)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Star Wars newspaper strips",
+  "k": "comic",
+  "published": "1979–1984",
+  "author": "Russ Manning, Steve Gerber, Archie Goodwin",
+  "publisher": "",
+  "y": "0 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'strip' in every field: no match",
+  "related": "Star Wars (Marvel 1977–86) does not name the strips",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "General Grievous",
+  "k": "comic",
+  "published": "2005-03 to 2005-07",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "20 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Grievous (matches only a ref book)' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Starfighter: Crossbones",
+  "k": "comic",
+  "published": "2002-01 to 2002-03",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "24 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Crossbones' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Jedi Quest (comic)",
+  "k": "comic",
+  "published": "2001-09 to 2001-12",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "28 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Jedi Quest comic (only the novels match)' in every field: no match",
+  "related": "Jedi Quest novels, different work",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Episode I Adventures (comics)",
+  "k": "comic",
+  "published": "1999-05 to 1999-07",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "32 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Adventures' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "low"
+ },
+ {
+  "t": "Jango Fett (one-shot)",
+  "k": "comic",
+  "published": "2002-03",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "27 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Jango Fett' in every field: no match",
+  "related": "Jango Fett: Open Seasons",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Zam Wesell (one-shot)",
+  "k": "comic",
+  "published": "2002-03",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "27 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Zam Wesell' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Bounty Hunters: Aurra Sing",
+  "k": "comic",
+  "published": "1999-08",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "27 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Aurra Sing' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Bounty Hunters: Scoundrel’s Wages",
+  "k": "comic",
+  "published": "1999-09",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "3 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Scoundrel.s Wages' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Boba Fett: Agent of Doom",
+  "k": "comic",
+  "published": "2000-11",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "5 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Agent of Doom' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Boba Fett and the Ship of Fear",
+  "k": "comic",
+  "published": "2011-04",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "2 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Ship of Fear' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Jabba the Hutt (one-shots)",
+  "k": "comic",
+  "published": "1995-04 to 1996-02",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "5 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Jabba (matches only the anthology)' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Underworld: The Yavin Vassilika",
+  "k": "comic",
+  "published": "2000-12 to 2001-06",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "1 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Vassilika' in every field: no match",
+  "related": "Underworld (Last of the Jedi novel) is unrelated",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Chewbacca and the Slavers of the Shadowlands",
+  "k": "comic",
+  "published": "2011-08",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "0 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Chewbacca and the Slavers of the Shadowlands' in every field: no match; short one-shot or strip, may be collected under an omnibus or anthology not named in the catalogue",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Han Solo and the Hollow Moon of Khorya",
+  "k": "comic",
+  "published": "2009-04",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "1 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Han Solo and the Hollow Moon of Khorya' in every field: no match; short one-shot or strip, may be collected under an omnibus or anthology not named in the catalogue",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Princess Leia and the Royal Ransom",
+  "k": "comic",
+  "published": "2009-08",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "2 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Princess Leia and the Royal Ransom' in every field: no match; short one-shot or strip, may be collected under an omnibus or anthology not named in the catalogue",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Luke Skywalker and the Treasure of the Dragonsnakes",
+  "k": "comic",
+  "published": "2010-02",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "3 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Luke Skywalker and the Treasure of the Dragonsnakes' in every field: no match; short one-shot or strip, may be collected under an omnibus or anthology not named in the catalogue",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "The Will of Darth Vader",
+  "k": "comic",
+  "published": "2010-07",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "3 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'The Will of Darth Vader' in every field: no match; short one-shot or strip, may be collected under an omnibus or anthology not named in the catalogue",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "A Valentine Story",
+  "k": "comic",
+  "published": "2003-02",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "3 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'A Valentine Story' in every field: no match; short one-shot or strip, may be collected under an omnibus or anthology not named in the catalogue",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Tales from Mos Eisley (comic one-shot)",
+  "k": "comic",
+  "published": "1996-03",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "3 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Tales from Mos Eisley' in every field: no match; short one-shot or strip, may be collected under an omnibus or anthology not named in the catalogue",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Battle of the Bounty Hunters",
+  "k": "comic",
+  "published": "1996-07",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "3 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Battle of the Bounty Hunters' in every field: no match; short one-shot or strip, may be collected under an omnibus or anthology not named in the catalogue",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "The Jabba Tape",
+  "k": "comic",
+  "published": "1998-12",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "4 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'The Jabba Tape' in every field: no match; short one-shot or strip, may be collected under an omnibus or anthology not named in the catalogue",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Shadow Stalker",
+  "k": "comic",
+  "published": "1997",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "0 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Shadow Stalker' in every field: no match; short one-shot or strip, may be collected under an omnibus or anthology not named in the catalogue",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Rookies",
+  "k": "comic",
+  "published": "2006-02 to 2006-10",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "0 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Rookies' in every field: no match; short one-shot or strip, may be collected under an omnibus or anthology not named in the catalogue",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Evasive Action",
+  "k": "comic",
+  "published": "2004-10 to 2006-11",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "19–18 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Evasive Action' in every field: no match; short one-shot or strip, may be collected under an omnibus or anthology not named in the catalogue",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Tag & Bink (comics)",
+  "k": "comic",
+  "published": "",
+  "author": "Kevin Rubio",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Tag' in every field: no match for Tag & Bink (parody)",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "The Clone Wars (webcomics)",
+  "k": "comic",
+  "published": "2008-10-02 to 2011-04",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": "22 BBY",
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'webcomic' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Star Wars 3-D",
+  "k": "comic",
+  "published": "1987-12 to 1988 (Fall)",
+  "author": "Len Wein, John Stephenson",
+  "publisher": "Blackthorne",
+  "y": "0 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i '3-D' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Rebel Assault",
+  "k": "game",
+  "published": "1993",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Rebel Assault' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Rebel Assault II: The Hidden Empire",
+  "k": "game",
+  "published": "1995",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Rebel Assault' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Jedi Knight: Mysteries of the Sith",
+  "k": "game",
+  "published": "1998",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Mysteries' in every field: no match",
+  "related": "Jedi Knight: Dark Forces II (expansion)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Starfighter",
+  "k": "game",
+  "published": "2001",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Starfighter (only Jedi Starfighter and Adumar match)' in every field: no match",
+  "related": "Star Wars: Jedi Starfighter (sequel)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Masters of Teräs Käsi",
+  "k": "game",
+  "published": "1997",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Ter.s K.si' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Force Commander",
+  "k": "game",
+  "published": "2000",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Force Commander' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Episode I: Battle for Naboo",
+  "k": "game",
+  "published": "2000",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Battle for Naboo' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Episode I: Jedi Power Battles",
+  "k": "game",
+  "published": "2000",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Jedi Power' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Obi-Wan",
+  "k": "game",
+  "published": "2001",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'game titled Obi-Wan' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Lethal Alliance",
+  "k": "game",
+  "published": "2006",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Lethal Alliance' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Clone Wars: Republic Heroes",
+  "k": "game",
+  "published": "2009",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Republic Heroes' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Clone Wars: Jedi Alliance",
+  "k": "game",
+  "published": "2008",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Jedi Alliance' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Clone Wars: Lightsaber Duels",
+  "k": "game",
+  "published": "2008",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Lightsaber Duels' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Clone Wars Adventures (online game)",
+  "k": "game",
+  "published": "2010",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Clone Wars Adventures (matches only the comic line, whose note excludes this game)' in every field: no match",
+  "related": "Clone Wars Adventures (comic)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Battlefront: Renegade Squadron",
+  "k": "game",
+  "published": "2007",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Renegade Squadron' in every field: no match",
+  "related": "Star Wars: Battlefront II",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Battlefront: Elite Squadron",
+  "k": "game",
+  "published": "2009",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Elite Squadron' in every field: no match",
+  "related": "Star Wars: Battlefront II",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Empire at War: Forces of Corruption",
+  "k": "game",
+  "published": "2006",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Forces of Corruption' in every field: no match",
+  "related": "Star Wars: Empire at War (expansion)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Racer Revenge",
+  "k": "game",
+  "published": "2002",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Racer Revenge' in every field: no match",
+  "related": "Star Wars: Episode I Racer",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Demolition",
+  "k": "game",
+  "published": "2000",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Demolition' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "low"
+ },
+ {
+  "t": "Yoda Stories",
+  "k": "game",
+  "published": "1997",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Yoda Stories' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "The New Droid Army",
+  "k": "game",
+  "published": "2002",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Droid Army' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Flight of the Falcon",
+  "k": "game",
+  "published": "2003",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Flight of the Falcon' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Trilogy: Apprentice of the Force",
+  "k": "game",
+  "published": "2004",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Apprentice of the Force' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Episode I: Obi-Wan’s Adventures",
+  "k": "game",
+  "published": "2000",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Obi-Wan.s Adventures' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Episode II: Attack of the Clones (GBA game)",
+  "k": "game",
+  "published": "2002",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'game of Episode II (only film and novelization match)' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Episode III: Revenge of the Sith (game)",
+  "k": "game",
+  "published": "2005",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'game of Episode III (only film and novelization match)' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Episode I: The Phantom Menace (game)",
+  "k": "game",
+  "published": "1999",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'game of Episode I (only film and novelization match)' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "The Star Wars Holiday Special",
+  "k": "tv",
+  "published": "1978-11-17",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Holiday' in every field: no match. Legends/canon status unclear: the source says it was treated as secondary canon 1978–2014 and does not classify it as Legends",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Holiday_Special"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "The Clone Wars: Decide Your Destiny (The Way of the Jedi; The Lost Legion; Tethan Battle Adventure)",
+  "k": "novel",
+  "published": "2008-10 to 2010-01",
+  "author": "Jake T. Forbes; Tracey West; Sue Behrent",
+  "publisher": "",
+  "y": null,
+  "era": "Rise of the Empire",
+  "why_missing": "grep -i 'Decide Your Destiny' in every field: no match; none of the three titles",
+  "related": null,
+  "sources": [
+   "https://www.fictiondb.com/series/star-wars-the-clone-wars-decide-your-destiny~24272.htm"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Star Wars Missions (20 books)",
+  "k": "novel",
+  "published": "1997-09 onward",
+  "author": "Ryder Windham, Dave Wolverton",
+  "publisher": "Scholastic",
+  "y": "0 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Missions' in every field: no match (only 'Mission from Mount Yoda' and similar). Format (gamebook or linear) not confirmed; only book 1 title seen: Assault on Yavin Four",
+  "related": null,
+  "sources": [
+   "https://starwars.archivum.wiki/article/Star_Wars_Missions"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Science Adventures (Emergency in Escape Pod Four; Journey Across Planet X)",
+  "k": "novel",
+  "published": "1999-02",
+  "author": "Jude Watson, K.D. Burkett",
+  "publisher": "",
+  "y": "0 ABY",
+  "era": "Rebellion",
+  "why_missing": "grep -i 'Escape Pod' in every field: no match; grep -i 'Planet X' in every field: no match. One Wikipedia summary calls these storybooks, which would put them out of scope",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Science_Adventures"
+  ],
+  "confidence": "low"
+ },
+ {
+  "t": "Film adaptation comics (Special Edition A New Hope 1997; Episodes I–III 1999–2005)",
+  "k": "comic",
+  "published": "1997–2005",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": null,
+  "era": null,
+  "why_missing": "no comic adaptation rows",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Novel and game adaptation comics (Heir to the Empire, Dark Force Rising, The Last Command, Splinter of the Mind’s Eye, Shadows of the Empire, The Force Unleashed I–II)",
+  "k": "comic",
+  "published": "1995–2010",
+  "author": "",
+  "publisher": "Dark Horse",
+  "y": null,
+  "era": null,
+  "why_missing": "only the novels and games are held. Shadows of the Empire comic is covered by the note on the novel row",
+  "related": "Held novel/game rows",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Original trilogy and Episode I manga",
+  "k": "comic",
+  "published": "",
+  "author": "Kia Asamiya, Hisao Tamaki, Toshiki Kudo, Shin-ichi Hiromoto",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'manga' in every field: no match",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "low"
+ },
+ {
+  "t": "LEGO Star Wars games (I, II, Complete Saga, III)",
+  "k": "game",
+  "published": "2005–2011",
+  "author": "",
+  "publisher": "",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i 'Lego' in every field: no match (parody, probably a scope decision for the owner)",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "confidence": "low"
+ }
+]

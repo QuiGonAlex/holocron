@@ -1,0 +1,888 @@
+[
+ {
+  "t": "Maul — Shadow Lord",
+  "k": "tv",
+  "published": "2026-04-06 to 2026-05-04 (season 1)",
+  "author": "not stated in fetched source",
+  "publisher": "Disney+",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Shadow Lord\", \"Maul\" (only the two Darth Maul comics) in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_television_series",
+   "https://www.laughingplace.com/disney-entertainment/star-wars-everything-coming-2026-lucasfilm/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Star Wars Zero Company",
+  "k": "game",
+  "published": "2026-08-27",
+  "author": "Bit Reactor (with Respawn)",
+  "publisher": "Electronic Arts",
+  "y": "19 BBY",
+  "era": "Fall of the Jedi",
+  "why_missing": "grep -i for \"Zero Company\" in catalogue.txt: no matching entry; canon status not stated on the pages fetched",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Zero_Company",
+   "https://www.laughingplace.com/disney-entertainment/star-wars-everything-coming-2026-lucasfilm/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Star Wars (2020)",
+  "k": "comic",
+  "published": "Jan 2020 to Sep 2024, #1-50",
+  "author": "Charles Soule",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "No row for Soule's volume; \"Star Wars (20..)\" series rows are all 2015 arcs",
+  "related": "Star Wars (2015) arc rows (different volume); War of the Bounty Hunters row",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Darth Vader (2015)",
+  "k": "comic",
+  "published": "Feb 2015 to Oct 2016, #1-25",
+  "author": "Kieron Gillen",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Darth Vader\" in catalogue.txt: no matching entry; the only series row is noted 2017-18",
+  "related": "Darth Vader (Marvel 2017-18); Vader Down",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Darth Vader (2020)",
+  "k": "comic",
+  "published": "Feb 2020 to Sep 2024, #1-50",
+  "author": "Greg Pak (per comic list)",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Darth Vader\" in catalogue.txt: no matching entry; the only series row is noted 2017-18",
+  "related": "Darth Vader (Marvel 2017-18)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Star Wars (2025)",
+  "k": "comic",
+  "published": "May 2025 onward",
+  "author": "Alex Segura",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "No row by series, note or author",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.laughingplace.com/disney-entertainment/star-wars-everything-coming-2026-lucasfilm/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Master of Evil",
+  "k": "novel",
+  "published": "2025-11-11",
+  "author": "Adam Christopher",
+  "publisher": "not stated in fetched source",
+  "y": "19 BBY",
+  "era": "Reign of the Empire",
+  "why_missing": "grep -i for \"Master of Evil\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Sanctuary",
+  "k": "novel",
+  "published": "2025-08-05",
+  "author": "Lamar Giles",
+  "publisher": "not stated in fetched source",
+  "y": "18 BBY",
+  "era": "Reign of the Empire",
+  "why_missing": "grep -i for \"Sanctuary\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Star Wars Outlaws: Low Red Moon",
+  "k": "novel",
+  "published": "2026-02-03",
+  "author": "Mike Chen",
+  "publisher": "Random House Worlds",
+  "y": "19–10 BBY",
+  "era": "Reign of the Empire",
+  "why_missing": "grep -i for \"Low Red Moon\" in catalogue.txt: no matching entry",
+  "related": "Star Wars Outlaws (game)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.laughingplace.com/disney-entertainment/star-wars-everything-coming-2026-lucasfilm/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The High Republic: Tempest Breaker",
+  "k": "novel",
+  "published": "2025-05-13",
+  "author": "Cavan Scott",
+  "publisher": "not stated in fetched source",
+  "y": "228 BBY",
+  "era": "The High Republic",
+  "why_missing": "grep -i for \"Tempest Breaker\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The High Republic: Into the Light",
+  "k": "novel",
+  "published": "2025-04-01",
+  "author": "Claudia Gray",
+  "publisher": "not stated in fetched source",
+  "y": "228 BBY",
+  "era": "The High Republic",
+  "why_missing": "grep -i for \"Into the Light\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The High Republic: A Valiant Vow",
+  "k": "novel",
+  "published": "2025-05-06",
+  "author": "Justina Ireland",
+  "publisher": "not stated in fetched source",
+  "y": "228 BBY",
+  "era": "The High Republic",
+  "why_missing": "grep -i for \"A Valiant Vow\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The High Republic: The Crystal Crown",
+  "k": "novel",
+  "published": "2025-07-29",
+  "author": "Tessa Gratton",
+  "publisher": "not stated in fetched source",
+  "y": "136 BBY",
+  "era": "The High Republic",
+  "why_missing": "grep -i for \"The Crystal Crown\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The High Republic: Beware the Nameless",
+  "k": "novel",
+  "published": "2024-08-27",
+  "author": "Zoraida Córdova",
+  "publisher": "not stated in fetched source",
+  "y": "228 BBY",
+  "era": "The High Republic",
+  "why_missing": "grep -i for \"Beware the Nameless\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The High Republic: Tears of the Nameless",
+  "k": "novel",
+  "published": "2024-09-24",
+  "author": "George Mann",
+  "publisher": "not stated in fetched source",
+  "y": "228 BBY",
+  "era": "The High Republic",
+  "why_missing": "grep -i for \"Tears of the Nameless\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Doctor Aphra (audio drama)",
+  "k": "novel",
+  "published": "2021",
+  "author": "not stated in fetched source",
+  "publisher": "not stated in fetched source",
+  "y": null,
+  "era": null,
+  "why_missing": "Only \"Doctor Aphra\" row is kind comic; no audio drama row. Listed among adult books on Wikipedia",
+  "related": "Doctor Aphra (comic)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Doctor Aphra: Chaos Agent",
+  "k": "comic",
+  "published": "Jun 2025 onward",
+  "author": "Cherish Chen",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "No \"Chaos Agent\" row; could be folded into the series-level Doctor Aphra row",
+  "related": "Doctor Aphra",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Legacy of Vader",
+  "k": "comic",
+  "published": "Feb 2025 onward",
+  "author": "Charles Soule",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Legacy of Vader\" in catalogue.txt: no matching entry",
+  "related": "The Rise of Kylo Ren",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://www.laughingplace.com/disney-entertainment/star-wars-everything-coming-2026-lucasfilm/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Jedi Knights",
+  "k": "comic",
+  "published": "Mar 2025 onward",
+  "author": "Marc Guggenheim",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Jedi Knights\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Yoda",
+  "k": "comic",
+  "published": "Nov 2022 to Aug 2023, #1-10",
+  "author": "Cavan Scott, Jody Houser, Marc Guggenheim",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep \"Yoda\": only the Yoda's Secret War arc",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Obi-Wan",
+  "k": "comic",
+  "published": "May to Sep 2022, #1-5",
+  "author": "Christopher Cantwell",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep \"Obi-Wan\": only Obi-Wan & Anakin and the TV series",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The High Republic: Trail of Shadows",
+  "k": "comic",
+  "published": "2021-2022",
+  "author": "Daniel José Older",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"The High Republic: Trail of Shadows\" in catalogue.txt: no matching entry",
+  "related": "The High Republic (Marvel comic)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The High Republic: The Blade",
+  "k": "comic",
+  "published": "2022-2023",
+  "author": "Charles Soule",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep \"Blade\": only Rise of the Red Blade",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The High Republic: Eye of the Storm",
+  "k": "comic",
+  "published": "2022",
+  "author": "Charles Soule",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"The High Republic: Eye of the Storm\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The High Republic: Fear of the Jedi",
+  "k": "comic",
+  "published": "2025",
+  "author": "Cavan Scott",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"The High Republic: Fear of the Jedi\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Jedi of the Republic — Mace Windu",
+  "k": "comic",
+  "published": "Aug to Dec 2017, #1-5",
+  "author": "not stated in fetched source",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "The \"Mace Windu\" row is the 2024 miniseries and its note says it is distinct from this one",
+  "related": "Mace Windu (2024 row)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Target Vader",
+  "k": "comic",
+  "published": "Jul to Dec 2019, #1-6",
+  "author": "Robbie Thompson",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Target Vader\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Vader: Dark Visions",
+  "k": "comic",
+  "published": "Mar to Jun 2019, #1-5",
+  "author": "not stated in fetched source",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Vader: Dark Visions\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Star Wars: TIE Fighter",
+  "k": "comic",
+  "published": "Apr to Aug 2019, #1-5",
+  "author": "not stated in fetched source",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"TIE Fighter\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Jedi: Fallen Order — Dark Temple",
+  "k": "comic",
+  "published": "Sep to Dec 2019, #1-5",
+  "author": "not stated in fetched source",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Dark Temple\" in catalogue.txt: no matching entry",
+  "related": "Jedi: Fallen Order (game)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Allegiance",
+  "k": "comic",
+  "published": "Oct 2019, #1-4",
+  "author": "not stated in fetched source",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Allegiance\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Han Solo: Imperial Cadet",
+  "k": "comic",
+  "published": "Nov 2018 to Mar 2019, #1-5",
+  "author": "not stated in fetched source",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Imperial Cadet\" in catalogue.txt: no matching entry",
+  "related": "Marvel character miniseries (lists only the 2016 Han Solo)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Lando: Double or Nothing",
+  "k": "comic",
+  "published": "May to Sep 2018, #1-5",
+  "author": "not stated in fetched source",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Lando\" in catalogue.txt: no matching entry; the catch-all row synopsis names only the 2015 Lando",
+  "related": "Marvel character miniseries (lists only the 2015 Lando)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Han Solo and Chewbacca",
+  "k": "comic",
+  "published": "Mar 2022 to Mar 2023, #1-10",
+  "author": "not stated in fetched source",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Chewbacca\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Captain Phasma",
+  "k": "comic",
+  "published": "Sep to Oct 2017, #1-4",
+  "author": "not stated in fetched source",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep \"Phasma\": only the novel",
+  "related": "Phasma (novel)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Sana Starros: Family Matters",
+  "k": "comic",
+  "published": "Feb to Jun 2023, #1-5",
+  "author": "Justina Ireland",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Sana\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Jango Fett: Trail of Lost Hope",
+  "k": "comic",
+  "published": "Mar to Jun 2024, #1-4",
+  "author": "Ethan Sacks",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Jango\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Inquisitors",
+  "k": "comic",
+  "published": "Jul to Oct 2024, #1-4",
+  "author": "Rodney Barnes",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep \"Inquisitor\": only the novel Rise of the Red Blade",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Ewoks",
+  "k": "comic",
+  "published": "Oct 2024 to Jan 2025, #1-4",
+  "author": "Steve Orlando",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Ewoks\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Battle of Jakku (three miniseries)",
+  "k": "comic",
+  "published": "Oct 2024 to Jan 2025, 12 issues",
+  "author": "Alex Segura",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Jakku\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Darth Maul: Black, White & Red",
+  "k": "comic",
+  "published": "2024",
+  "author": "Benjamin Percy",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep \"Maul\": only Darth Maul (2017) and Son of Dathomir",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Shadow of Maul",
+  "k": "comic",
+  "published": "from 2026-03-04, five issues",
+  "author": "Benjamin Percy",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Shadow of Maul\" in catalogue.txt: no matching entry",
+  "related": "Maul — Shadow Lord (also missing)",
+  "sources": [
+   "https://www.laughingplace.com/disney-entertainment/star-wars-everything-coming-2026-lucasfilm/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Han Solo: Hunt for the Falcon",
+  "k": "comic",
+  "published": "2026",
+  "author": "Rodney Barnes",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Falcon\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://www.laughingplace.com/disney-entertainment/star-wars-everything-coming-2026-lucasfilm/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Grievous",
+  "k": "comic",
+  "published": "2026-03-17",
+  "author": "Michael Moreci",
+  "publisher": "Dark Horse",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Grievous\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://www.laughingplace.com/disney-entertainment/star-wars-everything-coming-2026-lucasfilm/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Hyperspace Stories",
+  "k": "comic",
+  "published": "2022-2023 onward, several arcs (incl. Tides of Terror, 2026)",
+  "author": "Cecil Castellucci, Amanda Deibert, Michael Moreci and others",
+  "publisher": "Dark Horse",
+  "y": null,
+  "era": null,
+  "why_missing": "Only the Rogue Agents arc is held",
+  "related": "The Bad Batch: Rogue Agents (one Hyperspace Stories arc, held)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.laughingplace.com/disney-entertainment/star-wars-everything-coming-2026-lucasfilm/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The High Republic Adventures: Pathfinders",
+  "k": "comic",
+  "published": "from 2026-03-11",
+  "author": "George Mann",
+  "publisher": "Dark Horse",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"The High Republic Adventures: Pathfinders\" in catalogue.txt: no matching entry",
+  "related": "The High Republic Adventures (row is noted IDW)",
+  "sources": [
+   "https://www.laughingplace.com/disney-entertainment/star-wars-everything-coming-2026-lucasfilm/"
+  ],
+  "confidence": "low"
+ },
+ {
+  "t": "Jar Jar (one-shot)",
+  "k": "comic",
+  "published": "2026-02-11",
+  "author": "Marc Guggenheim, Ahmed Best",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Jar Jar\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://www.laughingplace.com/disney-entertainment/star-wars-everything-coming-2026-lucasfilm/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Krrsantan: Star Wars Tales (one-shot)",
+  "k": "comic",
+  "published": "Jun 2022",
+  "author": "not stated in fetched source",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Krrsantan\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Movie tie-in one-shots: C-3PO; Cassian & K-2SO; The Last Jedi: Storms of Crait; The Last Jedi: DJ; Beckett",
+  "k": "comic",
+  "published": "2016-2018",
+  "author": "not stated in fetched source",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"C-3PO\", \"Cassian\", \"Crait\", \"Beckett\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Empire Ascendant (one-shot)",
+  "k": "comic",
+  "published": "Dec 2019",
+  "author": "Soule, Pak, Spurrier, Sacks",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Empire Ascendant\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Thrawn (comic) and Thrawn: Alliances (comic)",
+  "k": "comic",
+  "published": "Feb-Jul 2018; Jan-Apr 2024",
+  "author": "Jody Houser (Alliances); Timothy Zahn co-credited",
+  "publisher": "Marvel",
+  "y": null,
+  "era": null,
+  "why_missing": "No comic rows. Novel adaptations; may be judged out of scope like film adaptations",
+  "related": "Thrawn and Thrawn: Alliances novels",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "confidence": "low"
+ },
+ {
+  "t": "Lando's Luck",
+  "k": "novel",
+  "published": "2018-10-02",
+  "author": "Justina Ireland",
+  "publisher": "not stated in fetched source",
+  "y": "11 BBY",
+  "era": "Reign of the Empire",
+  "why_missing": "grep -i for \"Lando's Luck\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Pirate's Price",
+  "k": "novel",
+  "published": "2019-01-08",
+  "author": "Lou Anders",
+  "publisher": "not stated in fetched source",
+  "y": "34 ABY",
+  "era": "Rise of the First Order",
+  "why_missing": "grep -i for \"Pirate's Price\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The Mighty Chewbacca in the Forest of Fear!",
+  "k": "novel",
+  "published": "2018-05-25",
+  "author": "Tom Angleberger",
+  "publisher": "not stated in fetched source",
+  "y": "1 BBY",
+  "era": "Age of Rebellion",
+  "why_missing": "grep -i for \"The Mighty Chewbacca in the Forest of Fear!\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "Choose Your Destiny (four books: Han & Chewie; Obi-Wan and Anakin; Luke & Leia; Finn & Poe)",
+  "k": "novel",
+  "published": "2018-04-17 to 2019-10-04",
+  "author": "Cavan Scott",
+  "publisher": "not stated in fetched source",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Choose Your\", \"Destiny\" in catalogue.txt: no matching entry; interactive young-reader books, may count as early readers. Years run 26 BBY to 34 ABY, one per book",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "low"
+ },
+ {
+  "t": "Stories of Jedi and Sith",
+  "k": "novel",
+  "published": "June 2022",
+  "author": "various",
+  "publisher": "Disney-Lucasfilm Press",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Stories of Jedi and Sith\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "high"
+ },
+ {
+  "t": "The High Republic: Starlight Stories",
+  "k": "novel",
+  "published": "2022",
+  "author": "various (Star Wars Insider)",
+  "publisher": "not stated in fetched source",
+  "y": null,
+  "era": null,
+  "why_missing": "grep \"Starlight\": only The Battle for Starlight and Shadows of Starlight; confirm it is not folded into Tales of Light and Life",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "t": "Tales from a Galaxy Far, Far Away: Aliens",
+  "k": "novel",
+  "published": "2015",
+  "author": "not stated in fetched source",
+  "publisher": "not stated in fetched source",
+  "y": null,
+  "era": null,
+  "why_missing": "grep -i for \"Far Away\" in catalogue.txt: no matching entry",
+  "related": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "confidence": "medium"
+ }
+]
