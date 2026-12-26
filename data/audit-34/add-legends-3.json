@@ -31,15 +31,14 @@
   ],
   "evidence": "y: 'set in the year 10 ABY, six years after the events of' Return of the Jedi. syn, n: same page. Expansion status: input.json.",
   "audio_evidence": "na",
-  "confidence": "high",
-  "series": "Jedi Knight"
+  "confidence": "high"
  },
  {
   "id": "starfighter-game",
   "cont": "legends",
   "era": "Rise of the Empire",
   "y": "32 BBY",
-  "t": "Starfighter",
+  "t": "Starfighter (2001 game)",
   "k": "game",
   "audio": "na",
   "syn": "As the Trade Federation moves against Naboo, rookie pilot Rhys Dallows, mercenary Vana Sage and the pirate Nym are drawn into a shared guerrilla war against its droid forces.",
@@ -108,7 +107,7 @@
   "cont": "legends",
   "era": "Rise of the Empire",
   "y": "c. 32 BBY",
-  "t": "Obi-Wan",
+  "t": "Obi-Wan (2001 game)",
   "k": "game",
   "audio": "na",
   "syn": "Obi-Wan Kenobi confronts a Black Heth plot on Coruscant and trouble at a cortosis mine on Obredaan before the Trade Federation's invasion of Naboo draws him into a larger fight.",

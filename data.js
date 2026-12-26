@@ -904,6 +904,33 @@ window.SWDATA = {
        "n": "Game (1999) — no source states an in-universe year for the game itself; it is filed with the Boonta Eve Classic of The Phantom Menace, which it depicts"
       },
       {
+       "id": "starfighter-2001-game",
+       "y": "32 BBY",
+       "t": "Starfighter (2001 game)",
+       "k": "game",
+       "audio": "na",
+       "syn": "As the Trade Federation moves against Naboo, rookie pilot Rhys Dallows, mercenary Vana Sage and the pirate Nym are drawn into a shared guerrilla war against its droid forces.",
+       "n": "Game (2001) — LucasArts; PlayStation 2, Xbox, Windows, arcade, PlayStation 3"
+      },
+      {
+       "id": "episode-i-battle-for-naboo",
+       "y": "32 BBY",
+       "t": "Episode I: Battle for Naboo",
+       "k": "game",
+       "audio": "na",
+       "syn": "When the Trade Federation invades, Lieutenant Gavyn Sykes of Naboo's security forces joins the resistance, clashing with Borvo the Hutt on the way to retaking Theed.",
+       "n": "Game (2000) — Factor 5 and LucasArts; published by LucasArts, THQ in Europe on N64; Nintendo 64, Windows (2001)"
+      },
+      {
+       "id": "obi-wan-2001-game",
+       "y": "c. 32 BBY",
+       "t": "Obi-Wan (2001 game)",
+       "k": "game",
+       "audio": "na",
+       "syn": "Obi-Wan Kenobi confronts a Black Heth plot on Coruscant and trouble at a cortosis mine on Obredaan before the Trade Federation's invasion of Naboo draws him into a larger fight.",
+       "n": "Game (2001) — LucasArts; Xbox"
+      },
+      {
        "id": "rogue-planet",
        "y": "29 BBY",
        "t": "Rogue Planet",
@@ -1342,6 +1369,15 @@ window.SWDATA = {
        "n": "Dark Horse one-shot (July 2004) — Jeremy Barlow and Hoon, not Ostrander and Duursema like the other four. Wookieepedia contradicts itself on the year: the issue's own infobox says 22 BBY, its Battle of Thustra article says 21 BBY; filed on the issue's own page"
       },
       {
+       "id": "the-new-droid-army",
+       "y": "22 BBY",
+       "t": "The New Droid Army",
+       "k": "game",
+       "audio": "na",
+       "syn": "Anakin Skywalker follows rumors that the Separatists are building a droid lightsabers cannot harm, a trail that runs through Tatooine, Coruscant and Metalorn.",
+       "n": "Game (2002), by Helixe, published by THQ for Game Boy Advance"
+      },
+      {
        "id": "shatterpoint",
        "y": "21.5 BBY",
        "t": "Shatterpoint",
@@ -1736,6 +1772,33 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Digest-sized side stories to the animated series. In the first, Shipyards of Doom, new Padawan Ahsoka joins a plan of Anakin and Obi-Wan; later ones include Crash Course and The Sith Hunters.",
        "n": "Dark Horse graphic novellas (2008–2013), 11 volumes, by writers including Henry Gilroy, John Ostrander, Jeremy Barlow and Justin Aclin"
+      },
+      {
+       "id": "the-clone-wars-republic-heroes",
+       "y": "22–19 BBY",
+       "t": "The Clone Wars: Republic Heroes",
+       "k": "game",
+       "audio": "na",
+       "syn": "The Separatists recruit the Skakoan scientist Kul Teska to build a superweapon, and Jedi and clone troopers set out to stop him, with Dooku, Ventress and Cad Bane in the way.",
+       "n": "Game (2009), by Krome Studios (DS version by LucasArts Singapore), published by LucasArts for Windows, Xbox 360, PS3, Wii, PSP, PS2 and Nintendo DS. Set during the Clone Wars; no exact year is stated"
+      },
+      {
+       "id": "the-clone-wars-jedi-alliance",
+       "y": "22–19 BBY",
+       "t": "The Clone Wars: Jedi Alliance",
+       "k": "game",
+       "audio": "na",
+       "syn": "When Nightsisters attack Luminara Unduli's ship and its cargo of kyber crystals, Anakin and Ahsoka trace a plot linking them to Count Dooku and a Separatist mining operation.",
+       "n": "Game (2008), by LucasArts Singapore, published by LucasArts for Nintendo DS. Set during the Clone Wars; no exact year is stated"
+      },
+      {
+       "id": "the-clone-wars-lightsaber-duels",
+       "y": "22–19 BBY",
+       "t": "The Clone Wars: Lightsaber Duels",
+       "k": "game",
+       "audio": "na",
+       "syn": "The campaign follows duels from the Clone Wars film and first-season episodes, then adds a new mission: Anakin slips into a factory to destroy EG-5, a droid built to hunt Jedi.",
+       "n": "Game (2008), by Krome Studios, published by LucasArts for Wii. Set during the Clone Wars; no exact year is stated"
       },
       {
        "id": "the-desperate-mission",
@@ -2239,6 +2302,24 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Jabba and two rival Hutts bet on whose hired crew can seize a statue carved from a huge gem, drawing Han Solo, Lando Calrissian and Boba Fett into a race full of double-crosses.",
        "n": "Dark Horse series (2000–01), by Mike Kennedy"
+      },
+      {
+       "id": "lethal-alliance",
+       "y": "1 BBY",
+       "t": "Lethal Alliance",
+       "k": "game",
+       "audio": "na",
+       "syn": "Twi'lek mercenary Rianna Saren, helped by the droid Zeeo, wages her own fight against the Empire, taking jobs that lead from Coruscant to Alderaan, Mustafar and Tatooine.",
+       "n": "Game (2006), by Ubisoft Montreal (PSP) and Ubisoft Casablanca (DS), published by Ubisoft for PlayStation Portable and Nintendo DS"
+      },
+      {
+       "id": "battlefront-elite-squadron",
+       "y": "19 BBY–12 ABY",
+       "t": "Battlefront: Elite Squadron",
+       "k": "game",
+       "audio": "na",
+       "syn": "X2, a clone trooper bred from a Jedi's DNA, serves in the Clone Wars under General Ferroda, breaks with the army after Order 66 and ends up fighting alongside the Rebels.",
+       "n": "Game (2009), by Rebellion Developments (PSP) and n-Space (DS), published by LucasArts for PlayStation Portable and Nintendo DS"
       }
      ]
     },
@@ -2633,6 +2714,15 @@ window.SWDATA = {
        "n": "Blackthorne 3-D series (1987–88), three issues, by Len Wein and John Stephenson"
       },
       {
+       "id": "empire-at-war-forces-of-corruption",
+       "y": "0 BBY",
+       "t": "Empire at War: Forces of Corruption",
+       "k": "game",
+       "audio": "na",
+       "syn": "Crime lord Tyber Zann is broken out of Kessel and rebuilds his Zann Consortium, chasing a Sith artifact while crossing Jabba, Black Sun and the Empire.",
+       "n": "Expansion (2006) to Star Wars: Empire at War, by Petroglyph, published by LucasArts for Windows"
+      },
+      {
        "id": "spore",
        "y": "1 ABY",
        "t": "Spore",
@@ -2854,6 +2944,24 @@ window.SWDATA = {
        "n": "Dark Horse digest-size graphic novel (2010), by Tom Taylor"
       },
       {
+       "id": "rebel-assault",
+       "y": "0–3 ABY",
+       "t": "Rebel Assault",
+       "k": "game",
+       "audio": "na",
+       "syn": "A young pilot known as Rookie One trains with the Rebel Alliance, takes on the Star Destroyer Devastator, and fights through the campaigns against the Death Star and on Hoth.",
+       "n": "Game (1993) — LucasArts; MS-DOS, Sega CD, Mac OS, 3DO"
+      },
+      {
+       "id": "masters-of-ter-s-k-si",
+       "y": "0–3 ABY",
+       "t": "Masters of Teräs Käsi",
+       "k": "game",
+       "audio": "na",
+       "syn": "Reeling from the loss of the Death Star, the Emperor hires the assassin Arden Lyn, a student of the Teräs Käsi fighting art, to eliminate the leaders of the Rebel Alliance.",
+       "n": "Game (1997) — LucasArts; PlayStation. Sources disagree on the setting: this range, or during The Empire Strikes Back and Return of the Jedi"
+      },
+      {
        "id": "shadows-of-the-empire",
        "y": "3.5 ABY",
        "t": "Shadows of the Empire",
@@ -3039,6 +3147,24 @@ window.SWDATA = {
        "audio": "na",
        "syn": "With Xizor destroyed, Guri, the human replica droid who served as his assassin, searches for traces of her own humanity, starting with the droid programmer Massad Thrumble.",
        "n": "Dark Horse miniseries (1998), five issues, by Steve Perry and Ron Randall"
+      },
+      {
+       "id": "force-commander",
+       "y": "0–4 ABY",
+       "t": "Force Commander",
+       "k": "game",
+       "audio": "na",
+       "syn": "Young Imperial officer Brenn Tantor rises from stormtrooper to commander during the Galactic Civil War, until what his brother uncovers about their father's death tests his loyalty.",
+       "n": "Game (2000) — LucasArts and Ronin Entertainment; Windows"
+      },
+      {
+       "id": "battlefront-renegade-squadron",
+       "y": "0–4 ABY",
+       "t": "Battlefront: Renegade Squadron",
+       "k": "game",
+       "audio": "na",
+       "syn": "Col Serra's Renegade Squadron, a covert Rebel unit that Han Solo puts together, runs missions through the Galactic Civil War from before Yavin to the Battle of Endor.",
+       "n": "Game (2007), by Rebellion Developments, published by LucasArts for PlayStation Portable"
       },
       {
        "id": "x-wing-rogue-squadron-comic",
@@ -3374,6 +3500,15 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Luke forms Rogue Squadron six months after Yavin and flies it through Barkhesh, Kessel, Thyferra and Mon Calamari — a decade, not a campaign season.",
        "n": "Game (1998). The last mission is the Battle of Calamari from the Dark Empire era, six years after Endor, which is why the span runs to 10 ABY"
+      },
+      {
+       "id": "jedi-knight-mysteries-of-the-sith",
+       "y": "10 ABY",
+       "t": "Jedi Knight: Mysteries of the Sith",
+       "k": "game",
+       "audio": "na",
+       "syn": "Kyle Katarn and his student Mara Jade fight Imperial forces for the New Republic. When Katarn goes missing while investigating a Sith temple on Dromund Kaas, Jade follows him.",
+       "n": "Game (1998) — LucasArts; Windows. Expansion to Jedi Knight: Dark Forces II"
       },
       {
        "id": "empire-s-end",
