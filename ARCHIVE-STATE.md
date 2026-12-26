@@ -34,7 +34,7 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
   verified, but audit-24 re-audited 306 of those records adversarially and
   found 33 defects — read `v:1` as "a reviewer signed it off", not "true". Anaxes is a deliberate continuity split: canon at
   R-7/Outer Rim, legends at L-9/Core (`mapg` marks the override).
-- `sources.js` — **230 sourcebooks across 11 lines**, outside the timeline by
+- `sources.js` — **230 sourcebooks across 12 lines**, outside the timeline by
   design.
 - `quizzes.js` — 354 banks, 3,540 questions. Longest-choice exploit scores
   24.0% (chance 25); 296 sibling-answer stem leaks measured, not gated.

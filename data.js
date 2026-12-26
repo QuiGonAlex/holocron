@@ -25,7 +25,7 @@ window.SWDATA = {
        "series": "Dawn of the Jedi",
        "k": "comic",
        "audio": "na",
-       "syn": "On the planet Tython, the Je'daii Order keeps a careful balance between light and dark — until the crash-landing of Xesh, a Force Hound of the Rakatan Infinite Empire wielding a dark-side Forcesaber, shatters that equilibrium and draws the galaxy's first conquerors toward the Jedi's cradle.",
+       "syn": "On Tython, the Je'daii Order keeps a balance between light and dark until the crash-landing of Xesh, a Force Hound of the Rakatan Infinite Empire wielding a dark-side Forcesaber, shatters that equilibrium.",
        "sn": 1,
        "st": 3,
        "qid": "forcestorm"
@@ -37,7 +37,7 @@ window.SWDATA = {
        "series": "Dawn of the Jedi",
        "k": "comic",
        "audio": "na",
-       "syn": "Exiled to the dark moon Bogan, the mad Je'daii Daegen Lok allies with Xesh to forge Forcesabers and pursue his vision of conquest, while Je'daii Rangers hunt the pair and Xesh's former Rakatan masters send a killer of their own.",
+       "syn": "Exiled to the dark moon Bogan, the mad Je'daii Daegen Lok allies with Xesh to forge Forcesabers and pursue conquest, while Je'daii Rangers hunt the pair and Xesh's former Rakatan masters send a killer.",
        "sn": 2,
        "st": 3,
        "qid": "prisonerbogan"
@@ -57,7 +57,7 @@ window.SWDATA = {
        "series": "Dawn of the Jedi",
        "k": "comic",
        "audio": "na",
-       "syn": "A year later the Rakatan Infinite Empire invades the Tython system, and the Je'daii — Daegen Lok now leading them — must take up the dark-side Forcesabers they feared in order to survive. The crucible that forges the future Jedi.",
+       "syn": "A year later the Rakatan Infinite Empire invades the Tython system, and the Je'daii — Daegen Lok now leading them — must take up the dark-side Forcesabers they feared in order to survive.",
        "sn": 3,
        "st": 3,
        "qid": "forcewar"
@@ -192,7 +192,7 @@ window.SWDATA = {
        "series": "Tales of the Jedi",
        "k": "comic",
        "audio": "na",
-       "syn": "Hyperspace explorers Gav and Jori Daragon blunder into the long-hidden Sith Empire and become pawns between rival Sith lords — the spark of the Great Hyperspace War. The opening chapter of the Sith's ancient history.",
+       "syn": "Hyperspace explorers Gav and Jori Daragon blunder into the long-hidden Sith Empire and become pawns between rival Sith lords — the spark of the Great Hyperspace War.",
        "qid": "goldenage"
       },
       {
@@ -212,7 +212,7 @@ window.SWDATA = {
        "series": "Tales of the Jedi",
        "k": "comic",
        "audio": "na",
-       "syn": "Young novices Ulic Qel-Droma and Nomi Sunrider — she newly widowed and taking up her husband's blade — come of age as Jedi, from the Beast Wars of Onderon onward. The roots of the figures at the heart of the coming Sith War.",
+       "syn": "Young novices Ulic Qel-Droma and Nomi Sunrider — she newly widowed and taking up her husband's blade — come of age as Jedi, from the Beast Wars of Onderon onward.",
        "qid": "totjkotor"
       },
       {
@@ -232,7 +232,7 @@ window.SWDATA = {
        "series": "Tales of the Jedi",
        "k": "comic",
        "audio": "na",
-       "syn": "The Krath cult ambushes a gathering of Jedi, killing Ulic Qel-Droma's master; bent on revenge, Ulic infiltrates the enemy and is seduced by the dark side, while the ambitious Jedi Exar Kun falls under the sway of the dead Sith Freedon Nadd's spirit.",
+       "syn": "The Krath cult ambushes a gathering of Jedi, killing Ulic Qel-Droma's master; bent on revenge, Ulic is seduced by the dark side, while Exar Kun falls under the sway of the dead Sith Freedon Nadd's spirit.",
        "qid": "darklords"
       },
       {
@@ -252,7 +252,7 @@ window.SWDATA = {
        "series": "Tales of the Jedi",
        "k": "comic",
        "audio": "na",
-       "syn": "Ten years on, a Force-stripped Ulic Qel-Droma hides in a far corner of the galaxy until Nomi's daughter Vima seeks him as a teacher — and a vengeful Jedi comes to collect a blood debt. A mournful coda to the saga.",
+       "syn": "Ten years on, a Force-stripped Ulic Qel-Droma hides in a far corner of the galaxy until Nomi's daughter Vima seeks him as a teacher — and a vengeful Jedi comes to collect a blood debt.",
        "qid": "redemption"
       },
       {
@@ -263,7 +263,7 @@ window.SWDATA = {
        "k": "comic",
        "audio": "na",
        "n": "Arcs: Commencement, Flashpoint, Vector, Vindication… · Comic series (2006–10)",
-       "syn": "Eight years before the famous RPG, Padawan Zayne Carrick is framed by his own Masters — a secret Jedi cabal called the Covenant — for the massacre of his fellow students on Taris. He flees with the conman Gryph and a ragtag crew to clear his name. A sprawling, witty saga.",
+       "syn": "Padawan Zayne Carrick is framed by his Masters — a secret Jedi cabal called the Covenant — for the massacre of his fellow students on Taris. He flees with the conman Gryph and a crew to clear his name.",
        "sn": 1,
        "st": 2,
        "qid": "kotorcomic"
@@ -288,7 +288,7 @@ window.SWDATA = {
        "k": "game",
        "audio": "na",
        "qid": "kotor",
-       "syn": "BioWare's landmark RPG sends an amnesiac soldier across the galaxy to stop the Sith Lord Darth Malak. Its mid-game revelation about the protagonist's true identity remains one of the most celebrated twists in the franchise."
+       "syn": "BioWare's RPG sends an amnesiac soldier across the galaxy to stop the Sith Lord Darth Malak, with a mid-game revelation about the protagonist's true identity."
       },
       {
        "id": "knights-of-the-old-republic-ii-the-sith-lords",
@@ -296,7 +296,7 @@ window.SWDATA = {
        "t": "Knights of the Old Republic II: The Sith Lords",
        "k": "game",
        "audio": "na",
-       "syn": "Obsidian's darker, more philosophical sequel follows a Jedi exile cut off from the Force, hunted across a galaxy where the Order is nearly extinct. Famous for interrogating the franchise's own ideas about good, evil, and the Force itself.",
+       "syn": "Obsidian's darker sequel follows a Jedi exile cut off from the Force, hunted across a galaxy where the Order is nearly extinct.",
        "qid": "kotor2"
       },
       {
@@ -356,7 +356,7 @@ window.SWDATA = {
        "series": "The Old Republic — comics",
        "k": "comic",
        "audio": "na",
-       "syn": "Two web-comic series setting up the MMO: the fragile treaty that paused the war between Republic and resurgent Sith Empire, and the making of a young Sith Intelligence agent. Essential background for the game's galaxy.",
+       "syn": "Two web-comic series setting up the MMO: the fragile treaty that paused the war between Republic and resurgent Sith Empire, and the making of a young Sith Intelligence agent.",
        "qid": "threatofpeace",
        "sn": 1,
        "st": 2
@@ -368,7 +368,7 @@ window.SWDATA = {
        "k": "game",
        "audio": "na",
        "n": "The MMO itself — the line’s centrepiece",
-       "syn": "BioWare's massively multiplayer RPG lets players live out the Cold War between the Republic and a resurgent Sith Empire. Its eight class storylines together form one of the largest works of Star Wars fiction ever produced.",
+       "syn": "BioWare's massively multiplayer RPG lets players live out the Cold War between the Republic and a resurgent Sith Empire in eight class storylines.",
        "qid": "swtorgame"
       },
       {
@@ -440,7 +440,7 @@ window.SWDATA = {
        "series": "Darth Bane",
        "k": "novel",
        "audio": "elc",
-       "syn": "A miner turned soldier turned Sith acolyte concludes that the Brotherhood of Darkness is doomed by its own infighting. Bane's answer — the Rule of Two, one master and one apprentice — reshapes the Sith for the next thousand years.",
+       "syn": "A miner turned soldier turned Sith acolyte concludes that the Brotherhood of Darkness is doomed by its own infighting. Bane's answer, the Rule of Two, reshapes the Sith for the next thousand years.",
        "qid": "banepath",
        "sn": 1,
        "st": 3,
@@ -462,7 +462,7 @@ window.SWDATA = {
        "series": "Darth Bane",
        "k": "novel",
        "audio": "elc",
-       "syn": "With the Brotherhood of Darkness destroyed, Bane takes the orphan Zannah as his lone apprentice and tests whether his new doctrine can hold. Master and student circle each other in a bond built on inevitable betrayal.",
+       "syn": "With the Brotherhood of Darkness destroyed, Bane takes the orphan Zannah as his lone apprentice. Master and student circle each other in a bond built on inevitable betrayal.",
        "sn": 2,
        "st": 3,
        "qid": "banerule",
@@ -493,7 +493,7 @@ window.SWDATA = {
        "t": "Darth Plagueis",
        "k": "novel",
        "audio": "orig",
-       "syn": "The patient, scheming Muun Sith Lord Darth Plagueis takes Palpatine as his apprentice and pursues the secret of cheating death — while Palpatine engineers his own ascent toward the Senate and, eventually, the galaxy. A favourite for filling in the shadows behind the prequels.",
+       "syn": "The scheming Muun Sith Lord Darth Plagueis takes Palpatine as his apprentice and pursues the secret of cheating death — while Palpatine engineers his ascent toward the Senate and, eventually, the galaxy.",
        "qid": "plagueis",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=James%20Luceno&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -771,7 +771,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "elc",
        "n": "New ELC audio: Aug 2026",
-       "syn": "In the tense months before the Naboo blockade, an assassination attempt and a trade summit expose the hidden hand steering the Republic toward crisis — with the Trade Federation's Nute Gunray maneuvering and Sidious still in the shadows. A political prelude to The Phantom Menace.",
+       "syn": "In the tense months before the Naboo blockade, an assassination attempt and a trade summit expose the hidden hand steering the Republic toward crisis, with Sidious still in the shadows.",
        "qid": "cloakdeception",
        "asrc": "https://api.audible.com/1.0/catalog/products?title=Cloak%20of%20Deception&response_groups=product_desc,product_attrs,contributors,media,product_extended_attrs&num_results=20"
       },
@@ -867,7 +867,7 @@ window.SWDATA = {
        "t": "Rogue Planet",
        "k": "novel",
        "audio": "elc",
-       "syn": "A young Anakin and Obi-Wan travel to Zonama Sekot, a living world that grows organic starships, while a sinister Republic faction takes a dangerous interest. An atmospheric look at the future Chosen One — and a planet that matters much later.",
+       "syn": "A young Anakin and Obi-Wan travel to Zonama Sekot, a living world that grows organic starships, while a sinister Republic faction takes a dangerous interest.",
        "qid": "rogueplanet",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Greg%20Bear&keywords=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -891,7 +891,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "elc",
        "n": "First-ever unabridged: Dec 2023",
-       "syn": "A Jedi-led expedition sets out to explore the Unknown Regions, unaware that a young Chiss commander named Thrawn — and Palpatine's quiet sabotage — stand between them and survival. Essential Thrawn-origin reading.",
+       "syn": "A Jedi-led expedition sets out to explore the Unknown Regions, unaware that a young Chiss commander named Thrawn — and Palpatine's quiet sabotage — stand between them and survival.",
        "qid": "outbound",
        "asrc": "https://api.audible.com/1.0/catalog/products?title=Outbound%20Flight&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
       },
@@ -1044,7 +1044,7 @@ window.SWDATA = {
        "t": "The Approaching Storm",
        "k": "novel",
        "audio": "abridged",
-       "syn": "On the eve of the Clone Wars, Obi-Wan and Luminara Unduli — with Padawans Anakin and Barriss Offee — are sent to the strategic world of Ansion to keep a border dispute from triggering a chain of secessions. A direct prologue to Attack of the Clones.",
+       "syn": "On the eve of the Clone Wars, Obi-Wan and Luminara Unduli — with Padawans Anakin and Barriss Offee — are sent to the world of Ansion to keep a border dispute from triggering a chain of secessions.",
        "qid": "approachingstorm",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Alan%20Dean%20Foster&keywords=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -1148,7 +1148,7 @@ window.SWDATA = {
        "k": "game",
        "audio": "na",
        "n": "Game (2005)",
-       "syn": "You lead Delta Squad — Boss, Fixer, Scorch, and the sniper Sev — through Geonosis, a ghost ship, and the invasion of Kashyyyk in a tactical squad shooter. Its grounded clone's-eye view made commandos a fan obsession and set the stage for the novels.",
+       "syn": "You lead Delta Squad — Boss, Fixer, Scorch, and the sniper Sev — through Geonosis, a ghost ship, and the invasion of Kashyyyk in a tactical squad shooter.",
        "qid": "rcgame",
        "sn": 1,
        "st": 5
@@ -1162,7 +1162,7 @@ window.SWDATA = {
        "st": 5,
        "k": "novel",
        "audio": "none",
-       "syn": "Four commandos — sole survivors of their original squads — are thrown together as Omega Squad and dropped on rural Qiilura with a green Padawan, Etain Tur-Mukan, to destroy a Separatist nanovirus. Karen Traviss's boots-level view of the clones begins here.",
+       "syn": "Four commandos — sole survivors of their original squads — are thrown together as Omega Squad and dropped on rural Qiilura with a green Padawan, Etain Tur-Mukan, to destroy a Separatist nanovirus.",
        "qid": "hardcontact",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Karen%20Traviss&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -1319,7 +1319,7 @@ window.SWDATA = {
        "st": 5,
        "k": "novel",
        "audio": "none",
-       "syn": "Omega and Delta squads go undercover on Coruscant — codename Triple Zero — with Sergeant Kal Skirata and his rogue Null ARCs to dismantle a Separatist terror network. The series' found-family heart, and its questions about what clones are owed, take center stage.",
+       "syn": "Omega and Delta squads go undercover on Coruscant — codename Triple Zero — with Sergeant Kal Skirata and his rogue Null ARCs to dismantle a Separatist terror network.",
        "qid": "triplezero",
        "asrc": "https://www.penguinrandomhouse.com/series/RPC/star-wars-republic-commando---legends/"
       },
@@ -1332,7 +1332,7 @@ window.SWDATA = {
        "st": 5,
        "k": "novel",
        "audio": "none",
-       "syn": "Skirata's hunt for the Kaminoan scientist who could cure the clones' accelerated aging collides with front-line missions going wrong. Doubts about the war's purpose harden into plans for desertion — and one of Omega's own pays a heavy price.",
+       "syn": "Skirata's hunt for the Kaminoan scientist who could cure the clones' accelerated aging collides with front-line missions going wrong. Doubts about the war's purpose harden into plans for desertion.",
        "qid": "truecolors",
        "asrc": "https://www.penguinrandomhouse.com/series/RPC/star-wars-republic-commando---legends/"
       },
@@ -1343,7 +1343,7 @@ window.SWDATA = {
        "series": "MedStar",
        "k": "novel",
        "audio": "abridged",
-       "syn": "On the grim jungle front of Drongar, overworked combat surgeons and a young Jedi healer, Barriss Offee, fight to save lives while a black market grows around a priceless medicinal plant. A field-hospital drama about the war's human cost.",
+       "syn": "On the grim jungle front of Drongar, overworked combat surgeons and a young Jedi healer, Barriss Offee, fight to save lives while a black market grows around a priceless medicinal plant.",
        "sn": 1,
        "st": 2,
        "qid": "medstar1",
@@ -1452,7 +1452,7 @@ window.SWDATA = {
        "st": 5,
        "k": "novel",
        "audio": "none",
-       "syn": "As the war lurches to its end, Skirata's plan to spirit his clan away from the Grand Army comes due at the worst possible moment — the firing of Order 66. Escape to Mandalore is bought at a cost the survivors will carry into the sequel.",
+       "syn": "Skirata's plan to spirit his clan away from the Grand Army comes due at the worst possible moment — the firing of Order 66. Escape to Mandalore is bought at a cost.",
        "qid": "rcorder66",
        "asrc": "https://www.penguinrandomhouse.com/books/180089/order-66-star-wars-legends-republic-commando-by-karen-traviss/"
       },
@@ -1475,7 +1475,7 @@ window.SWDATA = {
        "t": "Kenobi",
        "k": "novel",
        "audio": "orig",
-       "syn": "A Star Wars western: the newly exiled Ben Kenobi tries to disappear into the Tatooine frontier around a lonely general store, its widowed keeper Annileen Calwell, and a brewing war with the Tuskens — while grieving everything he lost and guarding a child from afar.",
+       "syn": "The newly exiled Ben Kenobi tries to disappear into the Tatooine frontier around a general store, its widowed keeper Annileen Calwell, and a brewing war with the Tuskens, while guarding a child from afar.",
        "qid": "kenobi",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=John%20Jackson%20Miller&keywords=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -1487,7 +1487,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "n": "Book 2 was never published",
-       "syn": "Weeks after Order 66, Darman and Niner serve in the Empire's 501st hunting Jedi survivors while Skirata's clan shelters deserters on Mandalore. A direct continuation of Republic Commando that ends on threads the cancelled sequel never resolved.",
+       "syn": "Weeks after Order 66, Darman and Niner serve in the Empire's 501st hunting Jedi survivors while Skirata's clan shelters deserters on Mandalore.",
        "qid": "ic501",
        "asrc": "https://www.penguinrandomhouse.com/books/180085/501st-star-wars-legends-imperial-commando-by-karen-traviss/"
       },
@@ -1500,7 +1500,7 @@ window.SWDATA = {
        "st": 3,
        "k": "novel",
        "audio": "none",
-       "syn": "In the underlevels of Imperial Coruscant, fugitive Jedi Jax Pavan scrapes by as a private investigator until the droid I-5YQ arrives carrying his dead father's legacy — and Vader's attention. Film-noir Star Wars in the Empire's first shadowed year.",
+       "syn": "In the underlevels of Imperial Coruscant, fugitive Jedi Jax Pavan scrapes by as a private investigator until the droid I-5YQ arrives carrying his dead father's legacy — and Vader's attention.",
        "qid": "jeditwilight",
        "asrc": "https://www.penguinrandomhouse.com/series/CCN/star-wars-coruscant-nights---legends/"
       },
@@ -1526,7 +1526,7 @@ window.SWDATA = {
        "st": 3,
        "k": "novel",
        "audio": "none",
-       "syn": "Jax shelters a raw, untrained Force prodigy as the Whiplash resistance network grows bolder and Vader's hunters finally close the distance. The trilogy's threads — grief, duty, and his father's gift — pull tight.",
+       "syn": "Jax shelters a raw, untrained Force prodigy as the Whiplash resistance network grows bolder and Vader's hunters finally close the distance.",
        "qid": "patternsforce",
        "asrc": "https://www.penguinrandomhouse.com/books/139647/patterns-of-force-star-wars-legends-coruscant-nights-book-iii-by-michael-reaves/"
       },
@@ -1847,7 +1847,7 @@ window.SWDATA = {
        "t": "The Force Unleashed II",
        "k": "game",
        "audio": "na",
-       "syn": "Starkiller returns — or someone wearing his face does — questioning whether he's the original, a clone, or something else, while searching for the woman he lost. A shorter, more personal sequel built around identity.",
+       "syn": "Starkiller returns — or someone wearing his face does — questioning whether he's the original, a clone, or something else, while searching for the woman he lost.",
        "series": "The Force Unleashed",
        "qid": "tfu2game"
       },
@@ -1879,7 +1879,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "orig",
        "n": "Horror",
-       "syn": "When a derelict Star Destroyer infects an Imperial prison barge with a horrifying plague, the survivors face the dead returning to kill — with a young Han and Chewie among them. Star Wars by way of survival horror.",
+       "syn": "When a derelict Star Destroyer infects an Imperial prison barge with a horrifying plague, the survivors face the dead returning to kill — with a young Han and Chewie among them.",
        "qid": "deathtroopers",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Joe%20Schreiber&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -1889,7 +1889,7 @@ window.SWDATA = {
        "t": "Death Star",
        "k": "novel",
        "audio": "none",
-       "syn": "An ensemble of officers, gunners, doctors, and prisoners aboard the first Death Star live ordinary lives in the shadow of a planet-killer — right up until the order to fire on Alderaan. A ground-level view of the Empire's ultimate weapon.",
+       "syn": "An ensemble of officers, gunners, doctors, and prisoners aboard the first Death Star live ordinary lives in the shadow of a planet-killer — right up until the order to fire on Alderaan.",
        "qid": "deathstar",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Michael%20Reaves&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -2057,7 +2057,7 @@ window.SWDATA = {
        "t": "Allegiance",
        "k": "novel",
        "audio": "elc",
-       "syn": "Just after A New Hope, Leia, Han, and Luke each pursue separate threads while a squad of disillusioned stormtroopers goes rogue and Mara Jade hunts on the Emperor's orders. A brisk Zahn adventure weaving several perspectives.",
+       "syn": "Just after A New Hope, Leia, Han, and Luke each pursue separate threads while a squad of disillusioned stormtroopers goes rogue and Mara Jade hunts on the Emperor's orders.",
        "qid": "allegiance",
        "asrc": "https://api.audible.com/1.0/catalog/products/B00D6SYSWO?response_groups=product_desc,product_attrs,contributors,media,product_extended_attrs"
       },
@@ -2250,7 +2250,7 @@ window.SWDATA = {
        "k": "game",
        "audio": "na",
        "n": "Kyle Katarn",
-       "syn": "The first-person shooter that introduced mercenary-turned-hero Kyle Katarn, who steals the Death Star plans and uncovers a secret Imperial Dark Trooper army. A foundational EU game and the start of the Jedi Knight series.",
+       "syn": "The first-person shooter that introduced mercenary-turned-hero Kyle Katarn, who steals the Death Star plans and uncovers a secret Imperial Dark Trooper army.",
        "series": "Jedi Knight",
        "sn": 1,
        "st": 4,
@@ -2682,7 +2682,7 @@ window.SWDATA = {
        "t": "Jedi Knight: Dark Forces II",
        "k": "game",
        "audio": "na",
-       "syn": "Kyle Katarn discovers his own Force sensitivity and must choose between light and dark as he hunts seven dark Jedi for the Valley of the Jedi. Famous for its live-action cutscenes and a branching path that lets you fall.",
+       "syn": "Kyle Katarn discovers his own Force sensitivity and must choose between light and dark as he hunts seven dark Jedi for the Valley of the Jedi.",
        "series": "Jedi Knight",
        "sn": 2,
        "st": 4,
@@ -2863,7 +2863,7 @@ window.SWDATA = {
        "t": "The Courtship of Princess Leia",
        "k": "novel",
        "audio": "elc",
-       "syn": "A rival prince's marriage proposal drives Han to desperate measures — spiriting Leia away to the witch-ruled world of Dathomir — while the Hapes Consortium and a buried Imperial threat loom. A swashbuckling, slightly madcap turn in the Han-and-Leia romance.",
+       "syn": "A rival prince's marriage proposal drives Han to desperate measures — spiriting Leia away to the witch-ruled world of Dathomir — while the Hapes Consortium and a buried Imperial threat loom.",
        "qid": "courtship",
        "asrc": "https://api.audible.com/1.0/catalog/products?title=Courtship%20of%20Princess%20Leia&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
       },
@@ -2873,7 +2873,7 @@ window.SWDATA = {
        "t": "Tatooine Ghost",
        "k": "novel",
        "audio": "abridged",
-       "syn": "Sent to recover a code-bearing artwork on Tatooine, Leia confronts the legacy of Anakin Skywalker — and her own fears about her bloodline — before she knows the full truth. A quietly moving bridge between the eras.",
+       "syn": "Sent to recover a code-bearing artwork on Tatooine, Leia confronts the legacy of Anakin Skywalker — and her own fears about her bloodline — before she knows the full truth.",
        "qid": "tatooineghost",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Troy%20Denning&keywords=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -2897,7 +2897,7 @@ window.SWDATA = {
        "series": "Thrawn Trilogy",
        "k": "novel",
        "audio": "elc",
-       "syn": "Thrawn hunts a lost fleet of dreadnaughts that could turn the war while a traitor schemes within the New Republic and Luke uncovers the unhinged Jedi Master Joruus C'baoth. The middle chapter of the trilogy that revived Star Wars.",
+       "syn": "Thrawn hunts a lost fleet of dreadnaughts that could turn the war while a traitor schemes within the New Republic and Luke uncovers the unhinged Jedi Master Joruus C'baoth.",
        "qid": "dfr",
        "sn": 2,
        "st": 3,
@@ -3008,7 +3008,7 @@ window.SWDATA = {
        "series": "Jedi Academy Trilogy",
        "k": "novel",
        "audio": "abridged",
-       "syn": "Luke begins refounding the Jedi Order, recruiting students like the gifted, volatile Kyp Durron, while Han and Chewie are thrown into a prison in the black-hole cluster called the Maw — where the Empire's superweapons were born. The trilogy that gave the galaxy its new academy.",
+       "syn": "Luke begins refounding the Jedi Order, recruiting students like Kyp Durron, while Han and Chewie are thrown into prison in the black-hole cluster called the Maw, where the Empire's superweapons were born.",
        "qid": "jedisearch",
        "sn": 1,
        "st": 3,
@@ -3034,7 +3034,7 @@ window.SWDATA = {
        "series": "Jedi Academy Trilogy",
        "k": "novel",
        "audio": "abridged",
-       "syn": "Luke fights for his life on the spirit plane while his students must defeat Exar Kun's ghost and keep the planet-killing Sun Crusher from the wrong hands. The trilogy's climactic stand for the future of the Jedi.",
+       "syn": "Luke fights for his life on the spirit plane while his students must defeat Exar Kun's ghost and keep the planet-killing Sun Crusher from the wrong hands.",
        "sn": 3,
        "st": 3,
        "qid": "championsforce",
@@ -3056,7 +3056,7 @@ window.SWDATA = {
        "t": "Children of the Jedi",
        "k": "novel",
        "audio": "abridged",
-       "syn": "Luke and a group of students awaken a long-dormant automated Imperial dreadnought and the disembodied spirit of a Jedi woman, Callista, lingering in its computers. The start of a loose arc — and of Luke's doomed romance with her.",
+       "syn": "Luke and a group of students awaken a long-dormant automated Imperial dreadnought and the disembodied spirit of a Jedi woman, Callista, lingering in its computers.",
        "qid": "childrenjedi",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Barbara%20Hambly&keywords=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -3066,7 +3066,7 @@ window.SWDATA = {
        "t": "Darksaber",
        "k": "novel",
        "audio": "abridged",
-       "syn": "The Hutt crime lord Durga builds a stripped-down Death Star superlaser while Admiral Daala returns to unite the warlords and Callista seeks to regain the Force. Several threats converge on the New Republic at once.",
+       "syn": "The Hutt crime lord Durga builds a stripped-down Death Star superlaser while Admiral Daala returns to unite the warlords and Callista seeks to regain the Force.",
        "qid": "darksaber",
        "asrc": "https://api.audible.com/1.0/catalog/products?title=Darksaber&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
       },
@@ -3100,7 +3100,7 @@ window.SWDATA = {
        "t": "Planet of Twilight",
        "k": "novel",
        "audio": "abridged",
-       "syn": "Leia is taken captive on the strange world of Nam Chorios amid a plot involving a deadly plague and a dark Force-user, while Luke's love Callista searches for her lost power. A moody, eerie chapter resolving the Callista arc.",
+       "syn": "Leia is taken captive on the strange world of Nam Chorios amid a plot involving a deadly plague and a dark Force-user, while Luke's love Callista searches for her lost power.",
        "qid": "planettwilight",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Barbara%20Hambly&keywords=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -3113,7 +3113,7 @@ window.SWDATA = {
        "st": 10,
        "k": "novel",
        "audio": "elc",
-       "syn": "Wedge, Tycho, Janson, and Hobbie are sent as diplomats to Adumar, a world that worships fighter pilots and settles politics with blastsword duels — opposite an Imperial delegation playing the same game. The series' funniest book, with a spine of real conscience.",
+       "syn": "Wedge, Tycho, Janson, and Hobbie are sent as diplomats to Adumar, a world that worships fighter pilots and settles politics with blastsword duels — opposite an Imperial delegation playing the same game.",
        "qid": "adumar",
        "asrc": "https://api.audible.com/1.0/catalog/products/B0GN6SNLCM?response_groups=product_attrs,contributors,product_desc"
       },
@@ -3146,7 +3146,7 @@ window.SWDATA = {
        "series": "Black Fleet Crisis",
        "k": "novel",
        "audio": "abridged",
-       "syn": "As Chief of State, Leia is courted by the xenophobic Yevetha's viceroy Nil Spaar while Luke chases rumors of his mother's people and Lando boards a mysterious alien ship. A hidden Imperial fleet waits in the Koornacht Cluster. The trilogy's slow-burn, military-flavoured opening.",
+       "syn": "As Chief of State, Leia is courted by the xenophobic Yevetha's viceroy Nil Spaar while Luke chases rumors of his mother's people and Lando boards a mysterious alien ship.",
        "sn": 1,
        "st": 3,
        "qid": "beforestorm",
@@ -3159,7 +3159,7 @@ window.SWDATA = {
        "series": "Black Fleet Crisis",
        "k": "novel",
        "audio": "abridged",
-       "syn": "The Yevetha's genocide of their non-Yevethan neighbours comes to light as Leia weighs war, Luke's quest for the elusive Fallanassi deepens, and Lando's ship mystery unfolds. The crisis sharpens across three fronts.",
+       "syn": "The Yevetha's genocide of their non-Yevethan neighbours comes to light as Leia weighs war, Luke's quest for the elusive Fallanassi deepens, and Lando's ship mystery unfolds.",
        "sn": 2,
        "st": 3,
        "qid": "shieldoflies",
@@ -3206,7 +3206,7 @@ window.SWDATA = {
        "series": "Corellian Trilogy",
        "k": "novel",
        "audio": "abridged",
-       "syn": "A Solo family trip to Han's homeworld turns deadly when his cousin Thrackan Sal-Solo seizes power amid a separatist uprising and a systemwide jamming field traps everyone — as an ancient star-killing weapon stirs. The trilogy springs its trap.",
+       "syn": "A trip to Han's homeworld turns deadly when his cousin Thrackan Sal-Solo seizes power amid a separatist uprising and a systemwide jamming field traps everyone — as an ancient star-killing weapon stirs.",
        "sn": 1,
        "st": 3,
        "qid": "ambushcorellia",
@@ -3219,7 +3219,7 @@ window.SWDATA = {
        "series": "Corellian Trilogy",
        "k": "novel",
        "audio": "abridged",
-       "syn": "With Corellia in revolt and the heroes scattered, Han is held by his cousin, Leia and Mara negotiate with the tunnel-dwelling Selonians, and the race to find the planetary repulsors that can counter the superweapon begins.",
+       "syn": "With Corellia in revolt and heroes scattered, Han is held by his cousin, Leia and Mara negotiate with the Selonians, and the race to find the planetary repulsors that can counter the superweapon begins.",
        "sn": 2,
        "st": 3,
        "qid": "assaultselonia",
@@ -3232,7 +3232,7 @@ window.SWDATA = {
        "series": "Corellian Trilogy",
        "k": "novel",
        "audio": "abridged",
-       "syn": "The ancient station Centerpoint is revealed as the Starbuster — able to destroy stars across the galaxy — and the New Republic and Bakuran fleet must stop the shadowy Sacorrian Triad before it fires again. The trilogy's climactic stand.",
+       "syn": "The ancient station Centerpoint is revealed as the Starbuster — able to destroy stars across the galaxy — and the New Republic and Bakuran fleet must stop the Sacorrian Triad before it fires again.",
        "sn": 3,
        "st": 3,
        "qid": "showdowncenterpoint",
@@ -3258,7 +3258,7 @@ window.SWDATA = {
        "series": "Hand of Thrawn",
        "k": "novel",
        "audio": "elc",
-       "syn": "As Empire and New Republic edge toward a last reckoning, a forged conspiracy, a desperate Imperial remnant, and a deepening bond between Luke and Mara Jade all come to a head. A landmark close to the Bantam-era novels.",
+       "syn": "As Empire and New Republic edge toward a last reckoning, a forged conspiracy, a desperate Imperial remnant, and a deepening bond between Luke and Mara Jade all come to a head.",
        "sn": 2,
        "st": 2,
        "qid": "visionfuture",
@@ -4156,7 +4156,7 @@ window.SWDATA = {
        "series": "Legacy",
        "k": "comic",
        "audio": "na",
-       "syn": "More than a century on, a reborn Sith Order rules and a reluctant Skywalker descendant — bounty hunter and addict — would rather run than inherit his bloodline's burden. A bold, far-future reimagining of the saga.",
+       "syn": "More than a century on, a reborn Sith Order rules and a reluctant Skywalker descendant — bounty hunter and addict — would rather run than inherit his bloodline's burden.",
        "n": "Comic series",
        "qid": "legacy1"
       },
@@ -4856,7 +4856,7 @@ window.SWDATA = {
        "st": 3,
        "k": "novel",
        "audio": "orig",
-       "syn": "In the first days of the Clone Wars, a newly and secretly married Padmé slips away on an undercover mission while Sabé stands in for her in the Senate — and discovers how much of herself the double role consumes. The close of E.K. Johnston's handmaiden trilogy.",
+       "syn": "In the first days of the Clone Wars, a newly and secretly married Padmé slips away on a mission while Sabé stands in for her in the Senate — and discovers how much of herself the double role consumes.",
        "qid": "queenshope",
        "asrc": "https://thunder.api.overdrive.com/v2/libraries/lapl/media?query=Queen%27s%20Hope&format=audiobook-overdrive,audiobook-mp3&perPage=12"
       },
@@ -5467,7 +5467,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "orig",
        "n": "Prequel to Battlefront II’s campaign",
-       "syn": "In the wake of Yavin, Iden Versio assembles Inferno Squad, the Empire's elite special-forces unit, and infiltrates the Dreamers — fanatical remnants of Saw Gerrera's partisans. A study of conviction and complicity from inside the Imperial machine.",
+       "syn": "In the wake of Yavin, Iden Versio assembles Inferno Squad, the Empire's elite special-forces unit, and infiltrates the Dreamers — fanatical remnants of Saw Gerrera's partisans.",
        "qid": "infernosquad",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Christie%20Golden&keywords=Star%20Wars&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
       },

@@ -138,7 +138,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/The_Star_Wars_Sourcebook",
    "system": "d6",
-   "note": "October 1987, 144 pages, by Bill Slavicsek and Curtis Smith; won the 1988 Origins Award. A second edition by Bill Smith and Peter Schweighofer followed in June 1994. Wikipedia files it as 'Star Wars Sourcebook', without the leading article.",
+   "note": "October 1987, 144 pages, by Bill Slavicsek and Curtis Smith; won the 1988 Origins Award. A second edition by Bill Smith and Peter Schweighofer followed in June 1994.",
    "eras": [
     "Rebellion"
    ],
@@ -181,7 +181,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.abebooks.com/book-search/title/star-wars-gamemaster-handbook/",
    "system": "d6",
-   "note": "Catalogued in full as Star Wars Gamemaster Handbook, for Second Edition; by Bill Smith and Ed Stark, ISBN 0874311853."
+   "note": "For the second edition; by Bill Smith and Ed Stark, ISBN 0874311853."
   },
   {
    "id": "star-wars-live-action-adventures",
@@ -193,7 +193,7 @@ window.SWSOURCES = {
    "syn": "Rules for playing Star Wars as live-action roleplay, using a deliberately light system meant to keep players in costume rather than in the book.",
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/star-wars-live-action-adventures",
-   "note": "Filed under core rules because it is a rulebook, but it uses its own simplified live-action rules rather than the d6 system, so system is left empty (decided 2026-11-30). Published August 1996; a separate Live-Action Adventures Gamemaster Toolkit accessory also exists."
+   "note": "It is a rulebook that uses its own simplified live-action rules rather than the d6 system. Published August 1996; a separate Live-Action Adventures Gamemaster Toolkit accessory also exists."
   },
   {
    "id": "star-wars-the-roleplaying-game-second-edit-2",
@@ -219,7 +219,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.abebooks.com/book-search/title/star-wars-introductory-adventure-game/",
    "system": "d6",
-   "note": "By Peter Schweighofer and Stephen Luminati, ISBN 0874312981. Filed under core rules although it is a simplified boxed starter rather than an extension of the main rules. Dating is unsettled: the published product list gives 1997, AbeBooks sellers 1999, Open Library 2001; 1997 used here as the earliest and most consistent with West End's licence."
+   "note": "By Peter Schweighofer and Stephen Luminati, ISBN 0874312981. It is a simplified boxed starter rather than an extension of the main rules. The year is unsettled: product lists give 1997, AbeBooks sellers 1999 and Open Library 2001. 1997 is used here."
   },
   {
    "id": "galaxy-guide-1-a-new-hope",
@@ -330,7 +330,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/Galaxy_Guide_10:_Bounty_Hunters",
    "system": "d6",
-   "note": "By Rick D. Stuart, ISBN 0-87431-207-8. Year disputed: Jedipedia gives June 1993 and Goodreads September 1993, but youtini gives March 1994 and the Wikipedia line list 1994. Wookieepedia could not be fetched."
+   "note": "By Rick D. Stuart, ISBN 0-87431-207-8. Year disputed: Jedipedia gives June 1993 and Goodreads September 1993, but youtini gives March 1994 and the Wikipedia line list 1994."
   },
   {
    "id": "galaxy-guide-7-mos-eisley",
@@ -407,7 +407,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Galaxy_Guide_12:_Aliens_%E2%80%94_Enemies_and_Allies",
    "system": "d6",
-   "note": "The last Galaxy Guide. 94 pages, ISBN 0874312639. Wookieepedia renders the subtitle divider as an em dash and Wikipedia as a hyphen; a plain hyphen is used here for ASCII safety. Year: Wookieepedia gives September 1995 and Open Library December 1995; Wikipedia's 1993 appears to be an error."
+   "note": "The last Galaxy Guide. 94 pages, ISBN 0874312639. Year: Wookieepedia gives September 1995 and Open Library December 1995; Wikipedia's 1993 appears to be an error."
   },
   {
    "id": "death-star-technical-companion",
@@ -420,7 +420,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Death_Star_Technical_Companion",
    "system": "d6",
-   "note": "96 pages, October 1991. A second edition was also published; this record is the first edition.",
+   "note": "96 pages, October 1991. A second edition was also published; this is the first edition.",
    "eras": [
     "Rebellion"
    ],
@@ -527,7 +527,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_Star_Wars_Planets_Collection",
    "system": "d6",
-   "note": "Compilation: reprints Planets of the Galaxy Volumes One, Two and Three, all three of which the archive already holds separately. Published October/November 1994."
+   "note": "Compilation: reprints Planets of the Galaxy Volumes One, Two and Three. Published October/November 1994."
   },
   {
    "id": "flashpoint-brak-sector",
@@ -540,7 +540,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/flashpoint-brak-sector",
    "system": "d6",
-   "note": "Year confirmed via Open Library, ISBN 0874312531; some bookseller listings misdate it to 1999.",
+   "note": "ISBN 0874312531; some bookseller listings misdate it to 1999.",
    "eras": [
     "Rebellion"
    ],
@@ -604,7 +604,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Shadows_of_the_Empire_Planets_Guide",
    "system": "d6",
-   "note": "96 pages; sometimes catalogued as Shadows of the Empire Planets Collection. Distinct from the Shadows of the Empire Sourcebook, which the archive already holds.",
+   "note": "96 pages; sometimes catalogued as Shadows of the Empire Planets Collection. Distinct from the Shadows of the Empire Sourcebook.",
    "eras": [
     "Rebellion"
    ],
@@ -723,7 +723,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/no-disintegrations",
    "system": "d6",
-   "note": "Adventure book of five bounty-hunting adventures, not a place book. Title collision: Fantasy Flight published an unrelated Edge of the Empire bounty hunter career sourcebook called No Disintegrations on 2 February 2017 (product code SWE16, 96 pages, ISBN 9781633443112), not 2015; this record is the 1997 d6 book, ISBN 0874312965, 95 pages, product code 40151, cover line Adventures for Bounty Hunters. Neither book holds the bare title: on Wookieepedia No Disintegrations is a disambiguation page."
+   "note": "Five bounty-hunting adventures, 95 pages, ISBN 0874312965, product code 40151. Fantasy Flight published an unrelated Edge of the Empire bounty hunter career sourcebook called No Disintegrations on 2 February 2017."
   },
   {
    "id": "operation-elrood",
@@ -736,7 +736,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/operation-elrood",
    "system": "d6",
-   "note": "By John Beyer, ISBN 0874312914, product code 40132. Year disputed: Open Library and the AbeBooks main listing give 1997; youtini gives December 1996, an AbeBooks seller notes copyright 1996, and the Wikipedia line list 1996. Title collision: on Wookieepedia the bare title Operation: Elrood serves an in-universe Imperial military action, with only a hatnote pointing to the roleplaying book."
+   "note": "By John Beyer, ISBN 0874312914, product code 40132. Year disputed: Open Library and the AbeBooks main listing give 1997; youtini gives December 1996, an AbeBooks seller notes copyright 1996, and the Wikipedia line list 1996. The title is also the name of an in-universe Imperial military action."
   },
   {
    "id": "secrets-of-the-sisar-run",
@@ -749,7 +749,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/secrets-of-the-sisar-run",
    "system": "d6",
-   "note": "96 pages, ISBN 0874312906. Part of West End's Shadows of the Empire material; the Shadows of the Empire Sourcebook is already held separately."
+   "note": "96 pages, ISBN 0874312906. Part of West End's Shadows of the Empire material."
   },
   {
    "id": "the-black-sands-of-socorro",
@@ -762,7 +762,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/black-sands-of-socorro",
    "system": "d6",
-   "note": "ISBN 0874315034; often catalogued without the leading The.",
+   "note": "ISBN 0874315034.",
    "eras": [
     "Rebellion"
    ],
@@ -779,7 +779,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/players-guide-to-tapani",
    "system": "d6",
-   "note": "Companion volume to the Lords of the Expanse boxed set. Product code 40155, ISBN 0874315057; year from the published product list.",
+   "note": "Companion volume to the Lords of the Expanse boxed set. Product code 40155, ISBN 0874315057.",
    "eras": [
     "Rebellion"
    ],
@@ -796,7 +796,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.abebooks.com/9780874315004/Wretched-Hives-Scum-Villainy-087431500X/plp",
    "system": "d6",
-   "note": "116 pages, by Paul Danner, ISBN 087431500X. The wiki article title uses an ampersand, matching the cover; ISBN catalogue data (AbeBooks, Wikipedia line listing) spells out and. The archive's sibling record Hideouts & Strongholds already uses an ampersand, so the spelled-out form is not a consistent house convention.",
+   "note": "116 pages, by Paul Danner, ISBN 087431500X. The wiki article title uses an ampersand, matching the cover; some ISBN listings spell out 'and'.",
    "eras": [
     "Rebellion"
    ],
@@ -839,7 +839,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Imperial_Sourcebook",
    "system": "d6",
-   "note": "Faction sourcebook, not a place book. 144 pages. Year settled at 1989: the wiki article gives first printing October 1989, softcover November 1991, second edition June 1994; the 1988 date comes only from a Wikipedia line listing and is refuted. Wookieepedia's article text renders the title as The Imperial Sourcebook, though the mirrored article title is the bare Imperial Sourcebook.",
+   "note": "144 pages. First printing October 1989, softcover November 1991, second edition June 1994; one Wikipedia list says 1988.",
    "eras": [
     "Rebellion"
    ],
@@ -856,7 +856,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_Rebel_Alliance_Sourcebook",
    "system": "d6",
-   "note": "Faction sourcebook, not a place book. 144 pages; hardcover first edition June 1990, revised printing October 1990, second edition revised by Peter M. Schweighofer in early 1994. Eleven chapters covering Alliance history, organisation, intelligence, starships and starfighters, ground combat, droids, bases, support services and recruitment. Often catalogued without the leading The.",
+   "note": "144 pages; hardcover first edition June 1990, revised printing October 1990, second edition revised by Peter M. Schweighofer in early 1994. Eleven chapters covering Alliance history, organisation, intelligence, starships and starfighters, ground combat, droids, bases, support services and recruitment.",
    "eras": [
     "Rebellion"
    ],
@@ -873,7 +873,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Cracken%27s_Rebel_Field_Guide_(sourcebook)",
    "system": "d6",
-   "note": "Equipment catalogue, not a place book. Title collision: the bare title also names an in-universe document on both wikis, which is what the plain article serves; this record is the 80-page 1991 West End Games supplement."
+   "note": "The title is also that of an in-universe document; this is the 80-page 1991 West End Games supplement."
   },
   {
    "id": "dark-force-rising-sourcebook",
@@ -886,7 +886,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Dark_Force_Rising_Sourcebook",
    "system": "d6",
-   "note": "Novel companion rather than a place book. Distinct from the novel Dark Force Rising, which the archive already holds; later collected into The Thrawn Trilogy Sourcebook, also already held.",
+   "note": "Distinct from the novel Dark Force Rising; later collected into The Thrawn Trilogy Sourcebook.",
    "eras": [
     "New Republic"
    ],
@@ -903,7 +903,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/The_Movie_Trilogy_Sourcebook",
    "system": "d6",
-   "note": "Era sourcebook, not a place book. Consolidates Galaxy Guides 1, 3 and 5, which the archive already holds; superseded in 1997 by the Special Edition version. Published September 1993.",
+   "note": "Consolidates Galaxy Guides 1, 3 and 5; superseded in 1997 by the Special Edition version. Published September 1993.",
    "eras": [
     "Rebellion"
    ],
@@ -920,7 +920,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Wanted_by_Cracken_(sourcebook)",
    "system": "d6",
-   "note": "Character compendium, not a place book. 96 pages. Title collision: the bare title also names an in-universe document on both wikis; this record is the West End Games book.",
+   "note": "96 pages. The title is also that of an in-universe document; this is the West End Games book.",
    "eras": [
     "New Republic"
    ],
@@ -937,7 +937,6 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Cracken%27s_Rebel_Operatives",
    "system": "d6",
-   "note": "Character compendium, not a place book.",
    "eras": [
     "Rebellion"
    ],
@@ -954,7 +953,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Creatures_of_the_Galaxy",
    "system": "d6",
-   "note": "Bestiary, not a place book. 94 pages, June 1994."
+   "note": "94 pages, June 1994."
   },
   {
    "id": "the-last-command-sourcebook",
@@ -967,7 +966,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/The_Last_Command_Sourcebook",
    "system": "d6",
-   "note": "Novel companion rather than a place book. Published March 1994. Distinct from the novel The Last Command, already held; later collected into The Thrawn Trilogy Sourcebook, also already held.",
+   "note": "Published March 1994. Distinct from the novel The Last Command; later collected into The Thrawn Trilogy Sourcebook.",
    "eras": [
     "New Republic"
    ],
@@ -984,7 +983,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Alliance_Intelligence_Reports",
    "system": "d6",
-   "note": "Threat and NPC compendium, not a place book. 95 pages. Some product lists render the title in the singular, Alliance Intelligence Report.",
+   "note": "95 pages. Some product lists render the title in the singular, Alliance Intelligence Report.",
    "eras": [
     "Rebellion"
    ],
@@ -1001,7 +1000,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/galladinium-s-fantastic-technology",
    "system": "d6",
-   "note": "Equipment catalogue, not a place book. 96 pages. Also catalogued as Galladinium's Fantastic Technology: Guns and Gear."
+   "note": "96 pages. Also catalogued as Galladinium's Fantastic Technology: Guns and Gear."
   },
   {
    "id": "heroes-rogues",
@@ -1014,7 +1013,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Heroes_%26_Rogues",
    "system": "d6",
-   "note": "Character book, not a place book. 128 pages."
+   "note": "128 pages."
   },
   {
    "id": "endgame",
@@ -1027,7 +1026,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/darkstryder-endgame",
    "system": "d6",
-   "note": "Fourth and final DarkStryder release, by Timothy O'Brien, George R. Strayton and Eric S. Trautmann, 128 pages, ISBN 0874312876. Retailers catalogue it as DarkStryder Endgame; the bare title Endgame collides with unrelated works, so this record is specifically the West End Games supplement.",
+   "note": "Fourth and final DarkStryder release, by Timothy O'Brien, George R. Strayton and Eric S. Trautmann, 128 pages, ISBN 0874312876. Retailers list it as DarkStryder Endgame.",
    "eras": [
     "New Republic"
    ],
@@ -1044,7 +1043,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Tales_of_the_Jedi_Companion",
    "system": "d6",
-   "note": "Era sourcebook, not a place book. Published November 1996; covers the first three Tales of the Jedi comic arcs, held separately in the archive as comics.",
+   "note": "Published November 1996; covers the first three Tales of the Jedi comic arcs.",
    "eras": [
     "The Old Republic"
    ],
@@ -1061,7 +1060,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/The_Jedi_Academy_Sourcebook",
    "system": "d6",
-   "note": "Novel companion rather than a place book. Unrelated to Wizards of the Coast's Jedi Academy Training Manual, which the archive already holds.",
+   "note": "Unrelated to Wizards of the Coast's Jedi Academy Training Manual.",
    "eras": [
     "New Republic"
    ],
@@ -1078,7 +1077,6 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Cracken%27s_Threat_Dossier",
    "system": "d6",
-   "note": "Compendium, not a place book.",
    "eras": [
     "New Republic"
    ],
@@ -1095,7 +1093,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/cynabar-s-fantastic-technology-droids-14396",
    "system": "d6",
-   "note": "Droid catalogue, not a place book. Published April 1997; Open Library files it as Droids: Cynabar's Fantastic Technology."
+   "note": "Published April 1997."
   },
   {
    "id": "gundark-s-fantastic-technology-personal-gear",
@@ -1108,7 +1106,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/gundarks-fantastic-technology",
    "system": "d6",
-   "note": "Equipment catalogue, not a place book. Dated September 1997 (ISBN 0874315050, WEG 40158), which settles the record's open year question and rules out the 1999 bookseller date. Credited to Jen Seiden and others, not Jon Seiden."
+   "note": "Dated September 1997 (ISBN 0874315050, WEG 40158). Credited to Jen Seiden and others, not Jon Seiden."
   },
   {
    "id": "pirates-privateers",
@@ -1121,7 +1119,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/pirates-and-privateers",
    "system": "d6",
-   "note": "Faction and campaign book, not a place book. Published January 1997; catalogued by some sellers as Pirates and Privateers."
+   "note": "Published January 1997; catalogued by some sellers as Pirates and Privateers."
   },
   {
    "id": "platt-s-smugglers-guide",
@@ -1134,7 +1132,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/platt-s-smugglers-guide",
    "system": "d6",
-   "note": "Career sourcebook, not a place book. Wookieepedia and Open Library both give 1997, settling the 1996 claim; product code 40141, ISBN 0874315085. Some sellers render the title Platt's Smuggler's Guide."
+   "note": "Dated 1997; product code 40141, ISBN 0874315085. Some sellers render the title Platt's Smuggler's Guide."
   },
   {
    "id": "rules-of-engagement-the-rebel-specforce-hand",
@@ -1147,7 +1145,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/rules-of-engagement",
    "system": "d6",
-   "note": "Faction and rules supplement rather than a place book. Product code 40113, ISBN 0874315018; year confirmed via Open Library.",
+   "note": "Product code 40113, ISBN 0874315018.",
    "eras": [
     "Rebellion"
    ],
@@ -1164,7 +1162,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/stock-ships",
    "system": "d6",
-   "note": "Starship catalogue, not a place book. 72 pages, ISBN 0874315093. Distinct from West End's Shatterzone book of the same name."
+   "note": "72 pages, ISBN 0874315093. Distinct from West End's Shatterzone book of the same name."
   },
   {
    "id": "the-star-wars-trilogy-sourcebook-special-edi",
@@ -1177,7 +1175,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Star_Wars_Trilogy_Sourcebook,_Special_Edition",
    "system": "d6",
-   "note": "Era sourcebook, not a place book. Reprints and updates material from The Star Wars Sourcebook (already held) and The Movie Trilogy Sourcebook; some lists punctuate the title with a dash.",
+   "note": "Reprints and updates material from The Star Wars Sourcebook and The Movie Trilogy Sourcebook; some lists punctuate the title with a dash.",
    "eras": [
     "Rebellion"
    ],
@@ -1194,7 +1192,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.dragonstrove.com/products/far-orbit-project",
    "system": "d6",
-   "note": "Campaign book rather than a place book. Full title given by Open Library as The Far Orbit Project: A Star Wars Pirates & Privateers Supplement, ISBN 0874315158."
+   "note": "Full title given by Open Library as The Far Orbit Project: A Star Wars Pirates & Privateers Supplement, ISBN 0874315158."
   },
   {
    "id": "battle-for-the-golden-sun",
@@ -1220,7 +1218,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Strike_Force:_Shantipole",
    "system": "d6",
-   "note": "Title collision: Shantipole is also the in-universe name of the asteroid and of the B-wing development project. Catalogued here is the 32-page 1988 West End adventure by Ken Rolston and Steve Gilbert."
+   "note": "Title collision: Shantipole is also the in-universe name of the asteroid and of the B-wing development project. This is the 32-page 1988 West End adventure by Ken Rolston and Steve Gilbert."
   },
   {
    "id": "tatooine-manhunt",
@@ -1233,7 +1231,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Tatooine_Manhunt",
    "system": "d6",
-   "note": "32 pages, by Bill Slavicsek and Daniel Greenberg. Reprinted, updated for second edition, in Classic Adventures: Volume Three. No title collision: the bare title serves the module on both wikis.",
+   "note": "32 pages, by Bill Slavicsek and Daniel Greenberg. Reprinted, updated for second edition, in Classic Adventures: Volume Three.",
    "eras": [
     "Rebellion"
    ],
@@ -1263,7 +1261,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Crisis_on_Cloud_City",
    "system": "d6",
-   "note": "Boxed set; adventure by Christopher Kubasik, sabacc game by Michael Stern, Douglas Kaufman and Greg Gorden. Distinct from the already-catalogued Trouble on Cloud City, which is a different work."
+   "note": "Boxed set; adventure by Christopher Kubasik, sabacc game by Michael Stern, Douglas Kaufman and Greg Gorden. Distinct from Trouble on Cloud City, which is a different work."
   },
   {
    "id": "otherspace",
@@ -1276,7 +1274,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Otherspace_(adventure)",
    "system": "d6",
-   "note": "Title collision: the bare title serves the in-universe realm on both wikis. Wookieepedia files the book as Otherspace (adventure); 1989, by Bill Slavicsek.",
+   "note": "1989, by Bill Slavicsek. Named for the in-universe realm.",
    "eras": [
     "Rebellion"
    ],
@@ -1310,7 +1308,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",
-   "note": "Publication data (West End Games, 1989) comes only from Wikipedia's West End product list. The cited Archivum/Wookieepedia article at the bare title is the in-universe pirate band, not the book: it carries no publisher, year, author or page count, and its only publication line is 'Riders of the Maelstrom (also reprinted in Classic Adventures: Volume Three) (First appearance)(Unkown)'. It does corroborate the plot - the Riders hijacked the Kuari Princess, disabled its navigation and set it to collide with Oasis, base of rival pirate Rodin Higron. The module's own wiki page could not be reached (Wookieepedia 402; no Archivum page under Riders_of_the_Maelstrom_(adventure) or _(sourcebook))."
+   "note": "The 1989 date rests on Wikipedia's product list alone. The Riders hijacked the Kuari Princess, disabled its navigation and set it to collide with Oasis, base of rival pirate Rodin Higron."
   },
   {
    "id": "scavenger-hunt",
@@ -1323,7 +1321,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Scavenger_Hunt",
    "system": "d6",
-   "note": "1989, 40 pages, by Brad Freeman. Release month uncertain: the Archivum mirror's infobox gives June 1989 while its article text says January 1989. The datapacks were taken by the Empire from the wrecked Rebel base on Dankayo; the hunt runs through Squib traders, hostile Ugors and Death Star debris to an Imperial transport, the Elusive, bound for Coronar. The bare title does serve the module.",
+   "note": "1989, 40 pages, by Brad Freeman. Release month uncertain: the Archivum mirror's infobox gives June 1989 while its article text says January 1989. The datapacks were taken by the Empire from the wrecked Rebel base on Dankayo; the hunt runs through Squib traders, hostile Ugors and Death Star debris to an Imperial transport, the Elusive, bound for Coronar.",
    "eras": [
     "Rebellion"
    ],
@@ -1340,7 +1338,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Starfall_(Star_Wars:_The_Roleplaying_Game)",
    "system": "d6",
-   "note": "Title collision, the known one: Starfall is also a canon corvette, and both Wookieepedia and its Archivum mirror serve the ship for the bare title. Catalogued here is the 40-page 1989 West End adventure by Rob Jenkins and Michael Stern, identified through Wikipedia's disambiguated article. Its plot is continued by Crisis on Cloud City."
+   "note": "Starfall is also a canon corvette. This is the 40-page 1989 West End adventure by Rob Jenkins and Michael Stern. Its plot is continued by Crisis on Cloud City."
   },
   {
    "id": "black-ice",
@@ -1353,7 +1351,11 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Black_Ice_(adventure)",
    "system": "d6",
-   "note": "Title collision: Black Ice is the in-universe vessel the module is named for, and Wookieepedia disambiguates the book as Black Ice (adventure). 1990, by Paul Murphy and Bill Slavicsek."
+   "note": "Title collision: Black Ice is the in-universe vessel the module is named for, and Wookieepedia disambiguates the book as Black Ice (adventure). 1990, by Paul Murphy and Bill Slavicsek.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://starwars.archivum.wiki/article/Black_Ice_(adventure)"
   },
   {
    "id": "death-in-the-undercity",
@@ -1383,7 +1385,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",
-   "note": "Title, publisher and 1990 date from Wikipedia's West End product list, which lists it with the leading 'The'. Youtini gives June 1990 and credits Robert Kern. Reprinted in Classic Adventures: Volume Five (1998) per youtini and Wikipedia's Starfall article."
+   "note": "Youtini gives June 1990 and credits Robert Kern. Reprinted in Classic Adventures: Volume Five (1998) per youtini and Wikipedia's Starfall article."
   },
   {
    "id": "the-isis-coordinates",
@@ -1396,7 +1398,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/The_Isis_Coordinates",
    "system": "d6",
-   "note": "1990, by Christopher Kubasik. Isis is the in-universe system whose coordinates are at stake; the bare title serves the module."
+   "note": "1990, by Christopher Kubasik. Isis is the in-universe system whose coordinates are at stake."
   },
   {
    "id": "domain-of-evil",
@@ -1409,7 +1411,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",
-   "note": "Year confirmed from Wikipedia's West End product list; youtini gives June 1991 and credits Jim Bambra, and supplies the scenario summary."
+   "note": "By Jim Bambra; youtini dates it June 1991."
   },
   {
    "id": "graveyard-of-alderaan",
@@ -1422,7 +1424,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Graveyard_of_Alderaan",
    "system": "d6",
-   "note": "Title collision: the Graveyard of Alderaan is also the in-universe name for the shattered system, but both wikis serve the book at the bare title. 64 pages, by Bill Slavicsek.",
+   "note": "The Graveyard of Alderaan is also the in-universe name for the shattered system. 64 pages, by Bill Slavicsek.",
    "eras": [
     "Rebellion"
    ],
@@ -1439,7 +1441,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Mission_to_Lianna",
    "system": "d6",
-   "note": "April 1992, by Joanne E. Wyrick. Lianna is a well-documented in-universe planet, but Wookieepedia serves the module at the bare title; the planet sits at Lianna."
+   "note": "April 1992, by Joanne E. Wyrick."
   },
   {
    "id": "planet-of-the-mists",
@@ -1452,7 +1454,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",
-   "note": "Year confirmed from Wikipedia's West End product list; youtini gives January 1992, credits Nigel D. Findley, and supplies the scenario summary."
+   "note": "By Nigel D. Findley; youtini dates it January 1992."
   },
   {
    "id": "the-abduction-of-crying-dawn-singer",
@@ -1465,7 +1467,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_Abduction",
    "system": "d6",
-   "note": "Title attested both ways and settled 2026-09-01: Wikipedia's dedicated article and retail listings (Dragons Trove, WEG product 40053) use the full title The Abduction of Crying Dawn Singer, so it is kept; Wookieepedia alone files its article at the short form The Abduction. June 1992, by Chuck Truett; reprinted in Classic Adventures."
+   "note": "Wikipedia and retail listings (product 40053) use the full title; Wookieepedia files it as The Abduction. June 1992, by Chuck Truett; reprinted in Classic Adventures."
   },
   {
    "id": "the-politics-of-contraband",
@@ -1478,7 +1480,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",
-   "note": "Year from Wikipedia's West End product list; the reprint is confirmed by the Classic Adventures article on the Archivum mirror. The scenario itself is not described because the Wookieepedia page 402'd on every attempt.",
+   "note": "Youtini dates it September 1992. Reprinted in Classic Adventures.",
    "eras": [
     "New Republic"
    ],
@@ -1495,7 +1497,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Supernova_(sourcebook)",
    "system": "d6",
-   "note": "Title collision: the bare title serves the astronomical phenomenon on both wikis, and Wookieepedia files the book as Supernova (sourcebook). 1993; includes system background alongside the adventures."
+   "note": "1993; includes system background alongside the adventures."
   },
   {
    "id": "twin-stars-of-kira",
@@ -1508,7 +1510,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Twin_Stars_of_Kira_(sourcebook)",
    "system": "d6",
-   "note": "Title collision: on Wookieepedia the bare title serves the in-universe binary system and the book sits at Twin Stars of Kira (sourcebook). 96 pages, 1993.",
+   "note": "96 pages, 1993. Named for the in-universe binary system.",
    "eras": [
     "New Republic"
    ],
@@ -1542,7 +1544,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",
-   "note": "Year from Wikipedia's West End product list; Youtini gives 1 July 1995. Contents (Graveyard of Alderaan, Domain of Evil; authors Bill Slavicsek and Jim Bambra) from Youtini.",
+   "note": "Youtini gives 1 July 1995. Contents: Graveyard of Alderaan and Domain of Evil; authors Bill Slavicsek and Jim Bambra.",
    "eras": [
     "Rebellion"
    ],
@@ -1559,7 +1561,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Classic_Campaigns",
    "system": "d6",
-   "note": "Year conflict: the Wookieepedia mirror gives 1995, Wikipedia's West End product list gives 1994. 1995 used here as the dedicated article's figure."
+   "note": "The year is unsettled: the Wookieepedia mirror gives 1995, Wikipedia's West End product list gives 1994. 1995 is used here."
   },
   {
    "id": "classic-adventures-volume-three",
@@ -1572,7 +1574,6 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars_Classic_Adventures_Volume_Three",
    "system": "d6",
-   "note": "Wikipedia titles its article Star Wars Classic Adventures Volume Three; the Wookieepedia form used here, Classic Adventures: Volume Three, matches how other West End pages cite it.",
    "eras": [
     "Rebellion"
    ],
@@ -1589,7 +1590,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",
-   "note": "Year from Wikipedia's West End product list; Youtini gives 1 January 1997. Contents from Youtini: eleven Adventure Journal pieces, among them Stranded, The Gree Enclave, The Kaal Connection, Relic, Counterstrike and The Pentastar Alignment."
+   "note": "Youtini gives 1 January 1997. Contents: eleven Adventure Journal pieces, among them Stranded, The Gree Enclave, The Kaal Connection, Relic, Counterstrike and The Pentastar Alignment."
   },
   {
    "id": "instant-adventures",
@@ -1602,7 +1603,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars_Instant_Adventures",
    "system": "d6",
-   "note": "Year conflict: Wikipedia's article says 1997, its own West End product list says 1996; 1997 used as the dedicated article's figure. 64 pages, six credited authors."
+   "note": "Wikipedia's article says 1997 and its product list 1996; 1997 is used here. 64 pages, six credited authors."
   },
   {
    "id": "tapani-sector-instant-adventures",
@@ -1615,7 +1616,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",
-   "note": "Year from Wikipedia's West End product list; Youtini gives 1 June 1997. Scenarios per Youtini: The Mecetti File, The Bacta Heist, Lost Destiny, Blood Inheritance, The Event of the Season; authors David Ackerman-Gray, James L. Cambias, Chris Doyle, Anthony P. Russo, Lester Smith."
+   "note": "Youtini gives 1 June 1997. Scenarios: The Mecetti File, The Bacta Heist, Lost Destiny, Blood Inheritance, The Event of the Season; authors David Ackerman-Gray, James L. Cambias, Chris Doyle, Anthony P. Russo, Lester Smith."
   },
   {
    "id": "classic-adventures-volume-five",
@@ -1628,7 +1629,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
    "system": "d6",
-   "note": "Year from Wikipedia's West End product list; Youtini gives 1 January 1998. Contents from Youtini: Starfall, Strike Force: Shantipole, The Game Chambers of Questal. Wikipedia's list shows no later Classic Adventures volume."
+   "note": "Youtini gives 1 January 1998. Contents: Starfall, Strike Force: Shantipole, The Game Chambers of Questal. Wikipedia's list shows no later Classic Adventures volume."
   },
   {
    "id": "star-wars-roleplaying-game-core-rulebook",
@@ -1654,7 +1655,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Invasion_of_Theed_Adventure_Game",
    "system": "d20",
-   "note": "A boxed set rather than a book: a rulebook, an adventure, character record sheets, character markers and a Hasbro Rorworr figure. The archivum article's page figure of 96 is for the product as a whole, not for the rulebook alone, so no component page count is confirmed. Released 22 November 2000, by Bill Slavicsek. Included here because it is a published product of the d20 line; the line's other boxed accessories, a Gamemaster Screen and Deluxe Character Record Sheets, are not.",
+   "note": "A boxed set rather than a book: a rulebook, an adventure, character record sheets, character markers and a Hasbro Rorworr figure. Released 22 November 2000, by Bill Slavicsek.",
    "eras": [
     "Rise of the Empire"
    ],
@@ -1671,7 +1672,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Alien_Anthology",
    "system": "d20",
-   "note": "October 2001, 128 pages, ISBN 0786926635, by Steve Miller and Owen K.C. Stephens. A separate book from the 2003 Ultimate Alien Anthology, which the archive already holds and which supersedes it. Also distinct from West End Games' Alien Encounters (1998)."
+   "note": "October 2001, 128 pages, ISBN 0786926635, by Steve Miller and Owen K.C. Stephens. A separate book from the 2003 Ultimate Alien Anthology, which supersedes it. Also distinct from West End Games' Alien Encounters (1998)."
   },
   {
    "id": "living-force-campaign-guide",
@@ -1684,7 +1685,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/Living_Force_Campaign_Guide",
    "system": "d20",
-   "note": "The cited title 'The Living Force Campaign Guide' is wrong: the published title carries no leading 'The'. It is a real 64-page book (Wizards of the Coast, 2001, ISBN 0786919639, by Robert Wiese and Andy Collins), distinct from Living Force itself, the RPGA organised-play campaign that ran 2001-2007 and that this book supports.",
+   "note": "A 64-page book (Wizards of the Coast, 2001, ISBN 0786919639, by Robert Wiese and Andy Collins), distinct from Living Force itself, the RPGA organised-play campaign that ran 2001-2007 and that this book supports.",
    "eras": [
     "Rise of the Empire"
    ],
@@ -1701,7 +1702,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Rebellion_Era_Sourcebook",
    "system": "d20",
-   "note": "Not the same book as the Rebellion Era Campaign Guide, which the archive already holds: that is the 2009 Saga Edition treatment of the same period. This is the 2001 d20 one - September 2001, 159 pages, ISBN 0786918373, by Bill Slavicsek, Steve Miller and Owen K.C. Stephens.",
+   "note": "Not the same book as the Rebellion Era Campaign Guide, the 2009 Saga Edition treatment of the same period. This is the 2001 d20 one - September 2001, 159 pages, ISBN 0786918373, by Bill Slavicsek, Steve Miller and Owen K.C. Stephens.",
    "eras": [
     "Rebellion"
    ],
@@ -1735,7 +1736,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Secrets_of_Tatooine",
    "system": "d20",
-   "note": "May 2001, ISBN 078691839X. Page count not stated by the sources fetched, so it is left unrecorded rather than guessed.",
+   "note": "May 2001, ISBN 078691839X.",
    "eras": [
     "Rise of the Empire",
     "Rebellion",
@@ -1754,7 +1755,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Starships_of_the_Galaxy",
    "system": "d20",
-   "note": "Title collision, resolved. Two different books carry this title. This is the d20 one: 30 November 2001, 96 pages, ISBN 0786918594, by Owen K.C. Stephens. The other is a Saga Edition book of 18 December 2007, 160 pages, ISBN 078694823X. The archive's existing 'Starships of the Galaxy' record is the 2007 Saga Edition book - it is dated 2007, its system is Saga Edition, and it cites the Saga Edition article - so the 2001 d20 book was the one missing. The year is appended to the title here only to keep two same-titled books apart; the cover title is simply Starships of the Galaxy. Wookieepedia notes this 2001 edition was never updated to the 2002 revised rules."
+   "note": "Two different books carry this title. This is the d20 one: 30 November 2001, 96 pages, ISBN 0786918594, by Owen K.C. Stephens. The other is a Saga Edition book of 18 December 2007, 160 pages, ISBN 078694823X. The cover title is simply Starships of the Galaxy; the year is added here to tell the two books apart. Wookieepedia notes this 2001 edition was never updated to the 2002 revised rules."
   },
   {
    "id": "the-dark-side-sourcebook",
@@ -1787,7 +1788,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Arms_%26_Equipment_Guide",
    "system": "d20",
-   "note": "October 2002, ISBN 0786927828, by Jeff Grubb and Owen K.C. Stephens, co-published with LucasBooks. Title collision: Wizards also published an unrelated Dungeons and Dragons Arms and Equipment Guide (d20, 2003; the name goes back to a 1991 TSR AD&D book). This is the Star Wars one. Page count not stated by the sources fetched."
+   "note": "October 2002, ISBN 0786927828, by Jeff Grubb and Owen K.C. Stephens, co-published with LucasBooks. Title collision: Wizards also published an unrelated Dungeons and Dragons Arms and Equipment Guide (d20, 2003; the name goes back to a 1991 TSR AD&D book). This is the Star Wars one."
   },
   {
    "id": "power-of-the-jedi-sourcebook",
@@ -1838,7 +1839,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Tempest_Feud",
    "system": "d20",
-   "note": "March 2002, 128 pages, by Jeff Grubb and Owen K.C. Stephens; set in 19 ABY. The only standalone published adventure of the d20 line - the rest of its adventure output was RPGA Living Force material for members only. Unrelated to the 2008 novel Tempest, which the archive holds separately.",
+   "note": "March 2002, 128 pages, by Jeff Grubb and Owen K.C. Stephens; set in 19 ABY. The only standalone published adventure of the d20 line - the rest of its adventure output was RPGA Living Force material for members only. Unrelated to the 2008 novel Tempest.",
    "eras": [
     "New Republic"
    ],
@@ -1885,7 +1886,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/Galactic_Campaign_Guide",
    "system": "d20",
-   "note": "1 August 2003, 160 pages, ISBN 0786928921, by Peter Schweighofer and J.D. Wiker. Cited to Jedipedia because Wookieepedia returned 402 repeatedly and the Archivum mirror has no article. Not the same as any of the Saga Edition campaign guides, which are era books."
+   "note": "1 August 2003, 160 pages, ISBN 0786928921, by Peter Schweighofer and J.D. Wiker. Not the same as any of the Saga Edition campaign guides, which are era books."
   },
   {
    "id": "hero-s-guide",
@@ -1898,7 +1899,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.allbookstores.com/book/9780786928835",
    "system": "d20",
-   "note": "1 June 2003, 160 pages, ISBN 0786928832, by J.D. Wiker and Rodney Thompson. Requires the Revised Core Rulebook. Wookieepedia returned 402 on every attempt and the Archivum mirror has no article for it, so a bookseller database is cited instead."
+   "note": "1 June 2003, 160 pages, ISBN 0786928832, by J.D. Wiker and Rodney Thompson. Requires the Revised Core Rulebook."
   },
   {
    "id": "ultimate-alien-anthology",
@@ -1924,7 +1925,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Galactic_Gazetteer:_Hoth_and_the_Greater_Javin",
    "system": "d20",
-   "note": "Confirmed: Wizards of the Coast, 25 March 2004, by Craig Robert Carey, Jason Fry and Daniel Wallace. It is a free downloadable web enhancement for the Revised Core Rulebook, not a print book, so it has no ISBN or page count. RPGGeek classes it as a Web Enhancement for the WotC Revised Edition. Note that 'Galactic Gazetteer' is also the name of a chapter inside The Clone Wars Campaign Guide."
+   "note": "Wizards of the Coast, 25 March 2004, by Craig Robert Carey, Jason Fry and Daniel Wallace. It is a free downloadable web enhancement for the Revised Core Rulebook, not a print book, so it has no ISBN or page count. RPGGeek classes it as a Web Enhancement for the WotC Revised Edition. Note that 'Galactic Gazetteer' is also the name of a chapter inside The Clone Wars Campaign Guide."
   },
   {
    "id": "geonosis-and-the-outer-rim-worlds",
@@ -1950,7 +1951,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://youtini.com/media/star-wars-roleplaying-game-ultimate-adversaries",
    "system": "d20",
-   "note": "June 2004, ISBN 0786930543, by Eric Cagle, Michelle Lyons, Michael Mikaelian, Steve Miller, Owen K.C. Stephens and Wil Upchurch. The last d20 supplement Wizards published; nothing further appeared until Saga Edition in June 2007. Day uncertain: sources give 1 June and 16 June 2004. Wookieepedia returned 402 repeatedly, so a book database is cited."
+   "note": "June 2004, ISBN 0786930543, by Eric Cagle, Michelle Lyons, Michael Mikaelian, Steve Miller, Owen K.C. Stephens and Wil Upchurch. The last d20 supplement Wizards published; nothing further appeared until Saga Edition in June 2007. Day uncertain: sources give 1 June and 16 June 2004."
   },
   {
    "id": "dawn-of-defiance",
@@ -1963,7 +1964,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Dawn_of_Defiance",
    "system": "Saga Edition",
-   "note": "Not a print book: ten adventures released free on the Wizards website, The Traitor's Gambit (November 2007) through Jaws of the Sarlacc (October 2009). Year given is the first installment. Wookieepedia's Wizards of the Coast page lists it among the Saga Edition products, which is why it is filed here rather than dropped.",
+   "note": "Not a print book: ten adventures released free on the Wizards website, The Traitor's Gambit (November 2007) through Jaws of the Sarlacc (October 2009). Year given is the first installment. Wookieepedia's Wizards of the Coast page lists it among the Saga Edition products.",
    "eras": [
     "Rise of the Empire"
    ],
@@ -2023,7 +2024,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/Scum_and_Villainy",
    "system": "Saga Edition",
-   "note": "Year corrected from 2010: Jedipedia gives 18 November 2008, AbeBooks and Noble Knight both list 2008, and an EN World review thread from January 2009 describes it as months old. 224 pages, ISBN 0786950358. Not to be confused with Wretched Hives of Scum and Villainy, a West End Games d6 book from 1997 (ISBN 087431500X)."
+   "note": "Jedipedia gives 18 November 2008; AbeBooks and Noble Knight both list 2008. 224 pages, ISBN 0786950358. Not to be confused with Wretched Hives of Scum and Villainy, a West End Games d6 book from 1997 (ISBN 087431500X)."
   },
   {
    "id": "the-force-unleashed-campaign-guide",
@@ -2139,7 +2140,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/The_Clone_Wars_Campaign_Guide",
    "system": "Saga Edition",
-   "note": "Year corrected from 2008: Jedipedia gives 20 January 2009, and AbeBooks and Noble Knight both list 2009. 224 pages, ISBN 0786949996. Wookieepedia was unreachable to cross-check, so treat the exact day as good but not gold.",
+   "note": "Jedipedia gives 20 January 2009; AbeBooks and Noble Knight both list 2009. 224 pages, ISBN 0786949996. The exact day rests on one source.",
    "eras": [
     "Rise of the Empire"
    ],
@@ -2182,7 +2183,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Edge_of_the_Empire_Beginner_Game",
    "system": "Narrative Dice",
-   "note": "Released 17 December 2012, ahead of the 2013 Core Rulebook, so Legends by publication date - earlier than the 2013-2017 window this segment nominally covers.",
+   "note": "Released 17 December 2012, ahead of the 2013 Core Rulebook.",
    "eras": [
     "Rebellion"
    ],
@@ -2267,7 +2268,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Edge_of_the_Empire_Game_Master%27s_Kit",
    "system": "Narrative Dice",
-   "note": "Released 5 July 2013. An accessory rather than a sourcebook; include or drop depending on how the shelf treats screens.",
+   "note": "Released 5 July 2013. An accessory rather than a sourcebook.",
    "eras": [
     "Rebellion"
    ],
@@ -2284,7 +2285,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Shadows_of_a_Black_Sun",
    "system": "Narrative Dice",
-   "note": "One product under two names. Archivum's article (filed under the original name) states it was released 15 June 2013 for Free RPG Day as 'Shadows of a Black Sun' and reissued as a free download under the title 'Under a Black Sun' on 5 September 2013; Wikipedia's line listing dates 'Under a Black Sun' to 15 June 2013. Either way the year is 2013 and the record is Legends. 42 pages, Edge of the Empire.",
+   "note": "One product under two names. Released 15 June 2013 for Free RPG Day as 'Shadows of a Black Sun', reissued as a free download on 5 September 2013. 42 pages, Edge of the Empire.",
    "eras": [
     "Rebellion"
    ],
@@ -2420,7 +2421,7 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Stay_on_Target_(sourcebook)",
    "system": "Narrative Dice",
-   "note": "Post-2014 FFG, filed canon. Title collision: Wookieepedia's bare 'Stay on Target' is an in-universe Rebel propaganda poster. Catalogued here is the FFG sourcebook, SKU SWA25, 96 pages, 23 December 2014.",
+   "note": "Post-2014 FFG, filed canon. 'Stay on Target' is also an in-universe Rebel propaganda poster. SKU SWA25, 96 pages, 23 December 2014.",
    "eras": [
     "Age of Rebellion"
    ],
@@ -2539,7 +2540,7 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/news/2015/2/5/journey-into-hutt-space/",
    "system": "Narrative Dice",
-   "note": "Year corrected from 2014: announced September 2014 but released 5 February 2015, per Fantasy Flight's own 'now available' announcement and Wookieepedia. An Edge of the Empire supplement, 144 pages, ISBN 9781616616939. Filed canon as a post-April-2014 release; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends.",
+   "note": "Announced September 2014 but released 5 February 2015. An Edge of the Empire supplement, 144 pages, ISBN 9781616616939. Filed canon as a post-April-2014 release; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends.",
    "eras": [
     "Age of Rebellion"
    ],
@@ -2573,7 +2574,7 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/products/star-wars-force-and-destiny/products/star-wars-force-and-destiny-beginner-game/",
    "system": "Narrative Dice",
-   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Published 18 June 2015, a month before the core rulebook. Its follow-up adventure Lure of the Lost was a free PDF download, not a published book, and is not catalogued.",
+   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Published 18 June 2015, a month before the core rulebook. Its follow-up adventure Lure of the Lost was a free PDF download, not a published book.",
    "eras": [
     "Age of Rebellion"
    ],
@@ -2675,7 +2676,7 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Friends_Like_These",
    "system": "Narrative Dice",
-   "note": "Post-2014 FFG, filed canon. 96 pages. Written for Age of Rebellion but sold as compatible with Edge of the Empire and Force and Destiny. Released December 2016: FFG's 15 August 2016 announcement promised it for the fourth quarter of that year, Bell of Lost Souls reported it 'on shelves now' on 11 December 2016, and Wookieepedia, Wikipedia and Jedi-Bibliothek give 8 December 2016. Audit-23 had dated it 2017 from Noble Knight's catalogue and first reviews in January 2017, which came after release.",
+   "note": "Post-2014 FFG, filed canon. 96 pages. Written for Age of Rebellion but sold as compatible with Edge of the Empire and Force and Destiny. Released December 2016; Wookieepedia, Wikipedia and Jedi-Bibliothek all give the 8th.",
    "eras": [
     "Age of Rebellion"
    ],
@@ -2709,7 +2710,7 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/news/2015/11/2/nexus-of-power/",
    "system": "Narrative Dice",
-   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Announced November 2015, published March 2016; the source cited is the publisher's announcement.",
+   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Announced November 2015, published March 2016.",
    "eras": [
     "Age of Rebellion"
    ],
@@ -2760,7 +2761,7 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/news/2017/1/13/disciples-of-harmony/",
    "system": "Narrative Dice",
-   "note": "Force and Destiny Consular sourcebook, confirmed. Announced 13 January 2017 and released 1 June 2017; sold at retail as 'Disciples of Harmony: A Sourcebook for Consulars', product code SWF35. Filed canon as a post-April-2014 release; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends.",
+   "note": "Announced 13 January 2017 and released 1 June 2017; sold at retail as 'Disciples of Harmony: A Sourcebook for Consulars', product code SWF35. Filed canon as a post-April-2014 release; Wookieepedia notes Fantasy Flight supplements do not strictly adhere to either canon or Legends.",
    "eras": [
     "Age of Rebellion"
    ],
@@ -2777,7 +2778,7 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/news/2017/10/19/begin-your-search-1/",
    "system": "Narrative Dice",
-   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Published 19 October 2017. Unrelated to the comic Darth Maul: Son of Dathomir already held.",
+   "note": "Post-2014 Fantasy Flight release, catalogued as canon. Published 19 October 2017. Unrelated to the comic Darth Maul: Son of Dathomir.",
    "eras": [
     "Age of Rebellion"
    ],
@@ -2794,7 +2795,7 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/products/star-wars-edge-of-the-empire/products/no-disintegrations/",
    "system": "Narrative Dice",
-   "note": "Published 2 February 2017, so filed as canon. Title collision: the bare title is a Wookieepedia disambiguation page pointing at the Legends short story 'No Disintegrations, Please'; this record is the FFG sourcebook. Disambiguated on apply: West End Games published a d6 bounty-hunter adventure book under this title in 1997 and Fantasy Flight an Edge of the Empire career book in 2017. Neither holds the bare title.",
+   "note": "Published 2 February 2017, so filed as canon. West End Games also published a d6 adventure book under this title, in 1997.",
    "eras": [
     "Age of Rebellion"
    ],
@@ -2828,7 +2829,7 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Dawn_of_Rebellion",
    "system": "Narrative Dice",
-   "note": "Line-agnostic: branded to no single line and usable with Edge of the Empire, Age of Rebellion and Force and Destiny alike. Post-2014 Fantasy Flight release, catalogued as canon. Published 22 February 2018; 144 pages, with a foreword by Dave Filoni. Distinct from the novel A New Dawn.",
+   "note": "Branded to no single line and usable with Edge of the Empire, Age of Rebellion and Force and Destiny alike. Post-2014 Fantasy Flight release, catalogued as canon. Published 22 February 2018; 144 pages, with a foreword by Dave Filoni. Distinct from the novel A New Dawn.",
    "eras": [
     "Age of Rebellion"
    ],
@@ -2896,7 +2897,7 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Allies_and_Adversaries",
    "system": "Narrative Dice",
-   "note": "Line-agnostic: an Essential Collection volume compatible with all three lines. Post-2014 Fantasy Flight release, catalogued as canon. Published 18 April 2019. Not the Fate of the Jedi novel Allies, which the archive already holds."
+   "note": "An Essential Collection volume compatible with all three lines. Post-2014 Fantasy Flight release, catalogued as canon. Published 18 April 2019. Not the Fate of the Jedi novel Allies."
   },
   {
    "id": "collapse-of-the-republic",
@@ -2909,7 +2910,7 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/news/2019/3/8/collapse-of-the-republic/",
    "system": "Narrative Dice",
-   "note": "Line-agnostic: an era sourcebook compatible with all three lines, and the direct sequel to Rise of the Separatists. Post-2014 Fantasy Flight release, catalogued as canon. Published 28 June 2019.",
+   "note": "An era sourcebook compatible with all three lines, and the direct sequel to Rise of the Separatists. Post-2014 Fantasy Flight release, catalogued as canon. Published 28 June 2019.",
    "eras": [
     "Fall of the Jedi"
    ],
@@ -2926,7 +2927,7 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Gadgets_and_Gear",
    "system": "Narrative Dice",
-   "note": "Line-agnostic: an Essential Collection volume compatible with all three lines. Post-2014 Fantasy Flight release, catalogued as canon. Published 13 September 2019."
+   "note": "An Essential Collection volume compatible with all three lines. Post-2014 Fantasy Flight release, catalogued as canon. Published 13 September 2019."
   },
   {
    "id": "rise-of-the-separatists",
@@ -2939,7 +2940,7 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://jedipedia.net/wiki/Rise_of_the_Separatists",
    "system": "Narrative Dice",
-   "note": "Line-agnostic: an era sourcebook compatible with all three lines. Post-2014 Fantasy Flight release, catalogued as canon. Announced August 2018 but published 9 May 2019; 144 pages.",
+   "note": "An era sourcebook compatible with all three lines. Post-2014 Fantasy Flight release, catalogued as canon. Announced August 2018 but published 9 May 2019; 144 pages.",
    "eras": [
     "Fall of the Jedi"
    ],
@@ -2956,7 +2957,7 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.fantasyflightgames.com/en/products/star-wars-roleplaying-game/products/starships-and-speeders/",
    "system": "Narrative Dice",
-   "note": "Publisher page gives 144 pages and 'more than 130 vehicles ... from civilian speeders to mighty battleships', compiled from all three lines plus never-before-profiled craft; not standalone, a core rulebook is required. Date conflict unresolved: the FFG product page shows a release date of 6 November 2019 (the announcement), while Wikipedia's line listing gives 28 February 2020, ISBN 9781633443679; year kept as 2020."
+   "note": "Publisher page gives 144 pages and 'more than 130 vehicles ... from civilian speeders to mighty battleships', compiled from all three lines plus never-before-profiled craft; not standalone, a core rulebook is required. The publisher's page shows 6 November 2019 (the announcement); Wikipedia gives 28 February 2020, used here. ISBN 9781633443679."
   },
   {
    "id": "the-new-essential-guide-to-alien-species",
@@ -2968,7 +2969,7 @@ window.SWSOURCES = {
    "syn": "Alphabetical guide to more than one hundred species, giving homeworlds, pronunciations and a new full-color illustration for each entry.",
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_New_Essential_Guide_to_Alien_Species",
-   "note": "Successor to Ann Margaret Lewis's The Essential Guide to Alien Species (Del Rey, 2001), which the archive holds separately. It is a revised and expanded replacement rather than a reprint: Lewis co-wrote it with Helen Keier, and it is the first edition of the guide printed in full color, with new illustrations by Chris Trevas and William O'Connor for each of 100+ species and coverage extended to prequel-era material. Published October 31, 2006; a Del Rey eBook followed in April 2013. Cover title carries the Star Wars prefix."
+   "note": "Successor to Ann Margaret Lewis's The Essential Guide to Alien Species (Del Rey, 2001). It is a revised and expanded replacement rather than a reprint: Lewis co-wrote it with Helen Keier, and it is the first edition of the guide printed in full color, with new illustrations by Chris Trevas and William O'Connor for each of 100+ species and coverage extended to prequel-era material. Published October 31, 2006; a Del Rey eBook followed in April 2013. Cover title carries the Star Wars prefix."
   },
   {
    "id": "the-new-essential-guide-to-droids",
@@ -2980,7 +2981,7 @@ window.SWSOURCES = {
    "syn": "Ninety droids sorted across the five droid classes, plus four cyborgs, with histories, capabilities, schematics and manufacturer notes.",
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_New_Essential_Guide_to_Droids",
-   "note": "Updated edition of Daniel Wallace's The Essential Guide to Droids (Del Rey, February 1999), held separately. Same author; the 1999 book gave each of 100 droids a two-page spread, while the 2006 edition reorganizes around the five droid classes, covers 90 droids plus four cyborgs, and adds prequel and Clone Wars models. Illustrated by Ian Fullwood. Published June 27, 2006."
+   "note": "Updated edition of Daniel Wallace's The Essential Guide to Droids (Del Rey, February 1999). Same author; the 1999 book gave each of 100 droids a two-page spread, while the 2006 edition reorganizes around the five droid classes, covers 90 droids plus four cyborgs, and adds prequel and Clone Wars models. Illustrated by Ian Fullwood. Published June 27, 2006."
   },
   {
    "id": "the-complete-star-wars-encyclopedia",
@@ -2992,7 +2993,7 @@ window.SWSOURCES = {
    "syn": "Three-volume A-to-Z reference drawing on three decades of films, novels, comics, radio dramas and games. The largest single Legends reference set.",
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_Complete_Star_Wars_Encyclopedia",
-   "note": "Second iteration of the 1998 Star Wars Encyclopedia, not a reprint: a boxed set of three volumes (A-G, H-O, P-Z) adding a decade of new material. By Stephen J. Sansweet and Pablo Hidalgo with Bob Vitas, Daniel Wallace and others. Published December 2008; sources disagree on extent (1,224 vs 1,408 pages), so page count is not recorded here."
+   "note": "Second iteration of the 1998 Star Wars Encyclopedia, not a reprint: a boxed set of three volumes (A-G, H-O, P-Z) adding a decade of new material. By Stephen J. Sansweet and Pablo Hidalgo with Bob Vitas, Daniel Wallace and others. Published December 2008; sources disagree on extent (1,224 vs 1,408 pages)."
   },
   {
    "id": "star-wars-episode-i-the-visual-dictionary",
@@ -3004,7 +3005,7 @@ window.SWSOURCES = {
    "syn": "Annotated photography of the props, costumes, droids and equipment of The Phantom Menace, with cut-away drawings from ILM specialists.",
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Episode_I_The_Visual_Dictionary",
-   "note": "By David West Reynolds, 64 pages, published May 1999. Second book in DK's Visual Dictionary line after Star Wars: The Visual Dictionary (1998). Its contents were folded into Star Wars: The Complete Visual Dictionary (2006) and later superseded by Star Wars: The Phantom Menace: The Expanded Visual Dictionary (2012). Wookieepedia files it with an extra colon as Star Wars: Episode I: The Visual Dictionary."
+   "note": "By David West Reynolds, 64 pages, published May 1999. Second book in DK's Visual Dictionary line after Star Wars: The Visual Dictionary (1998). Its contents were folded into Star Wars: The Complete Visual Dictionary (2006) and later superseded by Star Wars: The Phantom Menace: The Expanded Visual Dictionary (2012)."
   },
   {
    "id": "inside-the-worlds-of-star-wars-episode-i",
@@ -3028,7 +3029,7 @@ window.SWSOURCES = {
    "syn": "DK's canon fact compendium of lists, facts and questions and answers across the characters, worlds and technology of the films and series.",
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Absolutely_Everything_You_Need_to_Know",
-   "note": "An Updated and Expanded edition followed on 3 October 2017 (its page count is unconfirmed). Wookieepedia records that the book carries a disclaimer and that a few details were later declared non-canon."
+   "note": "An Updated and Expanded edition followed on 3 October 2017. Wookieepedia records that the book carries a disclaimer and that a few details were later declared non-canon."
   },
   {
    "id": "star-wars-character-encyclopedia-updated-and",
@@ -3076,7 +3077,7 @@ window.SWSOURCES = {
    "syn": "Character and hardware profiles for Rogue One, with newly commissioned annotated cross-sections of its vehicles and mapped-out locations.",
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Rogue_One:_The_Ultimate_Visual_Guide",
-   "note": "By Pablo Hidalgo, 200 pages, published December 16, 2016 alongside the film. The gazetteer cites it as Rogue One: The Ultimate Visual Guide; the full published title carries the Star Wars prefix, which is the form used here and on Wookieepedia. Post-2014 DK title, so canon. Known to contain several errors (misspelled names, shoretroopers captioned as sandtroopers)."
+   "note": "By Pablo Hidalgo, 200 pages, published December 16, 2016 alongside the film. Post-2014 DK title, so canon. Known to contain several errors (misspelled names, shoretroopers captioned as sandtroopers)."
   },
   {
    "id": "star-wars-made-easy-a-beginner-s-guide-to-a-",
@@ -3088,7 +3089,7 @@ window.SWSOURCES = {
    "syn": "Short question-and-answer primer aimed at newcomers, explaining the saga's people, factions and terminology at a glance.",
    "cont": "canon",
    "src": "https://www.waterstones.com/book/star-wars-made-easy/christian-blauvelt/9780241305751",
-   "note": "By Christian Blauvelt. Sits at the edge of this shelf: an out-of-universe primer to the saga rather than a gazetteer of the galaxy. Drop it if the shelf is meant to be strictly in-galaxy reference."
+   "note": "By Christian Blauvelt. An out-of-universe primer to the saga rather than a gazetteer of the galaxy."
   },
   {
    "id": "star-wars-the-visual-encyclopedia",
@@ -3112,7 +3113,7 @@ window.SWSOURCES = {
    "syn": "Compendium of more than 200 canon vehicles, from starfighters and freighters to ground transports, with origins and operators.",
    "cont": "canon",
    "src": "https://www.waterstones.com/book/star-wars-encyclopedia-of-starfighters-and-other-vehicles/landry-q-walker/9780241310113",
-   "note": "By Landry Q. Walker. A second edition under the identical title, rewritten by Brandon Wainerdi with 70+ new vehicles and the first canon MGLT figures, was published by DK in September 2025; it is not listed separately because the published title is the same."
+   "note": "By Landry Q. Walker. A second edition under the identical title, rewritten by Brandon Wainerdi with 70+ new vehicles and the first canon MGLT figures, was published by DK in September 2025."
   },
   {
    "id": "star-wars-alien-archive",
@@ -3124,7 +3125,7 @@ window.SWSOURCES = {
    "syn": "Illustrated guide to over 200 species, framed as a traveller's journal recovered from the Graf Archive and annotated by an archivist with facts, legends and famous members.",
    "cont": "canon",
    "src": "https://www.waterstones.com/book/star-wars-alien-archive/egmont-publishing-uk/9781405288477",
-   "note": "UK subtitle: An Illustrated Guide to the Species of the Galaxy. Egmont UK, 4 October 2018, 160 pages, ISBN 9781405288477, illustrated by Tim McDonagh; US edition from Disney-Lucasfilm Press 29 April 2019. In-universe conceit is an unknown traveller's journal found in the Graf Archive and restored by an archivist, covering locations such as the Mos Eisley cantina, Maz's castle and Jedha. Half in-universe in voice, so it could equally sit on the in-universe line."
+   "note": "UK subtitle: An Illustrated Guide to the Species of the Galaxy. Egmont UK, 4 October 2018, 160 pages, ISBN 9781405288477, illustrated by Tim McDonagh; US edition from Disney-Lucasfilm Press 29 April 2019. In-universe conceit is an unknown traveller's journal found in the Graf Archive and restored by an archivist, covering locations such as the Mos Eisley cantina, Maz's castle and Jedha. Half in-universe in voice."
   },
   {
    "id": "star-wars-women-of-the-galaxy",
@@ -3148,7 +3149,7 @@ window.SWSOURCES = {
    "syn": "Catalogue of lightsabers across the saga, each hilt newly rendered, with the history of its builder and the hands it passed through.",
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_The_Lightsaber_Collection",
-   "note": "By Daniel Wallace. Out-of-universe in voice, and a weapon catalogue rather than galactic reference, so neither line fits cleanly; filed here because it is illustrated reference."
+   "note": "By Daniel Wallace. Out-of-universe in voice, and a weapon catalogue rather than galactic reference."
   },
   {
    "id": "the-star-wars-book",
@@ -3172,7 +3173,7 @@ window.SWSOURCES = {
    "syn": "Expanded character reference of more than 275 entries, taking the encyclopedia through The Rise of Skywalker and The Mandalorian.",
    "cont": "canon",
    "src": "https://www.waterstones.com/book/star-wars-character-encyclopedia-updated-and-expanded-edition/simon-beecroft/pablo-hidalgo/9780241531624",
-   "note": "Distinct from the 2016 Updated and Expanded listed above: 288 pages, credited to Simon Beecroft, Pablo Hidalgo, Elizabeth Dowsett, Amy Richau and Dan Zehr. The one-word title difference is genuine but easy to mis-file."
+   "note": "Distinct from the 2016 Updated and Expanded: 288 pages, credited to Simon Beecroft, Pablo Hidalgo, Elizabeth Dowsett, Amy Richau and Dan Zehr."
   },
   {
    "id": "star-wars-skywalker-a-family-at-war",
@@ -3184,7 +3185,7 @@ window.SWSOURCES = {
    "syn": "Narrative history of the Skywalker line from Anakin to Ben Solo, tracing the family's falls and returns across the whole saga.",
    "cont": "canon",
    "src": "https://www.waterstones.com/book/star-wars-skywalker-a-family-at-war/kristin-baver/9780241467763",
-   "note": "By Kristin Baver. Styled on UK printings as Star Wars Skywalker - A Family At War. Narrative biography rather than illustrated gazetteer, so the line assignment is a judgement call."
+   "note": "By Kristin Baver. Styled on UK printings as Star Wars Skywalker - A Family At War. Narrative biography rather than illustrated gazetteer."
   },
   {
    "id": "star-wars-the-clone-wars-character-encyclope",
@@ -3220,7 +3221,7 @@ window.SWSOURCES = {
    "syn": "Illustrated guide to the High Republic: its Jedi, starships, lightsaber designs and the frontier the Order was pushing into.",
    "cont": "canon",
    "src": "https://www.waterstones.com/book/star-wars-the-high-republic-chronicles-of-the-jedi-an-illustrated-guide-to-the-galaxys-golden-age/cole-horton/9781803363455",
-   "note": "Insight Editions is the publisher of record: US edition 21 March 2023, ISBN 9781647226442, 160 pages, by Cole Horton with illustrator Yihyoung Li. Titan Books issued only the UK edition (28 February 2023, ISBN 9781803363455). The earlier hedge is resolved: the publisher blurb calls it an in-universe guide to the Jedi Knights, so the text is in-universe voiced."
+   "note": "Insight Editions is the publisher of record: US edition 21 March 2023, ISBN 9781647226442, 160 pages, by Cole Horton with illustrator Yihyoung Li. Titan Books issued only the UK edition (28 February 2023, ISBN 9781803363455). The publisher blurb calls it an in-universe guide to the Jedi Knights."
   },
   {
    "id": "star-wars-encyclopedia-the-comprehensive-gui",
@@ -3268,7 +3269,7 @@ window.SWSOURCES = {
    "syn": "Lucasfilm's in-universe news service, run as twelve weekly issues online in the months before Attack of the Clones. A website, not a print volume.",
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/HoloNet_News_(original_website)",
-   "note": "Not a book. HoloNet News was a promotional website at holonetnews.com, written by Pablo Hidalgo and Paul Ens with illustrations by Joe Corroney, publishing twelve weekly issues from February 28 to May 16, 2002, the film's release day. The citation HoloNet News Vol. 531 52 resolves to issue 52 of those twelve, which were numbered 45-56 inside in-universe volume 531; there is no volume 1-530 and no bound edition to shelve. Lucasfilm retired the site in October 2013 and redirected it to StarWars.com. Distinct from the in-universe HoloNet News service (a separate article) and from the Republic HoloNet News columns later carried in Star Wars Insider."
+   "note": "Not a book. HoloNet News was a promotional website at holonetnews.com, written by Pablo Hidalgo and Paul Ens with illustrations by Joe Corroney, publishing twelve weekly issues from February 28 to May 16, 2002, the film's release day. The twelve issues were numbered 45-56 inside in-universe volume 531. Lucasfilm retired the site in October 2013 and redirected it to StarWars.com. Distinct from the in-universe HoloNet News service and from the Republic HoloNet News columns later carried in Star Wars Insider."
   },
   {
    "id": "star-wars-the-force-awakens-rey-s-survival-g",
@@ -3280,7 +3281,7 @@ window.SWSOURCES = {
    "syn": "Rey's own annotated notebook on surviving Jakku: salvage runs, ship wrecks, local hazards and the leavings of the battle there.",
    "cont": "canon",
    "src": "https://www.waterstones.com/book/star-wars-the-force-awakens-reys-survival-guide/lucasfilm/9781405280501",
-   "note": "Egmont UK edition confirmed: 18 December 2015, 96 pages, hardback, ISBN 9781405280501, carrying Journey to Star Wars: The Force Awakens branding. The US replica-journal edition was issued by Studio Fun International in December 2015, credited to Jason Fry; that credit is uncorroborated here. Correction: the bare title Rey's Survival Guide is the wiki's in-universe article about the notebook Rey compiled on Jakku, not the real-world book - a title collision, not a short-title filing."
+   "note": "Egmont UK edition: 18 December 2015, 96 pages, hardback, ISBN 9781405280501, carrying Journey to Star Wars: The Force Awakens branding. A US replica-journal edition came from Studio Fun International in December 2015; its credit to Jason Fry is unconfirmed."
   },
   {
    "id": "star-wars-propaganda-a-history-of-persuasive",
@@ -3292,7 +3293,7 @@ window.SWSOURCES = {
    "syn": "In-universe history of persuasive art spanning the seven saga films through The Force Awakens, with fifty artworks made for the volume and credited to invented artists.",
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars_Propaganda:_A_History_of_Persuasive_Art_in_the_Galaxy",
-   "note": "By Pablo Hidalgo; Harper Design with becker&mayer!, 25 October 2016, 112 pages, fifty artworks created specifically for the volume plus ten detachable prints. The wiki describes coverage of all seven films then released, including The Force Awakens; the thousand-year span asserted earlier is not carried by any blurb I could reach, so it has been dropped rather than repeated."
+   "note": "By Pablo Hidalgo; Harper Design with becker&mayer!, 25 October 2016, 112 pages, fifty artworks created specifically for the volume plus ten detachable prints. Covers all seven films then released, including The Force Awakens."
   },
   {
    "id": "star-wars-the-rebel-files-collected-intellig",
@@ -3304,7 +3305,7 @@ window.SWSOURCES = {
    "syn": "The Alliance's own working file, recovered and annotated by the Resistance: charters, intelligence reports and operational records.",
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_The_Rebel_Files",
-   "note": "By Daniel Wallace, 176 pages. The wiki gives the full published title as The Rebel Files: Collected Intelligence of the Alliance. becker&mayer! boxed set with removable inserts, 21 November 2017 (1 December 2017 Australia); Chronicle Books book-only hardcover 3 July 2018. The wiki article does not mention the Titan Books UK edition claimed in the earlier note, so that attribution is unconfirmed. In-universe annotators include Leia Organa, Mon Mothma, Poe Dameron and Admiral Ackbar."
+   "note": "By Daniel Wallace, 176 pages. The wiki gives the full published title as The Rebel Files: Collected Intelligence of the Alliance. becker&mayer! boxed set with removable inserts, 21 November 2017 (1 December 2017 Australia); Chronicle Books book-only hardcover 3 July 2018. In-universe annotators include Leia Organa, Mon Mothma, Poe Dameron and Admiral Ackbar."
   },
   {
    "id": "star-wars-millennium-falcon-owners-workshop-",
@@ -3328,7 +3329,7 @@ window.SWSOURCES = {
    "syn": "Case records kept by galactic lawkeepers on the underworld's most wanted, from Hutt cartels to bounty hunters and pirates.",
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Scum_and_Villainy:_Case_Files_on_the_Galaxy%27s_Most_Notorious",
-   "note": "By Pablo Hidalgo. Title collision: the archive already holds a row called simply Scum and Villainy, which is the roleplaying supplement, not this 2018 in-universe casebook."
+   "note": "By Pablo Hidalgo. Not the Saga Edition roleplaying book Scum and Villainy."
   },
   {
    "id": "star-wars-smuggler-s-guide",
@@ -3340,7 +3341,7 @@ window.SWSOURCES = {
    "syn": "A logbook recovered from the Millennium Falcon, annotated in turn by Maz Kanata, Hondo Ohnaka, Dryden Vos, Lando Calrissian and Han Solo.",
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Star_Wars:_Smuggler%27s_Guide",
-   "note": "By Daniel Wallace, 160 pages, part of the deluxe Secrets of the Galaxy line that began with The Jedi Path. Title varies by edition, which matters for the citation: first published November 13, 2018 as an Amazon-exclusive deluxe edition from Epic Ink / becker&mayer! (delayed from October 30, 2018); Titan Books issued the UK edition on July 1, 2019 as Star Wars - The Smuggler's Guide, the form the gazetteer uses; Chronicle Books issued the standard US edition on September 17, 2019. Year recorded is first publication."
+   "note": "By Daniel Wallace, 160 pages, part of the deluxe Secrets of the Galaxy line that began with The Jedi Path. First published November 13, 2018 as an Amazon-exclusive deluxe edition from Epic Ink / becker&mayer! (delayed from October 30, 2018); Titan Books' UK edition July 1, 2019 as Star Wars - The Smuggler's Guide; Chronicle Books' standard US edition September 17, 2019."
   },
   {
    "id": "star-wars-rebel-starfighters-owners-workshop",
@@ -3376,7 +3377,7 @@ window.SWSOURCES = {
    "syn": "A guide to the Jedi Order in Luke Skywalker's voice, with fold-outs and inserts covering the Force, the Order and its history.",
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_The_Secrets_of_the_Jedi",
-   "note": "By Marc Sumerak, illustrated by Sergio Gomez Silvan; first of the Star Wars Secrets series. Title collision: the archive's existing Secrets of the Jedi row is Jude Watson's 2005 Legends novel. A redesigned edition, Star Wars: The Secrets of the Jedi: The Chronicles of Luke Skywalker, was published by Titan Books on 12 May 2026."
+   "note": "By Marc Sumerak, illustrated by Sergio Gomez Silvan; first of the Star Wars Secrets series. Not Jude Watson's 2005 Legends novel Secrets of the Jedi. A redesigned edition, Star Wars: The Secrets of the Jedi: The Chronicles of Luke Skywalker, was published by Titan Books on 12 May 2026."
   },
   {
    "id": "star-wars-tie-fighter-owners-workshop-manual",
@@ -3388,7 +3389,7 @@ window.SWSOURCES = {
    "syn": "Technical manual for the Sienar TIE line, from Imperial fighters to First Order variants, with schematics and pilot equipment.",
    "cont": "canon",
    "src": "https://www.waterstones.com/book/star-wars-tie-fighter/ryder-windham/chris-trevas/9781683835271",
-   "note": "By Ryder Windham with Chris Reiff and Chris Trevas. Title collision: the archive's existing Star Wars: TIE Fighter row is the 1994 LucasArts game, not this manual."
+   "note": "By Ryder Windham with Chris Reiff and Chris Trevas. Not the 1994 LucasArts game Star Wars: TIE Fighter."
   },
   {
    "id": "star-wars-galaxy-s-edge-traveler-s-guide-to-",
@@ -3400,7 +3401,7 @@ window.SWSOURCES = {
    "syn": "A visitor's handbook to Batuu and Black Spire Outpost, written for travellers arriving on the old trade-route world.",
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Galaxy%27s_Edge:_Traveler%27s_Guide_to_Batuu",
-   "note": "By Cole Horton. Digital release 23 June 2020, hardcover 21 July 2020. Distinct from the held novel Galaxy's Edge: Black Spire."
+   "note": "By Cole Horton. Digital release 23 June 2020, hardcover 21 July 2020. Distinct from the novel Galaxy's Edge: Black Spire."
   },
   {
    "id": "star-wars-battles-that-changed-the-galaxy",
@@ -3484,7 +3485,7 @@ window.SWSOURCES = {
    "syn": "Wedge Antilles narrates an in-universe history of starfighter combat in the Galactic Civil War: the ships, tactics and pilots on both sides, and what flying cost them.",
    "cont": "canon",
    "src": "https://www.penguin.com.au/books/star-wars-star-pilots-9780241785164",
-   "note": "By Chris Kempshall, 416 pages. Released 6 October 2026 in the US; the Australian edition is dated 5 January 2027. Shelved beside Kempshall's other in-universe histories rather than in the timeline."
+   "note": "By Chris Kempshall, 416 pages. Released 6 October 2026 in the US; the Australian edition is dated 5 January 2027."
   },
   {
    "id": "star-wars-journeys-beginnings",
@@ -3496,7 +3497,7 @@ window.SWSOURCES = {
    "syn": "An iOS app retelling the prequel trilogy as narrated interactive scenes wrapped around podracing and arena levels. A children's game, not a guide.",
    "cont": "canon",
    "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games",
-   "note": "Not a reference work. A free-to-try iOS app with in-app purchases from Disney Publishing Worldwide, listed on Wikipedia's list of Star Wars video games as a 2014 mobile title. It succeeded and absorbed Star Wars Journeys: The Phantom Menace (Disney Mobile / LucasArts, April 22, 2014). It does carry unlockable character, ship and location profiles alongside the games, which is the likeliest reason a gazetteer entry cited it, but the profiles are card-sized trivia inside a game, not a catalogued text. Common Sense Media's June 10, 2015 date is app version 1.8, not the launch. Continuity assigned by publication date under the post-April-2014 rule; Wookieepedia's own classification could not be fetched (its page returned 402 on every attempt)."
+   "note": "Not a reference work. A free-to-try iOS app with in-app purchases from Disney Publishing Worldwide, listed on Wikipedia's list of Star Wars video games as a 2014 mobile title. It succeeded and absorbed Star Wars Journeys: The Phantom Menace (Disney Mobile / LucasArts, April 22, 2014). It does carry unlockable character, ship and location profiles alongside the games, but the profiles are card-sized trivia inside a game, not a catalogued text. Common Sense Media's June 10, 2015 date is app version 1.8, not the launch. Filed as canon by its publication date."
   },
   {
    "id": "star-wars-datapad",
@@ -3508,7 +3509,7 @@ window.SWSOURCES = {
    "syn": "A mode inside the Play Disney Parks app that turns a phone into a datapad at Black Spire Outpost. An attraction interface, not a reference work.",
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Datapad",
-   "note": "Not a book. Star Wars: Datapad is a mode within Disney's Play Disney Parks mobile app rather than a standalone app, and most of it only functions inside Star Wars: Galaxy's Edge. It offers hack, scan, translate and tune tools plus the land-wide Outpost Control game, and tracks allegiance, equipment and collected star maps between visits. Launched May 24, 2019, a week before Galaxy's Edge opened at Disneyland on May 31, 2019. A separate Datapad variant was later built for the Galactic Starcruiser hotel. Any gazetteer citation to it points at software, not at text."
+   "note": "Not a book. Star Wars: Datapad is a mode within Disney's Play Disney Parks mobile app rather than a standalone app, and most of it only functions inside Star Wars: Galaxy's Edge. It offers hack, scan, translate and tune tools plus the land-wide Outpost Control game, and tracks allegiance, equipment and collected star maps between visits. Launched May 24, 2019, a week before Galaxy's Edge opened at Disneyland on May 31, 2019. A separate Datapad variant was later built for the Galactic Starcruiser hotel."
   }
  ]
 };

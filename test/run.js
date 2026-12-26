@@ -404,7 +404,7 @@ ok('atlas layer populated',(G.atlas||[]).length>6000,(G.atlas||[]).length+' syst
    is a known backlog, not a licence. This is a ratchet: the count may fall,
    never rise. Lower the ceiling whenever the backlog shrinks. */
 {
-  const CEILING=53;let over=0;
+  const CEILING=0;let over=0;
   (D.editions||[]).forEach(ed=>ed.eras.forEach(e=>e.items.forEach(it=>{if((it.syn||'').length>210)over++;})));
   ok('over-long synopses do not exceed '+CEILING,over<=CEILING,over+' over 210 characters');
 }
@@ -431,6 +431,300 @@ ok('atlas layer populated',(G.atlas||[]).length>6000,(G.atlas||[]).length+' syst
   shelf.forEach(b=>{if(!!b.eras===left.has(b.t))bad.push(b.t+(b.eras?': mapped but still in the ledger':': no era and no reason'));});
   un.forEach(u=>{if(!u.why)bad.push(u.t+': no reason');if(!shelf.some(b=>b.t===u.t))bad.push(u.t+': not on the shelf');});
   ok('every West End and Fantasy Flight book has an era or a stated reason for none',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+const bootApp=require('./dom-stub.js');
+/* 35. Every file the suite or verify.js reads survives a restore. The bundle
+   omitted data/audit-33, which test 34 reads, while `mirror-bundle check`
+   reported a match: it only compares what the manifest lists. A file is safe if
+   the bundle packs it, RECOVERY.md lists it as its own backup, or it is the
+   build output. */
+{
+  const cp=require('child_process'),os=require('os');
+  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'swman-')),out=path.join(tmp,'b.txt');
+  const bad=[];
+  try{
+    cp.execFileSync(process.execPath,[path.join(root,'scripts/mirror-bundle.js'),'pack',out],{stdio:'ignore'});
+    const packed=new Set((fs.readFileSync(out,'utf8').match(/^===== .+? =====$/gm)||[]).map(l=>l.slice(6,-6)));
+    const rec=fs.readFileSync(path.join(root,'RECOVERY.md'),'utf8');
+    const backed=new Set();(rec.match(/^\|.*$/gm)||[]).forEach(row=>{
+      (row.split('|')[1].match(/[\w.-]+\.(?:json|js|html)/g)||[]).forEach(f=>backed.add(f==='planets-noatlas.js'?'planets.js':f));});
+    const read=new Set();
+    ['test/run.js','scripts/verify.js'].forEach(src=>{
+      const t=fs.readFileSync(path.join(root,src),'utf8');
+      (t.match(/['"](?:\.\/)?[\w.\/-]+\.(?:js|json|log|html|webmanifest|md)['"]/g)||[]).forEach(m=>{
+        const f=m.slice(1,-1).replace(/^\.\//,'');
+        [f,'scripts/'+f].forEach(c=>{if(fs.existsSync(path.join(root,c))&&fs.statSync(path.join(root,c)).isFile())read.add(c);});});});
+    read.forEach(f=>{
+      if(f!=='sw-legends.html'&&!packed.has(f)&&!backed.has(path.basename(f)))bad.push(f);});
+  }catch(e){bad.push(e.message);}
+  finally{fs.rmSync(tmp,{recursive:true,force:true});}
+  ok('every file the suite and verify.js read is in the bundle or a listed backup',bad.length===0,bad.slice(0,4).join(', '));
+}
+
+/* 36. RECOVERY.md's counts are how a restorer tells a current backup from a
+   stale or truncated one. A count that has drifted makes a good restore look
+   broken, or a rolled-back one look fine (STATE.json's stale script count once
+   cried reclaim on an intact repo). */
+{
+  const rec=fs.readFileSync(path.join(root,'RECOVERY.md'),'utf8');
+  const items=D.editions.flatMap(e=>e.eras.flatMap(r=>r.items));
+  const n=k=>D.editions.find(e=>e.key===k).eras.reduce((a,r)=>a+r.items.length,0);
+  const allPaths=Object.values(P).flat();
+  const want=[[/([\d,]+) entries \(/,items.length],[/([\d,]+) Legends,/,n('legends')],[/([\d,]+) Canon\)/,n('canon')],
+    [/([\d,]+) places,/,G.places.length],[/([\d,]+) aliases/,Object.keys(G.aliases).length],
+    [/([\d,]+) hyperlanes/,G.lanes.length],[/([\d,]+) trial banks/,Object.keys(Q).length],
+    [/([\d,]+) questions/,Object.values(Q).reduce((a,b)=>a+b.length,0)],
+    [/([\d,]+) sourcebooks across/,S.books.length],[/across ([\d,]+) lines/,S.lines.length],
+    [/([\d,]+) reading paths/,allPaths.length],[/\(([\d,]+) stops\)/,allPaths.reduce((a,p)=>a+p.stops.length,0)],
+    [/([\d,]+) Flow nodes/,Object.values(F).reduce((a,f)=>a+f.nodes.filter(x=>!x.note).length,0)]];
+  const bad=[];
+  want.forEach(([re,v])=>{const m=re.exec(rec);
+    if(!m)bad.push('not found: '+re.source);
+    else if(+m[1].replace(/,/g,'')!==v)bad.push(m[0]+' but the data holds '+v);});
+  ok('the counts in RECOVERY.md match the data',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+/* 37. Data files are written by the appliers: a header, then
+   JSON.stringify(obj,null,1). A hand edit breaks that shape, and can hide a
+   duplicated key that silently overrides the first one. */
+{
+  const bad=[];
+  [['data.js','SWDATA'],['quizzes.js','SWQUIZ'],['paths.js','SWPATHS'],['flow.js','SWFLOW'],['sources.js','SWSOURCES']].forEach(([f,g])=>{
+    const s=fs.readFileSync(path.join(root,f),'utf8'),mark='window.'+g+' = ',at=s.indexOf(mark);
+    if(at<0||s!==s.slice(0,at+mark.length)+JSON.stringify(W[g],null,1)+';\n')bad.push(f);});
+  ok('data files are in the appliers\' serialized form (no hand edits)',bad.length===0,bad.join(', '));
+}
+
+/* 38. The shelf must still pass its own gate. source-patch and source-add send
+   the WHOLE shelf back through source-apply, so one hand-edited record that the
+   gate refuses blocks every later correction. */
+{
+  const cp=require('child_process'),os=require('os');
+  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'swsrc-')),f=path.join(tmp,'books.json');
+  const lineName={};S.lines.forEach(l=>{lineName[l.id]=l.name;});
+  fs.writeFileSync(f,JSON.stringify(S.books.map(b=>{const o=Object.assign({},b,{line:lineName[b.line]});delete o.id;return o;})));
+  let out='';
+  try{out=cp.execFileSync(process.execPath,[path.join(root,'scripts/source-apply.js'),f,'--dry'],{encoding:'utf8'});}
+  catch(e){out=String(e.stdout||e.message);}
+  finally{fs.rmSync(tmp,{recursive:true,force:true});}
+  const m=/accepted (\d+); rejected (\d+)/.exec(out);
+  ok('every shipped sourcebook still passes source-apply',!!m&&+m[1]===S.books.length&&m[2]==='0',
+     m?(out.split('\n').filter(l=>/REJECT/.test(l)).slice(0,3).join('; ')||m[0]):out.slice(0,200));
+}
+
+/* 39. The other half of test 33: an era source with no era link is a mapping
+   that was half removed, and renders nothing. */
+{
+  const bad=(S.books||[]).filter(b=>b.erasrc!==undefined&&b.eras===undefined).map(b=>b.t);
+  ok('no sourcebook carries erasrc without eras',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+/* 40. Series numbering. The Series view sorts on sn and prints "N of st
+   volumes here", so a repeated number, a total that differs between volumes or
+   a total smaller than the shelf holds all show on screen. Numbers need not
+   follow in-universe order, and do not. */
+{
+  const bad=[];
+  D.editions.forEach(e=>{const g={};
+    e.eras.forEach(r=>r.items.forEach(i=>{
+      if(i.series)(g[i.series]=g[i.series]||[]).push(i);
+      else if(i.sn!==undefined||i.st!==undefined)bad.push(i.id+': numbered but in no series');}));
+    Object.entries(g).forEach(([name,a])=>{
+      const tot=[...new Set(a.filter(i=>i.st!==undefined).map(i=>i.st))],tag=e.key+'/'+name;
+      if(tot.length>1)bad.push(tag+': totals '+tot.join(' and '));
+      const sn=a.filter(i=>i.sn!==undefined).map(i=>i.sn);
+      if(sn.some(s=>!Number.isInteger(s)||s<1))bad.push(tag+': bad number');
+      if(new Set(sn).size!==sn.length)bad.push(tag+': repeated number');
+      if(tot.length&&(a.length>tot[0]||sn.some(s=>s>tot[0])))bad.push(tag+': holds '+a.length+', highest #'+Math.max(0,...sn)+', total '+tot[0]);});});
+  ok('series numbers are unique and fit one series total',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+/* 41. One work, one row. Audit-31 nearly catalogued Roux's Legacy a second
+   time, and test 30 only catches a repeated id, which a second row would not
+   have. Same title in the same medium and edition needs a named reason. */
+{
+  const DISTINCT={
+    'legends|comic|knights of the old republic':'the Tales of the Jedi arc (4,000 BBY) and the KOTOR comic (3,964 BBY) are different works'};
+  const seen={};
+  D.editions.forEach(e=>e.eras.forEach(r=>r.items.forEach(i=>{
+    const k=e.key+'|'+i.k+'|'+i.t.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+    (seen[k]=seen[k]||[]).push(i.id);})));
+  const bad=Object.keys(seen).filter(k=>seen[k].length>(DISTINCT[k]?2:1)).map(k=>seen[k].join(' = '));
+  const stale=Object.keys(DISTINCT).filter(k=>(seen[k]||[]).length<2);
+  ok('no edition lists one title twice in one medium',bad.length===0&&stale.length===0,
+     bad.concat(stale.map(k=>'stale allowlist '+k)).slice(0,4).join('; '));
+}
+
+/* 42. `shared` links one work across both editions so a tick in one mirrors to
+   the other. A missing or mistyped key fails silently, and the two rows must
+   agree on what the work is. */
+{
+  const by={},titles={};
+  D.editions.forEach(e=>e.eras.forEach(r=>r.items.forEach(i=>{
+    if(i.shared)(by[i.shared]=by[i.shared]||[]).push(Object.assign({ed:e.key},i));
+    const k=i.k+'|'+i.t;(titles[k]=titles[k]||[]).push({ed:e.key,id:i.id,shared:i.shared});})));
+  const bad=[];
+  Object.entries(by).forEach(([k,a])=>{
+    if(a.length!==D.editions.length||new Set(a.map(i=>i.ed)).size!==a.length)bad.push(k+': held by '+a.map(i=>i.id).join(', '));
+    else ['t','k','y','audio','qid'].forEach(f=>{if(new Set(a.map(i=>i[f])).size>1)bad.push(k+': '+f+' differs');});});
+  Object.values(titles).forEach(a=>{
+    if(new Set(a.map(i=>i.ed)).size>1&&(a.some(i=>!i.shared)||new Set(a.map(i=>i.shared)).size>1))
+      bad.push('not linked: '+a.map(i=>i.id).join(', '));});
+  ok('shared titles exist once in each edition, linked and in agreement',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+/* 43. Spans run earliest to latest. Tests 3 and 17 both accept "19–22 BBY":
+   one checks the spelling, the other takes min and max. A bare first year
+   borrows the era marker of the second. */
+{
+  const bad=[];
+  D.editions.forEach(e=>e.eras.forEach(r=>r.items.forEach(i=>{
+    const m=/([\d,.]+)\s*(BBY|ABY)?\s*[–-]\s*(?:c\.\s*)?([\d,.]+)\s*(BBY|ABY)/.exec(String(i.y));
+    if(!m)return;
+    const v=(n,u)=>parseFloat(n.replace(/,/g,''))*(u==='BBY'?-1:1);
+    if(v(m[1],m[2]||m[4])>v(m[3],m[4]))bad.push(i.id+': '+i.y);})));
+  ok('every year span runs forward in time',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+/* 44. Flow nodes select entries by series name, id and era. A renamed series or
+   id leaves a selector that matches nothing; in a `not` list that is silent
+   until something is counted twice. */
+{
+  const bad=[];
+  D.editions.forEach(e=>{
+    const items=e.eras.flatMap(r=>r.items);
+    const have={series:new Set(items.map(i=>i.series)),notSeries:new Set(items.map(i=>i.series)),
+      ids:new Set(items.map(i=>i.id)),notIds:new Set(items.map(i=>i.id)),eras:new Set(e.eras.map(r=>r.era))};
+    ((F[e.key]||{}).nodes||[]).forEach(n=>Object.entries(n.match||{}).forEach(([k,v])=>{
+      if(!have[k])bad.push(n.id+': unknown selector '+k);
+      else v.forEach(x=>{if(!have[k].has(x))bad.push(e.key+'/'+n.id+' '+k+': '+x);});}));});
+  ok('every flow selector names something in its own edition',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+/* 45. Stars are earned tier by tier ("fill all five tiers"). A bank with an
+   empty or out-of-range tier can never be mastered. */
+{
+  const bad=[];
+  Object.entries(Q).forEach(([id,qs])=>{
+    const d=new Set(qs.map(q=>q.d));
+    if([1,2,3,4,5].some(t=>!d.has(t))||d.size!==5)bad.push(id+': tiers '+[...d].sort().join(','));});
+  ok('every trial bank has questions in all five tiers and no other',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+/* 46. Test 7 compares choices byte for byte, so "The Jedi" and "the Jedi."
+   pass as two answers. It also lets a string or fractional answer index
+   through, which the app grades as never correct. And no bank asks one
+   question twice. */
+{
+  const norm=s=>String(s).toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9%+]+/g,' ').trim().replace(/^(?:the|a|an) /,'');
+  const bad=[];
+  Object.entries(Q).forEach(([id,qs])=>{
+    const stems=new Set();
+    qs.forEach((q,i)=>{
+      const c=(q.c||[]).map(norm);
+      if(c.some(x=>!x)||new Set(c).size!==c.length)bad.push(id+'['+i+'] blank or repeated choice');
+      if(!Number.isInteger(q.a))bad.push(id+'['+i+'] answer index '+JSON.stringify(q.a));
+      const s=norm(q.q);if(!s||stems.has(s))bad.push(id+'['+i+'] blank or repeated question');stems.add(s);});});
+  ok('trial choices differ after normalisation and no bank repeats a question',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+/* 47. The lower half of test 32: entry-apply and syn-apply require at least 90
+   characters, and a truncated restore or hand edit leaves a stub. */
+{
+  const bad=D.editions.flatMap(e=>e.eras.flatMap(r=>r.items)).filter(i=>(i.syn||'').trim().length<90).map(i=>i.id);
+  ok('no synopsis is shorter than 90 characters',bad.length===0,bad.slice(0,4).join(', '));
+}
+
+/* 48. The converse of test 26: a script or icon the page loads but sw.js does
+   not precache is missing offline, and only offline. */
+{
+  const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+  const sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');
+  const shell=new Set((((/var SHELL\s*=\s*\[([\s\S]*?)\]/.exec(sw)||[])[1]||'').match(/["'][^"']+["']/g)||[]).map(s=>s.slice(1,-1)));
+  const used=(html.match(/<(?:script src|link rel="(?:manifest|icon|apple-touch-icon)"[^>]*? href)="(?!https?:)[^"]+"/g)||[])
+    .map(m=>/="([^"]+)"$/.exec(m)[1]);
+  const bad=used.filter(f=>!shell.has(f));
+  ok('the service worker precaches everything index.html loads',used.length>0&&bad.length===0,bad.join(', ')||used.length+' files');
+}
+
+/* 49. The standalone is opened from a double-click, so nothing may be left to
+   load from disk. Test 15 rebuilds from its own list of seven files: a new
+   script tag missing from that list and from build.js passes it. */
+{
+  const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+  const one=fs.readFileSync(path.join(root,'sw-legends.html'),'utf8');
+  const bad=[];
+  const tags=html.match(/<script src="[^"]+"><\/script>/g)||[];
+  tags.forEach(tag=>{const f=/"([^"]+)"/.exec(tag)[1];
+    if(!/^https?:/.test(f)&&(one.includes(tag)||!one.includes(fs.readFileSync(path.join(root,f),'utf8'))))bad.push(f);});
+  ok('the standalone build inlines every script index.html loads',tags.length>0&&bad.length===0,bad.join(', '));
+}
+
+/* 50. Icons are regenerated by make-icons.py, not backed up. A wrong size still
+   exists as a file (test 26) but makes the app uninstallable. */
+{
+  const man=JSON.parse(fs.readFileSync(path.join(root,'manifest.webmanifest'),'utf8'));
+  const want=(man.icons||[]).map(i=>[i.src,i.sizes]).concat([['icon-180.png','180x180']]);
+  const bad=[];
+  want.forEach(([f,size])=>{try{
+    const b=fs.readFileSync(path.join(root,f));
+    const got=b.slice(1,4).toString()==='PNG'?b.readUInt32BE(16)+'x'+b.readUInt32BE(20):'not a PNG';
+    if(got!==size)bad.push(f+' is '+got+', declared '+size);
+  }catch(e){bad.push(f+' unreadable');}});
+  ok('every icon is a PNG of its declared size',(man.icons||[]).length>0&&bad.length===0,bad.join('; '));
+}
+
+/* 51. Data checks cannot see the app. Run it, open all nine views in both
+   editions and require each to draw something without throwing. */
+{
+  const bad=[];let at='boot';
+  try{
+    const app=bootApp();
+    const tabs=app.$$('#tabbar .tab'),views=app.$$('.vtab');
+    if(tabs.length!==D.editions.length||views.length!==9)bad.push(tabs.length+' editions, '+views.length+' views');
+    tabs.forEach(tab=>{tab.click();views.forEach(v=>{
+      at=tab.getAttribute('data-ed')+'/'+v.getAttribute('data-v');v.click();
+      const out=app.$('#eras');
+      if(!out.all().length||out.querySelector('.empty'))bad.push(at+' drew nothing');});});
+  }catch(e){bad.push(at+': '+e.message);}
+  ok('every view of the app renders in both editions',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+/* 52. Controls must be wired: search narrows the timeline to what was typed,
+   and ticking a shared film ticks it in the other edition's saved progress. */
+{
+  const bad=[];
+  try{
+    const app=bootApp();
+    const rows=()=>app.$$('#eras .era-body').reduce((a,b)=>a+b.children.filter(c=>!c.classList.contains('era-books')).length,0);
+    const all=rows(),box=app.$('#search');
+    box.value='phantom menace';box.fire('input');
+    const some=rows(),text=app.$('#eras').textContent;
+    if(!(some>0&&some<all))bad.push('search left '+some+' of '+all+' rows');
+    if(!/Phantom Menace/.test(text))bad.push('search result lacks the title searched');
+    const film=D.editions[0].eras.flatMap(r=>r.items).find(i=>i.shared==='film-ep1');
+    const row=app.$$('#eras .era-body').flatMap(b=>b.children).find(c=>c.textContent.includes(film.t));
+    const tick=row&&(row.querySelector('input')||row.querySelector('.check'));
+    if(!tick)bad.push('no checkbox found on the film row');
+    else{
+      if(tick.tagName==='INPUT'){tick.checked=true;tick.fire('change');}else tick.click();
+      const saved=JSON.parse(app.store['sw-legends-userdata-v1']||'{}');
+      D.editions.forEach(e=>{
+        const id=e.eras.flatMap(r=>r.items).find(i=>i.shared==='film-ep1').id;
+        if(!(((saved.editions||{})[e.key]||{}).progress||{checks:{}}).checks[id])bad.push(e.key+' not ticked');});
+    }
+  }catch(e){bad.push(e.message);}
+  ok('search filters the timeline and a shared tick mirrors across editions',bad.length===0,bad.slice(0,4).join('; '));
+}
+
+/* 53. Sourcebook notes are for the reader. They had filled with how the record
+   was made (failed page loads, audit numbers, what the archive already holds);
+   audit-34 took that out. The reasoning belongs in source-verify.log. */
+{
+  const re=/\b40[24]'?d?\b (?:on|repeatedly)|\breturned 40\d|could not be (?:fetched|reached)|pages? fetched|sources fetched|the archive (?:already )?holds|already held|\baudit-\d|catalogued here is|this record is/i;
+  const bad=(S.books||[]).filter(b=>re.test(b.note||'')).map(b=>b.t);
+  ok('sourcebook notes carry no catalogue housekeeping',bad.length===0,bad.slice(0,4).join('; '));
 }
 
 console.log('\n'+pass+' passed, '+fail+' failed');

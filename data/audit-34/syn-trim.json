@@ -1,0 +1,267 @@
+[
+ {
+  "id": "force-storm",
+  "newSyn": "On Tython, the Je'daii Order keeps a balance between light and dark until the crash-landing of Xesh, a Force Hound of the Rakatan Infinite Empire wielding a dark-side Forcesaber, shatters that equilibrium.",
+  "cut": "Dropped 'the planet', 'Order', 'careful', 'between' and the Forcesaber clause; 'toward' to 'to'; 'equilibrium' to 'it' (reviewer rewrote the cut)"
+ },
+ {
+  "id": "prisoner-of-bogan",
+  "newSyn": "Exiled to the dark moon Bogan, the mad Je'daii Daegen Lok allies with Xesh to forge Forcesabers and pursue conquest, while Je'daii Rangers hunt the pair and Xesh's former Rakatan masters send a killer.",
+  "cut": "Dropped 'his vision of' and 'of their own'"
+ },
+ {
+  "id": "force-war",
+  "newSyn": "A year later the Rakatan Infinite Empire invades the Tython system, and the Je'daii — Daegen Lok now leading them — must take up the dark-side Forcesabers they feared in order to survive.",
+  "cut": "Dropped the final sentence ('The crucible that forges the future Jedi')"
+ },
+ {
+  "id": "the-golden-age-of-the-sith",
+  "newSyn": "Hyperspace explorers Gav and Jori Daragon blunder into the long-hidden Sith Empire and become pawns between rival Sith lords — the spark of the Great Hyperspace War.",
+  "cut": "Dropped the final sentence ('The opening chapter of the Sith's ancient history')"
+ },
+ {
+  "id": "tales-knights-of-the-old-republic",
+  "newSyn": "Young novices Ulic Qel-Droma and Nomi Sunrider — she newly widowed and taking up her husband's blade — come of age as Jedi, from the Beast Wars of Onderon onward.",
+  "cut": "Dropped the final sentence ('The roots of the figures at the heart of the coming Sith War')"
+ },
+ {
+  "id": "dark-lords-of-the-sith",
+  "newSyn": "The Krath cult ambushes a gathering of Jedi, killing Ulic Qel-Droma's master; bent on revenge, Ulic is seduced by the dark side, while Exar Kun falls under the sway of the dead Sith Freedon Nadd's spirit.",
+  "cut": "Dropped 'a gathering of', 'bent on revenge', 'the ambitious' (reviewer rewrote the cut)"
+ },
+ {
+  "id": "redemption",
+  "newSyn": "Ten years on, a Force-stripped Ulic Qel-Droma hides in a far corner of the galaxy until Nomi's daughter Vima seeks him as a teacher — and a vengeful Jedi comes to collect a blood debt.",
+  "cut": "Dropped the final sentence ('A mournful coda to the saga')"
+ },
+ {
+  "id": "kotor-comic",
+  "newSyn": "Padawan Zayne Carrick is framed by his Masters — a secret Jedi cabal called the Covenant — for the massacre of his fellow students on Taris. He flees with the conman Gryph and a crew to clear his name.",
+  "cut": "Dropped 'Eight years before the famous RPG', 'own', 'ragtag', and the final sentence ('A sprawling, witty saga')"
+ },
+ {
+  "id": "knights-of-the-old-republic-kotor",
+  "newSyn": "BioWare's RPG sends an amnesiac soldier across the galaxy to stop the Sith Lord Darth Malak, with a mid-game revelation about the protagonist's true identity.",
+  "cut": "Dropped 'landmark' and 'Its ... remains one of the most celebrated twists in the franchise'"
+ },
+ {
+  "id": "knights-of-the-old-republic-ii-the-sith-lords",
+  "newSyn": "Obsidian's darker sequel follows a Jedi exile cut off from the Force, hunted across a galaxy where the Order is nearly extinct.",
+  "cut": "Dropped 'more philosophical' and the final sentence (franchise-ideas commentary)"
+ },
+ {
+  "id": "threat-of-peace-blood-of-the-empire",
+  "newSyn": "Two web-comic series setting up the MMO: the fragile treaty that paused the war between Republic and resurgent Sith Empire, and the making of a young Sith Intelligence agent.",
+  "cut": "Dropped the final sentence ('Essential background for the game's galaxy')"
+ },
+ {
+  "id": "star-wars-the-old-republic-swtor",
+  "newSyn": "BioWare's massively multiplayer RPG lets players live out the Cold War between the Republic and a resurgent Sith Empire in eight class storylines.",
+  "cut": "Dropped 'one of the largest works of Star Wars fiction ever produced'; 'Its ... together form' became 'across' (reviewer rewrote the cut)"
+ },
+ {
+  "id": "darth-bane-path-of-destruction",
+  "newSyn": "A miner turned soldier turned Sith acolyte concludes that the Brotherhood of Darkness is doomed by its own infighting. Bane's answer, the Rule of Two, reshapes the Sith for the next thousand years.",
+  "cut": "Dropped 'one master and one apprentice' and the dashes around it"
+ },
+ {
+  "id": "darth-bane-rule-of-two",
+  "newSyn": "With the Brotherhood of Darkness destroyed, Bane takes the orphan Zannah as his lone apprentice. Master and student circle each other in a bond built on inevitable betrayal.",
+  "cut": "Dropped 'and tests whether his new doctrine can hold'"
+ },
+ {
+  "id": "darth-plagueis",
+  "newSyn": "The scheming Muun Sith Lord Darth Plagueis takes Palpatine as his apprentice and pursues the secret of cheating death — while Palpatine engineers his ascent toward the Senate and, eventually, the galaxy.",
+  "cut": "Dropped 'patient,', 'own', and the final sentence ('A favourite for filling in the shadows behind the prequels')"
+ },
+ {
+  "id": "cloak-of-deception",
+  "newSyn": "In the tense months before the Naboo blockade, an assassination attempt and a trade summit expose the hidden hand steering the Republic toward crisis, with Sidious still in the shadows.",
+  "cut": "Dropped 'In the tense months', 'maneuvering', and the final sentence ('A political prelude to The Phantom Menace') (reviewer rewrote the cut)"
+ },
+ {
+  "id": "rogue-planet",
+  "newSyn": "A young Anakin and Obi-Wan travel to Zonama Sekot, a living world that grows organic starships, while a sinister Republic faction takes a dangerous interest.",
+  "cut": "Dropped the final sentence ('An atmospheric look at the future Chosen One...')"
+ },
+ {
+  "id": "outbound-flight",
+  "newSyn": "A Jedi-led expedition sets out to explore the Unknown Regions, unaware that a young Chiss commander named Thrawn — and Palpatine's quiet sabotage — stand between them and survival.",
+  "cut": "Dropped the final sentence ('Essential Thrawn-origin reading')"
+ },
+ {
+  "id": "the-approaching-storm",
+  "newSyn": "On the eve of the Clone Wars, Obi-Wan and Luminara Unduli — with Padawans Anakin and Barriss Offee — are sent to the world of Ansion to keep a border dispute from triggering a chain of secessions.",
+  "cut": "Dropped 'strategic' and the final sentence ('A direct prologue to Attack of the Clones')"
+ },
+ {
+  "id": "republic-commando-game",
+  "newSyn": "You lead Delta Squad — Boss, Fixer, Scorch, and the sniper Sev — through Geonosis, a ghost ship, and the invasion of Kashyyyk in a tactical squad shooter.",
+  "cut": "Dropped the final sentence (clone's-eye view and fan obsession commentary)"
+ },
+ {
+  "id": "republic-commando-hard-contact",
+  "newSyn": "Four commandos — sole survivors of their original squads — are thrown together as Omega Squad and dropped on rural Qiilura with a green Padawan, Etain Tur-Mukan, to destroy a Separatist nanovirus.",
+  "cut": "Dropped the final sentence ('Karen Traviss's boots-level view...')"
+ },
+ {
+  "id": "republic-commando-triple-zero",
+  "newSyn": "Omega and Delta squads go undercover on Coruscant — codename Triple Zero — with Sergeant Kal Skirata and his rogue Null ARCs to dismantle a Separatist terror network.",
+  "cut": "Dropped the final sentence ('The series' found-family heart...')"
+ },
+ {
+  "id": "republic-commando-true-colors",
+  "newSyn": "Skirata's hunt for the Kaminoan scientist who could cure the clones' accelerated aging collides with front-line missions going wrong. Doubts about the war's purpose harden into plans for desertion.",
+  "cut": "Dropped the clause 'and one of Omega's own pays a heavy price'"
+ },
+ {
+  "id": "medstar-i-battle-surgeons",
+  "newSyn": "On the grim jungle front of Drongar, overworked combat surgeons and a young Jedi healer, Barriss Offee, fight to save lives while a black market grows around a priceless medicinal plant.",
+  "cut": "Dropped the final sentence ('A field-hospital drama about the war's human cost')"
+ },
+ {
+  "id": "republic-commando-order-66",
+  "newSyn": "Skirata's plan to spirit his clan away from the Grand Army comes due at the worst possible moment — the firing of Order 66. Escape to Mandalore is bought at a cost.",
+  "cut": "Dropped 'As the war lurches to its end,' and 'into the sequel' (reviewer rewrote the cut)"
+ },
+ {
+  "id": "kenobi",
+  "newSyn": "The newly exiled Ben Kenobi tries to disappear into the Tatooine frontier around a general store, its widowed keeper Annileen Calwell, and a brewing war with the Tuskens, while guarding a child from afar.",
+  "cut": "Dropped 'A Star Wars western:', 'lonely', and 'grieving everything he lost and'"
+ },
+ {
+  "id": "imperial-commando-501st",
+  "newSyn": "Weeks after Order 66, Darman and Niner serve in the Empire's 501st hunting Jedi survivors while Skirata's clan shelters deserters on Mandalore.",
+  "cut": "Dropped the final sentence ('A direct continuation of Republic Commando...')"
+ },
+ {
+  "id": "jedi-twilight",
+  "newSyn": "In the underlevels of Imperial Coruscant, fugitive Jedi Jax Pavan scrapes by as a private investigator until the droid I-5YQ arrives carrying his dead father's legacy — and Vader's attention.",
+  "cut": "Dropped the final sentence ('Film-noir Star Wars in the Empire's first shadowed year')"
+ },
+ {
+  "id": "patterns-of-force",
+  "newSyn": "Jax shelters a raw, untrained Force prodigy as the Whiplash resistance network grows bolder and Vader's hunters finally close the distance.",
+  "cut": "Dropped the final sentence ('The trilogy's threads... pull tight')"
+ },
+ {
+  "id": "the-force-unleashed-ii-game",
+  "newSyn": "Starkiller returns — or someone wearing his face does — questioning whether he's the original, a clone, or something else, while searching for the woman he lost.",
+  "cut": "Dropped the final sentence ('A shorter, more personal sequel built around identity')"
+ },
+ {
+  "id": "death-troopers",
+  "newSyn": "When a derelict Star Destroyer infects an Imperial prison barge with a horrifying plague, the survivors face the dead returning to kill — with a young Han and Chewie among them.",
+  "cut": "Dropped the final sentence ('Star Wars by way of survival horror')"
+ },
+ {
+  "id": "death-star",
+  "newSyn": "An ensemble of officers, gunners, doctors, and prisoners aboard the first Death Star live ordinary lives in the shadow of a planet-killer — right up until the order to fire on Alderaan.",
+  "cut": "Dropped the final sentence ('A ground-level view of the Empire's ultimate weapon')"
+ },
+ {
+  "id": "allegiance",
+  "newSyn": "Just after A New Hope, Leia, Han, and Luke each pursue separate threads while a squad of disillusioned stormtroopers goes rogue and Mara Jade hunts on the Emperor's orders.",
+  "cut": "Dropped the final sentence ('A brisk Zahn adventure weaving several perspectives')"
+ },
+ {
+  "id": "dark-forces",
+  "newSyn": "The first-person shooter that introduced mercenary-turned-hero Kyle Katarn, who steals the Death Star plans and uncovers a secret Imperial Dark Trooper army.",
+  "cut": "Dropped the final sentence ('A foundational EU game and the start of the Jedi Knight series')"
+ },
+ {
+  "id": "jedi-knight-dark-forces-ii",
+  "newSyn": "Kyle Katarn discovers his own Force sensitivity and must choose between light and dark as he hunts seven dark Jedi for the Valley of the Jedi.",
+  "cut": "Dropped the final sentence ('Famous for its live-action cutscenes...')"
+ },
+ {
+  "id": "the-courtship-of-princess-leia",
+  "newSyn": "A rival prince's marriage proposal drives Han to desperate measures — spiriting Leia away to the witch-ruled world of Dathomir — while the Hapes Consortium and a buried Imperial threat loom.",
+  "cut": "Dropped the final sentence ('A swashbuckling, slightly madcap turn...')"
+ },
+ {
+  "id": "tatooine-ghost",
+  "newSyn": "Sent to recover a code-bearing artwork on Tatooine, Leia confronts the legacy of Anakin Skywalker — and her own fears about her bloodline — before she knows the full truth.",
+  "cut": "Dropped the final sentence ('A quietly moving bridge between the eras')"
+ },
+ {
+  "id": "dark-force-rising",
+  "newSyn": "Thrawn hunts a lost fleet of dreadnaughts that could turn the war while a traitor schemes within the New Republic and Luke uncovers the unhinged Jedi Master Joruus C'baoth.",
+  "cut": "Dropped the final sentence ('The middle chapter of the trilogy that revived Star Wars')"
+ },
+ {
+  "id": "jedi-search",
+  "newSyn": "Luke begins refounding the Jedi Order, recruiting students like Kyp Durron, while Han and Chewie are thrown into prison in the black-hole cluster called the Maw, where the Empire's superweapons were born.",
+  "cut": "Dropped 'the gifted, volatile', 'a', and the final sentence ('The trilogy that gave the galaxy its new academy')"
+ },
+ {
+  "id": "champions-of-the-force",
+  "newSyn": "Luke fights for his life on the spirit plane while his students must defeat Exar Kun's ghost and keep the planet-killing Sun Crusher from the wrong hands.",
+  "cut": "Dropped the final sentence ('The trilogy's climactic stand for the future of the Jedi')"
+ },
+ {
+  "id": "children-of-the-jedi",
+  "newSyn": "Luke and a group of students awaken a long-dormant automated Imperial dreadnought and the disembodied spirit of a Jedi woman, Callista, lingering in its computers.",
+  "cut": "Dropped the final sentence ('The start of a loose arc — and of Luke's doomed romance with her')"
+ },
+ {
+  "id": "darksaber",
+  "newSyn": "The Hutt crime lord Durga builds a stripped-down Death Star superlaser while Admiral Daala returns to unite the warlords and Callista seeks to regain the Force.",
+  "cut": "Dropped the final sentence ('Several threats converge on the New Republic at once')"
+ },
+ {
+  "id": "planet-of-twilight",
+  "newSyn": "Leia is taken captive on the strange world of Nam Chorios amid a plot involving a deadly plague and a dark Force-user, while Luke's love Callista searches for her lost power.",
+  "cut": "Dropped the final sentence ('A moody, eerie chapter resolving the Callista arc')"
+ },
+ {
+  "id": "starfighters-of-adumar",
+  "newSyn": "Wedge, Tycho, Janson, and Hobbie are sent as diplomats to Adumar, a world that worships fighter pilots and settles politics with blastsword duels — opposite an Imperial delegation playing the same game.",
+  "cut": "Dropped the final sentence ('The series' funniest book, with a spine of real conscience')"
+ },
+ {
+  "id": "before-the-storm",
+  "newSyn": "As Chief of State, Leia is courted by the xenophobic Yevetha's viceroy Nil Spaar while Luke chases rumors of his mother's people and Lando boards a mysterious alien ship.",
+  "cut": "Dropped 'xenophobic', 'mysterious', and the final two sentences (the Koornacht fleet and the slow-burn commentary) (reviewer rewrote the cut)"
+ },
+ {
+  "id": "shield-of-lies",
+  "newSyn": "The Yevetha's genocide of their non-Yevethan neighbours comes to light as Leia weighs war, Luke's quest for the elusive Fallanassi deepens, and Lando's ship mystery unfolds.",
+  "cut": "Dropped the final sentence ('The crisis sharpens across three fronts')"
+ },
+ {
+  "id": "ambush-at-corellia",
+  "newSyn": "A trip to Han's homeworld turns deadly when his cousin Thrackan Sal-Solo seizes power amid a separatist uprising and a systemwide jamming field traps everyone — as an ancient star-killing weapon stirs.",
+  "cut": "Dropped 'Solo family' and the final sentence ('The trilogy springs its trap')"
+ },
+ {
+  "id": "assault-at-selonia",
+  "newSyn": "With Corellia in revolt and heroes scattered, Han is held by his cousin, Leia and Mara negotiate with the Selonians, and the race to find the planetary repulsors that can counter the superweapon begins.",
+  "cut": "Dropped 'tunnel-dwelling' and 'the' before 'heroes'"
+ },
+ {
+  "id": "showdown-at-centerpoint",
+  "newSyn": "The ancient station Centerpoint is revealed as the Starbuster — able to destroy stars across the galaxy — and the New Republic and Bakuran fleet must stop the Sacorrian Triad before it fires again.",
+  "cut": "Dropped 'shadowy' and the final sentence ('The trilogy's climactic stand')"
+ },
+ {
+  "id": "vision-of-the-future",
+  "newSyn": "As Empire and New Republic edge toward a last reckoning, a forged conspiracy, a desperate Imperial remnant, and a deepening bond between Luke and Mara Jade all come to a head.",
+  "cut": "Dropped the final sentence ('A landmark close to the Bantam-era novels')"
+ },
+ {
+  "id": "legacy-vol-1-cade-skywalker",
+  "newSyn": "More than a century on, a reborn Sith Order rules and a reluctant Skywalker descendant — bounty hunter and addict — would rather run than inherit his bloodline's burden.",
+  "cut": "Dropped the final sentence ('A bold, far-future reimagining of the saga')"
+ },
+ {
+  "id": "c-queens-hope",
+  "newSyn": "In the first days of the Clone Wars, a newly and secretly married Padmé slips away on a mission while Sabé stands in for her in the Senate — and discovers how much of herself the double role consumes.",
+  "cut": "Dropped 'undercover' and the final sentence ('The close of E.K. Johnston's handmaiden trilogy')"
+ },
+ {
+  "id": "c-inferno-squad",
+  "newSyn": "In the wake of Yavin, Iden Versio assembles Inferno Squad, the Empire's elite special-forces unit, and infiltrates the Dreamers — fanatical remnants of Saw Gerrera's partisans.",
+  "cut": "Dropped the final sentence ('A study of conviction and complicity from inside the Imperial machine')"
+ }
+]

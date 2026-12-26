@@ -1,0 +1,175 @@
+[
+ {
+  "t": "Battle for the Golden Sun",
+  "eras": [],
+  "period": "Prior to 3 ABY",
+  "quote": "Prior to 3 ABY",
+  "source": "https://starwars.archivum.wiki/article/Battle_for_the_Golden_Sun",
+  "confidence": "low",
+  "basis": "The timeline field gives only an upper bound, which allows both Rise of the Empire and Rebellion."
+ },
+ {
+  "t": "Strike Force: Shantipole",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/B-wing",
+  "confidence": "low",
+  "basis": "The B-wing infobox reads 4 BBY (Prototype) and By 0 ABY (regular model), but does not date the adventure's events; the Shantipole article has no date."
+ },
+ {
+  "t": "The Star Wars Campaign Pack",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars_Campaign_Pack",
+  "confidence": "low",
+  "basis": "Archivum adventure page is an unfilled placeholder; the Long Shot article states no year."
+ },
+ {
+  "t": "Crisis on Cloud City",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://en.wikipedia.org/wiki/Crisis_on_Cloud_City",
+  "confidence": "low",
+  "basis": "Wikipedia states no in-story date or film relation."
+ },
+ {
+  "t": "Riders of the Maelstrom",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/Riders_of_the_Maelstrom",
+  "confidence": "low",
+  "basis": "The article on the pirate band states no year; the Kuari Princess article is a placeholder."
+ },
+ {
+  "t": "Starfall",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/Starfall_(adventure)",
+  "confidence": "low",
+  "basis": "Wikipedia states no in-story date; Archivum adventure page is an unfilled placeholder."
+ },
+ {
+  "t": "Black Ice",
+  "eras": [
+   "Rebellion"
+  ],
+  "period": "0 ABY",
+  "quote": "0 ABY",
+  "source": "https://starwars.archivum.wiki/article/Black_Ice_(adventure)",
+  "confidence": "high",
+  "basis": "The adventure article's timeline field reads 0 ABY, as returned by WebFetch. No era banner."
+ },
+ {
+  "t": "The Game Chambers of Questal",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/The_Game_Chambers_of_Questal",
+  "confidence": "low",
+  "basis": "Archivum adventure page is an unfilled placeholder, as is the Questal article."
+ },
+ {
+  "t": "The Isis Coordinates",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/The_Isis_Coordinates",
+  "confidence": "low",
+  "basis": "Archivum page is an unfilled placeholder. WebSearch returned only links, no page text; no page read for this title dated it."
+ },
+ {
+  "t": "Domain of Evil",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/Domain_of_Evil",
+  "confidence": "low",
+  "basis": "Archivum page is an unfilled placeholder. WebSearch returned only links, no page text; no page read for this title dated it."
+ },
+ {
+  "t": "Mission to Lianna",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/Mission_to_Lianna",
+  "confidence": "low",
+  "basis": "Adventure page is a placeholder; the Lianna planet article does not mention the mission."
+ },
+ {
+  "t": "Planet of the Mists",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/Planet_of_the_Mists",
+  "confidence": "low",
+  "basis": "Archivum adventure page is an unfilled placeholder, as is the Vost Tyne article."
+ },
+ {
+  "t": "The Abduction of Crying Dawn Singer",
+  "eras": [],
+  "period": "Galactic Civil War",
+  "quote": "During the period of the Galactic Civil War",
+  "source": "https://starwars.archivum.wiki/article/Crying_Dawn_Singer",
+  "confidence": "low",
+  "basis": "The character article places the abduction only in the Galactic Civil War, which spans more than one Legends era."
+ },
+ {
+  "t": "Supernova",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/Demophon",
+  "confidence": "low",
+  "basis": "The Demophon article gives no date for the evacuation. Its only year is a 22 BBY prediction of a supernova 50 to 75 years out, which does not date the adventures."
+ },
+ {
+  "t": "Classic Campaigns",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/Classic_Campaigns",
+  "confidence": "low",
+  "basis": "The article gives only publication data; the Long Shot article states no year."
+ },
+ {
+  "t": "Classic Adventures: Volume Four",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/Classic_Adventures:_Volume_Four",
+  "confidence": "low",
+  "basis": "Archivum adventure page is an unfilled placeholder."
+ },
+ {
+  "t": "Instant Adventures",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars_Instant_Adventures",
+  "confidence": "low",
+  "basis": "Archivum adventure page is an unfilled placeholder."
+ },
+ {
+  "t": "Tapani Sector Instant Adventures",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/Tapani_Sector_Instant_Adventures",
+  "confidence": "low",
+  "basis": "Archivum adventure page is an unfilled placeholder."
+ },
+ {
+  "t": "Classic Adventures: Volume Five",
+  "eras": [],
+  "period": "",
+  "quote": "",
+  "source": "https://starwars.archivum.wiki/article/Classic_Adventures:_Volume_Five",
+  "confidence": "low",
+  "basis": "Archivum adventure page is an unfilled placeholder; none of its three contents is dated."
+ }
+]

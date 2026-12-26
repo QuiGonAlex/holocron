@@ -1,0 +1,884 @@
+[
+ {
+  "t": "The Star Wars Sourcebook",
+  "kind": "process",
+  "sentence": "Wikipedia files it as 'Star Wars Sourcebook', without the leading article.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Star Wars Gamemaster Handbook",
+  "kind": "borderline",
+  "sentence": "Catalogued in full as Star Wars Gamemaster Handbook, for Second Edition; by Bill Smith and Ed Stark, ISBN 0874311853.",
+  "fact_to_keep": "Star Wars Gamemaster Handbook is for Second Edition, by Bill Smith and Ed Stark, ISBN 0874311853."
+ },
+ {
+  "t": "Star Wars Live-Action Adventures",
+  "kind": "borderline",
+  "sentence": "Filed under core rules because it is a rulebook, but it uses its own simplified live-action rules rather than the d6 system, so system is left empty (decided 2026-11-30).",
+  "fact_to_keep": "It is a rulebook that uses its own simplified live-action rules rather than the d6 system."
+ },
+ {
+  "t": "Star Wars Introductory Adventure Game",
+  "kind": "borderline",
+  "sentence": "Filed under core rules although it is a simplified boxed starter rather than an extension of the main rules.",
+  "fact_to_keep": "It is a simplified boxed starter rather than an extension of the main rules."
+ },
+ {
+  "t": "Star Wars Introductory Adventure Game",
+  "kind": "borderline",
+  "sentence": "Dating is unsettled: the published product list gives 1997, AbeBooks sellers 1999, Open Library 2001; 1997 used here as the earliest and most consistent with West End's licence.",
+  "fact_to_keep": "The published product list gives 1997, AbeBooks sellers 1999, Open Library 2001."
+ },
+ {
+  "t": "Galaxy Guide 10: Bounty Hunters",
+  "kind": "process",
+  "sentence": "Wookieepedia could not be fetched.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Galaxy Guide 12: Aliens - Enemies and Allies",
+  "kind": "process",
+  "sentence": "Wookieepedia renders the subtitle divider as an em dash and Wikipedia as a hyphen; a plain hyphen is used here for ASCII safety.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Planets of the Galaxy, Volume Two",
+  "kind": "borderline",
+  "sentence": "The count of eight planets comes from the Wikipedia article on the volume; Wookieepedia does not list them.",
+  "fact_to_keep": "The volume covers eight planets."
+ },
+ {
+  "t": "The Star Wars Planets Collection",
+  "kind": "borderline",
+  "sentence": "Compilation: reprints Planets of the Galaxy Volumes One, Two and Three, all three of which the archive already holds separately.",
+  "fact_to_keep": "Compilation: reprints Planets of the Galaxy Volumes One, Two and Three."
+ },
+ {
+  "t": "Flashpoint! Brak Sector",
+  "kind": "borderline",
+  "sentence": "Year confirmed via Open Library, ISBN 0874312531; some bookseller listings misdate it to 1999.",
+  "fact_to_keep": "ISBN 0874312531; some bookseller listings misdate it to 1999."
+ },
+ {
+  "t": "Shadows of the Empire Planets Guide",
+  "kind": "borderline",
+  "sentence": "Distinct from the Shadows of the Empire Sourcebook, which the archive already holds.",
+  "fact_to_keep": "Distinct from the Shadows of the Empire Sourcebook."
+ },
+ {
+  "t": "Secrets of the Sisar Run",
+  "kind": "borderline",
+  "sentence": "Part of West End's Shadows of the Empire material; the Shadows of the Empire Sourcebook is already held separately.",
+  "fact_to_keep": "Part of West End's Shadows of the Empire material."
+ },
+ {
+  "t": "The Black Sands of Socorro",
+  "kind": "borderline",
+  "sentence": "ISBN 0874315034; often catalogued without the leading The.",
+  "fact_to_keep": "ISBN 0874315034."
+ },
+ {
+  "t": "The Player's Guide to Tapani",
+  "kind": "borderline",
+  "sentence": "Product code 40155, ISBN 0874315057; year from the published product list.",
+  "fact_to_keep": "Product code 40155, ISBN 0874315057."
+ },
+ {
+  "t": "Wretched Hives of Scum & Villainy",
+  "kind": "borderline",
+  "sentence": "ISBN catalogue data (AbeBooks, Wikipedia line listing) spells out and.",
+  "fact_to_keep": "Some ISBN listings spell out 'and' in the title."
+ },
+ {
+  "t": "Wretched Hives of Scum & Villainy",
+  "kind": "process",
+  "sentence": "The archive's sibling record Hideouts & Strongholds already uses an ampersand, so the spelled-out form is not a consistent house convention.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Imperial Sourcebook",
+  "kind": "borderline",
+  "sentence": "Faction sourcebook, not a place book.",
+  "fact_to_keep": "Faction sourcebook."
+ },
+ {
+  "t": "Imperial Sourcebook",
+  "kind": "borderline",
+  "sentence": "Year settled at 1989: the wiki article gives first printing October 1989, softcover November 1991, second edition June 1994; the 1988 date comes only from a Wikipedia line listing and is refuted.",
+  "fact_to_keep": "First printing October 1989, softcover November 1991, second edition June 1994."
+ },
+ {
+  "t": "Imperial Sourcebook",
+  "kind": "process",
+  "sentence": "Wookieepedia's article text renders the title as The Imperial Sourcebook, though the mirrored article title is the bare Imperial Sourcebook.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "The Rebel Alliance Sourcebook",
+  "kind": "borderline",
+  "sentence": "Faction sourcebook, not a place book.",
+  "fact_to_keep": "Faction sourcebook."
+ },
+ {
+  "t": "The Rebel Alliance Sourcebook",
+  "kind": "process",
+  "sentence": "Often catalogued without the leading The.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Cracken's Rebel Field Guide",
+  "kind": "borderline",
+  "sentence": "Equipment catalogue, not a place book.",
+  "fact_to_keep": "Equipment catalogue."
+ },
+ {
+  "t": "Dark Force Rising Sourcebook",
+  "kind": "borderline",
+  "sentence": "Novel companion rather than a place book.",
+  "fact_to_keep": "Novel companion."
+ },
+ {
+  "t": "Dark Force Rising Sourcebook",
+  "kind": "borderline",
+  "sentence": "Distinct from the novel Dark Force Rising, which the archive already holds; later collected into The Thrawn Trilogy Sourcebook, also already held.",
+  "fact_to_keep": "Distinct from the novel Dark Force Rising; later collected into The Thrawn Trilogy Sourcebook."
+ },
+ {
+  "t": "The Movie Trilogy Sourcebook",
+  "kind": "borderline",
+  "sentence": "Era sourcebook, not a place book.",
+  "fact_to_keep": "Era sourcebook."
+ },
+ {
+  "t": "The Movie Trilogy Sourcebook",
+  "kind": "borderline",
+  "sentence": "Consolidates Galaxy Guides 1, 3 and 5, which the archive already holds; superseded in 1997 by the Special Edition version.",
+  "fact_to_keep": "Consolidates Galaxy Guides 1, 3 and 5; superseded in 1997 by the Special Edition version."
+ },
+ {
+  "t": "Wanted by Cracken",
+  "kind": "borderline",
+  "sentence": "Character compendium, not a place book.",
+  "fact_to_keep": "Character compendium."
+ },
+ {
+  "t": "Cracken's Rebel Operatives",
+  "kind": "borderline",
+  "sentence": "Character compendium, not a place book.",
+  "fact_to_keep": "Character compendium."
+ },
+ {
+  "t": "Creatures of the Galaxy",
+  "kind": "borderline",
+  "sentence": "Bestiary, not a place book.",
+  "fact_to_keep": "Bestiary."
+ },
+ {
+  "t": "The Last Command Sourcebook",
+  "kind": "borderline",
+  "sentence": "Novel companion rather than a place book.",
+  "fact_to_keep": "Novel companion."
+ },
+ {
+  "t": "The Last Command Sourcebook",
+  "kind": "borderline",
+  "sentence": "Distinct from the novel The Last Command, already held; later collected into The Thrawn Trilogy Sourcebook, also already held.",
+  "fact_to_keep": "Distinct from the novel The Last Command; later collected into The Thrawn Trilogy Sourcebook."
+ },
+ {
+  "t": "Alliance Intelligence Reports",
+  "kind": "borderline",
+  "sentence": "Threat and NPC compendium, not a place book.",
+  "fact_to_keep": "Threat and NPC compendium."
+ },
+ {
+  "t": "Galladinium's Fantastic Technology",
+  "kind": "borderline",
+  "sentence": "Equipment catalogue, not a place book.",
+  "fact_to_keep": "Equipment catalogue."
+ },
+ {
+  "t": "Heroes & Rogues",
+  "kind": "borderline",
+  "sentence": "Character book, not a place book.",
+  "fact_to_keep": "Character book."
+ },
+ {
+  "t": "Tales of the Jedi Companion",
+  "kind": "borderline",
+  "sentence": "Era sourcebook, not a place book.",
+  "fact_to_keep": "Era sourcebook."
+ },
+ {
+  "t": "Tales of the Jedi Companion",
+  "kind": "borderline",
+  "sentence": "Published November 1996; covers the first three Tales of the Jedi comic arcs, held separately in the archive as comics.",
+  "fact_to_keep": "Published November 1996; covers the first three Tales of the Jedi comic arcs."
+ },
+ {
+  "t": "The Jedi Academy Sourcebook",
+  "kind": "borderline",
+  "sentence": "Novel companion rather than a place book.",
+  "fact_to_keep": "Novel companion."
+ },
+ {
+  "t": "The Jedi Academy Sourcebook",
+  "kind": "borderline",
+  "sentence": "Unrelated to Wizards of the Coast's Jedi Academy Training Manual, which the archive already holds.",
+  "fact_to_keep": "Unrelated to Wizards of the Coast's Jedi Academy Training Manual."
+ },
+ {
+  "t": "Cracken's Threat Dossier",
+  "kind": "borderline",
+  "sentence": "Compendium, not a place book.",
+  "fact_to_keep": "Compendium."
+ },
+ {
+  "t": "Cynabar's Fantastic Technology: Droids",
+  "kind": "borderline",
+  "sentence": "Droid catalogue, not a place book.",
+  "fact_to_keep": "Droid catalogue."
+ },
+ {
+  "t": "Cynabar's Fantastic Technology: Droids",
+  "kind": "borderline",
+  "sentence": "Published April 1997; Open Library files it as Droids: Cynabar's Fantastic Technology.",
+  "fact_to_keep": "Published April 1997."
+ },
+ {
+  "t": "Gundark's Fantastic Technology: Personal Gear",
+  "kind": "borderline",
+  "sentence": "Equipment catalogue, not a place book.",
+  "fact_to_keep": "Equipment catalogue."
+ },
+ {
+  "t": "Gundark's Fantastic Technology: Personal Gear",
+  "kind": "borderline",
+  "sentence": "Dated September 1997 (ISBN 0874315050, WEG 40158), which settles the record's open year question and rules out the 1999 bookseller date.",
+  "fact_to_keep": "Dated September 1997 (ISBN 0874315050, WEG 40158)."
+ },
+ {
+  "t": "Pirates & Privateers",
+  "kind": "borderline",
+  "sentence": "Faction and campaign book, not a place book.",
+  "fact_to_keep": "Faction and campaign book."
+ },
+ {
+  "t": "Platt's Smugglers Guide",
+  "kind": "borderline",
+  "sentence": "Career sourcebook, not a place book.",
+  "fact_to_keep": "Career sourcebook."
+ },
+ {
+  "t": "Platt's Smugglers Guide",
+  "kind": "borderline",
+  "sentence": "Wookieepedia and Open Library both give 1997, settling the 1996 claim; product code 40141, ISBN 0874315085.",
+  "fact_to_keep": "Dated 1997; product code 40141, ISBN 0874315085."
+ },
+ {
+  "t": "Rules of Engagement: The Rebel SpecForce Handbook",
+  "kind": "borderline",
+  "sentence": "Faction and rules supplement rather than a place book.",
+  "fact_to_keep": "Faction and rules supplement."
+ },
+ {
+  "t": "Rules of Engagement: The Rebel SpecForce Handbook",
+  "kind": "borderline",
+  "sentence": "Product code 40113, ISBN 0874315018; year confirmed via Open Library.",
+  "fact_to_keep": "Product code 40113, ISBN 0874315018."
+ },
+ {
+  "t": "Stock Ships",
+  "kind": "borderline",
+  "sentence": "Starship catalogue, not a place book.",
+  "fact_to_keep": "Starship catalogue."
+ },
+ {
+  "t": "The Star Wars Trilogy Sourcebook, Special Edition",
+  "kind": "borderline",
+  "sentence": "Era sourcebook, not a place book.",
+  "fact_to_keep": "Era sourcebook."
+ },
+ {
+  "t": "The Star Wars Trilogy Sourcebook, Special Edition",
+  "kind": "borderline",
+  "sentence": "Reprints and updates material from The Star Wars Sourcebook (already held) and The Movie Trilogy Sourcebook; some lists punctuate the title with a dash.",
+  "fact_to_keep": "Reprints and updates material from The Star Wars Sourcebook and The Movie Trilogy Sourcebook; some lists punctuate the title with a dash."
+ },
+ {
+  "t": "The Far Orbit Project",
+  "kind": "borderline",
+  "sentence": "Campaign book rather than a place book.",
+  "fact_to_keep": "Campaign book."
+ },
+ {
+  "t": "Strike Force: Shantipole",
+  "kind": "borderline",
+  "sentence": "Catalogued here is the 32-page 1988 West End adventure by Ken Rolston and Steve Gilbert.",
+  "fact_to_keep": "The 32-page 1988 West End adventure by Ken Rolston and Steve Gilbert."
+ },
+ {
+  "t": "Crisis on Cloud City",
+  "kind": "borderline",
+  "sentence": "Distinct from the already-catalogued Trouble on Cloud City, which is a different work.",
+  "fact_to_keep": "Distinct from Trouble on Cloud City, which is a different work."
+ },
+ {
+  "t": "Tatooine Manhunt",
+  "kind": "process",
+  "sentence": "No title collision: the bare title serves the module on both wikis.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Starfall",
+  "kind": "borderline",
+  "sentence": "Catalogued here is the 40-page 1989 West End adventure by Rob Jenkins and Michael Stern, identified through Wikipedia's disambiguated article.",
+  "fact_to_keep": "The 40-page 1989 West End adventure by Rob Jenkins and Michael Stern."
+ },
+ {
+  "t": "Riders of the Maelstrom",
+  "kind": "borderline",
+  "sentence": "Publication data (West End Games, 1989) comes only from Wikipedia's West End product list.",
+  "fact_to_keep": "Published by West End Games in 1989."
+ },
+ {
+  "t": "Riders of the Maelstrom",
+  "kind": "process",
+  "sentence": "The cited Archivum/Wookieepedia article at the bare title is the in-universe pirate band, not the book: it carries no publisher, year, author or page count, and its only publication line is 'Riders of the Maelstrom (also reprinted in Classic Adventures: Volume Three) (First appearance)(Unkown)'.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Riders of the Maelstrom",
+  "kind": "borderline",
+  "sentence": "It does corroborate the plot - the Riders hijacked the Kuari Princess, disabled its navigation and set it to collide with Oasis, base of rival pirate Rodin Higron.",
+  "fact_to_keep": "The Riders hijacked the Kuari Princess, disabled its navigation and set it to collide with Oasis, base of rival pirate Rodin Higron."
+ },
+ {
+  "t": "Riders of the Maelstrom",
+  "kind": "process",
+  "sentence": "The module's own wiki page could not be reached (Wookieepedia 402; no Archivum page under Riders_of_the_Maelstrom_(adventure) or _(sourcebook)).",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Scavenger Hunt",
+  "kind": "process",
+  "sentence": "The bare title does serve the module.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "The Game Chambers of Questal",
+  "kind": "borderline",
+  "sentence": "Title, publisher and 1990 date from Wikipedia's West End product list, which lists it with the leading 'The'.",
+  "fact_to_keep": "Dated 1990."
+ },
+ {
+  "t": "The Isis Coordinates",
+  "kind": "borderline",
+  "sentence": "Isis is the in-universe system whose coordinates are at stake; the bare title serves the module.",
+  "fact_to_keep": "Isis is the in-universe system whose coordinates are at stake."
+ },
+ {
+  "t": "Domain of Evil",
+  "kind": "borderline",
+  "sentence": "Year confirmed from Wikipedia's West End product list; youtini gives June 1991 and credits Jim Bambra, and supplies the scenario summary.",
+  "fact_to_keep": "Youtini gives June 1991 and credits Jim Bambra, with a scenario summary."
+ },
+ {
+  "t": "Mission to Lianna",
+  "kind": "process",
+  "sentence": "Lianna is a well-documented in-universe planet, but Wookieepedia serves the module at the bare title; the planet sits at Lianna.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Planet of the Mists",
+  "kind": "borderline",
+  "sentence": "Year confirmed from Wikipedia's West End product list; youtini gives January 1992, credits Nigel D. Findley, and supplies the scenario summary.",
+  "fact_to_keep": "Youtini gives January 1992 and credits Nigel D. Findley, with a scenario summary."
+ },
+ {
+  "t": "The Abduction of Crying Dawn Singer",
+  "kind": "borderline",
+  "sentence": "Title attested both ways and settled 2026-09-01: Wikipedia's dedicated article and retail listings (Dragons Trove, WEG product 40053) use the full title The Abduction of Crying Dawn Singer, so it is kept; Wookieepedia alone files its article at the short form The Abduction.",
+  "fact_to_keep": "Wikipedia's dedicated article and retail listings (Dragons Trove, WEG product 40053) use the full title The Abduction of Crying Dawn Singer."
+ },
+ {
+  "t": "The Politics of Contraband",
+  "kind": "process",
+  "sentence": "Year from Wikipedia's West End product list; the reprint is confirmed by the Classic Adventures article on the Archivum mirror.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "The Politics of Contraband",
+  "kind": "process",
+  "sentence": "The scenario itself is not described because the Wookieepedia page 402'd on every attempt.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Classic Adventures: Volume Two",
+  "kind": "borderline",
+  "sentence": "Year from Wikipedia's West End product list; Youtini gives 1 July 1995.",
+  "fact_to_keep": "Youtini gives 1 July 1995."
+ },
+ {
+  "t": "Classic Adventures: Volume Two",
+  "kind": "borderline",
+  "sentence": "Contents (Graveyard of Alderaan, Domain of Evil; authors Bill Slavicsek and Jim Bambra) from Youtini.",
+  "fact_to_keep": "Contents: Graveyard of Alderaan and Domain of Evil; authors Bill Slavicsek and Jim Bambra."
+ },
+ {
+  "t": "Classic Campaigns",
+  "kind": "process",
+  "sentence": "1995 used here as the dedicated article's figure.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Classic Adventures: Volume Three",
+  "kind": "process",
+  "sentence": "Wikipedia titles its article Star Wars Classic Adventures Volume Three; the Wookieepedia form used here, Classic Adventures: Volume Three, matches how other West End pages cite it.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Classic Adventures: Volume Four",
+  "kind": "borderline",
+  "sentence": "Year from Wikipedia's West End product list; Youtini gives 1 January 1997.",
+  "fact_to_keep": "Youtini gives 1 January 1997."
+ },
+ {
+  "t": "Classic Adventures: Volume Four",
+  "kind": "borderline",
+  "sentence": "Contents from Youtini: eleven Adventure Journal pieces, among them Stranded, The Gree Enclave, The Kaal Connection, Relic, Counterstrike and The Pentastar Alignment.",
+  "fact_to_keep": "Contents: eleven Adventure Journal pieces, among them Stranded, The Gree Enclave, The Kaal Connection, Relic, Counterstrike and The Pentastar Alignment."
+ },
+ {
+  "t": "Instant Adventures",
+  "kind": "borderline",
+  "sentence": "Year conflict: Wikipedia's article says 1997, its own West End product list says 1996; 1997 used as the dedicated article's figure.",
+  "fact_to_keep": "Wikipedia's article says 1997, its own West End product list says 1996."
+ },
+ {
+  "t": "Tapani Sector Instant Adventures",
+  "kind": "borderline",
+  "sentence": "Year from Wikipedia's West End product list; Youtini gives 1 June 1997.",
+  "fact_to_keep": "Youtini gives 1 June 1997."
+ },
+ {
+  "t": "Tapani Sector Instant Adventures",
+  "kind": "borderline",
+  "sentence": "Scenarios per Youtini: The Mecetti File, The Bacta Heist, Lost Destiny, Blood Inheritance, The Event of the Season; authors David Ackerman-Gray, James L. Cambias, Chris Doyle, Anthony P. Russo, Lester Smith.",
+  "fact_to_keep": "Scenarios: The Mecetti File, The Bacta Heist, Lost Destiny, Blood Inheritance, The Event of the Season; authors David Ackerman-Gray, James L. Cambias, Chris Doyle, Anthony P. Russo, Lester Smith."
+ },
+ {
+  "t": "Classic Adventures: Volume Five",
+  "kind": "borderline",
+  "sentence": "Year from Wikipedia's West End product list; Youtini gives 1 January 1998.",
+  "fact_to_keep": "Youtini gives 1 January 1998."
+ },
+ {
+  "t": "Classic Adventures: Volume Five",
+  "kind": "borderline",
+  "sentence": "Contents from Youtini: Starfall, Strike Force: Shantipole, The Game Chambers of Questal.",
+  "fact_to_keep": "Contents: Starfall, Strike Force: Shantipole, The Game Chambers of Questal."
+ },
+ {
+  "t": "Star Wars: Invasion of Theed Adventure Game",
+  "kind": "process",
+  "sentence": "The archivum article's page figure of 96 is for the product as a whole, not for the rulebook alone, so no component page count is confirmed.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Star Wars: Invasion of Theed Adventure Game",
+  "kind": "borderline",
+  "sentence": "Included here because it is a published product of the d20 line; the line's other boxed accessories, a Gamemaster Screen and Deluxe Character Record Sheets, are not.",
+  "fact_to_keep": "It is a published product of the d20 line."
+ },
+ {
+  "t": "Alien Anthology",
+  "kind": "borderline",
+  "sentence": "A separate book from the 2003 Ultimate Alien Anthology, which the archive already holds and which supersedes it.",
+  "fact_to_keep": "A separate book from the 2003 Ultimate Alien Anthology, which supersedes it."
+ },
+ {
+  "t": "Living Force Campaign Guide",
+  "kind": "process",
+  "sentence": "The cited title 'The Living Force Campaign Guide' is wrong: the published title carries no leading 'The'.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Rebellion Era Sourcebook",
+  "kind": "borderline",
+  "sentence": "Not the same book as the Rebellion Era Campaign Guide, which the archive already holds: that is the 2009 Saga Edition treatment of the same period.",
+  "fact_to_keep": "Not the same book as the Rebellion Era Campaign Guide, the 2009 Saga Edition treatment of the same period."
+ },
+ {
+  "t": "Starships of the Galaxy (2001)",
+  "kind": "process",
+  "sentence": "Title collision, resolved.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Starships of the Galaxy (2001)",
+  "kind": "process",
+  "sentence": "The archive's existing 'Starships of the Galaxy' record is the 2007 Saga Edition book - it is dated 2007, its system is Saga Edition, and it cites the Saga Edition article - so the 2001 d20 book was the one missing.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Starships of the Galaxy (2001)",
+  "kind": "process",
+  "sentence": "The year is appended to the title here only to keep two same-titled books apart; the cover title is simply Starships of the Galaxy.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Arms & Equipment Guide",
+  "kind": "process",
+  "sentence": "Page count not stated by the sources fetched.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Secrets of Tatooine",
+  "kind": "process",
+  "sentence": "Page count not stated by the sources fetched, so it is left unrecorded rather than guessed.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Tempest Feud",
+  "kind": "borderline",
+  "sentence": "Unrelated to the 2008 novel Tempest, which the archive holds separately.",
+  "fact_to_keep": "Unrelated to the 2008 novel Tempest."
+ },
+ {
+  "t": "Galactic Campaign Guide",
+  "kind": "process",
+  "sentence": "Cited to Jedipedia because Wookieepedia returned 402 repeatedly and the Archivum mirror has no article.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Hero's Guide",
+  "kind": "process",
+  "sentence": "Wookieepedia returned 402 on every attempt and the Archivum mirror has no article for it, so a bookseller database is cited instead.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Ultimate Adversaries",
+  "kind": "process",
+  "sentence": "Wookieepedia returned 402 repeatedly, so a book database is cited.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Galactic Gazetteer: Hoth and the Greater Javin",
+  "kind": "borderline",
+  "sentence": "Confirmed: Wizards of the Coast, 25 March 2004, by Craig Robert Carey, Jason Fry and Daniel Wallace.",
+  "fact_to_keep": "Wizards of the Coast, 25 March 2004, by Craig Robert Carey, Jason Fry and Daniel Wallace."
+ },
+ {
+  "t": "Dawn of Defiance",
+  "kind": "borderline",
+  "sentence": "Wookieepedia's Wizards of the Coast page lists it among the Saga Edition products, which is why it is filed here rather than dropped.",
+  "fact_to_keep": "Wookieepedia's Wizards of the Coast page lists it among the Saga Edition products."
+ },
+ {
+  "t": "Scum and Villainy",
+  "kind": "borderline",
+  "sentence": "Year corrected from 2010: Jedipedia gives 18 November 2008, AbeBooks and Noble Knight both list 2008, and an EN World review thread from January 2009 describes it as months old.",
+  "fact_to_keep": "Jedipedia gives 18 November 2008; AbeBooks and Noble Knight both list 2008."
+ },
+ {
+  "t": "The Clone Wars Campaign Guide",
+  "kind": "borderline",
+  "sentence": "Year corrected from 2008: Jedipedia gives 20 January 2009, and AbeBooks and Noble Knight both list 2009.",
+  "fact_to_keep": "Jedipedia gives 20 January 2009; AbeBooks and Noble Knight both list 2009."
+ },
+ {
+  "t": "The Clone Wars Campaign Guide",
+  "kind": "process",
+  "sentence": "Wookieepedia was unreachable to cross-check, so treat the exact day as good but not gold.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Star Wars: Edge of the Empire Beginner Game",
+  "kind": "borderline",
+  "sentence": "Released 17 December 2012, ahead of the 2013 Core Rulebook, so Legends by publication date - earlier than the 2013-2017 window this segment nominally covers.",
+  "fact_to_keep": "Released 17 December 2012, ahead of the 2013 Core Rulebook."
+ },
+ {
+  "t": "Star Wars: Edge of the Empire Game Master's Kit",
+  "kind": "borderline",
+  "sentence": "An accessory rather than a sourcebook; include or drop depending on how the shelf treats screens.",
+  "fact_to_keep": "An accessory rather than a sourcebook."
+ },
+ {
+  "t": "Under a Black Sun",
+  "kind": "borderline",
+  "sentence": "Archivum's article (filed under the original name) states it was released 15 June 2013 for Free RPG Day as 'Shadows of a Black Sun' and reissued as a free download under the title 'Under a Black Sun' on 5 September 2013; Wikipedia's line listing dates 'Under a Black Sun' to 15 June 2013.",
+  "fact_to_keep": "Released 15 June 2013 for Free RPG Day as 'Shadows of a Black Sun', reissued as a free download on 5 September 2013."
+ },
+ {
+  "t": "Lords of Nal Hutta",
+  "kind": "borderline",
+  "sentence": "Year corrected from 2014: announced September 2014 but released 5 February 2015, per Fantasy Flight's own 'now available' announcement and Wookieepedia.",
+  "fact_to_keep": "Announced September 2014 but released 5 February 2015."
+ },
+ {
+  "t": "Star Wars: Force and Destiny Beginner Game",
+  "kind": "borderline",
+  "sentence": "Its follow-up adventure Lure of the Lost was a free PDF download, not a published book, and is not catalogued.",
+  "fact_to_keep": "Its follow-up adventure Lure of the Lost was a free PDF download, not a published book."
+ },
+ {
+  "t": "Friends Like These",
+  "kind": "borderline",
+  "sentence": "Released December 2016: FFG's 15 August 2016 announcement promised it for the fourth quarter of that year, Bell of Lost Souls reported it 'on shelves now' on 11 December 2016, and Wookieepedia, Wikipedia and Jedi-Bibliothek give 8 December 2016.",
+  "fact_to_keep": "Released December 2016 (8 December 2016)."
+ },
+ {
+  "t": "Friends Like These",
+  "kind": "process",
+  "sentence": "Audit-23 had dated it 2017 from Noble Knight's catalogue and first reviews in January 2017, which came after release.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Nexus of Power",
+  "kind": "borderline",
+  "sentence": "Announced November 2015, published March 2016; the source cited is the publisher's announcement.",
+  "fact_to_keep": "Announced November 2015, published March 2016."
+ },
+ {
+  "t": "Disciples of Harmony",
+  "kind": "borderline",
+  "sentence": "Force and Destiny Consular sourcebook, confirmed.",
+  "fact_to_keep": "Force and Destiny Consular sourcebook."
+ },
+ {
+  "t": "Ghosts of Dathomir",
+  "kind": "borderline",
+  "sentence": "Unrelated to the comic Darth Maul: Son of Dathomir already held.",
+  "fact_to_keep": "Unrelated to the comic Darth Maul: Son of Dathomir."
+ },
+ {
+  "t": "No Disintegrations (Fantasy Flight)",
+  "kind": "borderline",
+  "sentence": "Disambiguated on apply: West End Games published a d6 bounty-hunter adventure book under this title in 1997 and Fantasy Flight an Edge of the Empire career book in 2017.",
+  "fact_to_keep": "West End Games published a d6 bounty-hunter adventure book under this title in 1997 and Fantasy Flight an Edge of the Empire career book in 2017."
+ },
+ {
+  "t": "Allies and Adversaries",
+  "kind": "borderline",
+  "sentence": "Not the Fate of the Jedi novel Allies, which the archive already holds.",
+  "fact_to_keep": "Not the Fate of the Jedi novel Allies."
+ },
+ {
+  "t": "Dawn of Rebellion",
+  "kind": "borderline",
+  "sentence": "Line-agnostic: branded to no single line and usable with Edge of the Empire, Age of Rebellion and Force and Destiny alike.",
+  "fact_to_keep": "Branded to no single line and usable with Edge of the Empire, Age of Rebellion and Force and Destiny alike."
+ },
+ {
+  "t": "Allies and Adversaries",
+  "kind": "borderline",
+  "sentence": "Line-agnostic: an Essential Collection volume compatible with all three lines.",
+  "fact_to_keep": "An Essential Collection volume compatible with all three lines."
+ },
+ {
+  "t": "Collapse of the Republic",
+  "kind": "borderline",
+  "sentence": "Line-agnostic: an era sourcebook compatible with all three lines, and the direct sequel to Rise of the Separatists.",
+  "fact_to_keep": "An era sourcebook compatible with all three lines, and the direct sequel to Rise of the Separatists."
+ },
+ {
+  "t": "Gadgets and Gear",
+  "kind": "borderline",
+  "sentence": "Line-agnostic: an Essential Collection volume compatible with all three lines.",
+  "fact_to_keep": "An Essential Collection volume compatible with all three lines."
+ },
+ {
+  "t": "Rise of the Separatists",
+  "kind": "borderline",
+  "sentence": "Line-agnostic: an era sourcebook compatible with all three lines.",
+  "fact_to_keep": "An era sourcebook compatible with all three lines."
+ },
+ {
+  "t": "Starships and Speeders",
+  "kind": "borderline",
+  "sentence": "Date conflict unresolved: the FFG product page shows a release date of 6 November 2019 (the announcement), while Wikipedia's line listing gives 28 February 2020, ISBN 9781633443679; year kept as 2020.",
+  "fact_to_keep": "The FFG product page shows a release date of 6 November 2019 (the announcement), while Wikipedia's line listing gives 28 February 2020, ISBN 9781633443679."
+ },
+ {
+  "t": "The New Essential Guide to Alien Species",
+  "kind": "borderline",
+  "sentence": "Successor to Ann Margaret Lewis's The Essential Guide to Alien Species (Del Rey, 2001), which the archive holds separately.",
+  "fact_to_keep": "Successor to Ann Margaret Lewis's The Essential Guide to Alien Species (Del Rey, 2001)."
+ },
+ {
+  "t": "The New Essential Guide to Droids",
+  "kind": "borderline",
+  "sentence": "Updated edition of Daniel Wallace's The Essential Guide to Droids (Del Rey, February 1999), held separately.",
+  "fact_to_keep": "Updated edition of Daniel Wallace's The Essential Guide to Droids (Del Rey, February 1999)."
+ },
+ {
+  "t": "The Complete Star Wars Encyclopedia",
+  "kind": "borderline",
+  "sentence": "Second iteration of the 1998 Star Wars Encyclopedia, not a reprint: a boxed set of three volumes (A-G, H-O, P-Z) adding a decade of new material. By Stephen J. Sansweet and Pablo Hidalgo with Bob Vitas, Daniel Wallace and others. Published December 2008; sources disagree on extent (1,224 vs 1,408 pages), so page count is not recorded here.",
+  "fact_to_keep": "Second iteration of the 1998 Star Wars Encyclopedia, not a reprint: a boxed set of three volumes (A-G, H-O, P-Z) adding a decade of new material, published December 2008; sources disagree on extent (1,224 vs 1,408 pages)."
+ },
+ {
+  "t": "Star Wars: Episode I The Visual Dictionary",
+  "kind": "process",
+  "sentence": "Wookieepedia files it with an extra colon as Star Wars: Episode I: The Visual Dictionary.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Star Wars: Absolutely Everything You Need to Know",
+  "kind": "borderline",
+  "sentence": "An Updated and Expanded edition followed on 3 October 2017 (its page count is unconfirmed).",
+  "fact_to_keep": "An Updated and Expanded edition followed on 3 October 2017."
+ },
+ {
+  "t": "Star Wars: Rogue One: The Ultimate Visual Guide",
+  "kind": "borderline",
+  "sentence": "The gazetteer cites it as Rogue One: The Ultimate Visual Guide; the full published title carries the Star Wars prefix, which is the form used here and on Wookieepedia.",
+  "fact_to_keep": "The full published title carries the Star Wars prefix."
+ },
+ {
+  "t": "Star Wars Made Easy: A Beginner's Guide to a Galaxy Far, Far Away",
+  "kind": "borderline",
+  "sentence": "Sits at the edge of this shelf: an out-of-universe primer to the saga rather than a gazetteer of the galaxy.",
+  "fact_to_keep": "An out-of-universe primer to the saga rather than a gazetteer of the galaxy."
+ },
+ {
+  "t": "Star Wars Made Easy: A Beginner's Guide to a Galaxy Far, Far Away",
+  "kind": "process",
+  "sentence": "Drop it if the shelf is meant to be strictly in-galaxy reference.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Star Wars Encyclopedia of Starfighters and Other Vehicles",
+  "kind": "borderline",
+  "sentence": "A second edition under the identical title, rewritten by Brandon Wainerdi with 70+ new vehicles and the first canon MGLT figures, was published by DK in September 2025; it is not listed separately because the published title is the same.",
+  "fact_to_keep": "A second edition under the identical title, rewritten by Brandon Wainerdi with 70+ new vehicles and the first canon MGLT figures, was published by DK in September 2025."
+ },
+ {
+  "t": "Star Wars: Alien Archive",
+  "kind": "borderline",
+  "sentence": "Half in-universe in voice, so it could equally sit on the in-universe line.",
+  "fact_to_keep": "Half in-universe in voice."
+ },
+ {
+  "t": "Star Wars: The Lightsaber Collection",
+  "kind": "borderline",
+  "sentence": "Out-of-universe in voice, and a weapon catalogue rather than galactic reference, so neither line fits cleanly; filed here because it is illustrated reference.",
+  "fact_to_keep": "Out-of-universe in voice, and a weapon catalogue rather than galactic reference."
+ },
+ {
+  "t": "Star Wars Skywalker: A Family at War",
+  "kind": "borderline",
+  "sentence": "Narrative biography rather than illustrated gazetteer, so the line assignment is a judgement call.",
+  "fact_to_keep": "Narrative biography rather than illustrated gazetteer."
+ },
+ {
+  "t": "Star Wars Character Encyclopedia: Updated and Expanded Edition",
+  "kind": "borderline",
+  "sentence": "The one-word title difference is genuine but easy to mis-file.",
+  "fact_to_keep": "The one-word title difference is genuine."
+ },
+ {
+  "t": "Star Wars: The High Republic: Chronicles of the Jedi",
+  "kind": "borderline",
+  "sentence": "The earlier hedge is resolved: the publisher blurb calls it an in-universe guide to the Jedi Knights, so the text is in-universe voiced.",
+  "fact_to_keep": "The publisher blurb calls it an in-universe guide to the Jedi Knights."
+ },
+ {
+  "t": "HoloNet News",
+  "kind": "borderline",
+  "sentence": "The citation HoloNet News Vol. 531 52 resolves to issue 52 of those twelve, which were numbered 45-56 inside in-universe volume 531; there is no volume 1-530 and no bound edition to shelve.",
+  "fact_to_keep": "The twelve issues were numbered 45-56 inside in-universe volume 531."
+ },
+ {
+  "t": "Star Wars: The Force Awakens: Rey's Survival Guide",
+  "kind": "borderline",
+  "sentence": "Egmont UK edition confirmed: 18 December 2015, 96 pages, hardback, ISBN 9781405280501, carrying Journey to Star Wars: The Force Awakens branding.",
+  "fact_to_keep": "Egmont UK edition: 18 December 2015, 96 pages, hardback, ISBN 9781405280501, carrying Journey to Star Wars: The Force Awakens branding."
+ },
+ {
+  "t": "Star Wars: The Force Awakens: Rey's Survival Guide",
+  "kind": "borderline",
+  "sentence": "The US replica-journal edition was issued by Studio Fun International in December 2015, credited to Jason Fry; that credit is uncorroborated here.",
+  "fact_to_keep": "The US replica-journal edition was issued by Studio Fun International in December 2015, credited to Jason Fry."
+ },
+ {
+  "t": "Star Wars Propaganda: A History of Persuasive Art in the Galaxy",
+  "kind": "borderline",
+  "sentence": "The wiki describes coverage of all seven films then released, including The Force Awakens; the thousand-year span asserted earlier is not carried by any blurb I could reach, so it has been dropped rather than repeated.",
+  "fact_to_keep": "Coverage of all seven films then released, including The Force Awakens."
+ },
+ {
+  "t": "Star Wars: The Rebel Files: Collected Intelligence of the Alliance",
+  "kind": "process",
+  "sentence": "The wiki article does not mention the Titan Books UK edition claimed in the earlier note, so that attribution is unconfirmed.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious",
+  "kind": "borderline",
+  "sentence": "Title collision: the archive already holds a row called simply Scum and Villainy, which is the roleplaying supplement, not this 2018 in-universe casebook.",
+  "fact_to_keep": "The roleplaying supplement Scum and Villainy is not this 2018 in-universe casebook."
+ },
+ {
+  "t": "Star Wars: Smuggler's Guide",
+  "kind": "borderline",
+  "sentence": "Title varies by edition, which matters for the citation: first published November 13, 2018 as an Amazon-exclusive deluxe edition from Epic Ink / becker&mayer! (delayed from October 30, 2018); Titan Books issued the UK edition on July 1, 2019 as Star Wars - The Smuggler's Guide, the form the gazetteer uses; Chronicle Books issued the standard US edition on September 17, 2019.",
+  "fact_to_keep": "First published November 13, 2018 as an Amazon-exclusive deluxe edition from Epic Ink / becker&mayer! (delayed from October 30, 2018); Titan Books' UK edition July 1, 2019 as Star Wars - The Smuggler's Guide; Chronicle Books' standard US edition September 17, 2019."
+ },
+ {
+  "t": "Star Wars: Smuggler's Guide",
+  "kind": "process",
+  "sentence": "Year recorded is first publication.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Star Wars: The Secrets of the Jedi",
+  "kind": "borderline",
+  "sentence": "Title collision: the archive's existing Secrets of the Jedi row is Jude Watson's 2005 Legends novel.",
+  "fact_to_keep": "Secrets of the Jedi is Jude Watson's 2005 Legends novel, a different book."
+ },
+ {
+  "t": "Star Wars: TIE Fighter: Owners' Workshop Manual",
+  "kind": "borderline",
+  "sentence": "Title collision: the archive's existing Star Wars: TIE Fighter row is the 1994 LucasArts game, not this manual.",
+  "fact_to_keep": "The 1994 LucasArts game Star Wars: TIE Fighter is a different work."
+ },
+ {
+  "t": "Star Wars: Galaxy's Edge: Traveler's Guide to Batuu",
+  "kind": "borderline",
+  "sentence": "Distinct from the held novel Galaxy's Edge: Black Spire.",
+  "fact_to_keep": "Distinct from the novel Galaxy's Edge: Black Spire."
+ },
+ {
+  "t": "Star Wars: The Rise and Fall of the Galactic Empire",
+  "kind": "borderline",
+  "sentence": "The publisher calls it an in-world political history of the Galactic Empire; whether that means it is narrated from inside the galaxy or is an outside history of an in-world subject is not settled by the listing.",
+  "fact_to_keep": "The publisher calls it an in-world political history of the Galactic Empire."
+ },
+ {
+  "t": "Star Wars: Star Pilots",
+  "kind": "process",
+  "sentence": "Shelved beside Kempshall's other in-universe histories rather than in the timeline.",
+  "fact_to_keep": null
+ },
+ {
+  "t": "Star Wars Journeys: Beginnings",
+  "kind": "borderline",
+  "sentence": "It does carry unlockable character, ship and location profiles alongside the games, which is the likeliest reason a gazetteer entry cited it, but the profiles are card-sized trivia inside a game, not a catalogued text.",
+  "fact_to_keep": "It does carry unlockable character, ship and location profiles alongside the games, but the profiles are card-sized trivia inside a game, not a catalogued text."
+ },
+ {
+  "t": "Star Wars Journeys: Beginnings",
+  "kind": "borderline",
+  "sentence": "Continuity assigned by publication date under the post-April-2014 rule; Wookieepedia's own classification could not be fetched (its page returned 402 on every attempt).",
+  "fact_to_keep": "Continuity assigned by publication date under the post-April-2014 rule."
+ },
+ {
+  "t": "Star Wars: Datapad",
+  "kind": "process",
+  "sentence": "Any gazetteer citation to it points at software, not at text.",
+  "fact_to_keep": null
+ }
+]

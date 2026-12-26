@@ -337,3 +337,162 @@ purge-comic  183 -> 184 chars
 c-ultimate-star-wars  196 -> 210 chars
     Audit-23 tightening: DK's own description covers TFA and TLJ fully while The Rise of Skywalker appears only as a preview, so the loose phrase folds in the sequel trilogy is replaced with the two films actually covered.
     https://www.dk.com/us/book/9781465479037-ultimate-star-wars-new-edition/
+force-storm  291 -> 205  TRIM
+    was: On the planet Tython, the Je'daii Order keeps a careful balance between light and dark — until the crash-landing of Xesh, a Force Hound of the Rakatan Infinite Empire wielding a dark-side Forcesaber, shatters that equilibrium and draws the galaxy's first conquerors toward the Jedi's cradle.
+    cut: Dropped 'the planet', 'Order', 'careful', 'between' and the Forcesaber clause; 'toward' to 'to'; 'equilibrium' to 'it' (reviewer rewrote the cut)
+prisoner-of-bogan  228 -> 201  TRIM
+    was: Exiled to the dark moon Bogan, the mad Je'daii Daegen Lok allies with Xesh to forge Forcesabers and pursue his vision of conquest, while Je'daii Rangers hunt the pair and Xesh's former Rakatan masters send a killer of their own.
+    cut: Dropped 'his vision of' and 'of their own'
+force-war  229 -> 187  TRIM
+    was: A year later the Rakatan Infinite Empire invades the Tython system, and the Je'daii — Daegen Lok now leading them — must take up the dark-side Forcesabers they feared in order to survive. The crucible that forges the future Jedi.
+    cut: Dropped the final sentence ('The crucible that forges the future Jedi')
+the-golden-age-of-the-sith  216 -> 165  TRIM
+    was: Hyperspace explorers Gav and Jori Daragon blunder into the long-hidden Sith Empire and become pawns between rival Sith lords — the spark of the Great Hyperspace War. The opening chapter of the Sith's ancient history.
+    cut: Dropped the final sentence ('The opening chapter of the Sith's ancient history')
+tales-knights-of-the-old-republic  224 -> 162  TRIM
+    was: Young novices Ulic Qel-Droma and Nomi Sunrider — she newly widowed and taking up her husband's blade — come of age as Jedi, from the Beast Wars of Onderon onward. The roots of the figures at the heart of the coming Sith War.
+    cut: Dropped the final sentence ('The roots of the figures at the heart of the coming Sith War')
+redemption  213 -> 184  TRIM
+    was: Ten years on, a Force-stripped Ulic Qel-Droma hides in a far corner of the galaxy until Nomi's daughter Vima seeks him as a teacher — and a vengeful Jedi comes to collect a blood debt. A mournful coda to the saga.
+    cut: Dropped the final sentence ('A mournful coda to the saga')
+kotor-comic  272 -> 201  TRIM
+    was: Eight years before the famous RPG, Padawan Zayne Carrick is framed by his own Masters — a secret Jedi cabal called the Covenant — for the massacre of his fellow students on Taris. He flees with the conman Gryph and a ragtag crew to clear his name. A sprawling, witty saga.
+    cut: Dropped 'Eight years before the famous RPG', 'own', 'ragtag', and the final sentence ('A sprawling, witty saga')
+knights-of-the-old-republic-kotor  223 -> 158  TRIM
+    was: BioWare's landmark RPG sends an amnesiac soldier across the galaxy to stop the Sith Lord Darth Malak. Its mid-game revelation about the protagonist's true identity remains one of the most celebrated twists in the franchise.
+    cut: Dropped 'landmark' and 'Its ... remains one of the most celebrated twists in the franchise'
+knights-of-the-old-republic-ii-the-sith-lords  238 -> 127  TRIM
+    was: Obsidian's darker, more philosophical sequel follows a Jedi exile cut off from the Force, hunted across a galaxy where the Order is nearly extinct. Famous for interrogating the franchise's own ideas about good, evil, and the Force itself.
+    cut: Dropped 'more philosophical' and the final sentence (franchise-ideas commentary)
+threat-of-peace-blood-of-the-empire  218 -> 174  TRIM
+    was: Two web-comic series setting up the MMO: the fragile treaty that paused the war between Republic and resurgent Sith Empire, and the making of a young Sith Intelligence agent. Essential background for the game's galaxy.
+    cut: Dropped the final sentence ('Essential background for the game's galaxy')
+star-wars-the-old-republic-swtor  222 -> 146  TRIM
+    was: BioWare's massively multiplayer RPG lets players live out the Cold War between the Republic and a resurgent Sith Empire. Its eight class storylines together form one of the largest works of Star Wars fiction ever produced.
+    cut: Dropped 'one of the largest works of Star Wars fiction ever produced'; 'Its ... together form' became 'across' (reviewer rewrote the cut)
+darth-bane-path-of-destruction  230 -> 197  TRIM
+    was: A miner turned soldier turned Sith acolyte concludes that the Brotherhood of Darkness is doomed by its own infighting. Bane's answer — the Rule of Two, one master and one apprentice — reshapes the Sith for the next thousand years.
+    cut: Dropped 'one master and one apprentice' and the dashes around it
+darth-bane-rule-of-two  217 -> 173  TRIM
+    was: With the Brotherhood of Darkness destroyed, Bane takes the orphan Zannah as his lone apprentice and tests whether his new doctrine can hold. Master and student circle each other in a bond built on inevitable betrayal.
+    cut: Dropped 'and tests whether his new doctrine can hold'
+darth-plagueis  276 -> 203  TRIM
+    was: The patient, scheming Muun Sith Lord Darth Plagueis takes Palpatine as his apprentice and pursues the secret of cheating death — while Palpatine engineers his own ascent toward the Senate and, eventually, the galaxy. A favourite for filling in the shadows behind the prequels.
+    cut: Dropped 'patient,', 'own', and the final sentence ('A favourite for filling in the shadows behind the prequels')
+cloak-of-deception  280 -> 185  TRIM
+    was: In the tense months before the Naboo blockade, an assassination attempt and a trade summit expose the hidden hand steering the Republic toward crisis — with the Trade Federation's Nute Gunray maneuvering and Sidious still in the shadows. A political prelude to The Phantom Menace.
+    cut: Dropped 'In the tense months', 'maneuvering', and the final sentence ('A political prelude to The Phantom Menace') (reviewer rewrote the cut)
+rogue-planet  242 -> 157  TRIM
+    was: A young Anakin and Obi-Wan travel to Zonama Sekot, a living world that grows organic starships, while a sinister Republic faction takes a dangerous interest. An atmospheric look at the future Chosen One — and a planet that matters much later.
+    cut: Dropped the final sentence ('An atmospheric look at the future Chosen One...')
+outbound-flight  213 -> 180  TRIM
+    was: A Jedi-led expedition sets out to explore the Unknown Regions, unaware that a young Chiss commander named Thrawn — and Palpatine's quiet sabotage — stand between them and survival. Essential Thrawn-origin reading.
+    cut: Dropped the final sentence ('Essential Thrawn-origin reading')
+the-approaching-storm  249 -> 196  TRIM
+    was: On the eve of the Clone Wars, Obi-Wan and Luminara Unduli — with Padawans Anakin and Barriss Offee — are sent to the strategic world of Ansion to keep a border dispute from triggering a chain of secessions. A direct prologue to Attack of the Clones.
+    cut: Dropped 'strategic' and the final sentence ('A direct prologue to Attack of the Clones')
+republic-commando-game  249 -> 154  TRIM
+    was: You lead Delta Squad — Boss, Fixer, Scorch, and the sniper Sev — through Geonosis, a ghost ship, and the invasion of Kashyyyk in a tactical squad shooter. Its grounded clone's-eye view made commandos a fan obsession and set the stage for the novels.
+    cut: Dropped the final sentence (clone's-eye view and fan obsession commentary)
+republic-commando-hard-contact  256 -> 196  TRIM
+    was: Four commandos — sole survivors of their original squads — are thrown together as Omega Squad and dropped on rural Qiilura with a green Padawan, Etain Tur-Mukan, to destroy a Separatist nanovirus. Karen Traviss's boots-level view of the clones begins here.
+    cut: Dropped the final sentence ('Karen Traviss's boots-level view...')
+republic-commando-triple-zero  263 -> 166  TRIM
+    was: Omega and Delta squads go undercover on Coruscant — codename Triple Zero — with Sergeant Kal Skirata and his rogue Null ARCs to dismantle a Separatist terror network. The series' found-family heart, and its questions about what clones are owed, take center stage.
+    cut: Dropped the final sentence ('The series' found-family heart...')
+republic-commando-true-colors  241 -> 197  TRIM
+    was: Skirata's hunt for the Kaminoan scientist who could cure the clones' accelerated aging collides with front-line missions going wrong. Doubts about the war's purpose harden into plans for desertion — and one of Omega's own pays a heavy price.
+    cut: Dropped the clause 'and one of Omega's own pays a heavy price'
+medstar-i-battle-surgeons  237 -> 186  TRIM
+    was: On the grim jungle front of Drongar, overworked combat surgeons and a young Jedi healer, Barriss Offee, fight to save lives while a black market grows around a priceless medicinal plant. A field-hospital drama about the war's human cost.
+    cut: Dropped the final sentence ('A field-hospital drama about the war's human cost')
+republic-commando-order-66  236 -> 164  TRIM
+    was: As the war lurches to its end, Skirata's plan to spirit his clan away from the Grand Army comes due at the worst possible moment — the firing of Order 66. Escape to Mandalore is bought at a cost the survivors will carry into the sequel.
+    cut: Dropped 'As the war lurches to its end,' and 'into the sequel' (reviewer rewrote the cut)
+kenobi  265 -> 204  TRIM
+    was: A Star Wars western: the newly exiled Ben Kenobi tries to disappear into the Tatooine frontier around a lonely general store, its widowed keeper Annileen Calwell, and a brewing war with the Tuskens — while grieving everything he lost and guarding a child from afar.
+    cut: Dropped 'A Star Wars western:', 'lonely', and 'grieving everything he lost and'
+imperial-commando-501st  244 -> 143  TRIM
+    was: Weeks after Order 66, Darman and Niner serve in the Empire's 501st hunting Jedi survivors while Skirata's clan shelters deserters on Mandalore. A direct continuation of Republic Commando that ends on threads the cancelled sequel never resolved.
+    cut: Dropped the final sentence ('A direct continuation of Republic Commando...')
+jedi-twilight  248 -> 191  TRIM
+    was: In the underlevels of Imperial Coruscant, fugitive Jedi Jax Pavan scrapes by as a private investigator until the droid I-5YQ arrives carrying his dead father's legacy — and Vader's attention. Film-noir Star Wars in the Empire's first shadowed year.
+    cut: Dropped the final sentence ('Film-noir Star Wars in the Empire's first shadowed year')
+patterns-of-force  212 -> 139  TRIM
+    was: Jax shelters a raw, untrained Force prodigy as the Whiplash resistance network grows bolder and Vader's hunters finally close the distance. The trilogy's threads — grief, duty, and his father's gift — pull tight.
+    cut: Dropped the final sentence ('The trilogy's threads... pull tight')
+the-force-unleashed-ii-game  216 -> 161  TRIM
+    was: Starkiller returns — or someone wearing his face does — questioning whether he's the original, a clone, or something else, while searching for the woman he lost. A shorter, more personal sequel built around identity.
+    cut: Dropped the final sentence ('A shorter, more personal sequel built around identity')
+death-troopers  214 -> 177  TRIM
+    was: When a derelict Star Destroyer infects an Imperial prison barge with a horrifying plague, the survivors face the dead returning to kill — with a young Han and Chewie among them. Star Wars by way of survival horror.
+    cut: Dropped the final sentence ('Star Wars by way of survival horror')
+death-star  238 -> 185  TRIM
+    was: An ensemble of officers, gunners, doctors, and prisoners aboard the first Death Star live ordinary lives in the shadow of a planet-killer — right up until the order to fire on Alderaan. A ground-level view of the Empire's ultimate weapon.
+    cut: Dropped the final sentence ('A ground-level view of the Empire's ultimate weapon')
+allegiance  225 -> 172  TRIM
+    was: Just after A New Hope, Leia, Han, and Luke each pursue separate threads while a squad of disillusioned stormtroopers goes rogue and Mara Jade hunts on the Emperor's orders. A brisk Zahn adventure weaving several perspectives.
+    cut: Dropped the final sentence ('A brisk Zahn adventure weaving several perspectives')
+dark-forces  221 -> 157  TRIM
+    was: The first-person shooter that introduced mercenary-turned-hero Kyle Katarn, who steals the Death Star plans and uncovers a secret Imperial Dark Trooper army. A foundational EU game and the start of the Jedi Knight series.
+    cut: Dropped the final sentence ('A foundational EU game and the start of the Jedi Knight series')
+jedi-knight-dark-forces-ii  220 -> 142  TRIM
+    was: Kyle Katarn discovers his own Force sensitivity and must choose between light and dark as he hunts seven dark Jedi for the Valley of the Jedi. Famous for its live-action cutscenes and a branching path that lets you fall.
+    cut: Dropped the final sentence ('Famous for its live-action cutscenes...')
+the-courtship-of-princess-leia  257 -> 190  TRIM
+    was: A rival prince's marriage proposal drives Han to desperate measures — spiriting Leia away to the witch-ruled world of Dathomir — while the Hapes Consortium and a buried Imperial threat loom. A swashbuckling, slightly madcap turn in the Han-and-Leia romance.
+    cut: Dropped the final sentence ('A swashbuckling, slightly madcap turn...')
+tatooine-ghost  214 -> 172  TRIM
+    was: Sent to recover a code-bearing artwork on Tatooine, Leia confronts the legacy of Anakin Skywalker — and her own fears about her bloodline — before she knows the full truth. A quietly moving bridge between the eras.
+    cut: Dropped the final sentence ('A quietly moving bridge between the eras')
+dark-force-rising  230 -> 172  TRIM
+    was: Thrawn hunts a lost fleet of dreadnaughts that could turn the war while a traitor schemes within the New Republic and Luke uncovers the unhinged Jedi Master Joruus C'baoth. The middle chapter of the trilogy that revived Star Wars.
+    cut: Dropped the final sentence ('The middle chapter of the trilogy that revived Star Wars')
+jedi-search  278 -> 204  TRIM
+    was: Luke begins refounding the Jedi Order, recruiting students like the gifted, volatile Kyp Durron, while Han and Chewie are thrown into a prison in the black-hole cluster called the Maw — where the Empire's superweapons were born. The trilogy that gave the galaxy its new academy.
+    cut: Dropped 'the gifted, volatile', 'a', and the final sentence ('The trilogy that gave the galaxy its new academy')
+champions-of-the-force  212 -> 154  TRIM
+    was: Luke fights for his life on the spirit plane while his students must defeat Exar Kun's ghost and keep the planet-killing Sun Crusher from the wrong hands. The trilogy's climactic stand for the future of the Jedi.
+    cut: Dropped the final sentence ('The trilogy's climactic stand for the future of the Jedi')
+children-of-the-jedi  229 -> 163  TRIM
+    was: Luke and a group of students awaken a long-dormant automated Imperial dreadnought and the disembodied spirit of a Jedi woman, Callista, lingering in its computers. The start of a loose arc — and of Luke's doomed romance with her.
+    cut: Dropped the final sentence ('The start of a loose arc — and of Luke's doomed romance with her')
+darksaber  214 -> 160  TRIM
+    was: The Hutt crime lord Durga builds a stripped-down Death Star superlaser while Admiral Daala returns to unite the warlords and Callista seeks to regain the Force. Several threats converge on the New Republic at once.
+    cut: Dropped the final sentence ('Several threats converge on the New Republic at once')
+planet-of-twilight  225 -> 174  TRIM
+    was: Leia is taken captive on the strange world of Nam Chorios amid a plot involving a deadly plague and a dark Force-user, while Luke's love Callista searches for her lost power. A moody, eerie chapter resolving the Callista arc.
+    cut: Dropped the final sentence ('A moody, eerie chapter resolving the Callista arc')
+starfighters-of-adumar  262 -> 202  TRIM
+    was: Wedge, Tycho, Janson, and Hobbie are sent as diplomats to Adumar, a world that worships fighter pilots and settles politics with blastsword duels — opposite an Imperial delegation playing the same game. The series' funniest book, with a spine of real conscience.
+    cut: Dropped the final sentence ('The series' funniest book, with a spine of real conscience')
+before-the-storm  279 -> 170  TRIM
+    was: As Chief of State, Leia is courted by the xenophobic Yevetha's viceroy Nil Spaar while Luke chases rumors of his mother's people and Lando boards a mysterious alien ship. A hidden Imperial fleet waits in the Koornacht Cluster. The trilogy's slow-burn, military-flavoured opening.
+    cut: Dropped 'xenophobic', 'mysterious', and the final two sentences (the Koornacht fleet and the slow-burn commentary) (reviewer rewrote the cut)
+shield-of-lies  214 -> 173  TRIM
+    was: The Yevetha's genocide of their non-Yevethan neighbours comes to light as Leia weighs war, Luke's quest for the elusive Fallanassi deepens, and Lando's ship mystery unfolds. The crisis sharpens across three fronts.
+    cut: Dropped the final sentence ('The crisis sharpens across three fronts')
+ambush-at-corellia  243 -> 201  TRIM
+    was: A Solo family trip to Han's homeworld turns deadly when his cousin Thrackan Sal-Solo seizes power amid a separatist uprising and a systemwide jamming field traps everyone — as an ancient star-killing weapon stirs. The trilogy springs its trap.
+    cut: Dropped 'Solo family' and the final sentence ('The trilogy springs its trap')
+assault-at-selonia  222 -> 202  TRIM
+    was: With Corellia in revolt and the heroes scattered, Han is held by his cousin, Leia and Mara negotiate with the tunnel-dwelling Selonians, and the race to find the planetary repulsors that can counter the superweapon begins.
+    cut: Dropped 'tunnel-dwelling' and 'the' before 'heroes'
+showdown-at-centerpoint  236 -> 197  TRIM
+    was: The ancient station Centerpoint is revealed as the Starbuster — able to destroy stars across the galaxy — and the New Republic and Bakuran fleet must stop the shadowy Sacorrian Triad before it fires again. The trilogy's climactic stand.
+    cut: Dropped 'shadowy' and the final sentence ('The trilogy's climactic stand')
+vision-of-the-future  218 -> 175  TRIM
+    was: As Empire and New Republic edge toward a last reckoning, a forged conspiracy, a desperate Imperial remnant, and a deepening bond between Luke and Mara Jade all come to a head. A landmark close to the Bantam-era novels.
+    cut: Dropped the final sentence ('A landmark close to the Bantam-era novels')
+legacy-vol-1-cade-skywalker  213 -> 169  TRIM
+    was: More than a century on, a reborn Sith Order rules and a reluctant Skywalker descendant — bounty hunter and addict — would rather run than inherit his bloodline's burden. A bold, far-future reimagining of the saga.
+    cut: Dropped the final sentence ('A bold, far-future reimagining of the saga')
+c-queens-hope  261 -> 200  TRIM
+    was: In the first days of the Clone Wars, a newly and secretly married Padmé slips away on an undercover mission while Sabé stands in for her in the Senate — and discovers how much of herself the double role consumes. The close of E.K. Johnston's handmaiden trilogy.
+    cut: Dropped 'undercover' and the final sentence ('The close of E.K. Johnston's handmaiden trilogy')
+c-inferno-squad  247 -> 176  TRIM
+    was: In the wake of Yavin, Iden Versio assembles Inferno Squad, the Empire's elite special-forces unit, and infiltrates the Dreamers — fanatical remnants of Saw Gerrera's partisans. A study of conviction and complicity from inside the Imperial machine.
+    cut: Dropped the final sentence ('A study of conviction and complicity from inside the Imperial machine')
+dark-lords-of-the-sith  249 -> 204  TRIM
+    was: The Krath cult ambushes a gathering of Jedi, killing Ulic Qel-Droma's master; bent on revenge, Ulic infiltrates the enemy and is seduced by the dark side, while the ambitious Jedi Exar Kun falls under the sway of the dead Sith Freedon Nadd's spirit.
+    cut: Dropped 'a gathering of', 'bent on revenge', 'the ambitious' (reviewer rewrote the cut)
