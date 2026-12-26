@@ -1,0 +1,160 @@
+[
+ {
+  "id": "fett-ship-of-fear",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "2 ABY",
+  "t": "Boba Fett and the Ship of Fear",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A map leads Boba Fett to the Reverie, a long-lost luxury liner said to hold a priceless relic, but two bounty-hunting brothers with a grudge want it too, and something lurks aboard.",
+  "n": "Dark Horse digest-size graphic novel (2011), by Jeremy Barlow and Daxiong",
+  "series": "Star Wars Adventures",
+  "sn": 5,
+  "st": 6,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://starwars.archivum.wiki/article/Star_Wars_Adventures_(Dark_Horse_Comics)",
+   "https://www.darkhorse.com/books/16-619/star-wars-adventures-boba-fett-and-the-ship-of-fear/",
+   "https://jedi-bibliothek.de/?p=104434"
+  ],
+  "evidence": "year: Wikipedia row \"April 2011 | 2 ABY\". Second year source: jedi-bibliothek \"2 NSY\". syn: Dark Horse and jedi-bibliothek blurb. Dark Horse credits artist Daxiong; Wikipedia names Carlo Soriano (conflict).",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "chewbacca-slavers-shadowlands",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Chewbacca and the Slavers of the Shadowlands",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Chewbacca recalls his youth on Kashyyyk, when he and his friends braved the perilous Shadowlands and stumbled on slavers planning a raid on their village.",
+  "n": "Dark Horse digest-size graphic novel (2011), by Chris Cerasi and Jennifer Meyer. Filed on the frame; the story he tells happened nearly two centuries earlier",
+  "series": "Star Wars Adventures",
+  "sn": 6,
+  "st": 6,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://starwars.archivum.wiki/article/Star_Wars_Adventures_(Dark_Horse_Comics)",
+   "https://www.darkhorse.com/books/18-077/star-wars-adventures-chewbacca-and-the-slavers-of-the-shadowlands-trade-paperback-collection",
+   "https://youtini.com/media/chewbacca-and-the-slavers"
+  ],
+  "evidence": "year: Wikipedia row \"August 2011 | 0 ABY\". Second year source: youtini 0 ABY. Frame: youtini says Chewbacca tells a story from his youth; the story itself is \"nearly two hundred years before\" A New Hope (Dark Horse). y is the frame.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "tales-from-mos-eisley-comic",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "3 ABY",
+  "t": "Tales from Mos Eisley",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Three short tales of Tatooine, romance and Rebel triumph; in one, a mercenary hired to tend an Imperial lighthouse learns that his beacon guides prison ships to a penal colony.",
+  "n": "Dark Horse one-shot (1996) by Bruce Jones, reprinting three shorts from Star Wars Galaxy Magazine #2–4",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://youtini.com/media/tales-from-mos-eisley",
+   "https://youtini.com/media/tales-from-mos-eisley",
+   "https://www.darkhorse.com/Comics/94-851/Star-Wars-Tales-from-Mos-Eisley",
+   "https://swcomiccollector.blogspot.com/2017/10/retro-dark-horse-star-wars-tales-from.html?m=0"
+  ],
+  "evidence": "year: Wikipedia row \"March 1996 | 3 ABY\". Second year source: youtini 3 ABY. syn: Dark Horse description and the blog on Light Duty. First run (one blog source): Heggs' Tale #2 (Jan 1995), Mostly Automatic #3, Light Duty #4 of Star Wars Galaxy Magazine.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "battle-of-the-bounty-hunters",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "3 ABY",
+  "t": "Battle of the Bounty Hunters",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Boba Fett is hauling the carbon-frozen Han Solo to Jabba the Hutt on Tatooine, but rival bounty hunters mean to take the prize and its reward for themselves.",
+  "n": "Dark Horse pop-up comic book (1996), 12 pages, by Ryder Windham with art by Christopher Moeller",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/battle-of-the-bounty-hunters-9781569711293"
+  ],
+  "evidence": "year: Wikipedia row \"July 23 1996 | 3 ABY\". Second year source: jedi-bibliothek \"3 NSY\". syn and format: jedi-bibliothek (part of Shadows of the Empire).",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "jabba-tape",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "4 ABY",
+  "t": "The Jabba Tape",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Greedy Hutt relatives swarm Tatooine to claim Jabba's empire, while his swoop-riding thugs Big Gizz and Spiker hunt a hidden ship of art treasures guarded by a program modeled on Jabba.",
+  "n": "Dark Horse one-shot (1998), by John Wagner and Kilian Plunkett",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/comics/97-342/star-wars-jabba-the-hutt-the-jabba-tape/"
+  ],
+  "evidence": "year: Wikipedia row \"December 1998 | 4 ABY\". No second year source. syn, date, creators: Dark Horse (which titles it under \"Jabba the Hutt\").",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "shadow-stalker",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Shadow Stalker",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Darth Vader hires Jix, a former Academy combat trainer, to kill an Imperial governor who plans to defect, and to make the death look like the work of Rebels.",
+  "n": "Serialized in Star Wars Galaxy magazine, collected as a Dark Horse one-shot (1997), by Ryder Windham and Nick Choles",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://marvel.com/articles/comics/star-wars-spotlight-shadow-stalker"
+  ],
+  "evidence": "year: Wikipedia row \"January–November 1997 | 0 ABY\". No second year source. syn, first run, creators: marvel.com spotlight.",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "valentine-story",
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "3 ABY",
+  "t": "A Valentine Story",
+  "k": "comic",
+  "audio": "na",
+  "syn": "In the days before The Empire Strikes Back, Han Solo and Princess Leia are trapped together on a downed ship in a Hoth snowstorm, where the friction between them turns to something more.",
+  "n": "Dark Horse one-shot (2003), 32 pages, by Judd Winick and Paul Chadwick",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/?p=104199",
+   "https://www.darkhorse.com/comics/11-816/star-wars-a-valentine-story/"
+  ],
+  "evidence": "year: Wikipedia row \"February 2003 | 3 ABY\". Second year source: jedi-bibliothek \"3 NSY\". Own comic: jedi-bibliothek single issue, 12 Feb 2003. Wikipedia also lists a similar title under Star Wars Tales (2 ABY), unexplained.",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "bounty-hunters-kenix-kil",
+  "cont": "legends",
+  "era": "New Republic",
+  "y": "11 ABY",
+  "t": "The Bounty Hunters: Kenix Kil",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Kir Kanos, last of the Emperor's Royal Guard and the most wanted man in the galaxy, tries to shake off the hunters on his trail by posing as one of them under the name Kenix Kil.",
+  "n": "Dark Horse one-shot (1999), by Randy Stradley and Javier Saltares",
+  "sources": [
+   "https://jedi-bibliothek.de/?p=103426",
+   "https://www.marvel.com/comics/issue/54602/star_wars_the_bounty_hunters_-_kenix_kil_1999_3"
+  ],
+  "evidence": "year, syn, date, creators: jedi-bibliothek \"11 NSY\". Wikipedia trade page gives no year for it. The Marvel URL numbers it #3 of The Bounty Hunters (search result, page not opened).",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ }
+]

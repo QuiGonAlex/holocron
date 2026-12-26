@@ -25,7 +25,7 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
 
 - `index.html` — the engine (vanilla JS), loads seven data files. Nine views:
   Timeline, Series, A–Z, Paths, Gauntlet, Flow, Map, Audiobooks, Sourcebooks.
-- `data.js` — the catalogue, **683 entries** (446 Legends / 237 Canon).
+- `data.js` — the catalogue, **691 entries** (454 Legends / 237 Canon).
 - `paths.js` — 20 curated journeys, 195 annotated stops. **The heart**, and
   as of audit-24 fully audited (17 defects) and gated by `path-apply.js`.
 - `flow.js` — 22 saga nodes, the continuity map; every entry sits in exactly one node (test 24).
@@ -490,14 +490,35 @@ by hand. Evidence is in `data/audit-34/`.
   notes, 9 entries; test 53). The reasoning is in `source-verify.log`.
 - **West End adventures:** Black Ice is 0 ABY. The other 18 had two passes;
   Archivum's pages are mostly placeholders and Wookieepedia did not answer.
-- **Unfinished:** agents for catalogue gaps (canon, Legends), new releases and
-  15 more West End guidebooks were waiting on web permission prompts.
+- **Catalogue gaps filled.** Two agents listed 58 canon and 109 Legends works
+  the archive lacked; twelve more researched them, each capped at 20 web calls
+  a pass. 543 -> TOTAL entries. Evidence sits with each batch
+  (`add-*.json`). Works with no sourced year wait in `forthcoming.json`; four
+  with no sourced plot are in `gaps-open.json`.
+- **Most new comic years rest on one source**, Wikipedia's comics list, read
+  through a page summarizer. Second sources are named in the evidence where
+  one was found. Disagreements are written into the entry's note.
+- **Rules used for years:** a story told in flashback is filed on its frame if
+  the frame is the setting of the book; a work a source places between two films
+  gets the span between them; sources that disagree are shown as a range or
+  named in the note.
+- **Re-dated:** Defy the Storm, Temptation of the Force and Trials of the Jedi,
+  229 -> 228 BBY (youtini and Wikipedia's list agree). Four year ranges typed
+  with a hyphen were being read as single years; they now use an en dash.
+- **Guidebooks:** five more West End books have an era. 48 stay unmapped, most
+  of them rules or multi-era books. starwarstimeline.net's West End page lists
+  all of them but dates none; do not try it again.
+- **Held for Alex** (`gaps-held.json`): adaptations, manga, LEGO, parody and
+  web comics, lighter games; canon Choose Your Destiny and the Krrsantan
+  reprint. A new canon era is needed for the Starfighter film (c. 40 ABY).
+- **Tools:** `entry-count.js` updates the asserted totals; new books go in as
+  `unverified` and `audio-apply.js` sets the status from evidence.
 
 ## Next, in priority order
 
-1. **Finish audit-34's research** (gaps, releases, guidebooks). The 18 undated
-   West End adventures need the books or Wookieepedia itself. Then the staged releases in forthcoming.json: Galactic
-   Racer and Smugglers & Scoundrels once a source dates them.
+1. **Audit-34 leftovers:** give single-source comic years a second source;
+   settle the audiobook status of the 22 new `unverified` books; date the staged
+   works. The 18 undated West End adventures need the books themselves.
 2. ~~Sourcebooks full pass~~ done at audit-26. The 111 weak records are
    the residue: unconfirmed details and month-level date splits.
 3. ~~Quiz factual pass~~ done at audit-27, doubts settled at audit-28,

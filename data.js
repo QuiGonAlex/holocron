@@ -2877,6 +2877,27 @@ window.SWDATA = {
        "n": "Scholastic gamebook line, 20 books (1997–1999) by Ryder Windham and Dave Wolverton; choices and dice affect the score, not the outcome; one row for the line"
       },
       {
+       "id": "chewbacca-and-the-slavers-of-the-shadowl",
+       "y": "0 ABY",
+       "t": "Chewbacca and the Slavers of the Shadowlands",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Chewbacca recalls his youth on Kashyyyk, when he and his friends braved the perilous Shadowlands and stumbled on slavers planning a raid on their village.",
+       "series": "Star Wars Adventures",
+       "sn": 6,
+       "st": 6,
+       "n": "Dark Horse digest-size graphic novel (2011), by Chris Cerasi and Jennifer Meyer. Filed on the frame; the story he tells happened nearly two centuries earlier"
+      },
+      {
+       "id": "shadow-stalker",
+       "y": "0 ABY",
+       "t": "Shadow Stalker",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Darth Vader hires Jix, a former Academy combat trainer, to kill an Imperial governor who plans to defect, and to make the death look like the work of Rebels.",
+       "n": "Serialized in Star Wars Galaxy magazine, collected as a Dark Horse one-shot (1997), by Ryder Windham and Nick Choles"
+      },
+      {
        "id": "spore",
        "y": "1 ABY",
        "t": "Spore",
@@ -3016,6 +3037,18 @@ window.SWDATA = {
        "n": "Dark Horse digest-size graphic novel (2009), by Jeremy Barlow and Carlo Soriano"
       },
       {
+       "id": "boba-fett-and-the-ship-of-fear",
+       "y": "2 ABY",
+       "t": "Boba Fett and the Ship of Fear",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A map leads Boba Fett to the Reverie, a long-lost luxury liner said to hold a priceless relic, but two bounty-hunting brothers with a grudge want it too, and something lurks aboard.",
+       "series": "Star Wars Adventures",
+       "sn": 5,
+       "st": 6,
+       "n": "Dark Horse digest-size graphic novel (2011), by Jeremy Barlow and Daxiong"
+      },
+      {
        "id": "episode-v-the-empire-strikes-back",
        "y": "3 ABY",
        "t": "Episode V — The Empire Strikes Back",
@@ -3132,6 +3165,33 @@ window.SWDATA = {
        "audio": "na",
        "syn": "After the events of the first film, Han Solo and Chewbacca try to get to the Wookiee homeworld, Kashyyyk, so that Chewbacca can be with his family for the holiday of Life Day.",
        "n": "CBS television special, broadcast November 17, 1978. Set between A New Hope and The Empire Strikes Back"
+      },
+      {
+       "id": "tales-from-mos-eisley",
+       "y": "3 ABY",
+       "t": "Tales from Mos Eisley",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Three short tales of Tatooine, romance and Rebel triumph; in one, a mercenary hired to tend an Imperial lighthouse learns that his beacon guides prison ships to a penal colony.",
+       "n": "Dark Horse one-shot (1996) by Bruce Jones, reprinting three shorts from Star Wars Galaxy Magazine #2–4"
+      },
+      {
+       "id": "battle-of-the-bounty-hunters",
+       "y": "3 ABY",
+       "t": "Battle of the Bounty Hunters",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Boba Fett is hauling the carbon-frozen Han Solo to Jabba the Hutt on Tatooine, but rival bounty hunters mean to take the prize and its reward for themselves.",
+       "n": "Dark Horse pop-up comic book (1996), 12 pages, by Ryder Windham with art by Christopher Moeller"
+      },
+      {
+       "id": "a-valentine-story",
+       "y": "3 ABY",
+       "t": "A Valentine Story",
+       "k": "comic",
+       "audio": "na",
+       "syn": "In the days before The Empire Strikes Back, Han Solo and Princess Leia are trapped together on a downed ship in a Hoth snowstorm, where the friction between them turns to something more.",
+       "n": "Dark Horse one-shot (2003), 32 pages, by Judd Winick and Paul Chadwick"
       },
       {
        "id": "shadows-of-the-empire",
@@ -3337,6 +3397,15 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Col Serra's Renegade Squadron, a covert Rebel unit that Han Solo puts together, runs missions through the Galactic Civil War from before Yavin to the Battle of Endor.",
        "n": "Game (2007), by Rebellion Developments, published by LucasArts for PlayStation Portable"
+      },
+      {
+       "id": "the-jabba-tape",
+       "y": "4 ABY",
+       "t": "The Jabba Tape",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Greedy Hutt relatives swarm Tatooine to claim Jabba's empire, while his swoop-riding thugs Big Gizz and Spiker hunt a hidden ship of art treasures guarded by a program modeled on Jabba.",
+       "n": "Dark Horse one-shot (1998), by John Wagner and Kilian Plunkett"
       },
       {
        "id": "x-wing-rogue-squadron-comic",
@@ -3777,6 +3846,15 @@ window.SWDATA = {
        "syn": "A rare first-person EU novel: Corran Horn, X-wing pilot and latent Jedi, goes undercover among pirates to rescue his kidnapped wife while wrestling with Luke's fledgling academy. Often cited as a fan-favourite.",
        "qid": "ijedi",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Michael%20A.%20Stackpole&keywords=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
+      },
+      {
+       "id": "the-bounty-hunters-kenix-kil",
+       "y": "11 ABY",
+       "t": "The Bounty Hunters: Kenix Kil",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Kir Kanos, last of the Emperor's Royal Guard and the most wanted man in the galaxy, tries to shake off the hunters on his trail by posing as one of them under the name Kenix Kil.",
+       "n": "Dark Horse one-shot (1999), by Randy Stradley and Javier Saltares"
       },
       {
        "id": "children-of-the-jedi",
