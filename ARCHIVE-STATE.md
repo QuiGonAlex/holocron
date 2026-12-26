@@ -458,6 +458,10 @@ without agents; `data/audit-33/build.js` holds every decision with its basis.
   into the checkbox column, and the view tabs pushed the page 369px too wide.
 - `STATE.json` said 27 scripts while the repo had 28, so session-check cried
   reclaim on an intact repo. Corrected.
+- **The script bundle omitted `data/audit-33`**, which test 34 reads, while
+  `mirror-bundle check` reported a match: it only compares what the manifest
+  lists. Found by rehearsing a restore from the mirrors alone. When a test
+  starts reading a new data file, add the file to the manifest and rehearse.
 
 ## Next, in priority order
 

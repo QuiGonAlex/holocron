@@ -23,7 +23,9 @@ function manifest(){
   if(fs.existsSync(path.join(root,'test')))
     for(const f of fs.readdirSync(path.join(root,'test')).sort())
       if(f.endsWith('.js'))files.push('test/'+f);
-  for(const f of ['package.json','sw.js','manifest.webmanifest','user-data.js','data/forthcoming.json','data/weak-claims.json','data/syn-verify.log','data/prose-verify.log','data/path-verify.log','data/source-verify.log','data/source-weak.json','data/quiz-verify.log'])
+  for(const f of ['package.json','sw.js','manifest.webmanifest','user-data.js','data/forthcoming.json','data/weak-claims.json','data/syn-verify.log','data/prose-verify.log','data/path-verify.log','data/source-verify.log','data/source-weak.json','data/quiz-verify.log',
+    /* test 34 reads unmapped.json: without it a restore fails its own suite */
+    'data/audit-33/unmapped.json','data/audit-33/findings.json','data/audit-33/build.js'])
     if(fs.existsSync(path.join(root,f)))files.push(f);
   /* The quiz audits' doubts have no ledger of their own yet; mirror every
      per-batch weak.json under data/audit-27 and data/audit-28. */
