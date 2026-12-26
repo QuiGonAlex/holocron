@@ -491,8 +491,8 @@ by hand. Evidence is in `data/audit-34/`.
 - **West End adventures:** Black Ice is 0 ABY. The other 18 had two passes;
   Archivum's pages are mostly placeholders and Wookieepedia did not answer.
 - **Catalogue gaps filled.** Two agents listed 58 canon and 109 Legends works
-  the archive lacked; twelve more researched them, each capped at 20 web calls
-  a pass. 543 -> TOTAL entries. Evidence sits with each batch
+  the archive lacked; fourteen more researched them, each capped at 20 web calls
+  a pass. 543 -> 691 entries. Evidence sits with each batch
   (`add-*.json`). Works with no sourced year wait in `forthcoming.json`; four
   with no sourced plot are in `gaps-open.json`.
 - **Most new comic years rest on one source**, Wikipedia's comics list, read
