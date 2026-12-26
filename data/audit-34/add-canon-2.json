@@ -1,0 +1,136 @@
+[
+ {
+  "id": "c-shadow-of-maul",
+  "cont": "canon",
+  "era": "Reign of the Empire",
+  "y": "18 BBY",
+  "t": "Shadow of Maul",
+  "k": "comic",
+  "audio": "na",
+  "syn": "On Janix, a neon-lit world the Empire has not touched, Captain Brander Lawson and his droid partner Two Boots probe shady dealings as Maul plots to rebuild his crime syndicate.",
+  "n": "Marvel miniseries (2026), five issues, by Benjamin Percy and Madibek Musabekov; prequel to Maul – Shadow Lord",
+  "sources": [
+   "https://www.marvel.com/articles/comics/star-wars-shadow-of-maul-prequel-comic-maul-shadow-lord-animated-series",
+   "https://youtini.com/media/shadow-of-maul-trade-paperback-5224",
+   "https://vulkk.com/2026/07/14/star-wars-shadow-of-maul-5-review-more-like-shadow-of-lawson/"
+  ],
+  "evidence": "year/era: youtini trade page, timeline '18 BBY', era 'Reign of the Empire'; n/syn: marvel.com article (Percy, Musabekov, five issues, #1 on sale 3/4, Janix, Lawson, Two Boots); release: search result for a VULKK review of #5 at a URL dated 2026-07-14 (page not opened)",
+  "audio_evidence": "na (comic)",
+  "confidence": "high",
+  "status": "released"
+ },
+ {
+  "id": "c-han-solo-hunt-for-the-falcon",
+  "cont": "canon",
+  "era": "Rise of the First Order",
+  "y": "31–34 ABY",
+  "t": "Han Solo: Hunt for the Falcon",
+  "k": "comic",
+  "audio": "na",
+  "syn": "An older, restless Han Solo talks a reluctant Chewbacca into hunting for the Millennium Falcon, with rival claimants in the way, among them Ducain, who once stole the ship.",
+  "n": "Marvel miniseries (2025–26), five issues, by Rodney Barnes and Ramon Rosanas",
+  "sources": [
+   "https://youtini.com/media/han-solo-hunt-for-the-falcon-trade-paperback-5139",
+   "https://aiptcomics.com/2026/04/29/star-wars-han-solo-hunt-for-the-falcon-review/",
+   "https://aiptcomics.com/2025/09/03/star-wars-han-solo-hunt-for-the-falcon-1-review/"
+  ],
+  "evidence": "year/era: youtini trade page, timeline '31-34 ABY', 'Rise of the First Order'; creators, five issues, syn: aiptcomics review of the whole miniseries dated 2026-04-29 and youtini; 2025 start: #1 review URL dated 2025-09-03 (not opened)",
+  "audio_evidence": "na (comic)",
+  "confidence": "high",
+  "status": "released"
+ },
+ {
+  "id": "c-jar-jar",
+  "cont": "canon",
+  "era": "Fall of the Jedi",
+  "y": "22 BBY",
+  "t": "Jar Jar",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Facing what Palpatine's emergency powers have set loose, Jar Jar Binks is taken by Jedi Kelleran Beq to Urubai, a mining world where laborers are worked to exhaustion.",
+  "n": "Marvel one-shot (2026) by Marc Guggenheim and Ahmed Best, art by Kieran McKeown and Laura Braga; released 11 Feb 2026",
+  "sources": [
+   "https://youtini.com/media/jar-jar-1-5192",
+   "https://mynockmanor.com/canon-comic-review-jar-jar-1/"
+  ],
+  "evidence": "year/era: youtini media page, timeline '22 BBY', 'Fall of the Jedi'; release 'Feb 11, 2026': same; artists and Urubai plot: mynockmanor review",
+  "audio_evidence": "na (comic)",
+  "confidence": "high",
+  "status": "released"
+ },
+ {
+  "id": "c-yoda-comic",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "3 ABY",
+  "t": "Yoda",
+  "k": "comic",
+  "audio": "na",
+  "syn": "In exile on Dagobah, Yoda looks back on earlier adventures, from the High Republic to the years before the Clone Wars and the last stretch of that war.",
+  "n": "Marvel miniseries (2022–23), ten issues, by Cavan Scott, Jody Houser and Marc Guggenheim. Filed on the 3 ABY frame; flashbacks run from c. 384 BBY to near the end of the Clone Wars",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.marvel.com/articles/comics/star-wars-yoda-comics-series-explores-epic-history",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "evidence": "y: list Timeline cell \"3 ABY\"; flashbacks \"Flashback c. 384-382 BBY\", \"Flashback 42 BBY\"; marvel.com: third arc \"near the end of the Clone Wars\"; frame \"self-imposed exile on Dagobah\"; title, issues and dates from Wikipedia Marvel page and/or comic list; ",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "c-vader-dark-visions",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "2–0 BBY",
+  "t": "Vader: Dark Visions",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Separate stories of Darth Vader, each told from the point of view of someone who crossed the path of the Sith Lord.",
+  "n": "Marvel miniseries (2019), five issues, by Dennis Hopeless; artists include Paolo Villanelli and Brian Level",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "evidence": "y: comic list \"2 BBY–0 BBY\"; Marvel page: anthology of those who encountered Vader; title, issues and dates from Wikipedia Marvel page and/or comic list; ",
+  "audio_evidence": "na",
+  "confidence": "medium"
+ },
+ {
+  "id": "c-tie-fighter-comic",
+  "cont": "canon",
+  "era": "Age of Rebellion",
+  "y": "3–4 ABY",
+  "t": "TIE Fighter",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Shadow Wing, an elite squadron of Imperial TIE fighter pilots, flies for the Empire in the run-up to the Battle of Endor.",
+  "n": "Marvel miniseries (2019), five issues, by Jody Houser and Rogê Antônio. Not the 1994 game",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://starwars.archivum.wiki/article/Star_Wars:_TIE_Fighter_(comic_series)",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "evidence": "y: list \"3–4 ABY\"; archivum \"Timeline: 3 ABY–4 ABY\"; \"centers around Shadow Wing\"; before Endor; title, issues and dates from Wikipedia Marvel page and/or comic list; ",
+  "audio_evidence": "na",
+  "confidence": "high"
+ },
+ {
+  "id": "c-allegiance-comic",
+  "cont": "canon",
+  "era": "Rise of the First Order",
+  "y": "34 ABY",
+  "t": "Allegiance",
+  "k": "comic",
+  "audio": "na",
+  "syn": "With the Resistance in hiding and short of options after Starkiller Base, Leia reaches out to the Mon Calamari, whose shipyards once armed the Rebel Alliance.",
+  "n": "Marvel miniseries (2019), four issues, by Ethan Sacks; a Journey to The Rise of Skywalker tie-in. Not the 2007 Zahn novel",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://starwars.archivum.wiki/article/Star_Wars:_Allegiance",
+   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
+  ],
+  "evidence": "y: list \"34 ABY\"; archivum publisher summary (Leia, Mon Calamari, after Starkiller Base); Marvel page: \"a one-year period\" between Ep VIII and IX; title, issues and dates from Wikipedia Marvel page and/or comic list; ",
+  "audio_evidence": "na",
+  "confidence": "high"
+ }
+]
