@@ -6,24 +6,33 @@
   "status": "forthcoming",
   "k": "novel",
   "cont": "canon",
-  "note": "Adult novel, post-Return of the Jedi: Luke and Leia train on Ajan Kloss, then a mission to Coruscant confronting their birth parents' legacies. Likely The New Republic era (~4-5 ABY) - confirm on publication. Date reconfirmed 2026-11-30 (Penguin UK, starwars.com); Wikipedia's list gives 4 ABY.",
+  "note": "Adult novel, post-Return of the Jedi: Luke and Leia train on Ajan Kloss, then a mission to Coruscant confronting their birth parents' legacies. Likely The New Republic era (~4-5 ABY) - confirm on publication. Date reconfirmed 2026-11-30 (Penguin UK, starwars.com); Wikipedia's list gives 4 ABY. AUDIT-34 (2026-12-26): Date unchanged (youtini, vulkk).",
   "srcs": [
    "https://spacewizardbooks.substack.com/p/all-the-new-star-wars-books-revealed",
-   "https://www.penguin.co.uk/books/486051/star-wars-twin-crossroads-by-revis-beth/9781804968666"
+   "https://www.penguin.co.uk/books/486051/star-wars-twin-crossroads-by-revis-beth/9781804968666",
+   "https://youtini.com/release-schedule",
+   "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/"
   ]
  },
  {
   "t": "Star Wars: Smugglers & Scoundrels",
-  "published": "2026-10-06",
-  "status": "release date CONFLICTS (15 Sep starwars.com / 17 Nov Indigo, youtini / 16 Dec comicade); year unknown",
+  "published": "2026-11-17",
+  "status": "PUBLISHED 2026-11-17 (Papercutz, youtini; reviewed as available 4 Dec); in-universe year NOT established",
   "k": "comic",
   "cont": "canon",
-  "note": "Middle-grade graphic novel, Mad Cave Studios, 6 October 2026. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. AUDIT-31 (2026-11-30): Publisher is Papercutz, the children's imprint of Mad Cave Studios, under a Lucasfilm Publishing partnership (comicsbeat, downthetubes). Features Han, Boba Fett, Greedo and Jaxxon. Era Reign of the Empire rests on youtini alone, with no year. Wait for a timeline source and a settled release date.",
+  "note": "Middle-grade graphic novel, Mad Cave Studios, 6 October 2026. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. AUDIT-31 (2026-11-30): Publisher is Papercutz, the children's imprint of Mad Cave Studios, under a Lucasfilm Publishing partnership (comicsbeat, downthetubes). Features Han, Boba Fett, Greedo and Jaxxon. Era Reign of the Empire rests on youtini alone, with no year. Wait for a timeline source and a settled release date. AUDIT-34 (2026-12-26): Full title Smugglers and Scoundrels Vol. 1: Race for Jabba's Bounty, art by Christian Colbert. The 15 September date came from a June solicitation. The only year found is a fan timeline blog's provisional 9 BBY (flashback) and 1 BBY (present), which it calls its own dating. If 1 BBY holds, this archive files it under Age of Rebellion (5 BBY-4 ABY), not youtini's Reign of the Empire.",
   "srcs": [
    "https://www.laughingplace.com/disney-entertainment/everything-announced-lucasfilm-publishing-sdcc-2026/",
    "https://www.comicsbeat.com/sdcc-26-every-star-wars-book-announced-by-lucasfilm-publishing/",
-   "https://www.starwars.com/news"
-  ]
+   "https://www.starwars.com/news",
+   "https://papercutz.com/product/star-wars-smugglers-and-scoundrels-vol-1-race-for-jabbas-bounty/",
+   "https://youtini.com/media/smugglers-and-scoundrels-the-race-for-jabbas-bounty-5204",
+   "https://theroguerebels.com/2026/12/04/smugglers-and-scoundrels-the-race-for-jabbas-bounty-graphic-novel-review/",
+   "https://www.fanthatracks.com/news/literature-art/the-race-for-jabbas-bounty-out-tuesday-17th-november/",
+   "https://kkruhkhat.substack.com/p/november-2026-timeline-update",
+   "https://www.cbr.com/star-wars-smugglers-and-scoundrels-1-release-date-confirmed/"
+  ],
+  "author": "Cavan Scott"
  },
  {
   "t": "Star Wars: Galactic Racer",
@@ -31,11 +40,14 @@
   "status": "PUBLISHED 2026-10-06 (PlayStation, Space.com, Gematsu); in-universe year NOT established",
   "k": "game",
   "cont": "canon",
-  "note": "Racing game by Fuse Games / Secret Mode (Lucasfilm Games) for PS5, Xbox Series X|S and PC, 6 October 2026; set just after the fall of the Empire (Jakku), so The New Republic era. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. AUDIT-31 (2026-11-30): Release confirmed. Era: The New Republic, \"right after Return of the Jedi\" (TechRadar, Space.com). No source gives a year, and thegeek.games reports the developers avoid a single date, so it is not catalogued until a timeline source dates it; do not file a guessed \"c. 4 ABY\".",
+  "note": "Racing game by Fuse Games / Secret Mode (Lucasfilm Games) for PS5, Xbox Series X|S and PC, 6 October 2026; set just after the fall of the Empire (Jakku), so The New Republic era. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. AUDIT-31 (2026-11-30): Release confirmed. Era: The New Republic, \"right after Return of the Jedi\" (TechRadar, Space.com). No source gives a year, and thegeek.games reports the developers avoid a single date, so it is not catalogued until a timeline source dates it; do not file a guessed \"c. 4 ABY\". AUDIT-34 (2026-12-26): Still no year, only ranges: 5-10 ABY (chronologeek, no source cited) and 5-34 ABY (Screen Rant).",
   "srcs": [
    "https://wearesecretmode.com/news/star-wars-galactic-racer-release-date",
    "https://gameinformer.com/review/star-wars-galactic-racer/very-fast-very-dangerous-and-very-good",
-   "https://www.space.com/entertainment/space-games/star-wars-galactic-racer-release-date-trailers-gameplay-and-everything-we-know-about-the-return-of-podracing"
+   "https://www.space.com/entertainment/space-games/star-wars-galactic-racer-release-date-trailers-gameplay-and-everything-we-know-about-the-return-of-podracing",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Galactic_Racer",
+   "https://chronologeek.app/works/starwars/star-wars-galactic-racer",
+   "https://screenrant.com/star-wars-return-of-the-jedi-galactic-racer-sequel/"
   ]
  },
  {
@@ -44,11 +56,16 @@
   "status": "forthcoming",
   "k": "comic",
   "cont": "canon",
-  "note": "Marvel, announced for 20 January 2027. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet.",
+  "note": "Marvel, announced for 20 January 2027. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. AUDIT-34 (2026-12-26): Date unchanged. Five-issue miniseries, art by Andrea Di Vito, set during Ahsoka season 1 as Ezra escapes the Chimaera. No year stated.",
   "srcs": [
    "https://www.laughingplace.com/disney-entertainment/everything-announced-lucasfilm-publishing-sdcc-2026/",
-   "https://www.comicsbeat.com/sdcc-26-every-star-wars-book-announced-by-lucasfilm-publishing/"
-  ]
+   "https://www.comicsbeat.com/sdcc-26-every-star-wars-book-announced-by-lucasfilm-publishing/",
+   "https://youtini.com/release-schedule",
+   "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
+   "https://www.sweetyhigh.com/read/new-star-wars-announcements-nycc-2026",
+   "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html"
+  ],
+  "author": "Rodney Barnes"
  },
  {
   "t": "Princess of the Rebellion",
@@ -57,22 +74,80 @@
   "status": "forthcoming",
   "k": "novel",
   "cont": "canon",
-  "note": "Claudia Gray novel announced for 4 May 2027. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet.",
+  "note": "Claudia Gray novel announced for 4 May 2027. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. AUDIT-34 (2026-12-26): Date unchanged. Young adult, set between A New Hope and The Empire Strikes Back (Geek Twins). No year stated.",
   "srcs": [
    "https://www.laughingplace.com/disney-entertainment/everything-announced-lucasfilm-publishing-sdcc-2026/",
-   "https://www.comicsbeat.com/sdcc-26-every-star-wars-book-announced-by-lucasfilm-publishing/"
+   "https://www.comicsbeat.com/sdcc-26-every-star-wars-book-announced-by-lucasfilm-publishing/",
+   "https://youtini.com/release-schedule",
+   "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
+   "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html"
   ]
  },
  {
   "t": "From the Ashes",
   "due": "2027-08-10",
-  "status": "forthcoming",
+  "status": "forthcoming; release date CONFLICTS (8 Jun 2027 sweetyhigh / 10 Aug 2027 earlier sweep / February 2028 vulkk, 22 Dec 2026)",
   "k": "novel",
   "cont": "canon",
-  "note": "Announced for 10 August 2027. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. Confirm author and format.",
+  "note": "Announced for 10 August 2027. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. Confirm author and format. AUDIT-34 (2026-12-26): Reign of the Empire series, Random House Worlds. No publisher page confirms any of the three dates.",
   "srcs": [
    "https://www.laughingplace.com/disney-entertainment/everything-announced-lucasfilm-publishing-sdcc-2026/",
-   "https://www.comicsbeat.com/sdcc-26-every-star-wars-book-announced-by-lucasfilm-publishing/"
-  ]
+   "https://www.comicsbeat.com/sdcc-26-every-star-wars-book-announced-by-lucasfilm-publishing/",
+   "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
+   "https://www.sweetyhigh.com/read/new-star-wars-announcements-nycc-2026",
+   "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html"
+  ],
+  "author": "Fran Wilde"
+ },
+ {
+  "t": "Ahsoka (Season 2)",
+  "due": "2027-01-20",
+  "status": "forthcoming",
+  "k": "tv",
+  "note": "Audit-34. Season 1 is catalogued as \"Ahsoka\"; on release, extend that entry instead of adding a second row. No year stated.",
+  "srcs": [
+   "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
+   "https://www.sweetyhigh.com/read/new-star-wars-announcements-nycc-2026"
+  ],
+  "cont": "canon"
+ },
+ {
+  "t": "Star Wars: Starfighter",
+  "due": "2027-05-28",
+  "status": "forthcoming",
+  "k": "film",
+  "note": "Audit-34. Film directed by Shawn Levy. Wikipedia's book list gives c. 40 ABY, after this archive's last canon era (Rise of the First Order, 28-35 ABY), so it needs a new era: a decision for Alex.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
+   "https://youtini.com/release-schedule"
+  ],
+  "cont": "canon"
+ },
+ {
+  "t": "Starfighter (novelization)",
+  "author": "Delilah S. Dawson",
+  "due": "2027-06-22",
+  "status": "forthcoming",
+  "k": "novel",
+  "note": "Audit-34. Same era question as the film.",
+  "srcs": [
+   "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
+   "https://www.sweetyhigh.com/read/new-star-wars-announcements-nycc-2026",
+   "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html"
+  ],
+  "cont": "canon"
+ },
+ {
+  "t": "Tales from the Outer Rim: The Legend of Beggar's Canyon",
+  "author": "Greg Pak",
+  "due": "2027-03-09",
+  "status": "forthcoming",
+  "k": "comic",
+  "note": "Audit-34. Graphic novel, seen only on youtini's schedule; publisher and canon status unconfirmed.",
+  "srcs": [
+   "https://youtini.com/release-schedule"
+  ],
+  "cont": "canon"
  }
 ]

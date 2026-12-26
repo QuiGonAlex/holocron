@@ -1,0 +1,180 @@
+{
+ "staged": [
+  {
+   "t": "Twin Crossroads",
+   "change": "none",
+   "published": null,
+   "y": null,
+   "era": null,
+   "quote": "Twin Crossroads | Beth Revis | Adult Novel (Apr 6, 2027)",
+   "sources": [
+    "https://youtini.com/release-schedule",
+    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/"
+   ],
+   "confidence": "high",
+   "note": "Not yet out; still 2027-04-06. No new year or era seen. The staged 'Wikipedia gives 4 ABY' could not be re-seen: today's fetch of the Wikipedia book list (stored copy 2026-12-14) returned no mention of the title."
+  },
+  {
+   "t": "Star Wars: Smugglers & Scoundrels",
+   "change": "shipped",
+   "published": "2026-11-17",
+   "y": null,
+   "era": "Reign of the Empire",
+   "quote": "On Sale 11/17/2026",
+   "sources": [
+    "https://papercutz.com/product/star-wars-smugglers-and-scoundrels-vol-1-race-for-jabbas-bounty/",
+    "https://youtini.com/media/smugglers-and-scoundrels-the-race-for-jabbas-bounty-5204",
+    "https://theroguerebels.com/2026/12/04/smugglers-and-scoundrels-the-race-for-jabbas-bounty-graphic-novel-review/",
+    "https://www.fanthatracks.com/news/literature-art/the-race-for-jabbas-bounty-out-tuesday-17th-november/",
+    "https://kkruhkhat.substack.com/p/november-2026-timeline-update",
+    "https://www.cbr.com/star-wars-smugglers-and-scoundrels-1-release-date-confirmed/"
+   ],
+   "confidence": "high",
+   "note": "Date: publisher and youtini give 2026-11-17; a review dated Dec 4 says 'available now!'. The 15 Sep date is from a June 8 solicit (CBR). The Fantha Tracks date is from its headline only. Full title: Smugglers and Scoundrels Vol. 1: Race for Jabba's Bounty; Cavan Scott, art Christian Colbert; Papercutz. Page count conflicts (90 Papercutz, 112 CBR). Year: only a fan timeline blog (K'kruhk's Hat): 'I have this book dated to 9 BBY for the flashback, and 1 BBY for the present.' Provisional, so y left null; 1 BBY would fit Reign of the Empire. Era rests on youtini alone. Confidence high applies to the date; era is medium-low."
+  },
+  {
+   "t": "Star Wars: Galactic Racer",
+   "change": "none",
+   "published": "2026-10-06",
+   "y": null,
+   "era": "The New Republic",
+   "quote": "set in the New Republic Era after the events of Return",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Star_Wars:_Galactic_Racer",
+    "https://chronologeek.app/works/starwars/star-wars-galactic-racer",
+    "https://screenrant.com/star-wars-return-of-the-jedi-galactic-racer-sequel/"
+   ],
+   "confidence": "medium",
+   "note": "Still no single year. Ranges only: chronologeek '5-10 ABY' (cites no source; its placement is editorial); Screen Rant 'between the years 5-34 ABY'. Wookieepedia could not be read; archivum page is an empty placeholder (copy of 11-30)."
+  },
+  {
+   "t": "Ahsoka: Escape From Thrawn",
+   "change": "none",
+   "published": null,
+   "y": null,
+   "era": null,
+   "quote": "Ahsoka: Escape from Thrawn #1 (Jan 20, 2027)",
+   "sources": [
+    "https://youtini.com/release-schedule",
+    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
+    "https://www.sweetyhigh.com/read/new-star-wars-announcements-nycc-2026",
+    "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html"
+   ],
+   "confidence": "high",
+   "note": "Still 2027-01-20; five-issue Marvel miniseries, Rodney Barnes (story Filoni), art Andrea Di Vito. #2 listed 2027-02-24. Set during Ahsoka season 1 as Ezra escapes aboard the Chimaera; no year stated."
+  },
+  {
+   "t": "Princess of the Rebellion",
+   "change": "none",
+   "published": null,
+   "y": null,
+   "era": null,
+   "quote": "May 4, 2027 | Princess of the Rebellion | Claudia Gray",
+   "sources": [
+    "https://youtini.com/release-schedule",
+    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
+    "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html"
+   ],
+   "confidence": "high",
+   "note": "Still 2027-05-04, YA, Delacorte Press. Geek Twins places it between A New Hope and The Empire Strikes Back; no year stated, era not named by any source seen."
+  },
+  {
+   "t": "From the Ashes",
+   "change": "date changed",
+   "published": null,
+   "y": null,
+   "era": "Reign of the Empire",
+   "quote": "pushed to February 2028",
+   "sources": [
+    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
+    "https://www.sweetyhigh.com/read/new-star-wars-announcements-nycc-2026",
+    "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html"
+   ],
+   "confidence": "low",
+   "note": "CONFLICT: vulkk (2026-12-22, newest) says pushed to February 2028 (quote is the fetch summary's wording); sweetyhigh (NYCC) says 2027-06-08; staged record says 2027-08-10. No publisher confirmation seen. Author Fran Wilde, Random House Worlds, Reign of the Empire series."
+  }
+ ],
+ "new": [
+  {
+   "t": "Ahsoka (Season 2)",
+   "author": "Dave Filoni",
+   "publisher": "Disney+",
+   "due_or_published": "2027-01-20",
+   "k": "tv",
+   "cont": "canon",
+   "y": null,
+   "era": null,
+   "note": "Returns Thrawn, Dathomir, Peridea. No year stated. Season 1 is catalogued ('Ahsoka').",
+   "sources": [
+    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
+    "https://www.sweetyhigh.com/read/new-star-wars-announcements-nycc-2026"
+   ],
+   "confidence": "high"
+  },
+  {
+   "t": "Star Wars: Starfighter",
+   "author": "Jonathan Tropper (writer, per Wikipedia list); Shawn Levy (director)",
+   "publisher": "Lucasfilm",
+   "due_or_published": "2027-05-28",
+   "k": "film",
+   "cont": "canon",
+   "y": "c. 40 ABY",
+   "era": null,
+   "note": "Set after The Rise of Skywalker. Year from Wikipedia book list ('c. 40 ABY'); that lies past this archive's last canon era (ends 35 ABY), so it needs an era decision.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
+    "https://youtini.com/release-schedule"
+   ],
+   "confidence": "high"
+  },
+  {
+   "t": "Starfighter (expanded novelization)",
+   "author": "Delilah S. Dawson",
+   "publisher": "Random House Worlds",
+   "due_or_published": "2027-06-22",
+   "k": "novel",
+   "cont": "canon",
+   "y": null,
+   "era": null,
+   "note": "Film novelization. Youtini's schedule did not list it; Geek Twins has it as 2027 TBA.",
+   "sources": [
+    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
+    "https://www.sweetyhigh.com/read/new-star-wars-announcements-nycc-2026",
+    "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "t": "Tales from the Outer Rim: The Legend of Beggar's Canyon",
+   "author": "Greg Pak",
+   "publisher": "Mad Cave Studios (not stated on the page seen)",
+   "due_or_published": "2027-03-09",
+   "k": "comic",
+   "cont": "canon",
+   "y": null,
+   "era": null,
+   "note": "Graphic novel. Publisher and canon status are from the Mad Cave programme context and not confirmed on a fetched page; verify before cataloguing.",
+   "sources": [
+    "https://youtini.com/release-schedule"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "t": "The Book of Boba Fett (Marvel comic adaptation)",
+   "author": "Rodney Barnes",
+   "publisher": "Marvel",
+   "due_or_published": "2026-12-09",
+   "k": "comic",
+   "cont": "canon",
+   "y": null,
+   "era": null,
+   "note": "Date is the final issue #7. Adapts the TV series already catalogued; skip if the archive omits adaptations.",
+   "sources": [
+    "https://theholofiles.com/2026/12/01/new-star-wars-december-2026/",
+    "https://youtini.com/release-schedule"
+   ],
+   "confidence": "medium"
+  }
+ ]
+}
