@@ -1,0 +1,302 @@
+[
+ {
+  "id": "lego-star-wars-iii-the-clone-wars",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Lego_Star_Wars_III:_The_Clone_Wars"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-lego-star-wars-castaways",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.gameloft.com/newsroom/lego-star-wars-castaways-now-available-exclusively-4604",
+   "https://www.gameloft.com/for-brands/news/Discover-a-New-World-in-LEGO-Star-WarsTM-Castaways-Launching-Exclusively-on-Apple-Arcade"
+  ],
+  "fixes": [],
+  "doubt": "Press release says crash-land on a 'mysterious planet'; the other Gameloft page also speaks of 'the island'. 'Mysterious island' could be 'mysterious planet'."
+ },
+ {
+  "id": "c-lego-star-wars-the-force-awakens",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Lego_Star_Wars:_The_Force_Awakens",
+   "https://www.gamespot.com/articles/lego-star-wars-the-force-awakens-expands-lore-expl/1100-6434594/"
+  ],
+  "fixes": [],
+  "doubt": "Red arm: Wikipedia lists a DLC level 'The Phantom Limb'; GameSpot (earlier) says the Marvel comic explains it. Synopsis does not say it is DLC."
+ },
+ {
+  "id": "c-lego-star-wars-the-skywalker-saga",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Lego_Star_Wars:_The_Skywalker_Saga"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "lego-star-wars-the-video-game",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Lego_Star_Wars:_The_Video_Game"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "angry-birds-star-wars",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Angry_Birds_Star_Wars"
+  ],
+  "fixes": [
+   {
+    "field": "retells",
+    "now": "Episode IV, Episode V",
+    "should_be": "Episode IV, Episode V, Episode VI",
+    "why": "Page: a 17 December 2013 update added levels set in the second Death Star (Return of the Jedi) with a final boss fight against Vader and Palpatine.",
+    "src": "https://en.wikipedia.org/wiki/Angry_Birds_Star_Wars"
+   }
+  ],
+  "doubt": "Synopsis lists the launch settings; it omits the second Death Star added later."
+ },
+ {
+  "id": "angry-birds-star-wars-ii",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Angry_Birds_Star_Wars_II"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "attack-of-the-clones-game-boy-advance-ga",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones_(video_game)",
+   "https://gamesfirst.com/articles/2002/star-wars-episode-ii-attack-of-the-clones-review-gba/",
+   "https://nintendolife.com/games/gba/star_wars_episode_ii_attack_of_the_clones"
+  ],
+  "fixes": [],
+  "doubt": "Title, THQ, 2002, developer, three playable Jedi and film outline confirmed. Sand People, Jango Fett hunt and Dooku battle: named on no page opened."
+ },
+ {
+  "id": "c-disney-infinity-3-0-rise-against-the-emp",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.gamespot.com/articles/check-out-the-star-wars-rise-against-the-empire-di/1100-6427875/",
+   "https://en.wikipedia.org/wiki/Disney_Infinity_3.0"
+  ],
+  "fixes": [],
+  "doubt": "Original trilogy, Tatooine/Hoth/Endor and developers (Avalanche with Studio Gobo) confirmed. 'Moving familiar scenes to new places or other characters': not found."
+ },
+ {
+  "id": "c-disney-infinity-3-0-the-force-awakens",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.shacknews.com/article/92589/disney-infinity-star-wars-the-force-awakens-play-set-director-talks-the-challenge-of-adaptation",
+   "https://www.laughingplace.com/w/featured/2016/01/04/disney-infinity-3-0-star-wars-force-awakens-play-set-review/",
+   "https://attackofthefanboy.com/articles/disney-infinity-3-0-star-wars-7-the-force-awakens-playset-is-short-missing-major-plot-points/"
+  ],
+  "fixes": [],
+  "doubt": "Playable are Rey, Finn, Poe and Kylo Ren; 'chiefly as Finn and Rey' not confirmed."
+ },
+ {
+  "id": "episode-i-jedi-power-battles",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Episode_I:_Jedi_Power_Battles"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "episode-i-obi-wan-s-adventures",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Episode_I:_Obi-Wan%27s_Adventures",
+   "https://www.mobygames.com/game/4541/"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "flight-of-the-falcon",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Flight_of_the_Falcon",
+   "https://www.mobygames.com/game/12434"
+  ],
+  "fixes": [],
+  "doubt": "'New twists' on film events not confirmed. Other vehicles (X-wing, speeder bike, landspeeder) are also playable, so it is not only from the Falcon's side."
+ },
+ {
+  "id": "return-of-the-jedi-arcade-game",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Return_of_the_Jedi_(video_game)"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "return-of-the-jedi-death-star-battle",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Return_of_the_Jedi_-_Death_Star_Battle",
+   "https://www.mobygames.com/game/8774"
+  ],
+  "fixes": [],
+  "doubt": "MobyGames page as read gave a different producer/date (Wickstead Design, c. 1986), likely about another version; Wikipedia gives Parker Brothers, 1983."
+ },
+ {
+  "id": "revenge-of-the-sith-video-game",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith_(video_game)"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "star-wars-1983-arcade-game",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(1983_video_game)"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "star-wars-famicom-game",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(1987_video_game)"
+  ],
+  "fixes": [],
+  "doubt": "Page names one extra planet (an ice planet); synopsis says 'planets'. It also says some levels draw on the two later films."
+ },
+ {
+  "id": "star-wars-nes-game",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(1991_video_game)"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "star-wars-arcade",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Arcade"
+  ],
+  "fixes": [],
+  "doubt": "Wikipedia gives 1994 for arcade and 32X; the 'one list gives 1993' remark was not checked."
+ },
+ {
+  "id": "star-wars-trilogy-arcade",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Trilogy_Arcade",
+   "https://www.mobygames.com/game/80282/"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "star-wars-trilogy-apprentice-of-the-forc",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Trilogy:_Apprentice_of_the_Force"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "star-wars-attack-on-the-death-star",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.mobygames.com/game/54616",
+   "https://gdri.smspower.org/wiki/index.php/Blog:Star_Wars:_Attack_on_the_Death_Star_(X68000)"
+  ],
+  "fixes": [],
+  "doubt": "Publisher not named on either page. The GDRI blog names the developer, M.N.M Software (later Mindware), for the X68000 version; could be added to the note."
+ },
+ {
+  "id": "super-star-wars",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Super_Star_Wars"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "super-star-wars-return-of-the-jedi",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Super_Star_Wars:_Return_of_the_Jedi"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "super-star-wars-the-empire-strikes-back",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Super_Star_Wars:_The_Empire_Strikes_Back"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "the-empire-strikes-back-arcade-game",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_Empire_Strikes_Back_(1985_video_game)"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "the-empire-strikes-back-atari-2600-game",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_Empire_Strikes_Back_(1982_video_game)"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "the-empire-strikes-back-nes-game",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_Empire_Strikes_Back_(1992_video_game)"
+  ],
+  "fixes": [],
+  "doubt": "'You gain Force powers' not confirmed on the page as read."
+ },
+ {
+  "id": "the-phantom-menace-video-game",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(video_game)"
+  ],
+  "fixes": [],
+  "doubt": "'Extra bosses' not confirmed on the page as read."
+ },
+ {
+  "id": "the-force-unleashed-ii-endor",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.engadget.com/2010/11/17/star-wars-the-force-unleashed-2-dlc-explores-endor/",
+   "https://news.xbox.com/en-us/2010/12/14/star-wars-the-force-unleashed-ii-endor-game-add-on/"
+  ],
+  "fixes": [],
+  "doubt": "Release is shown only by search titles (Xbox Wire, 14 December 2010)."
+ }
+]

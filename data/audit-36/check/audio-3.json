@@ -1,0 +1,234 @@
+[
+ {
+  "id": "capture-arawynne",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "festival-of-warriors",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "the-fury-of-darth-maul",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "episode-i-journal-anakin-skywalker",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "hunt-the-sun-runner",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "jango-fett-vs-the-razor-eaters",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "decide-your-destiny-crisis-on-coruscant",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "the-clone-wars-grievous-attacks",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "the-clone-wars-warriors-of-the-deep",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "emergency-in-escape-pod-four",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "star-wars-step-up-movie-adventures",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "star-wars-journal-the-fight-for-justice",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "the-empire-strikes-back-special-young-re",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "william-shakespeare-s-the-empire-striket",
+  "status": "orig",
+  "narrator": "Daniel Davis, Jonathan Davis, Ian Doescher, Jeff Gurner, January LaVoy, Marc Thompson",
+  "length": "3h 25m",
+  "url": "https://books.apple.com/us/audiobook/william-shakespeares-the-empire-striketh-back-unabridged/id1416903336",
+  "evidence": "Opened: Unabridged, Random House Audio, 2014."
+ },
+ {
+  "id": "return-of-the-jedi-scholastic-junior-nov",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "c-the-vow-of-silver-dawn",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "c-the-clone-wars-stories-of-light-and-dark",
+  "status": "orig",
+  "narrator": "Catherine Taber",
+  "length": "7h 5m",
+  "url": "https://books.apple.com/us/audiobook/star-wars-the-clone-wars-stories-of-light/id1529011830",
+  "evidence": "Opened: Unabridged, Listening Library."
+ },
+ {
+  "id": "c-the-bad-batch-junior-novelization",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "",
+  "evidence": "Not checked: no page opened. First run's web search saw no listing; absence is not evidence."
+ },
+ {
+  "id": "c-star-wars-rebels-droids-in-distress",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "https://www.penguinrandomhouse.com/books/809245/star-wars-rebels-droids-in-distress-by-michael-kogge/9781484706374/",
+  "evidence": "PRH page lists only Ebook, no audio; it is not a full format list (no print shown), so not taken as proof."
+ },
+ {
+  "id": "c-star-wars-rebels-battle-to-the-end",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "https://www.penguinrandomhouse.com/books/809243/star-wars-rebels-battle-to-the-end-by-michael-kogge/9781484706091",
+  "evidence": "PRH page lists only Ebook, no audio; it is not a full format list (no print shown), so not taken as proof."
+ },
+ {
+  "id": "c-so-you-want-to-be-a-jedi",
+  "status": "orig",
+  "narrator": "Marc Thompson",
+  "length": null,
+  "url": "https://www.overdrive.com/media/2062239/the-empire-strikes-back-so-you-want-to-be-a-jedi",
+  "evidence": "Opened: Audiobook, Unabridged, by Adam Gidwitz."
+ },
+ {
+  "id": "c-forces-of-destiny-daring-adventures-vo-2",
+  "status": "orig",
+  "narrator": "January LaVoy",
+  "length": "about 2h (omnibus of vols 1 & 2)",
+  "url": "https://www.kobo.com/us/en/audiobook/star-wars-forces-of-destiny-daring-adventures-volumes-1-2-3",
+  "evidence": "Opened: 'Daring Adventures, Volumes 1 & 2', Unabridged. PRH page for the same omnibus: Listening Library 2025, 2h 3m. Audio is the two-volume set, not Vol. 2 alone."
+ },
+ {
+  "id": "c-galaxy-of-adventures-chapter-book",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "https://www.penguinrandomhouse.com/books/730161/star-wars-galaxy-of-adventures-chapter-book-by-lucasfilm-press/9781368050739",
+  "evidence": "PRH page lists only Ebook, no audio; not taken as a complete format list."
+ },
+ {
+  "id": "c-hunters-battle-for-the-arena",
+  "status": "orig",
+  "narrator": "Arina Ii",
+  "length": "5h 29m",
+  "url": "https://static.audiobooksnow.com/audiobook/star-wars-hunters-battle-for-the-arena/10402178/",
+  "evidence": "Opened (stored copy): Unabridged. PRH page: Listening Library audiobook, 2023, 5h 35m."
+ },
+ {
+  "id": "c-william-shakespeare-s-star-wars-the-mand",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "https://insighteditions.com/products/william-shakespeare-s-star-wars-the-mandalorian-of-nevarro",
+  "evidence": "Insight shop page lists only Hardcover, no audio; a shop page, not a full format list."
+ },
+ {
+  "id": "c-before-the-awakening",
+  "status": "orig",
+  "narrator": "Sean Kenin Elias-Reyes",
+  "length": "4h 24m",
+  "url": "https://books.apple.com/us/audiobook/star-wars-the-force-awakens-before-the/id1821091587",
+  "evidence": "Opened: Unabridged, Listening Library, released 2025-09-02."
+ },
+ {
+  "id": "c-join-the-resistance-escape-from-vodran",
+  "status": "orig",
+  "narrator": "Bradford Hastings",
+  "length": "11h 57m (Books 1-3 set)",
+  "url": "https://static.audiobooksnow.com/audiobook/star-wars-join-the-resistance-books-1-3/10417539/",
+  "evidence": "Opened (stored copy): Unabridged; Books 1-3 including Escape from Vodran. Audible page lists the same three titles."
+ },
+ {
+  "id": "c-william-shakespeare-s-jedi-the-last",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E",
+  "evidence": "Audible series page: Jedi the Last shown as not available on Audible.com (page allows region or unfinished recording); parts 4-7 available. S&S page lists paperback and hardcover only; Fandom page lists hardcover/ebook/paperback, no audio. Probably no audio, not conclusive."
+ },
+ {
+  "id": "c-life-day-treasury",
+  "status": "unsettled",
+  "narrator": null,
+  "length": null,
+  "url": "https://books.disney.com/book/star-wars-life-day-treasury/",
+  "evidence": "Disney page lists only Print, no audio; but Epic has an ebook, so the page is not a complete format list."
+ }
+]

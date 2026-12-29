@@ -39,7 +39,7 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
   design.
 - `quizzes.js` — 354 banks, 3,540 questions. Longest-choice exploit scores
   24.0% (chance 25); 256 sibling-answer stem leaks measured, not gated.
-- `data/audio-evidence.json` — the URL behind every audio flag; 88 entries of
+- `data/audio-evidence.json` — the URL behind every audio flag; 63 entries of
   1175 still unverified, each with the reason. Three `aeta` expiries remain (the
   original-trilogy novelizations, 2027-02-02); verify fails on purpose when one
   passes unreviewed.
@@ -611,7 +611,7 @@ user selects", and add the era for *Starfighter*.
   the timelines has a dash for its year and is filed by the era it plays in.
   Adult film novelizations stay in the main story and only gain `of`. A series
   outside both timelines stays in the edition where it began.
-- **278 works added, 897 -> 1175:** Legends 616 main, 99 retellings, 66 other;
+- **278 works added, 897 -> 1175:** Legends 617 main, 98 retellings, 66 other;
   Canon 281 main, 92 retellings, 21 other. Three older entries moved out
   of the main story: *Infinities*, *Visions* and the film radio dramas. Beyond
   what Alex listed, the same agents found games of the films, parody specials,
@@ -626,5 +626,17 @@ user selects", and add the era for *Starfighter*.
 - **Rebuild:** `sh data/audit-36/run.sh`, then `entry-apply.js add-1.json`,
   `entry-count.js`, `audio.js`, `audio-apply.js audio-1.json --override`. Hand
   decisions are in `decide.py`; the agents' findings in `research/`.
-- **Open:** 50 of the new books have no settled audiobook status (88 in all).
-  Many details rest on one source.
+- **Second reading.** Nine more agents compared every new entry with a page the
+  first round had not used: 220 agreed, 31 were wrong and 27 could not be
+  confirmed. `fixes.js` holds the corrections made from that, after a hand
+  review: wrong credits (the Solo comic's artist, *Blue Harvest*'s writer),
+  endings given away, claims no page supports. *Shadows of the Empire* (comic)
+  moved to the main story, since it tells its own. Findings: `check/`.
+- **Audiobooks:** `audio-2.json` settled 25 statuses, older ones included; 63 are
+  still open. One publisher page without audio is not proof that none exists.
+- **Rebuild, last steps:** `fixes.js`, `audio2.js`, `audio-apply.js audio-2.json
+  --override`.
+- **Fetch limit:** it resets on the full UTC hour. A round started late in an
+  hour opened almost no pages; the same round at 07:00 read about 400.
+- **Doubts left:** the gags from *Star Wars Tales* #16 and #20 have titles and
+  plots from one wiki only; *Problem Solvers* may be set two years after Endor.

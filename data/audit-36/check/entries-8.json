@@ -1,0 +1,411 @@
+[
+ {
+  "id": "c-return-of-the-jedi-read-along-storybook-",
+  "verdict": "ok",
+  "new_sources": [
+   "https://penguinrandomhouse.com/books/809598/star-wars-return-of-the-jedi-read-along-storybook-by-lucasfilm-press"
+  ],
+  "fixes": [],
+  "doubt": "Page is the ebook listing (dated 2015-04-07); no human author credited."
+ },
+ {
+  "id": "c-revenge-of-the-sith-read-along-storybook",
+  "verdict": "ok",
+  "new_sources": [
+   "https://search.centrecountylibrary.org/Record/413070/Description",
+   "https://penguinrandomhouse.com/books/810744/star-wars-revenge-of-the-sith-read-along-storybook-by-lucasfilm-press"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-solo-a-star-wars-story-read-along-storyb",
+  "verdict": "ok",
+  "new_sources": [
+   "https://search.schlowlibrary.org/Record/423396",
+   "https://www.angusrobertson.com.au/books/solo-a-star-wars-story-read-along-storybook-and-cd-lucasfilm-press/p/9781368016261"
+  ],
+  "fixes": [],
+  "doubt": "Not an error: the library record credits Nate Millici as author/adaptor; the note names none."
+ },
+ {
+  "id": "c-the-empire-strikes-back-read-along-story",
+  "verdict": "ok",
+  "new_sources": [
+   "https://randomhousekids.com/books/809603/star-wars-the-empire-strikes-back-read-along-storybook-by-lucasfilm-press/"
+  ],
+  "fixes": [],
+  "doubt": "Page is the ebook listing (2015-03-10, art by Brian Rood)."
+ },
+ {
+  "id": "c-the-force-awakens-read-along-storybook-a",
+  "verdict": "ok",
+  "new_sources": [
+   "https://catalog.dmpl.org/Record/41536",
+   "https://link.fountaindale.org/resource/WpraiJlLP0I"
+  ],
+  "fixes": [],
+  "doubt": "'8x8' is not stated; the library gives a 21 cm book, which is consistent."
+ },
+ {
+  "id": "c-the-last-jedi-read-along-storybook-and-c",
+  "verdict": "ok",
+  "new_sources": [
+   "https://search.schlowlibrary.org/Record/480732/Description"
+  ],
+  "fixes": [],
+  "doubt": "Same library record says 2017 in the description and 2018 in the header."
+ },
+ {
+  "id": "c-the-phantom-menace-read-along-storybook-",
+  "verdict": "ok",
+  "new_sources": [
+   "https://penguinrandomhouse.com/books/810722/star-wars-the-phantom-menace-read-along-storybook-by-elizabeth-schaefer-illustrated-by-brian-rood"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "droid-world-read-along",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures",
+   "https://dorksideoftheforce.com/posts/star-wars-droid-world-read-along-adventure-with-c3po-and-r2d2-01j5grchjvv2"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "ewoks-the-battle-for-endor-read-along",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/ewoks:_the_battle_for_endor_(book-and-record)",
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures",
+   "https://www.youtini.com/book/ewoks-the-battle-for-endor"
+  ],
+  "fixes": [
+   {
+    "field": "note",
+    "now": "Buena Vista Records (1985), by Ted Kryczko",
+    "should_be": "Buena Vista Records (1985), produced by Ted Kryczko",
+    "why": "Page lists Kryczko as producer, not writer; says book and record carry no credits.",
+    "src": "https://starwars.archivum.wiki/article/ewoks:_the_battle_for_endor_(book-and-record)"
+   }
+  ],
+  "doubt": "Only source for Kryczko's role is this wiki (possibly derived from Wookieepedia)."
+ },
+ {
+  "id": "planet-of-the-hoojibs-read-along",
+  "verdict": "ok",
+  "new_sources": [
+   "https://youtini.com/book/the-further-adventures-planet-of-the-hoojibs",
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "return-of-the-jedi-read-along-book-and-r",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/return_of_the_jedi_(book-and-record)",
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures"
+  ],
+  "fixes": [],
+  "doubt": "Magon credit rests on one wiki ('created the book')."
+ },
+ {
+  "id": "star-wars-read-along-book-and-record",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/star_wars_(book-and-record)",
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures"
+  ],
+  "fixes": [
+   {
+    "field": "note",
+    "now": "Buena Vista Records (1979), by Jymn Magon",
+    "should_be": "Buena Vista Records (1979), produced by Jymn Magon",
+    "why": "Page says no credits were given and names Magon as producer; writer not credited.",
+    "src": "https://starwars.archivum.wiki/article/star_wars_(book-and-record)"
+   }
+  ],
+  "doubt": "Only source for Magon's role is this wiki. Synopsis 'first Star Wars read-along' not explicitly stated."
+ },
+ {
+  "id": "the-empire-strikes-back-read-along-book-",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures"
+  ],
+  "fixes": [],
+  "doubt": "Existence confirmed (year given as c. 1980); 'by Jymn Magon' not checked."
+ },
+ {
+  "id": "the-ewok-adventure-read-along",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/the_ewok_adventure_(book-and-record)",
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures",
+   "https://youtini.com/book/the-ewok-adventure-caravan-of-courage"
+  ],
+  "fixes": [
+   {
+    "field": "note",
+    "now": "Buena Vista Records (1984), by Ted Kryczko",
+    "should_be": "Buena Vista Records (1984), produced by Ted Kryczko",
+    "why": "Page names Kryczko as producer and no separate adapter.",
+    "src": "https://starwars.archivum.wiki/article/the_ewok_adventure_(book-and-record)"
+   }
+  ],
+  "doubt": "US-only (not UK) is confirmed by starwars.com. Kryczko's role rests on one wiki."
+ },
+ {
+  "id": "the-ewoks-join-the-fight",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures"
+  ],
+  "fixes": [],
+  "doubt": "starwars.com confirms 1983 and the Random House book source but names no author; Bogart appears (search title only) as the storybook's writer, so 'by' may refer to that book."
+ },
+ {
+  "id": "c-william-shakespeare-s-jedi-the-last",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://biblioguides.com/pub/series/william-shakespeares-star-wars",
+   "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars",
+   "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "Episode VIII retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+    "should_be": "Episode VIII retold as an Elizabethan stage play, mostly in blank verse and Early Modern English, with a Chorus narrating action that cannot be staged.",
+    "why": "Narration is done by a Chorus ('a narrating character'; in Ep IV its lines rhyme), not by stock characters; the films also have no narration to replace.",
+    "src": "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+   }
+  ],
+  "doubt": "Title, Quirk and year confirmed. Chorus was read about only for Episodes IV and VII; applying it to this volume is a series-wide inference."
+ },
+ {
+  "id": "c-william-shakespeare-s-star-wars-ahsoka-s",
+  "verdict": "ok",
+  "new_sources": [
+   "https://insighteditions.com/products/william-shakespeares-star-wars-ahsoka-s-tale",
+   "https://en.wikipedia.org/wiki/Ian_Doescher"
+  ],
+  "fixes": [],
+  "doubt": "Publisher page gives release 2026-10-20 (a search title in the first run said 8 Sep)."
+ },
+ {
+  "id": "c-william-shakespeare-s-star-wars-the-mand",
+  "verdict": "ok",
+  "new_sources": [
+   "https://insighteditions.com/products/william-shakespeare-s-star-wars-the-mandalorian-of-nevarro",
+   "https://en.wikipedia.org/wiki/Ian_Doescher"
+  ],
+  "fixes": [],
+  "doubt": "Full title carries '(Part the First)'; release 2026-04-07."
+ },
+ {
+  "id": "william-shakespeare-s-star-wars-verily-a",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://biblioguides.com/pub/series/william-shakespeares-star-wars",
+   "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars",
+   "https://sevencircumstances.com/2013/11/18/william-shakespeares-star-wars-verily-a-new-hope-by-ian-doescher/"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "Episode IV retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+    "should_be": "Episode IV retold as an Elizabethan stage play, mostly in blank verse and Early Modern English, with a Chorus narrating action that cannot be staged.",
+    "why": "Narration is done by a Chorus ('a narrating character'; in Ep IV its lines rhyme), not by stock characters; the films also have no narration to replace.",
+    "src": "https://sevencircumstances.com/2013/11/18/william-shakespeares-star-wars-verily-a-new-hope-by-ian-doescher/"
+   }
+  ],
+  "doubt": "Title, Quirk and year confirmed."
+ },
+ {
+  "id": "c-william-shakespeare-s-the-clone-army-att",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://biblioguides.com/pub/series/william-shakespeares-star-wars",
+   "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars",
+   "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "Episode II retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+    "should_be": "Episode II retold as an Elizabethan stage play, mostly in blank verse and Early Modern English, with a Chorus narrating action that cannot be staged.",
+    "why": "Narration is done by a Chorus ('a narrating character'; in Ep IV its lines rhyme), not by stock characters; the films also have no narration to replace.",
+    "src": "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+   }
+  ],
+  "doubt": "Title, Quirk and year confirmed. Chorus was read about only for Episodes IV and VII; applying it to this volume is a series-wide inference."
+ },
+ {
+  "id": "william-shakespeare-s-the-empire-striket",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://biblioguides.com/pub/series/william-shakespeares-star-wars",
+   "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars",
+   "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "Episode V retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+    "should_be": "Episode V retold as an Elizabethan stage play, mostly in blank verse and Early Modern English, with a Chorus narrating action that cannot be staged.",
+    "why": "Narration is done by a Chorus ('a narrating character'; in Ep IV its lines rhyme), not by stock characters; the films also have no narration to replace.",
+    "src": "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+   }
+  ],
+  "doubt": "Title, Quirk and year confirmed. Chorus was read about only for Episodes IV and VII; applying it to this volume is a series-wide inference."
+ },
+ {
+  "id": "c-william-shakespeare-s-the-force-doth-awa",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://biblioguides.com/pub/series/william-shakespeares-star-wars",
+   "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars",
+   "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "Episode VII retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+    "should_be": "Episode VII retold as an Elizabethan stage play, mostly in blank verse and Early Modern English, with a Chorus narrating action that cannot be staged.",
+    "why": "Narration is done by a Chorus ('a narrating character'; in Ep IV its lines rhyme), not by stock characters; the films also have no narration to replace.",
+    "src": "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+   }
+  ],
+  "doubt": "Title, Quirk and year confirmed."
+ },
+ {
+  "id": "c-william-shakespeare-s-the-jedi-doth-retu",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://www.penguinrandomhouse.com/books/isbn/9781594747137",
+   "https://biblioguides.com/pub/series/william-shakespeares-star-wars",
+   "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars",
+   "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "Episode VI retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+    "should_be": "Episode VI retold as an Elizabethan stage play, mostly in blank verse and Early Modern English, with a Chorus narrating action that cannot be staged.",
+    "why": "Narration is done by a Chorus ('a narrating character'; in Ep IV its lines rhyme), not by stock characters; the films also have no narration to replace.",
+    "src": "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+   }
+  ],
+  "doubt": "Title, Quirk and year confirmed. Chorus was read about only for Episodes IV and VII; applying it to this volume is a series-wide inference."
+ },
+ {
+  "id": "c-william-shakespeare-s-the-merry-rise-of-",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://biblioguides.com/pub/series/william-shakespeares-star-wars",
+   "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars",
+   "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "Episode IX retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+    "should_be": "Episode IX retold as an Elizabethan stage play, mostly in blank verse and Early Modern English, with a Chorus narrating action that cannot be staged.",
+    "why": "Narration is done by a Chorus ('a narrating character'; in Ep IV its lines rhyme), not by stock characters; the films also have no narration to replace.",
+    "src": "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+   }
+  ],
+  "doubt": "Title, Quirk and year confirmed. Chorus was read about only for Episodes IV and VII; applying it to this volume is a series-wide inference."
+ },
+ {
+  "id": "c-william-shakespeare-s-the-phantom-of-men",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://biblioguides.com/pub/series/william-shakespeares-star-wars",
+   "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars",
+   "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "Episode I retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+    "should_be": "Episode I retold as an Elizabethan stage play, mostly in blank verse and Early Modern English, with a Chorus narrating action that cannot be staged.",
+    "why": "Narration is done by a Chorus ('a narrating character'; in Ep IV its lines rhyme), not by stock characters; the films also have no narration to replace.",
+    "src": "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+   }
+  ],
+  "doubt": "Title, Quirk and year confirmed. Chorus was read about only for Episodes IV and VII; applying it to this volume is a series-wide inference."
+ },
+ {
+  "id": "c-william-shakespeare-s-tragedy-of-the-sit",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://biblioguides.com/pub/series/william-shakespeares-star-wars",
+   "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars",
+   "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "Episode III retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+    "should_be": "Episode III retold as an Elizabethan stage play, mostly in blank verse and Early Modern English, with a Chorus narrating action that cannot be staged.",
+    "why": "Narration is done by a Chorus ('a narrating character'; in Ep IV its lines rhyme), not by stock characters; the films also have no narration to replace.",
+    "src": "https://www.quirkbooks.com/wp-content/uploads/2021/05/361434566-The-Force-Doth-Awaken-Educators-Guide.pdf"
+   }
+  ],
+  "doubt": "Title, Quirk and year confirmed. Chorus was read about only for Episodes IV and VII; applying it to this volume is a series-wide inference."
+ },
+ {
+  "id": "the-empire-strikes-back-the-adventures-o",
+  "verdict": "ok",
+  "new_sources": [
+   "https://mail.45worlds.com/vinyl/album/rs13081",
+   "https://en.wikipedia.org/wiki/The_Story_of_Star_Wars"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "the-story-of-return-of-the-jedi",
+  "verdict": "ok",
+  "new_sources": [
+   "https://swnz.co.nz/?p=6411",
+   "https://en.wikipedia.org/wiki/The_Story_of_Star_Wars"
+  ],
+  "fixes": [],
+  "doubt": "Wikipedia gives the title as 'The Story of Star Wars: Return of the Jedi' (narrator Chuck Riley)."
+ },
+ {
+  "id": "the-story-of-star-wars",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/The_Story_of_Star_Wars"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-ronin-a-visions-novel",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.com/news/ronin-star-wars-visions"
+  ],
+  "fixes": [],
+  "doubt": "Page does not name Del Rey (links to Penguin Random House) and does not say canon or not; it calls the setting reimagined, consistent with 'other'."
+ },
+ {
+  "id": "return-of-the-jedi-junior-novel",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.abebooks.co.uk/9780708824245/RETURN-JEDI-JUNIOR-NOVEL-James-0708824242/plp"
+  ],
+  "fixes": [],
+  "doubt": "Futura 1983 'Junior Novel' by Kahn confirmed. Uncredited abridger, abridgement for young readers, UK-only and film pictures not found; a separate 'Illustrated' edition may be the one with pictures."
+ }
+]

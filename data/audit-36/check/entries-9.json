@@ -1,0 +1,361 @@
+[
+ {
+  "id": "return-of-the-jedi-step-up-movie-adventu",
+  "verdict": "ok",
+  "new_sources": [
+   "https://openlibrary.org/works/OL114105W",
+   "https://www.paperbackswap.com/Return-Jedi-Elizabeth-Levy/book/0394861175"
+  ],
+  "fixes": [],
+  "doubt": "1983/Random House/Levy and 1995 (Open Library) and 2004 (PaperbackSwap) editions seen. Ages 7-10 not found (PaperbackSwap says 'All Ages'). Page count 68 vs 72."
+ },
+ {
+  "id": "star-wars-special-young-readers-edition",
+  "verdict": "ok",
+  "new_sources": [
+   "https://openlibrary.org/books/OL21502638M",
+   "https://www.fanthatracks.com/news/vintage-collecting/vintage-vault-sphere-books-the-70s-and-early-80s-home-of-star-wars-novels-in-the-uk/"
+  ],
+  "fixes": [],
+  "doubt": "Sphere 1978 abridged edition, 16 pages of plates, Scholastic-banner variant, simplified text confirmed. Uncredited adapter not found; that the plates are colour is supported only by a seller listing title from the first run."
+ },
+ {
+  "id": "star-wars-step-up-movie-adventures",
+  "verdict": "ok",
+  "new_sources": [
+   "https://jedi-bibliothek.de/?p=105998"
+  ],
+  "fixes": [],
+  "doubt": "Weinberg, Random House 1985, 72 pages, 2004 reprint confirmed. Ages 7-10 not found."
+ },
+ {
+  "id": "the-empire-strikes-back-special-young-re",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.abebooks.com/9780722156506/Empire-Strikes-Back-Adventures-Luke-0722156502/plp",
+   "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back_(novel)"
+  ],
+  "fixes": [],
+  "doubt": "Sphere 1980, 150 pages, 8 pages of colour photos confirmed. Uncredited shortener not found (AbeBooks credits Glut)."
+ },
+ {
+  "id": "the-empire-strikes-back-step-up-movie-ad",
+  "verdict": "ok",
+  "new_sources": [
+   "https://secure.paperbackswap.com/Empire-Strikes-Back-Larry-Weinberg/book/0394868684",
+   "https://biblio.co.nz/book/empire-strikes-back-larry-weinberg/d/1287050802"
+  ],
+  "fixes": [],
+  "doubt": "Weinberg Step-Up retelling, Hoth to the duel with Vader, confirmed. 1985 only seen in a search-result title (biblio 'Hardcover - 1985'); 72 pages and ages 7-10 not found."
+ },
+ {
+  "id": "c-star-wars-galaxy-of-adventures",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://www.syfy.com/syfy-wire/three-new-star-wars-shorts-salute-the-wookiee-warrior-and-luke-vs-the-rancor",
+   "https://www.laughingplace.com/w/news/2020/03/16/star-wars-galaxy-of-adventures-micro-series-returns-to-youtube-with-more-kid-friendly-star-wars-shorts/",
+   "https://starwars.com/news/star-wars-galaxy-of-adventures-returns",
+   "https://www.tvmaze.com/shows/39912"
+  ],
+  "fixes": [
+   {
+    "field": "retells",
+    "now": [
+     "Rogue One: A Star Wars Story",
+     "Episode IV — A New Hope",
+     "Episode V — The Empire Strikes Back"
+    ],
+    "should_be": [
+     "Rogue One: A Star Wars Story",
+     "Episode IV — A New Hope",
+     "Episode V — The Empire Strikes Back",
+     "Episode VI — Return of the Jedi"
+    ],
+    "why": "June 2019 shorts include Luke vs the Rancor and the Endor AT-ST hijack",
+    "src": "https://www.syfy.com/syfy-wire/three-new-star-wars-shorts-salute-the-wookiee-warrior-and-luke-vs-the-rancor"
+   },
+   {
+    "field": "retells",
+    "now": "no sequel-trilogy films",
+    "should_be": "add Episode VII, VIII, IX (The Force Awakens, The Last Jedi, The Rise of Skywalker)",
+    "why": "Season 2 (2020) draws on the sequel trilogy, the three films starting with The Force Awakens",
+    "src": "https://www.laughingplace.com/w/news/2020/03/16/star-wars-galaxy-of-adventures-micro-series-returns-to-youtube-with-more-kid-friendly-star-wars-shorts/"
+   },
+   {
+    "field": "year",
+    "now": "0 BBY–3 ABY",
+    "should_be": "0 BBY–35 ABY (through the sequel trilogy era)",
+    "why": "Season 2 covers the sequel trilogy",
+    "src": "https://www.laughingplace.com/w/news/2020/03/16/star-wars-galaxy-of-adventures-micro-series-returns-to-youtube-with-more-kid-friendly-star-wars-shorts/"
+   }
+  ],
+  "doubt": "Syfy does not name the film; Rancor fight and Endor AT-ST hijack are Episode VI scenes. Season 2 pages cover the sequel trilogy as a whole; no full episode list opened, so how much of Episode IX is adapted is unclear. Prequel shorts: not found."
+ },
+ {
+  "id": "c-lego-star-wars-all-stars",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.animationmagazine.net/2018/10/lego-star-wars-all-stars-lands-on-disney-digital-monday/",
+   "https://en.wikipedia.org/wiki/Lego_Star_Wars:_The_Freemaker_Adventures"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-lego-star-wars-droid-tales",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Lego_Star_Wars:_Droid_Tales"
+  ],
+  "fixes": [],
+  "doubt": "Page has C-3PO chasing R2's kidnapper and Ackbar helping him escape capture; 'Threepio and Ackbar give chase' is not exactly stated."
+ },
+ {
+  "id": "c-lego-star-wars-rebuild-the-galaxy",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Lego_Star_Wars:_Rebuild_the_Galaxy"
+  ],
+  "fixes": [],
+  "doubt": "Page calls Sig a nerf herder, not a farm boy."
+ },
+ {
+  "id": "c-lego-star-wars-rebuild-the-galaxy-pieces",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Lego_Star_Wars:_Rebuild_the_Galaxy"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-lego-star-wars-the-freemaker-adventures",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Lego_Star_Wars:_The_Freemaker_Adventures"
+  ],
+  "fixes": [],
+  "doubt": "Page lists more developers than Motz and Roth."
+ },
+ {
+  "id": "lego-star-wars-the-new-yoda-chronicles",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.awn.com/news/lego-star-wars-new-yoda-chronicles-arrives-dvd-sep-15"
+  ],
+  "fixes": [],
+  "doubt": "4 episodes, holocrons, Luke, Vader, final 'Clash of the Skywalkers' confirmed. Michael Price, Disney XD, 2014 air date and 'before Empire' not confirmed on any opened page."
+ },
+ {
+  "id": "c-lego-star-wars-the-resistance-rises",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Lego_Star_Wars:_The_Resistance_Rises"
+  ],
+  "fixes": [],
+  "doubt": "Year, network, 5 episodes, storylines confirmed. Michael Price and Michael Hegner not found."
+ },
+ {
+  "id": "lego-star-wars-the-yoda-chronicles",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.awn.com/news/cartoon-network-premieres-lego-star-wars-yoda-chronicles",
+   "https://clubjade.net/interview-michael-price-on-lego-star-wars-the-yoda-chronicles/"
+  ],
+  "fixes": [],
+  "doubt": "AWN says 'prequel era' and Jek-14 is Force-enhanced; 'both sides want him' not found."
+ },
+ {
+  "id": "lego-star-wars-bombad-bounty",
+  "verdict": "ok",
+  "new_sources": [
+   "https://bobafettfanclub.com/news/?p=1012",
+   "https://militarygogglebox.com/2020/07/23/lego-star-wars-bombad-bounty-2010"
+  ],
+  "fixes": [],
+  "doubt": "2010, M2Film, plot confirmed. 'Told in two parts' and the StarWars.com 2012 listing not found."
+ },
+ {
+  "id": "lego-star-wars-revenge-of-the-brick",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Lego_Star_Wars:_Revenge_of_the_Brick"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-lego-star-wars-summer-vacation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Lego_Star_Wars:_Summer_Vacation"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-lego-star-wars-terrifying-tales",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Lego_Star_Wars:_Terrifying_Tales"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "lego-star-wars-the-empire-strikes-out",
+  "verdict": "ok",
+  "new_sources": [
+   "https://animationmagazine.net/2012/09/new-lego-star-wars-special-airs-sept-26-on-cn",
+   "https://thestopbutton.com/tag/matt-sloan"
+  ],
+  "fixes": [],
+  "doubt": "Cartoon Network 2012 and plot confirmed. Guy Vasilovich only seen in a search-result title; Michael Price not found."
+ },
+ {
+  "id": "c-lego-star-wars-the-mandalorian",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.awn.com/news/lucasfilm-releases-lego-star-wars-mandalorian-trailer",
+   "https://www.theupcoming.co.uk/2026/09/02/lego-star-wars-the-mandalorian-movie-review/"
+  ],
+  "fixes": [],
+  "doubt": "Book of Boba Fett is only named by AWN as a series the special draws on."
+ },
+ {
+  "id": "lego-star-wars-the-padawan-menace",
+  "verdict": "ok",
+  "new_sources": [
+   "https://animationmagazine.net/2011/07/lego-star-wars-animated-special-to-air-july-22-on-cn",
+   "https://militarygogglebox.com/2020/07/23/lego-star-wars-the-padawan-menace-2011"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "lego-star-wars-the-quest-for-r2-d2",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Lego_Star_Wars:_The_Quest_for_R2-D2"
+  ],
+  "fixes": [],
+  "doubt": "Page summary says Jawas sell R2 to Grievous; an auction is not mentioned. Set during Clone Wars per cast."
+ },
+ {
+  "id": "c-the-lego-star-wars-holiday-special",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/The_Lego_Star_Wars_Holiday_Special",
+   "https://press.disneyplus.com/news/the-lego-star-wars-holiday-special-premieres-november-17-2020-on-disney-plus"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "family-guy-blue-harvest",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Blue_Harvest"
+  ],
+  "fixes": [
+   {
+    "field": "note",
+    "now": "Fox (2007), by Kirker Butler, directed by Dominic Polcino",
+    "should_be": "Fox (2007), by Alec Sulkin, directed by Dominic Polcino",
+    "why": "Alec Sulkin wrote the episode",
+    "src": "https://en.wikipedia.org/wiki/Blue_Harvest"
+   }
+  ],
+  "doubt": "Letterboxd titles seen in the first run suggest co-directors; Wikipedia gives Polcino."
+ },
+ {
+  "id": "family-guy-it-s-a-trap",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/It%27s_a_Trap!"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "family-guy-something-something-something",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Something,_Something,_Something,_Dark_Side"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-phineas-and-ferb-star-wars",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Phineas_and_Ferb:_Star_Wars"
+  ],
+  "fixes": [],
+  "doubt": "'Moisture farmers' and stormtroopers in pursuit not stated on the page (it says Candace, Baljeet and Buford chase them)."
+ },
+ {
+  "id": "robot-chicken-star-wars",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Robot_Chicken:_Star_Wars"
+  ],
+  "fixes": [
+   {
+    "field": "retells",
+    "now": [
+     "Episode IV — A New Hope",
+     "Episode V — The Empire Strikes Back",
+     "Episode VI — Return of the Jedi"
+    ],
+    "should_be": [
+     "Episode I — The Phantom Menace",
+     "Episode III — Revenge of the Sith",
+     "Episode IV — A New Hope",
+     "Episode V — The Empire Strikes Back",
+     "Episode VI — Return of the Jedi"
+    ],
+    "why": "Spoofs the original trilogy and the prequels, especially Revenge of the Sith and The Phantom Menace",
+    "src": "https://en.wikipedia.org/wiki/Robot_Chicken:_Star_Wars"
+   }
+  ],
+  "doubt": "Prequels are spoofed in sketches, not adapted; if retells means films substantially spoofed, this is a judgement call."
+ },
+ {
+  "id": "robot-chicken-star-wars-episode-ii",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Robot_Chicken:_Star_Wars_Episode_II"
+  ],
+  "fixes": [
+   {
+    "field": "retells",
+    "now": [
+     "Episode IV — A New Hope",
+     "Episode V — The Empire Strikes Back",
+     "Episode VI — Return of the Jedi"
+    ],
+    "should_be": [
+     "Episode II — Attack of the Clones",
+     "Episode III — Revenge of the Sith",
+     "Episode IV — A New Hope",
+     "Episode V — The Empire Strikes Back",
+     "Episode VI — Return of the Jedi"
+    ],
+    "why": "Includes Attack of the Clones (Geonosis arena) and Revenge of the Sith sketches; the entry's synopsis already says prequels",
+    "src": "https://en.wikipedia.org/wiki/Robot_Chicken:_Star_Wars_Episode_II"
+   }
+  ],
+  "doubt": "The Phantom Menace has no scene of its own."
+ },
+ {
+  "id": "robot-chicken-star-wars-episode-iii",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Robot_Chicken:_Star_Wars_Episode_III"
+  ],
+  "fixes": [],
+  "doubt": ""
+ }
+]

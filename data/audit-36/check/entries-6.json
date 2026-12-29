@@ -1,0 +1,320 @@
+[
+ {
+  "id": "the-force-unleashed-hoth-ultimate-sith-e",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed"
+  ],
+  "fixes": [],
+  "doubt": "Wikipedia says Starkiller is ordered to capture Luke and fights him in the hangar; it names no developer for the DLC specifically."
+ },
+ {
+  "id": "the-force-unleashed-tatooine-mission-pac",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "the Emperor sends him to Tatooine to hunt Obi-Wan Kenobi",
+    "should_be": "the Emperor sends him to Tatooine to recover the stolen Death Star plans",
+    "why": "Page: he is sent to recover the Death Star plans, traced to Tatooine; meeting Obi-Wan happens along the way.",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed"
+   }
+  ],
+  "doubt": ""
+ },
+ {
+  "id": "crimson-empire-audio-drama",
+  "verdict": "ok",
+  "new_sources": [
+   "https://highbridgecompany.com/2014/03/14/seeing-red-star-wars-crimson-empire-audio-drama/",
+   "https://starwars.archivum.wiki/article/crimson_empire_(audio)"
+  ],
+  "fixes": [],
+  "doubt": "Archivum also lists a 2-CD edition beside the 2 cassettes. No adapter named on either page."
+ },
+ {
+  "id": "dark-empire-audio-drama",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/Dark_Empire_(audio)"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "dark-empire-ii-audio-drama",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/dark_empire_ii_(audio)"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "trims the Duros sequence",
+    "should_be": "omits the Duros sector sequence",
+    "why": "Page: the Duros sector sequence is omitted and the Falcon goes straight to Salla's repair shop.",
+    "src": "https://starwars.archivum.wiki/article/dark_empire_ii_(audio)"
+   }
+  ],
+  "doubt": ""
+ },
+ {
+  "id": "dark-forces-jedi-knight-audio-drama",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/dark_forces:_jedi_knight_audio_drama",
+   "https://thelogbook.com/logbook/series/star-wars/wars-audio/dark-forces-audio"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "dark-forces-rebel-agent-audio-drama",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.thelogbook.com/?p=54203",
+   "https://thelogbook.com/logbook/series/star-wars/wars-audio/dark-forces-audio"
+  ],
+  "fixes": [],
+  "doubt": "HighBridge and Whitman confirmed; the logbook entry is dated March 1998 but states no release year, and lists CD; '2 cassettes' not confirmed for this volume."
+ },
+ {
+  "id": "dark-forces-soldier-for-the-empire-audio",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.thelogbook.com/?p=54193",
+   "https://thelogbook.com/logbook/series/star-wars/wars-audio/dark-forces-audio"
+  ],
+  "fixes": [],
+  "doubt": "'2 cassettes' not confirmed (logbook lists CD); 1997 rests on the dated logbook entry."
+ },
+ {
+  "id": "c-doctor-aphra-audio-drama",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.penguinrandomhouse.com/books/636423/doctor-aphra-star-wars-by-script-by-sarah-kuhn/audio/",
+   "https://www.starwarsnewsnet.com/2020/06/doctor-aphra-audiobook-cast-revealed-sarah-kuhn-talks-adaption.html"
+  ],
+  "fixes": [],
+  "doubt": "Has many new scenes (e.g. with Sana Starros), but it is still built from the Darth Vader comic."
+ },
+ {
+  "id": "empire-s-end-audio-drama",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/empire's_end_(audio)"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-star-wars-die-skywalker-saga-german-film",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://www.universal-music.de/star-wars/musik/star-wars-die-skywalker-saga-9cd-hoerspielbox-1018474",
+   "https://www.schweitzer-online.de/en/audio/Doering/Star-Wars-Episode-III-Rache-Sith/9783866042049/A26712138/"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "a nine-CD box of about ten hours",
+    "should_be": "a nine-CD box of over ten and a half hours",
+    "why": "Page: over 10.5 hours on 9 CDs.",
+    "src": "https://www.universal-music.de/star-wars/musik/star-wars-die-skywalker-saga-9cd-hoerspielbox-1018474"
+   }
+  ],
+  "doubt": "Universal page names no writers: Bingenheimer not confirmed; Doering seen only in a shop URL for Episode III."
+ },
+ {
+  "id": "tales-of-the-jedi-audio-drama",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/Tales_of_the_Jedi_(audio)"
+  ],
+  "fixes": [],
+  "doubt": "Archivum dates the cassette January 1995."
+ },
+ {
+  "id": "tales-of-the-jedi-dark-lords-of-the-sith",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/Tales_of_the_Jedi:_Dark_Lords_of_the_Sith_(audio)",
+   "https://www.thelogbook.com/?p=54200",
+   "https://www.thelogbook.com/?p=53798"
+  ],
+  "fixes": [],
+  "doubt": "Year: both pages opened point to 1997 (archivum: cassette July 1997; logbook entry July 1997); no page opened says 1995, so the note could read 1997. New Nomi actress confirmed by the two cast lists (Melanie Mitchell, then Glynnis Talken)."
+ },
+ {
+  "id": "c-forces-of-destiny-daring-adventures-volu",
+  "verdict": "ok",
+  "new_sources": [
+   "https://penguinrandomhouse.com/books/810238/star-wars-forces-of-destiny-daring-adventures-volume-1-by-emma-carlson-berne"
+  ],
+  "fixes": [],
+  "doubt": "Maz Kanata introductions and the tie to the shorts are not stated on the Volume 1 page (confirmed only for Volume 2)."
+ },
+ {
+  "id": "c-forces-of-destiny-daring-adventures-vo-2",
+  "verdict": "ok",
+  "new_sources": [
+   "https://jedi-bibliothek.de/datenbank/ausgabe/daring-adventures-volume-2-9781368011204"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-forces-of-destiny-the-leia-chronicles",
+  "verdict": "ok",
+  "new_sources": [
+   "https://youtini.com/media/forces-of-destiny-the-leia-chronicles",
+   "https://www.penguinrandomhouse.com/books/730140/star-wars-forces-of-destiny-the-leia-chronicles-by-emma-carlson-berne"
+  ],
+  "fixes": [],
+  "doubt": "Neither page mentions Ewoks: 'one of them among the Ewoks' is unconfirmed."
+ },
+ {
+  "id": "c-forces-of-destiny-the-rey-chronicles",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.penguinrandomhouse.com/books/730141/star-wars-forces-of-destiny-the-rey-chronicles-by-emma-carlson-berne/9781368017169"
+  ],
+  "fixes": [],
+  "doubt": "not checked (URL seen in search results only; fetch budget used up)."
+ },
+ {
+  "id": "c-galaxy-of-adventures-chapter-book",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.penguinrandomhouse.com/books/730161/star-wars-galaxy-of-adventures-chapter-book-by-lucasfilm-press/9781368050739/"
+  ],
+  "fixes": [],
+  "doubt": "Publisher page names no films, only Luke getting his lightsaber and Leia on Endor; the two-film 'retells' is inferred from those."
+ },
+ {
+  "id": "c-star-wars-rebels-battle-to-the-end",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/star_wars_rebels_chapter_books",
+   "https://www.penguinrandomhouse.com/books/809243/star-wars-rebels-battle-to-the-end-by-michael-kogge/9781484706091"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-star-wars-rebels-droids-in-distress",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/star_wars_rebels_chapter_books",
+   "https://www.penguinrandomhouse.com/books/809245/star-wars-rebels-droids-in-distress-by-michael-kogge/9781484706374/about:blank"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-star-wars-rebels-ezra-s-duel-with-danger",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/star_wars_rebels_chapter_books",
+   "https://www.penguinrandomhouse.com/books/809244/star-wars-rebels-ezras-duel-with-danger-by-michael-kogge/9781484706183"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-star-wars-rebels-rise-of-the-rebels",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/star_wars_rebels_chapter_books",
+   "https://www.penguinrandomhouse.com/books/809225/star-wars-rebels-rise-of-the-rebels-by-michael-kogge"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-the-force-awakens-finn-s-story",
+  "verdict": "ok",
+  "new_sources": [
+   "https://blog.disneygeek.com/2016/11/26/star-wars-book-roundup-finns-story-and-reys-story/"
+  ],
+  "fixes": [],
+  "doubt": "Page does not name the artist (Brian Rood) or publisher."
+ },
+ {
+  "id": "c-the-force-awakens-rey-s-story",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://blog.disneygeek.com/2016/11/26/star-wars-book-roundup-finns-story-and-reys-story/"
+  ],
+  "fixes": [],
+  "doubt": "Page confirms Schaefer, the 2016 roundup and Rey's viewpoint, but not publisher, artist or that it 'leaves out what she does not take part in'; it says the book adds a prologue and expands scenes."
+ },
+ {
+  "id": "episode-i-journal-anakin-skywalker",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Episode_I_Journal"
+  ],
+  "fixes": [],
+  "doubt": "Strasser, 1999 and Anakin's viewpoint confirmed; the extra moments and how he first heard of the Sith not checked."
+ },
+ {
+  "id": "episode-i-journal-darth-maul",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Episode_I_Journal",
+   "https://theforce.net/books/reviews/ep1journal-maul.asp"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "episode-i-journal-queen-amidala",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Episode_I_Journal",
+   "https://www.theforce.net/books/reviews/ep1journal-amidala.asp"
+  ],
+  "fixes": [],
+  "doubt": "Review confirms background, fears, youth and concern about Anakin; 'decoy handmaiden' is not clearly stated (it mentions her posing as a princess with her grandmother)."
+ },
+ {
+  "id": "star-wars-journal-captive-to-evil",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Journal"
+  ],
+  "fixes": [],
+  "doubt": "Watson, 1998, Scholastic, Leia confirmed; 'data-pad entries made just after the film' and the contents not checked."
+ },
+ {
+  "id": "star-wars-journal-hero-for-hire",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Journal"
+  ],
+  "fixes": [],
+  "doubt": "112 pages not confirmed."
+ },
+ {
+  "id": "star-wars-journal-the-fight-for-justice",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Journal"
+  ],
+  "fixes": [],
+  "doubt": "Page does not say which stretch of the film the journal covers."
+ },
+ {
+  "id": "c-the-skywalker-saga",
+  "verdict": "ok",
+  "new_sources": [
+   "https://books.disney.com/?p=21451"
+  ],
+  "fixes": [],
+  "doubt": "Disney page description says Episodes I-VIII, but its metadata says 1-9."
+ }
+]

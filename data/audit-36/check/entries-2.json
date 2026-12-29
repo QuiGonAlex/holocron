@@ -1,0 +1,337 @@
+[
+ {
+  "id": "splinter-of-the-mind-s-eye-comic-adaptat",
+  "verdict": "ok",
+  "new_sources": [
+   "https://theslingsandarrows.com/star-wars-splinter-of-the-minds-eye/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Splinter_of_the_Mind%27s_Eye"
+  ],
+  "fixes": [],
+  "doubt": "Collection/Wikipedia dates differ (1996, 1997 collected); 1995-1996 for the issues is from the Wikipedia list."
+ },
+ {
+  "id": "c-the-book-of-boba-fett-comic-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.jedinews.com/literature/articles/adaptation-of-the-book-of-boba-fett-from-marvel-comics-out-in-september-2026/"
+  ],
+  "fixes": [],
+  "doubt": "Seven issues is the announced count; the series was still being published (first issue on sale 9/9/2026)."
+ },
+ {
+  "id": "the-empire-strikes-back-marvel-comic-ada",
+  "verdict": "ok",
+  "new_sources": [
+   "https://marvel.com/articles/comics/star-wars-spotlight-the-empire-strikes-back",
+   "https://reviewsfrommycouch.com/?p=2157",
+   "https://www.syfy.com/syfy-wire/marvel-star-wars-empire-strikes-back-comics",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": "End year 1981 not stated on the pages opened."
+ },
+ {
+  "id": "c-the-force-awakens-comic-adaptation",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://starwars.com/news/chuck-wendig-on-turning-the-force-awakens-into-a-comic",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": "Credits, 6 issues, 2016, extra angles and lightly reworked dialogue confirmed. Not confirmed: added moments in Maz Kanata's castle. Wendig only raises it as a possibility. Consider dropping 'and in Maz Kanata's castle'."
+ },
+ {
+  "id": "the-force-unleashed-graphic-novel",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.darkhorse.com/books/14-837/star-wars-the-force-unleashed-tpb",
+   "https://gamegrin.com/articles/star-wars-the-force-unleashed-graphic-novels-review",
+   "https://youtini.com/book/force-unleashed-gn"
+  ],
+  "fixes": [],
+  "doubt": "retells lists 'The Force Unleashed' twice: fine only if one is the game and one the novel. Youtini places it at 2 BBY (entry: 3 BBY)."
+ },
+ {
+  "id": "the-force-unleashed-ii-graphic-novel",
+  "verdict": "ok",
+  "new_sources": [
+   "https://bobafettfanclub.com/bounty/books/comics/star-wars-the-force-unleashed-2-tpb",
+   "https://reviewsfrommycouch.com/?p=3190",
+   "https://gamegrin.com/articles/star-wars-the-force-unleashed-graphic-novels-review"
+  ],
+  "fixes": [],
+  "doubt": "retells lists the title twice, as for vol. 1. One review says the comic and novel tell somewhat different, crossing stories, so 'retelling' is loose but defensible (it retells the game)."
+ },
+ {
+  "id": "the-last-command-comic-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.darkhorse.com/comics/96-471/star-wars-the-last-command-1-of-6",
+   "https://reviewsfrommycouch.com/?p=3278",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-the-last-jedi-comic-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.com/news/gary-whitta-on-exploring-the-force-and-giving-ackbar-his-moment-in-marvel-star-wars-the-last-jedi-comic",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-the-mandalorian-comic-adaptation-season-",
+  "verdict": "ok",
+  "new_sources": [
+   "https://bleedingcool.com/comics/rodney-barnes-georges-jeanty-adapt-star-wars-mandalorian-for-marvel",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-the-mandalorian-season-2-comic-adaptatio",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.laughingplace.com/w/news/2023/02/23/8-issue-comic-adaptation-of-the-mandalorian-season-2-coming-soon/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "the-phantom-menace-comic-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://reviewsfrommycouch.com/?p=2161",
+   "https://rebelscum.com/darkhorse_tpm.asp",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-the-rise-of-skywalker-comic-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://comicbookmovie.com/sci_fi/star-wars/star-wars-the-rise-of-skywalkers-long-delayed-comic-book-adaptation-will-include-scenes-not-in-the-movie-a214766",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-thrawn-comic-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.penguinrandomhouse.com/books/743303/star-wars-thrawn-new-printing-by-jody-houser",
+   "https://www.marvel.com/comics/issue/69633/star_wars_thrawn_2018_6",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": "Pages name Vanto and Pryce but do not say Vanto is Thrawn's 'aide' or give the novel's year (2017)."
+ },
+ {
+  "id": "c-thrawn-alliances-comic-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.penguinrandomhouse.com/books/745577/star-wars-thrawn-alliances-by-timothy-zahn/",
+   "https://blackwells.co.uk/bookshop/product/Thrawn-Alliances-by-Timothy-Zahn-author-Jody-Houser-author-Andrea-Di-Vito-artist/9781302918002",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-star-wars-resistance-animation-magazine-",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/star_wars_resistance_animation",
+   "https://starwars.archivum.wiki/article/the_recruit_-_part_1",
+   "https://starwars.archivum.wiki/article/the_triple_dark_(comic)",
+   "https://starwars.archivum.wiki/article/fuel_for_the_fire_(comic)"
+  ],
+  "fixes": [],
+  "doubt": "Four strips inferred from The Recruit parts 1 and 2, The Triple Dark and Fuel for the Fire (one per issue, 4 issues)."
+ },
+ {
+  "id": "shadows-of-the-empire-comic",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Shadows_of_the_Empire"
+  ],
+  "fixes": [
+   {
+    "field": "layer",
+    "now": "retelling",
+    "should_be": "main",
+    "why": "Wikipedia: the comic follows Boba Fett, the other bounty hunters and Jix, a Vader hireling guarding against an attempt on Luke. This is its own storyline, not the novel retold.",
+    "src": "https://en.wikipedia.org/wiki/Shadows_of_the_Empire"
+   }
+  ],
+  "doubt": "'Starts where the novel and game do' and 'villains' are not on the page (it names Boba Fett, the bounty hunters and Jix)."
+ },
+ {
+  "id": "episode-i-anakin-skywalker",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://www.darkhorse.com/comics/98-282/star-wars-episode-i-the-phantom-menace-anakin-skywalker/",
+   "https://rebelscum.com/darkhorse_tpm.asp",
+   "https://www.theforce.net/comics/darkhorse/cp_e1anakin.asp"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "In the days The Phantom Menace spends on Tatooine, young Anakin runs errands...",
+    "should_be": "Just before The Phantom Menace introduces him, young Anakin runs errands through Mos Espa for his mother and for Watto, and crosses paths with his podracing rival Sebulba.",
+    "why": "Rebelscum: it takes place before Anakin was introduced on screen; TheForce.net's summary ends as he is called into the shop to meet the visitors.",
+    "src": "https://rebelscum.com/darkhorse_tpm.asp"
+   }
+  ],
+  "doubt": ""
+ },
+ {
+  "id": "episode-i-queen-amidala",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.darkhorse.com/comics/98-332/star-wars-episode-i-queen-amidala/",
+   "https://www.marvel.com/articles/comics/star-wars-spotlight-episode-i-queen-amidala",
+   "https://www.theforce.net/comics/darkhorse/cp_e1amidala.asp",
+   "https://rebelscum.com/darkhorse_tpm.asp"
+  ],
+  "fixes": [],
+  "doubt": "Pages do not name Mos Espa or say she is alone. The main plot (chasing a Trooshti that stole a battery from Anakin's pod) is not in the synopsis."
+ },
+ {
+  "id": "episode-i-qui-gon-jinn",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.darkhorse.com/comics/98-320/star-wars-episode-i-qui-gon-jinn/",
+   "https://rebelscum.com/darkhorse_tpm.asp"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-a-new-hope-idw-graphic-novel-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": "Writer, artists (where listed), about 80 pages and European origin confirmed. The opened pages do not give this volume's exact year; Wikipedia gives only 2017-2021 for the IDW set."
+ },
+ {
+  "id": "c-attack-of-the-clones-idw-graphic-novel-a",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": "Only existence of IDW adaptations of all main films (2017-2021) confirmed on an opened page. Ferrari, 2021 and synopsis not checked (fetch cap reached)."
+ },
+ {
+  "id": "c-return-of-the-jedi-idw-graphic-novel-ada",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": "Writer, artists (where listed), about 80 pages and European origin confirmed. The opened pages do not give this volume's exact year; Wikipedia gives only 2017-2021 for the IDW set."
+ },
+ {
+  "id": "c-rogue-one-idw-graphic-novel-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": "Writer, artists (where listed), about 80 pages and European origin confirmed. The opened pages do not give this volume's exact year; Wikipedia gives only 2017-2021 for the IDW set."
+ },
+ {
+  "id": "c-solo-idw-graphic-novel-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": "Writer, artists (where listed), about 80 pages and European origin confirmed. The opened pages do not give this volume's exact year; Wikipedia gives only 2017-2021 for the IDW set."
+ },
+ {
+  "id": "c-star-wars-the-original-trilogy-a-graphic",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.com/news/reimagining-a-saga-how-lucasfilm-press-made-the-beautiful-star-wars-the-original-trilogy-a-graphic-novel"
+  ],
+  "fixes": [],
+  "doubt": "Roberto Santillo was art director and is not in the note."
+ },
+ {
+  "id": "c-star-wars-the-prequel-trilogy-a-graphic-",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://penguinrandomhouse.com/books/771557/star-wars-the-prequel-trilogy-graphic-novel-by-manuscript-adaptation-by-alessandro-ferrari-layouts-by-matteo-piana-ingo-romling-inks-by-andrea-parisi-colors-by-davide-turotti-kawaii-creative-studio"
+  ],
+  "fixes": [],
+  "doubt": "Ferrari, Piana, Romling and Episodes I-III confirmed. Disney Lucasfilm Press 2017 not confirmed: the page opened is a Dark Horse Books edition dated 12 November 2024, apparently a reissue."
+ },
+ {
+  "id": "c-the-empire-strikes-back-idw-graphic-nove",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": "Writer, artists (where listed), about 80 pages and European origin confirmed. The opened pages do not give this volume's exact year; Wikipedia gives only 2017-2021 for the IDW set."
+ },
+ {
+  "id": "c-the-force-awakens-idw-graphic-novel-adap",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": "Writer, artists (where listed), about 80 pages and European origin confirmed. The opened pages do not give this volume's exact year; Wikipedia gives only 2017-2021 for the IDW set."
+ },
+ {
+  "id": "c-the-last-jedi-idw-graphic-novel-adaptati",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": "Writer, artists (where listed), about 80 pages and European origin confirmed. The opened pages do not give this volume's exact year; Wikipedia gives only 2017-2021 for the IDW set."
+ },
+ {
+  "id": "c-the-phantom-menace-idw-graphic-novel-ada",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "fixes": [],
+  "doubt": "Writer, about 80 pages, European origin and 2021 (Wikipedia) confirmed. The plot sentence was not checked on an opened page."
+ },
+ {
+  "id": "c-the-rise-of-skywalker-idw-graphic-novel-",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://butwhytho.net/2021/03/review-star-wars-the-rise-of-skywalker-graphic-novel-adaptation/",
+   "https://thestarwarsreview.blogspot.com/2021/03/the-rise-of-skywalker-graphic-novel.html"
+  ],
+  "fixes": [],
+  "doubt": "Ferrari, 2021, IDW and cut comedy confirmed. Neither review says it is darker or gives Kylo Ren less room; consider removing both claims. One review says about 70 pages (entry: 80). Both also credit Davide Turotti and Kawaii Studio, missing from the note."
+ }
+]

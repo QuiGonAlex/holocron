@@ -1,0 +1,321 @@
+[
+ {
+  "id": "the-rebel-club-star-wars-tales",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/the_rebel_club",
+   "https://comicbook.com/starwars/news/pipeline-1069-star-wars-tales-and-the-breakfast-club",
+   "https://www.darkhorse.com/comics/12-578/star-wars-tales-19/"
+  ],
+  "fixes": [],
+  "doubt": "Dark Horse gives April 14, 2004; archivum gives May 14, 2004. A search title dates the issue May 2003 (page not readable). Year 2004 stands."
+ },
+ {
+  "id": "the-rebel-four-star-wars-tales",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.theforce.net/comics/darkhorse/cp_tales09.asp"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "what-they-called-me-star-wars-tales",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.theforce.net/comics/darkhorse/cp_tales05.asp"
+  ],
+  "fixes": [],
+  "doubt": "Page does not address continuity (layer)."
+ },
+ {
+  "id": "who-s-your-daddy-star-wars-tales",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/who%27s_your_daddy",
+   "https://www.darkhorse.com/comics/12-579/star-wars-tales-20"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "young-lando-calrissian-star-wars-tales",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/Young_Lando_Calrissian",
+   "https://starwars.archivum.wiki/article/star_wars_tales_20"
+  ],
+  "fixes": [],
+  "doubt": "archivum's article heads the story 'Lando Calrissian as a Young Man'; its issue list calls it 'Young Lando Calrissian'."
+ },
+ {
+  "id": "a-new-hope-photo-comic",
+  "verdict": "ok",
+  "new_sources": [
+   "https://swcomiccollector.blogspot.com/2015/11/retro-dark-horse-star-wars-photo-comics.html"
+  ],
+  "fixes": [],
+  "doubt": "Blog says the Tokyopop editions came out in Japan, Germany and the U.K., so 'in Europe' is incomplete."
+ },
+ {
+  "id": "attack-of-the-clones-photo-comic",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.darkhorse.com/books/14-806/star-wars-episode-ii-attack-of-the-clones-photo-comics/",
+   "https://swcomiccollector.blogspot.com/2015/11/retro-dark-horse-star-wars-photo-comics.html"
+  ],
+  "fixes": [],
+  "doubt": "Blog says the Tokyopop editions came out in Japan, Germany and the U.K., so 'in Europe' is incomplete."
+ },
+ {
+  "id": "clone-wars-photo-comic",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/star_wars:_clone_wars_(photocomic)",
+   "https://www.darkhorse.com/books/15-022/star-wars-clone-wars-photo-comic/",
+   "https://swcomiccollector.blogspot.com/2015/11/retro-dark-horse-star-wars-photo-comics.html"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-maul-a-star-wars-rebels-cinestory-comic",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.fanthatracks.com/reviews/literature-art-reviews/book-review-maul-a-star-wars-rebels-cinestory-comic/",
+   "https://catalog.burlesontx.com/Record/392657",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/maul-9781772756357"
+  ],
+  "fixes": [],
+  "doubt": "Filoni is one of five credited writers in the Burleson catalogue (Kinberg, Melching, Filoni, Gilroy, Friedman), so 'by Dave Filoni' is incomplete. No page mentions Maul manipulating Ezra in those words."
+ },
+ {
+  "id": "c-path-of-the-jedi-a-star-wars-rebels-cine",
+  "verdict": "ok",
+  "new_sources": [
+   "https://youtini.com/media/path-of-the-jedi-cinestory",
+   "https://www.bookshare.org/browse/book/1958950",
+   "https://catalog.burlesontx.com/Record/252279"
+  ],
+  "fixes": [],
+  "doubt": "Credit disagreement: youtini lists Filoni as writer; Burleson catalogue lists Gilroy, Weisman, Murray, Kinberg and not Filoni. youtini places it 4 BBY (entry: 5 BBY)."
+ },
+ {
+  "id": "return-of-the-jedi-photo-comic",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.darkhorse.com/Books/15-014/Star-Wars-Episode-VI-Return-of-the-Jedi-Photo-Comic",
+   "https://swcomiccollector.blogspot.com/2015/11/retro-dark-horse-star-wars-photo-comics.html"
+  ],
+  "fixes": [],
+  "doubt": "Blog says the Tokyopop editions came out in Japan, Germany and the U.K., so 'in Europe' is incomplete."
+ },
+ {
+  "id": "revenge-of-the-sith-photo-comic",
+  "verdict": "ok",
+  "new_sources": [
+   "https://swcomiccollector.blogspot.com/2015/11/retro-dark-horse-star-wars-photo-comics.html"
+  ],
+  "fixes": [],
+  "doubt": "Blog says the Tokyopop editions came out in Japan, Germany and the U.K., so 'in Europe' is incomplete."
+ },
+ {
+  "id": "c-spark-of-rebellion-a-star-wars-rebels-ci",
+  "verdict": "ok",
+  "new_sources": [
+   "https://catalog.oremlibrary.org/Record/145361",
+   "https://www.bookshare.org/browse/book/1966262",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/spark-of-rebellion-9781772753400"
+  ],
+  "fixes": [],
+  "doubt": "Catalogue credits Filoni alongside Weisman, Hopps, Gilroy and Kinberg, so 'by Dave Filoni' is incomplete."
+ },
+ {
+  "id": "c-star-wars-a-new-hope-cinestory-comic",
+  "verdict": "ok",
+  "new_sources": [
+   "https://icv2.com/articles/news/view/37636/joe-books-adapt-star-wars-a-new-hope"
+  ],
+  "fixes": [],
+  "doubt": "Source is a pre-release announcement (due September 12, 2017); no post-release page opened."
+ },
+ {
+  "id": "c-the-clone-wars-ahsoka-vs-maul-screen-com",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.readings.com.au/product/9780736443562/the-clone-wars-ahsoka-vs-maul-star-wars--random-house--2023--9780736443562",
+   "https://spl.overdrive.com/media/9492618",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/ahsoka-vs-maul-9780736443562/"
+  ],
+  "fixes": [],
+  "doubt": "Book, publisher, 2023 and retells confirmed. The synopsis claim 'listed by libraries as the second volume' was not found: none of the three pages or Barnes & Noble gives a volume number. Suggested synopsis: 'Screen Comix paperback for young readers retelling episodes 9 and 10 of the final season, as Ahsoka Tano and Bo-Katan Kryze set out to capture Maul.'"
+ },
+ {
+  "id": "c-the-clone-wars-season-7-volume-1-screen-",
+  "verdict": "ok",
+  "new_sources": [
+   "https://readings.com.au/product/9780736441643/the-clone-wars-season-7-volume-1-star-wars--random-house-disney--2020--9780736441643"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "the-empire-strikes-back-photo-comic",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.darkhorse.com/books/14-928/star-wars-episode-v-the-empire-strikes-back-photo-comic",
+   "https://swcomiccollector.blogspot.com/2015/11/retro-dark-horse-star-wars-photo-comics.html"
+  ],
+  "fixes": [],
+  "doubt": "Blog says the Tokyopop editions came out in Japan, Germany and the U.K., so 'in Europe' is incomplete."
+ },
+ {
+  "id": "c-the-empire-strikes-back-screen-comix",
+  "verdict": "ok",
+  "new_sources": [
+   "https://readings.com.au/product/9780736441452/the-empire-strikes-back-star-wars--random-house-disney--2020--9780736441452"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-the-mandalorian-season-1-volume-1-screen",
+  "verdict": "ok",
+  "new_sources": [
+   "https://penguinrandomhouse.com/books/647513/the-mandalorian-season-1-volume-1-star-wars-by-rh-disney/9780736441421",
+   "https://rhcbooks.com/books/647513/the-mandalorian-season-1-volume-1-star-wars",
+   "https://readings.com.au/product/9780736441414/the-mandalorian-season-1-volume-1-star-wars--random-house-disney--2020--9780736441414"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-the-mandalorian-the-rescue-screen-comix",
+  "verdict": "ok",
+  "new_sources": [
+   "https://readings.com.au/product/9780736441674/the-mandalorian-the-rescue-star-wars--rh-disney--2022--9780736441674",
+   "https://www.bookshare.org/browse/book/4988295"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "the-phantom-menace-photo-comic",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.darkhorse.com/books/14-805/star-wars-episode-i-the-phantom-menace-photo-comic/",
+   "https://swcomiccollector.blogspot.com/2015/11/retro-dark-horse-star-wars-photo-comics.html"
+  ],
+  "fixes": [],
+  "doubt": "Blog says the Tokyopop editions came out in Japan, Germany and the U.K., so 'in Europe' is incomplete."
+ },
+ {
+  "id": "c-the-rise-of-skywalker-screen-comix",
+  "verdict": "ok",
+  "new_sources": [
+   "https://readings.com.au/product/9780736441476/the-rise-of-skywalker-star-wars--random-house-disney--2020--9780736441476"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "the-star-wars",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.ksl.com/article/news/entertainment/entertainment-news/dark-horse-comics-brings-the-star-wars-to-life/26715980",
+   "https://avclub.com/dark-horse-to-retell-star-wars-the-way-george-lucas-alw-1798237329",
+   "https://screenrant.com/the-star-wars-comic-george-lucas-original-script/"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-star-wars-visions-peach-momoko-1",
+  "verdict": "ok",
+  "new_sources": [
+   "https://aiptcomics.com/2023/11/10/marvel-preview-star-wars-visions-peach-momoko-1/",
+   "https://www.space.com/star-wars-visions-comic-peach-momoko",
+   "https://starwars.com/news/star-wars-visions-peach-momoko"
+  ],
+  "fixes": [],
+  "doubt": "Sources differ: the solicit (AIPT, space.com) makes Ankok the woman claiming to be successor, as the entry does; starwars.com calls Ankok a cult led by Tata, who makes that claim."
+ },
+ {
+  "id": "c-star-wars-visions-takashi-okazaki-1",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.starwars.com/news/marvel-star-wars-visions-takashi-okazaki-1",
+   "https://aiptcomics.com/2024/03/20/star-wars-visions-takashi-okazaki-1-review/",
+   "https://comic-watch.com/news/learn-the-early-history-of-the-ronin-his-sith-origins-in-star-wars-visions-takashi-okazaki-1"
+  ],
+  "fixes": [],
+  "doubt": "A new story continuing from The Duel, not an adaptation: 'retells' only records the tie. Reviews say the issue itself opens with two droids in a desert; starwars.com says the lightsaber clash 'opens an unseen chapter', so 'opening on' may be loose."
+ },
+ {
+  "id": "c-star-wars-visions-1-takashi-okazaki-2022",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://www.laughingplace.com/w/articles/2022/10/12/comic-review-star-wars-visions-1-serves-as-an-atmospheric-one-shot-prequel-to-the-duel/"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "A one-shot following the Ronin on from the Visions short The Duel, mixing Star Wars lore with the look and feel of feudal Japan.",
+    "should_be": "A one-shot prequel to the Visions short The Duel, following the Ronin shortly before it and mixing Star Wars lore with the look and feel of feudal Japan.",
+    "why": "Review says it is a prequel, set just before the Ronin's encounter in the short; 'on from' says the opposite.",
+    "src": "https://www.laughingplace.com/w/articles/2022/10/12/comic-review-star-wars-visions-1-serves-as-an-atmospheric-one-shot-prequel-to-the-duel/"
+   }
+  ],
+  "doubt": "A new story, not an adaptation: 'retells' only records the tie to Visions."
+ },
+ {
+  "id": "c-star-wars-hong-jacga-webtoon",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/star_wars_(line_webtoon)",
+   "https://www.starwars.com/news/a-new-take-on-the-original-trilogy-line-webtoons-digital-star-wars-comic-arrives",
+   "https://www.wikiwand.com/en/articles/Hongjacga"
+  ],
+  "fixes": [],
+  "doubt": "Korean run started April 2015, English October 2015."
+ },
+ {
+  "id": "star-wars-infinities-a-new-hope",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.darkhorse.com/comics/00-209/star-wars-infinities-a-new-hope-3-of-4",
+   "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+  ],
+  "fixes": [],
+  "doubt": "Wikipedia dates it 2002; Dark Horse dates issue #3 September 2001, so 2001 stands. Wikipedia names Drew Johnson as penciller; Dark Horse credits Al Rio on #3."
+ },
+ {
+  "id": "star-wars-infinities-return-of-the-jedi",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.darkhorse.com/comics/00-224/star-wars-infinities-return-of-the-jedi-1-of-4/",
+   "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "star-wars-infinities-the-empire-strikes-",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.darkhorse.com/comics/00-213/star-wars-infinities-the-empire-strikes-back-1-of-4/",
+   "https://en.wikipedia.org/wiki/Star_Wars_Infinities"
+  ],
+  "fixes": [],
+  "doubt": "Wikipedia dates it 2003; Dark Horse dates #1 July 2002, so 2002 stands."
+ },
+ {
+  "id": "lego-star-wars-ii-the-original-trilogy",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/LEGO_Star_Wars_II:_The_Original_Trilogy"
+  ],
+  "fixes": [],
+  "doubt": ""
+ }
+]

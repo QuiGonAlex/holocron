@@ -1,0 +1,344 @@
+[
+ {
+  "id": "a-vader-family-sithmas",
+  "verdict": "ok",
+  "new_sources": [
+   "https://chroniclebooks.com/sithmas"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "darth-vader-and-friends",
+  "verdict": "ok",
+  "new_sources": [
+   "https://mitpressbookstore.mit.edu/book/9781452138107"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "darth-vader-and-son",
+  "verdict": "ok",
+  "new_sources": [
+   "https://mitpressbookstore.mit.edu/book/9781452106557"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "goodnight-darth-vader",
+  "verdict": "ok",
+  "new_sources": [
+   "https://chroniclebooks.com/products/good-night-darth-vader"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "jedi-academy",
+  "verdict": "ok",
+  "new_sources": [
+   "https://mitpressbookstore.mit.edu/book/9780545505178",
+   "https://bookroo.com/books/series/jedi-academy"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "jedi-academy-a-new-class",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.starwars.com/news/jarrett-j-krosoczka-on-sending-victor-starspeeder-to-the-jedi-academy",
+   "https://bookroo.com/books/series/jedi-academy",
+   "https://en.wikipedia.org/wiki/Jarrett_J._Krosoczka"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "jedi-academy-at-last-jedi",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://mitpressbookstore.mit.edu/book/9781338597516",
+   "https://en.wikipedia.org/wiki/Jarrett_J._Krosoczka",
+   "https://bookroo.com/books/series/jedi-academy"
+  ],
+  "fixes": [
+   {
+    "field": "note",
+    "now": "Scholastic (2020), by Amy Ignatow",
+    "should_be": "Scholastic (2020), by Amy Ignatow, Jarrett J. Krosoczka",
+    "why": "Publisher listing credits Amy Ignatow and Jarrett J. Krosoczka as authors.",
+    "src": "https://mitpressbookstore.mit.edu/book/9781338597516"
+   }
+  ],
+  "doubt": "Goodreads series page lists only Krosoczka."
+ },
+ {
+  "id": "jedi-academy-attack-of-the-furball",
+  "verdict": "ok",
+  "new_sources": [
+   "https://youtini.com/media/jedi-academy-attack-of-the-furball",
+   "https://en.wikipedia.org/wiki/Jarrett_J._Krosoczka"
+  ],
+  "fixes": [],
+  "doubt": "Goodreads series page lists only Krosoczka; Youtini lists Ignatow and Krosoczka."
+ },
+ {
+  "id": "jedi-academy-return-of-the-padawan",
+  "verdict": "ok",
+  "new_sources": [
+   "https://mitpressbookstore.mit.edu/book/9780545621250",
+   "https://bookroo.com/books/series/jedi-academy"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "jedi-academy-revenge-of-the-sis",
+  "verdict": "ok",
+  "new_sources": [
+   "https://mitpressbookstore.mit.edu/book/9781338295382",
+   "https://www.starwars.com/news/star-wars-jedi-academy-revenge-of-the-sis-author-interview",
+   "https://bookroo.com/books/series/jedi-academy"
+  ],
+  "fixes": [],
+  "doubt": "Publisher page says she may be sent away to the Outer Rim; Bookroo calls it expulsion."
+ },
+ {
+  "id": "jedi-academy-the-force-oversleeps",
+  "verdict": "ok",
+  "new_sources": [
+   "https://mitpressbookstore.mit.edu/book/9780545875745",
+   "https://en.wikipedia.org/wiki/Jarrett_J._Krosoczka"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "jedi-academy-the-phantom-bully",
+  "verdict": "ok",
+  "new_sources": [
+   "https://flyleafbooks.com/book/9780545621267",
+   "https://bookroo.com/books/series/jedi-academy"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "jedi-academy-the-principal-strikes-back",
+  "verdict": "ok",
+  "new_sources": [
+   "https://mitpressbookstore.mit.edu/book/9781338188240",
+   "https://en.wikipedia.org/wiki/Jarrett_J._Krosoczka"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-rey-and-pals",
+  "verdict": "ok",
+  "new_sources": [
+   "https://chroniclebooks.com/titles/rey-and-pals.html"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "tag-bink-are-dead",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Tag_and_Bink"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "tag-bink-ii-revenge-of-the-clone-menace",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.darkhorse.com/comics/13-692/star-wars-tag-bink-revenge-of-the-clone-menace",
+   "https://en.wikipedia.org/wiki/Tag_and_Bink"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "tag-bink-ii-the-return-of-tag-bink-speci",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://www.theforce.net/comics/darkhorse/cp_tag&bink3.asp",
+   "https://www.marvel.com/comics/issue/54563/star_wars_tag_bink_ii_2006_1",
+   "https://www.marvel.com/articles/comics/star-wars-spotlight-tag-bink-return"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "Tag and Bink help Lando and a Rebel spy try to free Han Solo from Jabba's palace",
+    "should_be": "Tag and Bink, with Lando's help, try to free Han Solo from Jabba's palace",
+    "why": "The review's summary names only Lando as helper; the Rebel contact appears later, after the Sarlacc. Marvel's issue page also mentions only Lando.",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_tag&bink3.asp"
+   }
+  ],
+  "doubt": "Based on two short summaries, not the comic itself."
+ },
+ {
+  "id": "the-revenge-of-tag-bink-star-wars-tales",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Tag_and_Bink",
+   "https://www.theforce.net/comics/darkhorse/cp_tag&bink3.asp"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "vader-s-little-princess",
+  "verdict": "ok",
+  "new_sources": [
+   "https://mitpressbookstore.mit.edu/book/9781452118697"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "a-new-hope-the-special-edition-comic-ada",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://www.darkhorse.com/books/46-518/star-wars-a-new-hope-the-special-edition-tpb/"
+  ],
+  "fixes": [
+   {
+    "field": "note",
+    "now": "art by Eduardo Barreto, Al Williamson",
+    "should_be": "art by Eduardo Barreto, Al Williamson, Carlos Garzon",
+    "why": "Dark Horse lists Barreto as penciller and Barreto, Williamson and Garzon as inkers.",
+    "src": "https://www.darkhorse.com/books/46-518/star-wars-a-new-hope-the-special-edition-tpb/"
+   }
+  ],
+  "doubt": "Minor omission of a third inker."
+ },
+ {
+  "id": "a-new-hope-marvel-comic-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(1977_comic_book)",
+   "https://gizmodo.com/looking-back-at-marvels-wonderfully-weird-comic-adaptat-1783207937",
+   "https://marvel.com/articles/comics/star-wars-the-unexpected-story-of-the-wrong-jabba-the-hutt"
+  ],
+  "fixes": [],
+  "doubt": "Gizmodo says it worked from the shooting script (synopsis: 'earlier script')."
+ },
+ {
+  "id": "c-ahsoka-comic-adaptation",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.starwars.com/news/marvel-ahsoka-announce",
+   "https://www.laughingplace.com/w/disney-entertainment/star-wars-ahsoka-8-comic-review/"
+  ],
+  "fixes": [],
+  "doubt": "Confirmed: Barnes, Cummings and Jeanty, 8 issues, final issue Feb 2025. No opened page says the artists alternate, or that the TV series has eight episodes."
+ },
+ {
+  "id": "attack-of-the-clones-comic-adaptation",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.rebelscum.com/darkhorse_aotc.asp"
+  ],
+  "fixes": [],
+  "doubt": "Confirmed: Gilroy, Duursema, Kryssing, 4 issues, 2002. The Obi-Wan/Jocasta Nu extended talk was not found; the page instead mentions scenes from early script drafts (Jedi Analysis Room, a Massiff fight)."
+ },
+ {
+  "id": "dark-force-rising-comic-adaptation",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.theforce.net/comics/darkhorse/cp_dfr1.asp",
+   "https://theslingsandarrows.com/star-wars-dark-force-rising/"
+  ],
+  "fixes": [],
+  "doubt": "Confirmed: Baron, Dodson, Nowlan, changed art team. Not found: the younger, sturdier Pellaeon. Issue count 6 and 1997 seen only in search titles."
+ },
+ {
+  "id": "episode-i-adventures-obi-wan-kenobi",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://www.theforce.net/comics/darkhorse/cp_e1obiwan.asp"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "adding some new scenes along the way",
+    "should_be": "drop the claim: it retells the film from Obi-Wan's point of view without adding new information",
+    "why": "Reviewer says it adds no new information and omits events Obi-Wan did not witness.",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_e1obiwan.asp"
+   }
+  ],
+  "doubt": "Single review; publisher page not opened. 1999 not confirmed on an opened page."
+ },
+ {
+  "id": "heir-to-the-empire-comic-adaptation",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://theslingsandarrows.com/?p=60423"
+  ],
+  "fixes": [],
+  "doubt": "Confirmed: Baron, Vatine, Dark Horse, stylised art. Not found on an opened page: Blanchard, 6 issues, 1995, mainly plot-carrying dialogue, Noghri/Pellaeon look."
+ },
+ {
+  "id": "c-obi-wan-kenobi-comic-adaptation",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.laughingplace.com/w/disney-entertainment/star-wars-obi-wan-kenobi-6-comic-review/",
+   "https://www.starwars.com/news/marvel-star-wars-obi-wan-kenobi"
+  ],
+  "fixes": [],
+  "doubt": "Not checked: no page opened (fetch budget spent); both URLs seen in search results only."
+ },
+ {
+  "id": "return-of-the-jedi-marvel-comic-adaptati",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://classiccomics.org/thread/1039/star-wars-marvel-reviews-confessor?page=62",
+   "https://en.wikipedia.org/wiki/Star_Wars_(1977_comic_book)"
+  ],
+  "fixes": [],
+  "doubt": "Confirmed: Goodwin, Williamson, Garzon, 4 issues, Oct 1983-Jan 1984, compression, a changed line, likely early material. Not found: that Leia's link to Luke is scripted differently (only issue #4 reviewed). That review also credits further artists on #4 (Frenz, Palmer, Yeates and others)."
+ },
+ {
+  "id": "revenge-of-the-sith-comic-adaptation",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.theforce.net/comics/darkhorse/cp_rotstpb.asp"
+  ],
+  "fixes": [],
+  "doubt": "Confirmed: Lane, Wheatley, 4 issues, 2005. Not found: the Qui-Gon/Yoda scene."
+ },
+ {
+  "id": "c-rogue-one-comic-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.comicsbeat.com/the-hallowed-tradition-of-star-wars-comics-adaptations-continues-with-rogue-one-a-star-wars-story/"
+  ],
+  "fixes": [],
+  "doubt": "Pre-release article: confirms novelization material and extra scenes; says nothing on deeper beats for Cassian or Bodhi."
+ },
+ {
+  "id": "c-solo-comic-adaptation",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://www.previewsworld.com/Catalog/FEB190988",
+   "https://marvel.com/comics/collection/73112/solo_a_star_wars_story_adaptation_trade_paperback"
+  ],
+  "fixes": [
+   {
+    "field": "note",
+    "now": "art by Leonard Kirk",
+    "should_be": "art by Will Sliney",
+    "why": "PreviewsWorld listing for the collection of #1-7 names Robbie Thompson (writer) and Will Sliney (artist).",
+    "src": "https://www.previewsworld.com/Catalog/FEB190988"
+   }
+  ],
+  "doubt": "Kirk may have drawn some pages or variant covers (a search title mentions a Kirk variant); check per-issue credits before dropping him. Beckett one-shot in the collection: not found (the listing names only #1-7)."
+ }
+]

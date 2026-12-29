@@ -1,0 +1,301 @@
+[
+ {
+  "id": "a-new-hope-scholastic-junior-novelizatio",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/star_wars_episode_iv:_a_new_hope_(junior_novelization)",
+   "https://www.thebookbag.co.uk/reviews/Star_Wars:_A_New_Hope_Junior_Novel_(Star_Wars_Junior_Novel_1)_by_Ryder_Windham",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "attack-of-the-clones-scholastic-junior-n",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/star_wars_episode_ii:_attack_of_the_clones_(junior_novelization)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "return-of-the-jedi-scholastic-junior-nov",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.bookshare.org/browse/book/1886316",
+   "https://www.hoopladigital.com/ebook/return-of-the-jedi-ryder-windham/11424509"
+  ],
+  "fixes": [],
+  "doubt": "Title, author, Scholastic and 2004 confirmed. No opened page states the Kasdan and Lucas screenplay credit in the synopsis."
+ },
+ {
+  "id": "revenge-of-the-sith-scholastic-junior-no",
+  "verdict": "ok",
+  "new_sources": [
+   "https://youtini.com/book/star-wars-episode-iii-revenge-of-the-sith-2",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "fixes": [],
+  "doubt": "Release April 2, 2005 confirmed (before the film). Youtini says the book leaves out the darkest scenes, including the execution of Order 66, so 'collapse of the Jedi Order' may be covered only partly. Scholastic not stated on an opened page."
+ },
+ {
+  "id": "c-rogue-one-junior-novelization",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.forbeck.com/books/star-wars-rogue-one-junior-novel/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-solo-junior-novelization",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.penguinrandomhouse.com/books/605287/solo-a-star-wars-story-junior-novel-by-joe-schreiber/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.goodreads.com/series/176920-star-wars-junior-novelizations"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-star-wars-rebels-the-rebellion-begins",
+  "verdict": "ok",
+  "new_sources": [
+   "https://penguinrandomhouse.com/books/809203/star-wars-rebels-the-rebellion-begins-by-michael-kogge",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "fixes": [],
+  "doubt": "Publisher page gives Oct 2014 and the plot but does not name the episodes adapted."
+ },
+ {
+  "id": "c-the-bad-batch-junior-novelization",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/star_wars:_the_bad_batch_(junior_novelization)"
+  ],
+  "fixes": [],
+  "doubt": "'French only': the page lists only a French edition; it does not say no other exists."
+ },
+ {
+  "id": "c-the-book-of-boba-fett-junior-novel",
+  "verdict": "ok",
+  "new_sources": [
+   "https://books.disney.com/book/the-book-of-boba-fett-junior-novel/"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "the-clone-wars-junior-novelization",
+  "verdict": "ok",
+  "new_sources": [
+   "https://youtini.com/book/star-wars-the-clone-wars-junior-novel",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "fixes": [],
+  "doubt": "Author, 2008 and film adaptation confirmed. Grosset & Dunlap not stated on an opened page."
+ },
+ {
+  "id": "the-clone-wars-bounty-hunter-boba-fett",
+  "verdict": "ok",
+  "new_sources": [
+   "https://youtini.com/book/the-clone-wars-bounty-hunter-boba-fett",
+   "https://jedi-bibliothek.de/?p=106500"
+  ],
+  "fixes": [],
+  "doubt": "Youtini gives Season 2 episodes 20-22; episode titles not printed there. jedi-bibliothek gives 80 pages."
+ },
+ {
+  "id": "the-clone-wars-darth-maul-shadow-conspir",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.com/news/shining-a-light-on-shadow-conspiracy"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "the-clone-wars-defenders-of-the-republic",
+  "verdict": "ok",
+  "new_sources": [
+   "https://youtini.com/book/the-clone-wars-defenders-of-the-republic",
+   "https://jedi-bibliothek.de/?p=106502"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "the-clone-wars-grievous-attacks",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/the_clone_wars:_grievous_attacks!"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "the-clone-wars-warriors-of-the-deep",
+  "verdict": "ok",
+  "new_sources": [
+   "https://youtini.com/book/the-clone-wars-warriors-of-the-deep",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/warriors-of-the-deep-9780448457277",
+   "https://www.starwars.com/series/clone-wars/water-war-episode-guide"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "the-empire-strikes-back-scholastic-junio",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.thebookbag.co.uk/reviews/Star_Wars:_The_Empire_Strikes_Back_Junior_Novel_(Star_Wars_Junior_Novel_2)_by_Ryder_Windham"
+  ],
+  "fixes": [],
+  "doubt": "Author and 2004 confirmed. Scholastic not stated on an opened page (the review covers the 2017 Egmont reissue)."
+ },
+ {
+  "id": "c-the-force-awakens-junior-novelization",
+  "verdict": "ok",
+  "new_sources": [
+   "https://penguinrandomhouse.com/books/809230/star-wars-the-force-awakens-junior-novel-by-michael-kogge",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "fixes": [],
+  "doubt": "Year: PRH gives ebook on sale Dec 18, 2015 and Goodreads 2015; Wikipedia list says 2016. PRH now shows imprint Random House/Star Wars, note says Disney-Lucasfilm Press."
+ },
+ {
+  "id": "c-the-last-jedi-junior-novelization",
+  "verdict": "ok",
+  "new_sources": [
+   "https://randomhousekids.com/books/730169/star-wars-the-last-jedi-junior-novel-by-michael-kogge/"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-the-mandalorian-junior-novelization",
+  "verdict": "ok",
+  "new_sources": [
+   "https://penguinrandomhouse.com/books/728107/star-wars-the-mandalorian-junior-novel-by-joe-schreiber"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-the-mandalorian-season-2-junior-novel",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.penguinrandomhouse.com/books/728418/the-mandalorian-season-2-junior-novel-by-joe-schreiber/9781368075961"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "the-phantom-menace-scholastic-junior-nov",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.archivum.wiki/article/star_wars:_episode_i_the_phantom_menace_(junior_novelization)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-the-rise-of-skywalker-junior-novelizatio",
+  "verdict": "ok",
+  "new_sources": [
+   "https://randomhousekids.com/books/727865/star-wars-the-rise-of-skywalker-junior-novel-by-michael-kogge/"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-beware-the-power-of-the-dark-side",
+  "verdict": "ok",
+  "new_sources": [
+   "https://bigshinyrobot.com/books/star-wars-return-jedi-beware-power-dark-side/"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-so-you-want-to-be-a-jedi",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.starwars.com/news/empire-at-40-how-adam-gidwitz-reimagined-empire-for-so-you-want-to-be-a-jedi"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-the-princess-the-scoundrel-and-the-farm-",
+  "verdict": "ok",
+  "new_sources": [
+   "https://penguinrandomhouse.com/books/728842/star-wars-a-new-hope-the-princess-the-scoundrel-and-the-farm-boy-by-alexandra-bracken"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "return-of-the-jedi-the-original-radio-dr",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "star-wars-the-original-radio-drama",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+  ],
+  "fixes": [],
+  "doubt": "NPR produced the 1981 broadcast; HighBridge released it on tape and CD."
+ },
+ {
+  "id": "the-empire-strikes-back-the-original-rad",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-a-new-hope-read-along-storybook-and-cd",
+  "verdict": "ok",
+  "new_sources": [
+   "https://youtini.com/book/a-new-hope-read-along-storybook",
+   "https://search.schlowlibrary.org/Record/413068"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-attack-of-the-clones-read-along-storyboo",
+  "verdict": "ok",
+  "new_sources": [
+   "https://search.schlowlibrary.org/Record/413066",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "fixes": [],
+  "doubt": "Schaefer (adaptor) and 2017 confirmed. 'Early 2017' not confirmed. Wikipedia credits Lucasfilm Book Group."
+ },
+ {
+  "id": "episode-i-the-phantom-menace-read-along-",
+  "verdict": "ok",
+  "new_sources": [
+   "https://goodreads.com/book/show/12016696"
+  ],
+  "fixes": [],
+  "doubt": "Goodreads lists Rhino Records as editor/author for the 1999 Micro Machines edition; no writer credited."
+ }
+]

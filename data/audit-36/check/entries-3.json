@@ -1,0 +1,320 @@
+[
+ {
+  "id": "a-new-hope-manga-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(manga)"
+  ],
+  "fixes": [],
+  "doubt": "Wikipedia's infobox says 2 volumes, its breakdown 4."
+ },
+ {
+  "id": "c-guardians-of-the-whills-manga-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.simonandschuster.ca/books/Star-Wars-Guardians-of-the-Whills/Subaru/Star-Wars-Guardian-of-the-Whills/9781974719327"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-jedi-fallen-order-manga-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.penguinrandomhouse.com/books/833265/star-wars-jedi-fallen-order-the-manga-vol-1-by-mangado-and-sideranch/",
+   "https://jedi-bibliothek.de/?p=241423"
+  ],
+  "fixes": [],
+  "doubt": "US vol. 1 is dated January 26, 2027 and Panini UK's vol. 2 May 2026. '3 volumes so far' seen only in search titles (volume 3, December 2026). No opened page says it condenses puzzles and combat."
+ },
+ {
+  "id": "c-leia-princess-of-alderaan-manga-adaptati",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.animenewsnetwork.com/news/2020-05-14/yen-press-licenses-star-wars-leia-princess-of-alderaan-star-wars-rebels-manga/.159543"
+  ],
+  "fixes": [],
+  "doubt": "LINE Manga, Haruichi and the synopsis confirmed. ANN reported an indefinite hiatus. Yen 2019-2022 and 2 volumes not confirmed on an opened page (LINE launch was 2019)."
+ },
+ {
+  "id": "c-lost-stars-manga-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.animenewsnetwork.com/encyclopedia/manga.php?id=20548"
+  ],
+  "fixes": [],
+  "doubt": "LINE serialisation began 2017; listed volume release dates run 2018-2019, so '2017-2019' is only right if it counts the serialisation."
+ },
+ {
+  "id": "return-of-the-jedi-manga-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(manga)"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "c-star-wars-rebels-manga-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://myanimelist.net/manga/128167/Star_Wars__Hanransha-tachi",
+   "https://www.thriftbooks.com/w/star-wars---3_mitsuru-aoki/38555718/",
+   "https://www.animenewsnetwork.com/news/2020-05-14/yen-press-licenses-star-wars-leia-princess-of-alderaan-star-wars-rebels-manga/.159543"
+  ],
+  "fixes": [],
+  "doubt": "Artist name: sources disagree. ANN (and B&N search title) say Akira Aoki; MyAnimeList says Mitsuru Aoki; ThriftBooks vol. 3 lists both. No fix made."
+ },
+ {
+  "id": "c-star-wars-visions-the-manga-anthology",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.animenewsnetwork.com/encyclopedia/manga.php?id=29722",
+   "https://viz.com/blog/posts/the-hit-star-wars-anime-turned-manga"
+  ],
+  "fixes": [],
+  "doubt": "Artists and Big Gangan confirmed; VIZ release May 2024. Bookseller search titles expand Haruichi to 'Haruichi Furudate'; ANN and VIZ print only 'Haruichi'."
+ },
+ {
+  "id": "the-empire-strikes-back-manga-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(manga)"
+  ],
+  "fixes": [],
+  "doubt": "Wikipedia gives 1998 only; note says 1998-1999."
+ },
+ {
+  "id": "c-the-legends-of-luke-skywalker-manga-adap",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.animenewsnetwork.com/review/the-legends-of-luke-skywalker/the-manga/.155754",
+   "https://www.viz.com/read/manga/star-wars-the-legends-of-luke-skywalker-manga/product/6189/digital"
+  ],
+  "fixes": [],
+  "doubt": "Four stories, no framing device, artists and VIZ January 2020 confirmed. No opened page gives the novel's count of six."
+ },
+ {
+  "id": "c-the-mandalorian-the-manga",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.penguinrandomhouse.com/books/833212/the-mandalorian-season-one-the-manga-vol-4-by-adapted-by-yusuke-osawa/"
+  ],
+  "fixes": [],
+  "doubt": "Osawa, vol. 4 (final) on February 9, 2027 confirmed. PRH titles it 'The Mandalorian: Season One (The Manga)'. Square Enix 2022-2024, VIZ and the Sorgan/Tatooine detail not checked."
+ },
+ {
+  "id": "the-phantom-menace-manga-adaptation",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(manga)"
+  ],
+  "fixes": [],
+  "doubt": "Wikipedia is inconsistent on year (1999/2000) and volume count (1/2); its breakdown lists 2."
+ },
+ {
+  "id": "c-thrawn-the-manga",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.penguinrandomhouse.com/books/833207/star-wars-thrawn-the-manga-vol-1-by-adapted-by-man-tsang/",
+   "https://vulkk.com/2026/09/23/star-wars-thrawn-the-manga-vol-1-review/"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "star-wars-manga-black",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.youtini.com/book/star-wars-manga-black"
+  ],
+  "fixes": [],
+  "doubt": "Youtini confirms Tokyopop and says Daniel Wallace called the stories non-canon, but dates it October 1, 2006 (note: 2005) and says it came out in Japan and the UK. Contents and artists not checked."
+ },
+ {
+  "id": "star-wars-manga-silver",
+  "verdict": "ok",
+  "new_sources": [
+   "https://myanimelist.net/manga/20948"
+  ],
+  "fixes": [],
+  "doubt": "Five stories and December 2005 confirmed. Non-canon remark not checked for this volume."
+ },
+ {
+  "id": "han-solo-at-stars-end-newspaper-strip",
+  "verdict": "ok",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/The_Han_Solo_Adventures"
+  ],
+  "fixes": [],
+  "doubt": "Writer, artist, 1980-1981 and 1997 three-issue reissue confirmed (reissue was colorized). Removal of repeated logos and recaps not confirmed."
+ },
+ {
+  "id": "best-birthday-ever-star-wars-tales",
+  "verdict": "ok",
+  "new_sources": [
+   "https://starwars.fandom.com/wiki/Best_Birthday_Ever",
+   "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+  ],
+  "fixes": [],
+  "doubt": "Fandom page gives issue and plot, no credits; Wikipedia lists Parkhill/Mason as a non-canon story in #16 without its title. The synopsis stops before the ending."
+ },
+ {
+  "id": "failing-up-with-jar-jar-binks-star-wars-",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.marvel.com/comics/issue/53998/star_wars_tales_1999_20",
+   "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+  ],
+  "fixes": [],
+  "doubt": "Bagge satire of Senator Jar Jar in #20 confirmed. Title and specifics (tax vote, emissary, re-election, higher office) not found on an opened page."
+ },
+ {
+  "id": "fett-club-star-wars-tales",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.theforce.net/comics/darkhorse/cp_tales24.asp"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "george-r-binks-star-wars-tales",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.marvel.com/comics/issue/53998/star_wars_tales_1999_20"
+  ],
+  "fixes": [],
+  "doubt": "'Magic father' wording not found; Marvel says long-suffering father."
+ },
+ {
+  "id": "hunger-pains-star-wars-tales",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.enemyofpeanuts.com/2010/08/19/star-wars-tales-is-amazing/",
+   "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+  ],
+  "fixes": [],
+  "doubt": "Jim Campbell wampa short in #20 confirmed. Title and plot not found on an opened page."
+ },
+ {
+  "id": "into-the-great-unknown-star-wars-tales",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.syfy.com/syfy-wire/that-time-indiana-jones-met-han-solo-in-the-strangest-star-wars-story-ever"
+  ],
+  "fixes": [],
+  "doubt": ""
+ },
+ {
+  "id": "kessel-run-star-wars-tales",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+  ],
+  "fixes": [],
+  "doubt": "Wikipedia lists a non-canon Gilbert Austin story in #16 but no title or plot."
+ },
+ {
+  "id": "lil-maul-in-hate-leads-to-lollipops-star",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://www.theforce.net/comics/darkhorse/cp_tales09.asp"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "Cartoon gag strip: a young Maul breaks out of a juvenile home and causes chaos around the city while chasing a lollipop, catching Senator Palpatine's eye.",
+    "should_be": "Cartoon gag strip: Lil' Maul escapes a home for rowdy boys and goes off in search of a lollipop.",
+    "why": "Gives away the ending: the four-page story ends with Palpatine taking over Maul's education.",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_tales09.asp"
+   }
+  ],
+  "doubt": ""
+ },
+ {
+  "id": "luke-skywalker-detective-star-wars-tales",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://www.jedipedia.net/wiki/Luke_Skywalker_%E2%80%93_Detective",
+   "https://www.ossus.pl/biblioteka/Luke_Skywalker:_Detective"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "Teenage Luke accepts a speeder race challenge, then has to investigate with Obi-Wan's help when his boastful rival turns up headless on race morning.",
+    "should_be": "Teenage Luke accepts a speeder race challenge, but when his boastful rival turns up dead on race morning, Luke is accused and turns to Ben Kenobi.",
+    "why": "Jedipedia: the rival lies dead, apparently strangled with his own scarf; no mention of decapitation. Luke is accused of the murder.",
+    "src": "https://www.jedipedia.net/wiki/Luke_Skywalker_%E2%80%93_Detective"
+   }
+  ],
+  "doubt": "Only jedipedia describes the body; no page seen supports 'headless'."
+ },
+ {
+  "id": "melvin-fett-star-wars-tales",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.marvel.com/comics/issue/53998/star_wars_tales_1999_20",
+   "https://youtini.com/book/star-wars-tales-20"
+  ],
+  "fixes": [],
+  "doubt": "Kochalka, #20 and Melvin trying to assassinate a Jar Jar sippy cup confirmed. Tatooine, the bounty and the Jawa mix-up not found."
+ },
+ {
+  "id": "nobody-s-perfect-star-wars-tales",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+  ],
+  "fixes": [],
+  "doubt": "Wikipedia lists a one-page Bagge story in #20 but no title or plot."
+ },
+ {
+  "id": "problem-solvers-star-wars-tales",
+  "verdict": "not_found",
+  "new_sources": [
+   "https://www.enemyofpeanuts.com/2010/08/19/star-wars-tales-is-amazing/",
+   "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+  ],
+  "fixes": [],
+  "doubt": "Eliopoulos story with Han, Leia, C-3PO and Ewoks in #20 confirmed; title and plot not. Wikipedia dates that story 6 ABY, which conflicts with 'Months after Endor'."
+ },
+ {
+  "id": "resurrection-star-wars-tales",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.theforce.net/comics/darkhorse/cp_tales09.asp"
+  ],
+  "fixes": [],
+  "doubt": "TheForce.Net calls the plotters 'Dark Side acolytes', not prophets."
+ },
+ {
+  "id": "skippy-the-jedi-droid-star-wars-tales",
+  "verdict": "wrong",
+  "new_sources": [
+   "https://www.theforce.net/comics/darkhorse/cp_tales01.asp",
+   "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsTales"
+  ],
+  "fixes": [
+   {
+    "field": "synopsis",
+    "now": "A Force-sensitive astromech on Tatooine learns that Luke's destiny depends on R2-D2, and gives himself up so that the right droid gets bought.",
+    "should_be": "A Force-sensitive astromech on Tatooine learns that Luke's destiny depends on R2-D2 being the droid that gets bought.",
+    "why": "Gives away the ending: the story's climax is Skippy sacrificing himself.",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_tales01.asp"
+   }
+  ],
+  "doubt": ""
+ },
+ {
+  "id": "the-emperor-s-court-star-wars-tales",
+  "verdict": "ok",
+  "new_sources": [
+   "https://www.darkhorse.com/comics/11-900/star-wars-tales-14/",
+   "https://www.marvel.com/comics/issue/53992/star_wars_tales_1999_14",
+   "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+  ],
+  "fixes": [],
+  "doubt": "Judge Palpatine not confirmed on an opened page."
+ }
+]

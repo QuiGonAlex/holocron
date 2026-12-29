@@ -2280,7 +2280,8 @@
         var d=document.createElement("div");d.className="versline";d.innerHTML='<b>'+label+'</b>';
         list.forEach(function(id){var e=EVERY[id],v=itemById(id)||(e&&e.it);if(!v)return;
           var c=document.createElement("span");c.className="chip";
-          c.textContent=v.t+(v.form&&list.length<=6&&v.t.toLowerCase().indexOf(v.form.toLowerCase())<0?" · "+v.form:"")+
+          var twin=!v.form&&list.some(function(o){return o!==id&&EVERY[o]&&EVERY[o].it.t===v.t;});
+          c.textContent=v.t+(twin?" · "+(v.k==="tv"?"TV series":v.k):"")+(v.form&&list.length<=6&&v.t.toLowerCase().indexOf(v.form.toLowerCase())<0?" · "+v.form:"")+
             (e&&e.ed!==activeKey?" ("+editionByKey(e.ed).label+")":"");
           c.addEventListener("click",function(x){x.stopPropagation();gotoEntry(id);});d.appendChild(c);});
         syn.appendChild(d);};

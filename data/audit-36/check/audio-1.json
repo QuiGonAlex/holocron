@@ -1,0 +1,242 @@
+[
+ {
+  "id": "jedi-emergency",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked (no page for audio formats opened in this run)."
+ },
+ {
+  "id": "trouble-on-tatooine",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked (no page for audio formats opened in this run)."
+ },
+ {
+  "id": "search-for-the-lost-jedi",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked (no page for audio formats opened in this run)."
+ },
+ {
+  "id": "the-ghostling-children",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked (no page for audio formats opened in this run)."
+ },
+ {
+  "id": "episode-i-journal-queen-amidala",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked (no page for audio formats opened in this run)."
+ },
+ {
+  "id": "the-cavern-of-screaming-skulls",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked (no page for audio formats opened in this run)."
+ },
+ {
+  "id": "the-shape-shifter-strikes",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked (no page for audio formats opened in this run)."
+ },
+ {
+  "id": "the-clone-wars-junior-novelization",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked. Lead Apple id1459483200 (unopened) may be the Traviss adult novel."
+ },
+ {
+  "id": "the-clone-wars-bounty-hunter-boba-fett",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked (no page for audio formats opened in this run)."
+ },
+ {
+  "id": "the-clone-wars-darth-maul-shadow-conspir",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked (no page for audio formats opened in this run)."
+ },
+ {
+  "id": "journey-across-planet-x",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked (no page for audio formats opened in this run)."
+ },
+ {
+  "id": "star-wars-journal-captive-to-evil",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked (no page for audio formats opened in this run)."
+ },
+ {
+  "id": "a-new-hope-scholastic-junior-novelizatio",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked (no page for audio formats opened in this run)."
+ },
+ {
+  "id": "the-empire-strikes-back-step-up-movie-ad",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked (no page for audio formats opened in this run)."
+ },
+ {
+  "id": "return-of-the-jedi-junior-novel",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "",
+  "evidence": "not_found: not checked."
+ },
+ {
+  "id": "c-the-high-republic-mission-to-disaster",
+  "status": "orig",
+  "narrator": "Keylor Leigh",
+  "length": "5h 6m",
+  "url": "https://www.audiobooks.com/audiobook/star-wars-the-high-republic-mission-to-disaster/614771",
+  "evidence": "Page: narrator Keylor Leigh, 5 hours 6 minutes, Unabridged."
+ },
+ {
+  "id": "c-william-shakespeare-s-the-phantom-of-men",
+  "status": "none",
+  "narrator": "",
+  "length": "",
+  "url": "https://simonandschuster.com.au/books/William-Shakespeares-The-Phantom-of-Menace-Star-Wars-Part-the-First/Ian-Doescher/9798886639780",
+  "evidence": "Distributor page for the Insight Editions reissue lists hardcover and trade paperback, no audio. Audible series page https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E shows 'Not available on Audible.com'."
+ },
+ {
+  "id": "c-the-skywalker-saga",
+  "status": "none",
+  "narrator": "",
+  "length": "",
+  "url": "https://books.disney.com/?p=21451",
+  "evidence": "Publisher page lists one format, Print. Control: Disney's page https://books.disney.com/?p=26654 does list audio ('E-Book & Audio') when it exists."
+ },
+ {
+  "id": "c-ezra-s-gamble",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "https://penguinrandomhouse.com/books/809226/star-wars-rebels-ezras-gamble-by-ryder-windham",
+  "evidence": "PRH page lists Ebook only, no audio; but it also omits the print edition, so it is not a full format list."
+ },
+ {
+  "id": "c-star-wars-rebels-the-rebellion-begins",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "https://penguinrandomhouse.com/books/809203/star-wars-rebels-the-rebellion-begins-by-michael-kogge",
+  "evidence": "PRH page lists Ebook only, no audio; but it also omits the print edition, so it is not a full format list."
+ },
+ {
+  "id": "c-smuggler-s-run",
+  "status": "orig",
+  "narrator": "Marc Thompson",
+  "length": "",
+  "url": "https://www.overdrive.com/media/2163532/smugglers-run",
+  "evidence": "OverDrive: Audiobook, Greg Rucka, narrator Marc Thompson, edition Unabridged."
+ },
+ {
+  "id": "c-moving-target",
+  "status": "orig",
+  "narrator": "January LaVoy",
+  "length": "3h",
+  "url": "https://www.overdrive.com/media/2163531/moving-target",
+  "evidence": "OverDrive: Audiobook, edition Unabridged. Narrator and length from https://www.everand.com/audiobook/278308438/Moving-Target-A-Princess-Leia-Adventure-Journey-to-Star-Wars-The-Force-Awakens"
+ },
+ {
+  "id": "c-forces-of-destiny-the-leia-chronicles",
+  "status": "orig",
+  "narrator": "January LaVoy",
+  "length": "1h 49m",
+  "url": "https://www.overdrive.com/media/3911705/the-leia-chronicles-the-rey-chronicles",
+  "evidence": "Only as a combined set, The Leia Chronicles / The Rey Chronicles: Unabridged, January LaVoy. Length (whole set) from https://penguinrandomhouse.com/books/815763/star-wars-forces-of-destiny-the-leia-chronicles-and-the-rey-chronicles-by-emma-carlson-berne"
+ },
+ {
+  "id": "c-william-shakespeare-s-the-jedi-doth-retu",
+  "status": "orig",
+  "narrator": "Daniel Davis, Jonathan Davis, Ian Doescher, Jeff Gurner, January LaVoy, Marc Thompson",
+  "length": "3h 33m",
+  "url": "https://books.apple.com/us/audiobook/william-shakespeares-the-jedi-doth-return-unabridged/id1418861198",
+  "evidence": "Apple Books: Unabridged, Random House Audio, 2014."
+ },
+ {
+  "id": "c-the-mandalorian-junior-novelization",
+  "status": "none",
+  "narrator": "",
+  "length": "",
+  "url": "https://starwars.fandom.com/wiki/The_Mandalorian_Junior_Novel_(audiobook)",
+  "evidence": "Wiki (stored copy) says no English-language audiobook has been made; only German, Portuguese, Spanish. PRH page https://www.penguinrandomhouse.com/books/728107/star-wars-the-mandalorian-junior-novel-by-joe-schreiber lists paperback and ebook only. English only; fan wiki."
+ },
+ {
+  "id": "c-william-shakespeare-s-star-wars-ahsoka-s",
+  "status": "none",
+  "narrator": "",
+  "length": "",
+  "url": "https://insighteditions.com/products/william-shakespeares-star-wars-ahsoka-s-tale",
+  "evidence": "Publisher page lists Hardcover only, no audiobook mentioned; publication date 2026-10-20. As of now."
+ },
+ {
+  "id": "c-cobalt-squadron",
+  "status": "orig",
+  "narrator": "Kelly Marie Tran",
+  "length": "4h 46m",
+  "url": "https://books.apple.com/us/audiobook/star-wars-the-last-jedi-cobalt-squadron-unabridged/id1418910946",
+  "evidence": "Apple Books: Unabridged, Listening Library."
+ },
+ {
+  "id": "c-the-force-awakens-finn-s-story",
+  "status": "unsettled",
+  "narrator": "",
+  "length": "",
+  "url": "https://www.penguinrandomhouse.com/books/809462/star-wars-finns-story-by-jesse-j-holland-illustrated-by-brian-rood",
+  "evidence": "PRH page lists Ebook only, no audio; but it also omits the print edition, so it is not a full format list."
+ },
+ {
+  "id": "c-myths-fables",
+  "status": "orig",
+  "narrator": "James Monroe Iglehart",
+  "length": "2h 52m",
+  "url": "https://books.apple.com/ca/audiobook/star-wars-myths-fables-unabridged/id1475673373",
+  "evidence": "Apple Books: Unabridged, Listening Library."
+ },
+ {
+  "id": "c-william-shakespeare-s-the-merry-rise-of-",
+  "status": "none",
+  "narrator": "",
+  "length": "",
+  "url": "https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E",
+  "evidence": "Audible series list has 8 titles and leaves this one out. A July 2026 fan petition also names it as having no audiobook: https://www.change.org/p/complete-the-william-shakespeare-s-star-wars-audiobook-series"
+ }
+]
