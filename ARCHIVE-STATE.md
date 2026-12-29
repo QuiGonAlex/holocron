@@ -15,7 +15,8 @@ without flagging it.
 with the full history, and the site is served by GitHub Pages from `main`.
 Push after every commit: the remote is now the best copy. A clone-tested
 bundle from `npm run package` and the `claude/backup/*` mirrors in this
-Project are the fallbacks (a bundle that only ever existed in one chat
+Project are the fallbacks; the mirrors stay at `53b7557` (691 entries), for the
+reason `claude/RECOVERY.md` gives (a bundle that only ever existed in one chat
 session dies with that chat, which is how the audit-22 history was lost);
 `claude/RECOVERY.md` is the procedure. **History before
 2026-09-01 is gone** — the tree was rebuilt from mirrors and re-rooted; the
@@ -52,8 +53,9 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
 Edit sources only · rewrite data files by slicing at `window.SWXXX = ` and
 re-serializing with `JSON.stringify(obj, null, 1)` · `npm test` green ·
 `node scripts/verify.js` green · commit each coherent unit (`git commit -F
-file`, never backticks in heredocs) · **pack and mirror after the commit,
-never before** · `npm run package` and hand Alex the bundle.
+file`, never backticks in heredocs) · **push after
+every commit** · `npm run package` and hand Alex the bundle · update the state
+doc, `RECOVERY.md` and `STATE.json` in the Project last.
 
 ## Start every session
 

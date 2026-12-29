@@ -7,13 +7,17 @@ them.** In November 2026 the repo had to be rebuilt from the Project, and the
 backups turned out to stop at audit-24 (2026-09-08). Any work done after that
 date and not backed up was lost. So every working session ends the same way:
 
-1. commit,
-2. pack and update every `claude/backup/*` doc and `claude/STATE.json` in the
-   Project (after the commit, never before),
-3. hand Alex the zip or bundle.
+1. commit and **push to GitHub**, which has been the best copy since 2026-11-30,
+2. hand Alex the bundle (`npm run package`),
+3. update `claude/STATE.json`, `claude/RECOVERY.md` and the state doc in the
+   Project (after the commit, never before).
 
-A session that skips step 2 has, as far as the next session is concerned, not
-happened.
+**`claude/backup/*` is a snapshot of commit `53b7557` (2026-12-26, 691 entries),
+not of the current archive.** Since 2026-12-28 the Project tool uploads a file
+only after the session has read all of it, and the set is about 3.6 MB, more
+than one session can read. The set was left whole on purpose: a newer
+`paths.js` beside an older `data.js` would not pass the tests. Update all of
+it or none of it, and change this paragraph when you do.
 
 ## Where the best copy is
 
@@ -29,7 +33,8 @@ happened.
        git clone sw-archive-<date>-<sha>.bundle sw-legends
        cd sw-legends && npm run build && npm test
 
-2. Otherwise, the **Project backups** below. These hold files, not history.
+2. Otherwise, the **Project backups** below. These hold files, not history, and
+   they are older: 691 entries against 897 on GitHub.
 
 The container has been reclaimed at least nine times. Each time the repo
 silently rolls back to an earlier snapshot. **Run this first, every session,
@@ -53,7 +58,9 @@ upload must be backed up, not re-derived.
 
 ## What is backed up, and what it is for
 
-Counts as of 2026-12-28.
+Counts are of the current archive (2026-12-28), as on GitHub. The snapshot is
+older and holds less: a catalogue of 691 (454 + 237), a shelf of 230, and 20
+paths with 195 stops.
 
 | Project doc | What it is |
 |---|---|
@@ -69,7 +76,7 @@ Counts as of 2026-12-28.
 | `claude/backup/systems.json` | The parsed official Star Systems index, 6,757 rows. Needed to rebuild the atlas. |
 | `claude/backup/map-transcription.json` | 690 names read off the DK poster. Also needed, or every `mapok` flag is lost. |
 | `claude/backup/forthcoming.json`, `weak-claims.json` | Upcoming releases to catalogue; the weak-claims list. |
-| `claude/STATE.json` | The fingerprint `session-check.js` compares against. |
+| `claude/STATE.json` | The fingerprint `session-check.js` compares against. This one is current. |
 
 **Not backed up, by design:** the icons (`icon-180/192/512.png`) are binary.
 `python3 scripts/make-icons.py` regenerates them. `sw-legends.html` is a build
