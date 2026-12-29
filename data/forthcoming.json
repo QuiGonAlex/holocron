@@ -6,13 +6,15 @@
   "status": "forthcoming",
   "k": "novel",
   "cont": "canon",
-  "note": "Adult novel, post-Return of the Jedi: Luke and Leia train on Ajan Kloss, then a mission to Coruscant confronting their birth parents' legacies. Likely The New Republic era (~4-5 ABY) - confirm on publication. Date reconfirmed 2026-11-30 (Penguin UK, starwars.com); Wikipedia's list gives 4 ABY. AUDIT-34 (2026-12-26): Date unchanged (youtini, vulkk).",
+  "note": "Adult novel, post-Return of the Jedi: Luke and Leia train on Ajan Kloss, then a mission to Coruscant confronting their birth parents' legacies. Likely The New Republic era (~4-5 ABY) - confirm on publication. Date reconfirmed 2026-11-30 (Penguin UK, starwars.com); Wikipedia's list gives 4 ABY. AUDIT-34 (2026-12-26): Date unchanged (youtini, vulkk). AUDIT-35 (2026-12-28): After Return of the Jedi; Ajan Kloss, then Coruscant (year 4 ABY from https://starwarsbooks.info/canon-bby-aby-timeline/). year 4 ABY.",
   "srcs": [
    "https://spacewizardbooks.substack.com/p/all-the-new-star-wars-books-revealed",
    "https://www.penguin.co.uk/books/486051/star-wars-twin-crossroads-by-revis-beth/9781804968666",
    "https://youtini.com/release-schedule",
-   "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/"
-  ]
+   "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
+   "https://www.penguinrandomhouse.com/books/568093/star-wars-twin-crossroads-by-random-house-worlds/"
+  ],
+  "publisher": "Random House Worlds"
  },
  {
   "t": "Star Wars: Smugglers & Scoundrels",
@@ -56,16 +58,18 @@
   "status": "forthcoming",
   "k": "comic",
   "cont": "canon",
-  "note": "Marvel, announced for 20 January 2027. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. AUDIT-34 (2026-12-26): Date unchanged. Five-issue miniseries, art by Andrea Di Vito, set during Ahsoka season 1 as Ezra escapes the Chimaera. No year stated.",
+  "note": "Marvel, announced for 20 January 2027. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. AUDIT-34 (2026-12-26): Date unchanged. Five-issue miniseries, art by Andrea Di Vito, set during Ahsoka season 1 as Ezra escapes the Chimaera. No year stated. AUDIT-35 (2026-12-28): During Ahsoka Season 1: Ezra's flight from Peridea aboard the Chimaera; no year stated. Five issues; #2 on sale 24 Feb 2027. Date from https://www.starwars.com/news/star-wars-best-of-2026.",
   "srcs": [
    "https://www.laughingplace.com/disney-entertainment/everything-announced-lucasfilm-publishing-sdcc-2026/",
    "https://www.comicsbeat.com/sdcc-26-every-star-wars-book-announced-by-lucasfilm-publishing/",
    "https://youtini.com/release-schedule",
    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
    "https://www.sweetyhigh.com/read/new-star-wars-announcements-nycc-2026",
-   "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html"
+   "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html",
+   "https://www.comicsbeat.com/marvel-january-2027-solicitations/"
   ],
-  "author": "Rodney Barnes"
+  "author": "Dave Filoni and Rodney Barnes",
+  "publisher": "Marvel"
  },
  {
   "t": "Princess of the Rebellion",
@@ -74,55 +78,64 @@
   "status": "forthcoming",
   "k": "novel",
   "cont": "canon",
-  "note": "Claudia Gray novel announced for 4 May 2027. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. AUDIT-34 (2026-12-26): Date unchanged. Young adult, set between A New Hope and The Empire Strikes Back (Geek Twins). No year stated.",
+  "note": "Claudia Gray novel announced for 4 May 2027. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. AUDIT-34 (2026-12-26): Date unchanged. Young adult, set between A New Hope and The Empire Strikes Back (Geek Twins). No year stated. AUDIT-35 (2026-12-28): Young adult; Leia, after the Death Star's destruction, as the Rebellion leaves Yavin IV (0 ABY: https://jedi-bibliothek.de/2026/10/nycc-lucasfilm-publishing-panel-2026/ and https://starwarsbooks.info/canon-bby-aby-timeline/). year 0 ABY.",
   "srcs": [
    "https://www.laughingplace.com/disney-entertainment/everything-announced-lucasfilm-publishing-sdcc-2026/",
    "https://www.comicsbeat.com/sdcc-26-every-star-wars-book-announced-by-lucasfilm-publishing/",
    "https://youtini.com/release-schedule",
    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
-   "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html"
-  ]
+   "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html",
+   "https://www.starwars.com/news/star-wars-best-of-2026"
+  ],
+  "publisher": "Delacorte Press"
  },
  {
   "t": "From the Ashes",
   "due": "2027-08-10",
-  "status": "forthcoming; release date CONFLICTS (8 Jun 2027 sweetyhigh / 10 Aug 2027 earlier sweep / February 2028 vulkk, 22 Dec 2026)",
+  "status": "forthcoming; date CONFLICTS: 8 Jun 2027 (laughingplace NYCC), 20 Jul 2027 (Penguin UK), 10 Aug 2027 (vulkk NYCC, youtini, jedi-bibliothek), Feb 2028 (vulkk 22 Dec)",
   "k": "novel",
   "cont": "canon",
-  "note": "Announced for 10 August 2027. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. Confirm author and format. AUDIT-34 (2026-12-26): Reign of the Empire series, Random House Worlds. No publisher page confirms any of the three dates.",
+  "note": "Announced for 10 August 2027. Found by the audit-30 release sweep (2026-11-30) from announcement and preview articles; the date has not been confirmed as shipped and no catalogue fields are researched yet. Confirm author and format. AUDIT-34 (2026-12-26): Reign of the Empire series, Random House Worlds. No publisher page confirms any of the three dates. AUDIT-35 (2026-12-28): Nearly two decades into the Empire; Yavin 4 base. Year: 1 BBY (jedi-bibliothek) vs 2-0 BBY (starwarsbooks.info). due left at 10 Aug; full title Star Wars: Reign of the Empire: From the Ashes. Final book of the trilogy..",
   "srcs": [
    "https://www.laughingplace.com/disney-entertainment/everything-announced-lucasfilm-publishing-sdcc-2026/",
    "https://www.comicsbeat.com/sdcc-26-every-star-wars-book-announced-by-lucasfilm-publishing/",
    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
    "https://www.sweetyhigh.com/read/new-star-wars-announcements-nycc-2026",
-   "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html"
+   "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html",
+   "https://www.penguin.co.uk/books/486053/star-wars-from-the-ashes-by-wilde-fran/9781804966136"
   ],
-  "author": "Fran Wilde"
+  "author": "Fran Wilde",
+  "publisher": "Random House Worlds (US); Del Rey/Penguin (UK)"
  },
  {
   "t": "Ahsoka (Season 2)",
   "due": "2027-01-20",
   "status": "forthcoming",
   "k": "tv",
-  "note": "Audit-34. Season 1 is catalogued as \"Ahsoka\"; on release, extend that entry instead of adding a second row. No year stated.",
+  "note": "Audit-34. Season 1 is catalogued as \"Ahsoka\"; on release, extend that entry instead of adding a second row. No year stated. AUDIT-35 (2026-12-28): Follows Season 1; no year stated.",
   "srcs": [
    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
-   "https://www.sweetyhigh.com/read/new-star-wars-announcements-nycc-2026"
+   "https://www.sweetyhigh.com/read/new-star-wars-announcements-nycc-2026",
+   "https://www.starwars.com/news/star-wars-best-of-2026"
   ],
-  "cont": "canon"
+  "cont": "canon",
+  "author": "Dave Filoni (creator)",
+  "publisher": "Disney+"
  },
  {
   "t": "Star Wars: Starfighter",
   "due": "2027-05-28",
   "status": "forthcoming",
   "k": "film",
-  "note": "Audit-34. Film directed by Shawn Levy. Wikipedia's book list gives c. 40 ABY, after this archive's last canon era (Rise of the First Order, 28-35 ABY), so it needs a new era: a decision for Alex.",
+  "note": "Audit-34. Film directed by Shawn Levy. Wikipedia's book list gives c. 40 ABY, after this archive's last canon era (Rise of the First Order, 28-35 ABY), so it needs a new era: a decision for Alex. AUDIT-35 (2026-12-28): After The Rise of Skywalker; c. 40 ABY per Wikipedia book list.",
   "srcs": [
    "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
    "https://youtini.com/release-schedule"
   ],
-  "cont": "canon"
+  "cont": "canon",
+  "author": "Shawn Levy (director)",
+  "publisher": "Lucasfilm"
  },
  {
   "t": "Starfighter (novelization)",
@@ -130,37 +143,29 @@
   "due": "2027-06-22",
   "status": "forthcoming",
   "k": "novel",
-  "note": "Audit-34. Same era question as the film.",
+  "note": "Audit-34. Same era question as the film. AUDIT-35 (2026-12-28): Adapts the film with added scenes; no year stated for the book. Listed as Starfighter: Expanded Novelization / Expanded Edition. Publisher from https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/.",
   "srcs": [
    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
    "https://www.sweetyhigh.com/read/new-star-wars-announcements-nycc-2026",
-   "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html"
+   "https://thegeektwins.com/2026/10/a-staggering-number-of-new-star-wars-books-hit-2027.html",
+   "https://jedi-bibliothek.de/2026/10/nycc-lucasfilm-publishing-panel-2026/"
   ],
-  "cont": "canon"
+  "cont": "canon",
+  "publisher": "Random House Worlds"
  },
  {
   "t": "Tales from the Outer Rim: The Legend of Beggar's Canyon",
-  "author": "Greg Pak",
+  "author": "Greg Pak (writer), Brent Schoonover (art)",
   "due": "2027-03-09",
   "status": "forthcoming",
   "k": "comic",
-  "note": "Audit-34. Graphic novel, seen only on youtini's schedule; publisher and canon status unconfirmed.",
+  "note": "Audit-34. Graphic novel, seen only on youtini's schedule; publisher and canon status unconfirmed. AUDIT-35 (2026-12-28): Young Luke explores Beggar's Canyon on Tatooine with Biggs; no year stated. Publisher now confirmed. Ages 7-12, 120 pages..",
   "srcs": [
-   "https://youtini.com/release-schedule"
+   "https://youtini.com/release-schedule",
+   "https://www.simonandschuster.com/books/Star-Wars-Tales-From-The-Outer-Rim-The-Legend-of-Beggars-Canyon/Greg-Pak/Star-Wars-Tales-From-The-Outer-Rim/9781545835296"
   ],
-  "cont": "canon"
- },
- {
-  "t": "Empire Ascendant",
-  "author": "Charles Soule, Greg Pak, Ethan Sacks and Simon Spurrier",
-  "status": "PUBLISHED December 2019; in-universe year NOT established",
-  "k": "comic",
   "cont": "canon",
-  "note": "Audit-34. Marvel one-shot, 56 pages, closing the 2015 Star Wars series. The only date found is \"Pre-3 ABY\" (Wikipedia comics list), which is not a year. No plot text was reached either.",
-  "srcs": [
-   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
-   "https://en.wikipedia.org/wiki/Star_Wars_(Marvel_Comics)"
-  ]
+  "publisher": "Papercutz (Mad Cave)"
  },
  {
   "t": "Rebel Assault II: The Hidden Empire",
@@ -175,43 +180,6 @@
   ]
  },
  {
-  "t": "Emergency in Escape Pod Four",
-  "author": "Science-themed chapter book by Jude Watson and K. D. Burkett (1999)",
-  "status": "PUBLISHED; in-universe year NOT established",
-  "k": "novel",
-  "cont": "legends",
-  "note": "Audit-34. No source states a year. Synopsis ready: Twelve-year-old Rebel Stuart Zissu and the droid 4B-X join R2-D2 and C-3PO on a secret mission, and after a stormtrooper attack must use science to land a runaway escape pod.",
-  "srcs": [
-   "https://en.wikipedia.org/wiki/Star_Wars:_Science_Adventures",
-   "https://www.risingshadow.net/book/21326-emergency-in-escape-pod-four"
-  ]
- },
- {
-  "t": "Journey Across Planet X",
-  "author": "Science-themed chapter book by Jude Watson and K. D. Burkett (1999)",
-  "status": "PUBLISHED; in-universe year NOT established",
-  "k": "novel",
-  "cont": "legends",
-  "note": "Audit-34. No source states a year. Synopsis ready: Stranded on an unknown world with four seasons in each day, Stuart Zissu, 4B-X, R2-D2 and C-3PO must cross forest, water and air, relying on science to reach their one chance of rescue.",
-  "srcs": [
-   "https://en.wikipedia.org/wiki/Star_Wars:_Science_Adventures",
-   "https://www.thriftbooks.com/w/journey-across-planet-x-star-wars-science-adventures-book-2_jude-watson_kd-burkett/552537/"
-  ]
- },
- {
-  "t": "The High Republic: Starlight Stories",
-  "author": "Anthology (Titan Comics, 2022)",
-  "status": "PUBLISHED; in-universe year NOT established",
-  "k": "novel",
-  "cont": "canon",
-  "note": "Audit-34. No source states a year. Synopsis ready: Short High Republic fiction by Charles Soule, Cavan Scott and Justina Ireland, gathered in one Titan volume under the Star Wars Insider banner.",
-  "srcs": [
-   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-   "https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
-   "https://penguinrandomhouse.ca/books/714671/star-wars-insider-the-high-republic-starlight-stories-by-written-by-charles-soule/9781787738652"
-  ]
- },
- {
   "t": "Stories of Jedi and Sith",
   "author": "Anthology (Disney Lucasfilm Press, June 2022), ten authors",
   "status": "PUBLISHED; in-universe year NOT established",
@@ -223,73 +191,619 @@
   ]
  },
  {
-  "t": "Hyperspace Stories",
-  "author": "Dark Horse series, issues #1–12 plus an annual, August 2022 to December 2023, by Cecil Castellucci, Amanda Deibert, Michael Moreci",
+  "t": "Smugglers and Scoundrels: The Black Sun Eclipse",
+  "author": "Adam Lance Garcia (writer), Liana Kangas (art)",
+  "publisher": "Mad Cave / Papercutz",
+  "due": "2027-11-24",
+  "status": "forthcoming (announced; date from one German site)",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. Han and Chewbacca against Black Sun, two years after Solo. Year 8 BBY",
+  "srcs": [
+   "https://jedi-bibliothek.de/datenbank/ausgabe/the-black-sun-eclipse/"
+  ]
+ },
+ {
+  "t": "Star Wars Valentine's Day Special (exact title not confirmed)",
+  "author": "Arianna Irwin, Chris Robinson, Gabriel Valentin, Dan Abdo, Jason Patterson and others",
+  "publisher": "Papercutz",
+  "status": "forthcoming (announced for 2027-02, no day given)",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. Anthology across eras, incl. Han and Leia's first date",
+  "srcs": [
+   "https://jedi-bibliothek.de/2026/10/nycc-comics-mad-cave/"
+  ]
+ },
+ {
+  "t": "Star Wars: X-Wing Academy",
+  "author": "Scott Peterson and Joshua Pruett (writers), Craig Rousseau (art)",
+  "publisher": "Mad Cave",
+  "status": "forthcoming (announced for 2027, no day given)",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. ",
+  "srcs": [
+   "https://www.laughingplace.com/disney-entertainment/mad-cave-star-wars-comic-panel-sdcc-2026/"
+  ]
+ },
+ {
+  "t": "The Mandalorian and Grogu: Nightmare on Nevarro",
+  "author": "Delilah S. Dawson",
+  "publisher": "Mad Cave",
+  "status": "forthcoming (announced; no date)",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. Nevarro (title)",
+  "srcs": [
+   "https://www.laughingplace.com/disney-entertainment/mad-cave-star-wars-comic-panel-sdcc-2026/"
+  ]
+ },
+ {
+  "t": "Star Wars: A New Hope - Triple Take",
+  "author": "Kim Shearer and Chas! Pangburn",
+  "publisher": "Mad Cave",
+  "due": "2027-04-27",
+  "status": "forthcoming; date conflicts: 27 Apr (youtini) vs May 2027 (laughingplace SDCC)",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. Retelling of A New Hope from Luke, Leia and Han",
+  "srcs": [
+   "https://youtini.com/release-schedule"
+  ]
+ },
+ {
+  "t": "Star Wars/Marvel: Hope Assembles",
+  "author": "Kevin Smith (writer), David Marquez (art)",
+  "publisher": "Marvel",
+  "due": "2027-01-13",
+  "status": "forthcoming (announced)",
+  "k": "comic",
+  "note": "Audit-35. #2 date conflicts: 12 Feb (youtini), 17 Feb (bleedingcool), 9 Mar (jedi-bibliothek). One solicit text says five issues.. unknown: crossover, canon status not stated",
+  "srcs": [
+   "https://www.starwars.com/news/star-wars-best-of-2026"
+  ]
+ },
+ {
+  "t": "Starfighter: The Rock Pirate of Kaneen",
+  "author": "Marc Guggenheim",
+  "publisher": "Marvel",
+  "status": "forthcoming (announced; no date)",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. Prequel to Starfighter; no year",
+  "srcs": [
+   "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/"
+  ]
+ },
+ {
+  "t": "Starfighter: Risk and Reward",
+  "author": "Geoff Smith (spelling Geof elsewhere)",
+  "publisher": "Random House",
+  "due": "2027-04-20",
+  "status": "forthcoming (announced; children's tie-in)",
+  "k": "novel",
+  "cont": "canon",
+  "note": "Audit-35. Starfighter tie-in; no year. Date for Risk and Reward from youtini.",
+  "srcs": [
+   "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/"
+  ]
+ },
+ {
+  "t": "Starfighter: Rumble with the Rock Pirate",
+  "author": "Geof Smith",
+  "publisher": "Golden Books",
+  "due": "2027-04-20",
+  "status": "forthcoming (announced; children's tie-in)",
+  "k": "novel",
+  "cont": "canon",
+  "note": "Audit-35. Starfighter tie-in; no year. Date for Risk and Reward from youtini.",
+  "srcs": [
+   "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/"
+  ]
+ },
+ {
+  "t": "Starfighter: Rock Pirate Adventures",
+  "author": "Geof Smith",
+  "publisher": "Random House",
+  "due": "2027-04-20",
+  "status": "forthcoming (announced; children's tie-in)",
+  "k": "novel",
+  "cont": "canon",
+  "note": "Audit-35. Starfighter tie-in; no year. Date for Risk and Reward from youtini.",
+  "srcs": [
+   "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/"
+  ]
+ },
+ {
+  "t": "Starfighter: Outer Rim Outcasts",
+  "author": "Emeli Juhlin",
+  "publisher": "Random House",
+  "due": "2027-04-20",
+  "status": "forthcoming (announced; children's tie-in)",
+  "k": "novel",
+  "cont": "canon",
+  "note": "Audit-35. Starfighter tie-in; no year. Date for Risk and Reward from youtini.",
+  "srcs": [
+   "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/"
+  ]
+ },
+ {
+  "t": "Starfighter: The Deluxe Junior Novelization",
+  "due": "2027-09-07",
+  "status": "forthcoming (announced; year of the 7 Sept date not stated, 2027 assumed)",
+  "k": "novel",
+  "cont": "canon",
+  "note": "Audit-35. ",
+  "srcs": [
+   "https://jedi-bibliothek.de/2026/10/nycc-lucasfilm-publishing-panel-2026/"
+  ]
+ },
+ {
+  "t": "Maul – Shadow Lord (Season 2)",
+  "publisher": "Disney+",
+  "status": "forthcoming (announced for 2027, no day given)",
+  "k": "tv",
+  "cont": "canon",
+  "note": "Audit-35. Between The Clone Wars and Rebels (vulkk 22 Dec). Extend the existing entry on release.",
+  "srcs": [
+   "https://www.starwars.com/news/star-wars-best-of-2026"
+  ]
+ },
+ {
+  "t": "Star Wars: The Book of Boba Fett (Marvel comic)",
+  "author": "Rodney Barnes (writer), Will Sliney (art)",
+  "publisher": "Marvel",
+  "status": "running since 9 Sept 2026; #7 scheduled 9 Dec 2026 (youtini), shipping not confirmed",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. Adaptation of the Disney+ series",
+  "srcs": [
+   "https://www.laughingplace.com/disney-entertainment/everything-announced-lucasfilm-publishing-sdcc-2026/"
+  ]
+ },
+ {
+  "t": "Star Wars Jedi: Fallen Order: The Manga, Vol. 1",
+  "author": "Mangado & Sideranch",
+  "due": "2027-01-26",
+  "status": "forthcoming; adaptation of the game",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. Vol. 2 listed 8 Jun 2027.",
+  "srcs": [
+   "https://youtini.com/release-schedule"
+  ]
+ },
+ {
+  "t": "Rogue One: Cassian Andor",
   "status": "PUBLISHED; in-universe year NOT established",
   "k": "comic",
   "cont": "canon",
-  "note": "Audit-34. No source states a year. Synopsis ready: Dark Horse's all-ages anthology comic, telling a separate story in each issue, with tales drawn from across the whole span of the saga.",
+  "note": "Audit-35. Marvel one-shot, 6 May 2026; Benjamin Percy, art Luke Ross Synopsis ready: Cassian, a rebel agent, goes to the Ring of Kafrene, where he must race against stormtroopers and bounty hunters in the run-up to Rogue One.",
   "srcs": [
-   "https://starwars.archivum.wiki/article/Star_Wars:_Hyperspace_Stories",
+   "https://www.laughingplace.com/disney-entertainment/rogue-one-10th-anniversary-marvel-comics-series",
+   "https://www.marvel.com/comics/issue/133301/star_wars_rogue_one_-_cassian_andor_1_2026_1",
+   "https://youtini.com/article/comic-review-rogue-one---cassian-andor-one-shot"
+  ]
+ },
+ {
+  "t": "Rogue One: Jyn Erso",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. Marvel one-shot, 3 Jun 2026; Ethan Sacks, art Ramon Rosanas Synopsis ready: Held on Wobani under the name Liana Hallik, Jyn Erso is asked to help with an escape and must get past Imperial security while keeping a frightened young prisoner alive.",
+  "srcs": [
+   "https://www.laughingplace.com/disney-entertainment/rogue-one-10th-anniversary-marvel-comics-series",
+   "https://mynockmanor.com/star-wars-comics-june-2026-solicitations/"
+  ]
+ },
+ {
+  "t": "Rogue One: Saw Gerrera",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. Marvel one-shot, July 2026; Marc Bernardin, art Gabriel Guzman Synopsis ready: Saw Gerrera takes on a dangerous mission into Imperial territory to retrieve vital information, in one of Marvel's Rogue One tenth anniversary one-shots.",
+  "srcs": [
+   "https://www.laughingplace.com/disney-entertainment/rogue-one-10th-anniversary-marvel-comics-series",
+   "https://bleedingcool.com/comics/star-wars-rogue-one-one-shots-from-marvel-comics-in-2026"
+  ]
+ },
+ {
+  "t": "Life Day",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. Marvel one-shot, 2021, four stories; Cavan Scott, Justina Ireland, Jody Houser, Steve Orlando, art Ivan Fiorelli and others Synopsis ready: Four festive tales in one Marvel issue; in one, Life Day is the last thing on Han Solo's mind when he and Chewbacca find themselves outgunned and under fire.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.starwars.com/news/marvel-star-wars-life-day-announce"
+  ]
+ },
+ {
+  "t": "Darth Vader: Black, White & Red",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. Marvel anthology miniseries, 4 issues, from 26 Apr 2023; Jason Aaron, Peach Momoko, Torunn Grønbekk and others Synopsis ready: An anthology of intense battles and terrifying pursuits: tales of terror set at different points in the brutal history of Darth Vader, told in black, white and red.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://marvel.com/articles/comics/star-wars-darth-vader-black-white-red-anthology-series"
+  ]
+ },
+ {
+  "t": "A New Legacy",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. Marvel anniversary one-shot, 2025, marking 10 years of Marvel's Star Wars comics Synopsis ready: Three anniversary stories revisit Marvel's creations: Aphra and Sana plan a heist on Alderaan, Kreel's stormtroopers face their fate, and Vader deals with Aphra.",
+  "srcs": [
+   "https://www.space.com/entertainment/star-wars-a-new-legacy-celebrates-10-years-of-star-wars-comics-under-the-marvel-empire",
+   "https://www.marvel.com/articles/comics/star-wars-a-new-legacy-1-marvel-comics-history"
+  ]
+ },
+ {
+  "t": "Star Wars Adventures: The Clone Wars – Battle Tales",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. IDW miniseries, 5 issues, from May 2020 Synopsis ready: Pinned down in battle, Commander Cody, Captain Rex and other clone troopers pass the time by swapping war stories about figures of the Clone Wars.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://icv2.com/articles/news/view/45019/idw-swaps-war-stories-in-the-clone-wars-battle-tales"
+  ]
+ },
+ {
+  "t": "The Phantom Menace 25th Anniversary Special",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. Marvel one-shot, 2024 Synopsis ready: New stories about Anakin Skywalker's early days and inner life, set before, after and between the scenes of The Phantom Menace.",
+  "srcs": [
+   "https://marvel.com/comics/issue/112942/star_wars_phantom_menace_25th_anniversary_special_2024_1",
+   "https://www.starwars.com/news/marvel-star-wars-the-phantom-menace"
+  ]
+ },
+ {
+  "t": "Forces of Destiny (comic)",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "comic",
+  "cont": "canon",
+  "note": "Audit-35. IDW, 5 issues, Jan 2018 Synopsis ready: Five issues tied to the animated shorts, each following different heroines: Leia, Rey, Hera, Padmé with Ahsoka, and Rose with her sister Paige.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://starwars.com/news/nycc-2017-star-wars-forces-of-destiny-comic-coming-from-idw"
+  ]
+ },
+ {
+  "t": "The High Republic: Tales of Enlightenment",
+  "status": "PUBLISHED; in-universe year 382–377 BBY, no plot source reached",
+  "k": "novel",
+  "cont": "canon",
+  "note": "Audit-35. Star Wars Insider collection, Titan Comics, Apr 2024: six stories by George Mann, one new (Missing Pieces)",
+  "srcs": [
+   "https://penguinrandomhouse.ca/books/739016/star-wars-insider-the-high-republic-tales-of-enlightenment-by-written-by-george-mann",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://youtini.com/timelines/canon/high-republic"
+  ]
+ },
+ {
+  "t": "The High Republic: Survivors of the Stormwall",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "novel",
+  "cont": "canon",
+  "note": "Audit-35. Anthology of Phase III short stories from Star Wars Insider, 2026 (exact date not found); contributors include Lydia Kang and Alyssa Wong Synopsis ready: The Longbeam Aurie is lost in the Occlusion Zone after the Stormwall splits the galaxy, while a Jedi Padawan searches for a way through the barrier.",
+  "srcs": [
+   "https://spacewizardbooks.substack.com/p/star-wars-books-for-the-rest-of-2026",
+   "https://penguinrandomhouse.com/books/838964/star-wars-insider-the-high-republic-survivors-of-the-stormwall-trade-edition-by-written-by-lydia-kang"
+  ]
+ },
+ {
+  "t": "Star Wars Insider: The Fiction Collection, Volume 2",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "novel",
+  "cont": "canon",
+  "note": "Audit-35. Titan hardcover of twenty Insider stories; publication date not found. John Jackson Miller, Paul S. Kemp, Alexander Freed, Jason Fry, Timothy Zahn, James S.A. Corey, Delilah S. Dawson, Mur Lafferty and others Synopsis ready: Twenty Insider stories from both Legends and current canon, running from the Battle of Endor to Jakku, with Hondo Ohnaka, Lando, Asajj Ventress and Leia.",
+  "srcs": [
+   "https://penguinrandomhouse.com/books/678858/star-wars-insider-fiction-collection-vol-2-by-written-by-titan"
+  ]
+ },
+ {
+  "t": "Star Wars: Commander",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "game",
+  "cont": "canon",
+  "note": "Audit-35. Mobile strategy game, iOS first then Android and Windows; Disney Interactive, 2014 Synopsis ready: A mobile strategy game with an original storyline in the Galactic Civil War: players command a base and decide whether the Empire or the Rebellion wins the war.",
+  "srcs": [
+   "https://www.starwars.com/news/crush-the-rebellion-or-restore-freedom-in-star-wars-commander",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ]
+ },
+ {
+  "t": "Star Wars: Uprising (mobile game)",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "game",
+  "cont": "canon",
+  "note": "Audit-35. Mobile RPG, Android and iOS, Kabam / Disney Interactive, 10 September 2015; servers closed 17 November 2016 Synopsis ready: Imperial Governor Adelhard locks down the Anoat Sector and denies the deaths of Vader and the Emperor, while smugglers, crime lords, nobles and cartels rise against him.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Uprising"
+  ]
+ },
+ {
+  "t": "Trials on Tatooine",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "game",
+  "cont": "canon",
+  "note": "Audit-35. VR experience, ILMxLAB; announced on starwars.com 15 March 2016 (release date not confirmed) Synopsis ready: In this VR experience the player is a Padawan heading to Tatooine at a time when Luke Skywalker, after defeating Vader and the Emperor, looks to rebuild the Jedi Order.",
+  "srcs": [
+   "https://starwars.com/news/step-inside-star-wars-talking-trials-on-tatooine-with-ilmxlabs-rob-bredow"
+  ]
+ },
+ {
+  "t": "Star Wars: Secrets of the Empire",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "game",
+  "cont": "canon",
+  "note": "Audit-35. Location-based VR attraction, The VOID and ILMxLAB, trailer and details 11 October 2017; no longer available Synopsis ready: A team of four, working for the budding rebellion, goes to Mustafar disguised as stormtroopers to recover Imperial intelligence, with K-2SO alongside.",
+  "srcs": [
+   "https://www.starwars.com/news/ilmxlab-the-void-star-wars-secrets-of-the-empire-trailer-and-details-revealed",
+   "https://www.ilm.com/immersive/"
+  ]
+ },
+ {
+  "t": "Star Wars: Beyond Victory – A Mixed Reality Playset",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "game",
+  "cont": "canon",
+  "note": "Audit-35. Mixed-reality game for Meta Quest 3/3S, ILM, October 2025 Synopsis ready: Up-and-coming podracer Volo Bolus, grieving their friend Pyya and with a failing garage, is drawn into Sebulba's crew, with Sebulba as a dark mentor.",
+  "srcs": [
+   "https://www.starwars.com/news/beyond-victory-launch-feature",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games",
+   "https://www.ilm.com/immersive/"
+  ]
+ },
+ {
+  "t": "Star Wars: Visions Presents – The Ninth Jedi",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "tv",
+  "cont": "canon",
+  "note": "Audit-35. Anime series, 8 episodes, Disney+ and Hulu, 5 August 2026; Production I.G, directed by Shunsuke Tada, written by Mitsuyasu Sakai Synopsis ready: Lah Kara keeps training under Margrave Juro, then sets out with him and a small fellowship to save her father, Lah Zhima, after Jedi Hunters capture him.",
+  "srcs": [
+   "https://www.disneyplus.com/explore/articles/star-wars-visions-presents-the-ninth-jedi",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_television_series"
+  ]
+ },
+ {
+  "t": "The Maverick Moon",
+  "status": "PUBLISHED; in-universe year 1979, no plot source reached",
+  "k": "novel",
+  "cont": "legends",
+  "note": "Audit-35. Children's storybook, Random House, March 12, 1979. Author: Eleanor Ehrhardt (uncredited in book); illustrator Walter Wright. Youtini places it at 1 ABY. Synopsis ready: After the Death Star, Luke is at a space pilots' academy when he and Leia find a moon knocked from orbit, which he sets out to destroy before it collides.",
+  "srcs": [
+   "https://starwars.com/news/6-vintage-star-wars-picture-books",
+   "https://youtini.com/media/the-maverick-moon"
+  ]
+ },
+ {
+  "t": "The Mystery of the Rebellious Robot",
+  "status": "PUBLISHED; in-universe year 1979, no plot source reached",
+  "k": "novel",
+  "cont": "legends",
+  "note": "Audit-35. Children's storybook, Random House, 1979. Author: Eleanor Ehrhardt; illustrator Mark Corcoran. Synopsis ready: R2-D2 goes haywire and seizes the Millennium Falcon as machines fail across Tatooine; the Jawas are blamed for a scheme that Chewbacca helps to foil.",
+  "srcs": [
+   "https://starwars.com/news/6-vintage-star-wars-picture-books",
+   "https://www.theforce.net/timetales/misc/arcana/arcana-1979.asp"
+  ]
+ },
+ {
+  "t": "Pirates from Beyond the Sea",
+  "status": "PUBLISHED; in-universe year 2000, no plot source reached",
+  "k": "novel",
+  "cont": "legends",
+  "note": "Audit-35. Junior novel, Scholastic, 2000. Author: Ryder Windham. Synopsis ready: Space pirates attack a place that is sacred to the Gungans, in a junior Episode I adventure published by Scholastic.",
+  "srcs": [
+   "https://gamebooks.org/Series/328/Show",
+   "https://www.goodreads.com/series/54323-star-wars-episode-i-adventures"
+  ]
+ },
+ {
+  "t": "The Bongo Rally",
+  "status": "PUBLISHED; in-universe year 2000, no plot source reached",
+  "k": "novel",
+  "cont": "legends",
+  "note": "Audit-35. Junior novel, Scholastic, 2000. Author: Ryder Windham. Synopsis ready: The festival arena outside the Gungan city of Otoh Gunga comes under attack, in a junior Episode I adventure from Scholastic.",
+  "srcs": [
+   "https://gamebooks.org/Series/328/Show",
+   "https://www.goodreads.com/series/54323-star-wars-episode-i-adventures"
+  ]
+ },
+ {
+  "t": "How the Ewoks Saved the Trees: An Old Ewok Legend",
+  "status": "PUBLISHED; in-universe year 1984, no plot source reached",
+  "k": "novel",
+  "cont": "legends",
+  "note": "Audit-35. Children's Ewok storybook, 1984. Author: James Howe. Illustrator Walter Velez. Synopsis ready: Wicket and Kneesaa are having an adventure in the woods when they happen upon a pair of Phlogs, in a storybook told as an old Ewok legend.",
+  "srcs": [
+   "https://thriftbooks.com/series/star-wars-ewok-adventures/203989",
+   "https://starwars.com/news/6-vintage-star-wars-picture-books"
+  ]
+ },
+ {
+  "t": "Boba Fett: Salvage",
+  "status": "PUBLISHED; in-universe year 0 ABY, no plot source reached",
+  "k": "comic",
+  "cont": "legends",
+  "note": "Audit-35. Short comic, Wizard magazine, December 1997; John Wagner, art Carlos Ezquerra",
+  "srcs": [
+   "https://youtini.com/media/boba-fett-salvage"
+  ]
+ },
+ {
+  "t": "This Crumb for Hire",
+  "status": "PUBLISHED; in-universe year 1 BBY, no plot source reached",
+  "k": "comic",
+  "cont": "legends",
+  "note": "Audit-35. Short comic in A Decade of Dark Horse #2, Dark Horse, 1 August 1996; Ryder Windham, art Allen Nunis",
+  "srcs": [
+   "https://youtini.com/media/this-crumb-for-hire",
    "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
   ]
  },
  {
-  "t": "The Bad Batch: Ghost Agents",
-  "author": "Dark Horse Hyperspace Stories miniseries, February to June 2025",
-  "status": "PUBLISHED; in-universe year NOT established",
+  "t": "Heart of Fire",
+  "status": "PUBLISHED; in-universe year 30 BBY, no plot source reached",
   "k": "comic",
-  "cont": "canon",
-  "note": "Audit-34. No source states a year. No plot text found either.",
+  "cont": "legends",
+  "note": "Audit-35. Comic strip in Dark Horse Extra #35-37, May-July 2001; John Ostrander",
   "srcs": [
-   "https://starwars.archivum.wiki/article/Star_Wars:_Hyperspace_Stories"
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/products/16-016/star-wars-omnibus-menace-revealed/"
   ]
  },
  {
-  "t": "Hyperspace Stories: Codebreaker",
-  "author": "Dark Horse Hyperspace Stories miniseries (2025), four issues, by Ethan Sacks and Marc Yarza",
-  "status": "PUBLISHED; in-universe year NOT established",
+  "t": "Aurra's Song",
+  "status": "PUBLISHED; in-universe year 36 BBY, no plot source reached",
   "k": "comic",
-  "cont": "canon",
-  "note": "Audit-34. No source states a year. Synopsis ready: Poe Dameron and BB-8 are up against their nemesis, the Banshee of Bestine, in a pilot's adventure that comes down to a dogfight.",
+  "cont": "legends",
+  "note": "Audit-35. Short comic in Dark Horse Presents Annual 2000, June 2000; Dean Motter",
   "srcs": [
-   "https://starwars.archivum.wiki/article/Star_Wars:_Hyperspace_Stories",
-   "https://www.fanthatracks.com/news/literature-art/dark-horse-september-2025-solicitations-codebreaker-tides-of-terror-and-nightlands/"
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/datenbank/werk/aurras-song/"
   ]
  },
  {
-  "t": "Hyperspace Stories: Tides of Terror",
-  "author": "Dark Horse Hyperspace Stories miniseries (2025), by George Mann, art by Luis Morocco and Le Beau Underwood",
-  "status": "PUBLISHED; in-universe year NOT established",
+  "t": "Luke Skywalker's Walkabout",
+  "status": "PUBLISHED; in-universe year 5 BBY, no plot source reached",
   "k": "comic",
-  "cont": "canon",
-  "note": "Audit-34. No source states a year. Synopsis ready: After an explosion at Axil Research Station, Jedi Master Kit Fisto and his Padawan Nahdar Vebb try to evacuate people as it floods and giant beasts lurk below.",
+  "cont": "legends",
+  "note": "Audit-35. Short comic in Dark Horse Presents Annual 1999, August 1999; Phill Norwood",
   "srcs": [
-   "https://www.fanthatracks.com/news/literature-art/dark-horse-september-2025-solicitations-codebreaker-tides-of-terror-and-nightlands/"
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
   ]
  },
  {
-  "t": "Hyperspace Stories: Qui-Gon Jinn",
-  "author": "Dark Horse original graphic novel, 80 pages, by George Mann, art by Andrea Mutti and Gigi Baldassini",
+  "t": "Star Wars: Visionaries",
   "status": "PUBLISHED; in-universe year NOT established",
   "k": "comic",
-  "cont": "canon",
-  "note": "Audit-34. No source states a year. Synopsis ready: Three moments from Qui-Gon Jinn's life: as a Padawan on Jedha, as a Jedi Knight on Cerosha, and as a Jedi Master inside an ancient wrecked spaceship.",
+  "cont": "legends",
+  "note": "Audit-35. Anthology graphic novel, Dark Horse, 16 March 2005; Lucasfilm and ILM concept artists including Warren Fu and Derek Thompson Synopsis ready: Short Star Wars stories written and drawn by Lucasfilm and ILM concept artists, each exploring a different corner of the saga ahead of Revenge of the Sith.",
   "srcs": [
-   "https://aiptcomics.com/2023/10/23/star-wars-dark-horse-2024/",
-   "https://starwars.archivum.wiki/article/Star_Wars:_Hyperspace_Stories"
+   "https://darkhorse.com/Books/10-463/Star-Wars-Visionaries-TPB"
   ]
  },
  {
-  "t": "Hyperspace Stories: Grievous",
-  "author": "Dark Horse original graphic novel by Michael Moreci, art by Caio Filipe; 17 March 2026",
+  "t": "Marvel UK original stories (Star Wars Weekly and The Empire Strikes Back Monthly)",
   "status": "PUBLISHED; in-universe year NOT established",
   "k": "comic",
-  "cont": "canon",
-  "note": "Audit-34. No source states a year. Synopsis ready: Early in the Clone Wars, Jedi Knight Cardiff Baye answers a distress call from the planet Katou and finds General Grievous hunting the locals.",
+  "cont": "legends",
+  "note": "Audit-35. Marvel UK comic strips, 1979-1980s; e.g. The Way of the Wookiee (1979), Death Masque, Dark Knight's Devilry, Blind Fury, Rust Never Sleeps, The Pandora Effect, Tilotny Throws a Shape; Archie Goodwin, Chris Claremont, Alan Moore and others Synopsis ready: British-only strips: Han and Chewie rescue captured Wookiees, Luke and Leia face Vader over a time-altering weapon, and Leia meets godlike beings.",
   "srcs": [
-   "https://mynockmanor.com/review-hyperspace-stories-grievous/",
-   "https://www.laughingplace.com/disney-entertainment/star-wars-everything-coming-2026-lucasfilm/"
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.jedinews.com/literature/articles/jedi-news-comic-review-star-wars-omnibus-wild-space-vol-1/"
+  ]
+ },
+ {
+  "t": "Star Wars Kids comic stories",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "comic",
+  "cont": "legends",
+  "note": "Audit-35. Comic strips in Scholastic's Star Wars Kids magazine, late 1990s; The Rebel Thief (Ryder Windham), X-Wing Marks the Spot, Imperial Spy, The Gambler's Quest Synopsis ready: Short magazine adventures: Han Solo steals treasure to fund a rebel fleet and pay off Jabba, and Lando has to prove his worth in Jabba's palace.",
+  "srcs": [
+   "https://www.jedinews.com/literature/articles/jedi-news-comic-review-star-wars-omnibus-wild-space-vol-1/"
+  ]
+ },
+ {
+  "t": "X-Wing: Imperial Pursuit",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "game",
+  "cont": "legends",
+  "note": "Audit-35. Expansion to Star Wars: X-Wing, DOS/Mac/Windows, 1993, LucasArts Synopsis ready: The first X-Wing expansion, carrying the Rebel war on past A New Hope on a course that leads toward the base seen as The Empire Strikes Back opens.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games",
+   "https://en.wikipedia.org/wiki/Star_Wars:_X-Wing_(video_game)"
+  ]
+ },
+ {
+  "t": "X-Wing: B-Wing",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "game",
+  "cont": "legends",
+  "note": "Audit-35. Expansion to Star Wars: X-Wing, DOS/Mac/Windows, 1993, LucasArts Synopsis ready: The second X-Wing expansion, which lets the player fly the B-wing and takes the story up to the founding of the Rebel base seen in The Empire Strikes Back.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games",
+   "https://en.wikipedia.org/wiki/Star_Wars:_X-Wing_(video_game)"
+  ]
+ },
+ {
+  "t": "TIE Fighter: Defender of the Empire",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "game",
+  "cont": "legends",
+  "note": "Audit-35. Expansion to TIE Fighter, 1994; adds three battles Synopsis ready: Expansion adding three battles to TIE Fighter; the later campaigns follow Grand Admiral Thrawn’s efforts to stop an Imperial traitor.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_TIE_Fighter"
+  ]
+ },
+ {
+  "t": "X-Wing vs. TIE Fighter: Balance of Power",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "game",
+  "cont": "legends",
+  "note": "Audit-35. Expansion, 1997, Totally Games / LucasArts Synopsis ready: Adds 15-mission Rebel and Imperial campaigns telling both sides of the same events, ending with the Vengeance or a Rebel factory.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_X-Wing_vs._TIE_Fighter",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ]
+ },
+ {
+  "t": "Star Wars Galaxies: Jump to Lightspeed",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "game",
+  "cont": "legends",
+  "note": "Audit-35. MMORPG expansion, Windows, 27 October 2004 Synopsis ready: Space-flight expansion in which players pilot for the Rebels, the Empire or as freelancers, allied with or against Grand Inquisitor Ja'ce Yiaso.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Galaxies",
+   "https://en.wikipedia.org/wiki/Star_Wars_Galaxies:_Jump_to_Lightspeed"
+  ]
+ },
+ {
+  "t": "Star Wars Galaxies: Episode III Rage of the Wookiees",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "game",
+  "cont": "legends",
+  "note": "Audit-35. MMORPG expansion, Windows, 5 May 2005 Synopsis ready: Expansion adding Kashyyyk and its space sector, with new quests, cybernetic limbs and starships; much content is adapted from Revenge of the Sith.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Galaxies"
+  ]
+ },
+ {
+  "t": "Star Wars Galaxies: Trials of Obi-Wan",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "game",
+  "cont": "legends",
+  "note": "Audit-35. MMORPG expansion, Windows, 1 November 2005 Synopsis ready: Expansion adding the planet Mustafar, with content tied to Revenge of the Sith and an appearance by HK-47 from Knights of the Old Republic.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Galaxies"
+  ]
+ },
+ {
+  "t": "The Old Republic: Rise of the Hutt Cartel",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "game",
+  "cont": "legends",
+  "note": "Audit-35. SWTOR expansion, 14 April 2013 Synopsis ready: The Hutt Cartel challenges both the Republic and the Sith Empire for control of the galaxy in a campaign centred on the secretive planet Makeb.",
+  "srcs": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic"
+  ]
+ },
+ {
+  "t": "Republic Commando: Order 66 (mobile game)",
+  "status": "PUBLISHED; in-universe year NOT established",
+  "k": "game",
+  "cont": "legends",
+  "note": "Audit-35. Mobile game, 2005, Magellan Interactive / THQ Wireless Synopsis ready: Sequel to Republic Commando set during Revenge of the Sith: a three-man commando squad fights droids and Jedi, ending inside the Jedi Temple.",
+  "srcs": [
+   "https://ipfs.ssi.eecc.de/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Star_Wars%3A_Republic_Commando%3A_Order_66.html",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
   ]
  }
 ]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "c-the-high-republic-into-the-light",
+  "audio": "orig",
+  "src": "https://books.apple.com/us/audiobook/star-wars-the-high-republic-into-the-light-unabridged/id1811801120?uo=2",
+  "alt": "https://www.penguinrandomhouse.com/books/807186/star-wars-the-high-republic-into-the-light-by-claudia-gray/audio",
+  "note": "Audit-35. Apple Books titles it 'Star Wars: The High Republic: Into the Light (Unabridged)', narrator Amber Lee Connors, April 1, 2025; audit-34 read the publisher page giving the same day as the book."
+ },
+ {
+  "id": "maul-lockdown",
+  "audio": "orig",
+  "src": "https://static.audiobooksnow.com/audiobook/lockdown-star-wars-maul/389608/",
+  "note": "Audit-35. 'Unabridged: 12 hr 14 min', narrator Jonathan Davis, published 01/28/2014. Publisher audio page (audit-34) gives the same day, 12h20m."
+ },
+ {
+  "id": "c-the-high-republic-beware-the-nameless",
+  "audio": "orig",
+  "src": "https://static.audiobooksnow.com/audiobook/star-wars-the-high-republic-beware-the-nameless/10402212/",
+  "note": "Audit-35. 'Unabridged: 6 hr 27 min', narrator Todd Haberkorn, published 10/01/2024 (book: 2024-08-27)."
+ },
+ {
+  "id": "c-the-high-republic-tears-of-the-nameless",
+  "audio": "orig",
+  "src": "https://www.audiobooks.com/audiobook/star-wars-the-high-republic-tears-of-the-nameless/818453",
+  "note": "Audit-35. 'Unabridged Audiobook', narrator Amber Lee Connors, October 15, 2024 (book: 2024-09-24)."
+ },
+ {
+  "id": "c-the-acolyte-the-crystal-crown",
+  "audio": "orig",
+  "src": "https://static.audiobooksnow.com/audiobook/star-wars-the-acolyte-the-crystal-crown/10428776/",
+  "note": "Audit-35. 'Unabridged: 10 hr 23 min', narrator Kristen DiMercurio, published 10/28/2025 (Wikipedia dates the book 2025-07-29, so the audio came later)."
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-escape",
+  "audio": "orig",
+  "src": "https://audible.co.uk/series/The-Star-Wars-Adventures-in-Wild-Space-Series-Audiobooks/B07DNYH76T",
+  "note": "Audit-35. prelude: in the 'Books 1-3' set, unabridged, narrator January LaVoy, released 2018-10-22 (books: 2016). Contents incl. The Escape per https://origin-www.audible.com/pd/Star-Wars-Adventures-in-Wild-Space-Audiobook/B07DPVCQXZ. Reissued 2025-07-15."
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-snare",
+  "audio": "orig",
+  "src": "https://audible.co.uk/series/The-Star-Wars-Adventures-in-Wild-Space-Series-Audiobooks/B07DNYH76T",
+  "note": "Audit-35. book 1: in the 'Books 1-3' set, unabridged, narrator January LaVoy, released 2018-10-22 (books: 2016). Contents incl. The Escape per https://origin-www.audible.com/pd/Star-Wars-Adventures-in-Wild-Space-Audiobook/B07DPVCQXZ. Reissued 2025-07-15."
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-nest",
+  "audio": "orig",
+  "src": "https://audible.co.uk/series/The-Star-Wars-Adventures-in-Wild-Space-Series-Audiobooks/B07DNYH76T",
+  "note": "Audit-35. book 2: in the 'Books 1-3' set, unabridged, narrator January LaVoy, released 2018-10-22 (books: 2016). Contents incl. The Escape per https://origin-www.audible.com/pd/Star-Wars-Adventures-in-Wild-Space-Audiobook/B07DPVCQXZ. Reissued 2025-07-15."
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-steal",
+  "audio": "orig",
+  "src": "https://audible.co.uk/series/The-Star-Wars-Adventures-in-Wild-Space-Series-Audiobooks/B07DNYH76T",
+  "note": "Audit-35. book 3: in the 'Books 1-3' set, unabridged, narrator January LaVoy, released 2018-10-22 (books: 2016). Contents incl. The Escape per https://origin-www.audible.com/pd/Star-Wars-Adventures-in-Wild-Space-Audiobook/B07DPVCQXZ. Reissued 2025-07-15. The set's listings name the third story 'The Heist', not 'The Steal'; counted as book 3 because the set is 'Books 1-3'."
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-dark",
+  "audio": "orig",
+  "src": "https://audible.co.uk/series/The-Star-Wars-Adventures-in-Wild-Space-Series-Audiobooks/B07DNYH76T",
+  "note": "Audit-35. Book 4: in the 'Books 4-6' set, unabridged, narrator January LaVoy, released 2018-10-19; reissued 2025-07-15. Listings name the story 'The Darkness', not 'The Dark'."
+ },
+ {
+  "id": "the-last-jedi-coruscant-nights",
+  "audio": "none",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "alt": "https://www.penguinrandomhouse.com/books/7862/the-last-jedi-star-wars-legends-by-michael-reaves-and-maya-kaathryn-bohnhoff/9780345511409",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; the publisher page lists only mass market paperback and ebook."
+ },
+ {
+  "id": "the-rise-and-fall-of-darth-vader",
+  "audio": "none",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "alt": "https://penguinrandomhouse.com/books/809347/star-wars-the-rise-and-fall-of-darth-vader-by-ryder-windham",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; the publisher's page for the current edition lists only an ebook (2014 reissue), no audio."
+ },
+ {
+  "id": "the-life-and-legend-of-obi-wan-kenobi",
+  "audio": "none",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "alt": "https://www.penguinrandomhouse.com/books/809345/star-wars-life-and-legend-of-obi-wan-kenobi-by-ryder-windham/9781484717837",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; the publisher's page for the current edition lists only an ebook (2014 reissue), no audio."
+ },
+ {
+  "id": "a-new-hope-the-life-of-luke-skywalker",
+  "audio": "none",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "alt": "https://www.penguinrandomhouse.com/books/809346/star-wars-a-new-hope-the-life-of-luke-skywalker-by-ryder-windham/9781484717868",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; the publisher's page for the current edition lists only an ebook (2014 reissue), no audio."
+ },
+ {
+  "id": "the-wrath-of-darth-maul",
+  "audio": "none",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "alt": "https://www.penguinrandomhouse.com/books/809206/star-wars-the-wrath-of-darth-maul-by-ryder-windham/9781484717240",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; the publisher's page for the current edition lists only an ebook (2014 reissue), no audio."
+ },
+ {
+  "id": "galaxies-the-ruins-of-dantooine",
+  "audio": "none",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "alt": "https://www.penguinrandomhouse.com/books/190140/the-ruins-of-dantooine-star-wars-galaxies-legends-by-voronica-whitney-robinson/9780345470669",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; publisher page lists mass market paperback and ebook, no audio (it has an unexplained empty 'Paperback' heading)."
+ },
+ {
+  "id": "breakout-squad",
+  "audio": "none",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "alt": "https://openlibrary.org/works/OL2031492W",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; Open Library's work record has three editions (Puffin, Grosset & Dunlap, Turtleback), none audio."
+ },
+ {
+  "id": "guardians-of-the-chiss-key",
+  "audio": "none",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "alt": "https://openlibrary.org/books/OL26041687M",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; Open Library shows one edition of the work (2012 Grosset & Dunlap paperback), no audio. Weaker second source: a thin record."
+ },
+ {
+  "id": "curse-of-the-black-hole-pirates",
+  "audio": "none",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "alt": "https://fictiondb.com/title/the-curse-of-the-black-hole-pirates~ryder-windham~273124.htm",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; FictionDB lists paperback, library binding and ebook ('Formats: Print / eBook'), no audio."
+ },
+ {
+  "id": "duel-at-shattered-rock",
+  "audio": "none",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "alt": "https://openlibrary.org/works/OL17487151W/Star_Wars_-_Secret_Missions_-_Duel_at_Shattered_Rock",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; Open Library's work record has two editions (Sunbird, Grosset & Dunlap), none labelled audio."
+ },
+ {
+  "id": "c-tales-from-a-galaxy-far-far-away-aliens",
+  "audio": "none",
+  "src": "https://www.fictiondb.com/author/lucasfilm-book-group~tales-from-a-galaxy-far-far-away-aliens~1324481~b.htm",
+  "alt": "https://www.penguinrandomhouse.com/books/809163/star-wars-the-force-awakens-tales-from-a-galaxy-far-far-away-by-landry-quinn-walker-illustrated-by-tyler-scarlet/",
+  "note": "Audit-35. FictionDB lists hardcover, eBook and Kindle only ('Formats: Print / eBook'); the publisher page lists only an ebook, no audio."
+ },
+ {
+  "id": "star-wars-missions",
+  "audio": "unverified",
+  "src": "https://openlibrary.org/works/OL2031521W",
+  "note": "Audit-35. Not settled. A 20-book line needs more than one volume checked for audio; no format catalogue for the line was read within the fetch cap."
+ }
+]

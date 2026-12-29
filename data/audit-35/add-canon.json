@@ -171,7 +171,7 @@
   "n": "Young-reader novel (2017), by Ben Acker and Ben Blacker, illustrated by Annie Wu",
   "series": "Join the Resistance",
   "sn": 1,
-  "st": 2,
+  "st": 3,
   "cont": "canon"
  },
  {
@@ -195,7 +195,7 @@
   "n": "Young-reader novel (2017), by Ben Acker and Ben Blacker, illustrated by Annie Wu",
   "series": "Join the Resistance",
   "sn": 2,
-  "st": 2,
+  "st": 3,
   "cont": "canon"
  },
  {
@@ -578,7 +578,7 @@
   "t": "Galaxy’s Edge: Echoes of the Empire",
   "k": "comic",
   "audio": "na",
-  "era": "The New Republic",
+  "era": "Rise of the First Order",
   "syn": "Luke and Leia return to Batuu on a mission that exposes a relic’s secret and brings an ancient creature out into the open.",
   "worlds": [
    "Batuu"
@@ -699,7 +699,7 @@
  {
   "t": "Star Pilots",
   "k": "ref",
-  "audio": "unverified",
+  "audio": "na",
   "era": "Rise of the First Order",
   "syn": "An in-universe history of the galaxy’s star pilots, narrated by Wedge Antilles after the events of The Rise of Skywalker.",
   "worlds": [],

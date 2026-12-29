@@ -10,9 +10,10 @@
  {
   "id": "a-new-hope-the-life-of-luke-skywalker",
   "t": "A New Hope: The Life of Luke Skywalker",
-  "audio": "unverified",
+  "audio": "none",
   "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. unverified: Disney collection page offers only an e-book, which says nothing about the single volumes. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+  "alt": "https://www.penguinrandomhouse.com/books/809346/star-wars-a-new-hope-the-life-of-luke-skywalker-by-ryder-windham/9781484717868",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; the publisher's page for the current edition lists only an ebook (2014 reissue), no audio."
  },
  {
   "id": "a-new-threat",
@@ -178,9 +179,10 @@
  {
   "id": "breakout-squad",
   "t": "Breakout Squad",
-  "audio": "unverified",
+  "audio": "none",
   "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. unverified: No recording seen. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+  "alt": "https://openlibrary.org/works/OL2031492W",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; Open Library's work record has three editions (Puffin, Grosset & Dunlap, Turtleback), none audio."
  },
  {
   "id": "c-a-crash-of-fate",
@@ -213,23 +215,23 @@
  {
   "id": "c-adventures-in-wild-space-the-dark",
   "t": "Adventures in Wild Space: The Dark",
-  "audio": "unverified",
-  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'."
+  "audio": "orig",
+  "src": "https://audible.co.uk/series/The-Star-Wars-Adventures-in-Wild-Space-Series-Audiobooks/B07DNYH76T",
+  "note": "Audit-35. Book 4: in the 'Books 4-6' set, unabridged, narrator January LaVoy, released 2018-10-19; reissued 2025-07-15. Listings name the story 'The Darkness', not 'The Dark'."
  },
  {
   "id": "c-adventures-in-wild-space-the-escape",
   "t": "Adventures in Wild Space: The Escape",
-  "audio": "unverified",
-  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'."
+  "audio": "orig",
+  "src": "https://audible.co.uk/series/The-Star-Wars-Adventures-in-Wild-Space-Series-Audiobooks/B07DNYH76T",
+  "note": "Audit-35. prelude: in the 'Books 1-3' set, unabridged, narrator January LaVoy, released 2018-10-22 (books: 2016). Contents incl. The Escape per https://origin-www.audible.com/pd/Star-Wars-Adventures-in-Wild-Space-Audiobook/B07DPVCQXZ. Reissued 2025-07-15."
  },
  {
   "id": "c-adventures-in-wild-space-the-nest",
   "t": "Adventures in Wild Space: The Nest",
-  "audio": "unverified",
-  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'."
+  "audio": "orig",
+  "src": "https://audible.co.uk/series/The-Star-Wars-Adventures-in-Wild-Space-Series-Audiobooks/B07DNYH76T",
+  "note": "Audit-35. book 2: in the 'Books 1-3' set, unabridged, narrator January LaVoy, released 2018-10-22 (books: 2016). Contents incl. The Escape per https://origin-www.audible.com/pd/Star-Wars-Adventures-in-Wild-Space-Audiobook/B07DPVCQXZ. Reissued 2025-07-15."
  },
  {
   "id": "c-adventures-in-wild-space-the-rescue",
@@ -241,16 +243,16 @@
  {
   "id": "c-adventures-in-wild-space-the-snare",
   "t": "Adventures in Wild Space: The Snare",
-  "audio": "unverified",
-  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'."
+  "audio": "orig",
+  "src": "https://audible.co.uk/series/The-Star-Wars-Adventures-in-Wild-Space-Series-Audiobooks/B07DNYH76T",
+  "note": "Audit-35. book 1: in the 'Books 1-3' set, unabridged, narrator January LaVoy, released 2018-10-22 (books: 2016). Contents incl. The Escape per https://origin-www.audible.com/pd/Star-Wars-Adventures-in-Wild-Space-Audiobook/B07DPVCQXZ. Reissued 2025-07-15."
  },
  {
   "id": "c-adventures-in-wild-space-the-steal",
   "t": "Adventures in Wild Space: The Steal",
-  "audio": "unverified",
-  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. Unverified. Wikipedia's book list marks an audiobook as existing; the only unabridged-edition pages read are 2025 Listening Library omnibuses, not a release alongside the book, and they do not say 'unabridged'."
+  "audio": "orig",
+  "src": "https://audible.co.uk/series/The-Star-Wars-Adventures-in-Wild-Space-Series-Audiobooks/B07DNYH76T",
+  "note": "Audit-35. book 3: in the 'Books 1-3' set, unabridged, narrator January LaVoy, released 2018-10-22 (books: 2016). Contents incl. The Escape per https://origin-www.audible.com/pd/Star-Wars-Adventures-in-Wild-Space-Audiobook/B07DPVCQXZ. Reissued 2025-07-15. The set's listings name the third story 'The Heist', not 'The Steal'; counted as book 3 because the set is 'Books 1-3'."
  },
  {
   "id": "c-aftermath",
@@ -316,6 +318,13 @@
   "note": "Random House Audio, Jonathan Davis, 2015-11-03 (same day as the Del Rey hardcover), format_type=unabridged, 837 min, ASIN B011PVWSGQ. Audible catalogue API author query for Alexander Freed returns his complete catalogue (total_results 6) and every entry is unabridged; Twilight Company appears once with no abridged edition. Inherited claim was orig; it survives."
  },
  {
+  "id": "c-before-the-awakening",
+  "t": "Before the Awakening",
+  "audio": "unverified",
+  "src": "https://www.penguinrandomhouse.com/books/768408/star-wars-the-force-awakens-before-the-awakening-by-greg-rucka-illustrated-by-phil-noto/",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
   "id": "c-black-spire",
   "t": "Galaxy’s Edge: Black Spire",
   "audio": "orig",
@@ -358,6 +367,13 @@
   "note": "Random House Audio, Jonathan Davis, 2016-11-15 (same day as the Del Rey hardcover), format_type=unabridged, 675 min, ASIN B01J6GNS9I. Audible catalogue API author query for James Luceno returns his complete Star Wars catalogue (11 products) and Catalyst appears once, unabridged, with no abridged edition. Inherited claim was orig; it survives."
  },
  {
+  "id": "c-cobalt-squadron",
+  "t": "Cobalt Squadron",
+  "audio": "unverified",
+  "src": "https://www.penguinrandomhouse.com/books/730080/",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
   "id": "c-convergence",
   "t": "The High Republic: Convergence",
   "audio": "orig",
@@ -377,6 +393,13 @@
   "audio": "orig",
   "src": "https://api.audible.com/1.0/catalog/products?author=Christie%20Golden&keywords=Star%20Wars&num_results=50&response_groups=product_desc,product_attrs,contributors,series",
   "note": "Random House Audio, Marc Thompson, 2015-07-07 (same day as the Del Rey hardcover), format_type=unabridged, 671 min, ASIN B00ZAURNZA. Audible catalogue API author query for Christie Golden returns Dark Disciple once, unabridged. Inherited claim was orig; it survives."
+ },
+ {
+  "id": "c-dark-legends",
+  "t": "Dark Legends",
+  "audio": "unverified",
+  "src": "https://books.disney.com/book/dark-legends/",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "c-defy-the-storm",
@@ -413,6 +436,13 @@
   "audio": "orig",
   "src": "https://www.penguinrandomhouse.com/books/826176/star-wars-eyes-like-stars-by-ashley-poston/",
   "note": "Released with the book. PRH lists the audiobook download beside the July 21 2026 print/ebook editions: 8 hours 59 minutes, narrated by Kristen Sieh, Listening Library/Random House Audio. An unabridged original-release recording, so orig. Audible carries it as ASIN B0FYVDPL2J."
+ },
+ {
+  "id": "c-ezra-s-gamble",
+  "t": "Ezra’s Gamble",
+  "audio": "unverified",
+  "src": "https://youtini.com/book/rebels-ezras-gamble",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "c-fallen-star",
@@ -501,6 +531,13 @@
   "note": "PRH catalogue page (ISBN 9781368080101) lists an Audiobook Download: narrator Subhadra Newton, imprint Random House/Star Wars, Unabridged, 5 hours 48 minutes. Cross-checked against Audible (B0BP4D5QWR: Subhadra Newton, 5 h 47 min, Unabridged) and the Wookieepedia audiobook article, which gives publisher Disney-Lucasfilm Press and release date November 22, 2022. Minor correction to the task metadata: this Phase II middle-grade title is a November 2022 book, not 2023 - print and audio both 2022."
  },
  {
+  "id": "c-hunters-battle-for-the-arena",
+  "t": "Hunters: Battle for the Arena",
+  "audio": "unverified",
+  "src": "https://books.disney.com/book/star-wars-hunters-battle-for-the-arena/",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
   "id": "c-inferno-squad",
   "t": "Battlefront II: Inferno Squad",
   "audio": "orig",
@@ -529,11 +566,25 @@
   "note": "PRH catalogue page (ISBN 9780593598634) lists an Audiobook Download: narrator Sean Kenin Elias-Reyes, imprint Random House Worlds, Unabridged, published March 7, 2023 - same day as the ebook - 10 hours 29 minutes. Confirmed as the Sam Maggs Fallen Order/Survivor tie-in; Audible ASIN B0BTZ82J6K matches."
  },
  {
+  "id": "c-join-the-resistance",
+  "t": "Join the Resistance",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
   "id": "c-join-the-resistance-attack-on-starkiller",
   "t": "Join the Resistance: Attack on Starkiller Base",
   "audio": "orig",
   "src": "https://thunder.api.overdrive.com/v2/libraries/lapl/media?query=Join%20the%20Resistance&format=audiobook-overdrive,audiobook-mp3&perPage=24",
   "note": "Audio exists, but ONLY as the collection 'Star Wars: Join the Resistance, Books 1-3' (which includes Attack on Starkiller Base), Blackstone Publishing, narr. Bradford Hastings, published 2018-10-02, 11h58m20s. The same recording is re-listed on Audible under Listening Library dated 2025-08-05, 717 min - a re-listing, not an original release. OverDrive's ebook record puts 'Join the Resistance: Attack on Starkiller Base: Book 3' (Disney - RHCB, Ben Acker and Ben Blacker) at 2018-07-31, so the audio came about nine weeks after print - at or near original release. Cross-checked on two hosts (OverDrive Thunder API and Audible catalogue API). No standalone audiobook of book 3 alone was found. Inherited claim orig SURVIVES. Another flagged plausible-none title that is not none."
+ },
+ {
+  "id": "c-join-the-resistance-escape-from-vodran",
+  "t": "Join the Resistance: Escape from Vodran",
+  "audio": "unverified",
+  "src": "https://www.youtini.com/book/join-the-resistance-escape-from-vodran",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "c-lando-s-luck",
@@ -569,6 +620,13 @@
   "audio": "orig",
   "src": "https://starwars.fandom.com/wiki/Leia,_Princess_of_Alderaan_(audiobook)",
   "note": "Dedicated Wookieepedia audiobook article states it is the unabridged audio version, narrated by Saskia Maarleveld, Random House Audio, released Sep 1 2017 - the same day as the novel. Listed at retail as Journey to Star Wars: The Last Jedi - Leia, Princess of Alderaan, Listening Library, 9 hours 53 minutes (Audible B074CMXKJ4, B&N 2940171938192)."
+ },
+ {
+  "id": "c-life-day-treasury",
+  "t": "Life Day Treasury",
+  "audio": "unverified",
+  "src": "https://books.disney.com/book/star-wars-life-day-treasury/",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "c-light-of-the-jedi",
@@ -625,6 +683,20 @@
   "audio": "orig",
   "src": "https://api.audible.com/1.0/catalog/products?author=Rae%20Carson&num_results=50&response_groups=product_desc,product_attrs,contributors,series",
   "note": "Listening Library, Saskia Maarleveld, 2018-05-25 (same day as the Disney Lucasfilm Press hardcover), format_type=unabridged, 475 min, ASIN B07BL4DSD6. Audible catalogue API author query for Rae Carson returns her complete catalogue (total_results 13) and Most Wanted appears once, unabridged. Inherited claim was orig; it survives."
+ },
+ {
+  "id": "c-moving-target",
+  "t": "Moving Target",
+  "audio": "unverified",
+  "src": "https://youtini.com/book/moving-target",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
+  "id": "c-myths-fables",
+  "t": "Myths & Fables",
+  "audio": "unverified",
+  "src": "https://penguinrandomhouse.com/books/728100/star-wars-myths-and-fables-by-lucasfilm-press-george-mann-illustrated-by-grant-griffin",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "c-outlaws-low-red-moon",
@@ -740,6 +812,13 @@
   "note": "Random House Audio, William DeMeritt, 2022-06-28 (same day as the Del Rey hardcover), format_type=unabridged, 1032 min, ASIN B09HR24RRV. Returned by the Audible catalogue API keyword sweep; single unabridged edition, no abridged one. Inherited claim was orig; it survives."
  },
  {
+  "id": "c-smuggler-s-run",
+  "t": "Smuggler’s Run",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/Journey_to_Star_Wars:_The_Rise_of_Skywalker",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
   "id": "c-solo-novelization",
   "t": "Solo (novelization)",
   "audio": "orig",
@@ -756,9 +835,10 @@
  {
   "id": "c-tales-from-a-galaxy-far-far-away-aliens",
   "t": "Tales from a Galaxy Far, Far Away: Aliens",
-  "audio": "unverified",
-  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. No page read mentions an audiobook."
+  "audio": "none",
+  "src": "https://www.fictiondb.com/author/lucasfilm-book-group~tales-from-a-galaxy-far-far-away-aliens~1324481~b.htm",
+  "alt": "https://www.penguinrandomhouse.com/books/809163/star-wars-the-force-awakens-tales-from-a-galaxy-far-far-away-by-landry-quinn-walker-illustrated-by-tyler-scarlet/",
+  "note": "Audit-35. FictionDB lists hardcover, eBook and Kindle only ('Formats: Print / eBook'); the publisher page lists only an ebook, no audio."
  },
  {
   "id": "c-tarkin",
@@ -782,6 +862,13 @@
   "note": "Random House Audio, narr. Marc Thompson, released 2024-06-11, format_type unabridged, 1023 min (17h03m). OverDrive's ebook record (Random House Worlds) is also 2024-06-11, so same-day. Audible catalogue API plus OverDrive Thunder API. Inherited claim orig SURVIVES."
  },
  {
+  "id": "c-terror-on-mustafar",
+  "t": "Terror on Mustafar",
+  "audio": "orig",
+  "src": "https://jedi-bibliothek.de/?p=243086",
+  "note": "Audit-35. An audio original: it was first published as a recording. Audio original (April 2026), by Cavan Scott, read by Marc Thompson"
+ },
+ {
   "id": "c-tfa-novelization",
   "t": "The Force Awakens (novelization)",
   "audio": "orig",
@@ -791,9 +878,16 @@
  {
   "id": "c-the-acolyte-the-crystal-crown",
   "t": "The Acolyte: The Crystal Crown",
+  "audio": "orig",
+  "src": "https://static.audiobooksnow.com/audiobook/star-wars-the-acolyte-the-crystal-crown/10428776/",
+  "note": "Audit-35. 'Unabridged: 10 hr 23 min', narrator Kristen DiMercurio, published 10/28/2025 (Wikipedia dates the book 2025-07-29, so the audio came later)."
+ },
+ {
+  "id": "c-the-clone-wars-stories-of-light-and-dark",
+  "t": "The Clone Wars: Stories of Light and Dark",
   "audio": "unverified",
-  "src": "https://starwarsbooks.info/the-acolyte-the-crystal-crown/",
-  "note": "Audit-34, not settled. No audiobook page read. youtini and starwarsbooks.info pages mention no audiobook, which does not show there is none."
+  "src": "https://books.disney.com/book/the-clone-wars-stories-of-light-and-dark/",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "c-the-high-republic-a-test-of-courage",
@@ -812,9 +906,9 @@
  {
   "id": "c-the-high-republic-beware-the-nameless",
   "t": "The High Republic: Beware the Nameless",
-  "audio": "unverified",
-  "src": "https://www.penguinrandomhouse.com/books/736471/star-wars-the-high-republic-beware-the-nameless-by-zoraida-cordova/audio",
-  "note": "Audit-34, not settled. https://www.penguinrandomhouse.com/books/736471/star-wars-the-high-republic-beware-the-nameless-by-zoraida-cordova/audio shows a Listening Library audiobook, narrator Todd Haberkorn, on sale 2024-10-01 (book: 2024-08-27). The page does NOT say \"unabridged\", so unabridged is not confirmed. https://audible.com/pd/B0DHW4X92S (narrator Todd Haberkorn) showed no \"Unabridged\" label."
+  "audio": "orig",
+  "src": "https://static.audiobooksnow.com/audiobook/star-wars-the-high-republic-beware-the-nameless/10402212/",
+  "note": "Audit-35. 'Unabridged: 6 hr 27 min', narrator Todd Haberkorn, published 10/01/2024 (book: 2024-08-27)."
  },
  {
   "id": "c-the-high-republic-escape-from-valo",
@@ -826,9 +920,17 @@
  {
   "id": "c-the-high-republic-into-the-light",
   "t": "The High Republic: Into the Light",
+  "audio": "orig",
+  "src": "https://books.apple.com/us/audiobook/star-wars-the-high-republic-into-the-light-unabridged/id1811801120?uo=2",
+  "alt": "https://www.penguinrandomhouse.com/books/807186/star-wars-the-high-republic-into-the-light-by-claudia-gray/audio",
+  "note": "Audit-35. Apple Books titles it 'Star Wars: The High Republic: Into the Light (Unabridged)', narrator Amber Lee Connors, April 1, 2025; audit-34 read the publisher page giving the same day as the book."
+ },
+ {
+  "id": "c-the-high-republic-mission-to-disaster",
+  "t": "The High Republic: Mission to Disaster",
   "audio": "unverified",
-  "src": "https://www.penguinrandomhouse.com/books/807186/star-wars-the-high-republic-into-the-light-by-claudia-gray/audio",
-  "note": "Audit-34, not settled. https://www.penguinrandomhouse.com/books/807186/star-wars-the-high-republic-into-the-light-by-claudia-gray/audio shows a Listening Library audiobook, narrator Amber Lee Connors, on sale 2025-04-01 (same day as the book). The page does NOT say \"unabridged\", so unabridged is not confirmed. https://www.audible.com/pd/B0F39PGVSF (narrator Amber Lee Connors) showed no \"Unabridged\" label."
+  "src": "https://books.disney.com/?p=26654",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "c-the-high-republic-path-of-deceit",
@@ -852,6 +954,13 @@
   "note": "Books on Tape / Listening Library, narr. Todd Haberkorn, published 2021-06-29, 3h20m47s - same day as print. OverDrive Thunder API. IMPORTANT: Audible's catalogue record for this title carries release_date 2025-05-14, which is a re-listing date (Disney Lucasfilm Press audio moved onto Audible in a May 2025 batch), not the original publication - OverDrive preserves the true 2021 date. Inherited claim orig SURVIVES."
  },
  {
+  "id": "c-the-high-republic-starlight-stories",
+  "t": "The High Republic: Starlight Stories",
+  "audio": "unverified",
+  "src": "https://jedi-bibliothek.de/datenbank/ausgabe/starlight-stories-9781787745209",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
   "id": "c-the-high-republic-tales-of-light-and-lif",
   "t": "The High Republic: Tales of Light and Life",
   "audio": "orig",
@@ -861,9 +970,9 @@
  {
   "id": "c-the-high-republic-tears-of-the-nameless",
   "t": "The High Republic: Tears of the Nameless",
-  "audio": "unverified",
-  "src": "https://www.penguinrandomhouse.com/books/746203/star-wars-the-high-republic-tears-of-the-nameless-by-george-mann/audio",
-  "note": "Audit-34, not settled. https://www.penguinrandomhouse.com/books/746203/star-wars-the-high-republic-tears-of-the-nameless-by-george-mann/audio shows a Listening Library audiobook, narrator Amber Lee Connors, on sale 2024-10-15 (book: 2024-09-24). The page does NOT say \"unabridged\", so unabridged is not confirmed. The audible.ca listing redirected and was not read."
+  "audio": "orig",
+  "src": "https://www.audiobooks.com/audiobook/star-wars-the-high-republic-tears-of-the-nameless/818453",
+  "note": "Audit-35. 'Unabridged Audiobook', narrator Amber Lee Connors, October 15, 2024 (book: 2024-09-24)."
  },
  {
   "id": "c-the-high-republic-tempest-breaker",
@@ -880,6 +989,20 @@
   "note": "OVERTURNS the inherited orig. Disney Lucasfilm Press, ASIN B0D8QLSVJF, narrator credited only as 'Disney Publishing Worldwide', released 2024-09-19, format_type unabridged, 8 min. Copyright line on the Audible product page (https://www.audible.com/pd/B0D8QLSVJF) reads (c)2022 Lucasfilm (P)2024 Lucasfilm - i.e. the text is a 2022 book and the recording was produced two years later. It arrived in a batch of 5-10 minute Disney Lucasfilm Press read-along audio editions all dated 2024-09-19 (Classic Stories: A New Hope, The High Republic: The Great Jedi Rescue, The High Republic: Showdown at the Fair, Han and the Rebel Rescue, etc.), confirming it is a picture-book/early-reader read-along rather than a novel - the archive record classing this as a Phase I novel is itself questionable. No OverDrive record exists at LAPL or KCLS. FLAG: the ELC label is wrong for this title - this is canon and the Essential Legends Collection is a Legends reissue programme. It is recorded as elc only because the POSBRIEF value table defines elc as 'the only unabridged recording is a later re-record rather than an original-release edition', which is factually what happened here. It belongs to NO reissue programme; it is a Disney Lucasfilm Press late read-along. If the schema gains a 'later' value distinct from elc, this record should move there."
  },
  {
+  "id": "c-the-jaws-of-jakku",
+  "t": "The Jaws of Jakku",
+  "audio": "orig",
+  "src": "https://comicbook.com/movies/news/star-wars-the-jaws-of-jakku-last-jedi-sequel-rey",
+  "note": "Audit-35. An audio original: it was first published as a recording. Audible original (October 2025), by Cavan Scott, read by Helen Sadler; set between The Last Jedi and The Rise of Skywalker"
+ },
+ {
+  "id": "c-the-last-order",
+  "t": "The Last Order",
+  "audio": "unverified",
+  "src": "https://youtini.com/media/the-last-order-5078",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
   "id": "c-the-living-force",
   "t": "The Living Force",
   "audio": "orig",
@@ -892,6 +1015,13 @@
   "audio": "orig",
   "src": "https://origin-www.audible.com/pd/Star-Wars-The-Mighty-Chewbacca-in-the-Forest-of-Fear-Audiobook/B07BL5B82P",
   "note": "Audit-34. https://origin-www.audible.com/pd/Star-Wars-The-Mighty-Chewbacca-in-the-Forest-of-Fear-Audiobook/B07BL5B82P : marked 'Versión completa' (the Spanish-language page's label for the full version; the word 'unabridged' does not appear), full cast. https://penguinrandomhouseaudio.com/book/576363/star-wars-the-mighty-chewbacca-in-the-forest-of-fear : audio released May 25, 2018, matching the book date 2018-05-25."
+ },
+ {
+  "id": "c-the-perfect-weapon",
+  "t": "The Perfect Weapon",
+  "audio": "unverified",
+  "src": "https://www.audible.com/pd/B0179WTHB4",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "c-the-vow-of-silver-dawn",
@@ -955,6 +1085,13 @@
   "audio": "orig",
   "src": "https://www.overdrive.com/media/5019880/the-rise-of-skywalker",
   "note": "Unabridged. OverDrive lists the audiobook as unabridged and expanded, author Rae Carson, narrator Marc Thompson, publisher Books on Tape, release date Mar 17 2020, day-and-date with the print novelization. Not ELC."
+ },
+ {
+  "id": "capture-arawynne",
+  "t": "Capture Arawynne",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/328/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "champions-of-the-force",
@@ -1070,9 +1207,10 @@
  {
   "id": "curse-of-the-black-hole-pirates",
   "t": "Curse of the Black Hole Pirates",
-  "audio": "unverified",
+  "audio": "none",
   "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. unverified: No page for audio was read. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+  "alt": "https://fictiondb.com/title/the-curse-of-the-black-hole-pirates~ryder-windham~273124.htm",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; FictionDB lists paperback, library binding and ebook ('Formats: Print / eBook'), no audio."
  },
  {
   "id": "dark-apprentice",
@@ -1218,6 +1356,20 @@
   "note": "Identity confirmed: Star Wars: Jedi Apprentice Special Edition #1 'Deceptions', Jude Watson, Scholastic 2001, ISBN 9780439139380 — not a generic same-title book. GOODREADS work 349905 at per_page=100 (the default-page-size trap): header reads 'Showing 1-8 of 8', 8 entries rendered = stated total, so one page is the whole work and there is no hidden page 2; formats are Paperback / Library Binding / Unknown Binding / foreign-language reprints (ES, DE, FR) — zero Audio CD, Cassette, Audible or Audiobook. OPEN LIBRARY work OL2915036W: size 3, physical_format School & Library Binding, Unknown Binding, and the Scholastic paperback — no audio. FRAGMENTATION PROBE RUN: /isbn/0439139384.json resolves to /works/OL2915036W, i.e. back onto the same work, so no orphan work key is holding a hidden audio edition for this ISBN. Third check: librarything.com/work/49851 Statistics Media = 'Paper' only, no narrator credit. Catalogue-level corroboration: audible.com/author/Jude-Watson/B001IGWXBE lists 10 titles, Star Wars entries all Jedi Quest (Listening Library) and no Jedi Apprentice; audiobooks.com/browse/author/1539/jude-watson lists 11, same result."
  },
  {
+  "id": "decide-your-destiny-crisis-on-coruscant",
+  "t": "Decide Your Destiny: Crisis on Coruscant",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/1286",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
+  "id": "decide-your-destiny-dooku-s-secret-army",
+  "t": "Decide Your Destiny: Dooku’s Secret Army",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/1286",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
   "id": "delusions-of-grandeur",
   "t": "Delusions of Grandeur",
   "audio": "none",
@@ -1243,9 +1395,10 @@
  {
   "id": "duel-at-shattered-rock",
   "t": "Duel at Shattered Rock",
-  "audio": "unverified",
+  "audio": "none",
   "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. unverified: Goodreads book page lists no audio edition (not a full editions list). Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+  "alt": "https://openlibrary.org/works/OL17487151W/Star_Wars_-_Secret_Missions_-_Duel_at_Shattered_Rock",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; Open Library's work record has two editions (Sunbird, Grosset & Dunlap), none labelled audio."
  },
  {
   "id": "eaten-alive",
@@ -1268,6 +1421,13 @@
   "audio": "abridged",
   "src": "https://api.audible.com/1.0/catalog/products?author=Greg%20Keyes&num_results=50&response_groups=product_desc,product_attrs,contributors",
   "note": "Random House Audio, Alexander Adams, catalogue release 2007-02-20 (digital reissue of the original Del Rey/Random House Audio abridgement), format_type=abridged, 190 min (ASIN B002V8OE9C). Same complete Keyes author catalogue; no unabridged Rebirth in it. NOT the orig case and NOT the elc case: no unabridged recording exists and the ELC has not reached the New Jedi Order. Inherited claim was abridged; it survives."
+ },
+ {
+  "id": "emergency-in-escape-pod-four",
+  "t": "Emergency in Escape Pod Four",
+  "audio": "unverified",
+  "src": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "enemy-lines-i-rebel-dream",
@@ -1297,6 +1457,13 @@
   "audio": "abridged",
   "src": "https://api.audible.com/1.0/catalog/products?author=Aaron%20Allston&response_groups=product_desc,product_attrs,contributors&num_results=50&products_sort_by=Title",
   "note": "Random House Audio, Marc Thompson, 2007; format_type=abridged, 378 min (6h18m). Allston's complete Audible catalogue (total_results=19) contains no unabridged Exile in any year - note the same query DOES surface his 2024 Essential Legends Collection unabridged re-records of Wraith Squadron, Iron Fist and Solo Command, so the query demonstrably sees ELC editions and none exists for this title. Inherited claim was abridged; it SURVIVED."
+ },
+ {
+  "id": "festival-of-warriors",
+  "t": "Festival of Warriors",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/328/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "firefight",
@@ -1345,9 +1512,10 @@
  {
   "id": "galaxies-the-ruins-of-dantooine",
   "t": "Galaxies: The Ruins of Dantooine",
-  "audio": "unverified",
-  "src": "https://www.penguinrandomhouse.com/books/190140/the-ruins-of-dantooine-star-wars-galaxies-legends-by-voronica-whitney-robinson/9780345470669",
-  "note": "Audit-34, not settled. Two catalogues: the Wikipedia book list marks it with no audiobook, and the publisher page https://www.penguinrandomhouse.com/books/190140/the-ruins-of-dantooine-star-wars-galaxies-legends-by-voronica-whitney-robinson/9780345470669 lists no audio edition. Caveat: the page shows paperback and ebook, with an unclear 'See All Formats' link."
+  "audio": "none",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "alt": "https://www.penguinrandomhouse.com/books/190140/the-ruins-of-dantooine-star-wars-galaxies-legends-by-voronica-whitney-robinson/9780345470669",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; publisher page lists mass market paperback and ebook, no audio (it has an unexplained empty 'Paperback' heading)."
  },
  {
   "id": "ghost-of-the-jedi",
@@ -1360,9 +1528,10 @@
  {
   "id": "guardians-of-the-chiss-key",
   "t": "Guardians of the Chiss Key",
-  "audio": "unverified",
+  "audio": "none",
   "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. unverified: Goodreads book page lists no audio edition (not a full editions list). Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+  "alt": "https://openlibrary.org/books/OL26041687M",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; Open Library shows one edition of the work (2012 Grosset & Dunlap paperback), no audio. Weaker second source: a thin record."
  },
  {
   "id": "han-solo-and-the-lost-legacy",
@@ -1427,6 +1596,13 @@
   "note": "Identity confirmed as the Alex Wheeler Star Wars book: Scholastic original ISBN 9780545112185 (Rebel Force #2, Dec 2008), reissued as Disney/Lucasfilm Press ebook ISBN 9781484720226 on Jun 24 2014. Catalogue checked: penguinrandomhouse.com carries all six Rebel Force volumes (book IDs 809324-809329) with explicit format lists. All six sibling pages were fetched and each lists Ebook as its only format, dated Jun 24 2014; not one volume in the line offers an Audiobook Download or CD. Wookieepedia has no Audiobook(s) field or audio prose for the series, and there is no Audible or Libro.fm listing for the line.  SECOND CATALOGUE: LibraryThing work 8242381 (reached via https://www.librarything.com/isbn/9780545112185, the Scholastic 2008 Rebel Force #2 original). Statistics/Media records Paper and Ebook only; no narrators and no audiobook, audio CD or cassette edition. Different host and database from the src (penguinrandomhouse.com), and independent of the publisher metadata the src page is built from."
  },
  {
+  "id": "hunt-the-sun-runner",
+  "t": "Hunt the Sun Runner",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/873/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
   "id": "hunted",
   "t": "Hunted",
   "audio": "none",
@@ -1471,6 +1647,13 @@
   "note": "Random House Audio, Marc Thompson, 2008-08-25 (contemporaneous with the May 2008 hardcover); format_type=abridged, 367 min (6h07m). Denning's complete Audible catalogue shows no unabridged Invincible in any year, ruling out an ELC re-record. Inherited claim was abridged; it SURVIVED."
  },
  {
+  "id": "jango-fett-vs-the-razor-eaters",
+  "t": "Jango Fett vs. the Razor Eaters",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/873/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
   "id": "jedi-bounty",
   "t": "Jedi Bounty",
   "audio": "none",
@@ -1485,6 +1668,13 @@
   "src": "https://api.audible.com/1.0/catalog/products?author=Paul+Cockburn&num_results=30&response_groups=product_desc,contributors,media,product_attrs",
   "alt": "https://www.librarything.com/work/7811059",
   "note": "Confirmed as the UK-only 1993 Boxtree solo gamebook by Paul Cockburn, book 1 of The Lost Jedi Adventure Game Book (Wookieepedia describes it as a choose-your-own-adventure style roleplaying book). Audible author=Paul Cockburn returns total_results 0 - he has no audiobooks at all. LibraryThing work 7811059 (Jedi Dawn, Paul Cockburn, 1993) Statistics Media = \"Paper\", no narrator credits; his LibraryThing author page lists 29 works with no audio edition. Open Library work OL8472935W (Star Wars: The Lost Jedi, the 1995 Boxtree omnibus of Jedi Dawn + The Bounty Hunter, ISBN 9780752201351) = 1 edition, Paperback, no audio. archive.org returns 4 items for \"Jedi Dawn\"/\"Lost Jedi Adventure Game\", all mediatype=texts or image. A branching gamebook is a poor audiobook candidate and nothing contradicts that. This replaces the sourceless `none` set earlier in the archive with a sourced one."
+ },
+ {
+  "id": "jedi-emergency",
+  "t": "Jedi Emergency",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/328/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "jedi-search",
@@ -1516,6 +1706,13 @@
   "src": "https://www.goodreads.com/work/editions/163202?per_page=100",
   "alt": "https://www.librarything.com/work/50171",
   "note": "Goodreads work 163202 (via Open Library /isbn/0425166333.json -> identifiers.goodreads 169001 -> /en/book/show/169001 -> /work/quotes/163202): 'Showing 1-18 of 18' at per_page=100 - single page, rendered count equals stated total - formats Paperback, Mass Market Paperback, Library Binding, Kindle Edition, Hardcover, Taschenbuch; NO AUDIO EDITIONS. LibraryThing work 50171 Statistics Media = 'Paper, Ebook'. Open Library probe run: ISBN 0425166333 -> work OL522176W (same work); OL522176W/editions.json lists 10 editions - Berkley/Boulevard 1996, Sagebrush and Rebound library bindings 1999, Boxtree UK 1997, Goldmann, Pocket - all print, no audio physical_format, and no ISBN landed on a separate audio-bearing key. OverDrive Thunder (lapl): 0 hits for the series. Berkley Boulevard 1996; no abridged cassette, no ELC re-record."
+ },
+ {
+  "id": "journey-across-planet-x",
+  "t": "Journey Across Planet X",
+  "audio": "unverified",
+  "src": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "kenobi",
@@ -1615,9 +1812,9 @@
  {
   "id": "maul-lockdown",
   "t": "Maul: Lockdown",
-  "audio": "unverified",
-  "src": "https://www.penguinrandomhouse.com/books/85448/lockdown-star-wars-legends-maul-by-joe-schreiber/audio/",
-  "note": "Audit-34, not settled. https://www.penguinrandomhouse.com/books/85448/lockdown-star-wars-legends-maul-by-joe-schreiber/audio/: audiobook read by Jonathan Davis, 12h20m, Random House Audio, published 2014-01-28 (release day). The page does not say whether it is unabridged, so not marked 'orig'."
+  "audio": "orig",
+  "src": "https://static.audiobooksnow.com/audiobook/lockdown-star-wars-maul/389608/",
+  "note": "Audit-35. 'Unabridged: 12 hr 14 min', narrator Jonathan Davis, published 01/28/2014. Publisher audio page (audit-34) gives the same day, 12h20m."
  },
  {
   "id": "maze-of-deception",
@@ -1796,6 +1993,13 @@
   "note": "'Star Wars: The Han Solo Trilogy: Rebel Dawn' Volume 3, Random House Audio, David Pittu, 2007-02-21 digital reissue of the 1998 Bantam cassette, format_type=abridged, 167 min, ASIN B002V1BHV2. Crispin's complete Audible catalogue (total_results=21) has no unabridged Star Wars title; no ELC re-record. Inherited claim 'abridged' SURVIVES."
  },
  {
+  "id": "rebel-mission-to-ord-mantell",
+  "t": "Rebel Mission to Ord Mantell",
+  "audio": "orig",
+  "src": "https://www.cultureslate.com/tv-reviews/retrospective-1980s-star-wars-childrens-audio-dramas-rebel-mission-to-ord-mantell-planet-of-the-hoojibs",
+  "note": "Audit-35. An audio original: it was first published as a recording. Audio drama on record (Buena Vista, 1983), written by Brian Daley"
+ },
+ {
   "id": "reckoning",
   "t": "Reckoning",
   "audio": "none",
@@ -1850,6 +2054,13 @@
   "src": "https://www.penguinrandomhouse.com/series/RPC/star-wars-republic-commando---legends/",
   "alt": "https://www.overdrive.com/media/580824/true-colors",
   "note": "Publisher catalogue checked: PenguinRandomHouse.com's Star Wars: Republic Commando - Legends series page shows Ebook and Paperback only for all four volumes including this one, while the same catalogue's Clone Wars - Legends series page shows an Audio format for Wild Space and No Prisoners. The per-title page (/books/180092/) lists paperback 9780593722206 (Random House Worlds, 24 October 2023) and ebook, with no Audiobook Download. Audible's Karen Traviss catalogue carries her other Del Rey Star Wars audiobooks but no Republic Commando title. The ELC reissue of this book is paperback-only; no ELC recording exists.  SECOND CATALOGUE: OverDrive per-title record (library-distribution database, different host from penguinrandomhouse.com). Identifies 'True Colors' by Karen Traviss, Star Wars: Republic Commando book 3, ISBN 9780593722206, format 'ebook' only - no audiobook edition offered. Corroboration: LibraryThing work 4181180 ('Republic Commando: True Colors', Karen Traviss, 781 members) Statistics line verbatim 'Media: Paper, Ebook'; Audible author page https://www.audible.com/author/Karen-Traviss/B001IGQXEW lists 14 audiobooks (Gears of War x4, Halo x3, Legacy of the Force: Bloodlines/Sacrifice/Revelation, The Clone Wars, No Prisoners, Going Grey, The Best of Us, Black Run) and no Republic Commando volume of any kind; Audible's Essential Legends Collection topic page has no Republic Commando entry, and the March 2026 announcement of new ELC listings covers Labyrinth of Evil, Cloak of Deception, Isard's Revenge and Starfighters of Adumar - no Republic Commando. Only non-commercial fan recordings (YouTube full-book uploads, starwarsaudiobooks fan sites) exist."
+ },
+ {
+  "id": "rescue-in-the-core",
+  "t": "Rescue in the Core",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/328/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "return-of-the-dark-side",
@@ -1933,6 +2144,13 @@
   "src": "https://www.penguinrandomhouse.com/books/7866/scourge-star-wars-legends-by-jeff-grubb/",
   "alt": "https://www.librarything.com/work/11784403/t/Star-Wars-Scourge",
   "note": "Collision ruled out: this is Scourge: Star Wars Legends by Jeff Grubb, in PenguinRandomHouse's Star Wars - Legends series, mass market paperback 9780345511225 and ebook 9780345534439, on sale 24 April 2012 - not Brian Holden Reid's The Scourge of War or any other book of that name. Publisher catalogue checked: PenguinRandomHouse.com and penguinrandomhouselibrary.com/book/?isbn=9780345511225 both list only those two formats and no Audiobook Download, while the same catalogue lists Audiobook Download for its sibling Del Rey Star Wars Legends titles of the period (Red Harvest, John Glover, 28 December 2010; Death Troopers, 9780307578280, 13 October 2009). Audible searches on Star Wars Scourge and Scourge Jeff Grubb return no such audiobook. No ELC audiobook exists for this title.  SECOND CATALOGUE: LibraryThing work 11784403 (reached via https://www.librarything.com/isbn/9780345511225, the mass market paperback ISBN the note confirms for this title). Statistics/Media records Paper and Ebook only; no narrators and no audiobook, audio CD or cassette edition. Different host and database from the src (penguinrandomhouse.com). Independently corroborated by a THIRD database, Goodreads work editions 17878658 (https://www.goodreads.com/work/editions/17878658-star-wars-scourge?per_page=100), which lists 18 editions - mass market paperback Random House Worlds and Del Rey 2012, SFBC hardcover 2012, Arrow paperbacks 2012, Blanvalet German 2013, Kindle/ebook Random House, Cornerstone, Del Rey and Lucas Books, Lucasbooks library binding - with no audio edition in any format. Author confirmed as Jeff Grubb on both, so the note's collision ruling holds; worth recording that the near-name Star Wars: Scoundrels (Zahn, 2013) DOES have a Marc Thompson audiobook and is a live confusion risk for this record, but it is a different book."
+ },
+ {
+  "id": "search-for-the-lost-jedi",
+  "t": "Search for the Lost Jedi",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/328/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "secret-weapon",
@@ -2068,8 +2286,8 @@
   "id": "star-wars-missions",
   "t": "Star Wars Missions",
   "audio": "unverified",
-  "src": "https://starwars.archivum.wiki/article/Star_Wars_Missions",
-  "note": "Audit-34, not settled. unverified: No audio catalogue checked. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+  "src": "https://openlibrary.org/works/OL2031521W",
+  "note": "Audit-35. Not settled. A 20-book line needs more than one volume checked for audio; no format catalogue for the line was read within the fetch cap."
  },
  {
   "id": "starfighters-of-adumar",
@@ -2163,6 +2381,13 @@
   "note": "Only recording is Random House Audio ASIN B002V8HD5E, Alexander Adams, format_type abridged, 362 min (2002 original; 2007-02-20 is Random House Audio's bulk digital reissue date for its cassette back catalogue). Author-scoped Audible catalogue API enumerated Foster's whole list and shows no unabridged Star Wars Legends re-record, released or forthcoming. Inherited claim was abridged; it survives."
  },
  {
+  "id": "the-bartokk-assassins",
+  "t": "The Bartokk Assassins",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/328/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
   "id": "the-bounty-hunter",
   "t": "The Bounty Hunter",
   "audio": "none",
@@ -2193,6 +2418,13 @@
   "src": "https://www.librarything.com/work/109314",
   "alt": "https://openlibrary.org/works/OL2915018W/editions.json?limit=100",
   "note": "Identity: The Captive Temple, Star Wars: Jedi Apprentice #7, Jude Watson, Scholastic 2000, ISBN 0590519700. LibraryThing work 109314 (fetched): 'Media: Paper'; Jude Watson, 2000; 564 members, 12 ISBNs; no audiobook/audio/CD/cassette/MP3/narrator on the page. Its edition list (librarything.com/work/109314/editions, fetched) shows 0590519700, 0613244729 (school binding) and six translations - no audio binding. Open Library work OL2915018W editions.json (fetched): size 5 - Panini German pbk 389748207X, Turtleback 0606196196, Rebound by Sagebrush 0613244729, Pocket French 2266099280, Scholastic 0590519700. No audio physical_format. Fragmentation probe run and it DID fire: openlibrary.org/authors/OL444006A/works.json (fetched) exposes a second, orphan work /works/OL32343430W 'Captive Temple'. I fetched openlibrary.org/works/OL32343430W/editions.json: size 1, Scholastic 2000, ISBN 9780439994934, no physical_format and nothing audio. A keyword sweep of the same 198-work Jude Watson listing for audio/CD/cassette/MP3/unabridged returned only 'Vogelstimmen-Trainer. CD', an unrelated German birdsong CD. Supplementary: Audible author page audible.com/author/Jude-Watson/B001IGWXBE (fetched) lists 11 titles - her only Star Wars audiobooks are Jedi Quest #1-#4, no Jedi Apprentice. Traps checked: (a) Open Library work fragmentation - I did not trust the work record alone; I resolved known ISBNs at openlibrary.org/isbn/<ISBN>.json and swept the OL author works.json listing for a duplicate/orphan work key or any audio-titled work. (b) LibraryThing's Media field aggregates member data, so I used it only as negative evidence and cross-read its edition/ISBN list for any audio binding. (c) Goodreads work/editions pages are fetchable but Goodreads book/show pages render without any /work/editions/<id> link in this environment, so no Goodreads work id could be resolved for these titles; Goodreads was therefore not used as a source. WorldCat (search.worldcat.org) is robots-disallowed here."
+ },
+ {
+  "id": "the-cavern-of-screaming-skulls",
+  "t": "The Cavern of Screaming Skulls",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/873/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "the-cestus-deception",
@@ -2379,6 +2611,20 @@
   "note": "Two recordings. (1) Abridged: Jonathan Davis, Random House Audio, released 2008-09-02 with the August 2008 novel, format_type abridged, 384 min. This is the exact trap flagged in the brief: 384 min against a ~336-page novel computes to a misleadingly unabridged-looking ratio, and only the format_type field settles it - the book sits just before the Del Rey abridged-to-unabridged line of August 2008 / March 2009, and 6.4 hours is the Del Rey late-2000s abridgement length. (2) Unabridged: Marc Thompson, Random House Audio, released 2024-11-05, format_type unabridged, 741 min - Essential Legends Collection. Inherited claim elc - survives."
  },
  {
+  "id": "the-fury-of-darth-maul",
+  "t": "The Fury of Darth Maul",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/328/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
+  "id": "the-ghostling-children",
+  "t": "The Ghostling Children",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/328/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
   "id": "the-glove-of-darth-vader",
   "t": "The Glove of Darth Vader",
   "audio": "none",
@@ -2411,12 +2657,26 @@
   "note": "Audit-34. Two catalogues: the Wikipedia book list marks it with no audiobook, and the publisher page https://www.penguinrandomhouse.com/books/8832/the-hive-star-wars-legends-short-story-by-steven-barnes/9780345478689 lists no audio edition. The publisher and the list both mark audio editions for other titles in the line, so either would have shown one."
  },
  {
+  "id": "the-hostage-princess",
+  "t": "The Hostage Princess",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/873/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
   "id": "the-hunger",
   "t": "The Hunger",
   "audio": "none",
   "src": "https://openlibrary.org/works/OL3271000W/editions.json?limit=100",
   "alt": "https://www.librarything.com/work/2351090/t/The-Hunger",
   "note": "Identity confirmed: Star Wars: Galaxy of Fear #12 'The Hunger', John Whitman, Bantam Skylark 8 Sep 1998, ISBN 9780553486421 / 055348642X — confirmed by author and ISBN, since the bare title is generic. OPEN LIBRARY work OL3271000W: size 2, the Skylark paperback and an Econo-Clad library binding, both print, no audio physical_format. FRAGMENTATION PROBE RUN: /isbn/9780553486421.json resolves to /works/OL3271000W (same work), and the second ISBN 9780613116572 is already inside that same work rather than on an orphan key. LIBRARYTHING work 2351090: Statistics Media = 'Paper', no audiobook entry and no narrator credits. GOODREADS GAP, stated plainly: the book record is goodreads.com/en/book/show/799499.The_Hunger, but that page exposes no /work/ link (it has no quotes), Goodreads has no ISBN-to-work route I could reach, and searching surfaced no /work/editions/ page for it — so I could not walk its editions list and this title rests on Open Library + LibraryThing rather than the three catalogues I used elsewhere. Corroborating context only: no Galaxy of Fear title appears on Audible or audiobooks.com."
+ },
+ {
+  "id": "the-hunt-for-anakin-skywalker",
+  "t": "The Hunt for Anakin Skywalker",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/328/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "the-hutt-gambit",
@@ -2442,16 +2702,18 @@
  {
   "id": "the-last-jedi-coruscant-nights",
   "t": "The Last Jedi (Coruscant Nights)",
-  "audio": "unverified",
+  "audio": "none",
   "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. Only one catalogue: https://en.wikipedia.org/wiki/List_of_Star_Wars_books says no audiobook. https://youtini.com/media/the-last-jedi lists no formats at all, so it does not count as a second."
+  "alt": "https://www.penguinrandomhouse.com/books/7862/the-last-jedi-star-wars-legends-by-michael-reaves-and-maya-kaathryn-bohnhoff/9780345511409",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; the publisher page lists only mass market paperback and ebook."
  },
  {
   "id": "the-life-and-legend-of-obi-wan-kenobi",
   "t": "The Life and Legend of Obi-Wan Kenobi",
-  "audio": "unverified",
+  "audio": "none",
   "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. unverified: Disney collection page offers only an e-book, which says nothing about the single volumes. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+  "alt": "https://www.penguinrandomhouse.com/books/809345/star-wars-life-and-legend-of-obi-wan-kenobi-by-ryder-windham/9781484717837",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; the publisher's page for the current edition lists only an ebook (2014 reissue), no audio."
  },
  {
   "id": "the-lost-city-of-the-jedi",
@@ -2568,9 +2830,10 @@
  {
   "id": "the-rise-and-fall-of-darth-vader",
   "t": "The Rise and Fall of Darth Vader",
-  "audio": "unverified",
+  "audio": "none",
   "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. unverified: Disney collection page offers only an e-book, which says nothing about the single volumes. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+  "alt": "https://penguinrandomhouse.com/books/809347/star-wars-the-rise-and-fall-of-darth-vader-by-ryder-windham",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; the publisher's page for the current edition lists only an ebook (2014 reissue), no audio."
  },
  {
   "id": "the-rising-force",
@@ -2595,6 +2858,13 @@
   "src": "https://starwars.archivum.wiki/article/Jedi_Quest:_The_Shadow_Trap",
   "alt": "https://www.librarything.com/work/109325/t/The-Shadow-Trap",
   "note": "Series-level finding, stated explicitly here: the Jedi Quest audio programme covered only numbered volumes 1-4. The OverDrive 'Star Wars: Jedi Quest' series page lists all ten numbered volumes with an audiobook format only for books 1-4; this title (book 6) is ebook-only, as is the Penguin Random House listing (ISBN 9781484719787), and the PRH Jedi Quest series audio page carries only volumes 1-4. Per-title confirmation: Wookieepedia's Editions section is populated and print-only - Scholastic 125-page paperback ISBN 0439339227 (May 2003), Tandem Library ISBN 0613663810, Sagebrush ISBN 0606313044, Dino Entertainment German paperback ISBN 3833210702.  SECOND CATALOGUE: LibraryThing work 109325 (reached via https://www.librarything.com/isbn/0439339227, the Scholastic May 2003 paperback listed in Wookieepedia's Editions section). Statistics/Media records Paper and Ebook only; no narrators and no audiobook, audio CD or cassette edition. Different host and a wholly different database from the src (starwars.archivum.wiki, a Wookieepedia mirror, which shares its database with Fandom and so could not be paired with another wiki). As with The Final Showdown this supplies per-title evidence in place of the previous series-level inference about the Jedi Quest volumes 1-4 audio programme."
+ },
+ {
+  "id": "the-shape-shifter-strikes",
+  "t": "The Shape-Shifter Strikes",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/873/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "the-shattered-peace",
@@ -2672,6 +2942,13 @@
   "note": "Random House Audio, Jonathan Davis, 2007 digital reissue of the 2005 Del Rey abridgement; format_type=abridged, 373 min (6h13m). Confirmed by both the complete Denning author query and a 'Star Wars Dark Nest' keyword query; no unabridged recording in any year, ruling out an ELC re-record. Inherited claim was abridged; it SURVIVED."
  },
  {
+  "id": "the-warlords-of-balmorra",
+  "t": "The Warlords of Balmorra",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/873/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
+ },
+ {
   "id": "the-way-of-the-apprentice",
   "t": "The Way of the Apprentice",
   "audio": "orig",
@@ -2681,9 +2958,10 @@
  {
   "id": "the-wrath-of-darth-maul",
   "t": "The Wrath of Darth Maul",
-  "audio": "unverified",
+  "audio": "none",
   "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
-  "note": "Audit-34, not settled. unverified: Disney collection page offers only an e-book, which says nothing about the single volumes. Audible catalog query refused (PROVENANCE_REQUIRED), so two-catalogue check for 'none' was not done."
+  "alt": "https://www.penguinrandomhouse.com/books/809206/star-wars-the-wrath-of-darth-maul-by-ryder-windham/9781484717240",
+  "note": "Audit-35. Wikipedia's book list marks Audiobook: No; the publisher's page for the current edition lists only an ebook (2014 reissue), no audio."
  },
  {
   "id": "tpm-novelization",
@@ -2714,6 +2992,13 @@
   "src": "https://www.goodreads.com/work/editions/242274?per_page=100",
   "alt": "https://www.librarything.com/work/41512/main",
   "note": "Goodreads work 242274 walked at per_page=100: 'Showing 1-5 of 5', 5 rendered = 5 stated, no page 2; Berkley 1998 mass market, Turtleback 1998 hardcover, Berkley Publishing Group undated, Pocket French 2000 - no Audio Cassette, Audio CD or Audible Audio. LibraryThing work 41512 Statistics 'Media: Paper' only. Open Library /works/OL522212W lists 2 editions (Tandem Library August 1998 ISBN 0613895754, Berkley 1 August 1998 ISBN 0425164167) with no audio physical_format - OL coverage is thin here, so the weight rests on Goodreads and LibraryThing, both of which do surface 1990s Bantam Star Wars cassettes (both show the 1998 Slave Ship cassette). Audible catalogue API author='Rebecca Moesta': complete 7-product catalogue, no Star Wars title."
+ },
+ {
+  "id": "trouble-on-tatooine",
+  "t": "Trouble on Tatooine",
+  "audio": "unverified",
+  "src": "https://gamebooks.org/Series/328/Show",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "tyrant-s-test",
@@ -2766,6 +3051,13 @@
   "audio": "orig",
   "src": "https://api.audible.com/1.0/catalog/products?author=Troy%20Denning&response_groups=product_desc,product_attrs,contributors&num_results=50&products_sort_by=Title",
   "note": "Random House Audio, Marc Thompson, released 2010-11-30 with the December 2010 hardcover; format_type=unabridged, 869 min (14h29m). Contemporaneous unabridged original, not an ELC re-record. Inherited claim was orig; it SURVIVED."
+ },
+ {
+  "id": "wicket-finds-a-way",
+  "t": "Wicket Finds a Way",
+  "audio": "unverified",
+  "src": "https://thriftbooks.com/series/star-wars-ewok-adventures/203989",
+  "note": "Audit-35, not settled: the pages read for the year and plot do not say whether an unabridged audiobook exists."
  },
  {
   "id": "winner-lose-all",

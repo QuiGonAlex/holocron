@@ -342,7 +342,8 @@ window.SWPLACES = {
     "Leia: Princess of Alderaan",
     "Episode III — Revenge of the Sith",
     "Coruscant and the Core Worlds",
-    "The Essential Atlas"
+    "The Essential Atlas",
+    "Empire: Princess… Warrior"
    ],
    "mapok": 1,
    "idxok": 1,
@@ -747,7 +748,8 @@ window.SWPLACES = {
    "src": "https://www.starwars.com/star-wars-galaxy-map",
    "note": "Tundra world where Jedi Master Arca Jeth ran his training enclave. Coordinate per the official DK Galaxy Map.",
    "works": [
-    "Tales of the Jedi: Knights of the Old Republic"
+    "Tales of the Jedi: Knights of the Old Republic",
+    "Knights of the Old Republic: Nights of Anger"
    ],
    "mapok": 1,
    "v": 1,
@@ -945,7 +947,8 @@ window.SWPLACES = {
    "note": "Industrial world of weapons plants and droid foundries, fought over by the Republic and the Sith Empire through the Great Galactic War and the Cold War.",
    "works": [
     "Star Wars: The Old Republic",
-    "Dark Empire II"
+    "Dark Empire II",
+    "The Warlords of Balmorra"
    ],
    "v": 1,
    "idxok": 1
@@ -1061,7 +1064,8 @@ window.SWPLACES = {
    "works": [
     "Star Wars: Galaxy's Edge",
     "Galaxy's Edge: Black Spire",
-    "A Crash of Fate"
+    "A Crash of Fate",
+    "Galaxy’s Edge: Echoes of the Empire"
    ],
    "mapok": 1,
    "v": 1,
@@ -1542,7 +1546,8 @@ window.SWPLACES = {
    "works": [
     "X-wing Rogue Squadron: In the Empire's Service",
     "Jedi: Shaak Ti",
-    "Darth Vader (2020)"
+    "Darth Vader (2020)",
+    "X-Wing Rogue Squadron: The Making of Baron Fel"
    ],
    "map": "Brentaal",
    "v": 1,
@@ -1902,7 +1907,9 @@ window.SWPLACES = {
    "works": [
     "Republic",
     "Galaxy’s Edge: Black Spire",
-    "The Essential Atlas"
+    "The Essential Atlas",
+    "Republic: Prelude to Rebellion",
+    "Republic: Vow of Justice"
    ],
    "mapok": 1,
    "idxok": 1,
@@ -2233,7 +2240,8 @@ window.SWPLACES = {
    "note": "Han Solo's homeworld; shipyards of the Core.",
    "works": [
     "Solo: A Star Wars Story",
-    "The Paradise Snare"
+    "The Paradise Snare",
+    "The High Republic Adventures: Crash Landing"
    ],
    "mapok": 1,
    "v": 1,
@@ -2267,7 +2275,8 @@ window.SWPLACES = {
    "sec": "Bormea",
    "note": "Core World known for its Imperial loyalty and military academies.",
    "works": [
-    "The New Jedi Order: The Unifying Force"
+    "The New Jedi Order: The Unifying Force",
+    "Jedi Emergency"
    ],
    "mapok": 1,
    "v": 1,
@@ -2286,7 +2295,15 @@ window.SWPLACES = {
    "works": [
     "Star Wars: Episode I – The Phantom Menace",
     "Revenge of the Sith",
-    "The Clone Wars"
+    "The Clone Wars",
+    "Republic: The Stark Hyperspace War",
+    "Republic: Into the Unknown",
+    "Dark Times: Fire Carrier",
+    "Invasion: Revelations",
+    "Knights of the Old Republic: Vindication",
+    "The Bad Batch: Ghost Agents",
+    "Decide Your Destiny: Crisis on Coruscant",
+    "Poison Moon"
    ],
    "v": 1,
    "idxok": 1
@@ -2478,7 +2495,9 @@ window.SWPLACES = {
    "works": [
     "The High Republic: Path of Deceit",
     "The High Republic: Cataclysm",
-    "The High Republic: A Test of Courage (mentioned)"
+    "The High Republic: A Test of Courage (mentioned)",
+    "The High Republic Adventures: The Nameless Terror",
+    "The High Republic: The Edge of Balance: Precedent"
    ],
    "mapok": 1,
    "v": 1,
@@ -2593,7 +2612,8 @@ window.SWPLACES = {
    "works": [
     "Star Wars: The Clone Wars",
     "Star Wars Rebels",
-    "Solo: A Star Wars Story (mentioned)"
+    "Solo: A Star Wars Story (mentioned)",
+    "Republic: Infinity’s End"
    ],
    "v": 1,
    "idxok": 1
@@ -3091,7 +3111,8 @@ window.SWPLACES = {
    "works": [
     "Episode VI — Return of the Jedi",
     "Star Wars: Ewoks",
-    "The Mandalorian (mentioned)"
+    "The Mandalorian (mentioned)",
+    "Return of the Jedi one-shots (2023)"
    ],
    "mapok": 1,
    "v": 1,
@@ -3217,7 +3238,10 @@ window.SWPLACES = {
    "works": [
     "Tarkin",
     "Star Wars: The Bad Batch",
-    "Catalyst: A Rogue One Novel (mentioned)"
+    "Catalyst: A Rogue One Novel (mentioned)",
+    "The High Republic Adventures: The Wedding Spectacular",
+    "The High Republic Adventures: The Battle of Eriadu",
+    "The High Republic Adventures Annual 2025"
    ],
    "mapok": 1,
    "v": 1,
@@ -3553,7 +3577,8 @@ window.SWPLACES = {
    "works": [
     "Star Wars Battlefront II (2017) — Operation: Cinder",
     "Agents of Chaos II: Jedi Eclipse",
-    "Legacy of the Force: Revelation"
+    "Legacy of the Force: Revelation",
+    "The Hostage Princess"
    ],
    "mapok": 1,
    "v": 1,
@@ -4244,7 +4269,8 @@ window.SWPLACES = {
    "sec": "Javin (Anoat)",
    "note": "Echo Base; the Rebellion's evacuation after the Empire finds their hidden base.",
    "works": [
-    "Episode V — The Empire Strikes Back"
+    "Episode V — The Empire Strikes Back",
+    "Empire Ascendant"
    ],
    "v": 1,
    "idxok": 1
@@ -4495,7 +4521,11 @@ window.SWPLACES = {
    "sec": "Phelleem",
    "note": "Brutal, rain-soaked Clone Wars campaign whose betrayal soured public opinion of the Republic.",
    "works": [
-    "Star Wars: Republic — the Jabiim arc (comics)"
+    "Star Wars: Republic — the Jabiim arc (comics)",
+    "Republic: The Battle of Jabiim",
+    "Empire: In the Shadows of Their Fathers",
+    "Empire: A Model Officer",
+    "Empire: The Wrong Side of the War"
    ],
    "mapok": 1,
    "v": 1,
@@ -4512,7 +4542,9 @@ window.SWPLACES = {
    "note": "Scavenger world where Rey was left as a child; site of the Empire's final battle against the New Republic.",
    "works": [
     "Episode VII — The Force Awakens",
-    "Poe Dameron (comics)"
+    "Poe Dameron (comics)",
+    "Before the Awakening",
+    "The Jaws of Jakku"
    ],
    "mapok": 1,
    "v": 1,
@@ -4737,7 +4769,8 @@ window.SWPLACES = {
    "note": "Stormy ocean world of the cloners; birthplace of the Grand Army of the Republic. Sources disagree on region — it is placed in Wild Space beyond the Outer Rim and is sometimes counted as extragalactic for its nearness to the Rishi Maze.",
    "works": [
     "Episode II — Attack of the Clones",
-    "The Clone Wars"
+    "The Clone Wars",
+    "Republic: The Battle of Kamino"
    ],
    "v": 1
   },
@@ -4829,7 +4862,8 @@ window.SWPLACES = {
    "works": [
     "Episode III — Revenge of the Sith",
     "The Bad Batch",
-    "Star Wars Jedi: Fallen Order"
+    "Star Wars Jedi: Fallen Order",
+    "Republic: The Hidden Enemy"
    ],
    "mapok": 1,
    "v": 1,
@@ -5300,7 +5334,8 @@ window.SWPLACES = {
    "works": [
     "Aftermath: Life Debt",
     "Darth Vader (2015 comic) #20",
-    "Darth Vader (2015 comic) #22-23"
+    "Darth Vader (2015 comic) #22-23",
+    "The Shape-Shifter Strikes"
    ],
    "mapok": 1,
    "v": 1,
@@ -5625,7 +5660,8 @@ window.SWPLACES = {
    "works": [
     "Star Wars Rebels",
     "Ahsoka",
-    "Thrawn"
+    "Thrawn",
+    "Ezra’s Gamble"
    ],
    "mapok": 1,
    "v": 1,
@@ -5746,7 +5782,8 @@ window.SWPLACES = {
    "note": "Dug homeworld and podracing world; the champion podracer Sebulba was born in the city of Pixelito here, while Gran colonists held its Senate seat.",
    "works": [
     "Episode I - The Phantom Menace (mentioned)",
-    "The Clone Wars"
+    "The Clone Wars",
+    "Republic: Emissaries to Malastare"
    ],
    "mapok": 1,
    "v": 1,
@@ -6020,7 +6057,8 @@ window.SWPLACES = {
    "note": "Swamp world also called Circarpous V; muddy battlefield in Solo and the setting of Splinter of the Mind's Eye.",
    "works": [
     "Solo: A Star Wars Story",
-    "Splinter of the Mind's Eye"
+    "Splinter of the Mind's Eye",
+    "Dark Times: Parallels"
    ],
    "mapok": 1,
    "v": 1
@@ -6095,7 +6133,9 @@ window.SWPLACES = {
    "sec": "Calamari",
    "note": "Aquatic homeworld of the Mon Calamari and Quarren, also called Dac.",
    "works": [
-    "The Clone Wars"
+    "The Clone Wars",
+    "Legacy: The Fate of Dac",
+    "Legacy vol. 2: Outcasts of the Broken Ring"
    ],
    "mapok": 1,
    "v": 1,
@@ -6217,7 +6257,8 @@ window.SWPLACES = {
    "works": [
     "Episode III - Revenge of the Sith",
     "Obi-Wan Kenobi",
-    "Rogue One"
+    "Rogue One",
+    "Terror on Mustafar"
    ],
    "mapok": 1,
    "v": 1,
@@ -6288,7 +6329,8 @@ window.SWPLACES = {
     "Episode I — The Phantom Menace",
     "Episode II — Attack of the Clones",
     "Episode III — Revenge of the Sith",
-    "Queen's Shadow"
+    "Queen's Shadow",
+    "Festival of Warriors"
    ],
    "v": 1,
    "idxok": 1
@@ -6445,7 +6487,9 @@ window.SWPLACES = {
     "Star Wars: The Old Republic",
     "Knights of the Old Republic II: The Sith Lords",
     "The Hutt Gambit",
-    "Aftermath: Life Debt"
+    "Aftermath: Life Debt",
+    "Republic: Emissaries to Malastare",
+    "Republic: Rite of Passage"
    ],
    "v": 1
   },
@@ -6776,7 +6820,8 @@ window.SWPLACES = {
    "note": "Jungle world of walled cities and beast-riders; Saw Gerrera's rebellion against Separatist occupation.",
    "works": [
     "Star Wars: The Clone Wars",
-    "Star Wars: Knights of the Old Republic II — The Sith Lords"
+    "Star Wars: Knights of the Old Republic II — The Sith Lords",
+    "Tales of the Jedi: Ulic Qel-Droma and the Beast Wars of Onderon"
    ],
    "mapok": 1,
    "v": 1,
@@ -6810,7 +6855,8 @@ window.SWPLACES = {
    "note": "Bounty-hunter haunt name-checked by Han Solo in an Echo Base corridor on Hoth; in canon, Clone Force 99 rescued Muchi from the ruins of Old Ord Mantell City.",
    "works": [
     "The Empire Strikes Back (mentioned)",
-    "Star Wars: The Bad Batch"
+    "Star Wars: The Bad Batch",
+    "Rebel Mission to Ord Mantell"
    ],
    "mapok": 1,
    "v": 1,
@@ -7533,7 +7579,8 @@ window.SWPLACES = {
    "sec": "Danjar",
    "note": "Lava-and-mountain world that housed a Separatist chemical-weapons base, destroyed by a Jedi strike team during the Clone Wars.",
    "works": [
-    "Star Wars: Republic"
+    "Star Wars: Republic",
+    "Republic: Blast Radius"
    ],
    "v": 1,
    "idxok": 1
@@ -7593,7 +7640,10 @@ window.SWPLACES = {
    "sec": "Darpa",
    "note": "Core World whose brutal Imperial occupation and blockade under Lord Tion feature in the second episode of the 1981 NPR radio dramatization of A New Hope (in Legends), where Leia arrives on a relief mission.",
    "works": [
-    "Star Wars (1981 NPR radio drama)"
+    "Star Wars (1981 NPR radio drama)",
+    "Empire: Princess… Warrior",
+    "Empire: What Sin Loyalty?",
+    "Knights of the Old Republic: Days of Fear"
    ],
    "v": 1,
    "idxok": 1
@@ -7609,7 +7659,9 @@ window.SWPLACES = {
    "sec": "Trilon",
    "note": "War-torn world where Asajj Ventress grew up and later fought in gladiatorial death matches until Count Dooku found her.",
    "works": [
-    "Star Wars: Clone Wars (2003 micro-series)"
+    "Star Wars: Clone Wars (2003 micro-series)",
+    "Republic: Hate and Fear",
+    "Republic: No Man’s Land"
    ],
    "mapok": 1,
    "v": 1,
@@ -7703,7 +7755,8 @@ window.SWPLACES = {
    "src": "https://www.jedipedia.net/wiki/Rendili",
    "note": "Core World shipyard, home of Rendili StarDrive; when its government joined the Separatists during the Clone Wars, a Republic fleet under Saesee Tiin, with Plo Koon among the negotiators, won back its Dreadnaught Home Defense Fleet.",
    "works": [
-    "Star Wars: Republic – Dreadnaughts of Rendili (comics)"
+    "Star Wars: Republic – Dreadnaughts of Rendili (comics)",
+    "Republic: The Dreadnaughts of Rendili"
    ],
    "mapok": 1,
    "v": 1,
@@ -7775,7 +7828,8 @@ window.SWPLACES = {
    "sec": "Narrant",
    "works": [
     "The Essential Atlas",
-    "Ultimate Alien Anthology"
+    "Ultimate Alien Anthology",
+    "Republic: No Man’s Land"
    ],
    "v": 1
   },
@@ -7958,7 +8012,9 @@ window.SWPLACES = {
    "note": "Twi'lek homeworld; major Clone Wars campaign and Rebellion-era setting.",
    "works": [
     "Star Wars: The Clone Wars",
-    "Star Wars Rebels"
+    "Star Wars Rebels",
+    "Republic: Rite of Passage",
+    "Empire: A Little Piece of Home"
    ],
    "v": 1,
    "idxok": 1
@@ -7991,7 +8047,8 @@ window.SWPLACES = {
    "note": "Clone Wars battleground where Order 66 was carried out against Jedi General Stass Allie.",
    "works": [
     "Star Wars: Episode III Revenge of the Sith",
-    "Star Wars: The Clone Wars"
+    "Star Wars: The Clone Wars",
+    "Republic: Siege of Saleucami"
    ],
    "v": 1,
    "idxok": 1
@@ -8615,7 +8672,12 @@ window.SWPLACES = {
    "note": "Ecumenopolis glassed by Darth Malak's orbital bombardment in 3956 BBY; the starting world of Knights of the Old Republic.",
    "works": [
     "Star Wars: Knights of the Old Republic",
-    "Star Wars: The Old Republic"
+    "Star Wars: The Old Republic",
+    "Knights of the Old Republic: Crossroads",
+    "Knights of the Old Republic: Commencement",
+    "Knights of the Old Republic: Knights of Suffering",
+    "Knights of the Old Republic: Vector",
+    "Knights of the Old Republic: Dueling Ambitions"
    ],
    "mapok": 1,
    "v": 1,
@@ -8634,7 +8696,16 @@ window.SWPLACES = {
    "works": [
     "Episode IV — A New Hope",
     "Episode I — The Phantom Menace",
-    "The Mandalorian"
+    "The Mandalorian",
+    "Republic: Outlander",
+    "Empire: Darklighter",
+    "X-Wing Rogue Squadron: Battleground: Tatooine",
+    "Legacy: Tatooine",
+    "The Ghostling Children",
+    "The Hunt for Anakin Skywalker",
+    "Trouble on Tatooine",
+    "Decide Your Destiny: Crisis on Coruscant",
+    "Podracing Tales"
    ],
    "mapok": 1,
    "v": 1,
@@ -8833,7 +8904,8 @@ window.SWPLACES = {
    "sec": "Jaso",
    "note": "Source of nearly all the galaxy's bacta, contested by the Zaltin and Xucphra corporations.",
    "works": [
-    "Star Wars: X-wing — The Bacta War"
+    "Star Wars: X-wing — The Bacta War",
+    "Republic: The Stark Hyperspace War"
    ],
    "mapok": 1,
    "v": 1,
@@ -9536,7 +9608,8 @@ window.SWPLACES = {
    "note": "World hiding Mount Tantiss: in Legends the Emperor's secret storehouse of Spaarti cloning cylinders, in canon the Empire's Tantiss Base cloning complex.",
    "works": [
     "Heir to the Empire (The Thrawn Trilogy)",
-    "Star Wars: The Bad Batch"
+    "Star Wars: The Bad Batch",
+    "Legacy: Monster"
    ],
    "v": 1,
    "idxok": 1
@@ -9773,7 +9846,8 @@ window.SWPLACES = {
    "sec": "Fellwe",
    "note": "Homeworld of the militant Yinchorri; their attempted uprising against the Republic drew in the Jedi Council shortly before The Phantom Menace.",
    "works": [
-    "Star Wars: Jedi Council — Acts of War"
+    "Star Wars: Jedi Council — Acts of War",
+    "Legacy: Noob"
    ],
    "v": 1,
    "idxok": 1

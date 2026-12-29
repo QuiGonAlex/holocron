@@ -46,7 +46,8 @@ window.SWFLOW = {
      ],
      "ids": [
       "knights-of-the-old-republic-kotor",
-      "knights-of-the-old-republic-ii-the-sith-lords"
+      "knights-of-the-old-republic-ii-the-sith-lords",
+      "kotor-comic"
      ]
     }
    },
@@ -86,7 +87,8 @@ window.SWFLOW = {
     "match": {
      "series": [
       "Darth Bane",
-      "Knight Errant"
+      "Knight Errant",
+      "Knight Errant — comics"
      ],
      "ids": [
       "jedi-vs-sith"
@@ -297,6 +299,7 @@ window.SWFLOW = {
     "lane": 1,
     "match": {
      "ids": [
+      "c-the-acolyte-kelnacca",
       "c-the-acolyte",
       "c-acolyte-wayseeker",
       "c-the-acolyte-the-crystal-crown"

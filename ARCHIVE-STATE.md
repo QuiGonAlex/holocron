@@ -25,7 +25,7 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
 
 - `index.html` — the engine (vanilla JS), loads seven data files. Nine views:
   Timeline, Series, A–Z, Paths, Gauntlet, Flow, Map, Audiobooks, Sourcebooks.
-- `data.js` — the catalogue, **691 entries** (454 Legends / 237 Canon).
+- `data.js` — the catalogue, **897 entries** (615 Legends / 282 Canon).
 - `paths.js` — 26 curated journeys, 280 annotated stops. **The heart**, and
   as of audit-24 fully audited (17 defects) and gated by `path-apply.js`.
 - `flow.js` — 22 saga nodes, the continuity map; every entry sits in exactly one node (test 24).
