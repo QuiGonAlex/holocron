@@ -1,0 +1,830 @@
+[
+ {
+  "t": "The Story of Star Wars",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Story record",
+  "k": "novel",
+  "cont": "legends",
+  "author": null,
+  "artist": null,
+  "publisher": "20th Century Fox Records",
+  "published": "1977",
+  "volumes": null,
+  "syn": "A story album of the first film on LP, with Roscoe Lee Browne as narrator; George Lucas and Alan Livingston produced it.",
+  "audiobook": "unabridged https://en.wikipedia.org/wiki/The_Story_of_Star_Wars",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Story_of_Star_Wars"
+  ],
+  "evidence": "The Story of Star Wars (1977), 20th Century Fox Records T-550, narrator Roscoe Lee Browne, producers George Lucas and Alan Livingston",
+  "doubt": "Script writer not stated on the page opened."
+ },
+ {
+  "t": "The Empire Strikes Back: The Adventures of Luke Skywalker",
+  "lay": "retelling",
+  "of": [
+   "episode-v-the-empire-strikes-back"
+  ],
+  "form": "Story record",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Cheryl Gard-Wornson and E. Jack Kaplan (narration)",
+  "artist": null,
+  "publisher": "RSO Records",
+  "published": "1980",
+  "volumes": null,
+  "syn": "The story album of the second film, narrated by Malachi Throne, with John Williams's music played by the London Symphony Orchestra.",
+  "audiobook": "unabridged https://www.discogs.com/master/514871-The-Original-Star-Wars-Cast-With-Narration-By-Malachi-Throne-The-Empire-Strikes-Back-The-Adventures-",
+  "sources": [
+   "https://www.discogs.com/master/514871-The-Original-Star-Wars-Cast-With-Narration-By-Malachi-Throne-The-Empire-Strikes-Back-The-Adventures-",
+   "https://www.discogs.com/release/496283-The-Original-Star-Wars-Cast-With-Narration-Malachi-Throne-The-Story-Of-The-Empire-Strikes-Back"
+  ],
+  "evidence": "The Empire Strikes Back: The Adventures Of Luke Skywalker, 1980, RSO RS-1-3081, narration by Malachi Throne; 1983 Buena Vista issue credits writers Gard-Wornson and Kaplan",
+  "doubt": "Writers taken from the 1983 Buena Vista issue (The Story of The Empire Strikes Back), assumed to be the same recording."
+ },
+ {
+  "t": "The Story of Return of the Jedi",
+  "lay": "retelling",
+  "of": [
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Story record",
+  "k": "novel",
+  "cont": "legends",
+  "author": null,
+  "artist": null,
+  "publisher": "Buena Vista Records",
+  "published": "1983",
+  "volumes": null,
+  "syn": "An LP retelling of the third film using soundtrack dialogue, effects and music, shortened to fit a record and packaged with a photo book.",
+  "audiobook": "unabridged https://swnz.co.nz/?p=6411",
+  "sources": [
+   "https://swnz.co.nz/?p=6411",
+   "https://en.wikipedia.org/wiki/The_Story_of_Star_Wars"
+  ],
+  "evidence": "The Story of Return of the Jedi, 1983, Buena Vista Records; Wikipedia: narrated by Chuck Riley",
+  "doubt": "Writer not stated."
+ },
+ {
+  "t": "Star Wars (read-along book and record)",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Read-along record",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Jymn Magon",
+  "artist": null,
+  "publisher": "Buena Vista Records (Rainbow in the UK)",
+  "published": "1979",
+  "volumes": null,
+  "syn": "The first Star Wars read-along: the original film retold in a 24-page book with a 7-inch record or cassette to follow page by page.",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "sources": [
+   "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures",
+   "https://reaganray.com/2020/04/24/buena-vista-read-along-records"
+  ],
+  "evidence": "Goodreads series: Star Wars (read-along book and record), Jymn Magon, 1979; starwars.com: Buena Vista (Rainbow) read-alongs, 1979",
+  "doubt": "A 1997 read-along version of the trilogy adapted by Randy Thornton also exists (https://starwarskidscast.blogspot.com/2017/03/read-and-listen-you-must-star-wars-read.html); not listed separately."
+ },
+ {
+  "t": "The Empire Strikes Back (read-along book and record)",
+  "lay": "retelling",
+  "of": [
+   "episode-v-the-empire-strikes-back"
+  ],
+  "form": "Read-along record",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Jymn Magon",
+  "artist": null,
+  "publisher": "Buena Vista Records (Rainbow in the UK)",
+  "published": "1980",
+  "volumes": null,
+  "syn": "The second film retold as a Buena Vista read-along: an illustrated booklet with a record or cassette to follow page by page.",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "sources": [
+   "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures",
+   "https://reaganray.com/2020/04/24/buena-vista-read-along-records"
+  ],
+  "evidence": "Goodreads series: The Empire Strikes Back (read-along book and record), Jymn Magon, 1980; starwars.com: Buena Vista (Rainbow) read-alongs, 1980",
+  "doubt": ""
+ },
+ {
+  "t": "Return of the Jedi (read-along book and record)",
+  "lay": "retelling",
+  "of": [
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Read-along record",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Jymn Magon",
+  "artist": null,
+  "publisher": "Buena Vista Records (Rainbow in the UK)",
+  "published": "1983",
+  "volumes": null,
+  "syn": "The third film retold as a Buena Vista read-along: a shortened, simplified version in an illustrated booklet with a record or cassette.",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "sources": [
+   "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures",
+   "https://reaganray.com/2020/04/24/buena-vista-read-along-records"
+  ],
+  "evidence": "Goodreads series: Return of the Jedi (read-along book and record), Jymn Magon, 1983; starwars.com: Buena Vista (Rainbow) read-alongs, 1983",
+  "doubt": ""
+ },
+ {
+  "t": "The Ewoks Join the Fight",
+  "lay": "retelling",
+  "of": [
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Read-along record",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Bonnie Bogart",
+  "artist": null,
+  "publisher": "Buena Vista Records (Rainbow in the UK)",
+  "published": "1983",
+  "volumes": null,
+  "syn": "A read-along from the Return of the Jedi line centred on the Ewoks, adapted from a Random House children's book rather than straight from the film.",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "sources": [
+   "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures",
+   "https://reaganray.com/2020/04/24/buena-vista-read-along-records"
+  ],
+  "evidence": "Goodreads series: The Ewoks Join the Fight, Bonnie Bogart, 1983; starwars.com: Buena Vista (Rainbow) read-alongs, 1983",
+  "doubt": "The starting point is itself a children's storybook; 'of' points at the film it is drawn from."
+ },
+ {
+  "t": "Droid World",
+  "lay": "retelling",
+  "of": [
+   "star-wars-marvel-1977-86"
+  ],
+  "form": "Read-along record",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Archie Goodwin",
+  "artist": null,
+  "publisher": "Buena Vista Records (Rainbow in the UK)",
+  "published": "1983",
+  "volumes": null,
+  "syn": "A 'Further Adventures' read-along that turns issue 47 of Marvel's Star Wars comic, the Droid World story, into a book with record or cassette.",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "sources": [
+   "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures",
+   "https://reaganray.com/2020/04/24/buena-vista-read-along-records"
+  ],
+  "evidence": "Goodreads series: Droid World, Archie Goodwin, 1983; starwars.com: Buena Vista (Rainbow) read-alongs, 1983",
+  "doubt": "Retells one Marvel issue; 'of' is the whole Marvel run. Year from Goodreads; starwars.com gives none."
+ },
+ {
+  "t": "Planet of the Hoojibs",
+  "lay": "retelling",
+  "of": [
+   "star-wars-marvel-1977-86"
+  ],
+  "form": "Read-along record",
+  "k": "novel",
+  "cont": "legends",
+  "author": "David Michelinie",
+  "artist": null,
+  "publisher": "Buena Vista Records (Rainbow in the UK)",
+  "published": "1983",
+  "volumes": null,
+  "syn": "A 'Further Adventures' read-along adapted from issue 55 of Marvel's Star Wars comic, retold as an illustrated booklet with record or cassette.",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "sources": [
+   "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures",
+   "https://reaganray.com/2020/04/24/buena-vista-read-along-records"
+  ],
+  "evidence": "Goodreads series: Planet of the Hoojibs, David Michelinie, 1983; starwars.com: Buena Vista (Rainbow) read-alongs, 1983",
+  "doubt": "Retells one Marvel issue; 'of' is the whole Marvel run. Year from Goodreads; starwars.com gives none."
+ },
+ {
+  "t": "The Ewok Adventure (read-along)",
+  "lay": "retelling",
+  "of": [
+   "ewok-films"
+  ],
+  "form": "Read-along record",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Ted Kryczko",
+  "artist": null,
+  "publisher": "Buena Vista Records (Rainbow in the UK)",
+  "published": "1984",
+  "volumes": null,
+  "syn": "The read-along version of the 1984 Ewok television film, released as a book-and-recording set in the United States but not in the UK.",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "sources": [
+   "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures",
+   "https://reaganray.com/2020/04/24/buena-vista-read-along-records"
+  ],
+  "evidence": "Goodreads series: The Ewok Adventure (read-along), Ted Kryczko, 1984; starwars.com: Buena Vista (Rainbow) read-alongs, 1984",
+  "doubt": ""
+ },
+ {
+  "t": "Ewoks: The Battle for Endor (read-along)",
+  "lay": "retelling",
+  "of": [
+   "ewok-films"
+  ],
+  "form": "Read-along record",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Ted Kryczko",
+  "artist": null,
+  "publisher": "Buena Vista Records (Rainbow in the UK)",
+  "published": "1985",
+  "volumes": null,
+  "syn": "The read-along version of the second Ewok television film, told in an illustrated booklet with a record or cassette.",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "sources": [
+   "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures",
+   "https://reaganray.com/2020/04/24/buena-vista-read-along-records"
+  ],
+  "evidence": "Goodreads series: Ewoks: The Battle for Endor (read-along), Ted Kryczko, 1985; starwars.com: Buena Vista (Rainbow) read-alongs, 1985",
+  "doubt": ""
+ },
+ {
+  "t": "Episode I: The Phantom Menace Read-Along Book and CD",
+  "lay": "retelling",
+  "of": [
+   "episode-i-the-phantom-menace"
+  ],
+  "form": "Read-along record",
+  "k": "novel",
+  "cont": "legends",
+  "author": null,
+  "artist": null,
+  "publisher": "Rhino Records",
+  "published": "1999",
+  "volumes": null,
+  "syn": "A 1999 read-along of the first prequel as a book with an audio CD; one listed edition was packaged with Micro Machines toys.",
+  "audiobook": "unabridged https://goodreads.com/book/show/12016696",
+  "sources": [
+   "https://goodreads.com/book/show/12016696",
+   "https://starwarskidscast.blogspot.com/2017/03/read-and-listen-you-must-star-wars-read.html",
+   "https://www.starwars.com/news/star-wars-in-the-uk-read-along-adventures"
+  ],
+  "evidence": "Goodreads: Star Wars: Episode I - The Phantom Menace Read-Along Book and CD [With Micro Machines], Rhino Records (listed as editor), 1999",
+  "doubt": "No writer credited. Rhino is listed by Goodreads as 'editor', publisher role assumed."
+ },
+ {
+  "t": "A New Hope Read-Along Storybook and CD",
+  "lay": "retelling",
+  "of": [
+   "c-anh"
+  ],
+  "form": "Read-along storybook and CD",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Randy Thornton",
+  "artist": "Brian Rood",
+  "publisher": "Disney–Lucasfilm Press",
+  "published": "2015",
+  "volumes": null,
+  "syn": "A newer read-along of the first film with Brian Rood's art and a CD of narration, music and character voices, from Luke meeting Obi-Wan to facing Vader.",
+  "audiobook": "unabridged https://youtini.com/book/a-new-hope-read-along-storybook",
+  "sources": [
+   "https://youtini.com/book/a-new-hope-read-along-storybook",
+   "https://jedipedia.net/wiki/A_New_Hope_Read-Along_Storybook_and_CD",
+   "https://starwarskidscast.blogspot.com/2017/03/read-and-listen-you-must-star-wars-read.html"
+  ],
+  "evidence": "youtini: Randy Thornton, illus. Brian Rood, 10 February 2015; jedipedia same",
+  "doubt": "One blog credits Elizabeth Schaefer for the 2015 trilogy."
+ },
+ {
+  "t": "The Empire Strikes Back Read-Along Storybook and CD",
+  "lay": "retelling",
+  "of": [
+   "c-esb"
+  ],
+  "form": "Read-along storybook and CD",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Lucasfilm Press",
+  "artist": "Brian Rood",
+  "publisher": "Disney–Lucasfilm Press",
+  "published": "2015",
+  "volumes": null,
+  "syn": "A newer read-along of the second film, illustrated by Brian Rood, with word-for-word narration and voices; it follows Luke's training with Yoda and Vader.",
+  "audiobook": "unabridged https://randomhousekids.com/books/809603/star-wars-the-empire-strikes-back-read-along-storybook-by-lucasfilm-press/",
+  "sources": [
+   "https://randomhousekids.com/books/809603/star-wars-the-empire-strikes-back-read-along-storybook-by-lucasfilm-press/",
+   "https://starwarskidscast.blogspot.com/2017/03/read-and-listen-you-must-star-wars-read.html",
+   "https://books.disney.com/?p=19570"
+  ],
+  "evidence": "Publisher page: Lucasfilm Press, illus. Brian Rood, 10 March 2015",
+  "doubt": "Individual writer uncertain: blog says Elizabeth Schaefer, the 2018 bind-up credits Randy Thornton. Date is from the ebook listing."
+ },
+ {
+  "t": "Return of the Jedi Read-Along Storybook and CD",
+  "lay": "retelling",
+  "of": [
+   "c-rotj"
+  ],
+  "form": "Read-along storybook and CD",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Lucasfilm Press",
+  "artist": null,
+  "publisher": "Disney–Lucasfilm Press",
+  "published": "2015",
+  "volumes": null,
+  "syn": "A newer read-along of the third film, in which the Rebellion takes on a second Death Star, with music, sound effects and character voices.",
+  "audiobook": "unabridged https://randomhousekids.com/books/809598/star-wars-return-of-the-jedi-read-along-storybook-by-lucasfilm-press/",
+  "sources": [
+   "https://randomhousekids.com/books/809598/star-wars-return-of-the-jedi-read-along-storybook-by-lucasfilm-press/",
+   "https://starwarskidscast.blogspot.com/2017/03/read-and-listen-you-must-star-wars-read.html",
+   "https://books.disney.com/?p=19570"
+  ],
+  "evidence": "Publisher page: Lucasfilm Press, 7 April 2015",
+  "doubt": "Individual writer uncertain (Schaefer per blog, Thornton per bind-up). Date is from the ebook listing."
+ },
+ {
+  "t": "The Phantom Menace Read-Along Storybook and CD",
+  "lay": "retelling",
+  "of": [
+   "c-tpm"
+  ],
+  "form": "Read-along storybook and CD",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Elizabeth Schaefer",
+  "artist": "Brian Rood",
+  "publisher": "Disney–Lucasfilm Press",
+  "published": "2017",
+  "volumes": null,
+  "syn": "A newer storybook-and-CD telling of Episode I with art by Brian Rood, made to be read along with its recording.",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/The_Phantom_Menace_Read-Along_Storybook_and_CD",
+  "sources": [
+   "https://starwars.archivum.wiki/article/The_Phantom_Menace_Read-Along_Storybook_and_CD",
+   "https://youtini.com/book/the-phantom-menace-read-along-storybook"
+  ],
+  "evidence": "archivum: Elizabeth Schaefer, illus. Brian Rood, 3 January 2017, Disney–Lucasfilm Press",
+  "doubt": ""
+ },
+ {
+  "t": "Attack of the Clones Read-Along Storybook and CD",
+  "lay": "retelling",
+  "of": [
+   "c-aotc"
+  ],
+  "form": "Read-along storybook and CD",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Elizabeth Schaefer",
+  "artist": null,
+  "publisher": "Disney–Lucasfilm Press",
+  "published": "2017",
+  "volumes": null,
+  "syn": "An illustrated storybook-and-CD set that goes back through Episode II, one of the prequel read-alongs issued in early 2017.",
+  "audiobook": "unabridged https://youtini.com/book/attack-of-the-clones-read-along-storybook",
+  "sources": [
+   "https://youtini.com/book/attack-of-the-clones-read-along-storybook",
+   "https://starwarskidscast.blogspot.com/2017/03/read-and-listen-you-must-star-wars-read.html"
+  ],
+  "evidence": "youtini: Disney-Lucasfilm Press, 7 February 2017; blog: prequel editions by Elizabeth Schaefer",
+  "doubt": "Writer from the blog only."
+ },
+ {
+  "t": "Revenge of the Sith Read-Along Storybook and CD",
+  "lay": "retelling",
+  "of": [
+   "c-rots"
+  ],
+  "form": "Read-along storybook and CD",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Elizabeth Schaefer",
+  "artist": null,
+  "publisher": "Disney–Lucasfilm Press",
+  "published": "2017",
+  "volumes": null,
+  "syn": "An illustrated storybook-and-CD set that goes back through Episode III, one of the prequel read-alongs issued in early 2017.",
+  "audiobook": "unabridged https://youtini.com/book/revenge-of-the-sith-read-along-storybook",
+  "sources": [
+   "https://youtini.com/book/revenge-of-the-sith-read-along-storybook",
+   "https://starwarskidscast.blogspot.com/2017/03/read-and-listen-you-must-star-wars-read.html"
+  ],
+  "evidence": "youtini: Disney-Lucasfilm Press, 7 March 2017; blog: prequel editions by Elizabeth Schaefer",
+  "doubt": "Writer from the blog only."
+ },
+ {
+  "t": "The Force Awakens Read-Along Storybook and CD",
+  "lay": "retelling",
+  "of": [
+   "c-tfa"
+  ],
+  "form": "Read-along storybook and CD",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Elizabeth Schaefer",
+  "artist": null,
+  "publisher": "Disney–Lucasfilm Press",
+  "published": "2016",
+  "volumes": null,
+  "syn": "The seventh film retold as an illustrated 8x8 storybook with an audio CD, part of the Disney–Lucasfilm read-along line.",
+  "audiobook": "unabridged https://youtini.com/media/the-force-awakens-read-along-storybook",
+  "sources": [
+   "https://youtini.com/media/the-force-awakens-read-along-storybook",
+   "https://starwarskidscast.blogspot.com/2017/03/read-and-listen-you-must-star-wars-read.html"
+  ],
+  "evidence": "youtini: Elizabeth Schaefer, 5 April 2016",
+  "doubt": "Publisher name not on the youtini page; taken from the line."
+ },
+ {
+  "t": "The Last Jedi Read-Along Storybook and CD",
+  "lay": "retelling",
+  "of": [
+   "c-tlj"
+  ],
+  "form": "Read-along storybook and CD",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Elizabeth Schaefer",
+  "artist": "Brian Rood",
+  "publisher": "Disney–Lucasfilm Press",
+  "published": "2018",
+  "volumes": null,
+  "syn": "The eighth film retold in 29 pages of colour art by Brian Rood with an audio CD produced by Randy Thornton, aimed at ages three and up.",
+  "audiobook": "unabridged https://search.schlowlibrary.org/Record/480732/Description",
+  "sources": [
+   "https://search.schlowlibrary.org/Record/480732/Description"
+  ],
+  "evidence": "Library record: Elizabeth Schaefer (adaptor), Disney-Lucasfilm Press, 2018, illus. Brian Rood",
+  "doubt": "Catalogue gives 2018 but its description says first edition 2017."
+ },
+ {
+  "t": "Solo: A Star Wars Story Read-Along Storybook and CD",
+  "lay": "retelling",
+  "of": [
+   "c-solo"
+  ],
+  "form": "Read-along storybook and CD",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Lucasfilm Press",
+  "artist": null,
+  "publisher": "Disney–Lucasfilm Press",
+  "published": "2018",
+  "volumes": null,
+  "syn": "A 32-page book-and-CD version of the Han Solo film, with sound effects, word-for-word narration and character voices.",
+  "audiobook": "unabridged https://www.angusrobertson.com.au/books/solo-a-star-wars-story-read-along-storybook-and-cd-lucasfilm-press/p/9781368016261",
+  "sources": [
+   "https://www.angusrobertson.com.au/books/solo-a-star-wars-story-read-along-storybook-and-cd-lucasfilm-press/p/9781368016261"
+  ],
+  "evidence": "Lucasfilm Press, Disney Lucasfilm Press, 24/07/2018",
+  "doubt": "No individual writer named."
+ },
+ {
+  "t": "Star Wars: The Original Radio Drama",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Radio drama",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Brian Daley",
+  "artist": null,
+  "publisher": "NPR / HighBridge",
+  "published": "1981",
+  "volumes": null,
+  "syn": "A 13-part NPR serial that expands the first film, restoring cut scenes such as Luke's reunion with Biggs and showing how Leia got the Death Star plans.",
+  "audiobook": "unabridged https://en.wikipedia.org/wiki/Star_Wars_(radio_series)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)",
+   "https://highbridgecompany.com/2014/03/14/seeing-red-star-wars-crimson-empire-audio-drama/"
+  ],
+  "evidence": "Written by Brian Daley, directed by John Madden, 13 episodes, March-May 1981",
+  "doubt": "Catalogue has a single row 'radio-dramas' covering this; listed separately per instructions. "
+ },
+ {
+  "t": "The Empire Strikes Back: The Original Radio Drama",
+  "lay": "retelling",
+  "of": [
+   "episode-v-the-empire-strikes-back"
+  ],
+  "form": "Radio drama",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Brian Daley",
+  "artist": null,
+  "publisher": "NPR / HighBridge",
+  "published": "1983",
+  "volumes": null,
+  "syn": "A 10-part radio serial of the second film that adds an Imperial attack on a Rebel convoy before the opening and a tense Han and Luke talk on Hoth.",
+  "audiobook": "unabridged https://en.wikipedia.org/wiki/Star_Wars_(radio_series)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)",
+   "https://highbridgecompany.com/2014/03/14/seeing-red-star-wars-crimson-empire-audio-drama/"
+  ],
+  "evidence": "Written by Daley, directed by Madden, 10 episodes, February-April 1983",
+  "doubt": "Catalogue has a single row 'radio-dramas' covering this; listed separately per instructions. "
+ },
+ {
+  "t": "Return of the Jedi: The Original Radio Drama",
+  "lay": "retelling",
+  "of": [
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Radio drama",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Brian Daley",
+  "artist": null,
+  "publisher": "NPR / HighBridge",
+  "published": "1996",
+  "volumes": null,
+  "syn": "A six-part serial of the third film from HighBridge, adding a scene of Luke building his lightsaber on Tatooine; John Whitman contributed material.",
+  "audiobook": "unabridged https://en.wikipedia.org/wiki/Star_Wars_(radio_series)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)",
+   "https://highbridgecompany.com/2014/03/14/seeing-red-star-wars-crimson-empire-audio-drama/"
+  ],
+  "evidence": "Written by Daley (additional material John Whitman), 6 episodes, November 1996, Highbridge Audio",
+  "doubt": "Catalogue has a single row 'radio-dramas' covering this; listed separately per instructions. "
+ },
+ {
+  "t": "Dark Empire (audio drama)",
+  "lay": "retelling",
+  "of": [
+   "dark-empire"
+  ],
+  "form": "Audio drama",
+  "k": "novel",
+  "cont": "legends",
+  "author": "John Whitman (adaptation); from Tom Veitch",
+  "artist": null,
+  "publisher": "Time Warner AudioBooks",
+  "published": "1994",
+  "volumes": "2 cassettes",
+  "syn": "Full-cast version of the comic with fuller dialogue: Ackbar takes Dodonna's place, Luke and the twins get new hologram moments, and some action is cut.",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/dark_empire_(audio)",
+  "sources": [
+   "https://starwars.archivum.wiki/article/dark_empire_(audio)",
+   "https://en.wikipedia.org/wiki/Dark_Empire",
+   "https://reactormag.com/sounds-of-star-wars-the-audio-dramas/"
+  ],
+  "evidence": "archivum: 1994, Time Warner AudioBooks, adapted by John Whitman",
+  "doubt": ""
+ },
+ {
+  "t": "Dark Empire II (audio drama)",
+  "lay": "retelling",
+  "of": [
+   "dark-empire-ii"
+  ],
+  "form": "Audio drama",
+  "k": "novel",
+  "cont": "legends",
+  "author": "John Whitman (adaptation); from Tom Veitch",
+  "artist": null,
+  "publisher": "Time Warner AudioBooks",
+  "published": "1995",
+  "volumes": "2 cassettes",
+  "syn": "Full-cast version of the second series: it drops Lando and the droids, among others, adds a Luke and Kam Solusar duel and trims the Duros sequence.",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/dark_empire_ii_(audio)",
+  "sources": [
+   "https://starwars.archivum.wiki/article/dark_empire_ii_(audio)",
+   "https://en.wikipedia.org/wiki/Dark_Empire",
+   "https://reactormag.com/sounds-of-star-wars-the-audio-dramas/"
+  ],
+  "evidence": "archivum: 1995, Time Warner AudioBooks, adapted by John Whitman",
+  "doubt": ""
+ },
+ {
+  "t": "Empire's End (audio drama)",
+  "lay": "retelling",
+  "of": [
+   "empire-s-end"
+  ],
+  "form": "Audio drama",
+  "k": "novel",
+  "cont": "legends",
+  "author": "John Whitman (adaptation); from Tom Veitch",
+  "artist": null,
+  "publisher": "Time Warner AudioBooks",
+  "published": "1995",
+  "volumes": "1 CD",
+  "syn": "A 43-minute full-cast version on one CD, first issued as a bonus in the Dark Empire collector's set, with more dialogue than the comic and a female Jenks.",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/empire's_end_(audio)",
+  "sources": [
+   "https://starwars.archivum.wiki/article/empire's_end_(audio)",
+   "https://en.wikipedia.org/wiki/Dark_Empire",
+   "https://reactormag.com/sounds-of-star-wars-the-audio-dramas/"
+  ],
+  "evidence": "archivum: released 17 October 1995, John Whitman, Time Warner AudioBooks",
+  "doubt": ""
+ },
+ {
+  "t": "Tales of the Jedi (audio drama)",
+  "lay": "retelling",
+  "of": [
+   "tales-knights-of-the-old-republic",
+   "the-freedon-nadd-uprising"
+  ],
+  "form": "Audio drama",
+  "k": "novel",
+  "cont": "legends",
+  "author": "John Whitman (adaptation); from Tom Veitch",
+  "artist": null,
+  "publisher": "Time Warner AudioBooks",
+  "published": "1995",
+  "volumes": "2 cassettes",
+  "syn": "Full-cast adaptation of the Old Republic comics Knights of the Old Republic and The Freedon Nadd Uprising, both written by Tom Veitch.",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/tales_of_the_jedi_(audio)",
+  "sources": [
+   "https://starwars.archivum.wiki/article/tales_of_the_jedi_(audio)",
+   "https://reactormag.com/sounds-of-star-wars-the-audio-dramas/"
+  ],
+  "evidence": "archivum: January 1995, Time Warner AudioBooks, adapted by John Whitman",
+  "doubt": ""
+ },
+ {
+  "t": "Tales of the Jedi: Dark Lords of the Sith (audio drama)",
+  "lay": "retelling",
+  "of": [
+   "dark-lords-of-the-sith"
+  ],
+  "form": "Audio drama",
+  "k": "novel",
+  "cont": "legends",
+  "author": "John Whitman (adaptation); from Kevin J. Anderson and Tom Veitch",
+  "artist": null,
+  "publisher": "Time Warner AudioBooks / HighBridge",
+  "published": "1995",
+  "volumes": null,
+  "syn": "The follow-up drama, with Ulic Qel-Droma, Nomi Sunrider and young Jedi fighting for the Old Republic as the Sith grow stronger. Nomi has a new actress.",
+  "audiobook": "unabridged https://www.abebooks.com/9781570422980/Star-Wars-Tales-Jedi-Dark-1570422982/plp",
+  "sources": [
+   "https://www.abebooks.com/9781570422980/Star-Wars-Tales-Jedi-Dark-1570422982/plp",
+   "https://blackwells.co.uk/bookshop/product/Star-Wars-Tales-of-the-Jedi-Dark-Lords-of-the-Sith-by-Kevin-J-Anderson-Tom-Veitch-John-Whitman-adapted-by-Ensemble-cast-performer-John-Cygan-performer-Glynnis-Talken-performer-Jim-Ward-performer/9781565111998",
+   "https://reactormag.com/sounds-of-star-wars-the-audio-dramas/"
+  ],
+  "evidence": "Abebooks: Anderson, 1995 cassettes; Blackwell's: adapted by John Whitman, HighBridge, 28 May 1997",
+  "doubt": "Year conflict: 1995 (AbeBooks, listed as Hachette Audio) vs 1997 (HighBridge edition). Cassette count not confirmed."
+ },
+ {
+  "t": "Dark Forces: Soldier for the Empire (audio drama)",
+  "lay": "retelling",
+  "of": [
+   "dark-forces-soldier-for-the-empire"
+  ],
+  "form": "Audio drama",
+  "k": "novel",
+  "cont": "legends",
+  "author": "John Whitman (script); from William C. Dietz",
+  "artist": null,
+  "publisher": "HighBridge Audio",
+  "published": "1997",
+  "volumes": "2 cassettes",
+  "syn": "Full-cast version of Dietz's book: Imperial cadet Kyle Katarn's past and his turn to the Rebel cause, with narrator, sound effects and film music.",
+  "audiobook": "unabridged https://blackwells.co.uk/bookshop/product/Star-Wars-Dark-Forces-Solider-for-the-Empire-by-William-C-Dietz/9781565112025",
+  "sources": [
+   "https://blackwells.co.uk/bookshop/product/Star-Wars-Dark-Forces-Solider-for-the-Empire-by-William-C-Dietz/9781565112025",
+   "https://thelogbook.com/logbook/series/star-wars/wars-audio/dark-forces-audio"
+  ],
+  "evidence": "Blackwell's: William C. Dietz, written by John Whitman, HighBridge, 5 March 1997",
+  "doubt": ""
+ },
+ {
+  "t": "Dark Forces: Rebel Agent (audio drama)",
+  "lay": "retelling",
+  "of": [
+   "dark-forces-rebel-agent"
+  ],
+  "form": "Audio drama",
+  "k": "novel",
+  "cont": "legends",
+  "author": "John Whitman (script); from William C. Dietz",
+  "artist": null,
+  "publisher": "HighBridge Audio",
+  "published": "1998",
+  "volumes": "2 cassettes",
+  "syn": "Full-cast version of the second book: after learning his father was murdered, Kyle Katarn follows the trail of the Valley of the Jedi.",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/dark_forces:_rebel_agent_audio_drama",
+  "sources": [
+   "https://starwars.archivum.wiki/article/dark_forces:_rebel_agent_audio_drama",
+   "https://thelogbook.com/logbook/series/star-wars/wars-audio/dark-forces-audio"
+  ],
+  "evidence": "archivum: March 1998, HighBridge, John Whitman adapting Dietz",
+  "doubt": ""
+ },
+ {
+  "t": "Dark Forces: Jedi Knight (audio drama)",
+  "lay": "retelling",
+  "of": [
+   "dark-forces-jedi-knight"
+  ],
+  "form": "Audio drama",
+  "k": "novel",
+  "cont": "legends",
+  "author": "John Whitman (script); from William C. Dietz",
+  "artist": null,
+  "publisher": "HighBridge Audio",
+  "published": "1998",
+  "volumes": "2 cassettes",
+  "syn": "Full-cast version of the third book: the Dark Jedi Jerec marches on Ruusan for the Valley of the Jedi, while Kyle and Jan get there to oppose him.",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/dark_forces:_jedi_knight_audio_drama",
+  "sources": [
+   "https://starwars.archivum.wiki/article/dark_forces:_jedi_knight_audio_drama",
+   "https://thelogbook.com/logbook/series/star-wars/wars-audio/dark-forces-audio"
+  ],
+  "evidence": "archivum: 1998, HighBridge, John Whitman adapting Dietz's novel",
+  "doubt": "Release order of cassette and CD dates on the page is odd (CD August, cassette November)."
+ },
+ {
+  "t": "Crimson Empire (audio drama)",
+  "lay": "retelling",
+  "of": [
+   "crimson-empire"
+  ],
+  "form": "Audio drama",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Mike Richardson and Randy Stradley (comic); adapter not stated",
+  "artist": null,
+  "publisher": "HighBridge Audio",
+  "published": "1999",
+  "volumes": "2 cassettes",
+  "syn": "Full-cast version of the six-issue comic about Royal Guards Kir Kanos and Carnor Jax turned enemies, directed by Peter Moore with film music.",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/crimson_empire_(audio)",
+  "sources": [
+   "https://starwars.archivum.wiki/article/crimson_empire_(audio)",
+   "https://jedi-bibliothek.de/?p=106759",
+   "https://highbridgecompany.com/2014/03/14/seeing-red-star-wars-crimson-empire-audio-drama/"
+  ],
+  "evidence": "archivum: 2 March 1999, HighBridge, director Peter Moore, producer Tom Voegeli",
+  "doubt": "Script adapter not credited on any page opened."
+ },
+ {
+  "t": "Doctor Aphra (audio drama)",
+  "lay": "retelling",
+  "of": [
+   "c-darth-vader-2015"
+  ],
+  "form": "Audio drama",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Sarah Kuhn",
+  "artist": null,
+  "publisher": "Random House Audio",
+  "published": "2020",
+  "volumes": null,
+  "syn": "A full-cast retelling of Aphra's part in Marvel's Darth Vader, told by Aphra herself as an unreliable recording, with added backstory and new scenes.",
+  "audiobook": "unabridged https://books.apple.com/us/audiobook/doctor-aphra-star-wars-unabridged/id1524330964",
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/636423/doctor-aphra-star-wars-by-script-by-sarah-kuhn/",
+   "https://www.starwars.com/news/sarah-kuhn-talks-doctor-aphra-an-audiobook-original"
+  ],
+  "evidence": "PRH: Sarah Kuhn, audiobook 21 July 2020; starwars.com: adapts Marvel's Darth Vader",
+  "doubt": "'Unabridged' is from the Apple Books listing title seen in search."
+ },
+ {
+  "t": "Star Wars: Die Skywalker Saga (German film audio dramas)",
+  "lay": "retelling",
+  "of": [
+   "c-tpm",
+   "c-aotc",
+   "c-rots",
+   "c-anh",
+   "c-esb",
+   "c-rotj",
+   "c-tfa",
+   "c-tlj",
+   "c-tros"
+  ],
+  "form": "Audio drama",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Oliver Döring and Gabriele Bingenheimer (adaptation); George Lucas (author credit)",
+  "artist": null,
+  "publisher": "Walt Disney Records / Universal",
+  "published": "2024",
+  "volumes": null,
+  "syn": "German-language audio dramas of the nine saga films, built on the dubbed film voices and sound; gathered as a nine-CD box of about ten hours.",
+  "audiobook": "unabridged https://www.exlibris.ch/de/musik/cd/star-wars/star-wars-die-skywalker-saga-9cd-hoerspielbox/id/0050087552954/",
+  "sources": [
+   "https://www.exlibris.ch/de/musik/cd/star-wars/star-wars-die-skywalker-saga-9cd-hoerspielbox/id/0050087552954/",
+   "https://preigu.de/hoerspiele/star-wars-die-dunkle-bedrohung-filmhoerspiel/114889861"
+  ],
+  "evidence": "exlibris: Die Skywalker Saga 9CD-Hörspielbox, Döring/Bingenheimer, Disney, 28.06.2024, 619 minutes",
+  "doubt": "2024 is the box date; individual discs are older (Episode I listed 30.11.2018, Joachim Kerzel narrating). The box is a collection, so the catalogue may prefer one entry per film with original years, which were not established."
+ }
+]

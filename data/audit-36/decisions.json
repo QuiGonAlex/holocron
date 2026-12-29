@@ -1,0 +1,931 @@
+{
+ "Star Wars (LINE Webtoon; Story Before The Force Awakens)": {
+  "skip": "same work as Star Wars (Hong Jacga webtoon)"
+ },
+ "The Mandalorian: The Manga (season one adaptation)": {
+  "t": "The Mandalorian: The Manga",
+  "published": "2022-2024",
+  "volumes": "4",
+  "author": "",
+  "n": "Art by Yusuke Osawa. Square Enix in Japan (2022–2024, 4 volumes); in English from VIZ Media, then Random House Worlds, volume 4 due February 2027"
+ },
+ "Thrawn: The Manga": {
+  "volumes": "volume 1 of a planned 4"
+ },
+ "Jedi: Fallen Order (manga adaptation)": {
+  "volumes": "3 volumes so far",
+  "n": "Panini Manga in Europe (2026), 3 volumes so far, by Mangado and Sideranch; Random House Worlds publishes it in the US from 2027"
+ },
+ "Star Wars: Visions: The Manga Anthology": {
+  "form": "Manga adaptation",
+  "series": "Star Wars: Visions"
+ },
+ "Star Wars: Visions #1 (Takashi Okazaki, 2022)": {
+  "of": [
+   "c-visions"
+  ],
+  "series": "Star Wars: Visions"
+ },
+ "Star Wars: Visions - Peach Momoko #1": {
+  "t": "Star Wars: Visions – Peach Momoko #1",
+  "era": "Rise of the First Order",
+  "series": "Star Wars: Visions"
+ },
+ "Star Wars: Visions - Takashi Okazaki #1 (The Ronin and the Droid)": {
+  "t": "Star Wars: Visions – Takashi Okazaki #1",
+  "of": [
+   "c-visions"
+  ],
+  "series": "Star Wars: Visions"
+ },
+ "Star Wars Manga: Black": {
+  "era": "Rebellion",
+  "n": "Tokyopop (2005), art by Shin-ichi Hiromoto, Formalin, Nao and Furi Furi Company; one contributor calls it non-canon, the book itself does not say"
+ },
+ "Star Wars Manga: Silver": {
+  "era": "Rebellion",
+  "n": "Tokyopop (2005), art by Shin-ichi Hiromoto, Hitoshi Ariga, Baron Ueda and others; one contributor calls it non-canon, the book itself does not say"
+ },
+ "Star Wars: A New Hope Cinestory Comic": {
+  "form": "Photo comic",
+  "series": "Cinestory comics"
+ },
+ "Spark of Rebellion: A Star Wars Rebels Cinestory Comic": {
+  "form": "Photo comic",
+  "series": "Cinestory comics"
+ },
+ "Path of the Jedi: A Star Wars Rebels Cinestory Comic": {
+  "form": "Photo comic",
+  "series": "Cinestory comics"
+ },
+ "Maul: A Star Wars Rebels Cinestory Comic": {
+  "form": "Photo comic",
+  "series": "Cinestory comics"
+ },
+ "The Clone Wars: Season 7: Volume 1 (Screen Comix)": {
+  "form": "Photo comic",
+  "series": "Screen Comix"
+ },
+ "The Clone Wars: Ahsoka vs. Maul (Screen Comix)": {
+  "form": "Photo comic",
+  "series": "Screen Comix"
+ },
+ "The Mandalorian: Season 1: Volume 1 (Screen Comix)": {
+  "form": "Photo comic",
+  "series": "Screen Comix"
+ },
+ "The Mandalorian: The Rescue (Screen Comix)": {
+  "form": "Photo comic",
+  "series": "Screen Comix"
+ },
+ "The Empire Strikes Back (Screen Comix)": {
+  "form": "Photo comic",
+  "series": "Screen Comix"
+ },
+ "The Rise of Skywalker (Screen Comix)": {
+  "form": "Photo comic",
+  "series": "Screen Comix"
+ },
+ "Star Wars Resistance Animation magazine comic strips": {
+  "form": "Comic strip",
+  "volumes": "4 strips"
+ },
+ "LEGO Star Wars: Revenge of the Brick": {
+  "era": "Rise of the Empire",
+  "artist": "",
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: The Quest for R2-D2": {
+  "era": "Rise of the Empire",
+  "artist": "",
+  "author": "Michael Pratt and others",
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: Bombad Bounty": {
+  "era": "Rebellion",
+  "n": "The LEGO Group (2010), made by M2Film; StarWars.com lists it under 2012",
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: The Padawan Menace": {
+  "era": "Rise of the Empire",
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: The Empire Strikes Out": {
+  "era": "Rebellion",
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: The Yoda Chronicles": {
+  "era": "Rise of the Empire",
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: The New Yoda Chronicles": {
+  "era": "Rise of the Empire",
+  "n": "Disney XD (2014), 4 episodes, by Michael Price; kept with The Yoda Chronicles, though it aired after the 2014 reset",
+  "series": "LEGO Star Wars",
+  "cont": "legends"
+ },
+ "LEGO Star Wars: The Resistance Rises": {
+  "era": "Rise of the First Order",
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: The Freemaker Adventures": {
+  "era": "Age of Rebellion",
+  "author": "Bill Motz and Bob Roth",
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: All-Stars": {
+  "era": "Rise of the First Order",
+  "author": "Bill Motz and Bob Roth",
+  "series": "LEGO Star Wars"
+ },
+ "The LEGO Star Wars Holiday Special": {
+  "era": "New Jedi Order",
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: Terrifying Tales": {
+  "era": "New Jedi Order",
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: Summer Vacation": {
+  "era": "New Jedi Order",
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: Rebuild the Galaxy": {
+  "era": "New Jedi Order",
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past": {
+  "t": "LEGO Star Wars: Rebuild the Galaxy – Pieces of the Past",
+  "era": "New Jedi Order",
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: Castaways": {
+  "era": "Rise of the First Order",
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars III: The Clone Wars": {
+  "era": "Rise of the Empire",
+  "series": "LEGO Star Wars"
+ },
+ "Star Wars: Attack on the Death Star": {
+  "n": "Japanese computer game (1991); no page read names its publisher"
+ },
+ "Star Wars Arcade": {
+  "n": "Sega and LucasArts (1994), developed by Sega AM3; one list gives 1993"
+ },
+ "LEGO Star Wars: The Force Awakens": {
+  "n": "Warner Bros. Interactive Entertainment (2016), developed by TT Fusion, written by Graham Goring",
+  "series": "LEGO Star Wars"
+ },
+ "Revenge of the Sith (video game)": {
+  "n": "LucasArts (2005), developed by The Collective; Ubisoft made a separate handheld game"
+ },
+ "The Phantom Menace (manga adaptation)": {
+  "n": "Shogakukan in Japan, Dark Horse in English (1999–2000), 2 volumes, by Kia Asamiya"
+ },
+ "Star Wars (Hong Jacga webtoon)": {
+  "y": "0 BBY–4 ABY"
+ },
+ "Star Wars (special young readers edition)": {
+  "form": "Young readers' edition",
+  "n": "Sphere in the UK, also Scholastic (1978), shortened by an uncredited writer from George Lucas's novelization"
+ },
+ "The Empire Strikes Back (special young reader's edition)": {
+  "form": "Young readers' edition",
+  "n": "Sphere (1980), shortened by an uncredited writer from Donald F. Glut's novelization"
+ },
+ "Return of the Jedi (junior novel)": {
+  "form": "Young readers' edition",
+  "n": "Futura (1983), shortened by an uncredited writer from James Kahn's novelization"
+ },
+ "Episode I Journal: Anakin Skywalker": {
+  "series": "Episode I Journals"
+ },
+ "Episode I Journal: Queen Amidala": {
+  "series": "Episode I Journals"
+ },
+ "Episode I Journal: Darth Maul": {
+  "series": "Episode I Journals"
+ },
+ "Star Wars Journal: Captive to Evil": {
+  "series": "Star Wars Journals"
+ },
+ "Star Wars Journal: Hero for Hire": {
+  "series": "Star Wars Journals"
+ },
+ "Star Wars Journal: The Fight for Justice": {
+  "series": "Star Wars Journals"
+ },
+ "The Clone Wars: Grievous Attacks!": {
+  "form": "Junior novelization",
+  "era": "Rise of the Empire",
+  "series": "The Clone Wars junior novels"
+ },
+ "The Clone Wars: Bounty Hunter: Boba Fett": {
+  "form": "Junior novelization",
+  "era": "Rise of the Empire",
+  "series": "The Clone Wars junior novels"
+ },
+ "The Clone Wars: Defenders of the Republic": {
+  "form": "Junior novelization",
+  "era": "Rise of the Empire",
+  "series": "The Clone Wars junior novels"
+ },
+ "The Clone Wars: Warriors of the Deep": {
+  "form": "Junior novelization",
+  "era": "Rise of the Empire",
+  "series": "The Clone Wars junior novels"
+ },
+ "The Clone Wars: Darth Maul: Shadow Conspiracy": {
+  "form": "Junior novelization",
+  "era": "Rise of the Empire",
+  "series": "The Clone Wars junior novels"
+ },
+ "Star Wars (Step-Up Movie Adventures)": {
+  "form": "Young readers' edition",
+  "series": "Step-Up Movie Adventures"
+ },
+ "The Empire Strikes Back (Step-Up Movie Adventures)": {
+  "form": "Young readers' edition",
+  "series": "Step-Up Movie Adventures"
+ },
+ "Return of the Jedi (Step-Up Movie Adventures)": {
+  "form": "Young readers' edition",
+  "series": "Step-Up Movie Adventures"
+ },
+ "The Clone Wars (junior novelization)": {
+  "era": "Rise of the Empire"
+ },
+ "Star Wars Rebels: Rise of the Rebels": {
+  "series": "Star Wars Rebels chapter books"
+ },
+ "Star Wars Rebels: Droids in Distress": {
+  "series": "Star Wars Rebels chapter books"
+ },
+ "Star Wars Rebels: Ezra's Duel with Danger": {
+  "series": "Star Wars Rebels chapter books"
+ },
+ "Star Wars Rebels: Battle to the End": {
+  "series": "Star Wars Rebels chapter books"
+ },
+ "Forces of Destiny: Daring Adventures, Volume 1": {
+  "series": "Forces of Destiny chapter books",
+  "syn": "Prose chapter book based on the Forces of Destiny animated shorts, with stories about Rey, Padmé and Sabine and introductions by Maz Kanata.",
+  "sources": [
+   "https://www.hoopladigital.com/series/star-wars-forces-of-destiny/2514951546",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ]
+ },
+ "Forces of Destiny: Daring Adventures, Volume 2": {
+  "series": "Forces of Destiny chapter books",
+  "syn": "Second prose chapter book based on the Forces of Destiny animated shorts, with adventures for Leia, Jyn Erso and Ahsoka and introductions by Maz Kanata.",
+  "sources": [
+   "https://www.hoopladigital.com/series/star-wars-forces-of-destiny/2514951546",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ]
+ },
+ "Forces of Destiny: The Leia Chronicles": {
+  "series": "Forces of Destiny chapter books",
+  "syn": "Chapter book based on the Forces of Destiny animated shorts, with three stories about Princess Leia, one of them among the Ewoks. For readers of about 6 to 8.",
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/730140/star-wars-forces-of-destiny-the-leia-chronicles-by-emma-carlson-berne",
+   "https://openlibrary.org/works/OL19739358W"
+  ]
+ },
+ "Forces of Destiny: The Rey Chronicles": {
+  "series": "Forces of Destiny chapter books",
+  "syn": "Chapter book based on the Forces of Destiny animated shorts, the companion to The Leia Chronicles, with its stories given over to Rey, the scavenger who joins the Resistance."
+ },
+ "The Force Awakens (junior novelization)": {
+  "publisher": "Disney–Lucasfilm Press"
+ },
+ "The Mandalorian Season 3 (French junior novelization)": {
+  "skip": "no page read says what is in it; French only"
+ },
+ "The Bad Batch (junior novelization)": {
+  "n": "Hachette Jeunesse (2023), by S.T. Bende; published in French only"
+ },
+ "Galaxy of Adventures Chapter Book": {
+  "of": [
+   "c-anh",
+   "c-rotj"
+  ],
+  "n": "Disney–Lucasfilm Press (2019); the publisher names scenes from these two films, and the full contents were not seen"
+ },
+ "The Force Awakens: Rey's Story": {
+  "syn": "The Force Awakens as Rey lives it, for young readers: it follows her from scavenging on Jakku and leaves out what she does not take part in.",
+  "sources": [
+   "https://www.starwarsnewsnet.com/?p=33086",
+   "https://catalog.jcls.org/Record/140697"
+  ],
+  "publisher": "Disney–Lucasfilm Press",
+  "artist": "Brian Rood"
+ },
+ "William Shakespeare's Star Wars: Verily, a New Hope": {
+  "form": "Shakespearean play",
+  "series": "William Shakespeare's Star Wars",
+  "publisher": "Quirk Books",
+  "volumes": null
+ },
+ "William Shakespeare's The Empire Striketh Back": {
+  "form": "Shakespearean play",
+  "series": "William Shakespeare's Star Wars",
+  "publisher": "Quirk Books",
+  "volumes": null
+ },
+ "William Shakespeare's The Jedi Doth Return": {
+  "form": "Shakespearean play",
+  "series": "William Shakespeare's Star Wars",
+  "publisher": "Quirk Books",
+  "volumes": null
+ },
+ "William Shakespeare's The Phantom of Menace": {
+  "form": "Shakespearean play",
+  "series": "William Shakespeare's Star Wars",
+  "publisher": "Quirk Books",
+  "volumes": null
+ },
+ "William Shakespeare's The Clone Army Attacketh": {
+  "form": "Shakespearean play",
+  "series": "William Shakespeare's Star Wars",
+  "publisher": "Quirk Books",
+  "volumes": null
+ },
+ "William Shakespeare's Tragedy of the Sith's Revenge": {
+  "form": "Shakespearean play",
+  "series": "William Shakespeare's Star Wars",
+  "publisher": "Quirk Books",
+  "volumes": null
+ },
+ "William Shakespeare's The Force Doth Awaken": {
+  "form": "Shakespearean play",
+  "series": "William Shakespeare's Star Wars",
+  "publisher": "Quirk Books",
+  "volumes": null
+ },
+ "William Shakespeare's Jedi the Last": {
+  "form": "Shakespearean play",
+  "series": "William Shakespeare's Star Wars",
+  "publisher": "Quirk Books",
+  "volumes": null
+ },
+ "William Shakespeare's The Merry Rise of Skywalker": {
+  "form": "Shakespearean play",
+  "series": "William Shakespeare's Star Wars",
+  "publisher": "Quirk Books",
+  "volumes": null
+ },
+ "William Shakespeare's Star Wars: The Mandalorian of Nevarro": {
+  "form": "Shakespearean play",
+  "series": "William Shakespeare's Star Wars"
+ },
+ "William Shakespeare's Star Wars: Ahsoka's Tale": {
+  "form": "Shakespearean play",
+  "series": "William Shakespeare's Star Wars"
+ },
+ "A New Hope - The Special Edition (comic adaptation)": {
+  "t": "A New Hope – The Special Edition (comic adaptation)"
+ },
+ "The Phantom Menace (photo comic)": {
+  "series": "Film photo comics",
+  "n": "Tokyopop in Europe (2005); reissued by Dark Horse in 2007"
+ },
+ "Attack of the Clones (photo comic)": {
+  "series": "Film photo comics",
+  "n": "Tokyopop in Europe (2005); reissued by Dark Horse in 2007"
+ },
+ "Revenge of the Sith (photo comic)": {
+  "series": "Film photo comics",
+  "n": "Tokyopop in Europe (2005); reissued by Dark Horse in 2007"
+ },
+ "A New Hope (photo comic)": {
+  "series": "Film photo comics",
+  "n": "Tokyopop in Europe (2005); reissued by Dark Horse in 2008"
+ },
+ "The Empire Strikes Back (photo comic)": {
+  "series": "Film photo comics",
+  "n": "Tokyopop in Europe (2005); reissued by Dark Horse in 2008"
+ },
+ "Return of the Jedi (photo comic)": {
+  "series": "Film photo comics",
+  "n": "Tokyopop in Europe (2005); reissued by Dark Horse in 2008"
+ },
+ "Clone Wars (photo comic)": {
+  "n": "Tokyopop (2005), later Dark Horse, from the shorts by Genndy Tartakovsky and others"
+ },
+ "Shadows of the Empire (comic)": {
+  "form": "Companion comic"
+ },
+ "Han Solo at Stars' End (newspaper strip)": {
+  "form": "Newspaper strip",
+  "n": "Newspaper strip (1980–1981), by Archie Goodwin, art by Alfredo Alcala; recut by Dark Horse as three issues in 1997"
+ },
+ "A New Hope (Marvel comic adaptation)": {
+  "n": "Marvel (1977), Star Wars #1–6, by Roy Thomas, art by Howard Chaykin; also part of the 1977–86 series row"
+ },
+ "The Empire Strikes Back (Marvel comic adaptation)": {
+  "n": "Marvel (1980–1981), Star Wars #39–44, by Archie Goodwin, art by Al Williamson and Carlos Garzon; also part of the 1977–86 series row"
+ },
+ "The Force Awakens (comic adaptation)": {},
+ "Rogue One (comic adaptation)": {},
+ "The Last Jedi (comic adaptation)": {},
+ "Solo (comic adaptation)": {},
+ "The Rise of Skywalker (comic adaptation)": {},
+ "Thrawn (comic adaptation)": {},
+ "Thrawn: Alliances (comic adaptation)": {},
+ "The Mandalorian (comic adaptation, season 1)": {},
+ "The Mandalorian Season 2 (comic adaptation)": {},
+ "Obi-Wan Kenobi (comic adaptation)": {},
+ "Ahsoka (comic adaptation)": {},
+ "The Book of Boba Fett (comic adaptation)": {},
+ "Star Wars: The Original Trilogy – A Graphic Novel": {},
+ "Star Wars: The Prequel Trilogy – A Graphic Novel": {},
+ "A New Hope (IDW graphic novel adaptation)": {
+  "series": "IDW film graphic novels"
+ },
+ "The Empire Strikes Back (IDW graphic novel adaptation)": {
+  "series": "IDW film graphic novels"
+ },
+ "Return of the Jedi (IDW graphic novel adaptation)": {
+  "series": "IDW film graphic novels"
+ },
+ "The Phantom Menace (IDW graphic novel adaptation)": {
+  "series": "IDW film graphic novels"
+ },
+ "Attack of the Clones (IDW graphic novel adaptation)": {
+  "series": "IDW film graphic novels"
+ },
+ "The Force Awakens (IDW graphic novel adaptation)": {
+  "series": "IDW film graphic novels"
+ },
+ "The Last Jedi (IDW graphic novel adaptation)": {
+  "series": "IDW film graphic novels"
+ },
+ "Rogue One (IDW graphic novel adaptation)": {
+  "series": "IDW film graphic novels"
+ },
+ "Solo (IDW graphic novel adaptation)": {
+  "series": "IDW film graphic novels"
+ },
+ "The Rise of Skywalker (IDW graphic novel adaptation)": {
+  "series": "IDW film graphic novels"
+ },
+ "Ronin: A Visions Novel": {
+  "series": "Star Wars: Visions"
+ },
+ "Star Wars (read-along book and record)": {
+  "publisher": "Buena Vista Records",
+  "series": "Buena Vista read-alongs"
+ },
+ "The Empire Strikes Back (read-along book and record)": {
+  "publisher": "Buena Vista Records",
+  "series": "Buena Vista read-alongs"
+ },
+ "Return of the Jedi (read-along book and record)": {
+  "publisher": "Buena Vista Records",
+  "series": "Buena Vista read-alongs"
+ },
+ "The Ewoks Join the Fight": {
+  "publisher": "Buena Vista Records",
+  "series": "Buena Vista read-alongs"
+ },
+ "Droid World": {
+  "publisher": "Buena Vista Records",
+  "series": "Buena Vista read-alongs",
+  "t": "Droid World (read-along)",
+  "n": "Buena Vista Records (1983), from the comic by Archie Goodwin"
+ },
+ "Planet of the Hoojibs": {
+  "publisher": "Buena Vista Records",
+  "series": "Buena Vista read-alongs",
+  "t": "Planet of the Hoojibs (read-along)",
+  "n": "Buena Vista Records (1983), from the comic by David Michelinie"
+ },
+ "The Ewok Adventure (read-along)": {
+  "publisher": "Buena Vista Records",
+  "series": "Buena Vista read-alongs"
+ },
+ "Ewoks: The Battle for Endor (read-along)": {
+  "publisher": "Buena Vista Records",
+  "series": "Buena Vista read-alongs"
+ },
+ "A New Hope Read-Along Storybook and CD": {
+  "series": "Read-Along Storybooks with CD",
+  "form": "Read-along book and CD"
+ },
+ "The Empire Strikes Back Read-Along Storybook and CD": {
+  "series": "Read-Along Storybooks with CD",
+  "form": "Read-along book and CD",
+  "author": ""
+ },
+ "Return of the Jedi Read-Along Storybook and CD": {
+  "series": "Read-Along Storybooks with CD",
+  "form": "Read-along book and CD",
+  "author": ""
+ },
+ "The Phantom Menace Read-Along Storybook and CD": {
+  "series": "Read-Along Storybooks with CD",
+  "form": "Read-along book and CD"
+ },
+ "Attack of the Clones Read-Along Storybook and CD": {
+  "series": "Read-Along Storybooks with CD",
+  "form": "Read-along book and CD"
+ },
+ "Revenge of the Sith Read-Along Storybook and CD": {
+  "series": "Read-Along Storybooks with CD",
+  "form": "Read-along book and CD"
+ },
+ "The Force Awakens Read-Along Storybook and CD": {
+  "series": "Read-Along Storybooks with CD",
+  "form": "Read-along book and CD"
+ },
+ "The Last Jedi Read-Along Storybook and CD": {
+  "series": "Read-Along Storybooks with CD",
+  "form": "Read-along book and CD"
+ },
+ "Solo: A Star Wars Story Read-Along Storybook and CD": {
+  "series": "Read-Along Storybooks with CD",
+  "form": "Read-along book and CD",
+  "author": ""
+ },
+ "Star Wars: The Original Radio Drama": {
+  "publisher": "NPR and HighBridge",
+  "series": "Star Wars radio dramas"
+ },
+ "The Empire Strikes Back: The Original Radio Drama": {
+  "publisher": "NPR and HighBridge",
+  "series": "Star Wars radio dramas"
+ },
+ "Return of the Jedi: The Original Radio Drama": {
+  "publisher": "HighBridge",
+  "series": "Star Wars radio dramas"
+ },
+ "Dark Empire (audio drama)": {
+  "author": "John Whitman"
+ },
+ "Dark Empire II (audio drama)": {
+  "author": "John Whitman"
+ },
+ "Empire's End (audio drama)": {
+  "author": "John Whitman"
+ },
+ "Tales of the Jedi (audio drama)": {
+  "author": "John Whitman"
+ },
+ "Tales of the Jedi: Dark Lords of the Sith (audio drama)": {
+  "author": "John Whitman",
+  "n": "Time Warner AudioBooks (1995 or 1997; sources differ), by John Whitman"
+ },
+ "Dark Forces: Soldier for the Empire (audio drama)": {
+  "author": "John Whitman"
+ },
+ "Dark Forces: Rebel Agent (audio drama)": {
+  "author": "John Whitman"
+ },
+ "Dark Forces: Jedi Knight (audio drama)": {
+  "author": "John Whitman"
+ },
+ "Episode I: The Phantom Menace Read-Along Book and CD": {
+  "form": "Read-along book and CD",
+  "n": "Book with audio CD (1999); no page read credits a writer"
+ },
+ "The Empire Strikes Back: The Adventures of Luke Skywalker": {
+  "n": "RSO Records (1980), read by Malachi Throne"
+ },
+ "The Story of Star Wars": {
+  "n": "20th Century Fox Records (1977), read by Roscoe Lee Browne"
+ },
+ "Crimson Empire (audio drama)": {
+  "n": "HighBridge Audio (1999), 2 cassettes, from the comic by Mike Richardson and Randy Stradley; the adapter is not credited on the pages read"
+ },
+ "Star Wars: Die Skywalker Saga (German film audio dramas)": {
+  "n": "Walt Disney Records, German (box set 2024, single discs earlier), by Oliver Döring and Gabriele Bingenheimer"
+ },
+ "Star Wars: Infinities: A New Hope": {
+  "era": "Rebellion",
+  "series": "Star Wars: Infinities"
+ },
+ "Star Wars: Infinities: The Empire Strikes Back": {
+  "era": "Rebellion",
+  "series": "Star Wars: Infinities"
+ },
+ "Star Wars: Infinities: Return of the Jedi": {
+  "era": "Rebellion",
+  "series": "Star Wars: Infinities"
+ },
+ "Tag & Bink Are Dead": {
+  "era": "Rebellion",
+  "series": "Tag & Bink"
+ },
+ "The Revenge of Tag & Bink (Star Wars Tales)": {
+  "era": "Rebellion",
+  "form": "Comedy",
+  "series": "Tag & Bink",
+  "n": "Star Wars Tales #12 (Dark Horse, 2002), by Kevin Rubio",
+  "syn": "A short comic sequel that brings back the bumbling pair from Tag & Bink Are Dead for another gag story outside continuity."
+ },
+ "Tag & Bink II: The Return of Tag & Bink Special Edition": {
+  "era": "Rebellion",
+  "series": "Tag & Bink"
+ },
+ "Tag & Bink II: Revenge of the Clone Menace": {
+  "era": "Rise of the Empire",
+  "series": "Tag & Bink"
+ },
+ "Skippy the Jedi Droid (Star Wars Tales)": {
+  "era": "Rebellion",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #1 (Dark Horse, 1999), by Peter David, art by Martin Egeland"
+ },
+ "Resurrection (Star Wars Tales)": {
+  "era": "Rise of the Empire",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #9 (Dark Horse, 2001), by Ron Marz, art by Rick Leonardi"
+ },
+ "Lil' Maul in: Hate Leads to Lollipops (Star Wars Tales)": {
+  "era": "Rise of the Empire",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #9 (Dark Horse, 2001), by Dave McCaig"
+ },
+ "The Rebel Four (Star Wars Tales)": {
+  "era": "Rebellion",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #9 (Dark Horse, 2001), by Jay Stephens"
+ },
+ "What They Called Me (Star Wars Tales)": {
+  "era": "Rebellion",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #5 (Dark Horse, 2000), by Craig Thompson"
+ },
+ "The Emperor's Court (Star Wars Tales)": {
+  "era": "Rebellion",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #14 (Dark Horse, 2002), by Jason Hall, art by Ramón Bachs"
+ },
+ "Best Birthday Ever (Star Wars Tales)": {
+  "era": "Rebellion",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #16 (Dark Horse, 2003), by Tod C. Parkhill, art by Joey Mason"
+ },
+ "Kessel Run (Star Wars Tales)": {
+  "era": "Rise of the Empire",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #16 (Dark Horse, 2003), by Gilbert Austin"
+ },
+ "The Rebel Club (Star Wars Tales)": {
+  "era": "Rebellion",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #19 (Dark Horse, 2004), by Scott Kurtz"
+ },
+ "Into the Great Unknown (Star Wars Tales)": {
+  "era": "Rebellion",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #19 (Dark Horse, 2004), by W. Haden Blackman, art by Sean Gordon Murphy"
+ },
+ "George R. Binks (Star Wars Tales)": {
+  "era": "Rise of the Empire",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #20 (Dark Horse, 2004), by Tony Millionaire"
+ },
+ "Who's Your Daddy (Star Wars Tales)": {
+  "era": "Rebellion",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #20 (Dark Horse, 2004), by Jason"
+ },
+ "Fred Jawa (Star Wars Tales)": {
+  "era": "Rebellion",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #20 (Dark Horse, 2004), by Bob Fingerman",
+  "skip": "no page read tells the story"
+ },
+ "Luke Skywalker: Detective (Star Wars Tales)": {
+  "era": "Rise of the Empire",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #20 (Dark Horse, 2004), by Rick Geary"
+ },
+ "Hunger Pains (Star Wars Tales)": {
+  "era": "Rebellion",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #20 (Dark Horse, 2004), by Jim Campbell"
+ },
+ "Failing Up With Jar Jar Binks (Star Wars Tales)": {
+  "era": "Rise of the Empire",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #20 (Dark Horse, 2004), by Peter Bagge"
+ },
+ "Nobody's Perfect (Star Wars Tales)": {
+  "era": "Rise of the Empire",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #20 (Dark Horse, 2004), by Peter Bagge"
+ },
+ "Problem Solvers (Star Wars Tales)": {
+  "era": "Rebellion",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #20 (Dark Horse, 2004), by Chris Eliopoulos"
+ },
+ "Melvin Fett (Star Wars Tales)": {
+  "era": "Rebellion",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #20 (Dark Horse, 2004), by James Kochalka"
+ },
+ "Young Lando Calrissian (Star Wars Tales)": {
+  "era": "Rise of the Empire",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #20 (Dark Horse, 2004), by Gilbert Hernandez"
+ },
+ "Fett Club (Star Wars Tales)": {
+  "era": "Rise of the Empire",
+  "form": "Out-of-continuity short",
+  "series": "Star Wars Tales, outside continuity",
+  "n": "Star Wars Tales #24 (Dark Horse, 2005), by Kevin Rubio, art by Roger Langridge"
+ },
+ "Darth Vader and Son": {
+  "era": "Rebellion",
+  "cont": "legends",
+  "series": "Darth Vader and Son"
+ },
+ "Vader's Little Princess": {
+  "era": "Rebellion",
+  "cont": "legends",
+  "series": "Darth Vader and Son"
+ },
+ "Goodnight Darth Vader": {
+  "era": "Rebellion",
+  "cont": "legends",
+  "series": "Darth Vader and Son"
+ },
+ "Darth Vader and Friends": {
+  "era": "Rebellion",
+  "cont": "legends",
+  "series": "Darth Vader and Son"
+ },
+ "Rey and Pals": {
+  "era": "Rise of the First Order"
+ },
+ "A Vader Family Sithmas": {
+  "era": "Rebellion",
+  "cont": "legends",
+  "series": "Darth Vader and Son"
+ },
+ "Jedi Academy": {
+  "era": "Rise of the Empire",
+  "cont": "legends",
+  "series": "Jedi Academy (Jeffrey Brown and others)"
+ },
+ "Jedi Academy: Return of the Padawan": {
+  "era": "Rise of the Empire",
+  "cont": "legends",
+  "series": "Jedi Academy (Jeffrey Brown and others)"
+ },
+ "Jedi Academy: The Phantom Bully": {
+  "era": "Rise of the Empire",
+  "cont": "legends",
+  "series": "Jedi Academy (Jeffrey Brown and others)"
+ },
+ "Jedi Academy: A New Class": {
+  "era": "Rise of the Empire",
+  "cont": "legends",
+  "series": "Jedi Academy (Jeffrey Brown and others)"
+ },
+ "Jedi Academy: The Force Oversleeps": {
+  "era": "Rise of the Empire",
+  "cont": "legends",
+  "series": "Jedi Academy (Jeffrey Brown and others)"
+ },
+ "Jedi Academy: The Principal Strikes Back": {
+  "era": "Rise of the Empire",
+  "cont": "legends",
+  "series": "Jedi Academy (Jeffrey Brown and others)"
+ },
+ "Jedi Academy: Revenge of the Sis": {
+  "era": "Rise of the Empire",
+  "cont": "legends",
+  "series": "Jedi Academy (Jeffrey Brown and others)"
+ },
+ "Jedi Academy: Attack of the Furball": {
+  "era": "Rise of the Empire",
+  "cont": "legends",
+  "series": "Jedi Academy (Jeffrey Brown and others)"
+ },
+ "Jedi Academy: At Last, Jedi": {
+  "era": "Rise of the Empire",
+  "cont": "legends",
+  "series": "Jedi Academy (Jeffrey Brown and others)"
+ },
+ "Robot Chicken: Star Wars": {
+  "form": "Parody"
+ },
+ "Robot Chicken: Star Wars Episode II": {
+  "form": "Parody"
+ },
+ "Robot Chicken: Star Wars Episode III": {
+  "form": "Parody"
+ },
+ "Family Guy: Blue Harvest": {
+  "form": "Parody"
+ },
+ "Family Guy: Something, Something, Something, Dark Side": {
+  "form": "Parody"
+ },
+ "Family Guy: It's a Trap!": {
+  "form": "Parody"
+ },
+ "Phineas and Ferb: Star Wars": {
+  "form": "Parody"
+ },
+ "Angry Birds Star Wars": {
+  "form": "Parody"
+ },
+ "Angry Birds Star Wars II": {
+  "form": "Parody"
+ },
+ "The Force Unleashed: Tatooine Mission Pack": {
+  "form": "What-if game level"
+ },
+ "The Force Unleashed: Hoth (Ultimate Sith Edition level)": {
+  "form": "What-if game level"
+ },
+ "The Force Unleashed II: Endor": {
+  "form": "What-if game level"
+ },
+ "The Star Wars": {
+  "era": "Rebellion",
+  "form": "Rough-draft version"
+ },
+ "Star Wars: Detours": {
+  "skip": "never released to viewers; only a museum selection announced"
+ },
+ "LEGO Star Wars: Droid Tales": {
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: The Mandalorian": {
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: The Video Game": {
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars II: The Original Trilogy": {
+  "series": "LEGO Star Wars"
+ },
+ "LEGO Star Wars: The Skywalker Saga": {
+  "series": "LEGO Star Wars"
+ },
+ "Star Wars (1983 arcade game)": {},
+ "The Empire Strikes Back (Atari 2600 game)": {},
+ "Return of the Jedi: Death Star Battle": {},
+ "Return of the Jedi (arcade game)": {},
+ "The Empire Strikes Back (arcade game)": {},
+ "Star Wars (Famicom game)": {},
+ "Star Wars (NES game)": {},
+ "The Empire Strikes Back (NES game)": {},
+ "Super Star Wars": {
+  "series": "Super Star Wars"
+ },
+ "Super Star Wars: The Empire Strikes Back": {
+  "series": "Super Star Wars"
+ },
+ "Super Star Wars: Return of the Jedi": {
+  "series": "Super Star Wars"
+ },
+ "Star Wars Trilogy Arcade": {},
+ "The Phantom Menace (video game)": {},
+ "Episode I: Jedi Power Battles": {},
+ "Episode I: Obi-Wan's Adventures": {},
+ "Attack of the Clones (Game Boy Advance game)": {},
+ "Flight of the Falcon": {},
+ "Star Wars Trilogy: Apprentice of the Force": {},
+ "Disney Infinity 3.0: Rise Against the Empire": {
+  "series": "Disney Infinity 3.0"
+ },
+ "Disney Infinity 3.0: The Force Awakens": {
+  "series": "Disney Infinity 3.0"
+ },
+ "Star Wars Galaxy of Adventures": {
+  "of": [
+   "c-anh",
+   "c-esb",
+   "c-rogue-one"
+  ],
+  "n": "Lucasfilm on YouTube (2018–2020), animated by Titmouse; the films linked are those the pages read mention"
+ }
+}

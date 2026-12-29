@@ -1,0 +1,468 @@
+[
+ {
+  "t": "A New Hope (manga adaptation)",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Manga adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Hisao Tamaki",
+  "artist": "Hisao Tamaki",
+  "publisher": "MediaWorks (Japan); Dark Horse (English)",
+  "published": "1997-1998",
+  "volumes": "4",
+  "syn": "Hisao Tamaki's manga of the first film, following Luke from life on Tatooine into the Rebel Alliance. The Japanese pages read right to left; the first English edition mirrored them.",
+  "audiobook": null,
+  "sources": [
+   "https://www.animenewsnetwork.com/encyclopedia/manga.php?id=2482",
+   "https://en.wikipedia.org/wiki/Star_Wars_(manga)",
+   "https://www.penguinrandomhouse.com/books/833559/star-wars-a-new-hope-the-complete-manga-by-hisao-tamaki/",
+   "https://www.penguinrandomhouse.com/books/812275/the-art-of-star-wars-a-new-hope--the-manga-volume-1-by-art-by-hisao-tamaki-with-english-translation-by-michael-gombos"
+  ],
+  "evidence": "ANN: Art: Hisao Tamaki; released in Japan 1997; Dark Horse July 15 to December 2, 1998, four volumes.",
+  "doubt": ""
+ },
+ {
+  "t": "The Empire Strikes Back (manga adaptation)",
+  "lay": "retelling",
+  "of": [
+   "episode-v-the-empire-strikes-back"
+  ],
+  "form": "Manga adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Toshiki Kudo",
+  "artist": "Toshiki Kudo",
+  "publisher": "MediaWorks (Japan); Dark Horse (English)",
+  "published": "1998-1999",
+  "volumes": "4",
+  "syn": "Toshiki Kudo's manga retelling of Episode V, first made for Japan. Dark Horse's English edition flipped the art to read left to right and split the story into more volumes.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(manga)",
+   "https://en.wikipedia.org/wiki/Star_Wars_manga"
+  ],
+  "evidence": "Wikipedia: The Empire Strikes Back, Toshiki Kudo, Japan 1998, 4 volumes, Dark Horse in English.",
+  "doubt": "English end year 1999 rests on a shop listing title and Wikipedia's 1997-1999 range."
+ },
+ {
+  "t": "Return of the Jedi (manga adaptation)",
+  "lay": "retelling",
+  "of": [
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Manga adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Shin-ichi Hiromoto",
+  "artist": "Shin-ichi Hiromoto",
+  "publisher": "MediaWorks (Japan); Dark Horse (English)",
+  "published": "1999",
+  "volumes": "4",
+  "syn": "Shin-ichi Hiromoto's manga retelling of Episode VI, first made for Japan. Dark Horse's English edition flipped the art to read left to right and split the story into more volumes.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(manga)",
+   "https://en.wikipedia.org/wiki/Star_Wars_manga",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Wikipedia: Return of the Jedi, Shin'ichi Hiromoto, Japan 1999, 4 volumes.",
+  "doubt": "Another stored copy of the Wikipedia page gives 1997-1999 for all three trilogy manga."
+ },
+ {
+  "t": "The Phantom Menace (manga adaptation)",
+  "lay": "retelling",
+  "of": [
+   "episode-i-the-phantom-menace"
+  ],
+  "form": "Manga adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Kia Asamiya",
+  "artist": "Kia Asamiya",
+  "publisher": "Shogakukan (Japan); Dark Horse (English)",
+  "published": "1999-2000",
+  "volumes": "2",
+  "syn": "Kia Asamiya's two-volume manga version of Episode I, made in Japan and later published in English by Dark Horse with the pages mirrored to read left to right.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(manga)",
+   "https://en.wikipedia.org/wiki/Kia_Asamiya",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Wikipedia: The Phantom Menace, Kia Asamiya, Shogakukan, 2 volumes; Asamiya's page dates it 1999.",
+  "doubt": "Wikipedia conflicts with itself (1999 in text, 2000 in infobox)."
+ },
+ {
+  "t": "Star Wars (Hong Jacga webtoon)",
+  "lay": "retelling",
+  "of": [
+   "c-anh",
+   "c-esb",
+   "c-rotj"
+  ],
+  "form": "Webtoon adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Hong Jacga",
+  "artist": "Hong Jacga",
+  "publisher": "Daum Webtoon (Korea); LINE Webtoon (English)",
+  "published": "2015",
+  "volumes": "40 episodes",
+  "syn": "Korean full-colour webtoon retelling the original trilogy from young Luke Skywalker's point of view, starting with his youth on Tatooine. Also known as The Story Before The Force Awakens.",
+  "audiobook": null,
+  "sources": [
+   "https://www.starwars.com/news/a-new-take-on-the-original-trilogy-line-webtoons-digital-star-wars-comic-arrives",
+   "https://www.wikiwand.com/en/articles/Hongjacga",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "StarWars.com (1 Oct 2015): creator Hong Jacg, adapts the three films from young Luke's view. Wikiwand: Daum Webtoon from April 2015.",
+  "doubt": "English translations reported removed; no Marvel reissue was confirmed."
+ },
+ {
+  "t": "Lost Stars (manga adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-lost-stars"
+  ],
+  "form": "Manga adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Claudia Gray (original novel)",
+  "artist": "Yusaku Komiyama",
+  "publisher": "LINE (Japan); Yen Press (English)",
+  "published": "2017-2019",
+  "volumes": "3",
+  "syn": "Manga of Claudia Gray's novel: friends Thane Kyrell and Ciena Ree, who share a love of flying on Jelucan, join the Imperial Academy after the Empire reaches their world.",
+  "audiobook": null,
+  "sources": [
+   "https://www.animenewsnetwork.com/encyclopedia/manga.php?id=20548",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://bookriot.com/star-wars-manga/"
+  ],
+  "evidence": "ANN: story Claudia Gray, art Yusaku Komiyama; LINE Manga from May 4, 2017; Yen vols May 2018 to Nov 2019.",
+  "doubt": ""
+ },
+ {
+  "t": "Leia, Princess of Alderaan (manga adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-leia-princess-alderaan"
+  ],
+  "form": "Manga adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Claudia Gray (original novel)",
+  "artist": "Haruichi",
+  "publisher": "LINE Manga (Japan); Yen Press (English)",
+  "published": "2019-2022",
+  "volumes": "2",
+  "syn": "Manga of Gray's novel: young Leia, preparing to be named heir, learns that her parents secretly lead the new Rebellion and must weigh duty to Alderaan against the fight with the Empire.",
+  "audiobook": null,
+  "sources": [
+   "https://www.animenewsnetwork.com/news/2020-05-14/yen-press-licenses-star-wars-leia-princess-of-alderaan-star-wars-rebels-manga/.159543",
+   "https://www.animenewsnetwork.com/encyclopedia/manga.php?id=23742",
+   "https://www.awn.com/news/yen-press-announces-star-wars-leia-princess-alderaan-and-star-wars-rebels-manga"
+  ],
+  "evidence": "ANN: Haruichi adapting Claudia Gray's novel; LINE Manga May 4, 2019; Yen GN1 Oct 2020, GN2 May 2022.",
+  "doubt": "Japanese serial went on hiatus; whether it covers the whole novel is unconfirmed. ANN encyclopedia says 2018 start, its news says 2019."
+ },
+ {
+  "t": "Star Wars Rebels (manga adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-rebels"
+  ],
+  "form": "Manga adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "",
+  "artist": "Akira Aoki",
+  "publisher": "LINE Manga (Japan); Yen Press (English)",
+  "published": "2019-2022",
+  "volumes": "3",
+  "syn": "Manga of the animated series: on Lothal, teenage con artist Ezra, who has latent Force ability, joins the Jedi survivor Kanan and the crew of the Ghost as a rebellion takes shape.",
+  "audiobook": null,
+  "sources": [
+   "https://myanimelist.net/manga/128167/Star_Wars__Hanransha-tachi",
+   "https://www.animenewsnetwork.com/news/2020-05-14/yen-press-licenses-star-wars-leia-princess-of-alderaan-star-wars-rebels-manga/.159543",
+   "https://www.awn.com/news/yen-press-announces-star-wars-leia-princess-alderaan-and-star-wars-rebels-manga"
+  ],
+  "evidence": "MAL: LINE Manga Dec 6, 2019 to Sep 15, 2021, 3 volumes; Yen Press Nov 2020 to June 2022.",
+  "doubt": "Artist's given name appears as Akira (ANN, AWN) and Mitsuru (MAL, a shop listing)."
+ },
+ {
+  "t": "The Legends of Luke Skywalker (manga adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-legends-luke"
+  ],
+  "form": "Manga adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Ken Liu (original book)",
+  "artist": "Akira Himekawa, Haruichi, Subaru, Akira Fukaya, Takashi Kisaki",
+  "publisher": "VIZ Media",
+  "published": "2020",
+  "volumes": "1",
+  "syn": "Manga anthology drawn by several artists from Ken Liu's book of tales about Luke. It keeps four of the six stories and drops the framing narrative.",
+  "audiobook": null,
+  "sources": [
+   "https://www.animenewsnetwork.com/press-release/2020-01-14/star-wars-legends-of-luke-skywalker-manga-debuts-from-viz-media/.155343",
+   "https://bookriot.com/star-wars-manga/"
+  ],
+  "evidence": "ANN press release: VIZ, Jan 14, 2020; artists as listed. BookRiot: four stories to the original's six.",
+  "doubt": ""
+ },
+ {
+  "t": "Guardians of the Whills (manga adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-guardians-whills"
+  ],
+  "form": "Manga adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Jon Tsuei (from Greg Rucka's novel)",
+  "artist": "Subaru",
+  "publisher": "VIZ Media",
+  "published": "2021",
+  "volumes": "1",
+  "syn": "Manga of Greg Rucka's novel: on occupied Jedha, temple guardians Baze and Chirrut get an offer of help from Saw Gerrera and must decide how far they will compromise for peace.",
+  "audiobook": null,
+  "sources": [
+   "https://www.simonandschuster.ca/books/Star-Wars-Guardians-of-the-Whills/Subaru/Star-Wars-Guardian-of-the-Whills/9781974719327",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "S&S: writer Jon Tsuei, artist Subaru, VIZ, August 10, 2021.",
+  "doubt": ""
+ },
+ {
+  "t": "The Mandalorian: The Manga (season one adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-mandalorian"
+  ],
+  "form": "Manga adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Yusuke Osawa",
+  "artist": "Yusuke Osawa",
+  "publisher": "Square Enix (Japan); VIZ Media, then Random House Worlds (English)",
+  "published": "2022-2027",
+  "volumes": "4",
+  "syn": "Manga of the first season: a lone bounty hunter hired by an Imperial remnant to capture the Child bonds with him and turns protector, on a journey from Sorgan to Tatooine and beyond.",
+  "audiobook": null,
+  "sources": [
+   "https://www.viz.com/manga-books/manga/star-wars-the-mandalorian-the-manga-volume-3-0/product/8665/digital",
+   "https://animenewsnetwork.com/news/2025-04-28/star-wars-the-mandalorian-adaptation-returns-with-new-creative-team/.223979",
+   "https://criticalhits.com.br/anime/manga-de-the-mandalorian-encerra-a-adaptacao-da-1a-temporada-em-2027/"
+  ],
+  "evidence": "ANN: Yusuke Osawa drew four volumes May 2022 to October 2024, Monthly Big Gangan.",
+  "doubt": "Random House English vol 4 (completing season one) is dated 9 Feb 2027; Japanese run was complete in 2024. A season-two manga by a new team was announced; no released volume found, so not listed."
+ },
+ {
+  "t": "Thrawn: The Manga",
+  "lay": "retelling",
+  "of": [
+   "c-thrawn"
+  ],
+  "form": "Manga adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Timothy Zahn (original novel)",
+  "artist": "Man Tsang",
+  "publisher": "Random House Worlds; Panini (Europe)",
+  "published": "2026",
+  "volumes": "1 so far (2 announced, 4 envisaged)",
+  "syn": "Man Tsang's manga of Zahn's novel. Volume 1 covers roughly the first act, from Thrawn's exile from the Chiss Ascendancy into his early Imperial rise, staying closer to the book than Marvel did.",
+  "audiobook": null,
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/833207/star-wars-thrawn-the-manga-vol-1-by-adapted-by-man-tsang/9798217376063",
+   "https://vulkk.com/2026/09/23/star-wars-thrawn-the-manga-vol-1-review/",
+   "https://vulkk.com/2026/12/13/thrawn-manga-man-tsang-interview/"
+  ],
+  "evidence": "PRH: adapted by Man Tsang, Timothy Zahn's Thrawn, September 29, 2026.",
+  "doubt": ""
+ },
+ {
+  "t": "Jedi: Fallen Order (manga adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-fallen-order"
+  ],
+  "form": "Manga adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Mangado, Sideranch",
+  "artist": "Mangado, Sideranch",
+  "publisher": "Panini Manga (UK/Europe); Random House Worlds (US)",
+  "published": "2026",
+  "volumes": "3 by December 2026",
+  "syn": "Manga of the 2019 game: Cal Kestis, a former Padawan hunted by the Inquisitorius, joins a former Jedi and a pilot to try to revive the Jedi Order. It condenses the game's puzzles and combat.",
+  "audiobook": null,
+  "sources": [
+   "https://www.fanthatracks.com/news/literature-art/star-wars-jedi-fallen-order-volumes-1-and-2-out-march-and-may-2026/",
+   "https://www.themovieblog.com/2026/08/star-wars-jedi-cal-kestis-returns-manga-december-2026/",
+   "https://www.penguinrandomhouse.com/books/833265/star-wars-jedi-fallen-order-the-manga-vol-1-by-mangado-and-sideranch/"
+  ],
+  "evidence": "Fantha Tracks: Mangado and Sideranch, Panini, vol 1 3 March 2026, vol 2 5 May 2026.",
+  "doubt": "Vol 3 (1 Dec 2026) was a scheduled date; total count unconfirmed (a French listing shows 4 Japanese volumes). US vol 1 is Jan 2027."
+ },
+ {
+  "t": "Star Wars: Visions: The Manga Anthology",
+  "lay": "other",
+  "of": [
+   "c-visions"
+  ],
+  "form": "Manga anthology",
+  "k": "comic",
+  "cont": "canon",
+  "author": "",
+  "artist": "Kamome Shirahama, Yusuke Osawa, Haruichi, Keisuke Sato",
+  "publisher": "Square Enix Big Gangan (Japan); VIZ Media (English)",
+  "published": "2022-2024",
+  "volumes": "1",
+  "syn": "Manga versions of four Visions shorts, The Elder, Lop and Ocho, The Ninth Jedi and The Twins, each by a different artist; first serialised in Japan in Big Gangan.",
+  "audiobook": null,
+  "sources": [
+   "https://www.simonandschuster.net/books/Star-Wars-Visions-The-Manga-Anthology/Kamome-Shirahama/Star-Wars-Visions-The-Manga-Anthology/9781974746842",
+   "https://dorksideoftheforce.com/2022/04/28/the-mandalorian-and-star-wars-visions-get-manga-adaptations/",
+   "https://en.wikipedia.org/wiki/Kamome_Shirahama"
+  ],
+  "evidence": "S&S: VIZ, May 7, 2024, adaptation of the Disney+ series with the four stories.",
+  "doubt": "Also a retelling of the shorts; layered 'other' because Visions is outside continuity."
+ },
+ {
+  "t": "Ronin: A Visions Novel",
+  "lay": "other",
+  "of": [
+   "c-visions"
+  ],
+  "form": "Tie-in novel",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Emma Mieko Candon",
+  "artist": "",
+  "publisher": "Del Rey",
+  "published": "2021",
+  "volumes": "1",
+  "syn": "Grows out of the short The Duel: a former Sith in self-imposed exile wanders the Outer Rim with a loyal droid until a duel with a bandit claiming the Sith title drags his past back.",
+  "audiobook": "unabridged (https://www.audiobooks.com/audiobook/star-wars-visions-ronin-a-visions-novel-inspired-by-the-duel/508700)",
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/678695/star-wars-visions-ronin-by-emma-mieko-candon/9780593358689",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+  ],
+  "evidence": "Wikipedia: Ronin: A Visions Novel, Emma Mieko Candon, Del Rey, October 12, 2021; expands The Duel.",
+  "doubt": "Expands the short rather than retelling it."
+ },
+ {
+  "t": "Star Wars: Visions #1 (Takashi Okazaki, 2022)",
+  "lay": "other",
+  "of": [],
+  "form": "Tie-in comic",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Takashi Okazaki",
+  "artist": "Takashi Okazaki",
+  "publisher": "Marvel",
+  "published": "2022",
+  "volumes": "1",
+  "syn": "A one-shot following the Ronin on from the Visions short The Duel, mixing Star Wars lore with the look and feel of feudal Japan.",
+  "audiobook": null,
+  "sources": [
+   "https://www.marvel.com/comics/issue/101547/star_wars_visions_2022_1",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+  ],
+  "evidence": "Wikipedia: Star Wars: Visions #1, Takashi Okazaki, October 12, 2022.",
+  "doubt": "Artist credit inferred from Marvel's page naming Okazaki as creator; no explicit art credit seen."
+ },
+ {
+  "t": "Star Wars: Visions - Peach Momoko #1",
+  "lay": "other",
+  "of": [],
+  "form": "Tie-in comic",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Peach Momoko",
+  "artist": "Peach Momoko",
+  "publisher": "Marvel",
+  "published": "2023",
+  "volumes": "1",
+  "syn": "Centuries after a great Sith Lord's death, Ankok, who has dark powers, claims to be the successor. Kako and Gel set out to face the truth about her and her hold on the village.",
+  "audiobook": null,
+  "sources": [
+   "https://marvel.com/articles/comics/star-wars-visions-peach-momoko-1-one-shot",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+  ],
+  "evidence": "Marvel: written and drawn by Peach Momoko, on sale November 15 (2023).",
+  "doubt": ""
+ },
+ {
+  "t": "Star Wars: Visions - Takashi Okazaki #1 (The Ronin and the Droid)",
+  "lay": "other",
+  "of": [],
+  "form": "Tie-in comic",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Takashi Okazaki",
+  "artist": "Takashi Okazaki",
+  "publisher": "Marvel",
+  "published": "2024",
+  "volumes": "1",
+  "syn": "Okazaki returns to the Ronin and his droid from The Duel, opening on a lightsaber fight with a masked foe in a straw hat and looking into the Ronin's Sith origins.",
+  "audiobook": null,
+  "sources": [
+   "https://starwars.com/news/marvel-star-wars-visions-takashi-okazaki-1",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Visions"
+  ],
+  "evidence": "StarWars.com: written and illustrated by Takashi Okazaki, arriving March 20, 2024.",
+  "doubt": ""
+ },
+ {
+  "t": "Star Wars Manga: Black",
+  "lay": "other",
+  "of": [],
+  "form": "Manga anthology",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Various",
+  "artist": "Hiromoto Shin-ichi, Formalin, Nao, Furi Furi Company",
+  "publisher": "Tokyopop",
+  "published": "2005",
+  "volumes": "1",
+  "syn": "Japanese-made anthology outside continuity: Perfect Evil part 1 by Hiromoto, plus Tantive IV, Evil Eyes and Dear Anakin by other creators. Companion to the Silver volume.",
+  "audiobook": null,
+  "sources": [
+   "https://starwars.archivum.wiki/article/Star_Wars_Manga:_Black",
+   "https://www.mangaupdates.com/series/lyh2a6x/star-wars-x-manga-black-silver",
+   "https://youtini.com/media/star-wars-manga-black"
+  ],
+  "evidence": "MangaUpdates: Tokyopop, both volumes released in Japan 22 December 2005, English UK edition October 2006; archivum lists the stories.",
+  "doubt": "Announced as Infinities but released without the label; later French editions carry it and contributor Daniel Wallace called it non-canon."
+ },
+ {
+  "t": "Star Wars Manga: Silver",
+  "lay": "other",
+  "of": [],
+  "form": "Manga anthology",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Various",
+  "artist": "Hiromoto Shin-ichi, Hitoshi Ariga, Baron Ueda, Makomo Nakatsuka, Yasushi Nirasawa",
+  "publisher": "Tokyopop",
+  "published": "2005",
+  "volumes": "1",
+  "syn": "Second half of the Japanese anthology: Perfect Evil concludes in part 2, alongside a Jawa comedy, Phantasmagoria, Vader against R2-D2 and C-3PO, and Dark Jedi.",
+  "audiobook": null,
+  "sources": [
+   "https://starwars.archivum.wiki/article/Star_Wars_Manga:_Silver",
+   "https://www.mangaupdates.com/series/lyh2a6x/star-wars-x-manga-black-silver",
+   "https://youtini.com/media/star-wars-manga-silver"
+  ],
+  "evidence": "MangaUpdates: Tokyopop, both volumes released in Japan 22 December 2005, English UK edition October 2006; archivum lists the stories.",
+  "doubt": "Announced as Infinities but released without the label; later French editions carry it and contributor Daniel Wallace called it non-canon."
+ }
+]

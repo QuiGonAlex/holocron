@@ -1,0 +1,549 @@
+[
+ {
+  "t": "A New Hope (Marvel comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Roy Thomas",
+  "artist": "Howard Chaykin",
+  "publisher": "Marvel",
+  "published": "1977",
+  "volumes": "6",
+  "syn": "Marvel's 1977 version of the first film, following an earlier script: it keeps a Tatooine scene with Biggs that was cut, and draws Jabba as a whiskered, walrus-like alien.",
+  "audiobook": "",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(1977_comic_book)",
+   "https://starwars77-80.blogspot.com/2013/06/marvel-1-6.html"
+  ],
+  "evidence": "Wikipedia: issues #1-6 written by Roy Thomas, drawn by Howard Chaykin; #1 on sale April 12, 1977; the six issues adapt the film",
+  "doubt": "Part of star-wars-marvel-1977-86 (issues #1-6). Script and Biggs/Jabba points rest on a fan blog."
+ },
+ {
+  "t": "The Empire Strikes Back (Marvel comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "episode-v-the-empire-strikes-back"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Archie Goodwin",
+  "artist": "Al Williamson, Carlos Garzon",
+  "publisher": "Marvel",
+  "published": "1980-1981",
+  "volumes": "6",
+  "syn": "Marvel's telling of the second film, with its own opening crawl, longer Han and Leia exchanges taken from cut material, and a Yoda drawn from early McQuarrie designs.",
+  "audiobook": "",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(1977_comic_book)",
+   "https://reviewsfrommycouch.com/?p=2157"
+  ],
+  "evidence": "Wikipedia: #39-44 (September 1980-February 1981), written by Archie Goodwin, Williamson pencils, Garzon inks",
+  "doubt": "Part of star-wars-marvel-1977-86 (issues #39-44). Also issued as Marvel Super Special and paperback (reprints, not listed separately)."
+ },
+ {
+  "t": "Return of the Jedi (Marvel comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Archie Goodwin",
+  "artist": "Al Williamson, Carlos Garzon",
+  "publisher": "Marvel",
+  "published": "1983-1984",
+  "volumes": "4",
+  "syn": "A compressed 1983 version of the third film that drops some moments, changes some lines and scripts Leia's link to Luke differently, apparently working from early material.",
+  "audiobook": "",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(1977_comic_book)",
+   "https://reviewsfrommycouch.com/?p=2157",
+   "https://www.marvel.com/comics/series/20215/star_wars_return_of_the_jedi_1983_1984"
+  ],
+  "evidence": "Wikipedia: four-issue limited series (October 1983-January 1984), art Williamson/Garzon; review: Goodwin wrote both adaptations",
+  "doubt": "Wikipedia also says it appeared in Marvel Super Special #27 (dated May 1983 per the review); reprint forms not listed."
+ },
+ {
+  "t": "A New Hope - The Special Edition (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Bruce Jones",
+  "artist": "Eduardo Barreto, Al Williamson",
+  "publisher": "Dark Horse",
+  "published": "1997",
+  "volumes": "4",
+  "syn": "A new Dark Horse adaptation made for the 1997 reissue, taking in scenes and characters that were added to the Special Edition and were not in the original cut.",
+  "audiobook": "",
+  "sources": [
+   "https://www.darkhorse.com/pressrelease/dark-horse-produces-all-new-adaptation-of-star-wars-a-new-hope",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Dark Horse: Bruce Jones adapting Lucas' screenplay, Barreto pencils, Williamson inks; issue #1 shipped January 3, 1997; four issues",
+  "doubt": ""
+ },
+ {
+  "t": "The Phantom Menace (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "episode-i-the-phantom-menace"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Henry Gilroy",
+  "artist": "Rodolfo Damaggio, Al Williamson",
+  "publisher": "Dark Horse",
+  "published": "1999",
+  "volumes": "4",
+  "syn": "Dark Horse's four-issue version of Episode I, with small departures from the screen: some lines differ, Sebulba speaks Basic and his fate in the podrace looks harsher.",
+  "audiobook": "",
+  "sources": [
+   "https://www.darkhorse.com/pressrelease/episode-i-projects-mapped-in-the-stars-of-dark-horses-future",
+   "https://reviewsfrommycouch.com/?p=2161"
+  ],
+  "evidence": "Dark Horse press release: miniseries from May 5 (1999), written by Henry Gilroy, penciled by Damaggio, inked by Williamson",
+  "doubt": ""
+ },
+ {
+  "t": "Episode I Adventures: Obi-Wan Kenobi",
+  "lay": "retelling",
+  "of": [
+   "episode-i-the-phantom-menace"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Henry Gilroy",
+  "artist": "Martin Egeland, Howard M. Shum",
+  "publisher": "Dark Horse",
+  "published": "1999",
+  "volumes": "1",
+  "syn": "A one-shot that goes back over much of Episode I as Obi-Wan describes it to Yoda, adding some new scenes along the way.",
+  "audiobook": "",
+  "sources": [
+   "https://rebelscum.com/darkhorse_tpm.asp",
+   "https://theslingsandarrows.com/star-wars-episode-i-adventures/",
+   "https://www.darkhorse.com/pressrelease/episode-i-projects-mapped-in-the-stars-of-dark-horses-future"
+  ],
+  "evidence": "Press release: Obi-Wan Kenobi (June 2), Henry Gilroy, art Egeland and Shum; rebelscum: retells the film from Obi-Wan's perspective",
+  "doubt": "The other Episode I one-shots (Anakin, Amidala, Qui-Gon) are side stories, not retellings, and are not in the catalogue."
+ },
+ {
+  "t": "Attack of the Clones (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "episode-ii-attack-of-the-clones"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Henry Gilroy",
+  "artist": "Jan Duursema, Ray Kryssing",
+  "publisher": "Dark Horse",
+  "published": "2002",
+  "volumes": "4",
+  "syn": "Dark Horse's version of Episode II, adapted from the screenplay, with some extended dialogue such as more talk between Obi-Wan and Jocasta Nu about Count Dooku.",
+  "audiobook": "",
+  "sources": [
+   "https://www.darkhorse.com/books/11-177/star-wars-episode-ii-attack-of-the-clones-tpb/",
+   "https://reviewsfrommycouch.com/?p=2161",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Dark Horse TPB: Henry Gilroy adaptation, penciller Jan Duursema, April 24, 2002; Wikipedia: 4 issues",
+  "doubt": ""
+ },
+ {
+  "t": "Revenge of the Sith (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "episode-iii-revenge-of-the-sith"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Miles Lane",
+  "artist": "Doug Wheatley",
+  "publisher": "Dark Horse",
+  "published": "2005",
+  "volumes": "4",
+  "syn": "The Dark Horse version of Episode III, which adds a few touches to the screen story, among them a scene where Qui-Gon speaks with Yoda.",
+  "audiobook": "",
+  "sources": [
+   "https://www.darkhorse.com/books/10-559/Star-Wars-Episode-III----Revenge-of-the-Sith-TPB",
+   "https://reviewsfrommycouch.com/?p=2161",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Dark Horse TPB: writer Miles Lane and George Lucas, artist Doug Wheatley, March 16, 2005",
+  "doubt": ""
+ },
+ {
+  "t": "The Phantom Menace (photo comic)",
+  "lay": "retelling",
+  "of": [
+   "episode-i-the-phantom-menace"
+  ],
+  "form": "Photo comic",
+  "k": "comic",
+  "cont": "legends",
+  "author": "",
+  "artist": "",
+  "publisher": "Tokyopop; Dark Horse",
+  "published": "2005",
+  "volumes": "1",
+  "syn": "A small manga-sized book that tells Episode I in comic layout using only frames from the film, as the Jedi come upon young Anakin and confront Darth Maul.",
+  "audiobook": "",
+  "sources": [
+   "https://starwars.archivum.wiki/article/star_wars:_the_phantom_menace_cine-manga",
+   "https://www.darkhorse.com/books/14-805/star-wars-episode-i-the-phantom-menace-photo-comic/"
+  ],
+  "evidence": "Archivum: first released by Tokyopop, November 2005; Dark Horse: Photo Comic, Aug. 29, 2007",
+  "doubt": "First published by Tokyopop in Europe in 2005 as a Cine-Manga; the Dark Horse PhotoComic (2007) is the same book republished. No adapter is credited on the pages opened."
+ },
+ {
+  "t": "Attack of the Clones (photo comic)",
+  "lay": "retelling",
+  "of": [
+   "episode-ii-attack-of-the-clones"
+  ],
+  "form": "Photo comic",
+  "k": "comic",
+  "cont": "legends",
+  "author": "",
+  "artist": "",
+  "publisher": "Tokyopop; Dark Horse",
+  "published": "2005",
+  "volumes": "1",
+  "syn": "Episode II retold as a pocket comic built from still frames of the film, with no newly drawn art.",
+  "audiobook": "",
+  "sources": [
+   "https://starwars.archivum.wiki/article/star_wars:_attack_of_the_clones_cine-manga",
+   "https://www.darkhorse.com/books/14-806/star-wars-episode-ii-attack-of-the-clones-photo-comics/",
+   "https://happybeeps.net/starwars-publication/star-wars-attack-of-the-clones-cine-manga-7009/"
+  ],
+  "evidence": "Archivum: original 2005 release by Tokyopop; Dark Horse: Oct. 24, 2007",
+  "doubt": "First published by Tokyopop in Europe in 2005 as a Cine-Manga; the Dark Horse PhotoComic (2007) is the same book republished. No adapter is credited on the pages opened."
+ },
+ {
+  "t": "Revenge of the Sith (photo comic)",
+  "lay": "retelling",
+  "of": [
+   "episode-iii-revenge-of-the-sith"
+  ],
+  "form": "Photo comic",
+  "k": "comic",
+  "cont": "legends",
+  "author": "",
+  "artist": "",
+  "publisher": "Tokyopop; Dark Horse",
+  "published": "2005",
+  "volumes": "1",
+  "syn": "Episode III laid out as a manga-sized comic assembled from images taken from the film itself.",
+  "audiobook": "",
+  "sources": [
+   "https://starwars.archivum.wiki/article/star_wars:_revenge_of_the_sith_cine-manga",
+   "https://www.darkhorse.com/books/14-807/star-wars-episode-iii-revenge-of-the-sith-photo-comic/"
+  ],
+  "evidence": "Archivum: first released by Tokyopop in November 2005; Dark Horse: Nov. 21, 2007",
+  "doubt": "First published by Tokyopop in Europe in 2005 as a Cine-Manga; the Dark Horse PhotoComic (2007) is the same book republished. No adapter is credited on the pages opened."
+ },
+ {
+  "t": "A New Hope (photo comic)",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Photo comic",
+  "k": "comic",
+  "cont": "legends",
+  "author": "",
+  "artist": "",
+  "publisher": "Tokyopop; Dark Horse",
+  "published": "2005",
+  "volumes": "1",
+  "syn": "The first film retold as a pocket-sized comic made from film frames with comic-style layout.",
+  "audiobook": "",
+  "sources": [
+   "https://starwars.archivum.wiki/article/star_wars:_a_new_hope_cine-manga",
+   "https://www.darkhorse.com/Books/14-927/Star-Wars-Episode-IV--A-New-Hope-Photo-Comic"
+  ],
+  "evidence": "Archivum: May 2005 (UK/Europe), republished by Dark Horse 2008",
+  "doubt": "First published by Tokyopop in Europe in 2005 as a Cine-Manga; the Dark Horse PhotoComic (2008) is the same book republished. No adapter is credited on the pages opened."
+ },
+ {
+  "t": "The Empire Strikes Back (photo comic)",
+  "lay": "retelling",
+  "of": [
+   "episode-v-the-empire-strikes-back"
+  ],
+  "form": "Photo comic",
+  "k": "comic",
+  "cont": "legends",
+  "author": "",
+  "artist": "",
+  "publisher": "Tokyopop; Dark Horse",
+  "published": "2005",
+  "volumes": "1",
+  "syn": "A comic built from stills of the second film, taking in Hoth, Luke's landing on Dagobah and the events over Bespin.",
+  "audiobook": "",
+  "sources": [
+   "https://starwars.archivum.wiki/article/star_wars:_the_empire_strikes_back_cine-manga",
+   "https://www.darkhorse.com/books/14-928/star-wars-episode-v-the-empire-strikes-back-photo-comic/",
+   "https://comicbooks.com/series/star-wars-the-empire-strikes-back-2005"
+  ],
+  "evidence": "Archivum: first appeared May 2005; Tokyopop and Dark Horse",
+  "doubt": "First published by Tokyopop in Europe in 2005 as a Cine-Manga; the Dark Horse PhotoComic (2008) is the same book republished. No adapter is credited on the pages opened."
+ },
+ {
+  "t": "Return of the Jedi (photo comic)",
+  "lay": "retelling",
+  "of": [
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Photo comic",
+  "k": "comic",
+  "cont": "legends",
+  "author": "",
+  "artist": "",
+  "publisher": "Tokyopop; Dark Horse",
+  "published": "2005",
+  "volumes": "1",
+  "syn": "The third film as a pocket-sized, manga-format comic made entirely of stills, running to the showdown over the second Death Star.",
+  "audiobook": "",
+  "sources": [
+   "https://starwars.archivum.wiki/article/star_wars:_return_of_the_jedi_cine-manga",
+   "https://www.darkhorse.com/Books/15-014/Star-Wars-Episode-VI-Return-of-the-Jedi-Photo-Comic",
+   "https://comicbooks.com/series/star-wars-return-of-the-jedi-2005"
+  ],
+  "evidence": "Archivum: Tokyopop, May 2005; Dark Horse April 2008",
+  "doubt": "First published by Tokyopop in Europe in 2005 as a Cine-Manga; the Dark Horse PhotoComic (2008) is the same book republished. No adapter is credited on the pages opened."
+ },
+ {
+  "t": "Clone Wars (photo comic)",
+  "lay": "retelling",
+  "of": [
+   "clone-wars-2003-micro-series"
+  ],
+  "form": "Photo comic",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Bryan Andrews, Darrick Bachman, Paul Rudish, Genndy Tartakovsky",
+  "artist": "",
+  "publisher": "Tokyopop; Dark Horse",
+  "published": "2005",
+  "volumes": "1",
+  "syn": "Frames from the 2003 animated shorts arranged as a pocket comic, covering the whole first season and the opening episode of the second.",
+  "audiobook": "",
+  "sources": [
+   "https://starwars.archivum.wiki/article/star_wars:_clone_wars_cine-manga",
+   "https://youtini.com/book/clone-wars-photocomic",
+   "https://www.darkhorse.com/books/15-022/star-wars-clone-wars-photo-comic/"
+  ],
+  "evidence": "Archivum: original release July 2005 (Tokyopop), Dark Horse re-release May 21, 2008; youtini lists the authors",
+  "doubt": "Dark Horse's and jedi-bibliothek's wording suggests The Clone Wars (2008 series); archivum and youtini say it adapts the 2003 series, which fits the 2005 first release. Authors are the show's creators as youtini lists them."
+ },
+ {
+  "t": "Splinter of the Mind's Eye (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "splinter-of-the-mind-s-eye"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Terry Austin",
+  "artist": "Chris Sprouse",
+  "publisher": "Dark Horse",
+  "published": "1995-1996",
+  "volumes": "4",
+  "syn": "Alan Dean Foster's early sequel novel drawn as a comic, which tones down the hints of attraction between Luke and Leia in light of what the later films revealed.",
+  "audiobook": "",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://rebelscum.com/darkhorse_sotme.asp",
+   "https://theslingsandarrows.com/?p=36216"
+  ],
+  "evidence": "Wikipedia: Dark Horse, 1995-1996, Foster and Terry Austin, 4 issues; rebelscum: Austin and Sprouse",
+  "doubt": ""
+ },
+ {
+  "t": "Heir to the Empire (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "heir-to-the-empire"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Mike Baron",
+  "artist": "Olivier Vatine, Fred Blanchard",
+  "publisher": "Dark Horse",
+  "published": "1995-1996",
+  "volumes": "6",
+  "syn": "The first Thrawn novel condensed into six issues that keep mainly the plot-carrying dialogue, with stylised art that gives the Noghri and Pellaeon a different look.",
+  "audiobook": "",
+  "sources": [
+   "https://rebelscum.com/darkhorse_thrawn.asp",
+   "https://reviewsfrommycouch.com/?p=3278",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Review and Wikipedia: 1995-96, Dark Horse, 6 issues, Mike Baron; art Vatine and Blanchard",
+  "doubt": ""
+ },
+ {
+  "t": "Dark Force Rising (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "dark-force-rising"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Mike Baron",
+  "artist": "Terry Dodson, Kevin Nowlan",
+  "publisher": "Dark Horse",
+  "published": "1997",
+  "volumes": "6",
+  "syn": "The middle Thrawn novel as a six-issue comic, dense with plot, with a new art team whose Pellaeon is younger and sturdier than in the previous series.",
+  "audiobook": "",
+  "sources": [
+   "https://rebelscum.com/darkhorse_thrawn.asp",
+   "https://reviewsfrommycouch.com/?p=3278",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Review and Wikipedia: 1997, 6 issues, Mike Baron; Dodson pencils, Nowlan inks",
+  "doubt": ""
+ },
+ {
+  "t": "The Last Command (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "the-last-command"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Mike Baron",
+  "artist": "Edvin Biukovic, Eric Shanower",
+  "publisher": "Dark Horse",
+  "published": "1997-1998",
+  "volumes": "6",
+  "syn": "The closing Thrawn novel in six issues, largely faithful, with heavier text and more splash pages than the earlier two and a new first-issue image not found in the book.",
+  "audiobook": "",
+  "sources": [
+   "https://rebelscum.com/darkhorse_thrawn.asp",
+   "https://reviewsfrommycouch.com/?p=3278",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Review and Wikipedia: 1997-98, 6 issues, Mike Baron; Biukovic pencils, Shanower inks",
+  "doubt": ""
+ },
+ {
+  "t": "Shadows of the Empire (comic)",
+  "lay": "retelling",
+  "of": [
+   "shadows-of-the-empire"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "John Wagner",
+  "artist": "Kilian Plunkett",
+  "publisher": "Dark Horse",
+  "published": "1996",
+  "volumes": "6",
+  "syn": "Starts where the novel and game do, then goes its own way, centring on the galaxy's villains and the bounty hunters, above all Boba Fett.",
+  "audiobook": "",
+  "sources": [
+   "https://www.marvel.com/articles/comics/celebrating-star-wars-8",
+   "https://theslingsandarrows.com/?p=46815",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Marvel.com: six-issue Dark Horse series written by John Wagner, illustrated by Kilian Plunkett; Wikipedia: 1996",
+  "doubt": "Companion telling rather than a straight adaptation of the novel; could also list shadows-of-the-empire-game in 'of'."
+ },
+ {
+  "t": "The Force Unleashed (graphic novel)",
+  "lay": "retelling",
+  "of": [
+   "the-force-unleashed-novel",
+   "the-force-unleashed-game"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Haden Blackman",
+  "artist": "Brian Ching, Bong Dazo, Wayne Nichols",
+  "publisher": "Dark Horse",
+  "published": "2008",
+  "volumes": "1",
+  "syn": "The game's story of Vader's secret apprentice as a graphic novel, framed as an account that the droid PROXY gives to Bail Organa.",
+  "audiobook": "",
+  "sources": [
+   "https://rebelscum.com/darkhorse_forceUnleashed.asp",
+   "https://youtini.com/book/force-unleashed-gn",
+   "https://www.gamegrin.com/articles/star-wars-the-force-unleashed-graphic-novels-review/"
+  ],
+  "evidence": "youtini: Haden Blackman script; Ching, Dazo, Nichols; released August 18, 2008",
+  "doubt": "rebelscum says it adapts Sean Williams' novel; youtini calls it a companion to the game."
+ },
+ {
+  "t": "The Force Unleashed II (graphic novel)",
+  "lay": "retelling",
+  "of": [
+   "the-force-unleashed-ii-game",
+   "the-force-unleashed-ii-novel"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Haden Blackman",
+  "artist": "Omar Francia, Manuel Silva",
+  "publisher": "Dark Horse",
+  "published": "2010",
+  "volumes": "1",
+  "syn": "Retells the second game's story from Boba Fett's side, following the bounty hunter as he goes after Juno, and goes beyond a straight adaptation.",
+  "audiobook": "",
+  "sources": [
+   "https://www.darkhorse.com/books/17-179/star-wars-the-force-unleashed-volume-2-tpb/",
+   "https://www.bobafettfanclub.com/bounty/books/comics/star-wars-the-force-unleashed-2-tpb/",
+   "https://www.gamegrin.com/articles/star-wars-the-force-unleashed-graphic-novels-review/"
+  ],
+  "evidence": "Dark Horse: writer Haden Blackman, artist Omar Francia, Sept. 29, 2010",
+  "doubt": ""
+ },
+ {
+  "t": "Han Solo at Stars' End (newspaper strip)",
+  "lay": "retelling",
+  "of": [
+   "han-solo-at-stars-end"
+  ],
+  "form": "Newspaper strip adaptation",
+  "k": "comic",
+  "cont": "legends",
+  "author": "Archie Goodwin",
+  "artist": "Alfredo Alcala",
+  "publisher": "Newspaper strip; Dark Horse (1997 comic edition)",
+  "published": "1980-1981",
+  "volumes": null,
+  "syn": "Brian Daley's smuggler novel turned into a newspaper strip, later recut by Dark Horse into comic issues without the repeated logos and recaps.",
+  "audiobook": "",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(comic_strip)",
+   "https://www.darkhorse.com/comics/96-804/classic-star-wars-han-solo-at-stars-end-1-of-3",
+   "https://theslingsandarrows.com/classic-star-wars-han-solo-at-stars-end/"
+  ],
+  "evidence": "Wikipedia: ran October 6, 1980 to February 8, 1981; Goodwin wrote, Alcala drew; adapted Daley's 1979 novel",
+  "doubt": "The newspaper syndicate name was not on the pages read. The 1997 three-issue Dark Horse collection is a reprint."
+ }
+]

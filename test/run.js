@@ -303,6 +303,7 @@ ok('atlas layer populated',(G.atlas||[]).length>6000,(G.atlas||[]).length+' syst
       resolve(n).forEach(it=>count.set(it,(count.get(it)||[]).concat(n.id))));
     ed.eras.forEach(era=>era.items.forEach(it=>{
       const c=count.get(it)||[];
+      if(it.lay){if(c.length)bad.push(ed.key+': '+it.t+' is outside the main story but in '+c.join('+'));return;}
       if(c.length!==1)bad.push(ed.key+': '+it.t+' in '+(c.length?c.join('+'):'no node'));}));
   });
   ok('every catalogue entry sits in exactly one flow node',bad.length===0,bad.slice(0,4).join('; '));
@@ -673,6 +674,38 @@ const bootApp=require('./dom-stub.js');
     if(got!==size)bad.push(f+' is '+got+', declared '+size);
   }catch(e){bad.push(f+' unreadable');}});
   ok('every icon is a PNG of its declared size',(man.icons||[]).length>0&&bad.length===0,bad.join('; '));
+}
+
+/* 50b. Layers: a version names real entries and its form, never itself, and the
+   app shows only the main story until another tab is picked. */
+{
+  const bad=[],all=D.editions.flatMap(e=>e.eras.flatMap(r=>r.items.map(i=>({ed:e.key,i})))),by=new Map(all.map(x=>[x.i.id,x.i]));
+  all.forEach(({i})=>{
+    if(i.lay!==undefined&&i.lay!=='retelling'&&i.lay!=='other')bad.push(i.id+' lay '+i.lay);
+    if(i.of!==undefined&&(!Array.isArray(i.of)||!i.of.length||new Set(i.of).size!==i.of.length))bad.push(i.id+' of');
+    (i.of||[]).forEach(o=>{const t=by.get(o);if(!t||o===i.id)bad.push(i.id+' retells '+o);
+      else if(t.of&&t.of.includes(i.id))bad.push(i.id+' and '+o+' retell each other');});
+    if(i.lay==='retelling'&&!i.of)bad.push(i.id+' retells nothing');
+    if((i.lay||i.of)&&!i.form)bad.push(i.id+' has no form');});
+  Object.values(P).flat().forEach(p=>p.stops.forEach(s=>{if((by.get(s.id)||{}).lay)bad.push('path '+p.id+' stops at '+s.id);}));
+  D.editions.forEach(e=>e.eras.forEach(r=>(r.soon||[]).forEach(x=>{
+    if(!x.t||!x.k||!/^\d{4}-\d{2}-\d{2}$/.test(x.due||'')||!(x.src||[]).every(u=>/^https?:/.test(u))||!(x.src||[]).length)bad.push('announced '+x.t);
+    if(all.some(a=>a.i.t.toLowerCase()===x.t.toLowerCase()))bad.push(x.t+' is announced and catalogued');})));
+  ok('every version names what it retells and its form',bad.length===0,bad.slice(0,4).join('; '));
+}
+{
+  const bad=[];
+  try{
+    const app=bootApp();
+    D.editions.forEach(e=>{
+      app.$$('#tabbar .tab').find(t=>t.getAttribute('data-ed')===e.key).click();
+      const n={main:0,retelling:0,other:0};e.eras.forEach(r=>r.items.forEach(i=>n[i.lay||'main']++));n.all=n.main+n.retelling+n.other;
+      ['retelling','other','all','main'].forEach(l=>{const tab=app.$$('#layerbar .tab').find(t=>t.getAttribute('data-l')===l);
+        if(!tab){if(n[l])bad.push(e.key+' has no '+l+' tab');return;}
+        tab.click();const got=app.$$('#eras .row').length;if(got!==n[l])bad.push(e.key+'/'+l+' draws '+got+' of '+n[l]);
+        if(!app.$('#meterCount').textContent.includes(' of '+n[l]+' '))bad.push(e.key+'/'+l+' meter: '+app.$('#meterCount').textContent);});});
+  }catch(x){bad.push(x.message);}
+  ok('each layer tab draws and counts its own entries',bad.length===0,bad.slice(0,4).join('; '));
 }
 
 /* 51. Data checks cannot see the app. Run it, open all nine views in both

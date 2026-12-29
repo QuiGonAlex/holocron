@@ -1,0 +1,260 @@
+{
+ "era": {
+  "name": "New Jedi Order",
+  "position": "ninth and last era on StarWars.com/eras, after Rise of the First Order",
+  "starwars_com_description": null,
+  "note": "The fetched copy of starwars.com/eras (2026-12-29) shows the heading with no descriptive text; no outlet quoting an official blurb was found.",
+  "reported": "Announced April 2023 with a Rey film set 15 years after The Rise of Skywalker, about rebuilding the Jedi Order (two outlets). That 15 is the film's date, not the era's start.",
+  "start_year": null,
+  "start_note": "No official start year stated. MovieWeb only assumes about 36 ABY.",
+  "sources": [
+   "https://www.starwars.com/eras",
+   "https://www.cbr.com/star-wars-timeline-update-dawn-of-the-jedi/",
+   "https://www.thepopverse.com/star-wars-timeline-celebration-2023",
+   "https://movieweb.com/star-wars-franchise-new-timeline-explained/"
+  ],
+  "starfighter_timing": {
+   "lucasfilm": "Celebration Japan, April 2025: standalone adventure set about five years after Episode IX (Disney's recap, paraphrased by the fetch tool; nacionale quotes 'approximately five')",
+   "earlier": "Kennedy to Deadline, 28 Feb 2025: 'around five or six years after' (via Wikipedia)",
+   "nine_years": "Seen only as an inconsistency on youtini's Starfighter page; no Lucasfilm basis found",
+   "source": [
+    "https://thewaltdisneycompany.com/news/star-wars-celebration-japan-2025/",
+    "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter"
+   ]
+  }
+ },
+ "works": [
+  {
+   "t": "Star Wars: Starfighter",
+   "format": "Film",
+   "author": "dir. Shawn Levy; writer Jonathan Tropper",
+   "release": "2027-05-28",
+   "status": "scheduled",
+   "in_universe": "about 5 years after Episode IX (Lucasfilm, April 2025)",
+   "premise": "A new standalone story: Kade Auberon, a cynical rogue, is confronted by his mysterious past.",
+   "sources": [
+    "https://thewaltdisneycompany.com/news/star-wars-celebration-japan-2025/",
+    "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter",
+    "https://winteriscoming.net/star-wars-starfighter-trailer-new-era-timeline-cast-description-kade-auberon"
+   ],
+   "doubt": ""
+  },
+  {
+   "t": "Untitled Rey film (working title New Jedi Order)",
+   "format": "Film",
+   "author": "dir. Sharmeen Obaid-Chinoy; writer George Nolfi (Jan 2025)",
+   "release": null,
+   "status": "in development, no date (removed from Dec 2026 slot). Unconfirmed Nov 2026 rumor that it was folded into Kinberg's trilogy",
+   "in_universe": "15 years after Episode IX (April 2023 announcement)",
+   "premise": "Rey works to rebuild the Jedi Order.",
+   "sources": [
+    "https://www.cbr.com/star-wars-timeline-update-dawn-of-the-jedi/",
+    "https://www.thepopverse.com/star-wars-timeline-celebration-2023",
+    "https://kotaku.com/star-wars-new-jedi-order-writer-replaced-rey-delayed-1851747797",
+    "https://insidethemagic.net/2026/11/new-jedi-order-reportedly-no-longer-moving-forward-star-wars-replacement-confirmed-th1/"
+   ],
+   "doubt": "Status after early 2025 not officially updated in pages opened."
+  },
+  {
+   "t": "Star Wars: Starfighter - Expanded Edition",
+   "format": "Film novelization",
+   "author": "Delilah S. Dawson",
+   "release": "2027-06-22",
+   "status": "scheduled",
+   "in_universe": "none stated for this book; tie-in to the film (Lucasfilm: about five years after Episode IX)",
+   "premise": "Novel version of the film with added scenes.",
+   "sources": [
+    "https://theholofiles.com/2026/10/09/star-wars-starfighter-nycc-books/",
+    "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/",
+    "https://thedirect.com/article/star-wars-starfighter-ryan-gosling-character-lucasfilm-spin-offs-movie"
+   ],
+   "doubt": ""
+  },
+  {
+   "t": "Star Wars: Starfighter Junior Novel",
+   "format": "Junior novel",
+   "author": null,
+   "release": null,
+   "status": "announced, undated",
+   "in_universe": "none stated for this book; tie-in to the film (Lucasfilm: about five years after Episode IX)",
+   "premise": null,
+   "sources": [
+    "https://theholofiles.com/2026/10/09/star-wars-starfighter-nycc-books/",
+    "https://www.fanthatracks.com/news/literature-art/new-york-comic-con-2026-lucasfilm-publishing-stories-from-a-galaxy-far-far-awaypanel-brings-2027-slate/"
+   ],
+   "doubt": ""
+  },
+  {
+   "t": "Starfighter: Risk and Reward",
+   "format": "Children's tie-in (sources disagree: YA novel / storybook ages 3-7)",
+   "author": "Geoff Smith (one source)",
+   "release": "2027-04-20",
+   "status": "scheduled",
+   "in_universe": "none stated for this book; tie-in to the film (Lucasfilm: about five years after Episode IX)",
+   "premise": "Kade, a rogue with a hidden past, is thrown into a risky adventure across the galaxy.",
+   "sources": [
+    "https://thedirect.com/article/star-wars-starfighter-ryan-gosling-character-lucasfilm-spin-offs-movie",
+    "https://theholofiles.com/2026/10/09/star-wars-starfighter-nycc-books/",
+    "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/"
+   ],
+   "doubt": "HoloFiles titles it 'Rise and Reward'; format conflicts; author only from VULKK."
+  },
+  {
+   "t": "Starfighter: Outer Rim Outcasts",
+   "format": "Step Into Reading Level 2 reader",
+   "author": "Emeli Juhlin (one source)",
+   "release": "2027-04-20",
+   "status": "scheduled",
+   "in_universe": "none stated for this book; tie-in to the film (Lucasfilm: about five years after Episode IX)",
+   "premise": "Introduces the film's heroes and villains.",
+   "sources": [
+    "https://theholofiles.com/2026/10/09/star-wars-starfighter-nycc-books/",
+    "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/",
+    "https://thedirect.com/article/star-wars-starfighter-ryan-gosling-character-lucasfilm-spin-offs-movie"
+   ],
+   "doubt": ""
+  },
+  {
+   "t": "Starfighter: Rock Pirate Adventures",
+   "format": "Step Into Reading Level 3 reader",
+   "author": "Geoff Smith (one source)",
+   "release": "2027-04-20",
+   "status": "scheduled",
+   "in_universe": "none stated for this book; tie-in to the film (Lucasfilm: about five years after Episode IX)",
+   "premise": "Kade's adventure involving a mysterious Rock Pirate.",
+   "sources": [
+    "https://thedirect.com/article/star-wars-starfighter-ryan-gosling-character-lucasfilm-spin-offs-movie",
+    "https://theholofiles.com/2026/10/09/star-wars-starfighter-nycc-books/",
+    "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/"
+   ],
+   "doubt": ""
+  },
+  {
+   "t": "Starfighter: Rumble with the Rock Pirate",
+   "format": "Little Golden Book (picture book)",
+   "author": "Geoff Smith (one source)",
+   "release": "2027-04-20",
+   "status": "scheduled",
+   "in_universe": "none stated for this book; tie-in to the film (Lucasfilm: about five years after Episode IX)",
+   "premise": "Kade clashes with a mysterious Rock Pirate.",
+   "sources": [
+    "https://thedirect.com/article/star-wars-starfighter-ryan-gosling-character-lucasfilm-spin-offs-movie",
+    "https://theholofiles.com/2026/10/09/star-wars-starfighter-nycc-books/",
+    "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/"
+   ],
+   "doubt": "Picture book: archive rules would exclude it."
+  },
+  {
+   "t": "Star Wars: Starfighter Level 3 Reader (DK Super Readers)",
+   "format": "DK reader",
+   "author": "David Fentiman",
+   "release": "2027-05",
+   "status": "scheduled",
+   "in_universe": "none stated for this book; tie-in to the film (Lucasfilm: about five years after Episode IX)",
+   "premise": "Introduces young readers to the film's characters and vehicles.",
+   "sources": [
+    "https://theholofiles.com/2026/10/09/star-wars-starfighter-nycc-books/",
+    "https://thedirect.com/article/star-wars-starfighter-ryan-gosling-character-lucasfilm-spin-offs-movie"
+   ],
+   "doubt": "Date: May 7 (HoloFiles) vs film release day (The Direct)."
+  },
+  {
+   "t": "Star Wars: Starfighter: The Rock Pirate of Kaneen",
+   "format": "Comic miniseries (prequel to the film), Marvel",
+   "author": "Marc Guggenheim",
+   "release": null,
+   "status": "announced, undated",
+   "in_universe": "prequel to the film; no year stated",
+   "premise": "Sets up the events of the movie.",
+   "sources": [
+    "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/",
+    "https://www.fanthatracks.com/news/literature-art/new-york-comic-con-2026-lucasfilm-publishing-stories-from-a-galaxy-far-far-awaypanel-brings-2027-slate/"
+   ],
+   "doubt": ""
+  },
+  {
+   "t": "Star Wars: Starfighter Visual Dictionary",
+   "format": "Reference",
+   "author": "Pablo Hidalgo",
+   "release": "2027-05-28",
+   "status": "scheduled",
+   "in_universe": "none stated for this book; tie-in to the film (Lucasfilm: about five years after Episode IX)",
+   "premise": "Guide to the film's characters, species, ships and places.",
+   "sources": [
+    "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/",
+    "https://www.fanthatracks.com/news/literature-art/new-york-comic-con-2026-lucasfilm-publishing-stories-from-a-galaxy-far-far-awaypanel-brings-2027-slate/"
+   ],
+   "doubt": ""
+  },
+  {
+   "t": "The Art of Star Wars: Starfighter",
+   "format": "Art book (reference)",
+   "author": "Phil Szostak",
+   "release": null,
+   "status": "announced, undated",
+   "in_universe": "not applicable (production art)",
+   "premise": "Concept art and design history of the film.",
+   "sources": [
+    "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/",
+    "https://www.fanthatracks.com/news/literature-art/new-york-comic-con-2026-lucasfilm-publishing-stories-from-a-galaxy-far-far-awaypanel-brings-2027-slate/"
+   ],
+   "doubt": ""
+  },
+  {
+   "t": "Star Wars Adventures (2020) - Rey, Poe and Finn lead stories, from #1",
+   "format": "Comic (IDW)",
+   "author": "Michael Moreci, Nick Brokenshire (#1); art Brokenshire, Ilias Kyriazis",
+   "release": "2020-10-07",
+   "status": "released",
+   "in_universe": "after Episode IX; youtini dates #1 to 35 ABY",
+   "premise": "Rey, Poe and Finn carry on the fight against the First Order.",
+   "sources": [
+    "https://youtini.com/media/adventures-2020-1",
+    "https://comicbook.com/starwars/2020/02/21/star-wars-adventures-rey-poe-finn-the-rise-of-skywalker-ig-88"
+   ],
+   "doubt": "Pre-release 'after TROS' framing; how many issues are actually post-IX not checked. May be covered by catalogue c-star-wars-adventures."
+  },
+  {
+   "t": "A Eulogy for Snap (backup story in Star Wars (2020) #25)",
+   "format": "Comic short story (Marvel)",
+   "author": "Charles Soule",
+   "release": "2022-07-20",
+   "status": "released",
+   "in_universe": "aftermath of Episode IX; no year stated",
+   "premise": "Poe Dameron and Black Squadron mourn Snap Wexley after Exegol.",
+   "sources": [
+    "https://www.starwars.com/news/marvel-star-wars-25-exclusive-preview",
+    "https://dorksideoftheforce.com/2022/07/27/star-wars-25-features-the-first-post-rise-of-skywalker-canon-story/"
+   ],
+   "doubt": "Release day 20 vs 27 July not reconciled; epilogue inside an already listed series."
+  },
+  {
+   "t": "The Last Order",
+   "format": "YA novel",
+   "author": "Kwame Mbalia",
+   "release": "2025-10-21",
+   "status": "released",
+   "in_universe": "after Episode IX (catalogue: 35 ABY)",
+   "premise": "Finn and Jannah track the First Order officer behind a kidnapping and face their stormtrooper pasts.",
+   "sources": [
+    "https://www.penguinrandomhouse.com/books/764033/star-wars-the-last-order-by-kwame-mbalia",
+    "https://www.gamesradar.com/entertainment/star-wars-movies/the-first-post-rise-of-skywalker-star-wars-project-wont-be-the-ryan-gosling-movie-but-a-new-novel-starring-finn-and-jannah/"
+   ],
+   "doubt": "Already in catalogue."
+  }
+ ],
+ "already": [
+  {
+   "id": "c-the-last-order",
+   "note": "set after Episode IX"
+  },
+  {
+   "id": "c-star-pilots",
+   "note": "in-universe history narrated after Episode IX; covers all eras, so arguably not 'set mainly' after"
+  },
+  {
+   "id": "c-star-wars-adventures",
+   "note": "undated in catalogue; only its 2020 relaunch lead stories are post-IX, not mainly the series"
+  }
+ ]
+}

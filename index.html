@@ -13,6 +13,7 @@
   :root{
     --bg:#0a0d16;--panel:#11151f;--panel-2:#161b28;--line:#232a3a;
     --amber:#e6b450;--amber-dim:#8a6f37;--kyber:#6fc6d6;--kyber-dim:#2f5a63;
+    --retell:#b79be6;--other:#7cc49a;
     --ink:#e8e6df;--muted:#8b91a3;--faint:#5b6172;--done:#4d8a73;
     --serif:'Spectral',Georgia,serif;--display:'Cinzel',Georgia,serif;--mono:'Space Mono',ui-monospace,Menlo,monospace;
   }
@@ -372,6 +373,9 @@
     .badges{grid-column:2;justify-content:flex-start;margin-top:4px;}
     .syn{padding-left:32px;}
     .era-range{display:none;}
+    .soon-row{grid-template-columns:24px 1fr;gap:8px;}
+    .soon-row>*{grid-column:2;}
+    .soon-row .badges{justify-content:flex-start;}
   }
   /* Wrapped, the toolbar is 374px tall on a phone: pinned, it hid nearly half the list. */
   @media (max-width:620px),(max-height:500px){.controls{position:static;}}
@@ -406,6 +410,33 @@
   .tab:hover{color:var(--ink);}
   .tab[aria-selected="true"]{background:rgba(230,180,80,.16);color:var(--amber);box-shadow:inset 0 0 0 1px var(--amber-dim);}
   .tab:focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
+  /* Which layer of the catalogue is on show: the main story, its retellings,
+     the official works outside both timelines, or all three together. */
+  .layerbar{margin:8px auto 4px;flex-wrap:wrap;justify-content:center;border-radius:18px;}
+  .layerbar .tab{letter-spacing:.06em;text-transform:none;padding:7px 14px;font-size:12px;}
+  .layerbar .tab i{font-style:normal;opacity:.65;margin-left:5px;}
+  .layerbar .tab[data-l="retelling"][aria-selected="true"]{background:rgba(183,155,230,.16);color:var(--retell);box-shadow:inset 0 0 0 1px var(--retell);}
+  .layerbar .tab[data-l="other"][aria-selected="true"]{background:rgba(124,196,154,.16);color:var(--other);box-shadow:inset 0 0 0 1px var(--other);}
+  .layerhint{margin:0 auto 4px;max-width:560px;font-size:13px;color:var(--muted);font-style:italic;min-height:1.5em;}
+  body.no-layers .layerbar,body.no-layers .layerhint{display:none;}
+  .row.lay-retelling{box-shadow:inset 3px 0 0 var(--retell);}
+  .row.lay-other{box-shadow:inset 3px 0 0 var(--other);}
+  .b-lay-retelling{color:var(--retell);border-color:var(--retell);}
+  .b-lay-other{color:var(--other);border-color:var(--other);}
+  .title .vers{font-family:var(--mono);font-size:10px;letter-spacing:.04em;color:var(--retell);margin-left:8px;white-space:nowrap;}
+  .versline{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;}
+  .versline b{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--muted);font-weight:400;margin-right:2px;}
+  .versline .chip{letter-spacing:.02em;text-transform:none;text-align:left;}
+  .versbox{margin-top:14px;}
+  .versbox summary{display:inline-flex;list-style:none;cursor:pointer;color:var(--retell);border-color:var(--retell);}
+  .versbox summary::-webkit-details-marker{display:none;}
+  .versbox summary::before{content:"+";margin-right:4px;}
+  .versbox[open] summary::before{content:"\2212";}
+  .versbox .versline b{flex-basis:100%;}
+  .more-layers{margin:14px 0 0;font-size:14px;color:var(--muted);}
+  .soon-row{display:grid;grid-template-columns:28px 88px 1fr auto;gap:12px;padding:11px 8px;border-bottom:1px solid var(--line);color:var(--muted);}
+  .soon-row .title{cursor:default;}
+  .b-soon{color:var(--amber);border-color:var(--amber-dim);border-style:dashed;}
   /* When the Canon edition is active, shift the accent from amber to holo-blue everywhere. */
   body.ed-canon{--amber:#5aa9e6;--amber-dim:#33617f;}
   body.ed-canon h1{text-shadow:0 0 30px rgba(90,169,230,.14);}
@@ -419,6 +450,8 @@
     <h1>Star Wars<span class="legends" id="edLabel">LEGENDS</span></h1>
     <p class="sub" id="sub"></p>
     <div class="tabbar" id="tabbar" role="tablist" aria-label="Continuity"></div>
+    <div><div class="tabbar layerbar" id="layerbar" role="tablist" aria-label="Which versions of the stories"></div></div>
+    <p class="layerhint" id="layerhint"></p>
     <div class="meter">
       <div class="meter-track"><div class="meter-fill" id="meterFill"></div></div>
       <div class="meter-label"><span id="meterCount">0 of 0</span><span><b id="meterPct">0%</b> chronicled</span></div>
@@ -477,6 +510,7 @@
 
   <footer>
     <p>Audiobook status — <b>★ Unabridged</b> (original release) · <b>★ Unabridged (re-record)</b> recorded years after the book rather than with it — mostly the Essential Legends Collection, and Random House Audio's earlier Legends programme · <i>Abridged only</i> · <i>No audio</i> (no edition exists). A status that carries <b>· until &lt;date&gt;</b> is true <i>at this time</i> only — an unabridged edition is announced for that date, and the archive counts a recording once it is released, not once it is listed. Opening any row shows a <b>source</b> link to the page its status came from.</p>
+    <p>Tabs — under the title, pick <b>Legends</b> or <b>Canon</b>, then what the lists hold: the <b>Main story</b>, its <b>Retellings</b>, <b>Other timelines</b> such as LEGO and what-ifs, or <b>Everything</b> with each kind marked. A story that was told more than once shows how many versions it has; open it to jump to them.</p>
     <p>Views — <b>Timeline</b> reads in-universe order, <b>Paths</b> holds curated reading journeys with connective notes, <b>Flow</b> charts the whole continuity as a map of sagas (nodes are live progress meters — tap one to open its shelf), <b>⚔ Gauntlet</b> is the trivia arcade (a seeded Daily Trial with streaks, plus an Endless run), <b>Series</b> groups sagas with book numbers (a gap like “9 of 10 volumes here” means the catalog skips one), <b>A–Z</b> is a straight index, <b>Map</b> charts the galaxy and what happens where, <b>Audiobooks</b> groups everything by what you can actually listen to, and <b>Sourcebooks</b> shelves the reference works, which sit outside the timeline because a sector guide can cover four thousand years at once. Checkmarks are shared by every view. <b>🖼 Covers</b> embeds cover art into your personal layer so the archive travels self-contained. Press <b>/</b> to search from anywhere. Titles showing <b>★ stars</b> have a knowledge trial — fill all five tiers to master them and raise your Archivist rank. Everything saves in this browser automatically; <b>⤓ Save to file</b> / <b>⤒ Load from file</b> (or drag a file in) backs it up or moves it between machines — no server needed.</p>
   </footer>
 
@@ -641,10 +675,75 @@
       if(!it.id){var b=slug(it.t)||"entry",u=b,n=2;while(idTaken[u]){u=b+"-"+(n++);}it.id=u;}
       idTaken[it.id]=true;
       var o=OV[it.id];if(o){for(var k in o)if(k!=="k"||o.k)it[k]=o[k];} /* a blank type is damage from the old editor */
+      if(it.lay)return;                  /* newer than the old saves that legacyId is for */
       var lb=slug(era.era).slice(0,8)+"_"+slug(it.t).slice(0,28);
       if(seen[lb]){seen[lb]++;lb+="_"+seen[lb];}else{seen[lb]=1;}it.legacyId=lb;
     });});
     setSub();
+  }
+  /* LAYERS. An entry with `lay` is not part of the main story of its edition:
+       retelling   the same story in another form; `of` lists the entries it retells
+       other       official, but outside both timelines on purpose (LEGO, what-ifs)
+     The main story is what the list views show, count and measure until the
+     reader picks another layer. An entry may carry `of` without `lay`: the
+     adult film novelizations are versions of a film and part of the main list. */
+  var LAYERS=[["main","Main story","works"],["retelling","Retellings","retellings"],
+    ["other","Other timelines","works outside the timelines"],["all","Everything","works in every version"]];
+  var LAYHINT={main:"Each story once, in its main telling.",retelling:"The same stories told again: junior novels, comics, manga, records and games.",
+    other:"Official works that sit outside both timelines: LEGO, what-ifs and comedy.",
+    all:"Every version together. Retellings carry a violet edge, other timelines a green one."};
+  var layer="main";
+  function layerOf(it){return it.lay||"main";}
+  function hasLayers(){return ["timeline","series","alpha","audio"].indexOf(view)>=0;}
+  function curLayer(){return hasLayers()?layer:"main";}   /* paths, flow and map are drawn from the main story */
+  function inLayer(it){var l=curLayer();return l==="all"||layerOf(it)===l;}
+  /* What the list views draw: the same eras, holding only the chosen layer. */
+  function eraList(){return DATA.map(function(e){return {era:e.era,range:e.range,items:e.items.filter(inLayer),
+    soon:(curLayer()==="main"||curLayer()==="all")?(e.soon||[]):[]};});}
+  /* Versions are looked up across both editions: the six saga films stand in
+     each, and the 2008 Clone Wars film is canon while its novelization is not. */
+  var EVERY={},VERSIONS={};
+  EDITIONS.forEach(function(e){(e.eras||[]).forEach(function(era){(era.items||[]).forEach(function(it){EVERY[it.id]={it:it,ed:e.key};
+    (it.of||[]).forEach(function(o){(VERSIONS[o]=VERSIONS[o]||[]).push(it.id);});});});});
+  var versOpen={},VERSGROUPS=[["Books","book"],["Comics and manga","comic"],["Audio","audio"],["Games","game"],["LEGO","lego"],["Other","film"]];
+  function versGroup(id){var v=(EVERY[id]||{it:{}}).it;
+    return /lego/i.test(v.form)?"lego":/audio|radio|record|cd$/i.test(v.form)?"audio":v.k==="novel"?"book":v.k==="comic"||v.k==="game"?v.k:"film";}
+  function versionsOf(it){
+    var tw=it.shared&&SHARED[it.shared],ids=[it.id],out=[];
+    for(var k in tw||{})if(tw[k]!==it.id)ids.push(tw[k]);
+    ids.forEach(function(i){(VERSIONS[i]||[]).forEach(function(v){if(out.indexOf(v)<0)out.push(v);});});
+    return out;}
+  /* A story's original, in this edition if it stands in both. */
+  function originalsOf(it){return (Array.isArray(it.of)?it.of:[]).map(function(o){
+    var e=EVERY[o];if(!e)return null;var tw=e.it.shared&&SHARED[e.it.shared];return tw&&tw[activeKey]||o;})
+    .filter(function(o,i,a){return o&&a.indexOf(o)===i;});}
+  function layerCounts(){var n={main:0,retelling:0,other:0,all:0};
+    DATA.forEach(function(e){e.items.forEach(function(it){n[layerOf(it)]++;n.all++;});});return n;}
+  function renderLayers(){
+    var bar=document.getElementById("layerbar"),n=layerCounts();
+    document.body.classList.toggle("no-layers",!hasLayers()||n.all===n.main);
+    bar.innerHTML="";
+    LAYERS.forEach(function(l){if(!n[l[0]])return;
+      var b=document.createElement("button");b.className="tab";b.setAttribute("role","tab");b.setAttribute("data-l",l[0]);
+      b.setAttribute("aria-selected",String(layer===l[0]));b.innerHTML=l[1]+"<i>"+n[l[0]]+"</i>";
+      b.addEventListener("click",function(){setLayer(l[0]);
+        var on=bar.querySelector('[data-l="'+l[0]+'"]');if(on)on.focus({preventScroll:true});});
+      bar.appendChild(b);});
+    document.getElementById("layerhint").textContent=LAYHINT[layer]||"";
+  }
+  function setLayer(l){layer=l;savePrefs();render();}
+  /* Open one entry wherever it is: show its layer beside the main story and
+     drop whatever filter hides it. */
+  function gotoEntry(id){
+    if(!EVERY[id]&&!itemById(id))return;
+    if(!itemById(id))switchEdition(EVERY[id].ed);
+    var it=itemById(id);view="timeline";if(!inLayer(it))layer="all";
+    if(!visible(it)){filters[it.k]=true;audioOnly=trialOnly=hideDone=false;query="";document.getElementById("search").value="";}
+    DATA.forEach(function(e,i){if(e.items.indexOf(it)>=0)collapsed[activeKey+"|t"+i]=false;});
+    open[id]=true;showControls();savePrefs();render();
+    var row=[].filter.call(erasEl.querySelectorAll(".row"),function(x){return x.getAttribute("data-id")===id;})[0];
+    if(row){try{row.scrollIntoView({block:"center"});}catch(e){}
+      var t=row.querySelector(".title");if(t)t.focus({preventScroll:true});}
   }
   function editionByKey(k){for(var i=0;i<EDITIONS.length;i++){if(EDITIONS[i].key===k)return EDITIONS[i];}return EDITIONS[0];}
   function plain(x){return x&&typeof x==="object"&&!Array.isArray(x)?x:null;}
@@ -868,10 +967,11 @@
   function scrollSafe(x,y){try{window.scrollTo(x,y);}catch(e){}}
   var openPath=null,statsOpen=false,dealt=null,dealJump=null,grun=null,flowSel=null;
   var PREFKEY="sw-archive-prefs-v1";
-  function savePrefs(){try{localStorage.setItem(PREFKEY,JSON.stringify({view:view,density:density,filters:filters,audioOnly:audioOnly,trialOnly:trialOnly,hideDone:hideDone,path:openPath}));}catch(e){}}
+  function savePrefs(){try{localStorage.setItem(PREFKEY,JSON.stringify({view:view,density:density,filters:filters,audioOnly:audioOnly,trialOnly:trialOnly,hideDone:hideDone,path:openPath,layer:layer}));}catch(e){}}
   function loadPrefs(){try{var p=JSON.parse(localStorage.getItem(PREFKEY)||"null");if(!p)return;
     if([].some.call(document.querySelectorAll(".vtab"),function(b){return b.dataset.v===p.view;}))view=p.view;
     if(typeof p.path==="string")openPath=p.path;
+    if(LAYERS.some(function(l){return l[0]===p.layer;}))layer=p.layer;
     density=!!p.density;audioOnly=!!p.audioOnly;trialOnly=!!p.trialOnly;hideDone=!!p.hideDone;
     if(p.filters)for(var k in filters)if(k in p.filters)filters[k]=!!p.filters[k];}catch(e){}}
   var quizOpen={},quizAns={},quizResult={},quizOrder={},quizTier={};
@@ -923,8 +1023,16 @@
     document.body.classList.toggle("in-gauntlet",view==="gauntlet");
     document.body.classList.toggle("in-flow",view==="flow"||view==="map");
     document.body.classList.toggle("in-sources",view==="sources");
+    if(!layerCounts()[layer])layer="main";   /* the other edition may have no such layer */
+    renderLayers();
     var any=(view==="paths")?renderPaths():(view==="gauntlet")?renderGauntlet():(view==="map")?renderMap():(view==="sources")?renderSources():(view==="audio")?renderAudio():(view==="flow")?renderFlow():(view==="series")?renderSeries():(view==="alpha")?renderAlpha():renderTimeline();
     if(!any)erasEl.innerHTML='<div class="empty">No entries match these filters. Loosen the search or re-enable a media type.</div>';
+    if(query&&hasLayers()&&layer!=="all"){   /* a search must not hide a match that is one tab away */
+      var more=0;DATA.forEach(function(e){e.items.forEach(function(it){if(!inLayer(it)&&visible(it))more++;});});
+      if(more){var ml=document.createElement("p");ml.className="more-layers";
+        ml.innerHTML=more+(more===1?" more match":" more matches")+' in the other tabs. ';
+        var mb=document.createElement("button");mb.className="mini";mb.textContent="Show everything";
+        mb.addEventListener("click",function(){setLayer("all");});ml.appendChild(mb);erasEl.insertBefore(ml,erasEl.firstChild);}}
     keyable(erasEl);refocus(fp);
     document.getElementById("expandAll").textContent=(lastKeys.length&&lastKeys.every(function(k){return collapsed[k];}))?"Expand all":"Collapse all";
     if(statsOpen)renderStats();
@@ -946,7 +1054,7 @@
       '<h2 class="era-title">'+titleHtml+'</h2>'+
       (rangeText?'<span class="era-range">'+rangeText+'</span>':'')+
       '<span class="era-bar" aria-hidden="true"><i style="width:'+pct+'%"></i></span>'+
-      '<span class="era-prog">'+done+'/'+items.length+'</span>'+
+      '<span class="era-prog">'+(items.length?done+'/'+items.length:'')+'</span>'+
       '<span class="era-caret">▾</span>';
     function tog(){collapsed[key]=!collapsed[key];render();}
     head.addEventListener("click",tog);
@@ -957,6 +1065,14 @@
     sec.appendChild(body);erasEl.appendChild(sec);
   }
 
+  /* Announced, not out: shown where it will stand, with nothing to tick yet. */
+  function soonEl(x){
+    var d=document.createElement("div");d.className="soon-row";
+    d.innerHTML='<span></span><div class="yr">'+esc(x.y||"—")+'</div><div class="title">'+esc(x.t)+
+      (x.n?'<span class="note">'+esc(x.n)+'</span>':'')+'</div><div class="badges"><span class="badge b-'+esc(x.k)+'">'+esc(KIND[x.k]||x.k)+
+      '</span><span class="badge b-soon">Due '+esc(etaLong(x.due))+'</span></div>';
+    return d;}
+
   var ERA_BOOKS_MAX=8,eraBooksOpen={};
   function eraBooks(name){
     var B=((window.SWSOURCES&&window.SWSOURCES.books)||[]);
@@ -965,10 +1081,12 @@
   }
   function renderTimeline(){
     var any=false;
-    DATA.forEach(function(era,ei){
+    eraList().forEach(function(era,ei){
       var shown=era.items.filter(visible);
-      if(!shown.length)return; any=true;
+      var soon=era.soon.filter(function(x){return filters[x.k]&&!audioOnly&&!trialOnly&&(!query||x.t.toLowerCase().indexOf(query)>=0);});
+      if(!shown.length&&!soon.length)return; any=true;
       section("t"+ei,String(ei+1).padStart(2,"0"),esc(era.era),era.range,era.items,shown);
+      soon.forEach(function(x){erasEl.lastChild.querySelector(".era-body").appendChild(soonEl(x));});
       /* The reference shelf for this stretch of time: every sourcebook whose
          own description places it in this era. Only researched books carry
          `eras`, so an era with no chips means nobody has mapped one yet, not
@@ -1016,7 +1134,7 @@
   // items in book order); everything else pools under Standalone & one-offs.
   function renderSeries(){
     var groups=[],byName={},loose=[];
-    DATA.forEach(function(era){era.items.forEach(function(it){
+    eraList().forEach(function(era){era.items.forEach(function(it){
       if(it.series){var g=byName[it.series];
         if(!g){g={name:it.series,items:[]};byName[it.series]=g;groups.push(g);}
         g.items.push(it);
@@ -1042,7 +1160,7 @@
   }
 
   function renderAlpha(){
-    var flat=[];DATA.forEach(function(era){era.items.forEach(function(it){flat.push(it);});});
+    var flat=[];eraList().forEach(function(era){era.items.forEach(function(it){flat.push(it);});});
     var sk=function(t){return String(t||"").replace(/^(The|A|An)\s+/i,"").toUpperCase();};
     flat.sort(function(a,b){var x=sk(a.t),y=sk(b.t);return x<y?-1:x>y?1:0;});
     var buckets={},orderL=[];
@@ -1177,6 +1295,7 @@
   function flowResolve(n){
     var m=n.match||{},out=[];
     DATA.forEach(function(era){era.items.forEach(function(it){
+      if(it.lay)return;                  /* the chart is the main story */
       var hit=false;
       if(m.eras&&m.eras.indexOf(era.era)>=0&&!(m.notSeries&&m.notSeries.indexOf(it.series)>=0)&&!(m.notIds&&m.notIds.indexOf(it.id)>=0))hit=true;
       if(!hit&&m.series&&m.series.indexOf(it.series)>=0)hit=true;
@@ -1312,6 +1431,8 @@
           }
         }
         if(!cands){miss++;unresolved[t]=(unresolved[t]||0)+1;return;}
+        var plainOnes=cands.filter(function(it){return !it.lay;});   /* a place cites the story, not its game or comic version */
+        if(plainOnes.length)cands=plainOnes;
         var want=mtkind(t);
         if(want&&cands.length>1){var narrowed=cands.filter(function(it){return it.k===want;});
           if(narrowed.length)cands=narrowed;}
@@ -1345,7 +1466,7 @@
   function renderAudio(){
     var groups={},total=0;
     AUDORDER.forEach(function(k){groups[k]=[];});
-    DATA.forEach(function(era){era.items.forEach(function(it){
+    eraList().forEach(function(era){era.items.forEach(function(it){
       if(!it.audio||it.audio==="na")return;           /* not a print work */
       total++;
       /* A title whose status has an announced expiry does not belong filed
@@ -1889,7 +2010,7 @@
       svg+='<g class="flow-node'+(flowSel===n.id?' sel':'')+'" data-node="'+esc(n.id)+'">'+
         '<rect class="box" x="'+x+'" y="'+y+'" width="'+NW+'" height="'+NH+'" rx="10"/>'+
         '<text x="'+(x+12)+'" y="'+(y+22)+'">'+esc(n.label.length>26?n.label.slice(0,25)+'…':n.label)+'</text>'+
-        '<text class="cnt" x="'+(x+12)+'" y="'+(y+38)+'">'+done+' / '+items.length+' read</text>'+
+        '<text class="cnt" x="'+(x+12)+'" y="'+(y+38)+'">'+(items.length?done+' / '+items.length+' read':'announced, not out yet')+'</text>'+
         '<rect class="meter-bg" x="'+(x+12)+'" y="'+(y+46)+'" width="'+(NW-24)+'" height="5" rx="2.5"/>'+
         '<rect class="meter-fill" x="'+(x+12)+'" y="'+(y+46)+'" width="'+Math.round((NW-24)*pct)+'" height="5" rx="2.5"/></g>';
     });
@@ -2064,14 +2185,14 @@
     var el=document.getElementById("stats");if(!el)return;
     if(!statsOpen){el.hidden=true;return;}
     el.hidden=false;
-    var flat=[];DATA.forEach(function(era){era.items.forEach(function(it){flat.push(it);});});
+    var flat=[];eraList().forEach(function(era){era.items.forEach(function(it){flat.push(it);});});
     var done=flat.filter(function(it){return state[it.id];});
     function bar(label,d,t){var pc=t?Math.round(d/t*100):0;
       return '<div class="stat-row"><span>'+esc(label)+'</span><span class="sr-bar"><i style="width:'+pc+'%"></i></span><span class="sr-n">'+d+'/'+t+'</span></div>';}
     var kindHtml="";["film","tv","novel","comic","game","ref"].forEach(function(k){
       var t=flat.filter(function(it){return it.k===k;}),d=t.filter(function(it){return state[it.id];});
       if(t.length)kindHtml+=bar(KIND[k],d.length,t.length);});
-    var eraHtml="";DATA.forEach(function(era){
+    var eraHtml="";eraList().forEach(function(era){if(!era.items.length)return;
       var d=era.items.filter(function(it){return state[it.id];}).length;
       eraHtml+=bar(era.era,d,era.items.length);});
     var bseen={},banks=flat.filter(function(it){return hasQuiz(it)&&!bseen[it.qid]&&(bseen[it.qid]=1);}),tiers=0,mastered=0;
@@ -2079,7 +2200,7 @@
     var unab=flat.filter(isUnab);
     var xp=totalXP(),nxt=null;
     for(var i=0;i<RANKS.length;i++){if(RANKS[i][0]>xp){nxt=RANKS[i];break;}}
-    el.innerHTML='<h3>Archive statistics — '+esc(edition.label||activeKey)+'</h3>'+
+    el.innerHTML='<h3>Archive statistics — '+esc(edition.label||activeKey)+(curLayer()==="main"?"":", "+layerName()[1])+'</h3>'+
       '<p class="stat-head">'+done.length+' of '+flat.length+' chronicled ('+(flat.length?Math.round(done.length/flat.length*100):0)+'%) · rank <b>'+esc(rankFor(xp))+'</b>'+
       (nxt?(' · '+(nxt[0]-xp)+' tier'+((nxt[0]-xp)===1?'':'s')+' to <b>'+esc(nxt[1])+'</b>'):' · top rank held')+'</p>'+
       '<div class="stat-cols">'+
@@ -2094,7 +2215,8 @@
   }
 
   function rowEl(it){
-    var row=document.createElement("div");row.className="row"+(state[it.id]?" done":"");
+    var row=document.createElement("div");row.className="row"+(state[it.id]?" done":"")+(it.lay?" lay-"+(it.lay==="other"?"other":"retelling"):"");row.setAttribute("data-id",it.id);
+    var vers=versionsOf(it);
     var main=document.createElement("div");main.className="row-main";
 
     var cb=document.createElement("input");cb.type="checkbox";cb.className="cb";cb.autocomplete="off";cb.checked=!!state[it.id];
@@ -2115,6 +2237,7 @@
     if(it.series){html+=' <span class="series">— '+esc(it.series)+
       (it.sn?' <b class="sn" title="'+(it.st?('Book '+esc(it.sn)+' of '+esc(it.st)+' in '+esc(it.series)):('Book '+esc(it.sn)))+'">#'+esc(it.sn)+(it.st?' / '+esc(it.st):'')+'</b>':'')+'</span>';}
     if(view!=="timeline"&&eraNames[it.id])html+='<span class="era-tag">'+esc(eraNames[it.id])+'</span>';
+    if(vers.length)html+='<span class="vers">+'+vers.length+(vers.length===1?" version":" versions")+'</span>';
     html+=' <span class="expand">'+(open[it.id]?"▴":"▾")+'</span>';
     if(it.n)html+='<span class="note">'+esc(it.n)+'</span>';
     title.innerHTML=html;
@@ -2122,6 +2245,7 @@
 
     var badges=document.createElement("div");badges.className="badges";
     var bh='<span class="badge b-'+esc(it.k)+'">'+esc(KIND[it.k]||it.k)+'</span>';
+    if(it.form)bh+='<span class="badge '+(it.lay?"b-lay-"+(it.lay==="other"?"other":"retelling"):"b-shared")+'">'+esc(it.form)+'</span>';
     if(it._added)bh='<span class="badge b-added" title="Your own entry">Yours</span>'+bh;
     if(it.shared)bh+='<span class="badge b-shared" title="In both Legends and Canon — completion is linked across tabs">⇄ Both</span>';
     if(it.audio&&it.audio!=="na"&&AUDIO[it.audio]){var a=AUDIO[it.audio];
@@ -2152,7 +2276,24 @@
       if(it.cover){var cv=document.createElement("img");cv.className="coverimg";cv.loading="lazy";
         cv.alt="Cover: "+it.t;cv.src=it.cover;cv.onerror=function(){cv.remove();};
         syn.insertBefore(cv,syn.firstChild);}
+      var line=function(label,list){if(!list.length)return;
+        var d=document.createElement("div");d.className="versline";d.innerHTML='<b>'+label+'</b>';
+        list.forEach(function(id){var e=EVERY[id],v=itemById(id)||(e&&e.it);if(!v)return;
+          var c=document.createElement("span");c.className="chip";
+          c.textContent=v.t+(v.form&&list.length<=6&&v.t.toLowerCase().indexOf(v.form.toLowerCase())<0?" · "+v.form:"")+
+            (e&&e.ed!==activeKey?" ("+editionByKey(e.ed).label+")":"");
+          c.addEventListener("click",function(x){x.stopPropagation();gotoEntry(id);});d.appendChild(c);});
+        syn.appendChild(d);};
+      line(it.lay==="other"?"Plays on":"Retells",originalsOf(it));
+      if(vers.length<=6)line("Also told as",vers);
       if(hasQuiz(it))syn.appendChild(quizPanel(it));
+      if(vers.length>6){                  /* A New Hope has dozens: folded, and sorted by medium */
+        var box=document.createElement("details");box.className="versbox";box.open=!!versOpen[it.id];
+        box.addEventListener("toggle",function(){versOpen[it.id]=box.open;});
+        var sm=document.createElement("summary");sm.className="chip";sm.textContent="Also told in "+vers.length+" other versions";box.appendChild(sm);
+        var home=syn;syn=box;
+        VERSGROUPS.forEach(function(g){line(g[0],vers.filter(function(id){return versGroup(id)===g[1];}));});
+        syn=home;syn.appendChild(box);}
       var tools=document.createElement("div");tools.className="row-tools";
       var eb=document.createElement("button");eb.className="mini";eb.textContent="✎ Edit";
       eb.addEventListener("click",function(e){e.stopPropagation();openEditor(it);});
@@ -2247,15 +2388,16 @@
     return wrap;
   }
 
-  function totals(){var t=0,d=0;DATA.forEach(function(e){e.items.forEach(function(it){t++;if(state[it.id])d++;});});return{t:t,d:d};}
+  function layerName(){var c=curLayer();return LAYERS.filter(function(l){return l[0]===c;})[0];}
+  function totals(){var t=0,d=0;eraList().forEach(function(e){e.items.forEach(function(it){t++;if(state[it.id])d++;});});return{t:t,d:d};}
   function meter(){var x=totals();var p=x.t?Math.round(x.d/x.t*100):0;
     document.getElementById("meterFill").style.width=p+"%";
-    document.getElementById("meterCount").textContent=x.d+" of "+x.t+" works";
+    document.getElementById("meterCount").textContent=x.d+" of "+x.t+" "+layerName()[2];
     document.getElementById("meterPct").textContent=p+"%";}
   function eraProg(){document.querySelectorAll(".era").forEach(function(sec){
     var items=groupReg[sec.getAttribute("data-key")];if(!items)return;
     var d=items.filter(function(it){return state[it.id];}).length;
-    var p=sec.querySelector(".era-prog");if(p)p.textContent=d+"/"+items.length;
+    var p=sec.querySelector(".era-prog");if(p&&items.length)p.textContent=d+"/"+items.length;
     var bar=sec.querySelector(".era-bar i");if(bar)bar.style.width=(items.length?Math.round(d/items.length*100):0)+"%";});}
   function quizXP(){var x=0;for(var k in levels){x+=(levels[k]||0);}return x;}
   function completedPaths(){var list=PATHS[activeKey]||[],n=0;
@@ -2316,12 +2458,15 @@
   document.body.classList.toggle("compact",density);
   denBtn.setAttribute("aria-pressed",String(density));
   denBtn.textContent=density?"≡ Comfortable":"≡ Compact";
-  document.querySelectorAll(".vtab").forEach(function(b){b.setAttribute("aria-selected",String(b.dataset.v===view));});
-  document.querySelectorAll(".b-toggle").forEach(function(b){b.setAttribute("aria-pressed",String(!!filters[b.dataset.k]));});
-  document.getElementById("audioOnly").setAttribute("aria-pressed",String(audioOnly));
-  document.getElementById("trialOnly").setAttribute("aria-pressed",String(trialOnly));
-  var hd=document.getElementById("hideDone");
-  hd.setAttribute("aria-pressed",String(hideDone));hd.textContent=hideDone?"Show done":"Hide done";
+  function showControls(){
+    document.querySelectorAll(".vtab").forEach(function(b){b.setAttribute("aria-selected",String(b.dataset.v===view));});
+    document.querySelectorAll(".b-toggle").forEach(function(b){b.setAttribute("aria-pressed",String(!!filters[b.dataset.k]));});
+    document.getElementById("audioOnly").setAttribute("aria-pressed",String(audioOnly));
+    document.getElementById("trialOnly").setAttribute("aria-pressed",String(trialOnly));
+    var hd=document.getElementById("hideDone");
+    hd.setAttribute("aria-pressed",String(hideDone));hd.textContent=hideDone?"Show done":"Hide done";
+  }
+  showControls();
   var snBtn=document.getElementById("syncNow");if(snBtn)snBtn.addEventListener("click",syncNow);
 
   // Export the personal layer as a fresh user-data.js to commit to Git.

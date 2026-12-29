@@ -26,10 +26,10 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
 
 - `index.html` — the engine (vanilla JS), loads seven data files. Nine views:
   Timeline, Series, A–Z, Paths, Gauntlet, Flow, Map, Audiobooks, Sourcebooks.
-- `data.js` — the catalogue, **897 entries** (615 Legends / 282 Canon).
+- `data.js` — the catalogue, **1175 entries** (781 Legends / 394 Canon).
 - `paths.js` — 26 curated journeys, 280 annotated stops. **The heart**, and
   as of audit-24 fully audited (17 defects) and gated by `path-apply.js`.
-- `flow.js` — 22 saga nodes, the continuity map; every entry sits in exactly one node (test 24).
+- `flow.js` — 23 saga nodes, the continuity map; every entry sits in exactly one node (test 24).
 - `planets.js` — the gazetteer: **621 curated places**, a **6,168-system atlas
   base layer**, **91 citation aliases**, 7 hyperlanes. Prose is 100% marked
   verified, but audit-24 re-audited 306 of those records adversarially and
@@ -39,8 +39,8 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
   design.
 - `quizzes.js` — 354 banks, 3,540 questions. Longest-choice exploit scores
   24.0% (chance 25); 256 sibling-answer stem leaks measured, not gated.
-- `data/audio-evidence.json` — the URL behind every audio flag; 39 entries of
-  897 still unverified, each with the reason. Three `aeta` expiries remain (the
+- `data/audio-evidence.json` — the URL behind every audio flag; 88 entries of
+  1175 still unverified, each with the reason. Three `aeta` expiries remain (the
   original-trilogy novelizations, 2027-02-02); verify fails on purpose when one
   passes unreviewed.
 - `data/forthcoming.json` — 67 staged records: announced releases, and published
@@ -581,9 +581,8 @@ by hand. Evidence is in `data/audit-34/`.
   originals. 50 books joined the shelf (230 -> 280); the Saga Edition line is
   complete against Wikipedia's product list.
 - **Found but not added:** works with no sourced year or plot are in
-  `data/forthcoming.json`. Left out until Alex decides: retellings (junior
-  novelizations, film journals, comic versions of films and series, read-along
-  records, audio dramas of comics) and LEGO films.
+  `data/forthcoming.json`. Retellings and LEGO films were left out until Alex
+  decided; he said yes on 29 December (audit 36).
 - **Still open:** 213 synopses with no plot page read (`syn-open.json`); 39
   audiobook statuses; places the gazetteer lacks (Aargonar in Legends, Vodran,
   Artorias, Corbos and others in the round-2 files); doubts to follow up: Mace
@@ -595,3 +594,37 @@ by hand. Evidence is in `data/audit-34/`.
 - **Agents:** 12 to 16 at once share one hourly fetch limit; 40 to 45 fetches
   each and one wait worked. Some sites ask Alex for permission and block the
   agent until he answers: tell agents to use another site.
+
+## Audit 36 (29 December 2026): versions behind a tab, and a ninth era
+
+Alex's answer: add retellings and other versions, with "a tab or something the
+user selects", and add the era for *Starfighter*.
+
+- **The tab** sits under Legends/Canon: Main story, Retellings, Other timelines,
+  Everything. It applies to Timeline, Series, A–Z and Audiobooks. Reading paths,
+  Flow and Map always use the main story. The choice is saved with the other
+  view settings. Search says when another tab holds matches.
+- **Fields on an entry:** `lay` is `retelling` or `other`; no `lay` means main
+  story. `of` lists the ids it retells or plays on, in either edition. `form` is
+  the label ("Junior novelization"). `entry-apply.js` checks all three.
+- **Rules.** A retelling takes year and era from its original. A work outside
+  the timelines has a dash for its year and is filed by the era it plays in.
+  Adult film novelizations stay in the main story and only gain `of`. A series
+  outside both timelines stays in the edition where it began.
+- **278 works added, 897 -> 1175:** Legends 616 main, 99 retellings, 66 other;
+  Canon 281 main, 92 retellings, 21 other. Three older entries moved out
+  of the main story: *Infinities*, *Visions* and the film radio dramas. Beyond
+  what Alex listed, the same agents found games of the films, parody specials,
+  photo comics, Shakespeare plays and what-if game levels; these are in too.
+- **New canon era "New Jedi Order"**, the name on StarWars.com/eras. No source
+  gives it a start year; "35+ ABY" only means after the previous era. It has no
+  entries yet, so `soon` on the era lists announced works without a tick box:
+  *Starfighter* (28 May 2027) and its novel (22 June 2027). `verify.js` fails
+  once one is past due: move it to an entry then.
+- **Held:** the French junior novel of The Mandalorian season 3 and Fred Jawa
+  (no plot read), *Star Wars Detours* (never released).
+- **Rebuild:** `sh data/audit-36/run.sh`, then `entry-apply.js add-1.json`,
+  `entry-count.js`, `audio.js`, `audio-apply.js audio-1.json --override`. Hand
+  decisions are in `decide.py`; the agents' findings in `research/`.
+- **Open:** 50 of the new books have no settled audiobook status (88 in all).
+  Many details rest on one source.

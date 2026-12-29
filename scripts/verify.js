@@ -13,7 +13,7 @@ const D=W.SWDATA,P=W.SWPATHS,F=W.SWFLOW,G=W.SWPLACES,SRC=W.SWSOURCES||{lines:[],
 
 console.log('\n=== 1. CATALOG ===');
 const entries=[];D.editions.forEach(e=>e.eras.forEach(er=>er.items.forEach(i=>entries.push({...i,_ed:e.key}))));
-ok('897 entries',entries.length===897,entries.length+' found');
+ok('1175 entries',entries.length===1175,entries.length+' found');
 ok('every entry has a title and id',entries.every(e=>e.t&&e.id));
 const noSyn=entries.filter(e=>!e.syn||!e.syn.trim());
 ok('no entry missing a synopsis',noSyn.length===0,noSyn.length+' missing');
@@ -108,6 +108,13 @@ if(withEta.length)console.log('  info  '+withEta.length+' title'+(withEta.length
   ' are only '+[...new Set(withEta.map(e=>e.audio))].join('/')+' AT THIS TIME: '+
   withEta.map(e=>e.t+' → '+e.aeta).join(', '));
 
+/* Announced works shown in their era. Same rule as an announced audiobook: the
+   day the date passes, someone looks. */
+const soon=[];D.editions.forEach(e=>e.eras.forEach(r=>(r.soon||[]).forEach(x=>soon.push(x))));
+const late=soon.filter(x=>!/^\d{4}-\d{2}-\d{2}$/.test(x.due||'')||x.due<=TODAY);
+ok('no announced work is past due and unreviewed',late.length===0,
+   late.map(x=>x.t+' was due '+x.due).join('; ')+(late.length?' — catalogue it, or push the date':''));
+
 const wrongKind=entries.filter(e=>e.k!=='novel'&&e.audio!=='na'&&e.id!=='insider-short-fiction');
 ok('only print prose carries an audiobook status',wrongKind.length===0,
    wrongKind.map(e=>e.k+' '+e.id+' = '+e.audio).slice(0,4).join(', '));
@@ -119,7 +126,7 @@ console.log('\n=== 2. PATHS & FLOW ===');
 let np=0,ns=0;Object.keys(P).forEach(ed=>P[ed].forEach(p=>{np++;ns+=p.stops.length;}));
 ok('26 paths / 280 stops',np===26&&ns===280,np+' / '+ns);
 let fn=0;Object.keys(F).forEach(ed=>(F[ed].nodes||[]).forEach(n=>{if(!n.note)fn++;}));
-ok('22 flow content nodes',fn===22,fn+' found');
+ok('23 flow content nodes',fn===23,fn+' found');
 
 console.log('\n=== 3. GAZETTEER SCHEMA ===');
 const PL=G.places;

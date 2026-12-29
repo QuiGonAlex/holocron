@@ -14,6 +14,10 @@
      audio  orig | none | unverified | na | elc | abridged
      syn    90-210 characters, no markdown, no URL
      id     unique; canon ids are prefixed "c-", Legends ids never are
+     lay    retelling | other, or absent for the main story. The list views show
+            the main story until the reader picks another tab
+     of     ids of the entries a version retells, in either edition. A
+            retelling must have one; its form ("Manga adaptation") must be named
      qid    a trial bank id; may be shared by volumes of one series
 
    Entries are inserted into their era and the era is left in the order the
@@ -66,13 +70,21 @@ for(const e of IN){
   if(syn.length<90||syn.length>210){rej.push(`${tag}: synopsis is ${syn.length} chars, needs 90-210`);continue;}
   if(/[*_`#\[\]]|https?:\/\//.test(syn)){rej.push(`${tag}: synopsis carries markdown or a URL`);continue;}
 
+  if(e.lay!==undefined&&!['retelling','other'].includes(e.lay)){rej.push(`${tag}: lay "${e.lay}" is not retelling|other`);continue;}
+  const of=e.of||[];
+  if(!Array.isArray(of)||of.some(o=>!ids.has(o))){rej.push(`${tag}: of names an entry that does not exist: ${[].concat(of).filter(o=>!ids.has(o)).join(', ')}`);continue;}
+  if(e.lay==='retelling'&&!of.length){rej.push(`${tag}: a retelling must say what it retells`);continue;}
+  if((e.lay||of.length)&&!(e.form&&e.form.length<=28)){rej.push(`${tag}: a version needs a form of at most 28 characters`);continue;}
+
   const slot=eraOf[e.cont+'|'+e.era];
   if(!slot){rej.push(`${tag}: era "${e.era}" does not exist in the ${e.cont} edition`);continue;}
   /* The year must sit inside the era it is filed under. This is the check that
      caught a comic dated 48 BBY with nowhere to go — the canon scheme had a
      92-year hole between its High Republic and Fall of the Jedi bands. */
   const n=num(y), rg=/([\d,\.]+)\s*(BBY|ABY)?\s*[–-]\s*([\d,\.]+)\s*(BBY|ABY)/.exec(slot.r.range);
-  if(n!==null&&rg){
+  /* a retelling filed with its original was already placed once; the suite checks spans by overlap */
+  const asOriginal=of.some(o=>slot.r.items.some(i=>i.id===o&&i.y===y));
+  if(n!==null&&rg&&!asOriginal){
     const a=parseFloat(rg[1].replace(/,/g,''))*((rg[2]||rg[4])==='BBY'?-1:1);
     const b=parseFloat(rg[3].replace(/,/g,''))*(rg[4]==='BBY'?-1:1);
     const lo=Math.min(a,b),hi=Math.max(a,b);
@@ -96,6 +108,9 @@ for(const e of IN){
   if(e.sn)rec.sn=e.sn;
   if(e.st)rec.st=e.st;
   if(e.n)rec.n=String(e.n);
+  if(e.lay)rec.lay=e.lay;
+  if(of.length)rec.of=of;
+  if(e.form)rec.form=String(e.form);
   /* Insert in chronological position. Appending instead put Jango Fett: Open
      Seasons (32 BBY) after Death Troopers (1 ABY) and tripped two separate
      chronology checks — the era arrays are read in order. Undated material

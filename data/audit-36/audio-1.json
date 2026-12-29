@@ -1,0 +1,584 @@
+[
+ {
+  "id": "c-the-last-order",
+  "audio": "orig",
+  "src": "https://www.audible.com/pd/B0FDXD6FV2",
+  "note": "Audit-36: Audible lists it, read by Torian Brackett; released with the novel on 21 October 2025."
+ },
+ {
+  "id": "the-phantom-menace-scholastic-junior-nov",
+  "audio": "unverified",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_episode_i_the_phantom_menace_(junior_novelization)",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "attack-of-the-clones-scholastic-junior-n",
+  "audio": "orig",
+  "src": "https://starwars.archivum.wiki/article/star_wars_episode_ii:_attack_of_the_clones_(junior_novelization",
+  "note": "Audit-36: unabridged (read by Jonathan Davis, 2002."
+ },
+ {
+  "id": "revenge-of-the-sith-scholastic-junior-no",
+  "audio": "orig",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_episode_iii_revenge_of_the_sith_(junior_novelization",
+  "note": "Audit-36: unabridged."
+ },
+ {
+  "id": "a-new-hope-scholastic-junior-novelizatio",
+  "audio": "unverified",
+  "src": "https://www.youtini.com/book/star-wars-episode-iv-a-new-hope-2",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "the-empire-strikes-back-scholastic-junio",
+  "audio": "unverified",
+  "src": "https://starwars.archivum.wiki/article/star_wars_episode_v:_the_empire_strikes_back_(junior_novelization)",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "return-of-the-jedi-scholastic-junior-nov",
+  "audio": "unverified",
+  "src": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi_(junior_novelization)",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "star-wars-special-young-readers-edition",
+  "audio": "unverified",
+  "src": "https://www.fanthatracks.com/news/vintage-collecting/vintage-vault-sphere-books-the-70s-and-early-80s-home-of-star-wars-novels-in-the-uk/",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "the-empire-strikes-back-special-young-re",
+  "audio": "unverified",
+  "src": "https://www.fanthatracks.com/news/vintage-collecting/vintage-vault-sphere-books-the-70s-and-early-80s-home-of-star-wars-novels-in-the-uk/",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "return-of-the-jedi-junior-novel",
+  "audio": "unverified",
+  "src": "https://www.abebooks.co.uk/9780708824245/RETURN-JEDI-JUNIOR-NOVEL-James-0708824242/plp",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "star-wars-step-up-movie-adventures",
+  "audio": "unverified",
+  "src": "https://jedi-bibliothek.de/?p=105998",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "the-empire-strikes-back-step-up-movie-ad",
+  "audio": "unverified",
+  "src": "https://youtini.com/media/classic-star-wars-the-empire-strikes-back-random-house",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "return-of-the-jedi-step-up-movie-adventu",
+  "audio": "unverified",
+  "src": "https://openlibrary.org/works/OL114105W",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "episode-i-journal-anakin-skywalker",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Episode_I_Journal",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "episode-i-journal-queen-amidala",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Episode_I_Journal",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "episode-i-journal-darth-maul",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Episode_I_Journal",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "star-wars-journal-captive-to-evil",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Journal",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "star-wars-journal-hero-for-hire",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Journal",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "star-wars-journal-the-fight-for-justice",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Journal",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "the-clone-wars-junior-novelization",
+  "audio": "unverified",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_the_clone_wars_(junior_novelization)",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "the-clone-wars-grievous-attacks",
+  "audio": "unverified",
+  "src": "https://starwars.archivum.wiki/article/the_clone_wars:_grievous_attacks!",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "the-clone-wars-bounty-hunter-boba-fett",
+  "audio": "unverified",
+  "src": "https://starwars.fandom.com/wiki/The_Clone_Wars:_Bounty_Hunter:_Boba_Fett",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "the-clone-wars-defenders-of-the-republic",
+  "audio": "unverified",
+  "src": "https://youtini.com/media/the-clone-wars-defenders-of-the-republic",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "the-clone-wars-warriors-of-the-deep",
+  "audio": "unverified",
+  "src": "https://youtini.com/book/the-clone-wars-warriors-of-the-deep",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "the-clone-wars-darth-maul-shadow-conspir",
+  "audio": "unverified",
+  "src": "https://starwars.com/news/shining-a-light-on-shadow-conspiracy",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "c-the-princess-the-scoundrel-and-the-farm-",
+  "audio": "unverified",
+  "src": "https://www.penguinrandomhouse.com/books/728842/star-wars-a-new-hope-the-princess-the-scoundrel-and-the-farm-boy-by-alexandra-bracken/audio/",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked (audiobook read by Marc Thompson and Rebecca Soler; abridgment not stated))."
+ },
+ {
+  "id": "c-so-you-want-to-be-a-jedi",
+  "audio": "unverified",
+  "src": "https://www.starwars.com/audio/so-you-want-to-be-a-jedi-audio-book-sample",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked (audio sample listed; abridgment not stated))."
+ },
+ {
+  "id": "c-beware-the-power-of-the-dark-side",
+  "audio": "unverified",
+  "src": "https://books.disney.com/content/uploads/2015/05/ReturnJedi.pdf",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "c-the-force-awakens-junior-novelization",
+  "audio": "orig",
+  "src": "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "note": "Audit-36: unabridged (Jonathan Davis."
+ },
+ {
+  "id": "c-rogue-one-junior-novelization",
+  "audio": "orig",
+  "src": "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "note": "Audit-36: unabridged (January LaVoy."
+ },
+ {
+  "id": "c-the-last-jedi-junior-novelization",
+  "audio": "orig",
+  "src": "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "note": "Audit-36: unabridged (Jessica Almasy."
+ },
+ {
+  "id": "c-solo-junior-novelization",
+  "audio": "orig",
+  "src": "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "note": "Audit-36: unabridged (Sean Kenin."
+ },
+ {
+  "id": "c-the-rise-of-skywalker-junior-novelizatio",
+  "audio": "orig",
+  "src": "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "note": "Audit-36: unabridged (Jessica Almasy."
+ },
+ {
+  "id": "c-the-force-awakens-rey-s-story",
+  "audio": "orig",
+  "src": "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "note": "Audit-36: unabridged (January LaVoy."
+ },
+ {
+  "id": "c-the-force-awakens-finn-s-story",
+  "audio": "unverified",
+  "src": "https://www.penguinrandomhouse.com/books/809462/star-wars-finns-story-by-jesse-j-holland-illustrated-by-brian-rood",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "c-the-skywalker-saga",
+  "audio": "unverified",
+  "src": "https://books.disney.com/?p=21451",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "c-galaxy-of-adventures-chapter-book",
+  "audio": "unverified",
+  "src": "https://www.penguinrandomhouse.com/books/730161/star-wars-galaxy-of-adventures-chapter-book-by-lucasfilm-press/9781368050739",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (none found (only an ebook listed))."
+ },
+ {
+  "id": "c-william-shakespeare-s-star-wars-the-mand",
+  "audio": "unverified",
+  "src": "https://insighteditions.com/products/william-shakespeare-s-star-wars-the-mandalorian-of-nevarro",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "c-william-shakespeare-s-star-wars-ahsoka-s",
+  "audio": "unverified",
+  "src": "https://insighteditions.com/products/william-shakespeares-star-wars-ahsoka-s-tale",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "c-star-wars-rebels-rise-of-the-rebels",
+  "audio": "unverified",
+  "src": "https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "c-star-wars-rebels-droids-in-distress",
+  "audio": "unverified",
+  "src": "https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "c-star-wars-rebels-ezra-s-duel-with-danger",
+  "audio": "unverified",
+  "src": "https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "c-star-wars-rebels-battle-to-the-end",
+  "audio": "unverified",
+  "src": "https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "c-star-wars-rebels-the-rebellion-begins",
+  "audio": "unverified",
+  "src": "https://youtini.com/book/rebels-the-rebellion-begins",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "c-forces-of-destiny-daring-adventures-volu",
+  "audio": "unverified",
+  "src": "https://www.penguinrandomhouse.com/books/815762/star-wars-forces-of-destiny-daring-adventures-volumes-1-and-2-by-emma-carlson-berne/9798217291922",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked (2025 two-volume edition read by January LaVoy; abridgment not stated))."
+ },
+ {
+  "id": "c-forces-of-destiny-daring-adventures-vo-2",
+  "audio": "unverified",
+  "src": "https://www.penguinrandomhouse.com/books/815762/star-wars-forces-of-destiny-daring-adventures-volumes-1-and-2-by-emma-carlson-berne/9798217291922",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked (2025 two-volume edition read by January LaVoy; abridgment not stated))."
+ },
+ {
+  "id": "c-forces-of-destiny-the-leia-chronicles",
+  "audio": "unverified",
+  "src": "https://www.audible.com/pd/Star-Wars-Forces-of-Destiny-The-Leia-Chronicles-The-Rey-Chronicles-Audiobook/1982581484",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "c-forces-of-destiny-the-rey-chronicles",
+  "audio": "unverified",
+  "src": "https://www.audible.com/pd/Star-Wars-Forces-of-Destiny-The-Leia-Chronicles-The-Rey-Chronicles-Audiobook/1982581484",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "c-the-mandalorian-junior-novelization",
+  "audio": "unverified",
+  "src": "https://starwars.fandom.com/wiki/The_Mandalorian_Junior_Novel_(audiobook",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked (a German unabridged edition exists))."
+ },
+ {
+  "id": "c-the-mandalorian-season-2-junior-novel",
+  "audio": "unverified",
+  "src": "https://www.penguinrandomhouse.com/books/728418/the-mandalorian-season-2-junior-novel-by-joe-schreiber/9781368079549",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (none found (paperback and ebook only))."
+ },
+ {
+  "id": "c-the-book-of-boba-fett-junior-novel",
+  "audio": "orig",
+  "src": "https://www.audible.com/pd/B0FDMHPP88",
+  "note": "Audit-36: unabridged (Kevin Kemp."
+ },
+ {
+  "id": "c-the-bad-batch-junior-novelization",
+  "audio": "unverified",
+  "src": "https://starwars.archivum.wiki/article/Star_Wars:_The_Bad_Batch_(junior_novelization",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked)."
+ },
+ {
+  "id": "the-story-of-star-wars",
+  "audio": "orig",
+  "src": "https://en.wikipedia.org/wiki/The_Story_of_Star_Wars",
+  "note": "Audit-36: unabridged."
+ },
+ {
+  "id": "the-empire-strikes-back-the-adventures-o",
+  "audio": "orig",
+  "src": "https://www.discogs.com/master/514871-The-Original-Star-Wars-Cast-With-Narration-By-Malachi-Throne-The-Empire-Strikes-Back-The-Adventures-",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "the-story-of-return-of-the-jedi",
+  "audio": "orig",
+  "src": "https://swnz.co.nz/?p=6411",
+  "note": "Audit-36: unabridged."
+ },
+ {
+  "id": "star-wars-read-along-book-and-record",
+  "audio": "orig",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "the-empire-strikes-back-read-along-book-",
+  "audio": "orig",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "return-of-the-jedi-read-along-book-and-r",
+  "audio": "orig",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "the-ewoks-join-the-fight",
+  "audio": "orig",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "droid-world-read-along",
+  "audio": "orig",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "planet-of-the-hoojibs-read-along",
+  "audio": "orig",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "the-ewok-adventure-read-along",
+  "audio": "orig",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "ewoks-the-battle-for-endor-read-along",
+  "audio": "orig",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "episode-i-the-phantom-menace-read-along-",
+  "audio": "orig",
+  "src": "https://goodreads.com/book/show/12016696",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "c-a-new-hope-read-along-storybook-and-cd",
+  "audio": "orig",
+  "src": "https://youtini.com/book/a-new-hope-read-along-storybook",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "c-the-empire-strikes-back-read-along-story",
+  "audio": "orig",
+  "src": "https://randomhousekids.com/books/809603/star-wars-the-empire-strikes-back-read-along-storybook-by-lucasfilm-press/",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "c-return-of-the-jedi-read-along-storybook-",
+  "audio": "orig",
+  "src": "https://randomhousekids.com/books/809598/star-wars-return-of-the-jedi-read-along-storybook-by-lucasfilm-press/",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "c-the-phantom-menace-read-along-storybook-",
+  "audio": "orig",
+  "src": "https://starwars.archivum.wiki/article/The_Phantom_Menace_Read-Along_Storybook_and_CD",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "c-attack-of-the-clones-read-along-storyboo",
+  "audio": "orig",
+  "src": "https://youtini.com/book/attack-of-the-clones-read-along-storybook",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "c-revenge-of-the-sith-read-along-storybook",
+  "audio": "orig",
+  "src": "https://youtini.com/book/revenge-of-the-sith-read-along-storybook",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "c-the-force-awakens-read-along-storybook-a",
+  "audio": "orig",
+  "src": "https://youtini.com/media/the-force-awakens-read-along-storybook",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "c-the-last-jedi-read-along-storybook-and-c",
+  "audio": "orig",
+  "src": "https://search.schlowlibrary.org/Record/480732/Description",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "c-solo-a-star-wars-story-read-along-storyb",
+  "audio": "orig",
+  "src": "https://www.angusrobertson.com.au/books/solo-a-star-wars-story-read-along-storybook-and-cd-lucasfilm-press/p/9781368016261",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "star-wars-the-original-radio-drama",
+  "audio": "orig",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "the-empire-strikes-back-the-original-rad",
+  "audio": "orig",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "return-of-the-jedi-the-original-radio-dr",
+  "audio": "orig",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "dark-empire-audio-drama",
+  "audio": "orig",
+  "src": "https://starwars.archivum.wiki/article/dark_empire_(audio",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "dark-empire-ii-audio-drama",
+  "audio": "orig",
+  "src": "https://starwars.archivum.wiki/article/dark_empire_ii_(audio",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "empire-s-end-audio-drama",
+  "audio": "orig",
+  "src": "https://starwars.archivum.wiki/article/empire's_end_(audio",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "tales-of-the-jedi-audio-drama",
+  "audio": "orig",
+  "src": "https://starwars.archivum.wiki/article/tales_of_the_jedi_(audio",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "tales-of-the-jedi-dark-lords-of-the-sith",
+  "audio": "orig",
+  "src": "https://www.abebooks.com/9781570422980/Star-Wars-Tales-Jedi-Dark-1570422982/plp",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "dark-forces-soldier-for-the-empire-audio",
+  "audio": "orig",
+  "src": "https://blackwells.co.uk/bookshop/product/Star-Wars-Dark-Forces-Solider-for-the-Empire-by-William-C-Dietz/9781565112025",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "dark-forces-rebel-agent-audio-drama",
+  "audio": "orig",
+  "src": "https://starwars.archivum.wiki/article/dark_forces:_rebel_agent_audio_drama",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "dark-forces-jedi-knight-audio-drama",
+  "audio": "orig",
+  "src": "https://starwars.archivum.wiki/article/dark_forces:_jedi_knight_audio_drama",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "crimson-empire-audio-drama",
+  "audio": "orig",
+  "src": "https://starwars.archivum.wiki/article/crimson_empire_(audio",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "c-doctor-aphra-audio-drama",
+  "audio": "orig",
+  "src": "https://books.apple.com/us/audiobook/doctor-aphra-star-wars-unabridged/id1524330964",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "c-star-wars-die-skywalker-saga-german-film",
+  "audio": "orig",
+  "src": "https://www.exlibris.ch/de/musik/cd/star-wars/star-wars-die-skywalker-saga-9cd-hoerspielbox/id/0050087552954/",
+  "note": "Audit-36: unabridged; the work is itself a recording."
+ },
+ {
+  "id": "c-ronin-a-visions-novel",
+  "audio": "orig",
+  "src": "https://www.audiobooks.com/audiobook/star-wars-visions-ronin-a-visions-novel-inspired-by-the-duel/508700",
+  "note": "Audit-36: unabridged."
+ },
+ {
+  "id": "william-shakespeare-s-star-wars-verily-a",
+  "audio": "orig",
+  "src": "https://www.audible.com/pd/William-Shakespeares-Star-Wars-Audiobook/B00E3C43YK",
+  "note": "Audit-36: unabridged."
+ },
+ {
+  "id": "william-shakespeare-s-the-empire-striket",
+  "audio": "unverified",
+  "src": "https://origin-www.audible.ca/pd/William-Shakespeares-The-Empire-Striketh-Back-Audiobook/B00IZJ8QTK",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked,  (audiobook exists, abridgement not stated))."
+ },
+ {
+  "id": "c-william-shakespeare-s-the-jedi-doth-retu",
+  "audio": "unverified",
+  "src": "https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked,  (audiobook listed, abridgement not stated))."
+ },
+ {
+  "id": "c-william-shakespeare-s-the-phantom-of-men",
+  "audio": "unverified",
+  "src": "https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked,  (listed as not available on Audible.com))."
+ },
+ {
+  "id": "c-william-shakespeare-s-the-clone-army-att",
+  "audio": "unverified",
+  "src": "https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked,  (listed as not available on Audible.com))."
+ },
+ {
+  "id": "c-william-shakespeare-s-tragedy-of-the-sit",
+  "audio": "unverified",
+  "src": "https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked,  (listed as not available on Audible.com))."
+ },
+ {
+  "id": "c-william-shakespeare-s-the-force-doth-awa",
+  "audio": "unverified",
+  "src": "https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked,  (audiobook listed, abridgement not stated))."
+ },
+ {
+  "id": "c-william-shakespeare-s-jedi-the-last",
+  "audio": "unverified",
+  "src": "https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked,  (listed as not available on Audible.com))."
+ },
+ {
+  "id": "c-william-shakespeare-s-the-merry-rise-of-",
+  "audio": "unverified",
+  "src": "https://en.wikipedia.org/wiki/Ian_Doescher",
+  "note": "Audit-36, not settled: the pages read for the title and year do not say whether an unabridged audiobook exists (not checked,)."
+ }
+]

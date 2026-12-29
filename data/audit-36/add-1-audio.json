@@ -1,0 +1,578 @@
+[
+ {
+  "cont": "legends",
+  "t": "The Phantom Menace (Scholastic junior novelization)",
+  "audiobook": "not checked",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_episode_i_the_phantom_menace_(junior_novelization)"
+ },
+ {
+  "cont": "legends",
+  "t": "Attack of the Clones (Scholastic junior novelization)",
+  "audiobook": "unabridged (read by Jonathan Davis, 2002) https://starwars.archivum.wiki/article/star_wars_episode_ii:_attack_of_the_clones_(junior_novelization)",
+  "src": "https://starwars.archivum.wiki/article/star_wars_episode_ii:_attack_of_the_clones_(junior_novelization)"
+ },
+ {
+  "cont": "legends",
+  "t": "Revenge of the Sith (Scholastic junior novelization)",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/star_wars:_episode_iii_revenge_of_the_sith_(junior_novelization)",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_episode_iii_revenge_of_the_sith_(junior_novelization)"
+ },
+ {
+  "cont": "legends",
+  "t": "A New Hope (Scholastic junior novelization)",
+  "audiobook": "not checked",
+  "src": "https://www.youtini.com/book/star-wars-episode-iv-a-new-hope-2"
+ },
+ {
+  "cont": "legends",
+  "t": "The Empire Strikes Back (Scholastic junior novelization)",
+  "audiobook": "not checked",
+  "src": "https://starwars.archivum.wiki/article/star_wars_episode_v:_the_empire_strikes_back_(junior_novelization)"
+ },
+ {
+  "cont": "legends",
+  "t": "Return of the Jedi (Scholastic junior novelization)",
+  "audiobook": "not checked",
+  "src": "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi_(junior_novelization)"
+ },
+ {
+  "cont": "legends",
+  "t": "Star Wars (special young readers edition)",
+  "audiobook": "not checked",
+  "src": "https://www.fanthatracks.com/news/vintage-collecting/vintage-vault-sphere-books-the-70s-and-early-80s-home-of-star-wars-novels-in-the-uk/"
+ },
+ {
+  "cont": "legends",
+  "t": "The Empire Strikes Back (special young reader's edition)",
+  "audiobook": "not checked",
+  "src": "https://www.fanthatracks.com/news/vintage-collecting/vintage-vault-sphere-books-the-70s-and-early-80s-home-of-star-wars-novels-in-the-uk/"
+ },
+ {
+  "cont": "legends",
+  "t": "Return of the Jedi (junior novel)",
+  "audiobook": "not checked",
+  "src": "https://www.abebooks.co.uk/9780708824245/RETURN-JEDI-JUNIOR-NOVEL-James-0708824242/plp"
+ },
+ {
+  "cont": "legends",
+  "t": "Star Wars (Step-Up Movie Adventures)",
+  "audiobook": "not checked",
+  "src": "https://jedi-bibliothek.de/?p=105998"
+ },
+ {
+  "cont": "legends",
+  "t": "The Empire Strikes Back (Step-Up Movie Adventures)",
+  "audiobook": "not checked",
+  "src": "https://youtini.com/media/classic-star-wars-the-empire-strikes-back-random-house"
+ },
+ {
+  "cont": "legends",
+  "t": "Return of the Jedi (Step-Up Movie Adventures)",
+  "audiobook": "not checked",
+  "src": "https://openlibrary.org/works/OL114105W"
+ },
+ {
+  "cont": "legends",
+  "t": "Episode I Journal: Anakin Skywalker",
+  "audiobook": "not checked",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Episode_I_Journal"
+ },
+ {
+  "cont": "legends",
+  "t": "Episode I Journal: Queen Amidala",
+  "audiobook": "not checked",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Episode_I_Journal"
+ },
+ {
+  "cont": "legends",
+  "t": "Episode I Journal: Darth Maul",
+  "audiobook": "not checked",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Episode_I_Journal"
+ },
+ {
+  "cont": "legends",
+  "t": "Star Wars Journal: Captive to Evil",
+  "audiobook": "not checked",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Journal"
+ },
+ {
+  "cont": "legends",
+  "t": "Star Wars Journal: Hero for Hire",
+  "audiobook": "not checked",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Journal"
+ },
+ {
+  "cont": "legends",
+  "t": "Star Wars Journal: The Fight for Justice",
+  "audiobook": "not checked",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Journal"
+ },
+ {
+  "cont": "legends",
+  "t": "The Clone Wars (junior novelization)",
+  "audiobook": "not checked",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_the_clone_wars_(junior_novelization)"
+ },
+ {
+  "cont": "legends",
+  "t": "The Clone Wars: Grievous Attacks!",
+  "audiobook": "not checked",
+  "src": "https://starwars.archivum.wiki/article/the_clone_wars:_grievous_attacks!"
+ },
+ {
+  "cont": "legends",
+  "t": "The Clone Wars: Bounty Hunter: Boba Fett",
+  "audiobook": "not checked",
+  "src": "https://starwars.fandom.com/wiki/The_Clone_Wars:_Bounty_Hunter:_Boba_Fett"
+ },
+ {
+  "cont": "legends",
+  "t": "The Clone Wars: Defenders of the Republic",
+  "audiobook": "not checked",
+  "src": "https://youtini.com/media/the-clone-wars-defenders-of-the-republic"
+ },
+ {
+  "cont": "legends",
+  "t": "The Clone Wars: Warriors of the Deep",
+  "audiobook": "not checked",
+  "src": "https://youtini.com/book/the-clone-wars-warriors-of-the-deep"
+ },
+ {
+  "cont": "legends",
+  "t": "The Clone Wars: Darth Maul: Shadow Conspiracy",
+  "audiobook": "not checked",
+  "src": "https://starwars.com/news/shining-a-light-on-shadow-conspiracy"
+ },
+ {
+  "cont": "canon",
+  "t": "The Princess, the Scoundrel, and the Farm Boy",
+  "audiobook": "not checked (audiobook read by Marc Thompson and Rebecca Soler; abridgment not stated) https://www.penguinrandomhouse.com/books/728842/star-wars-a-new-hope-the-princess-the-scoundrel-and-the-farm-boy-by-alexandra-bracken/audio/",
+  "src": "https://www.penguinrandomhouse.com/books/728842/star-wars-a-new-hope-the-princess-the-scoundrel-and-the-farm-boy-by-alexandra-bracken/audio/"
+ },
+ {
+  "cont": "canon",
+  "t": "So You Want to Be a Jedi?",
+  "audiobook": "not checked (audio sample listed; abridgment not stated) https://www.starwars.com/audio/so-you-want-to-be-a-jedi-audio-book-sample",
+  "src": "https://www.kirkusreviews.com/book-reviews/adam-gidwitz/so-you-want-to-be-jedi"
+ },
+ {
+  "cont": "canon",
+  "t": "Beware the Power of the Dark Side!",
+  "audiobook": "not checked https://books.disney.com/content/uploads/2015/05/ReturnJedi.pdf",
+  "src": "https://books.disney.com/content/uploads/2015/05/ReturnJedi.pdf"
+ },
+ {
+  "cont": "canon",
+  "t": "The Force Awakens (junior novelization)",
+  "audiobook": "unabridged (Jonathan Davis) https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "src": "https://penguinrandomhouse.com/books/809230/star-wars-the-force-awakens-junior-novel-by-michael-kogge"
+ },
+ {
+  "cont": "canon",
+  "t": "Rogue One (junior novelization)",
+  "audiobook": "unabridged (January LaVoy) https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+ },
+ {
+  "cont": "canon",
+  "t": "The Last Jedi (junior novelization)",
+  "audiobook": "unabridged (Jessica Almasy) https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "src": "https://www.penguinrandomhouse.com/books/730169/star-wars-the-last-jedi-junior-novel-by-michael-kogge/"
+ },
+ {
+  "cont": "canon",
+  "t": "Solo (junior novelization)",
+  "audiobook": "unabridged (Sean Kenin) https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "src": "https://www.penguinrandomhouse.com/books/605287/solo-a-star-wars-story-junior-novel-by-joe-schreiber/"
+ },
+ {
+  "cont": "canon",
+  "t": "The Rise of Skywalker (junior novelization)",
+  "audiobook": "unabridged (Jessica Almasy) https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "src": "https://randomhousekids.com/books/727865/star-wars-the-rise-of-skywalker-junior-novel-by-michael-kogge/"
+ },
+ {
+  "cont": "canon",
+  "t": "The Force Awakens: Rey's Story",
+  "audiobook": "unabridged (January LaVoy) https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "src": "https://www.starwarsnewsnet.com/?p=33086"
+ },
+ {
+  "cont": "canon",
+  "t": "The Force Awakens: Finn's Story",
+  "audiobook": "not checked https://www.penguinrandomhouse.com/books/809462/star-wars-finns-story-by-jesse-j-holland-illustrated-by-brian-rood",
+  "src": "https://www.penguinrandomhouse.com/books/809462/star-wars-finns-story-by-jesse-j-holland-illustrated-by-brian-rood"
+ },
+ {
+  "cont": "canon",
+  "t": "The Skywalker Saga",
+  "audiobook": "not checked https://books.disney.com/?p=21451",
+  "src": "https://books.disney.com/?p=21451"
+ },
+ {
+  "cont": "canon",
+  "t": "Galaxy of Adventures Chapter Book",
+  "audiobook": "none found (only an ebook listed) https://www.penguinrandomhouse.com/books/730161/star-wars-galaxy-of-adventures-chapter-book-by-lucasfilm-press/9781368050739",
+  "src": "https://www.penguinrandomhouse.com/books/730161/star-wars-galaxy-of-adventures-chapter-book-by-lucasfilm-press/9781368050739"
+ },
+ {
+  "cont": "canon",
+  "t": "William Shakespeare's Star Wars: The Mandalorian of Nevarro",
+  "audiobook": "not checked https://insighteditions.com/products/william-shakespeare-s-star-wars-the-mandalorian-of-nevarro",
+  "src": "https://insighteditions.com/products/william-shakespeare-s-star-wars-the-mandalorian-of-nevarro"
+ },
+ {
+  "cont": "canon",
+  "t": "William Shakespeare's Star Wars: Ahsoka's Tale",
+  "audiobook": "not checked https://insighteditions.com/products/william-shakespeares-star-wars-ahsoka-s-tale",
+  "src": "https://insighteditions.com/products/william-shakespeares-star-wars-ahsoka-s-tale"
+ },
+ {
+  "cont": "canon",
+  "t": "Star Wars Rebels: Rise of the Rebels",
+  "audiobook": "not checked https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+  "src": "https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books"
+ },
+ {
+  "cont": "canon",
+  "t": "Star Wars Rebels: Droids in Distress",
+  "audiobook": "not checked https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+  "src": "https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books"
+ },
+ {
+  "cont": "canon",
+  "t": "Star Wars Rebels: Ezra's Duel with Danger",
+  "audiobook": "not checked https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+  "src": "https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books"
+ },
+ {
+  "cont": "canon",
+  "t": "Star Wars Rebels: Battle to the End",
+  "audiobook": "not checked https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+  "src": "https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books"
+ },
+ {
+  "cont": "canon",
+  "t": "Star Wars Rebels: The Rebellion Begins",
+  "audiobook": "not checked https://youtini.com/book/rebels-the-rebellion-begins",
+  "src": "https://youtini.com/book/rebels-the-rebellion-begins"
+ },
+ {
+  "cont": "canon",
+  "t": "Forces of Destiny: Daring Adventures, Volume 1",
+  "audiobook": "not checked (2025 two-volume edition read by January LaVoy; abridgment not stated) https://www.penguinrandomhouse.com/books/815762/star-wars-forces-of-destiny-daring-adventures-volumes-1-and-2-by-emma-carlson-berne/9798217291922",
+  "src": "https://www.hoopladigital.com/series/star-wars-forces-of-destiny/2514951546"
+ },
+ {
+  "cont": "canon",
+  "t": "Forces of Destiny: Daring Adventures, Volume 2",
+  "audiobook": "not checked (2025 two-volume edition read by January LaVoy; abridgment not stated) https://www.penguinrandomhouse.com/books/815762/star-wars-forces-of-destiny-daring-adventures-volumes-1-and-2-by-emma-carlson-berne/9798217291922",
+  "src": "https://www.hoopladigital.com/series/star-wars-forces-of-destiny/2514951546"
+ },
+ {
+  "cont": "canon",
+  "t": "Forces of Destiny: The Leia Chronicles",
+  "audiobook": "not checked https://www.audible.com/pd/Star-Wars-Forces-of-Destiny-The-Leia-Chronicles-The-Rey-Chronicles-Audiobook/1982581484",
+  "src": "https://www.penguinrandomhouse.com/books/730140/star-wars-forces-of-destiny-the-leia-chronicles-by-emma-carlson-berne"
+ },
+ {
+  "cont": "canon",
+  "t": "Forces of Destiny: The Rey Chronicles",
+  "audiobook": "not checked https://www.audible.com/pd/Star-Wars-Forces-of-Destiny-The-Leia-Chronicles-The-Rey-Chronicles-Audiobook/1982581484",
+  "src": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+ },
+ {
+  "cont": "canon",
+  "t": "The Mandalorian (junior novelization)",
+  "audiobook": "not checked (a German unabridged edition exists) https://starwars.fandom.com/wiki/The_Mandalorian_Junior_Novel_(audiobook)",
+  "src": "https://www.penguinrandomhouse.com/books/728107/star-wars-the-mandalorian-junior-novel-by-joe-schreiber/9781368071598"
+ },
+ {
+  "cont": "canon",
+  "t": "The Mandalorian Season 2 Junior Novel",
+  "audiobook": "none found (paperback and ebook only) https://www.penguinrandomhouse.com/books/728418/the-mandalorian-season-2-junior-novel-by-joe-schreiber/9781368079549",
+  "src": "https://www.penguinrandomhouse.com/books/728418/the-mandalorian-season-2-junior-novel-by-joe-schreiber/9781368079549"
+ },
+ {
+  "cont": "canon",
+  "t": "The Book of Boba Fett Junior Novel",
+  "audiobook": "unabridged (Kevin Kemp) https://www.audible.com/pd/B0FDMHPP88",
+  "src": "https://youtini.com/book/the-book-of-boba-fett-junior-novel"
+ },
+ {
+  "cont": "canon",
+  "t": "The Bad Batch (junior novelization)",
+  "audiobook": "not checked https://starwars.archivum.wiki/article/Star_Wars:_The_Bad_Batch_(junior_novelization)",
+  "src": "https://starwars.archivum.wiki/article/Star_Wars:_The_Bad_Batch_(junior_novelization)"
+ },
+ {
+  "cont": "legends",
+  "t": "The Story of Star Wars",
+  "audiobook": "unabridged https://en.wikipedia.org/wiki/The_Story_of_Star_Wars",
+  "src": "https://en.wikipedia.org/wiki/The_Story_of_Star_Wars"
+ },
+ {
+  "cont": "legends",
+  "t": "The Empire Strikes Back: The Adventures of Luke Skywalker",
+  "audiobook": "unabridged https://www.discogs.com/master/514871-The-Original-Star-Wars-Cast-With-Narration-By-Malachi-Throne-The-Empire-Strikes-Back-The-Adventures-",
+  "src": "https://www.discogs.com/master/514871-The-Original-Star-Wars-Cast-With-Narration-By-Malachi-Throne-The-Empire-Strikes-Back-The-Adventures-"
+ },
+ {
+  "cont": "legends",
+  "t": "The Story of Return of the Jedi",
+  "audiobook": "unabridged https://swnz.co.nz/?p=6411",
+  "src": "https://swnz.co.nz/?p=6411"
+ },
+ {
+  "cont": "legends",
+  "t": "Star Wars (read-along book and record)",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+ },
+ {
+  "cont": "legends",
+  "t": "The Empire Strikes Back (read-along book and record)",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+ },
+ {
+  "cont": "legends",
+  "t": "Return of the Jedi (read-along book and record)",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+ },
+ {
+  "cont": "legends",
+  "t": "The Ewoks Join the Fight",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+ },
+ {
+  "cont": "legends",
+  "t": "Droid World (read-along)",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+ },
+ {
+  "cont": "legends",
+  "t": "Planet of the Hoojibs (read-along)",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+ },
+ {
+  "cont": "legends",
+  "t": "The Ewok Adventure (read-along)",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+ },
+ {
+  "cont": "legends",
+  "t": "Ewoks: The Battle for Endor (read-along)",
+  "audiobook": "unabridged https://www.goodreads.com/series/360977-star-wars-read-along-adventures",
+  "src": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+ },
+ {
+  "cont": "legends",
+  "t": "Episode I: The Phantom Menace Read-Along Book and CD",
+  "audiobook": "unabridged https://goodreads.com/book/show/12016696",
+  "src": "https://goodreads.com/book/show/12016696"
+ },
+ {
+  "cont": "canon",
+  "t": "A New Hope Read-Along Storybook and CD",
+  "audiobook": "unabridged https://youtini.com/book/a-new-hope-read-along-storybook",
+  "src": "https://youtini.com/book/a-new-hope-read-along-storybook"
+ },
+ {
+  "cont": "canon",
+  "t": "The Empire Strikes Back Read-Along Storybook and CD",
+  "audiobook": "unabridged https://randomhousekids.com/books/809603/star-wars-the-empire-strikes-back-read-along-storybook-by-lucasfilm-press/",
+  "src": "https://randomhousekids.com/books/809603/star-wars-the-empire-strikes-back-read-along-storybook-by-lucasfilm-press/"
+ },
+ {
+  "cont": "canon",
+  "t": "Return of the Jedi Read-Along Storybook and CD",
+  "audiobook": "unabridged https://randomhousekids.com/books/809598/star-wars-return-of-the-jedi-read-along-storybook-by-lucasfilm-press/",
+  "src": "https://randomhousekids.com/books/809598/star-wars-return-of-the-jedi-read-along-storybook-by-lucasfilm-press/"
+ },
+ {
+  "cont": "canon",
+  "t": "The Phantom Menace Read-Along Storybook and CD",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/The_Phantom_Menace_Read-Along_Storybook_and_CD",
+  "src": "https://starwars.archivum.wiki/article/The_Phantom_Menace_Read-Along_Storybook_and_CD"
+ },
+ {
+  "cont": "canon",
+  "t": "Attack of the Clones Read-Along Storybook and CD",
+  "audiobook": "unabridged https://youtini.com/book/attack-of-the-clones-read-along-storybook",
+  "src": "https://youtini.com/book/attack-of-the-clones-read-along-storybook"
+ },
+ {
+  "cont": "canon",
+  "t": "Revenge of the Sith Read-Along Storybook and CD",
+  "audiobook": "unabridged https://youtini.com/book/revenge-of-the-sith-read-along-storybook",
+  "src": "https://youtini.com/book/revenge-of-the-sith-read-along-storybook"
+ },
+ {
+  "cont": "canon",
+  "t": "The Force Awakens Read-Along Storybook and CD",
+  "audiobook": "unabridged https://youtini.com/media/the-force-awakens-read-along-storybook",
+  "src": "https://youtini.com/media/the-force-awakens-read-along-storybook"
+ },
+ {
+  "cont": "canon",
+  "t": "The Last Jedi Read-Along Storybook and CD",
+  "audiobook": "unabridged https://search.schlowlibrary.org/Record/480732/Description",
+  "src": "https://search.schlowlibrary.org/Record/480732/Description"
+ },
+ {
+  "cont": "canon",
+  "t": "Solo: A Star Wars Story Read-Along Storybook and CD",
+  "audiobook": "unabridged https://www.angusrobertson.com.au/books/solo-a-star-wars-story-read-along-storybook-and-cd-lucasfilm-press/p/9781368016261",
+  "src": "https://www.angusrobertson.com.au/books/solo-a-star-wars-story-read-along-storybook-and-cd-lucasfilm-press/p/9781368016261"
+ },
+ {
+  "cont": "legends",
+  "t": "Star Wars: The Original Radio Drama",
+  "audiobook": "unabridged https://en.wikipedia.org/wiki/Star_Wars_(radio_series)",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+ },
+ {
+  "cont": "legends",
+  "t": "The Empire Strikes Back: The Original Radio Drama",
+  "audiobook": "unabridged https://en.wikipedia.org/wiki/Star_Wars_(radio_series)",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+ },
+ {
+  "cont": "legends",
+  "t": "Return of the Jedi: The Original Radio Drama",
+  "audiobook": "unabridged https://en.wikipedia.org/wiki/Star_Wars_(radio_series)",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series)"
+ },
+ {
+  "cont": "legends",
+  "t": "Dark Empire (audio drama)",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/dark_empire_(audio)",
+  "src": "https://starwars.archivum.wiki/article/dark_empire_(audio)"
+ },
+ {
+  "cont": "legends",
+  "t": "Dark Empire II (audio drama)",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/dark_empire_ii_(audio)",
+  "src": "https://starwars.archivum.wiki/article/dark_empire_ii_(audio)"
+ },
+ {
+  "cont": "legends",
+  "t": "Empire's End (audio drama)",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/empire's_end_(audio)",
+  "src": "https://starwars.archivum.wiki/article/empire's_end_(audio)"
+ },
+ {
+  "cont": "legends",
+  "t": "Tales of the Jedi (audio drama)",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/tales_of_the_jedi_(audio)",
+  "src": "https://starwars.archivum.wiki/article/tales_of_the_jedi_(audio)"
+ },
+ {
+  "cont": "legends",
+  "t": "Tales of the Jedi: Dark Lords of the Sith (audio drama)",
+  "audiobook": "unabridged https://www.abebooks.com/9781570422980/Star-Wars-Tales-Jedi-Dark-1570422982/plp",
+  "src": "https://www.abebooks.com/9781570422980/Star-Wars-Tales-Jedi-Dark-1570422982/plp"
+ },
+ {
+  "cont": "legends",
+  "t": "Dark Forces: Soldier for the Empire (audio drama)",
+  "audiobook": "unabridged https://blackwells.co.uk/bookshop/product/Star-Wars-Dark-Forces-Solider-for-the-Empire-by-William-C-Dietz/9781565112025",
+  "src": "https://blackwells.co.uk/bookshop/product/Star-Wars-Dark-Forces-Solider-for-the-Empire-by-William-C-Dietz/9781565112025"
+ },
+ {
+  "cont": "legends",
+  "t": "Dark Forces: Rebel Agent (audio drama)",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/dark_forces:_rebel_agent_audio_drama",
+  "src": "https://starwars.archivum.wiki/article/dark_forces:_rebel_agent_audio_drama"
+ },
+ {
+  "cont": "legends",
+  "t": "Dark Forces: Jedi Knight (audio drama)",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/dark_forces:_jedi_knight_audio_drama",
+  "src": "https://starwars.archivum.wiki/article/dark_forces:_jedi_knight_audio_drama"
+ },
+ {
+  "cont": "legends",
+  "t": "Crimson Empire (audio drama)",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/crimson_empire_(audio)",
+  "src": "https://starwars.archivum.wiki/article/crimson_empire_(audio)"
+ },
+ {
+  "cont": "canon",
+  "t": "Doctor Aphra (audio drama)",
+  "audiobook": "unabridged https://books.apple.com/us/audiobook/doctor-aphra-star-wars-unabridged/id1524330964",
+  "src": "https://www.penguinrandomhouse.com/books/636423/doctor-aphra-star-wars-by-script-by-sarah-kuhn/"
+ },
+ {
+  "cont": "canon",
+  "t": "Star Wars: Die Skywalker Saga (German film audio dramas)",
+  "audiobook": "unabridged https://www.exlibris.ch/de/musik/cd/star-wars/star-wars-die-skywalker-saga-9cd-hoerspielbox/id/0050087552954/",
+  "src": "https://www.exlibris.ch/de/musik/cd/star-wars/star-wars-die-skywalker-saga-9cd-hoerspielbox/id/0050087552954/"
+ },
+ {
+  "cont": "canon",
+  "t": "Ronin: A Visions Novel",
+  "audiobook": "unabridged (https://www.audiobooks.com/audiobook/star-wars-visions-ronin-a-visions-novel-inspired-by-the-duel/508700)",
+  "src": "https://www.penguinrandomhouse.com/books/678695/star-wars-visions-ronin-by-emma-mieko-candon/9780593358689"
+ },
+ {
+  "cont": "legends",
+  "t": "William Shakespeare's Star Wars: Verily, a New Hope",
+  "audiobook": "unabridged, https://www.audible.com/pd/William-Shakespeares-Star-Wars-Audiobook/B00E3C43YK",
+  "src": "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars"
+ },
+ {
+  "cont": "legends",
+  "t": "William Shakespeare's The Empire Striketh Back",
+  "audiobook": "not checked, https://origin-www.audible.ca/pd/William-Shakespeares-The-Empire-Striketh-Back-Audiobook/B00IZJ8QTK (audiobook exists, abridgement not stated)",
+  "src": "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars"
+ },
+ {
+  "cont": "canon",
+  "t": "William Shakespeare's The Jedi Doth Return",
+  "audiobook": "not checked, https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E (audiobook listed, abridgement not stated)",
+  "src": "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars"
+ },
+ {
+  "cont": "canon",
+  "t": "William Shakespeare's The Phantom of Menace",
+  "audiobook": "not checked, https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E (listed as not available on Audible.com)",
+  "src": "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars"
+ },
+ {
+  "cont": "canon",
+  "t": "William Shakespeare's The Clone Army Attacketh",
+  "audiobook": "not checked, https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E (listed as not available on Audible.com)",
+  "src": "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars"
+ },
+ {
+  "cont": "canon",
+  "t": "William Shakespeare's Tragedy of the Sith's Revenge",
+  "audiobook": "not checked, https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E (listed as not available on Audible.com)",
+  "src": "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars"
+ },
+ {
+  "cont": "canon",
+  "t": "William Shakespeare's The Force Doth Awaken",
+  "audiobook": "not checked, https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E (audiobook listed, abridgement not stated)",
+  "src": "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars"
+ },
+ {
+  "cont": "canon",
+  "t": "William Shakespeare's Jedi the Last",
+  "audiobook": "not checked, https://www.audible.com/series/William-Shakespeares-Star-Wars-Audiobooks/B00IYUI51E (listed as not available on Audible.com)",
+  "src": "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars"
+ },
+ {
+  "cont": "canon",
+  "t": "William Shakespeare's The Merry Rise of Skywalker",
+  "audiobook": "not checked, https://en.wikipedia.org/wiki/Ian_Doescher",
+  "src": "https://en.wikipedia.org/wiki/William_Shakespeare%27s_Star_Wars"
+ }
+]

@@ -110,6 +110,34 @@ def sw_stale():
     for i in (1,2,3):p.locator('.cb').nth(i).check()
     p.wait_for_timeout(1000);srv.shutdown();srv.server_close();rel(p);p.wait_for_timeout(500);assert p.locator('.row').count()>300,'offline app must load';n=len(checks(A.ls(p)));assert n==4,f'{n} of 4 left';assert 'ERROR' in p.inner_text('#syncStatus').upper()
 @t
+def layers():
+    p=fresh();n=lambda:p.locator('.row').count();tab=lambda l:p.click(f'#layerbar [data-l={l}]')
+    main=n();assert p.locator('.row.lay-retelling,.row.lay-other').count()==0
+    tab('retelling');r=n();assert r and p.locator('.row.lay-retelling').count()==r
+    p.locator('.cb').first.check();assert p.inner_text('#meterCount')==f'1 of {r} retellings',p.inner_text('#meterCount')
+    tab('other');o=n();tab('all');assert n()==main+r+o,(n(),main,r,o)
+    rel(p);assert p.get_attribute('#layerbar [data-l=all]','aria-selected')=='true','the choice must survive a reload'
+    tab('main');assert p.inner_text('#meterCount')==f'0 of {main} works',p.inner_text('#meterCount');assert not A.errs,A.errs
+@t
+def layer_links():
+    p=fresh();p.fill('#search','episode iv');p.locator('.row .title').first.click()
+    p.locator('.versbox summary').click()
+    p.locator('.versline .chip',has_text='Radio Dramas').click();p.wait_for_timeout(200)
+    x=p.locator('.row[data-id=radio-dramas]');assert x.is_visible() and x.locator('.syn').count()==1
+    assert p.get_attribute('#layerbar [data-l=all]','aria-selected')=='true';assert p.input_value('#search')==''
+    p.click('#layerbar [data-l=main]');p.fill('#search','clone wars (novelization)');p.locator('.row .title').first.click()
+    p.locator('.versline .chip',has_text='(Canon)').click();p.wait_for_timeout(200)   # its film is in the other edition
+    assert p.inner_text('#edLabel')=='CANON' and p.locator('.row[data-id=c-clone-wars-film] .syn').count()==1;assert not A.errs,A.errs
+@t
+def layer_search():
+    p=fresh();p.fill('#search','infinities');b=p.locator('.more-layers button');assert b.count()==1
+    b.click();assert p.locator('.row[data-id=infinities]').is_visible()
+    for v in ('paths','flow','map'):view(p,v);assert not p.locator('#layerbar').is_visible(),v
+@t
+def announced_era():
+    p=fresh();ed(p,'canon');s=p.locator('.soon-row',has_text='Starfighter').first;assert s.count()==1 and 'DUE 28 MAY 2027' in s.inner_text().upper(),s.inner_text()
+    assert s.locator('.cb').count()==0
+@t
 def map_crash():
     p=fresh();view(p,'map');p.click('.atlas-chip')
     for i in range(5):p.click('#mIn')

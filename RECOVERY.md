@@ -34,7 +34,7 @@ it or none of it, and change this paragraph when you do.
        cd sw-legends && npm run build && npm test
 
 2. Otherwise, the **Project backups** below. These hold files, not history, and
-   they are older: 691 entries against 897 on GitHub.
+   they are older: 691 entries against 1175 on GitHub.
 
 The container has been reclaimed at least nine times. Each time the repo
 silently rolls back to an earlier snapshot. **Run this first, every session,
@@ -49,7 +49,7 @@ rolls back with everything else and would certify the rolled-back state.
 
 - `git log` tops out at an old commit, or there is no `.git` at all
 - `scripts/verify.js` is missing (`MODULE_NOT_FOUND`)
-- fewer than 621 places, an atlas other than 6,168, fewer than 897 entries,
+- fewer than 621 places, an atlas other than 6,168, fewer than 1175 entries,
   fewer than 280 sourcebooks
 
 Git does not help: the reflog rolls back with the tree and `git fsck
@@ -65,10 +65,10 @@ paths with 195 stops.
 | Project doc | What it is |
 |---|---|
 | `claude/backup/planets-noatlas.js` | The gazetteer with the atlas stripped: 621 places, 98 aliases, 7 hyperlanes. **Rebuild the atlas after restoring it** (below). |
-| `claude/backup/data.js` | The catalogue: 897 entries (615 Legends, 282 Canon) with synopses and audio flags. |
+| `claude/backup/data.js` | The catalogue: 1175 entries (781 Legends, 394 Canon) with synopses and audio flags. |
 | `claude/backup/quizzes.js` | 354 trial banks, 3,540 questions. |
 | `claude/backup/sources.js` | 280 sourcebooks across 12 lines. |
-| `claude/backup/paths.js`, `flow.js` | 26 reading paths (280 stops); 22 Flow nodes. |
+| `claude/backup/paths.js`, `flow.js` | 26 reading paths (280 stops); 23 Flow nodes. |
 | `claude/backup/audio-evidence.json` | The source behind every audio flag, and the dead ends. |
 | `claude/backup/index.html` | The app. |
 | `claude/backup/verify.js` | The integrity check, kept separate so it can be read alone. |

@@ -1,0 +1,850 @@
+[
+ {
+  "t": "The Force Awakens (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-tfa"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Chuck Wendig",
+  "artist": "Luke Ross",
+  "publisher": "Marvel",
+  "published": "2016",
+  "volumes": 6,
+  "syn": "Marvel's six-issue version of the film. It adds angles the camera did not show, including moments around shots and in Maz Kanata's castle, with some new bits and reworked dialogue.",
+  "audiobook": null,
+  "sources": [
+   "https://starwars.com/news/chuck-wendig-on-turning-the-force-awakens-into-a-comic",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.howtolovecomics.com/2019/05/02/marvel-star-wars-comics-guide/"
+  ],
+  "evidence": "starwars.com (22 June 2016): Wendig, artist Luke Ross, six issues; Wikipedia: 6 issues Jun-Nov 2016",
+  "doubt": "howtolovecomics lists the collection as #1-5; starwars.com and Wikipedia say six."
+ },
+ {
+  "t": "Rogue One (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-rogue-one"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Jody Houser",
+  "artist": "Emilio Laiso",
+  "publisher": "Marvel",
+  "published": "2017",
+  "volumes": 6,
+  "syn": "Six-issue Marvel retelling of the film that brings in material from the novelization and moments cut from the movie, with deeper character beats for Jyn, Cassian, Bodhi and others.",
+  "audiobook": null,
+  "sources": [
+   "https://starwars.com/news/rogue-one-comic-writer-jody-houser-on-her-favorite-rebel-and-including-additional-story-moments",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.howtolovecomics.com/2019/05/02/marvel-star-wars-comics-guide/"
+  ],
+  "evidence": "starwars.com (1 Feb 2017): Houser, artist Emilio Laiso, six issues from April; Wikipedia: Apr-Sep 2017",
+  "doubt": ""
+ },
+ {
+  "t": "The Last Jedi (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-tlj"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Gary Whitta",
+  "artist": "Michael Walsh",
+  "publisher": "Marvel",
+  "published": "2018",
+  "volumes": 6,
+  "syn": "Marvel's adaptation retells many scenes from another character's side and adds new ones, with at least one addition per issue, including a moment for Admiral Ackbar, while keeping the film's events.",
+  "audiobook": null,
+  "sources": [
+   "https://www.starwars.com/news/gary-whitta-on-exploring-the-force-and-giving-ackbar-his-moment-in-marvel-star-wars-the-last-jedi-comic",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.howtolovecomics.com/2019/05/02/marvel-star-wars-comics-guide/"
+  ],
+  "evidence": "starwars.com: Whitta and artist Michael Walsh; Wikipedia: 6 issues May-Sep 2018",
+  "doubt": ""
+ },
+ {
+  "t": "Solo (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-solo"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Robbie Thompson",
+  "artist": "Leonard Kirk",
+  "publisher": "Marvel",
+  "published": "2018-2019",
+  "volumes": 7,
+  "syn": "Marvel's seven-issue comic version of Solo: A Star Wars Story, written by Robbie Thompson. The collected edition also includes a Beckett one-shot.",
+  "audiobook": null,
+  "sources": [
+   "https://www.marvel.com/comics/series/26368/solo_a_star_wars_story_adaptation_2018_2019",
+   "https://www.howtolovecomics.com/2019/05/02/marvel-star-wars-comics-guide/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "howtolovecomics: Robbie Thompson (writer), Leonard Kirk (art), #1-7; Wikipedia: Oct 2018-Apr 2019",
+  "doubt": "Artist rests on howtolovecomics alone; other artists may have contributed. No opened page describes added scenes."
+ },
+ {
+  "t": "The Rise of Skywalker (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-tros"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Jody Houser",
+  "artist": "Will Sliney",
+  "publisher": "Marvel",
+  "published": "2025",
+  "volumes": 5,
+  "syn": "Five-issue Marvel adaptation released more than five years after the 2019 film, announced as including all-new scenes that were not in the final cut.",
+  "audiobook": null,
+  "sources": [
+   "https://aiptcomics.com/2024/11/20/marvel-star-wars-the-rise-of-skywalker-2025/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "AIPT (20 Nov 2024): Jody Houser, art Will Sliney, five issues from February 2025; Wikipedia: Feb-Jun 2025",
+  "doubt": ""
+ },
+ {
+  "t": "Thrawn (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-thrawn"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Jody Houser",
+  "artist": "Luke Ross",
+  "publisher": "Marvel",
+  "published": "2018",
+  "volumes": 6,
+  "syn": "Marvel's six-issue version of Timothy Zahn's 2017 novel: Thrawn climbs the Imperial ranks with Eli Vanto as his aide, while Arihnda Pryce pursues a rise of her own.",
+  "audiobook": null,
+  "sources": [
+   "https://www.marvel.com/comics/collection/69630/star_wars_thrawn_trade_paperback",
+   "https://www.howtolovecomics.com/2019/05/02/marvel-star-wars-comics-guide/"
+  ],
+  "evidence": "Marvel: Jody Houser and Luke Ross, adapting Zahn's novel; collection published 12 Sep 2018, #1-6",
+  "doubt": ""
+ },
+ {
+  "t": "Thrawn: Alliances (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-thrawn-alliances"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Jody Houser, Timothy Zahn",
+  "artist": "Pat Olliffe, Andrea Di Vito",
+  "publisher": "Marvel",
+  "published": "2024",
+  "volumes": 4,
+  "syn": "Four-issue comic of Zahn's novel, co-written by Zahn. Thrawn and Darth Vader, rivals for the Emperor's favor, share a mission that echoes an earlier hunt for Padmé Amidala.",
+  "audiobook": null,
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/745577/star-wars-thrawn-alliances-by-timothy-zahn/",
+   "https://www.howtolovecomics.com/2019/05/02/marvel-star-wars-comics-guide/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "PRH: Zahn and Houser, illustrated by Di Vito and Olliffe, 2024; Wikipedia: #1-4 Jan-Apr 2024",
+  "doubt": ""
+ },
+ {
+  "t": "The Mandalorian (comic adaptation, season 1)",
+  "lay": "retelling",
+  "of": [
+   "c-mandalorian"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Rodney Barnes",
+  "artist": "Georges Jeanty",
+  "publisher": "Marvel",
+  "published": "2022-2023",
+  "volumes": 8,
+  "syn": "Marvel's eight-issue retelling of the first Disney+ season, giving one issue to each episode.",
+  "audiobook": null,
+  "sources": [
+   "https://bleedingcool.com/comics/rodney-barnes-georges-jeanty-adapt-star-wars-mandalorian-for-marvel",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Bleeding Cool (26 Feb 2022): Barnes writes, Jeanty draws, eight issues from June 2022; Wikipedia: Jul 2022-Mar 2023",
+  "doubt": "Synopsis is short of new detail: no page states additions."
+ },
+ {
+  "t": "The Mandalorian Season 2 (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-mandalorian"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Rodney Barnes",
+  "artist": "Georges Jeanty, Steven Cummings",
+  "publisher": "Marvel",
+  "published": "2023-2024",
+  "volumes": 8,
+  "syn": "Eight-issue continuation of Marvel's adaptation, one issue per episode of the second season, opening with Chapter 9. Steven Cummings joins Georges Jeanty on art.",
+  "audiobook": null,
+  "sources": [
+   "https://screenrant.com/mandalorian-season-2-comic-adaptation-release-date/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Screen Rant (27 Feb 2023): Barnes, Jeanty, Cummings, eight issues; Wikipedia: Jun 2023-Jan 2024",
+  "doubt": "No adaptation of season 3 found."
+ },
+ {
+  "t": "Obi-Wan Kenobi (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-obi-wan-kenobi"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Jody Houser",
+  "artist": "Salvador Larroca",
+  "publisher": "Marvel",
+  "published": "2023-2024",
+  "volumes": 6,
+  "syn": "Six-issue Marvel miniseries that retells the live-action Disney+ series Obi-Wan Kenobi in comic form, written by Jody Houser with pencils by Salvador Larroca.",
+  "audiobook": null,
+  "sources": [
+   "https://www.laughingplace.com/w/news/2023/06/21/obi-wan-kenobi-marvel-comics-adaptation/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Laughing Place (21 June 2023): Houser, Larroca, 6 issues from September; Wikipedia: Sep 2023-Mar 2024",
+  "doubt": ""
+ },
+ {
+  "t": "Ahsoka (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-ahsoka-tv"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Rodney Barnes",
+  "artist": "Steven Cummings, Georges Jeanty",
+  "publisher": "Marvel",
+  "published": "2024-2025",
+  "volumes": 8,
+  "syn": "Marvel's eight-issue version of the eight-episode Ahsoka series, written by Rodney Barnes with Steven Cummings and Georges Jeanty alternating on art.",
+  "audiobook": null,
+  "sources": [
+   "https://www.gamesradar.com/star-wars-ahsoka-adapts-the-fan-favorite-jedi-to-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "GamesRadar (2 Feb 2024): Barnes writes all eight, Cummings and Jeanty alternate, from July 2024; Wikipedia: Jul 2024-Feb 2025",
+  "doubt": ""
+ },
+ {
+  "t": "The Book of Boba Fett (comic adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-boba-fett"
+  ],
+  "form": "Comic adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Rodney Barnes",
+  "artist": "Will Sliney",
+  "publisher": "Marvel",
+  "published": "2026",
+  "volumes": 7,
+  "syn": "Seven-issue Marvel adaptation of the Disney+ series: after escaping the Sarlacc, Boba Fett takes over Jabba's syndicate and has to keep control of Tatooine.",
+  "audiobook": null,
+  "sources": [
+   "https://bleedingcool.com/comics/star-wars-the-book-of-boba-fett-to-be-adapted-by-marvel-in-september/",
+   "https://www.jedinews.com/literature/articles/comic-solicitations-marvel-december-2026/"
+  ],
+  "evidence": "Bleeding Cool: Barnes, Sliney, #1 (of 7) on sale 9 September 2026; Jedi News: #7 on sale 9 December 2026",
+  "doubt": "Dates are solicitation dates."
+ },
+ {
+  "t": "Star Wars: The Original Trilogy – A Graphic Novel",
+  "lay": "retelling",
+  "of": [
+   "c-anh",
+   "c-esb",
+   "c-rotj"
+  ],
+  "form": "Graphic novel adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Alessandro Ferrari",
+  "artist": "Matteo Piana, Davide Turotti, Igor Chimisso, Kawaii Studio",
+  "publisher": "Disney Lucasfilm Press",
+  "published": "2016",
+  "volumes": 1,
+  "syn": "All-ages single volume of Episodes IV-VI in a flat 2D style inspired by classic Disney animation, condensing each film to key moments at about a page per two minutes.",
+  "audiobook": null,
+  "sources": [
+   "https://starwars.com/news/reimagining-a-saga-how-lucasfilm-press-made-the-beautiful-star-wars-the-original-trilogy-a-graphic-novel",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "starwars.com (8 Aug 2016): writer Alessandro Ferrari, Piana, Turotti, Chimisso, Kawaii Studio; Wikipedia: Mar 2016",
+  "doubt": ""
+ },
+ {
+  "t": "Star Wars: The Prequel Trilogy – A Graphic Novel",
+  "lay": "retelling",
+  "of": [
+   "c-tpm",
+   "c-aotc",
+   "c-rots"
+  ],
+  "form": "Graphic novel adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Alessandro Ferrari",
+  "artist": "Matteo Piana, Ingo Römling and others",
+  "publisher": "Disney Lucasfilm Press",
+  "published": "2017",
+  "volumes": 1,
+  "syn": "Single-volume comic version of Episodes I-III, from the meeting with young Anakin on Tatooine to his fall and transformation into Darth Vader.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.ebay.com/p/229046607",
+   "https://www.penguinrandomhouse.com/books/771557/star-wars-the-prequel-trilogy-graphic-novel-by-manuscript-adaptation-by-alessandro-ferrari-layouts-by-matteo-piana-ingo-romling-inks-by-andrea-parisi-colors-by-davide-turotti-kawaii-creative-studio/"
+  ],
+  "evidence": "Wikipedia: Prequel Trilogy graphic novel, Apr 2017; listing title: by Alessandro Ferrari (2017, Hardcover)",
+  "doubt": "Artist credits and content come from the 2024 Dark Horse reissue page, not from the 2017 edition. The reissue itself is left out as a reprint."
+ },
+ {
+  "t": "A New Hope (IDW graphic novel adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-anh"
+  ],
+  "form": "Graphic novel adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Alessandro Ferrari",
+  "artist": "Alessandro Pastrovicchio, Davide Turotti, Igor Chimisso, Matteo Piana, Kawaii Studio",
+  "publisher": "IDW",
+  "published": "2018",
+  "volumes": 1,
+  "syn": "Standalone all-ages comic of Episode IV, about 80 pages, adapted by Alessandro Ferrari for the European market and translated by IDW.",
+  "audiobook": null,
+  "sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "howtolovecomics: Ferrari, art list, A New Hope Graphic Novel Adaptation; Wikipedia: Sep 2018",
+  "doubt": "Art largely overlaps the team behind the 2016 Disney trilogy volume and may be the same pages split out."
+ },
+ {
+  "t": "The Empire Strikes Back (IDW graphic novel adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-esb"
+  ],
+  "form": "Graphic novel adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Alessandro Ferrari",
+  "artist": "Andrea Parisi, Igor Chimisso, Matteo Piana",
+  "publisher": "IDW",
+  "published": "2019",
+  "volumes": 1,
+  "syn": "Roughly 80-page IDW comic of Episode V for younger readers, written by Alessandro Ferrari and originally produced for Europe before its English translation.",
+  "audiobook": null,
+  "sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "howtolovecomics: Ferrari; Parisi, Chimisso, Piana; Wikipedia: Mar 2019",
+  "doubt": "Art largely overlaps the team behind the 2016 Disney trilogy volume and may be the same pages split out."
+ },
+ {
+  "t": "Return of the Jedi (IDW graphic novel adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-rotj"
+  ],
+  "form": "Graphic novel adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Alessandro Ferrari",
+  "artist": "Andrea Parisi, Igor Chimisso, Matteo Piana",
+  "publisher": "IDW",
+  "published": "2019",
+  "volumes": 1,
+  "syn": "IDW's short all-ages graphic novel of Episode VI, adapted by Alessandro Ferrari and translated into English from a version made for the European market.",
+  "audiobook": null,
+  "sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "howtolovecomics: Ferrari; Parisi, Chimisso, Piana; Wikipedia: Oct 2019",
+  "doubt": "Art largely overlaps the team behind the 2016 Disney trilogy volume and may be the same pages split out."
+ },
+ {
+  "t": "The Phantom Menace (IDW graphic novel adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-tpm"
+  ],
+  "form": "Graphic novel adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Alessandro Ferrari",
+  "artist": "Various",
+  "publisher": "IDW",
+  "published": "2021",
+  "volumes": 1,
+  "syn": "About 80 pages retelling Episode I, in which Qui-Gon and Obi-Wan rescue Queen Amidala and meet Anakin; adapted by Alessandro Ferrari and first made for Europe.",
+  "audiobook": null,
+  "sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.penguinrandomhouse.com/books/771557/star-wars-the-prequel-trilogy-graphic-novel-by-manuscript-adaptation-by-alessandro-ferrari-layouts-by-matteo-piana-ingo-romling-inks-by-andrea-parisi-colors-by-davide-turotti-kawaii-creative-studio/"
+  ],
+  "evidence": "howtolovecomics: Ferrari, various artists; Wikipedia: Jul 2021",
+  "doubt": "Artists not named individually."
+ },
+ {
+  "t": "Attack of the Clones (IDW graphic novel adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-aotc"
+  ],
+  "form": "Graphic novel adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Alessandro Ferrari",
+  "artist": null,
+  "publisher": "IDW",
+  "published": "2021",
+  "volumes": 1,
+  "syn": "IDW's comic of Episode II for young readers and longtime fans: Obi-Wan and Anakin guard Padmé after an assassination attempt and uncover a threat to the Republic.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.flickeringmyth.com/comic-book-preview-star-wars-episode-ii-attack-of-the-clones-graphic-novel-adaptation/",
+   "https://fictiondb.com/title/star-wars-attack-of-the-clones-graphic-novel-adap~alessandro-ferrari~2849367.htm"
+  ],
+  "evidence": "Flickering Myth (13 Dec 2021): IDW adaptation on sale 15 December; fictiondb URL names Alessandro Ferrari",
+  "doubt": "Artist not found on an opened page; writer from a search-result listing."
+ },
+ {
+  "t": "The Force Awakens (IDW graphic novel adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-tfa"
+  ],
+  "form": "Graphic novel adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Alessandro Ferrari",
+  "artist": "Alessandro Pastrovicchio, Davide Turotti, Igor Chimisso, Matteo Piana, Kawaii Studio",
+  "publisher": "IDW",
+  "published": "2017",
+  "volumes": 1,
+  "syn": "Young-reader comic of Episode VII, about 80 pages, adapted by Alessandro Ferrari for the European market and translated by IDW; separate from Marvel's version.",
+  "audiobook": null,
+  "sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "howtolovecomics: Ferrari, art list; Wikipedia: Aug 2017",
+  "doubt": ""
+ },
+ {
+  "t": "The Last Jedi (IDW graphic novel adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-tlj"
+  ],
+  "form": "Graphic novel adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Alessandro Ferrari",
+  "artist": "Stefano Simeone, Davide Turotti, Igor Chimisso, Massimo Rocca, Kawaii Studio",
+  "publisher": "IDW",
+  "published": "2018",
+  "volumes": 1,
+  "syn": "IDW's all-ages version of Episode VIII, about 80 pages, by Alessandro Ferrari; a shorter take made for Europe and distinct from Gary Whitta's Marvel comic.",
+  "audiobook": null,
+  "sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "howtolovecomics: Ferrari, art list; Wikipedia: Sep 2018",
+  "doubt": ""
+ },
+ {
+  "t": "Rogue One (IDW graphic novel adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-rogue-one"
+  ],
+  "form": "Graphic novel adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Alessandro Ferrari",
+  "artist": "Andrea Parisi, Igor Chimisso, Matteo Piana",
+  "publisher": "IDW",
+  "published": "2017",
+  "volumes": 1,
+  "syn": "Roughly 80-page IDW comic of Rogue One for all ages, adapted by Alessandro Ferrari from the film and translated from a European edition.",
+  "audiobook": null,
+  "sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.starwars.com/news/new-rogue-one-graphic-novel-adaptation-coming-from-idw"
+  ],
+  "evidence": "howtolovecomics: Ferrari; Parisi, Chimisso, Piana; Wikipedia: Dec 2017",
+  "doubt": ""
+ },
+ {
+  "t": "Solo (IDW graphic novel adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-solo"
+  ],
+  "form": "Graphic novel adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Alessandro Ferrari",
+  "artist": "Roberto Santillo",
+  "publisher": "IDW",
+  "published": "2019",
+  "volumes": 1,
+  "syn": "IDW's compact all-ages retelling of Solo, about 80 pages, adapted by Alessandro Ferrari with art by Roberto Santillo, originally for European readers.",
+  "audiobook": null,
+  "sources": [
+   "https://www.howtolovecomics.com/2019/09/07/idw-star-wars-comics/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "howtolovecomics: Ferrari, art by Roberto Santillo; Wikipedia: Mar 2019",
+  "doubt": ""
+ },
+ {
+  "t": "The Rise of Skywalker (IDW graphic novel adaptation)",
+  "lay": "retelling",
+  "of": [
+   "c-tros"
+  ],
+  "form": "Graphic novel adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Alessandro Ferrari",
+  "artist": "Matteo Piana, Igor Chimisso",
+  "publisher": "IDW",
+  "published": "2021",
+  "volumes": 1,
+  "syn": "Streamlined 80-page version of Episode IX that trims most of the comedy, takes a slightly darker tone and gives Kylo Ren less room than the film does.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.cbr.com/star-wars-the-rise-of-skywalker-graphic-novel-review/"
+  ],
+  "evidence": "CBR: writer Alessandro Ferrari, artists Piana and Chimisso, IDW, released 2 March 2021",
+  "doubt": ""
+ },
+ {
+  "t": "Star Wars: A New Hope Cinestory Comic",
+  "lay": "retelling",
+  "of": [
+   "c-anh"
+  ],
+  "form": "Cinestory comic",
+  "k": "comic",
+  "cont": "canon",
+  "author": null,
+  "artist": null,
+  "publisher": "Joe Books",
+  "published": "2017",
+  "volumes": 1,
+  "syn": "A graphic novel built from screen captures of the 1977 film, issued by Joe Books to mark the saga's 40th anniversary.",
+  "audiobook": null,
+  "sources": [
+   "https://icv2.com/articles/news/view/37636/joe-books-adapt-star-wars-a-new-hope",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "ICv2 (31 May 2017): Joe Books, screen-capture adaptation, 12 September; Wikipedia: Oct 2017",
+  "doubt": "No individual adapter credited on the pages opened."
+ },
+ {
+  "t": "Spark of Rebellion: A Star Wars Rebels Cinestory Comic",
+  "lay": "retelling",
+  "of": [
+   "c-rebels"
+  ],
+  "form": "Cinestory comic",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Dave Filoni (credited writer)",
+  "artist": null,
+  "publisher": "Joe Books",
+  "published": "2017",
+  "volumes": 1,
+  "syn": "Screen-still comic covering the opening episodes of Rebels season one, as Ezra Bridger falls in with Kanan and the crew of the Ghost.",
+  "audiobook": null,
+  "sources": [
+   "https://youtini.com/media/spark-of-rebellion-cinestory",
+   "https://icv2.com/articles/news/view/37636/joe-books-adapt-star-wars-a-new-hope",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Youtini: Dave Filoni, released 8 Aug 2017; ICv2: Joe Books Rebels Cinestory",
+  "doubt": "Youtini is inconsistent on five or six episodes; Wikipedia says six."
+ },
+ {
+  "t": "Path of the Jedi: A Star Wars Rebels Cinestory Comic",
+  "lay": "retelling",
+  "of": [
+   "c-rebels"
+  ],
+  "form": "Cinestory comic",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Dave Filoni (credited writer)",
+  "artist": null,
+  "publisher": "Joe Books",
+  "published": "2017",
+  "volumes": 1,
+  "syn": "Screen-capture comic of later season one Rebels episodes, including Ezra and Kanan's visit to a Jedi temple on Lothal in search of guidance.",
+  "audiobook": null,
+  "sources": [
+   "https://youtini.com/book/path-of-the-jedi-cinestory",
+   "https://icv2.com/articles/news/view/37636/joe-books-adapt-star-wars-a-new-hope",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Youtini: released 14 Nov 2017, season one episodes 8-13, writer Filoni; Wikipedia: Nov 2017",
+  "doubt": ""
+ },
+ {
+  "t": "Maul: A Star Wars Rebels Cinestory Comic",
+  "lay": "retelling",
+  "of": [
+   "c-rebels"
+  ],
+  "form": "Cinestory comic",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Dave Filoni (credited writer)",
+  "artist": null,
+  "publisher": "Joe Books",
+  "published": "2018",
+  "volumes": 1,
+  "syn": "Gathers Rebels episodes from seasons two and three about Maul's return, his manipulation of Ezra and his hunt for Obi-Wan Kenobi, told with images from the show.",
+  "audiobook": null,
+  "sources": [
+   "https://www.youtini.com/book/maul-cinestory",
+   "https://icv2.com/articles/news/view/37636/joe-books-adapt-star-wars-a-new-hope",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Youtini: released 6 Feb 2018, writer Filoni; Wikipedia: Feb 2018",
+  "doubt": ""
+ },
+ {
+  "t": "The Clone Wars: Season 7: Volume 1 (Screen Comix)",
+  "lay": "retelling",
+  "of": [
+   "c-clone-wars-tv"
+  ],
+  "form": "Screen Comix",
+  "k": "comic",
+  "cont": "canon",
+  "author": "RH Disney (house credit)",
+  "artist": null,
+  "publisher": "Random House",
+  "published": "2020",
+  "volumes": 1,
+  "syn": "320-page photo-comic retelling the first six episodes of the seventh season, using the show's own frames and dialogue.",
+  "audiobook": null,
+  "sources": [
+   "https://youtini.com/media/the-clone-wars-season-7-volume-1-screen-comix",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Youtini: RH Disney, released 27 Oct 2020",
+  "doubt": ""
+ },
+ {
+  "t": "The Clone Wars: Ahsoka vs. Maul (Screen Comix)",
+  "lay": "retelling",
+  "of": [
+   "c-clone-wars-tv"
+  ],
+  "form": "Screen Comix",
+  "k": "comic",
+  "cont": "canon",
+  "author": "RH Disney (house credit)",
+  "artist": null,
+  "publisher": "Random House",
+  "published": "2023",
+  "volumes": 1,
+  "syn": "Screen Comix paperback for young readers from The Clone Wars, listed by libraries as the second volume of its season seven photo-comic.",
+  "audiobook": null,
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/712835/the-clone-wars-ahsoka-vs-maul-star-wars-by-random-house/",
+   "https://catalog.freelibrary.org/Record/2664431"
+  ],
+  "evidence": "PRH: The Clone Wars: Ahsoka vs. Maul, Random House, 5 September 2023; library title: season 7: volume 2, Ahsoka vs. Maul",
+  "doubt": "No plot description on any page; the volume-2 link rests on a search-result title."
+ },
+ {
+  "t": "The Mandalorian: Season 1: Volume 1 (Screen Comix)",
+  "lay": "retelling",
+  "of": [
+   "c-mandalorian"
+  ],
+  "form": "Screen Comix",
+  "k": "comic",
+  "cont": "canon",
+  "author": "RH Disney (house credit)",
+  "artist": null,
+  "publisher": "Random House",
+  "published": "2021",
+  "volumes": 1,
+  "syn": "A 320-page book that retells the first four episodes of season one with final frames and dialogue from the show, aimed at ages 8 to 12.",
+  "audiobook": null,
+  "sources": [
+   "https://www.rhcbooks.com/books/647513/the-mandalorian-season-1-volume-1-star-wars-by-rh-disney",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "RHCB: RH Disney; Wikipedia: 30 March 2021",
+  "doubt": ""
+ },
+ {
+  "t": "The Mandalorian: The Rescue (Screen Comix)",
+  "lay": "retelling",
+  "of": [
+   "c-mandalorian"
+  ],
+  "form": "Screen Comix",
+  "k": "comic",
+  "cont": "canon",
+  "author": "RH Disney (house credit)",
+  "artist": null,
+  "publisher": "Random House",
+  "published": "2022",
+  "volumes": 1,
+  "syn": "Short photo-comic of Chapter 16: after Moff Gideon retakes Grogu, the Mandalorian sets out to get him back with Cara Dune, Boba Fett and Bo-Katan.",
+  "audiobook": null,
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/653880/the-mandalorian-the-rescue-star-wars-by-rh-disney",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "PRH: RH Disney, 3 May 2022",
+  "doubt": ""
+ },
+ {
+  "t": "The Empire Strikes Back (Screen Comix)",
+  "lay": "retelling",
+  "of": [
+   "c-esb"
+  ],
+  "form": "Screen Comix",
+  "k": "comic",
+  "cont": "canon",
+  "author": "RH Disney (house credit)",
+  "artist": null,
+  "publisher": "Random House",
+  "published": "2020",
+  "volumes": 1,
+  "syn": "A 320-page retelling of Episode V assembled from the film's own frames and dialogue, following the Empire's pursuit of the Rebels after the first Death Star.",
+  "audiobook": null,
+  "sources": [
+   "https://rhcbooks.com/books/647925/the-empire-strikes-back-star-wars",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "RHCB: Screen Comix, The Empire Strikes Back; Wikipedia: Oct 2020",
+  "doubt": ""
+ },
+ {
+  "t": "The Rise of Skywalker (Screen Comix)",
+  "lay": "retelling",
+  "of": [
+   "c-tros"
+  ],
+  "form": "Screen Comix",
+  "k": "comic",
+  "cont": "canon",
+  "author": "RH Disney (house credit)",
+  "artist": null,
+  "publisher": "Random House",
+  "published": "2020",
+  "volumes": 1,
+  "syn": "A 320-page photo-comic of Episode IX using film frames and dialogue, following Rey, Finn, Poe and Leia's Resistance against Kylo Ren and the First Order.",
+  "audiobook": null,
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/647926/the-rise-of-skywalker-star-wars-by-rh-disney",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "PRH: RH Disney, published 27 October 2020",
+  "doubt": ""
+ },
+ {
+  "t": "Star Wars Resistance Animation magazine comic strips",
+  "lay": "retelling",
+  "of": [
+   "c-resistance"
+  ],
+  "form": "Magazine comic strip",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Alec Worley",
+  "artist": "Ingo Römling, Bob Molesworth, Cosmo White",
+  "publisher": "Panini Verlag / nextmedia",
+  "published": "2019",
+  "volumes": 4,
+  "syn": "Short strips from the German magazine that loosely or partly adapt episodes of Resistance, including The Recruit, The Triple Dark and Fuel for the Fire.",
+  "audiobook": null,
+  "sources": [
+   "https://starwars.archivum.wiki/article/the_recruit_-_part_1",
+   "https://starwars.archivum.wiki/article/the_triple_dark_(comic)",
+   "https://starwars.archivum.wiki/article/fuel_for_the_fire_(comic)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Archivum: Worley; Römling / Molesworth / White; May, Sep, Nov 2019; partial adaptations. Wikipedia: four issues, all by Worley",
+  "doubt": "Each strip has its own title; grouped as one series. Artist of The Recruit Part 2 not checked. A fifth strip in Star Wars Fun & Action is not included."
+ },
+ {
+  "t": "Star Wars (LINE Webtoon; Story Before The Force Awakens)",
+  "lay": "retelling",
+  "of": [
+   "c-anh",
+   "c-esb",
+   "c-rotj"
+  ],
+  "form": "Webcomic adaptation",
+  "k": "comic",
+  "cont": "canon",
+  "author": "Hong Jac-ga",
+  "artist": "Hong Jac-ga",
+  "publisher": "LINE Webtoon / Daum",
+  "published": "2015-2016",
+  "volumes": 40,
+  "syn": "Forty-chapter Korean webcomic that reimagines the original trilogy through Luke's eyes, changing some dialogue and the order of events for local readers.",
+  "audiobook": null,
+  "sources": [
+   "https://starwars.archivum.wiki/article/star_wars_(line_webtoon)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Archivum: Hong Jac Ga; Korean run 10 April 2015 - 19 February 2016; 40 issues",
+  "doubt": "Korean, so possibly outside 'Western comics'; may overlap the manga/webtoon group. Canon status called debatable. English version since removed."
+ }
+]

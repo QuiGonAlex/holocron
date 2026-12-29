@@ -389,6 +389,17 @@ window.SWFLOW = {
       "Rise of the First Order"
      ]
     }
+   },
+   {
+    "id": "newjedi",
+    "label": "New Jedi Order",
+    "col": 8,
+    "lane": 1,
+    "match": {
+     "eras": [
+      "New Jedi Order"
+     ]
+    }
    }
   ],
   "edges": [
@@ -443,6 +454,10 @@ window.SWFLOW = {
    {
     "from": "mando",
     "to": "firstorder"
+   },
+   {
+    "from": "firstorder",
+    "to": "newjedi"
    }
   ]
  }

@@ -1,0 +1,656 @@
+[
+ {
+  "t": "The Princess, the Scoundrel, and the Farm Boy",
+  "lay": "retelling",
+  "of": [
+   "c-anh"
+  ],
+  "form": "Middle-grade retelling",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Alexandra Bracken",
+  "artist": null,
+  "publisher": null,
+  "published": "2015",
+  "volumes": null,
+  "syn": "Middle-grade retelling of A New Hope that centres on Leia, Han and Luke as they join forces against the Death Star while the Rebellion's hope runs short.",
+  "audiobook": "not checked (audiobook read by Marc Thompson and Rebecca Soler; abridgment not stated) https://www.penguinrandomhouse.com/books/728842/star-wars-a-new-hope-the-princess-the-scoundrel-and-the-farm-boy-by-alexandra-bracken/audio/",
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/728842/star-wars-a-new-hope-the-princess-the-scoundrel-and-the-farm-boy-by-alexandra-bracken/audio/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "'The Princess, the Scoundrel, and the Farm Boy | Alexandra Bracken | 2015-09-22'",
+  "doubt": ""
+ },
+ {
+  "t": "So You Want to Be a Jedi?",
+  "lay": "retelling",
+  "of": [
+   "c-esb"
+  ],
+  "form": "Middle-grade retelling",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Adam Gidwitz",
+  "artist": null,
+  "publisher": null,
+  "published": "2015",
+  "volumes": null,
+  "syn": "Retells The Empire Strikes Back with Luke's and Yoda's scenes in second person, casting the reader as Luke, and adds Jedi meditation exercises between chapters.",
+  "audiobook": "not checked (audio sample listed; abridgment not stated) https://www.starwars.com/audio/so-you-want-to-be-a-jedi-audio-book-sample",
+  "sources": [
+   "https://www.kirkusreviews.com/book-reviews/adam-gidwitz/so-you-want-to-be-jedi",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "Wikipedia: 'So You Want to Be a Jedi? | Adam Gidwitz | 2015-09-22'",
+  "doubt": ""
+ },
+ {
+  "t": "Beware the Power of the Dark Side!",
+  "lay": "retelling",
+  "of": [
+   "c-rotj"
+  ],
+  "form": "Middle-grade retelling",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Tom Angleberger",
+  "artist": null,
+  "publisher": null,
+  "published": "2015",
+  "volumes": null,
+  "syn": "Return of the Jedi told by a wry narrator who speaks straight to the reader, with footnotes on side matters and 'IN WHICH...' chapter titles.",
+  "audiobook": "not checked https://books.disney.com/content/uploads/2015/05/ReturnJedi.pdf",
+  "sources": [
+   "https://books.disney.com/content/uploads/2015/05/ReturnJedi.pdf",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "'Beware the Power of the Dark Side! | Tom Angleberger | 2015-09-22'",
+  "doubt": ""
+ },
+ {
+  "t": "The Force Awakens (junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "c-tfa"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Michael Kogge",
+  "artist": null,
+  "publisher": "Disney Press (Audible credit)",
+  "published": "2015",
+  "volumes": null,
+  "syn": "Michael Kogge's shorter prose version of The Force Awakens for middle-grade readers, a separate book from Alan Dean Foster's adult novelization.",
+  "audiobook": "unabridged (Jonathan Davis) https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "sources": [
+   "https://penguinrandomhouse.com/books/809230/star-wars-the-force-awakens-junior-novel-by-michael-kogge",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN"
+  ],
+  "evidence": "PRH: 'Michael Kogge ... Ebook published Dec 18, 2015'; Wikipedia: 2016-02-16",
+  "doubt": "Year: PRH gives ebook Dec 2015, Wikipedia gives 2016-02-16 (likely print)."
+ },
+ {
+  "t": "Rogue One (junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "c-rogue-one"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Matt Forbeck",
+  "artist": null,
+  "publisher": "Disney Lucasfilm Press",
+  "published": "2016",
+  "volumes": null,
+  "syn": "Matt Forbeck's middle-grade prose version of the film Rogue One, published as a shorter companion to Alexander Freed's adult novelization.",
+  "audiobook": "unabridged (January LaVoy) https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN"
+  ],
+  "evidence": "'Rogue One: A Junior Novel | Matt Forbeck | 2016-12-16'",
+  "doubt": ""
+ },
+ {
+  "t": "The Last Jedi (junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "c-tlj"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Michael Kogge",
+  "artist": null,
+  "publisher": null,
+  "published": "2018",
+  "volumes": null,
+  "syn": "Junior retelling of The Last Jedi: the Resistance flees the First Order while Rey seeks Luke's help on Ahch-To. Includes eight pages of film images.",
+  "audiobook": "unabridged (Jessica Almasy) https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/730169/star-wars-the-last-jedi-junior-novel-by-michael-kogge/",
+   "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN"
+  ],
+  "evidence": "PRH: 'Michael Kogge ... Published March 6, 2018'",
+  "doubt": ""
+ },
+ {
+  "t": "Solo (junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "c-solo"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Joe Schreiber",
+  "artist": null,
+  "publisher": null,
+  "published": "2018",
+  "volumes": null,
+  "syn": "Joe Schreiber's prose retelling of Solo: A Star Wars Story for readers aged about 8 to 12, separate from Mur Lafferty's adult novelization.",
+  "audiobook": "unabridged (Sean Kenin) https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/605287/solo-a-star-wars-story-junior-novel-by-joe-schreiber/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN"
+  ],
+  "evidence": "PRH: 'Joe Schreiber ... September 4, 2018'",
+  "doubt": ""
+ },
+ {
+  "t": "The Rise of Skywalker (junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "c-tros"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Michael Kogge",
+  "artist": null,
+  "publisher": null,
+  "published": "2020",
+  "volumes": null,
+  "syn": "Junior novel of the ninth film for ages 8 to 12, which adds deleted and extended scenes to its retelling of the Skywalker Saga's conclusion.",
+  "audiobook": "unabridged (Jessica Almasy) https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "sources": [
+   "https://randomhousekids.com/books/727865/star-wars-the-rise-of-skywalker-junior-novel-by-michael-kogge/",
+   "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "'Michael Kogge ... Published April 21, 2020'",
+  "doubt": ""
+ },
+ {
+  "t": "The Force Awakens: Rey's Story",
+  "lay": "retelling",
+  "of": [
+   "c-tfa"
+  ],
+  "form": "Chapter book",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Elizabeth Schaefer",
+  "artist": null,
+  "publisher": null,
+  "published": "2016",
+  "volumes": null,
+  "syn": "A young readers' retelling of The Force Awakens built around Rey's part of the story, following the film from her side.",
+  "audiobook": "unabridged (January LaVoy) https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN"
+  ],
+  "evidence": "'Rey's Story, Elizabeth Schaefer, 2016-02-16'",
+  "doubt": "Viewpoint inferred from the title and companion Finn's Story; no description page opened."
+ },
+ {
+  "t": "The Force Awakens: Finn's Story",
+  "lay": "retelling",
+  "of": [
+   "c-tfa"
+  ],
+  "form": "Chapter book",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Jesse J. Holland",
+  "artist": "Brian Rood",
+  "publisher": null,
+  "published": "2016",
+  "volumes": null,
+  "syn": "The Force Awakens told from the viewpoint of Finn, a First Order stormtrooper who leaves its ranks and is pulled into an unexpected adventure.",
+  "audiobook": "not checked https://www.penguinrandomhouse.com/books/809462/star-wars-finns-story-by-jesse-j-holland-illustrated-by-brian-rood",
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/809462/star-wars-finns-story-by-jesse-j-holland-illustrated-by-brian-rood",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "'Jesse J. Holland ... Published September 13, 2016'",
+  "doubt": ""
+ },
+ {
+  "t": "The Skywalker Saga",
+  "lay": "retelling",
+  "of": [
+   "c-tpm",
+   "c-aotc",
+   "c-rots",
+   "c-anh",
+   "c-esb",
+   "c-rotj",
+   "c-tfa",
+   "c-tlj"
+  ],
+  "form": "Illustrated retelling",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Delilah S. Dawson",
+  "artist": "Brian Rood",
+  "publisher": null,
+  "published": "2019",
+  "volumes": null,
+  "syn": "Illustrated single-volume retelling of Episodes I to VIII for ages 10 to 14, seen through the eyes of Anakin, Luke, Leia and Rey.",
+  "audiobook": "not checked https://books.disney.com/?p=21451",
+  "sources": [
+   "https://books.disney.com/?p=21451",
+   "https://youtini.com/book/the-skywalker-saga"
+  ],
+  "evidence": "Disney Books: 'Delilah Dawson ... October 1, 2019'",
+  "doubt": ""
+ },
+ {
+  "t": "Galaxy of Adventures Chapter Book",
+  "lay": "retelling",
+  "of": [
+   "c-anh",
+   "c-esb",
+   "c-rotj"
+  ],
+  "form": "Chapter book",
+  "k": "novel",
+  "cont": "canon",
+  "author": null,
+  "artist": null,
+  "publisher": "Random House/Star Wars",
+  "published": "2019",
+  "volumes": null,
+  "syn": "A short illustrated chapter book of mini-adventures drawn from moments in the saga, such as Luke receiving his lightsaber. Aimed at ages 5 to 8.",
+  "audiobook": "none found (only an ebook listed) https://www.penguinrandomhouse.com/books/730161/star-wars-galaxy-of-adventures-chapter-book-by-lucasfilm-press/9781368050739",
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/730161/star-wars-galaxy-of-adventures-chapter-book-by-lucasfilm-press/9781368050739",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "PRH: 'Galaxy of Adventures Chapter Book ... Published September 17, 2019'",
+  "doubt": "Borderline for the under-7 exclusion (ages 5-8). Which films it covers is not listed; 'of' is a guess beyond the lightsaber example. Wikipedia credits Meredith Rusu; PRH names no author."
+ },
+ {
+  "t": "William Shakespeare's Star Wars: The Mandalorian of Nevarro",
+  "lay": "retelling",
+  "of": [
+   "c-mandalorian"
+  ],
+  "form": "Scripted verse retelling",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Ian Doescher",
+  "artist": null,
+  "publisher": "Insight Editions",
+  "published": "2026",
+  "volumes": null,
+  "syn": "Season one of The Mandalorian as a Shakespearean verse play, with stage directions, speeches for the main characters and twenty inked illustrations.",
+  "audiobook": "not checked https://insighteditions.com/products/william-shakespeare-s-star-wars-the-mandalorian-of-nevarro",
+  "sources": [
+   "https://insighteditions.com/products/william-shakespeare-s-star-wars-the-mandalorian-of-nevarro"
+  ],
+  "evidence": "Insight Editions: 'Ian Doescher ... April 7, 2026'",
+  "doubt": ""
+ },
+ {
+  "t": "William Shakespeare's Star Wars: Ahsoka's Tale",
+  "lay": "retelling",
+  "of": [
+   "c-ahsoka-tv"
+  ],
+  "form": "Scripted verse retelling",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Ian Doescher",
+  "artist": null,
+  "publisher": "Insight Editions",
+  "published": "2026",
+  "volumes": null,
+  "syn": "The first season of Ahsoka turned into Shakespearean verse drama, with stage directions, dialogue for each main character and twenty inked illustrations.",
+  "audiobook": "not checked https://insighteditions.com/products/william-shakespeares-star-wars-ahsoka-s-tale",
+  "sources": [
+   "https://insighteditions.com/products/william-shakespeares-star-wars-ahsoka-s-tale"
+  ],
+  "evidence": "Insight Editions: 'Ian Doescher ... 10/20/2026'",
+  "doubt": ""
+ },
+ {
+  "t": "Star Wars Rebels: Rise of the Rebels",
+  "lay": "retelling",
+  "of": [
+   "c-rebels"
+  ],
+  "form": "Chapter book",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Michael Kogge",
+  "artist": null,
+  "publisher": null,
+  "published": "2014",
+  "volumes": null,
+  "syn": "Prose versions of the four prelude shorts (The Machine in the Ghost, Art Attack, Entanglement, Property of Ezra Bridger) that introduce the Rebels crew.",
+  "audiobook": "not checked https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+  "sources": [
+   "https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+   "https://www.goodreads.com/series/150263-star-wars-rebels-chapter-books"
+  ],
+  "evidence": "'Michael Kogge (all four books)... released August 5, 2014'",
+  "doubt": ""
+ },
+ {
+  "t": "Star Wars Rebels: Droids in Distress",
+  "lay": "retelling",
+  "of": [
+   "c-rebels"
+  ],
+  "form": "Chapter book",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Michael Kogge",
+  "artist": null,
+  "publisher": null,
+  "published": "2014",
+  "volumes": null,
+  "syn": "Chapter book adapting the Spark of Rebellion opener and the episodes Droids in Distress and Rise of the Old Masters from early season one of Rebels.",
+  "audiobook": "not checked https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+  "sources": [
+   "https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+   "https://www.goodreads.com/series/150263-star-wars-rebels-chapter-books"
+  ],
+  "evidence": "'Michael Kogge (all four books)... released November 18, 2014'",
+  "doubt": ""
+ },
+ {
+  "t": "Star Wars Rebels: Ezra's Duel with Danger",
+  "lay": "retelling",
+  "of": [
+   "c-rebels"
+  ],
+  "form": "Chapter book",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Michael Kogge",
+  "artist": null,
+  "publisher": null,
+  "published": "2015",
+  "volumes": null,
+  "syn": "Chapter book retelling three season one episodes of Rebels: Empire Day, Gathering Forces and Path of the Jedi, as one continuing read.",
+  "audiobook": "not checked https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+  "sources": [
+   "https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+   "https://www.goodreads.com/series/150263-star-wars-rebels-chapter-books"
+  ],
+  "evidence": "'Michael Kogge (all four books)... released March 17, 2015'",
+  "doubt": ""
+ },
+ {
+  "t": "Star Wars Rebels: Battle to the End",
+  "lay": "retelling",
+  "of": [
+   "c-rebels"
+  ],
+  "form": "Chapter book",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Michael Kogge",
+  "artist": null,
+  "publisher": null,
+  "published": "2015",
+  "volumes": null,
+  "syn": "Chapter book covering the last three episodes of Rebels season one: Call to Action, Rebel Resolve and Fire Across the Galaxy.",
+  "audiobook": "not checked https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+  "sources": [
+   "https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books",
+   "https://www.goodreads.com/series/150263-star-wars-rebels-chapter-books"
+  ],
+  "evidence": "'Michael Kogge (all four books)... released June 9, 2015'",
+  "doubt": ""
+ },
+ {
+  "t": "Star Wars Rebels: The Rebellion Begins",
+  "lay": "retelling",
+  "of": [
+   "c-rebels"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Michael Kogge",
+  "artist": null,
+  "publisher": null,
+  "published": "2014",
+  "volumes": null,
+  "syn": "Junior novelization of the start of Rebels season one, retelling Ezra's first encounter with the Ghost crew and his decision to join them.",
+  "audiobook": "not checked https://youtini.com/book/rebels-the-rebellion-begins",
+  "sources": [
+   "https://youtini.com/book/rebels-the-rebellion-begins",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "Youtini: 'Michael Kogge ... Released October 21, 2014'",
+  "doubt": ""
+ },
+ {
+  "t": "Forces of Destiny: Daring Adventures, Volume 1",
+  "lay": "retelling",
+  "of": [
+   "c-forces-of-destiny"
+  ],
+  "form": "Chapter book",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Emma Carlson Berne",
+  "artist": null,
+  "publisher": null,
+  "published": "2017",
+  "volumes": null,
+  "syn": "Prose chapter book based on the Forces of Destiny animated shorts, with short adventures for the saga's heroines and introductions by Maz Kanata.",
+  "audiobook": "not checked (2025 two-volume edition read by January LaVoy; abridgment not stated) https://www.penguinrandomhouse.com/books/815762/star-wars-forces-of-destiny-daring-adventures-volumes-1-and-2-by-emma-carlson-berne/9798217291922",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.penguinrandomhouse.com/books/815762/star-wars-forces-of-destiny-daring-adventures-volumes-1-and-2-by-emma-carlson-berne/9798217291922"
+  ],
+  "evidence": "Wikipedia: 'Volume 1, Emma Carlson Berne, 2017'",
+  "doubt": ""
+ },
+ {
+  "t": "Forces of Destiny: Daring Adventures, Volume 2",
+  "lay": "retelling",
+  "of": [
+   "c-forces-of-destiny"
+  ],
+  "form": "Chapter book",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Emma Carlson Berne",
+  "artist": null,
+  "publisher": null,
+  "published": "2017",
+  "volumes": null,
+  "syn": "Prose chapter book based on the Forces of Destiny animated shorts, with short adventures for the saga's heroines and introductions by Maz Kanata.",
+  "audiobook": "not checked (2025 two-volume edition read by January LaVoy; abridgment not stated) https://www.penguinrandomhouse.com/books/815762/star-wars-forces-of-destiny-daring-adventures-volumes-1-and-2-by-emma-carlson-berne/9798217291922",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.penguinrandomhouse.com/books/815762/star-wars-forces-of-destiny-daring-adventures-volumes-1-and-2-by-emma-carlson-berne/9798217291922"
+  ],
+  "evidence": "Wikipedia: 'Volume 2, Emma Carlson Berne, 2017'",
+  "doubt": ""
+ },
+ {
+  "t": "Forces of Destiny: The Leia Chronicles",
+  "lay": "retelling",
+  "of": [
+   "c-forces-of-destiny"
+  ],
+  "form": "Chapter book",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Emma Carlson Berne",
+  "artist": null,
+  "publisher": null,
+  "published": "2018",
+  "volumes": null,
+  "syn": "Chapter book tied to the Forces of Destiny animated shorts that gathers adventures centred on Leia, told in prose for young readers.",
+  "audiobook": "not checked https://www.audible.com/pd/Star-Wars-Forces-of-Destiny-The-Leia-Chronicles-The-Rey-Chronicles-Audiobook/1982581484",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.penguinrandomhouse.com/books/815763/star-wars-forces-of-destiny-the-leia-chronicles-and-the-rey-chronicles-by-emma-carlson-berne"
+  ],
+  "evidence": "Wikipedia: 'The Leia Chronicles, Emma Carlson Berne, 2018'",
+  "doubt": "Contents inferred from title; no description page opened."
+ },
+ {
+  "t": "Forces of Destiny: The Rey Chronicles",
+  "lay": "retelling",
+  "of": [
+   "c-forces-of-destiny"
+  ],
+  "form": "Chapter book",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Emma Carlson Berne",
+  "artist": null,
+  "publisher": null,
+  "published": "2018",
+  "volumes": null,
+  "syn": "Chapter book tied to the Forces of Destiny animated shorts that gathers adventures centred on Rey, told in prose for young readers.",
+  "audiobook": "not checked https://www.audible.com/pd/Star-Wars-Forces-of-Destiny-The-Leia-Chronicles-The-Rey-Chronicles-Audiobook/1982581484",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.penguinrandomhouse.com/books/815763/star-wars-forces-of-destiny-the-leia-chronicles-and-the-rey-chronicles-by-emma-carlson-berne"
+  ],
+  "evidence": "Wikipedia: 'The Rey Chronicles, Emma Carlson Berne, 2018'",
+  "doubt": "Contents inferred from title; no description page opened."
+ },
+ {
+  "t": "The Mandalorian (junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "c-mandalorian"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Joe Schreiber",
+  "artist": null,
+  "publisher": "Random House/Star Wars",
+  "published": "2021",
+  "volumes": null,
+  "syn": "Joe Schreiber's junior novel retelling the whole first season of the Disney+ series The Mandalorian as a single prose book.",
+  "audiobook": "not checked (a German unabridged edition exists) https://starwars.fandom.com/wiki/The_Mandalorian_Junior_Novel_(audiobook)",
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/728107/star-wars-the-mandalorian-junior-novel-by-joe-schreiber/9781368071598"
+  ],
+  "evidence": "PRH: 'Joe Schreiber ... January 5, 2021'",
+  "doubt": ""
+ },
+ {
+  "t": "The Mandalorian Season 2 Junior Novel",
+  "lay": "retelling",
+  "of": [
+   "c-mandalorian"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Joe Schreiber",
+  "artist": null,
+  "publisher": "Random House/Star Wars",
+  "published": "2022",
+  "volumes": null,
+  "syn": "Prose retelling of season two: the Mandalorian and Grogu search for more of Grogu's kind, meeting mysterious Jedi, old friends and Moff Gideon.",
+  "audiobook": "none found (paperback and ebook only) https://www.penguinrandomhouse.com/books/728418/the-mandalorian-season-2-junior-novel-by-joe-schreiber/9781368079549",
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/728418/the-mandalorian-season-2-junior-novel-by-joe-schreiber/9781368079549",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "PRH: 'Joe Schreiber ... Jan 04, 2022'",
+  "doubt": ""
+ },
+ {
+  "t": "The Book of Boba Fett Junior Novel",
+  "lay": "retelling",
+  "of": [
+   "c-boba-fett"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Joe Schreiber",
+  "artist": null,
+  "publisher": null,
+  "published": "2023",
+  "volumes": null,
+  "syn": "Junior novelization of the series: after escaping the Sarlacc, Boba Fett lives among Tuskens, then moves to take over Jabba's palace with Fennec Shand.",
+  "audiobook": "unabridged (Kevin Kemp) https://www.audible.com/pd/B0FDMHPP88",
+  "sources": [
+   "https://youtini.com/book/the-book-of-boba-fett-junior-novel",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.audible.com/pd/B0FDMHPP88"
+  ],
+  "evidence": "Youtini: 'Joe Schreiber ... January 3, 2023'",
+  "doubt": ""
+ },
+ {
+  "t": "The Mandalorian Season 3 (French junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "c-mandalorian"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "canon",
+  "author": "Joe Schreiber",
+  "artist": null,
+  "publisher": "Hachette Jeunesse",
+  "published": "2024",
+  "volumes": null,
+  "syn": null,
+  "audiobook": "not checked https://happybeeps.net/starwars-publication/the-mandalorian-season-3-junior-novelization-10874/",
+  "sources": [
+   "https://happybeeps.net/starwars-publication/the-mandalorian-season-3-junior-novelization-10874/",
+   "https://www.librest.com/livres/star-wars--the-mandalorian--saison-3-joe-schreiber_0-10705448_9782017245353.html"
+  ],
+  "evidence": "Search result title: 'Saison 3, Star Wars : the Mandalorian, le livre de Joe Schreiber - Hachette Jeunesse'; happybeeps: release April 3, 2024",
+  "doubt": "French edition only as far as found; some booksellers credit 'Collectif'. No page described contents. No English season 3 junior novel found."
+ },
+ {
+  "t": "The Bad Batch (junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "c-bad-batch"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "canon",
+  "author": "S.T. Bende",
+  "artist": null,
+  "publisher": "Hachette Jeunesse",
+  "published": "2023",
+  "volumes": null,
+  "syn": "French-market novel for young readers adapting the series: Clone Force 99 refuses the order to kill the Jedi and flees with Omega from Imperial pursuit.",
+  "audiobook": "not checked https://starwars.archivum.wiki/article/Star_Wars:_The_Bad_Batch_(junior_novelization)",
+  "sources": [
+   "https://starwars.archivum.wiki/article/Star_Wars:_The_Bad_Batch_(junior_novelization)",
+   "https://starwars.fandom.com/wiki/S.T._Bende"
+  ],
+  "evidence": "Archivum: 'S.T. Bende ... Hachette Jeunesse ... May 31, 2023'",
+  "doubt": "Published in French only; episode coverage not stated."
+ }
+]

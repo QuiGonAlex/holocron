@@ -1,0 +1,540 @@
+[
+ {
+  "t": "Star Wars (1983 arcade game)",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "Atari (designer Mike Hally)",
+  "artist": "",
+  "publisher": "Atari",
+  "published": "1983",
+  "volumes": null,
+  "syn": "The film's climax only: as Luke Skywalker, Red Five, you fly an X-wing in the assault on the Death Star, seen as an arcade shooter.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(1983_video_game)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Developer: Atari, Inc.; designer Mike Hally; 1983; player is Luke Skywalker (\"Red Five\") in the assault on the Death Star.",
+  "doubt": "Parker Brothers published home conversions (1983-84); ports, not listed separately."
+ },
+ {
+  "t": "The Empire Strikes Back (Atari 2600 game)",
+  "lay": "retelling",
+  "of": [
+   "episode-v-the-empire-strikes-back"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "Parker Brothers (programmer Rex Bradford)",
+  "artist": "",
+  "publisher": "Parker Brothers",
+  "published": "1982",
+  "volumes": null,
+  "syn": "Covers the Battle of Hoth alone: as Luke in a snowspeeder, you try to stop Imperial AT-AT walkers before they destroy the Echo Base power generator.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_Empire_Strikes_Back_(1982_video_game)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Developer and publisher: Parker Brothers; 1982; Atari 2600 (Intellivision 1983); player is Luke Skywalker.",
+  "doubt": ""
+ },
+ {
+  "t": "Return of the Jedi: Death Star Battle",
+  "lay": "retelling",
+  "of": [
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "Parker Brothers",
+  "artist": "",
+  "publisher": "Parker Brothers",
+  "published": "1983",
+  "volumes": null,
+  "syn": "A two-stage shooter on the film's space battle: you pilot the Millennium Falcon past TIE fighters and an energy shield, then attack the second Death Star.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Return_of_the_Jedi:_Death_Star_Battle",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Parker Brothers developed and published it; initial release October 1983; you pilot the Millennium Falcon.",
+  "doubt": "The list page gives 1983/84."
+ },
+ {
+  "t": "Return of the Jedi (arcade game)",
+  "lay": "retelling",
+  "of": [
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "Atari",
+  "artist": "",
+  "publisher": "Atari",
+  "published": "1984",
+  "volumes": null,
+  "syn": "Stages switch between Leia on a speeder bike through Endor's forest, the Millennium Falcon attacking the second Death Star, and Chewbacca in a captured AT-ST.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Return_of_the_Jedi_(1984_video_game)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Developer: Atari, Inc.; North American arcade release September 1984; Leia, the Falcon and Chewbacca by stage.",
+  "doubt": ""
+ },
+ {
+  "t": "The Empire Strikes Back (arcade game)",
+  "lay": "retelling",
+  "of": [
+   "episode-v-the-empire-strikes-back"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "Atari Games (designer Mike Hally)",
+  "artist": "",
+  "publisher": "Atari Games",
+  "published": "1985",
+  "volumes": null,
+  "syn": "Play Luke in a snowspeeder against probe droids and walkers on Hoth, then Han in the Millennium Falcon facing TIE fighters and the asteroid field.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_Empire_Strikes_Back_(1985_video_game)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Developed and published by Atari Games; designer Mike Hally; arcade March 1985.",
+  "doubt": ""
+ },
+ {
+  "t": "Star Wars (Famicom game)",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "Namco",
+  "artist": "",
+  "publisher": "Namco",
+  "published": "1987",
+  "volumes": null,
+  "syn": "A Japan-made, very free take on the first film, as Luke joining the Rebellion: Vader lookalikes shape-shift, and there are planets the film never shows.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(1987_video_game)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Developer and publisher Namco; released in Japan December 4, 1987, for the Family Computer; player controls Luke Skywalker.",
+  "doubt": "Some levels draw on the later two films."
+ },
+ {
+  "t": "Star Wars (NES game)",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "Beam Software with Lucasfilm Games",
+  "artist": "",
+  "publisher": "Victor (Japan); JVC",
+  "published": "1991",
+  "volumes": null,
+  "syn": "A loose platform version of the first film: mainly as Luke, you gather allies on Tatooine, fly the Falcon to the Death Star, free Leia and join the attack.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_(1991_video_game)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Lucasfilm Games and Beam Software (NES); Victor, JVC; released November 1991. Han and Leia can replace Luke.",
+  "doubt": "Game Boy (NMS, Capcom, 1992) and Game Gear/Master System (Tiertex, 1993) versions are treated as ports; the Game Gear one has extra levels."
+ },
+ {
+  "t": "The Empire Strikes Back (NES game)",
+  "lay": "retelling",
+  "of": [
+   "episode-v-the-empire-strikes-back"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "Sculptured Software with Lucasfilm Games",
+  "artist": "",
+  "publisher": "Victor (Japan); JVC",
+  "published": "1992",
+  "volumes": null,
+  "syn": "As Luke only, from the probe droid and wampa cave through Hoth, Yoda's training and Cloud City; you gain Force powers, and the finale departs from the film.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_Empire_Strikes_Back_(1992_video_game)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Lucasfilm Games, Sculptured Software; JVC/Victor; NES 1992; Luke is the only playable character.",
+  "doubt": "Game Boy version (NMS, Capcom, 1993) treated as a port."
+ },
+ {
+  "t": "Super Star Wars",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "LucasArts and Sculptured Software",
+  "artist": "",
+  "publisher": "JVC Musical Industries",
+  "published": "1992",
+  "volumes": null,
+  "syn": "An action retelling of the first film as Luke, Han or Chewbacca, with new set pieces: Luke fights to the top of a Jawa sandcrawler to get the droids.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Super_Star_Wars",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Developers LucasArts and Sculptured Software; publisher JVC; 1992 (SNES).",
+  "doubt": ""
+ },
+ {
+  "t": "Super Star Wars: The Empire Strikes Back",
+  "lay": "retelling",
+  "of": [
+   "episode-v-the-empire-strikes-back"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "Sculptured Software and LucasArts",
+  "artist": "",
+  "publisher": "JVC Musical Industries",
+  "published": "1993",
+  "volumes": null,
+  "syn": "The second Super Nintendo action game, based on the 1980 film: you play Luke, Han and Chewbacca, with stages that include Hoth and Dagobah.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Super_Star_Wars:_The_Empire_Strikes_Back",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Developers Sculptured Software and LucasArts; publisher JVC; North America November 1993.",
+  "doubt": "Page gives no level-by-level plot."
+ },
+ {
+  "t": "Super Star Wars: Return of the Jedi",
+  "lay": "retelling",
+  "of": [
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "LucasArts and Sculptured Software",
+  "artist": "",
+  "publisher": "JVC Musical Industries",
+  "published": "1994",
+  "volumes": null,
+  "syn": "Loosely follows the film with five heroes, including Leia and Wicket, and adds scenes such as Luke battling through the Death Star to reach the Emperor.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Super_Star_Wars:_Return_of_the_Jedi",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Developers LucasArts and Sculptured Software; JVC; North America November 1, 1994.",
+  "doubt": "Game Boy and Game Gear ports (Realtime Associates, THQ, 1995) not listed separately."
+ },
+ {
+  "t": "Star Wars: Attack on the Death Star",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "M.N.M Software",
+  "artist": "",
+  "publisher": "",
+  "published": "1991",
+  "volumes": null,
+  "syn": "A Japanese computer game of the film's final battle: from an X-wing you fight TIE fighters, skim the Death Star's surface and make the trench run.",
+  "audiobook": null,
+  "sources": [
+   "https://gdri.smspower.org/wiki/index.php/Blog:Star_Wars:_Attack_on_the_Death_Star_(X68000)",
+   "https://www.mobygames.com/game/54616",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "GDRI: \"Star Wars: Attack on the Death Star by M.N.M Software\" (X68000). MobyGames: © 1991; X-wing, three stages.",
+  "doubt": "Publisher not named on any opened page. PC-98 conversion was not by M.N.M."
+ },
+ {
+  "t": "Star Wars Arcade",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope",
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "Sega AM3",
+  "artist": "",
+  "publisher": "Sega and LucasArts",
+  "published": "1994",
+  "volumes": null,
+  "syn": "Sega's 3D cockpit shooter mixing the first and third films: in an X-wing or Y-wing you fight through asteroids, hit a Super Star Destroyer and a Death Star.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Arcade",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Developer Sega AM3 R&D; Sega and LucasArts; arcade Japan April 27, 1994.",
+  "doubt": "Borderline retelling (a remix of two battles). The list page says 1993; the article says 1994."
+ },
+ {
+  "t": "Star Wars Trilogy Arcade",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope",
+   "episode-v-the-empire-strikes-back",
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "Sega AM Annex",
+  "artist": "",
+  "publisher": "Sega",
+  "published": "1998",
+  "volumes": null,
+  "syn": "Arcade highlights of all three films: the Death Star trench, Hoth and the Endor speeder bikes, plus lightsaber duels as Luke with Boba Fett and Vader.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Trilogy_Arcade"
+  ],
+  "evidence": "Developed by Sega's AM Annex; published by Sega; Japan November 1998.",
+  "doubt": ""
+ },
+ {
+  "t": "The Phantom Menace (video game)",
+  "lay": "retelling",
+  "of": [
+   "episode-i-the-phantom-menace"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "Big Ape Productions",
+  "artist": "",
+  "publisher": "LucasArts",
+  "published": "1999",
+  "volumes": null,
+  "syn": "Levels follow the film as Obi-Wan, Qui-Gon, Amidala or Panaka, with side missions, extra bosses and a Coruscant errand the film does not show.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace_(video_game)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Developer Big Ape Productions; publisher LucasArts; 1999.",
+  "doubt": ""
+ },
+ {
+  "t": "Episode I: Jedi Power Battles",
+  "lay": "retelling",
+  "of": [
+   "episode-i-the-phantom-menace"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "LucasArts",
+  "artist": "",
+  "publisher": "LucasArts",
+  "published": "2000",
+  "volumes": null,
+  "syn": "A combat platformer loosely tracing the film from the Trade Federation ambush to the Maul duel, played as one of several Jedi, Mace Windu among them.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Episode_I:_Jedi_Power_Battles",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "LucasArts developer/publisher (PlayStation, April 2000); loosely follows The Phantom Menace.",
+  "doubt": "The 2001 Game Boy Advance game of the same name is a different one (HotGen, THQ) without Gallia and Koon. 2025 remaster by Aspyr."
+ },
+ {
+  "t": "Episode I: Obi-Wan's Adventures",
+  "lay": "retelling",
+  "of": [
+   "episode-i-the-phantom-menace"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "HotGen",
+  "artist": "",
+  "publisher": "THQ and LucasArts",
+  "published": "2000",
+  "volumes": null,
+  "syn": "A Game Boy Color version of the film told through Obi-Wan alone, from the Trade Federation's invasion of Naboo and the Queen's rescue onward.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Episode_I:_Obi-Wan%27s_Adventures",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Developer HotGen; publishers THQ and LucasArts; 2000; player is Obi-Wan Kenobi.",
+  "doubt": ""
+ },
+ {
+  "t": "Attack of the Clones (Game Boy Advance game)",
+  "lay": "retelling",
+  "of": [
+   "episode-ii-attack-of-the-clones"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "David A. Palmer Productions",
+  "artist": "",
+  "publisher": "THQ",
+  "published": "2002",
+  "volumes": null,
+  "syn": "Handheld action through key events of the film as Anakin, Obi-Wan or Mace Windu: the Sand People, the hunt for Jango Fett and the battle with Dooku.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones_(video_game)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Developed by David A. Palmer Productions; THQ; May 2002.",
+  "doubt": ""
+ },
+ {
+  "t": "Flight of the Falcon",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope",
+   "episode-v-the-empire-strikes-back",
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "Pocket Studios",
+  "artist": "",
+  "publisher": "THQ",
+  "published": "2003",
+  "volumes": null,
+  "syn": "The original trilogy from the Millennium Falcon's side, with Han and Chewbacca: 14 missions that weave film events with new twists.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Flight_of_the_Falcon",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "Developer Pocket Studios; publisher THQ; 2003; \"14 combat-filled missions interweaving the movie storylines with all new plot twists\".",
+  "doubt": "The list page files it under stand-alone games; 'of' assumes all three films, the article names no film."
+ },
+ {
+  "t": "Star Wars Trilogy: Apprentice of the Force",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope",
+   "episode-v-the-empire-strikes-back",
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "Ubisoft Montreal",
+  "artist": "",
+  "publisher": "Ubisoft",
+  "published": "2004",
+  "volumes": null,
+  "syn": "A side-scrolling Game Boy Advance version of the original trilogy played as Luke throughout, from Tatooine onward, with vehicle stages and boss fights.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Trilogy:_Apprentice_of_the_Force"
+  ],
+  "evidence": "Developer Ubisoft Montreal; publisher Ubisoft; September 2004; follows Luke through the original trilogy.",
+  "doubt": ""
+ },
+ {
+  "t": "Revenge of the Sith (video game)",
+  "lay": "retelling",
+  "of": [
+   "episode-iii-revenge-of-the-sith"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "legends",
+  "author": "The Collective (PS2, Xbox); Ubisoft Montreal (handhelds)",
+  "artist": "",
+  "publisher": "LucasArts; Ubisoft (handhelds)",
+  "published": "2005",
+  "volumes": null,
+  "syn": "You alternate between Anakin and Obi-Wan through the film, with co-op and duel modes; the console version also offers a different ending as a bonus.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith_(video_game)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_video_games"
+  ],
+  "evidence": "The Collective (PS2/Xbox, LucasArts); Ubisoft Montreal handhelds; released May 5, 2005.",
+  "doubt": "The GBA/DS game is a separate 2.5D beat 'em up (GBA adds missions on Dantooine, Muunilinst, Yavin 4); split if wanted. A mobile version also exists."
+ },
+ {
+  "t": "Disney Infinity 3.0: Rise Against the Empire",
+  "lay": "retelling",
+  "of": [
+   "c-anh",
+   "c-esb",
+   "c-rotj"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "canon",
+  "author": "Avalanche Software and partner studios",
+  "artist": "",
+  "publisher": "Disney Interactive Studios",
+  "published": "2015",
+  "volumes": null,
+  "syn": "A toy-figure play set that condenses the original trilogy around Tatooine, Hoth and Endor, moving familiar scenes to new places or other characters.",
+  "audiobook": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Disney_Infinity_3.0",
+   "https://shacknews.com/article/91489/disney-infinity-30-rise-against-the-empire-review-fully-operational"
+  ],
+  "evidence": "Wikipedia: Disney Infinity 3.0, Avalanche Software, Disney Interactive Studios, 2015; Rise Against the Empire based on the original trilogy.",
+  "doubt": "Which partner studio built this play set is not stated. It is part of a toys-to-life game."
+ },
+ {
+  "t": "Disney Infinity 3.0: The Force Awakens",
+  "lay": "retelling",
+  "of": [
+   "c-tfa"
+  ],
+  "form": "Video game",
+  "k": "game",
+  "cont": "canon",
+  "author": "Avalanche Software and partner studios",
+  "artist": "",
+  "publisher": "Disney Interactive Studios",
+  "published": "2015",
+  "volumes": null,
+  "syn": "A play set following the film's outline from Jakku to Takodana and Starkiller Base, chiefly as Finn and Rey; it leaves out major reveals and moments.",
+  "audiobook": null,
+  "sources": [
+   "https://www.starwars.com/news/star-wars-the-force-awakens-play-set-for-disney-infinity-3-0-edition-now-available",
+   "https://nintendoworldreport.com/review/41702",
+   "https://en.wikipedia.org/wiki/Disney_Infinity_3.0"
+  ],
+  "evidence": "StarWars.com, December 18, 2015: Disney Interactive and Lucasfilm launched the play set.",
+  "doubt": "Developer studio for this set not stated. Toys-to-life add-on."
+ }
+]

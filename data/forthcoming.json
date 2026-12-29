@@ -127,7 +127,7 @@
   "due": "2027-05-28",
   "status": "forthcoming",
   "k": "film",
-  "note": "Audit-34. Film directed by Shawn Levy. Wikipedia's book list gives c. 40 ABY, after this archive's last canon era (Rise of the First Order, 28-35 ABY), so it needs a new era: a decision for Alex. AUDIT-35 (2026-12-28): After The Rise of Skywalker; c. 40 ABY per Wikipedia book list.",
+  "note": "Audit-34. Film directed by Shawn Levy. Wikipedia's book list gives c. 40 ABY, after this archive's last canon era (Rise of the First Order, 28-35 ABY), so it needed a new era; Alex agreed and audit-36 added \"New Jedi Order\". AUDIT-35 (2026-12-28): After The Rise of Skywalker; c. 40 ABY per Wikipedia book list. AUDIT-36 (2026-12-29): shown as announced in the New Jedi Order era; on release move it from the era's `soon` list to an entry. Lucasfilm said about five years after Episode IX.",
   "srcs": [
    "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
@@ -143,7 +143,7 @@
   "due": "2027-06-22",
   "status": "forthcoming",
   "k": "novel",
-  "note": "Audit-34. Same era question as the film. AUDIT-35 (2026-12-28): Adapts the film with added scenes; no year stated for the book. Listed as Starfighter: Expanded Novelization / Expanded Edition. Publisher from https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/.",
+  "note": "Audit-34. Same era as the film. AUDIT-35 (2026-12-28): Adapts the film with added scenes; no year stated for the book. Listed as Starfighter: Expanded Novelization / Expanded Edition. Publisher from https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/. AUDIT-36: shown as announced in the New Jedi Order era; on release add it with `of` naming the film.",
   "srcs": [
    "https://vulkk.com/2026/12/22/star-wars-2027-movies-shows-books-comics/",
    "https://www.sweetyhigh.com/read/new-star-wars-announcements-nycc-2026",
@@ -271,7 +271,7 @@
   "status": "forthcoming (announced; no date)",
   "k": "comic",
   "cont": "canon",
-  "note": "Audit-35. Prequel to Starfighter; no year",
+  "note": "Audit-35. Prequel to Starfighter; no year AUDIT-36: era New Jedi Order.",
   "srcs": [
    "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/"
   ]
@@ -284,7 +284,7 @@
   "status": "forthcoming (announced; children's tie-in)",
   "k": "novel",
   "cont": "canon",
-  "note": "Audit-35. Starfighter tie-in; no year. Date for Risk and Reward from youtini.",
+  "note": "Audit-35. Starfighter tie-in; no year. Date for Risk and Reward from youtini. AUDIT-36: era New Jedi Order.",
   "srcs": [
    "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/"
   ]
@@ -297,7 +297,7 @@
   "status": "forthcoming (announced; children's tie-in)",
   "k": "novel",
   "cont": "canon",
-  "note": "Audit-35. Starfighter tie-in; no year. Date for Risk and Reward from youtini.",
+  "note": "Audit-35. Starfighter tie-in; no year. Date for Risk and Reward from youtini. AUDIT-36: era New Jedi Order.",
   "srcs": [
    "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/"
   ]
@@ -310,7 +310,7 @@
   "status": "forthcoming (announced; children's tie-in)",
   "k": "novel",
   "cont": "canon",
-  "note": "Audit-35. Starfighter tie-in; no year. Date for Risk and Reward from youtini.",
+  "note": "Audit-35. Starfighter tie-in; no year. Date for Risk and Reward from youtini. AUDIT-36: era New Jedi Order.",
   "srcs": [
    "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/"
   ]
@@ -323,7 +323,7 @@
   "status": "forthcoming (announced; children's tie-in)",
   "k": "novel",
   "cont": "canon",
-  "note": "Audit-35. Starfighter tie-in; no year. Date for Risk and Reward from youtini.",
+  "note": "Audit-35. Starfighter tie-in; no year. Date for Risk and Reward from youtini. AUDIT-36: era New Jedi Order.",
   "srcs": [
    "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/"
   ]
@@ -334,7 +334,7 @@
   "status": "forthcoming (announced; year of the 7 Sept date not stated, 2027 assumed)",
   "k": "novel",
   "cont": "canon",
-  "note": "Audit-35. ",
+  "note": "Audit-35. AUDIT-36: era New Jedi Order; layer retelling.",
   "srcs": [
    "https://jedi-bibliothek.de/2026/10/nycc-lucasfilm-publishing-panel-2026/"
   ]

@@ -1,0 +1,566 @@
+[
+ {
+  "t": "The Phantom Menace (Scholastic junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "episode-i-the-phantom-menace"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Patricia C. Wrede",
+  "artist": "",
+  "publisher": "Scholastic",
+  "published": "1999",
+  "volumes": null,
+  "syn": "Wrede's shorter retelling of Episode I for young readers, based on Lucas's story and screenplay and released just before the film. A separate book from Terry Brooks's adult novel.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://starwars.archivum.wiki/article/star_wars:_episode_i_the_phantom_menace_(junior_novelization)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://youtini.com/book/star-wars-episode-i-the-phantom-menace-2"
+  ],
+  "evidence": "Patricia C. Wrede; Scholastic; initial release May 3, 1999",
+  "doubt": "No opened page states what it adds or cuts compared with the film."
+ },
+ {
+  "t": "Attack of the Clones (Scholastic junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "episode-ii-attack-of-the-clones"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Patricia C. Wrede",
+  "artist": "",
+  "publisher": "Scholastic",
+  "published": "2002",
+  "volumes": null,
+  "syn": "Wrede's abridged retelling of Episode II for young readers, adapted from the Lucas and Hales screenplay and published before the film opened.",
+  "audiobook": "unabridged (read by Jonathan Davis, 2002) https://starwars.archivum.wiki/article/star_wars_episode_ii:_attack_of_the_clones_(junior_novelization)",
+  "sources": [
+   "https://starwars.archivum.wiki/article/star_wars_episode_ii:_attack_of_the_clones_(junior_novelization)",
+   "https://headhuntersholosuite.fandom.com/wiki/Star_Wars_Episode_II:_Attack_of_the_Clones_(junior_novel)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "Patricia C. Wrede; Scholastic Inc.; released April 23, 2002",
+  "doubt": "No page states differences from the film."
+ },
+ {
+  "t": "Revenge of the Sith (Scholastic junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "episode-iii-revenge-of-the-sith"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Patricia C. Wrede",
+  "artist": "",
+  "publisher": "Scholastic",
+  "published": "2005",
+  "volumes": null,
+  "syn": "Wrede's abridged retelling of Episode III for young readers, covering Anakin's fall to the dark side and the collapse of the Jedi Order. Published ahead of the film.",
+  "audiobook": "unabridged https://starwars.archivum.wiki/article/star_wars:_episode_iii_revenge_of_the_sith_(junior_novelization)",
+  "sources": [
+   "https://starwars.archivum.wiki/article/star_wars:_episode_iii_revenge_of_the_sith_(junior_novelization)",
+   "https://www.thriftbooks.com/w/star-wars-episode-iii---revenge-of-the-sith-junior-novelization_patricia-c-wrede/582999/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "Patricia C. Wrede; Scholastic Inc.; first released May 2005",
+  "doubt": "The audiobook page line gives no narrator or publisher."
+ },
+ {
+  "t": "A New Hope (Scholastic junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Ryder Windham",
+  "artist": "",
+  "publisher": "Scholastic",
+  "published": "2004",
+  "volumes": null,
+  "syn": "Windham's 2004 retelling of Episode IV for young readers, a simplified version following Luke and his friends against Darth Vader and the Empire.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://www.youtini.com/book/star-wars-episode-iv-a-new-hope-2",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.thebookbag.co.uk/reviews/Star_Wars:_A_New_Hope_Junior_Novel_(Star_Wars_Junior_Novel_1)_by_Ryder_Windham"
+  ],
+  "evidence": "Author: Ryder Windham; released October 1, 2004",
+  "doubt": "Publisher Scholastic for this volume is inferred from the matching ESB and ROTJ volumes. Revised canon edition (Egmont, 2017) not listed."
+ },
+ {
+  "t": "The Empire Strikes Back (Scholastic junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "episode-v-the-empire-strikes-back"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Ryder Windham",
+  "artist": "",
+  "publisher": "Scholastic",
+  "published": "2004",
+  "volumes": null,
+  "syn": "Windham's junior retelling of Episode V, following the Rebels after the Death Star's destruction and keeping the film's main characters and key scenes.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://starwars.archivum.wiki/article/star_wars_episode_v:_the_empire_strikes_back_(junior_novelization)",
+   "https://youtini.com/book/star-wars-episode-v-the-empire-strikes-back-2",
+   "https://secure.paperbackswap.com/Star-Wars-Episode-Ryder-Windham/book/0439681243"
+  ],
+  "evidence": "Ryder Windham; Scholastic; originally published October 2004",
+  "doubt": "Revised canon edition (Egmont, 2017) not listed."
+ },
+ {
+  "t": "Return of the Jedi (Scholastic junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Ryder Windham",
+  "artist": "",
+  "publisher": "Scholastic",
+  "published": "2004",
+  "volumes": null,
+  "syn": "Windham's retelling of Episode VI for young readers, based on the screenplay by Lawrence Kasdan and George Lucas; a separate book from James Kahn's adult novel.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi_(junior_novelization)",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "Ryder Windham; Scholastic; first published October 2004",
+  "doubt": "No page states what it adds. Revised canon edition (2017) not listed."
+ },
+ {
+  "t": "Star Wars (special young readers edition)",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Young readers' abridgement",
+  "k": "novel",
+  "cont": "legends",
+  "author": "George Lucas (credit; abridger not named)",
+  "artist": "",
+  "publisher": "Sphere (UK); also a Scholastic edition",
+  "published": "1978",
+  "volumes": null,
+  "syn": "A shortened, simplified text of the Star Wars novelisation for young readers, with colour photographs from the film.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://www.fanthatracks.com/news/vintage-collecting/vintage-vault-sphere-books-the-70s-and-early-80s-home-of-star-wars-novels-in-the-uk/",
+   "https://retrorocket.com.au/other-books-and-games/star-wars-novels-junior-editions-empire-strikes-back-return-of-the-jedi-and-star-wars-as-is-1978-83/",
+   "https://www.ebay.co.uk/itm/383576863329"
+  ],
+  "evidence": "Sphere: 'special young readers edition', simplified and shortened; retrorocket: Sphere/Scholastic 1978",
+  "doubt": "Year rests on seller listings; abridger unknown. Adult novel was ghostwritten by Alan Dean Foster."
+ },
+ {
+  "t": "The Empire Strikes Back (special young reader's edition)",
+  "lay": "retelling",
+  "of": [
+   "episode-v-the-empire-strikes-back"
+  ],
+  "form": "Young readers' abridgement",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Donald F. Glut (abridger not named)",
+  "artist": "",
+  "publisher": "Sphere (UK)",
+  "published": "1980",
+  "volumes": null,
+  "syn": "Sphere's simplified young readers' version of Donald F. Glut's Empire Strikes Back novelisation, issued with eight pages of colour pictures.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://www.fanthatracks.com/news/vintage-collecting/vintage-vault-sphere-books-the-70s-and-early-80s-home-of-star-wars-novels-in-the-uk/",
+   "https://retrorocket.com.au/other-books-and-games/star-wars-novels-junior-editions-empire-strikes-back-return-of-the-jedi-and-star-wars-as-is-1978-83/",
+   "https://www.amazon.co.uk/Vintage-Strikes-Special-Fabulous-Pictures/dp/B00W3O5VAK",
+   "https://www.amazon.com/Empire-Strikes-Back-Young-Readers/dp/0722156502"
+  ],
+  "evidence": "Donald F Glut; Special Young Readers Edition; 1980; 8 pages of colour pictures",
+  "doubt": "Abridger unknown."
+ },
+ {
+  "t": "Return of the Jedi (junior novel)",
+  "lay": "retelling",
+  "of": [
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Young readers' abridgement",
+  "k": "novel",
+  "cont": "legends",
+  "author": "James Kahn (credit; abridger not named)",
+  "artist": "",
+  "publisher": "Futura",
+  "published": "1983",
+  "volumes": null,
+  "syn": "The UK junior edition of James Kahn's Return of the Jedi novelisation, abridged for young readers and illustrated with pictures from the film.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://www.abebooks.co.uk/9780708824245/RETURN-JEDI-JUNIOR-NOVEL-James-0708824242/plp",
+   "https://retrorocket.com.au/other-books-and-games/star-wars-novels-junior-editions-empire-strikes-back-return-of-the-jedi-and-star-wars-as-is-1978-83/"
+  ],
+  "evidence": "Junior Novel (Return of the Jedi), James Kahn, Futura Publications, 1983",
+  "doubt": "Abridger unknown. US young-reader abridgement of the adult novel not found."
+ },
+ {
+  "t": "Star Wars (Step-Up Movie Adventures)",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Young readers' adaptation",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Larry Weinberg",
+  "artist": "",
+  "publisher": "Random House",
+  "published": "1985",
+  "volumes": null,
+  "syn": "Random House's 72-page Step-Up adaptation of the first film, rewritten by Larry Weinberg as an easier chapter book for children of about 7 to 10.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://jedi-bibliothek.de/?p=105998",
+   "https://www.thriftbooks.com/w/the-empire-strikes-back-classic-star-wars_larry-weinberg/656922/"
+  ],
+  "evidence": "Larry Weinberg; Random House; 72 pages; released April 12, 1985",
+  "doubt": "Age range is the one given for the series' 2004 reissues."
+ },
+ {
+  "t": "The Empire Strikes Back (Step-Up Movie Adventures)",
+  "lay": "retelling",
+  "of": [
+   "episode-v-the-empire-strikes-back"
+  ],
+  "form": "Young readers' adaptation",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Larry Weinberg",
+  "artist": "",
+  "publisher": "Random House",
+  "published": "1985",
+  "volumes": null,
+  "syn": "Larry Weinberg's short Step-Up chapter-book version of Episode V, 72 pages for readers of about 7 to 10, running from Hoth to the confrontation with Vader.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://youtini.com/media/classic-star-wars-the-empire-strikes-back-random-house",
+   "https://paperbackswap.com/Empire-Strikes-Back-Larry-Weinberg/book/0394868684",
+   "https://www.thriftbooks.com/w/the-empire-strikes-back-classic-star-wars_larry-weinberg/656922/"
+  ],
+  "evidence": "Larry Weinberg; Random House; first released in 1985, re-released 1995",
+  "doubt": "1985 rests on youtini alone."
+ },
+ {
+  "t": "Return of the Jedi (Step-Up Movie Adventures)",
+  "lay": "retelling",
+  "of": [
+   "episode-vi-return-of-the-jedi"
+  ],
+  "form": "Young readers' adaptation",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Elizabeth Levy",
+  "artist": "",
+  "publisher": "Random House",
+  "published": "1983",
+  "volumes": null,
+  "syn": "Elizabeth Levy's Step-Up adaptation of Episode VI, a short chapter book for children of about 7 to 10, reissued by Random House in 1995 and 2004.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://openlibrary.org/works/OL114105W",
+   "https://www.thriftbooks.com/w/return-of-the-jedi-step-up-movie-adventures_elizabeth-levy/711824",
+   "https://starwars.fandom.com/wiki/Classic_Star_Wars:_Return_of_the_Jedi_(Random_House)"
+  ],
+  "evidence": "Star Wars: Return of the Jedi: Step-up Movie Adventure, Elizabeth Levy, 1983, Random House",
+  "doubt": ""
+ },
+ {
+  "t": "Episode I Journal: Anakin Skywalker",
+  "lay": "retelling",
+  "of": [
+   "episode-i-the-phantom-menace"
+  ],
+  "form": "Film journal",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Todd Strasser",
+  "artist": "",
+  "publisher": "Scholastic",
+  "published": "1999",
+  "volumes": null,
+  "syn": "The Phantom Menace told by Anakin as a journal, with some moments from before and beside the film, including how he first heard of the Sith.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Episode_I_Journal",
+   "https://www.theforce.net/books/reviews/ep1journal-anakin.asp"
+  ],
+  "evidence": "Anakin Skywalker, Todd Strasser, Scholastic, 1999",
+  "doubt": ""
+ },
+ {
+  "t": "Episode I Journal: Queen Amidala",
+  "lay": "retelling",
+  "of": [
+   "episode-i-the-phantom-menace"
+  ],
+  "form": "Film journal",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Jude Watson",
+  "artist": "",
+  "publisher": "Scholastic",
+  "published": "1999",
+  "volumes": null,
+  "syn": "Padmé's private journal of Episode I: her background and fears, the strain of ruling while young, her time as a decoy handmaiden and her worry for Anakin.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Episode_I_Journal",
+   "https://www.theforce.net/books/reviews/ep1journal-amidala.asp"
+  ],
+  "evidence": "Queen Amidala, Jude Watson, Scholastic, 1999",
+  "doubt": ""
+ },
+ {
+  "t": "Episode I Journal: Darth Maul",
+  "lay": "retelling",
+  "of": [
+   "episode-i-the-phantom-menace"
+  ],
+  "form": "Film journal",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Jude Watson",
+  "artist": "",
+  "publisher": "Scholastic",
+  "published": "2000",
+  "volumes": null,
+  "syn": "Maul's own journal: his childhood training under Sidious, then the events of The Phantom Menace from his side, including his hunt on Tatooine.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Episode_I_Journal",
+   "https://theforce.net/books/reviews/ep1journal-maul.asp"
+  ],
+  "evidence": "Darth Maul, Jude Watson, Scholastic, 2000",
+  "doubt": "A good part is backstory rather than retelling."
+ },
+ {
+  "t": "Star Wars Journal: Captive to Evil",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Film journal",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Jude Watson",
+  "artist": "",
+  "publisher": "Scholastic",
+  "published": "1998",
+  "volumes": null,
+  "syn": "A New Hope from Princess Leia's side, written as data-pad entries made just after the film, recalling her capture, rescue and feelings about Han and Luke.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Journal",
+   "https://youtini.com/book/star-wars-journal-captive-to-evil"
+  ],
+  "evidence": "Captive to Evil, Jude Watson, Scholastic Press, 1998",
+  "doubt": ""
+ },
+ {
+  "t": "Star Wars Journal: Hero for Hire",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Film journal",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Donna Tauscher",
+  "artist": "",
+  "publisher": "Scholastic",
+  "published": "1998",
+  "volumes": null,
+  "syn": "A New Hope seen through Han Solo's eyes, one of three Scholastic journals that each give the film to a different narrator. It runs 112 pages.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Journal",
+   "https://starwars.archivum.wiki/article/star_wars_journal:_hero_for_hire"
+  ],
+  "evidence": "Hero for Hire, Donna Tauscher, Scholastic, July 1998",
+  "doubt": "Sources conflict on the frame: archivum says Han tells his story to a monk while held at Jabba's palace and recounts ordeals there; Wikipedia says it retells A New Hope. Check before relying on the retelling link."
+ },
+ {
+  "t": "Star Wars Journal: The Fight for Justice",
+  "lay": "retelling",
+  "of": [
+   "episode-iv-a-new-hope"
+  ],
+  "form": "Film journal",
+  "k": "novel",
+  "cont": "legends",
+  "author": "John Peel",
+  "artist": "",
+  "publisher": "Scholastic",
+  "published": "1998",
+  "volumes": null,
+  "syn": "A New Hope as Luke Skywalker's journal, covering the stretch of the film that leads up to the battle against the first Death Star.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Star_Wars_Journal",
+   "https://www.bookshare.org/browse/book/10876"
+  ],
+  "evidence": "The Fight for Justice, John Peel, Scholastic Press, 1998",
+  "doubt": ""
+ },
+ {
+  "t": "The Clone Wars (junior novelization)",
+  "lay": "retelling",
+  "of": [
+   "c-clone-wars-film"
+  ],
+  "form": "Junior novelization",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Tracey West",
+  "artist": "",
+  "publisher": "Grosset & Dunlap",
+  "published": "2008",
+  "volumes": null,
+  "syn": "Tracey West's young readers' version of the animated film: Anakin and Obi-Wan set out to rescue Jabba's kidnapped son. Separate from Karen Traviss's adult novel.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://starwars.archivum.wiki/article/star_wars:_the_clone_wars_(junior_novelization)",
+   "https://youtini.com/book/star-wars-the-clone-wars-junior-novel",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "Tracey West; Grosset & Dunlap; July 26, 2008",
+  "doubt": "Catalogue has only the canon id for the film; the book predates April 2014."
+ },
+ {
+  "t": "The Clone Wars: Grievous Attacks!",
+  "lay": "retelling",
+  "of": [
+   "c-clone-wars-tv"
+  ],
+  "form": "Episode junior novel",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Veronica Wasserman, Tracey West, Rob Valois",
+  "artist": "",
+  "publisher": "Grosset & Dunlap",
+  "published": "2009",
+  "volumes": null,
+  "syn": "A 160-page junior novel retelling series episodes: Rookies, Downfall of a Droid, Duel of the Droids and Lair of Grievous, split among three writers.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://starwars.archivum.wiki/article/the_clone_wars:_grievous_attacks!",
+   "https://www.thriftbooks.com/series/star-wars-the-clone-wars-junior-novel/50973/"
+  ],
+  "evidence": "Wasserman, West, Valois; Grosset & Dunlap; February 5, 2009",
+  "doubt": ""
+ },
+ {
+  "t": "The Clone Wars: Bounty Hunter: Boba Fett",
+  "lay": "retelling",
+  "of": [
+   "c-clone-wars-tv"
+  ],
+  "form": "Episode junior novel",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Jason Fry",
+  "artist": "Wayne Lo",
+  "publisher": "Grosset & Dunlap",
+  "published": "2010",
+  "volumes": null,
+  "syn": "Fry's junior novel of the Season Two Boba Fett episodes Death Trap, R2 Come Home and Lethal Trackdown, with illustrations by Wayne Lo.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://starwars.fandom.com/wiki/The_Clone_Wars:_Bounty_Hunter:_Boba_Fett",
+   "https://www.thriftbooks.com/series/star-wars-the-clone-wars-junior-novel/50973/"
+  ],
+  "evidence": "Jason Fry; Grosset & Dunlap; May 13, 2010",
+  "doubt": ""
+ },
+ {
+  "t": "The Clone Wars: Defenders of the Republic",
+  "lay": "retelling",
+  "of": [
+   "c-clone-wars-tv"
+  ],
+  "form": "Episode junior novel",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Rob Valois",
+  "artist": "",
+  "publisher": "Grosset & Dunlap",
+  "published": "2010",
+  "volumes": null,
+  "syn": "Follows the clones of Domino Squad from cadets on Kamino to posting on the Rishi moon and beyond, retelling three episodes from Seasons One and Three.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://youtini.com/media/the-clone-wars-defenders-of-the-republic",
+   "https://discovery.roundrocktexas.gov/Record/143033"
+  ],
+  "evidence": "Rob Valois; Grosset & Dunlap; 2010",
+  "doubt": ""
+ },
+ {
+  "t": "The Clone Wars: Warriors of the Deep",
+  "lay": "retelling",
+  "of": [
+   "c-clone-wars-tv"
+  ],
+  "form": "Episode junior novel",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Rob Valois",
+  "artist": "",
+  "publisher": "Grosset & Dunlap",
+  "published": "2011",
+  "volumes": null,
+  "syn": "Valois's junior novel of the Season Four opening arc (Water War, Gungan Attack, Prisoners): Anakin helps Prince Lee-Char as war reaches underwater Mon Cala.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://youtini.com/book/the-clone-wars-warriors-of-the-deep",
+   "https://www.biblio.com/9780448457277",
+   "https://discovery.roundrocktexas.gov/Record/137920"
+  ],
+  "evidence": "Rob Valois; Grosset & Dunlap, New York; October 27, 2011",
+  "doubt": ""
+ },
+ {
+  "t": "The Clone Wars: Darth Maul: Shadow Conspiracy",
+  "lay": "retelling",
+  "of": [
+   "c-clone-wars-tv"
+  ],
+  "form": "Episode junior novel",
+  "k": "novel",
+  "cont": "legends",
+  "author": "Jason Fry",
+  "artist": "",
+  "publisher": "Scholastic",
+  "published": "2013",
+  "volumes": null,
+  "syn": "Novelizes Maul's return and his building of a criminal alliance to draw out Obi-Wan, adding characters' thoughts, new scenes and Maul's training on Mustafar.",
+  "audiobook": "not checked",
+  "sources": [
+   "https://starwars.com/news/shining-a-light-on-shadow-conspiracy",
+   "https://youtini.com/book/darth-maul-shadow-conspiracy"
+  ],
+  "evidence": "Jason Fry; Scholastic; starwars.com article of February 4, 2013; youtini: January 1, 2013",
+  "doubt": "Episode coverage differs: youtini lists S5 episodes 1, 14, 15, 16; starwars.com also mentions the end of Season Four."
+ }
+]

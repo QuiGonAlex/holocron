@@ -192,6 +192,22 @@ window.SWDATA = {
        "qid": "freedonnadd"
       },
       {
+       "id": "tales-of-the-jedi-audio-drama",
+       "y": "4000–3998 BBY",
+       "t": "Tales of the Jedi (audio drama)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Full-cast adaptation of the Old Republic comics Knights of the Old Republic and The Freedon Nadd Uprising, both written by Tom Veitch.",
+       "n": "Time Warner AudioBooks (1995), 2 cassettes, by John Whitman",
+       "lay": "retelling",
+       "of": [
+        "tales-knights-of-the-old-republic",
+        "the-freedon-nadd-uprising"
+       ],
+       "form": "Audio drama",
+       "asrc": "https://starwars.archivum.wiki/article/tales_of_the_jedi_(audio"
+      },
+      {
        "id": "dark-lords-of-the-sith",
        "y": "3,997 BBY",
        "t": "Dark Lords of the Sith",
@@ -200,6 +216,21 @@ window.SWDATA = {
        "audio": "na",
        "syn": "The Krath cult ambushes a gathering of Jedi, killing Ulic Qel-Droma's master; bent on revenge, Ulic is seduced by the dark side, while Exar Kun falls under the sway of the dead Sith Freedon Nadd's spirit.",
        "qid": "darklords"
+      },
+      {
+       "id": "tales-of-the-jedi-dark-lords-of-the-sith",
+       "y": "3,997 BBY",
+       "t": "Tales of the Jedi: Dark Lords of the Sith (audio drama)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The follow-up drama, with Ulic Qel-Droma, Nomi Sunrider and young Jedi fighting for the Old Republic as the Sith grow stronger. Nomi has a new actress.",
+       "n": "Time Warner AudioBooks (1995 or 1997; sources differ), by John Whitman",
+       "lay": "retelling",
+       "of": [
+        "dark-lords-of-the-sith"
+       ],
+       "form": "Audio drama",
+       "asrc": "https://www.abebooks.com/9781570422980/Star-Wars-Tales-Jedi-Dark-1570422982/plp"
       },
       {
        "id": "the-sith-war",
@@ -1243,7 +1274,11 @@ window.SWDATA = {
        "syn": "Terry Brooks’ expansion of the film, with Anakin’s podracing life on Tatooine given real weight.",
        "series": "Film novelizations",
        "qid": "tpmnov",
-       "asrc": "https://www.penguinrandomhouse.com/books/19022/the-phantom-menace-star-wars-episode-i-by-terry-brooks/"
+       "asrc": "https://www.penguinrandomhouse.com/books/19022/the-phantom-menace-star-wars-episode-i-by-terry-brooks/",
+       "of": [
+        "episode-i-the-phantom-menace"
+       ],
+       "form": "Novelization"
       },
       {
        "id": "bounty-hunter-game",
@@ -1388,6 +1423,209 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Eight vignettes about the podracers who contest the Boonta Eve Classic seen in The Phantom Menace.",
        "n": "StarWars.com web comic (2000), by Ryder Windham and Ken Steacy"
+      },
+      {
+       "id": "the-phantom-menace-scholastic-junior-nov",
+       "y": "32 BBY",
+       "t": "The Phantom Menace (Scholastic junior novelization)",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Wrede's shorter retelling of Episode I for young readers, based on Lucas's story and screenplay and released just before the film. A separate book from Terry Brooks's adult novel.",
+       "n": "Scholastic (1999), by Patricia C. Wrede",
+       "lay": "retelling",
+       "of": [
+        "episode-i-the-phantom-menace"
+       ],
+       "form": "Junior novelization"
+      },
+      {
+       "id": "episode-i-journal-anakin-skywalker",
+       "y": "32 BBY",
+       "t": "Episode I Journal: Anakin Skywalker",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "The Phantom Menace told by Anakin as a journal, with some moments from before and beside the film, including how he first heard of the Sith.",
+       "series": "Episode I Journals",
+       "n": "Scholastic (1999), by Todd Strasser",
+       "lay": "retelling",
+       "of": [
+        "episode-i-the-phantom-menace"
+       ],
+       "form": "Film journal"
+      },
+      {
+       "id": "episode-i-journal-queen-amidala",
+       "y": "32 BBY",
+       "t": "Episode I Journal: Queen Amidala",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Padmé's private journal of Episode I: her background and fears, the strain of ruling while young, her time as a decoy handmaiden and her worry for Anakin.",
+       "series": "Episode I Journals",
+       "n": "Scholastic (1999), by Jude Watson",
+       "lay": "retelling",
+       "of": [
+        "episode-i-the-phantom-menace"
+       ],
+       "form": "Film journal"
+      },
+      {
+       "id": "the-phantom-menace-comic-adaptation",
+       "y": "32 BBY",
+       "t": "The Phantom Menace (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Dark Horse's four-issue version of Episode I, with small departures from the screen: some lines differ, Sebulba speaks Basic and his fate in the podrace looks harsher.",
+       "n": "Dark Horse (1999), 4 issues, by Henry Gilroy, art by Rodolfo Damaggio, Al Williamson",
+       "lay": "retelling",
+       "of": [
+        "episode-i-the-phantom-menace"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "episode-i-adventures-obi-wan-kenobi",
+       "y": "32 BBY",
+       "t": "Episode I Adventures: Obi-Wan Kenobi",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A one-shot that goes back over much of Episode I as Obi-Wan describes it to Yoda, adding some new scenes along the way.",
+       "n": "Dark Horse (1999), by Henry Gilroy, art by Martin Egeland, Howard M. Shum",
+       "lay": "retelling",
+       "of": [
+        "episode-i-the-phantom-menace"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "episode-i-the-phantom-menace-read-along-",
+       "y": "32 BBY",
+       "t": "Episode I: The Phantom Menace Read-Along Book and CD",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A 1999 read-along of the first prequel as a book with an audio CD; one listed edition was packaged with Micro Machines toys.",
+       "n": "Book with audio CD (1999); no page read credits a writer",
+       "lay": "retelling",
+       "of": [
+        "episode-i-the-phantom-menace"
+       ],
+       "form": "Read-along book and CD",
+       "asrc": "https://goodreads.com/book/show/12016696"
+      },
+      {
+       "id": "the-phantom-menace-video-game",
+       "y": "32 BBY",
+       "t": "The Phantom Menace (video game)",
+       "k": "game",
+       "audio": "na",
+       "syn": "Levels follow the film as Obi-Wan, Qui-Gon, Amidala or Panaka, with side missions, extra bosses and a Coruscant errand the film does not show.",
+       "n": "LucasArts (1999), developed by Big Ape Productions",
+       "lay": "retelling",
+       "of": [
+        "episode-i-the-phantom-menace"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "the-phantom-menace-manga-adaptation",
+       "y": "32 BBY",
+       "t": "The Phantom Menace (manga adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Kia Asamiya's two-volume manga version of Episode I, made in Japan and later published in English by Dark Horse with the pages mirrored to read left to right.",
+       "n": "Shogakukan in Japan, Dark Horse in English (1999–2000), 2 volumes, by Kia Asamiya",
+       "lay": "retelling",
+       "of": [
+        "episode-i-the-phantom-menace"
+       ],
+       "form": "Manga adaptation"
+      },
+      {
+       "id": "episode-i-journal-darth-maul",
+       "y": "32 BBY",
+       "t": "Episode I Journal: Darth Maul",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Maul's own journal: his childhood training under Sidious, then the events of The Phantom Menace from his side, including his hunt on Tatooine.",
+       "series": "Episode I Journals",
+       "n": "Scholastic (2000), by Jude Watson",
+       "lay": "retelling",
+       "of": [
+        "episode-i-the-phantom-menace"
+       ],
+       "form": "Film journal"
+      },
+      {
+       "id": "episode-i-jedi-power-battles",
+       "y": "32 BBY",
+       "t": "Episode I: Jedi Power Battles",
+       "k": "game",
+       "audio": "na",
+       "syn": "A combat platformer loosely tracing the film from the Trade Federation ambush to the Maul duel, played as one of several Jedi, Mace Windu among them.",
+       "n": "LucasArts (2000)",
+       "lay": "retelling",
+       "of": [
+        "episode-i-the-phantom-menace"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "episode-i-obi-wan-s-adventures",
+       "y": "32 BBY",
+       "t": "Episode I: Obi-Wan's Adventures",
+       "k": "game",
+       "audio": "na",
+       "syn": "A Game Boy Color version of the film told through Obi-Wan alone, from the Trade Federation's invasion of Naboo and the Queen's rescue onward.",
+       "n": "THQ and LucasArts (2000), developed by HotGen",
+       "lay": "retelling",
+       "of": [
+        "episode-i-the-phantom-menace"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "the-phantom-menace-photo-comic",
+       "y": "32 BBY",
+       "t": "The Phantom Menace (photo comic)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A small manga-sized book that tells Episode I in comic layout using only frames from the film, as the Jedi come upon young Anakin and confront Darth Maul.",
+       "series": "Film photo comics",
+       "n": "Tokyopop in Europe (2005); reissued by Dark Horse in 2007",
+       "lay": "retelling",
+       "of": [
+        "episode-i-the-phantom-menace"
+       ],
+       "form": "Photo comic"
+      },
+      {
+       "id": "episode-i-anakin-skywalker",
+       "y": "32 BBY",
+       "t": "Episode I: Anakin Skywalker",
+       "k": "comic",
+       "audio": "na",
+       "syn": "In the days The Phantom Menace spends on Tatooine, young Anakin runs errands through Mos Espa for his mother and for Watto, and crosses paths with the podracers he will soon face.",
+       "series": "Episode I one-shots",
+       "n": "Dark Horse (1999), by Timothy Truman, art by Steve Crespo"
+      },
+      {
+       "id": "episode-i-queen-amidala",
+       "y": "32 BBY",
+       "t": "Episode I: Queen Amidala",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Just before the podrace, Padmé wanders Mos Espa alone and runs into Jar Jar, who is fleeing slavers. She goes along to keep him from being caught.",
+       "series": "Episode I one-shots",
+       "n": "Dark Horse (1999), by Mark Schultz, art by Galen Showman and P. Craig Russell"
+      },
+      {
+       "id": "episode-i-qui-gon-jinn",
+       "y": "32 BBY",
+       "t": "Episode I: Qui-Gon Jinn",
+       "k": "comic",
+       "audio": "na",
+       "syn": "After the Boonta Eve podrace, Qui-Gon settles Anakin's freedom with Watto, who turns out to have a more devious side, while Sebulba comes by a new podracer.",
+       "series": "Episode I one-shots",
+       "n": "Dark Horse (1999), by Ryder Windham, art by Robert Teranishi"
       },
       {
        "id": "republic-twilight",
@@ -1831,7 +2069,11 @@ window.SWDATA = {
        "syn": "R. A. Salvatore’s telling, which gives Shmi’s death and Anakin’s vengeance their full horror.",
        "series": "Film novelizations",
        "qid": "aotcnov",
-       "asrc": "https://www.penguinrandomhouse.com/books/160114/attack-of-the-clones-star-wars-episode-ii-by-r-a-salvatore/"
+       "asrc": "https://www.penguinrandomhouse.com/books/160114/attack-of-the-clones-star-wars-episode-ii-by-r-a-salvatore/",
+       "of": [
+        "episode-ii-attack-of-the-clones"
+       ],
+       "form": "Novelization"
       },
       {
        "id": "jedi-starfighter-game",
@@ -2035,7 +2277,11 @@ window.SWDATA = {
        "audio": "orig",
        "syn": "Jabba the Hutt's young son has been kidnapped. Anakin Skywalker, his new Padawan Ahsoka and Obi-Wan Kenobi must find him while Count Dooku sets a trap around the rescue.",
        "n": "Film novelization by Karen Traviss (Del Rey, 2008)",
-       "asrc": "https://www.audible.com/pd/Star-Wars-The-Clone-Wars-Audiobook/B002V8L8L4"
+       "asrc": "https://www.audible.com/pd/Star-Wars-The-Clone-Wars-Audiobook/B002V8L8L4",
+       "of": [
+        "c-clone-wars-film"
+       ],
+       "form": "Novelization"
       },
       {
        "id": "the-hive",
@@ -2199,6 +2445,78 @@ window.SWDATA = {
        "audio": "unverified",
        "syn": "As Shaak Ti’s Padawan, the reader must rescue Chancellor Palpatine and unmask a plot, on a trail from Coruscant’s underlevels to Jabba’s palace.",
        "n": "The Clone Wars gamebook (UK, 2010), by Jonathan Green"
+      },
+      {
+       "id": "the-clone-wars-junior-novelization",
+       "y": "22 BBY",
+       "t": "The Clone Wars (junior novelization)",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Tracey West's young readers' version of the animated film: Anakin and Obi-Wan set out to rescue Jabba's kidnapped son. Separate from Karen Traviss's adult novel.",
+       "n": "Grosset & Dunlap (2008), by Tracey West",
+       "lay": "retelling",
+       "of": [
+        "c-clone-wars-film"
+       ],
+       "form": "Junior novelization"
+      },
+      {
+       "id": "attack-of-the-clones-scholastic-junior-n",
+       "y": "22 BBY",
+       "t": "Attack of the Clones (Scholastic junior novelization)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Wrede's abridged retelling of Episode II for young readers, adapted from the Lucas and Hales screenplay and published before the film opened.",
+       "n": "Scholastic (2002), by Patricia C. Wrede",
+       "lay": "retelling",
+       "of": [
+        "episode-ii-attack-of-the-clones"
+       ],
+       "form": "Junior novelization",
+       "asrc": "https://starwars.archivum.wiki/article/star_wars_episode_ii:_attack_of_the_clones_(junior_novelization"
+      },
+      {
+       "id": "attack-of-the-clones-comic-adaptation",
+       "y": "22 BBY",
+       "t": "Attack of the Clones (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Dark Horse's version of Episode II, adapted from the screenplay, with some extended dialogue such as more talk between Obi-Wan and Jocasta Nu about Count Dooku.",
+       "n": "Dark Horse (2002), 4 issues, by Henry Gilroy, art by Jan Duursema, Ray Kryssing",
+       "lay": "retelling",
+       "of": [
+        "episode-ii-attack-of-the-clones"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "attack-of-the-clones-game-boy-advance-ga",
+       "y": "22 BBY",
+       "t": "Attack of the Clones (Game Boy Advance game)",
+       "k": "game",
+       "audio": "na",
+       "syn": "Handheld action through key events of the film as Anakin, Obi-Wan or Mace Windu: the Sand People, the hunt for Jango Fett and the battle with Dooku.",
+       "n": "THQ (2002), developed by David A. Palmer Productions",
+       "lay": "retelling",
+       "of": [
+        "episode-ii-attack-of-the-clones"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "attack-of-the-clones-photo-comic",
+       "y": "22 BBY",
+       "t": "Attack of the Clones (photo comic)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Episode II retold as a pocket comic built from still frames of the film, with no newly drawn art.",
+       "series": "Film photo comics",
+       "n": "Tokyopop in Europe (2005); reissued by Dark Horse in 2007",
+       "lay": "retelling",
+       "of": [
+        "episode-ii-attack-of-the-clones"
+       ],
+       "form": "Photo comic"
       },
       {
        "id": "shatterpoint",
@@ -2595,7 +2913,11 @@ window.SWDATA = {
        "syn": "Matthew Stover’s adaptation, widely held the finest Star Wars novel, deepens the film — Palpatine’s slow seduction of Anakin, the Temple massacre shown outright, Yoda’s communion with Qui-Gon’s spirit.",
        "series": "Film novelizations",
        "qid": "rotsnov",
-       "asrc": "https://www.penguinrandomhouse.com/books/174348/star-wars-revenge-of-the-sith-episode-iii-deluxe-edition-by-matthew-stover/"
+       "asrc": "https://www.penguinrandomhouse.com/books/174348/star-wars-revenge-of-the-sith-episode-iii-deluxe-edition-by-matthew-stover/",
+       "of": [
+        "episode-iii-revenge-of-the-sith"
+       ],
+       "form": "Novelization"
       },
       {
        "id": "republic-commando-order-66",
@@ -2911,6 +3233,153 @@ window.SWDATA = {
        "n": "Dark Horse miniseries #1–5 (2013), by Mick Harrison (Randy Stradley)"
       },
       {
+       "id": "the-clone-wars-grievous-attacks",
+       "y": "22–19 BBY",
+       "t": "The Clone Wars: Grievous Attacks!",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "A 160-page junior novel retelling series episodes: Rookies, Downfall of a Droid, Duel of the Droids and Lair of Grievous, split among three writers.",
+       "series": "The Clone Wars junior novels",
+       "n": "Grosset & Dunlap (2009), by Veronica Wasserman, Tracey West, Rob Valois",
+       "lay": "retelling",
+       "of": [
+        "c-clone-wars-tv"
+       ],
+       "form": "Junior novelization"
+      },
+      {
+       "id": "the-clone-wars-bounty-hunter-boba-fett",
+       "y": "22–19 BBY",
+       "t": "The Clone Wars: Bounty Hunter: Boba Fett",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Fry's junior novel of the Season Two Boba Fett episodes Death Trap, R2 Come Home and Lethal Trackdown, with illustrations by Wayne Lo.",
+       "series": "The Clone Wars junior novels",
+       "n": "Grosset & Dunlap (2010), by Jason Fry, art by Wayne Lo",
+       "lay": "retelling",
+       "of": [
+        "c-clone-wars-tv"
+       ],
+       "form": "Junior novelization"
+      },
+      {
+       "id": "the-clone-wars-defenders-of-the-republic",
+       "y": "22–19 BBY",
+       "t": "The Clone Wars: Defenders of the Republic",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Follows the clones of Domino Squad from cadets on Kamino to posting on the Rishi moon and beyond, retelling three episodes from Seasons One and Three.",
+       "series": "The Clone Wars junior novels",
+       "n": "Grosset & Dunlap (2010), by Rob Valois",
+       "lay": "retelling",
+       "of": [
+        "c-clone-wars-tv"
+       ],
+       "form": "Junior novelization"
+      },
+      {
+       "id": "the-clone-wars-warriors-of-the-deep",
+       "y": "22–19 BBY",
+       "t": "The Clone Wars: Warriors of the Deep",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Valois's junior novel of the Season Four opening arc (Water War, Gungan Attack, Prisoners): Anakin helps Prince Lee-Char as war reaches underwater Mon Cala.",
+       "series": "The Clone Wars junior novels",
+       "n": "Grosset & Dunlap (2011), by Rob Valois",
+       "lay": "retelling",
+       "of": [
+        "c-clone-wars-tv"
+       ],
+       "form": "Junior novelization"
+      },
+      {
+       "id": "the-clone-wars-darth-maul-shadow-conspir",
+       "y": "22–19 BBY",
+       "t": "The Clone Wars: Darth Maul: Shadow Conspiracy",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Novelizes Maul's return and his building of a criminal alliance to draw out Obi-Wan, adding characters' thoughts, new scenes and Maul's training on Mustafar.",
+       "series": "The Clone Wars junior novels",
+       "n": "Scholastic (2013), by Jason Fry",
+       "lay": "retelling",
+       "of": [
+        "c-clone-wars-tv"
+       ],
+       "form": "Junior novelization"
+      },
+      {
+       "id": "clone-wars-photo-comic",
+       "y": "22–19 BBY",
+       "t": "Clone Wars (photo comic)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Frames from the 2003 animated shorts arranged as a pocket comic, covering the whole first season and the opening episode of the second.",
+       "n": "Tokyopop (2005), later Dark Horse, from the shorts by Genndy Tartakovsky and others",
+       "lay": "retelling",
+       "of": [
+        "clone-wars-2003-micro-series"
+       ],
+       "form": "Photo comic"
+      },
+      {
+       "id": "revenge-of-the-sith-scholastic-junior-no",
+       "y": "19 BBY",
+       "t": "Revenge of the Sith (Scholastic junior novelization)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Wrede's abridged retelling of Episode III for young readers, covering Anakin's fall to the dark side and the collapse of the Jedi Order. Published ahead of the film.",
+       "n": "Scholastic (2005), by Patricia C. Wrede",
+       "lay": "retelling",
+       "of": [
+        "episode-iii-revenge-of-the-sith"
+       ],
+       "form": "Junior novelization",
+       "asrc": "https://starwars.archivum.wiki/article/star_wars:_episode_iii_revenge_of_the_sith_(junior_novelization"
+      },
+      {
+       "id": "revenge-of-the-sith-comic-adaptation",
+       "y": "19 BBY",
+       "t": "Revenge of the Sith (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "The Dark Horse version of Episode III, which adds a few touches to the screen story, among them a scene where Qui-Gon speaks with Yoda.",
+       "n": "Dark Horse (2005), 4 issues, by Miles Lane, art by Doug Wheatley",
+       "lay": "retelling",
+       "of": [
+        "episode-iii-revenge-of-the-sith"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "revenge-of-the-sith-photo-comic",
+       "y": "19 BBY",
+       "t": "Revenge of the Sith (photo comic)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Episode III laid out as a manga-sized comic assembled from images taken from the film itself.",
+       "series": "Film photo comics",
+       "n": "Tokyopop in Europe (2005); reissued by Dark Horse in 2007",
+       "lay": "retelling",
+       "of": [
+        "episode-iii-revenge-of-the-sith"
+       ],
+       "form": "Photo comic"
+      },
+      {
+       "id": "revenge-of-the-sith-video-game",
+       "y": "19 BBY",
+       "t": "Revenge of the Sith (video game)",
+       "k": "game",
+       "audio": "na",
+       "syn": "You alternate between Anakin and Obi-Wan through the film, with co-op and duel modes; the console version also offers a different ending as a bonus.",
+       "n": "LucasArts (2005), developed by The Collective; Ubisoft made a separate handheld game",
+       "lay": "retelling",
+       "of": [
+        "episode-iii-revenge-of-the-sith"
+       ],
+       "form": "Video game"
+      },
+      {
        "id": "the-desperate-mission",
        "y": "18 BBY",
        "t": "The Desperate Mission",
@@ -3200,7 +3669,11 @@ window.SWDATA = {
        "qid": "tfu",
        "series": "The Force Unleashed",
        "n": "Novelization",
-       "asrc": "https://api.audible.com/1.0/catalog/products?author=Sean%20Williams&title=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
+       "asrc": "https://api.audible.com/1.0/catalog/products?author=Sean%20Williams&title=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50",
+       "of": [
+        "the-force-unleashed-game"
+       ],
+       "form": "Novelization"
       },
       {
        "id": "agent-of-the-empire-iron-eclipse",
@@ -3239,6 +3712,21 @@ window.SWDATA = {
        "n": "Dark Horse miniseries (2010), four issues, by Tom Taylor and Chris Scalf"
       },
       {
+       "id": "the-force-unleashed-graphic-novel",
+       "y": "3 BBY",
+       "t": "The Force Unleashed (graphic novel)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "The game's story of Vader's secret apprentice as a graphic novel, framed as an account that the droid PROXY gives to Bail Organa.",
+       "n": "Dark Horse (2008), by Haden Blackman, art by Brian Ching, Bong Dazo, Wayne Nichols",
+       "lay": "retelling",
+       "of": [
+        "the-force-unleashed-game",
+        "the-force-unleashed-novel"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
        "id": "the-force-unleashed-ii-game",
        "y": "1 BBY",
        "t": "The Force Unleashed II",
@@ -3258,7 +3746,11 @@ window.SWDATA = {
        "series": "The Force Unleashed",
        "n": "Novelization",
        "qid": "tfu2novel",
-       "asrc": "https://api.audible.com/1.0/catalog/products?author=Sean%20Williams&title=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
+       "asrc": "https://api.audible.com/1.0/catalog/products?author=Sean%20Williams&title=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50",
+       "of": [
+        "the-force-unleashed-ii-game"
+       ],
+       "form": "Novelization"
       },
       {
        "id": "boba-fett-enemy-empire",
@@ -3505,6 +3997,50 @@ window.SWDATA = {
        "syn": "Stormtrooper cadet Kyle Katarn learns the Empire hid the truth about his father’s death, and a Rebel request to steal the Death Star plans offers him a chance to strike back."
       },
       {
+       "id": "the-force-unleashed-ii-graphic-novel",
+       "y": "1 BBY",
+       "t": "The Force Unleashed II (graphic novel)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Retells the second game's story from Boba Fett's side, following the bounty hunter as he goes after Juno, and goes beyond a straight adaptation.",
+       "n": "Dark Horse (2010), by Haden Blackman, art by Omar Francia, Manuel Silva",
+       "lay": "retelling",
+       "of": [
+        "the-force-unleashed-ii-game",
+        "the-force-unleashed-ii-novel"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "han-solo-at-stars-end-newspaper-strip",
+       "y": "2–1 BBY",
+       "t": "Han Solo at Stars' End (newspaper strip)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Brian Daley's smuggler novel turned into a newspaper strip, later recut by Dark Horse into comic issues without the repeated logos and recaps.",
+       "n": "Newspaper strip (1980–1981), by Archie Goodwin, art by Alfredo Alcala; recut by Dark Horse as three issues in 1997",
+       "lay": "retelling",
+       "of": [
+        "han-solo-at-stars-end"
+       ],
+       "form": "Newspaper strip"
+      },
+      {
+       "id": "dark-forces-soldier-for-the-empire-audio",
+       "y": "1 BBY",
+       "t": "Dark Forces: Soldier for the Empire (audio drama)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Full-cast version of Dietz's book: Imperial cadet Kyle Katarn's past and his turn to the Rebel cause, with narrator, sound effects and film music.",
+       "n": "HighBridge Audio (1997), 2 cassettes, by John Whitman",
+       "lay": "retelling",
+       "of": [
+        "dark-forces-soldier-for-the-empire"
+       ],
+       "form": "Audio drama",
+       "asrc": "https://blackwells.co.uk/bookshop/product/Star-Wars-Dark-Forces-Solider-for-the-Empire-by-William-C-Dietz/9781565112025"
+      },
+      {
        "id": "shadow-games",
        "y": "0 BBY",
        "t": "Shadow Games",
@@ -3595,6 +4131,404 @@ window.SWDATA = {
        "sn": 5,
        "st": 19,
        "n": "Dark Horse, Empire #10–11 (2003), by Paul Chadwick. Set shortly before the Battle of Yavin"
+      },
+      {
+       "id": "lego-star-wars-iii-the-clone-wars",
+       "y": "—",
+       "t": "LEGO Star Wars III: The Clone Wars",
+       "k": "game",
+       "audio": "na",
+       "syn": "Adapts the 2008 Clone Wars film and episodes from the show's first two seasons, without spoken dialogue and with many comic departures, after a prologue at the Geonosis arena.",
+       "series": "LEGO Star Wars",
+       "n": "LucasArts (2011), developed by Traveller's Tales, directed by Jon Burton",
+       "lay": "other",
+       "of": [
+        "c-clone-wars-film",
+        "c-clone-wars-tv"
+       ],
+       "form": "LEGO game"
+      },
+      {
+       "id": "lego-star-wars-the-video-game",
+       "y": "—",
+       "t": "LEGO Star Wars: The Video Game",
+       "k": "game",
+       "audio": "na",
+       "syn": "Plays the prequel trilogy as brick-built slapstick, with mumbling minifigures instead of film dialogue, some levels cut and a short bonus stage from the start of A New Hope.",
+       "series": "LEGO Star Wars",
+       "n": "Eidos Interactive / Giant Interactive (2005), developed by Traveller's Tales, directed by Jon Burton",
+       "lay": "other",
+       "of": [
+        "episode-i-the-phantom-menace",
+        "episode-ii-attack-of-the-clones",
+        "episode-iii-revenge-of-the-sith"
+       ],
+       "form": "LEGO game"
+      },
+      {
+       "id": "robot-chicken-star-wars-episode-iii",
+       "y": "—",
+       "t": "Robot Chicken: Star Wars Episode III",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Longer, more chronological parody narrated by Palpatine, from before The Phantom Menace to after Return of the Jedi, with sketches starring minor characters.",
+       "n": "Adult Swim (2010), by Seth Green, Geoff Johns, Breckin Meyer, Tom Root, Matthew Senreich, Zeb Wells and others, directed by Chris McKay",
+       "lay": "other",
+       "of": [
+        "episode-i-the-phantom-menace",
+        "episode-ii-attack-of-the-clones",
+        "episode-iii-revenge-of-the-sith",
+        "episode-iv-a-new-hope",
+        "episode-v-the-empire-strikes-back",
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Parody"
+      },
+      {
+       "id": "angry-birds-star-wars-ii",
+       "y": "—",
+       "t": "Angry Birds Star Wars II",
+       "k": "game",
+       "audio": "na",
+       "syn": "Sequel to the crossover slingshot puzzle game, this time themed on the prequel trilogy rather than the original films.",
+       "n": "Rovio Entertainment (2013)",
+       "lay": "other",
+       "of": [
+        "episode-i-the-phantom-menace",
+        "episode-ii-attack-of-the-clones",
+        "episode-iii-revenge-of-the-sith"
+       ],
+       "form": "Parody"
+      },
+      {
+       "id": "the-force-unleashed-tatooine-mission-pac",
+       "y": "—",
+       "t": "The Force Unleashed: Tatooine Mission Pack",
+       "k": "game",
+       "audio": "na",
+       "syn": "Infinities add-on in which the Secret Apprentice has killed Vader and taken his place, and the Emperor sends him to Tatooine to hunt Obi-Wan Kenobi.",
+       "n": "LucasArts (2009)",
+       "lay": "other",
+       "of": [
+        "the-force-unleashed-game"
+       ],
+       "form": "What-if game level"
+      },
+      {
+       "id": "the-force-unleashed-hoth-ultimate-sith-e",
+       "y": "—",
+       "t": "The Force Unleashed: Hoth (Ultimate Sith Edition level)",
+       "k": "game",
+       "audio": "na",
+       "syn": "Alternate Battle of Hoth in which Starkiller fights through the Rebel ice base alongside the Imperial assault, building to a duel with Luke Skywalker.",
+       "n": "LucasArts (2009)",
+       "lay": "other",
+       "of": [
+        "the-force-unleashed-game"
+       ],
+       "form": "What-if game level"
+      },
+      {
+       "id": "the-force-unleashed-ii-endor",
+       "y": "—",
+       "t": "The Force Unleashed II: Endor",
+       "k": "game",
+       "audio": "na",
+       "syn": "Add-on level set on Endor during Return of the Jedi, described by its producer as part of an alternate 'infinite universe' storyline.",
+       "n": "LucasArts (2010)",
+       "lay": "other",
+       "of": [
+        "the-force-unleashed-ii-game"
+       ],
+       "form": "What-if game level"
+      },
+      {
+       "id": "resurrection-star-wars-tales",
+       "y": "—",
+       "t": "Resurrection (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Before Yavin, Vader follows a tip about the Death Star plans into a trap set by dark side prophets, who have revived Darth Maul to take his place.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #9 (Dark Horse, 2001), by Ron Marz, art by Rick Leonardi",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "lil-maul-in-hate-leads-to-lollipops-star",
+       "y": "—",
+       "t": "Lil' Maul in: Hate Leads to Lollipops (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Cartoon gag strip: a young Maul breaks out of a juvenile home and causes chaos around the city while chasing a lollipop, catching Senator Palpatine's eye.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #9 (Dark Horse, 2001), by Dave McCaig",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "kessel-run-star-wars-tales",
+       "y": "—",
+       "t": "Kessel Run (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A barroom storyteller spins a yarn about Han Solo, fresh owner of the Falcon, paying more and more for directions and cargo on his first try at the Kessel Run.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #16 (Dark Horse, 2003), by Gilbert Austin",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "george-r-binks-star-wars-tales",
+       "y": "—",
+       "t": "George R. Binks (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Parody strip about George R. Binks, the long-suffering 'magic father' of Jar Jar, from the humour issue of Star Wars Tales.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #20 (Dark Horse, 2004), by Tony Millionaire",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "luke-skywalker-detective-star-wars-tales",
+       "y": "—",
+       "t": "Luke Skywalker: Detective (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Teenage Luke accepts a speeder race challenge, then has to investigate with Obi-Wan's help when his boastful rival turns up headless on race morning.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #20 (Dark Horse, 2004), by Rick Geary",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "failing-up-with-jar-jar-binks-star-wars-",
+       "y": "—",
+       "t": "Failing Up With Jar Jar Binks (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Satire in which Senator Jar Jar muddles a tax vote and a war debate, insults a Rebel emissary, wins re-election anyway and is courted for higher office.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #20 (Dark Horse, 2004), by Peter Bagge",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "nobody-s-perfect-star-wars-tales",
+       "y": "—",
+       "t": "Nobody's Perfect (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "One-page gag: before the wedding Anakin confesses his worst deeds to Padmé, who is more concerned with which gown to wear.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #20 (Dark Horse, 2004), by Peter Bagge",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "young-lando-calrissian-star-wars-tales",
+       "y": "—",
+       "t": "Young Lando Calrissian (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Lando and his companion Flek pose as a Jedi to collect ancient relics as a reward for getting rid of a rancor that troubles the Meek.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #20 (Dark Horse, 2004), by Gilbert Hernandez",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "lego-star-wars-revenge-of-the-brick",
+       "y": "—",
+       "t": "LEGO Star Wars: Revenge of the Brick",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Short comedy set around a Separatist attack on Kashyyyk: Anakin and Obi-Wan fight droid fighters overhead while Yoda and the Wookiees deal with the battle on the ground.",
+       "series": "LEGO Star Wars",
+       "n": "Cartoon Network (2005), by Daniel Lipkowitz",
+       "lay": "other",
+       "form": "LEGO special"
+      },
+      {
+       "id": "fett-club-star-wars-tales",
+       "y": "—",
+       "t": "Fett Club (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Two friends answer an advert to see whether they have what it takes to be Mandalorians, and find Jango Fett thinning out the candidates under Fett Club rules.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #24 (Dark Horse, 2005), by Kevin Rubio, art by Roger Langridge",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "tag-bink-ii-revenge-of-the-clone-menace",
+       "y": "—",
+       "t": "Tag & Bink II: Revenge of the Clone Menace",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Prequel-era gags: Tag and Bink, from Alderaan and Corellia, are tested as would-be Jedi, train with Mace Windu and Yoda, then decide to spy on Padmé and the Chosen One.",
+       "series": "Tag & Bink",
+       "n": "Dark Horse (2006), by Kevin Rubio, art by Lucas Marangon",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "lego-star-wars-the-quest-for-r2-d2",
+       "y": "—",
+       "t": "LEGO Star Wars: The Quest for R2-D2",
+       "k": "tv",
+       "audio": "na",
+       "syn": "R2-D2 is blasted out of Anakin's starfighter and the Jedi set out to find him, while the droid is auctioned off to General Grievous. A Clone Wars era slapstick short.",
+       "series": "LEGO Star Wars",
+       "n": "Cartoon Network (2009), by Michael Pratt and others",
+       "lay": "other",
+       "form": "LEGO special"
+      },
+      {
+       "id": "lego-star-wars-the-padawan-menace",
+       "y": "—",
+       "t": "LEGO Star Wars: The Padawan Menace",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Yoda takes a class of Jedi younglings on a tour of the Senate, gains a stowaway boy named Ian and senses trouble in the Force; C-3PO and R2-D2 are left to mind the children.",
+       "series": "LEGO Star Wars",
+       "n": "Cartoon Network (2011), by Michael Price, directed by David Scott",
+       "lay": "other",
+       "form": "LEGO special"
+      },
+      {
+       "id": "lego-star-wars-the-yoda-chronicles",
+       "y": "—",
+       "t": "LEGO Star Wars: The Yoda Chronicles",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Set in the Clone Wars: Yoda teaches a new class of Padawans while Darth Sidious pursues a Sith plan that produces a Force-sensitive clone, Jek-14, whom both sides want.",
+       "series": "LEGO Star Wars",
+       "n": "Cartoon Network (2013), 3 episodes, by Michael Price, directed by Michael Hegner",
+       "lay": "other",
+       "form": "LEGO series"
+      },
+      {
+       "id": "jedi-academy",
+       "y": "—",
+       "t": "Jedi Academy",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Roan is turned down by Pilot School and lands at Jedi Academy, where he has to learn the Force while getting through middle school troubles.",
+       "series": "Jedi Academy (Jeffrey Brown and others)",
+       "n": "Scholastic (2013), by Jeffrey Brown",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "lego-star-wars-the-new-yoda-chronicles",
+       "y": "—",
+       "t": "LEGO Star Wars: The New Yoda Chronicles",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Follow-up to The Yoda Chronicles set in the Empire's time: a fight over Jedi holocrons draws in Luke Skywalker and builds to a showdown with Darth Vader before Empire Strikes Back.",
+       "series": "LEGO Star Wars",
+       "n": "Disney XD (2014), 4 episodes, by Michael Price; kept with The Yoda Chronicles, though it aired after the 2014 reset",
+       "lay": "other",
+       "form": "LEGO series"
+      },
+      {
+       "id": "jedi-academy-return-of-the-padawan",
+       "y": "—",
+       "t": "Jedi Academy: Return of the Padawan",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Roan's second year at the academy brings new alliances and fresh trouble from bullies, robots and a difficult girl.",
+       "series": "Jedi Academy (Jeffrey Brown and others)",
+       "n": "Scholastic (2014), by Jeffrey Brown",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "jedi-academy-the-phantom-bully",
+       "y": "—",
+       "t": "Jedi Academy: The Phantom Bully",
+       "k": "comic",
+       "audio": "na",
+       "syn": "In his last year Roan is framed for trouble at the academy and has to clear his name before he is expelled.",
+       "series": "Jedi Academy (Jeffrey Brown and others)",
+       "n": "Scholastic (2015), by Jeffrey Brown",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "jedi-academy-a-new-class",
+       "y": "—",
+       "t": "Jedi Academy: A New Class",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A new lead, Victor Starspeeder, starts at Jedi Academy and juggles training with sibling rivalry and drama club chaos.",
+       "series": "Jedi Academy (Jeffrey Brown and others)",
+       "n": "Scholastic (2016), by Jarrett J. Krosoczka",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "jedi-academy-the-force-oversleeps",
+       "y": "—",
+       "t": "Jedi Academy: The Force Oversleeps",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Victor's second year at Jedi Academy brings rumours, rivalry, disappointment and loneliness alongside his Force lessons.",
+       "series": "Jedi Academy (Jeffrey Brown and others)",
+       "n": "Scholastic (2017), by Jarrett J. Krosoczka",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "jedi-academy-the-principal-strikes-back",
+       "y": "—",
+       "t": "Jedi Academy: The Principal Strikes Back",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A new droid principal brings strict rules and unsettling changes, and third-year Victor sets out to uncover what is behind them.",
+       "series": "Jedi Academy (Jeffrey Brown and others)",
+       "n": "Scholastic (2018), by Jarrett J. Krosoczka",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "jedi-academy-revenge-of-the-sis",
+       "y": "—",
+       "t": "Jedi Academy: Revenge of the Sis",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Christina Starspeeder takes over as lead, starting advanced Jedi training under a demanding mentor and at risk of being expelled if she falls behind.",
+       "series": "Jedi Academy (Jeffrey Brown and others)",
+       "n": "Scholastic (2019), by Amy Ignatow, Jarrett J. Krosoczka",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "jedi-academy-attack-of-the-furball",
+       "y": "—",
+       "t": "Jedi Academy: Attack of the Furball",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Christina brings home a baby nexu that grows into a serious problem and draws the attention of a dangerous bounty hunter.",
+       "series": "Jedi Academy (Jeffrey Brown and others)",
+       "n": "Scholastic (2019), by Amy Ignatow, Jarrett J. Krosoczka",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "jedi-academy-at-last-jedi",
+       "y": "—",
+       "t": "Jedi Academy: At Last, Jedi",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Christina faces her final test at the academy, told through comics, notes and doodles, with surprises and new friendships.",
+       "series": "Jedi Academy (Jeffrey Brown and others)",
+       "n": "Scholastic (2020), by Amy Ignatow",
+       "lay": "other",
+       "form": "Comedy"
       }
      ]
     },
@@ -3622,7 +4556,11 @@ window.SWDATA = {
        "series": "Film novelizations",
        "qid": "anhnov",
        "asrc": "https://www.starwars.com/news/sdcc-2026-star-wars-lucasfilm-publishing-panel",
-       "aeta": "2027-02-02"
+       "aeta": "2027-02-02",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Novelization"
       },
       {
        "id": "radio-dramas",
@@ -3631,7 +4569,14 @@ window.SWDATA = {
        "k": "tv",
        "audio": "na",
        "syn": "Brian Daley’s NPR full-cast dramatizations, 13, 10 and 6 parts, restore cut scenes and add new backstory. Anthony Daniels returns as C-3PO; Mark Hamill plays Luke in the first two.",
-       "qid": "radiodramas"
+       "qid": "radiodramas",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope",
+        "episode-v-the-empire-strikes-back",
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Radio drama"
       },
       {
        "id": "tales-mos-eisley",
@@ -3671,7 +4616,9 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Dark Horse's what-if trilogy: Luke's torpedoes fail at the Death Star, he freezes to death on Hoth, or a damaged C-3PO wrecks the Jabba rescue — each film rewritten from one changed moment.",
        "n": "Outside continuity — alternate outcomes",
-       "qid": "infinities"
+       "qid": "infinities",
+       "lay": "other",
+       "form": "What-if"
       },
       {
        "id": "scoundrels",
@@ -4265,6 +5212,285 @@ window.SWDATA = {
        "n": "Marvel serial in Pizzazz magazine (1977–79), by Roy Thomas and Archie Goodwin"
       },
       {
+       "id": "a-new-hope-marvel-comic-adaptation",
+       "y": "0 BBY",
+       "t": "A New Hope (Marvel comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Marvel's 1977 version of the first film, following an earlier script: it keeps a Tatooine scene with Biggs that was cut, and draws Jabba as a whiskered, walrus-like alien.",
+       "n": "Marvel (1977), Star Wars #1–6, by Roy Thomas, art by Howard Chaykin; also part of the 1977–86 series row",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "the-story-of-star-wars",
+       "y": "0 BBY",
+       "t": "The Story of Star Wars",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A story album of the first film on LP, with Roscoe Lee Browne as narrator; George Lucas and Alan Livingston produced it.",
+       "n": "20th Century Fox Records (1977), read by Roscoe Lee Browne",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Story record",
+       "asrc": "https://en.wikipedia.org/wiki/The_Story_of_Star_Wars"
+      },
+      {
+       "id": "star-wars-special-young-readers-edition",
+       "y": "0 BBY",
+       "t": "Star Wars (special young readers edition)",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "A shortened, simplified text of the Star Wars novelisation for young readers, with colour photographs from the film.",
+       "n": "Sphere in the UK, also Scholastic (1978), shortened by an uncredited writer from George Lucas's novelization",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Young readers' edition"
+      },
+      {
+       "id": "star-wars-read-along-book-and-record",
+       "y": "0 BBY",
+       "t": "Star Wars (read-along book and record)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The first Star Wars read-along: the original film retold in a 24-page book with a 7-inch record or cassette to follow page by page.",
+       "series": "Buena Vista read-alongs",
+       "n": "Buena Vista Records (1979), by Jymn Magon",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Read-along record",
+       "asrc": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+      },
+      {
+       "id": "star-wars-the-original-radio-drama",
+       "y": "0 BBY",
+       "t": "Star Wars: The Original Radio Drama",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A 13-part NPR serial that expands the first film, restoring cut scenes such as Luke's reunion with Biggs and showing how Leia got the Death Star plans.",
+       "series": "Star Wars radio dramas",
+       "n": "NPR and HighBridge (1981), by Brian Daley",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Radio drama",
+       "asrc": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series"
+      },
+      {
+       "id": "star-wars-1983-arcade-game",
+       "y": "0 BBY",
+       "t": "Star Wars (1983 arcade game)",
+       "k": "game",
+       "audio": "na",
+       "syn": "The film's climax only: as Luke Skywalker, Red Five, you fly an X-wing in the assault on the Death Star, seen as an arcade shooter.",
+       "n": "Atari (1983)",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "star-wars-step-up-movie-adventures",
+       "y": "0 BBY",
+       "t": "Star Wars (Step-Up Movie Adventures)",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Random House's 72-page Step-Up adaptation of the first film, rewritten by Larry Weinberg as an easier chapter book for children of about 7 to 10.",
+       "series": "Step-Up Movie Adventures",
+       "n": "Random House (1985), by Larry Weinberg",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Young readers' edition"
+      },
+      {
+       "id": "star-wars-famicom-game",
+       "y": "0 BBY",
+       "t": "Star Wars (Famicom game)",
+       "k": "game",
+       "audio": "na",
+       "syn": "A Japan-made, very free take on the first film, as Luke joining the Rebellion: Vader lookalikes shape-shift, and there are planets the film never shows.",
+       "n": "Namco (1987)",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "star-wars-nes-game",
+       "y": "0 BBY",
+       "t": "Star Wars (NES game)",
+       "k": "game",
+       "audio": "na",
+       "syn": "A loose platform version of the first film: mainly as Luke, you gather allies on Tatooine, fly the Falcon to the Death Star, free Leia and join the attack.",
+       "n": "Victor in Japan; JVC, 1991, developed by Beam Software with Lucasfilm Games",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "star-wars-attack-on-the-death-star",
+       "y": "0 BBY",
+       "t": "Star Wars: Attack on the Death Star",
+       "k": "game",
+       "audio": "na",
+       "syn": "A Japanese computer game of the film's final battle: from an X-wing you fight TIE fighters, skim the Death Star's surface and make the trench run.",
+       "n": "Japanese computer game (1991); no page read names its publisher",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "super-star-wars",
+       "y": "0 BBY",
+       "t": "Super Star Wars",
+       "k": "game",
+       "audio": "na",
+       "syn": "An action retelling of the first film as Luke, Han or Chewbacca, with new set pieces: Luke fights to the top of a Jawa sandcrawler to get the droids.",
+       "series": "Super Star Wars",
+       "n": "JVC Musical Industries (1992), developed by LucasArts and Sculptured Software",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "a-new-hope-the-special-edition-comic-ada",
+       "y": "0 BBY",
+       "t": "A New Hope – The Special Edition (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A new Dark Horse adaptation made for the 1997 reissue, taking in scenes and characters that were added to the Special Edition and were not in the original cut.",
+       "n": "Dark Horse (1997), 4 issues, by Bruce Jones, art by Eduardo Barreto, Al Williamson",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "a-new-hope-manga-adaptation",
+       "y": "0 BBY",
+       "t": "A New Hope (manga adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Hisao Tamaki's manga of the first film, following Luke from life on Tatooine into the Rebel Alliance. The Japanese pages read right to left; the first English edition mirrored them.",
+       "n": "MediaWorks in Japan; Dark Horse in English, 1997–1998, 4 volumes, by Hisao Tamaki",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Manga adaptation"
+      },
+      {
+       "id": "star-wars-journal-captive-to-evil",
+       "y": "0 BBY",
+       "t": "Star Wars Journal: Captive to Evil",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "A New Hope from Princess Leia's side, written as data-pad entries made just after the film, recalling her capture, rescue and feelings about Han and Luke.",
+       "series": "Star Wars Journals",
+       "n": "Scholastic (1998), by Jude Watson",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Film journal"
+      },
+      {
+       "id": "star-wars-journal-hero-for-hire",
+       "y": "0 BBY",
+       "t": "Star Wars Journal: Hero for Hire",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "A New Hope seen through Han Solo's eyes, one of three Scholastic journals that each give the film to a different narrator. It runs 112 pages.",
+       "series": "Star Wars Journals",
+       "n": "Scholastic (1998), by Donna Tauscher",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Film journal"
+      },
+      {
+       "id": "star-wars-journal-the-fight-for-justice",
+       "y": "0 BBY",
+       "t": "Star Wars Journal: The Fight for Justice",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "A New Hope as Luke Skywalker's journal, covering the stretch of the film that leads up to the battle against the first Death Star.",
+       "series": "Star Wars Journals",
+       "n": "Scholastic (1998), by John Peel",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Film journal"
+      },
+      {
+       "id": "a-new-hope-scholastic-junior-novelizatio",
+       "y": "0 BBY",
+       "t": "A New Hope (Scholastic junior novelization)",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Windham's 2004 retelling of Episode IV for young readers, a simplified version following Luke and his friends against Darth Vader and the Empire.",
+       "n": "Scholastic (2004), by Ryder Windham",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Junior novelization"
+      },
+      {
+       "id": "a-new-hope-photo-comic",
+       "y": "0 BBY",
+       "t": "A New Hope (photo comic)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "The first film retold as a pocket-sized comic made from film frames with comic-style layout.",
+       "series": "Film photo comics",
+       "n": "Tokyopop in Europe (2005); reissued by Dark Horse in 2008",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Photo comic"
+      },
+      {
+       "id": "william-shakespeare-s-star-wars-verily-a",
+       "y": "0 BBY",
+       "t": "William Shakespeare's Star Wars: Verily, a New Hope",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Episode IV retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+       "series": "William Shakespeare's Star Wars",
+       "n": "Quirk Books (2013), by Ian Doescher",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Shakespearean play",
+       "asrc": "https://www.audible.com/pd/William-Shakespeares-Star-Wars-Audiobook/B00E3C43YK"
+      },
+      {
        "id": "spore",
        "y": "1 ABY",
        "t": "Spore",
@@ -4400,6 +5626,20 @@ window.SWDATA = {
        "n": "Dark Horse digest-size graphic novel (2011), by Jeremy Barlow and Daxiong"
       },
       {
+       "id": "splinter-of-the-mind-s-eye-comic-adaptat",
+       "y": "2 ABY",
+       "t": "Splinter of the Mind's Eye (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Alan Dean Foster's early sequel novel drawn as a comic, which tones down the hints of attraction between Luke and Leia in light of what the later films revealed.",
+       "n": "Dark Horse (1995–1996), 4 issues, by Terry Austin, art by Chris Sprouse",
+       "lay": "retelling",
+       "of": [
+        "splinter-of-the-mind-s-eye"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
        "id": "episode-v-the-empire-strikes-back",
        "y": "3 ABY",
        "t": "Episode V — The Empire Strikes Back",
@@ -4419,7 +5659,11 @@ window.SWDATA = {
        "series": "Film novelizations",
        "qid": "esbnov",
        "asrc": "https://www.penguinrandomhouse.com/books/60947/the-empire-strikes-back-star-wars-episode-v-by-donald-f-glut/",
-       "aeta": "2027-02-02"
+       "aeta": "2027-02-02",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Novelization"
       },
       {
        "id": "ewok-films",
@@ -4564,6 +5808,243 @@ window.SWDATA = {
        "asrc": "https://www.cultureslate.com/tv-reviews/retrospective-1980s-star-wars-childrens-audio-dramas-rebel-mission-to-ord-mantell-planet-of-the-hoojibs"
       },
       {
+       "id": "the-empire-strikes-back-special-young-re",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back (special young reader's edition)",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Sphere's simplified young readers' version of Donald F. Glut's Empire Strikes Back novelisation, issued with eight pages of colour pictures.",
+       "n": "Sphere (1980), shortened by an uncredited writer from Donald F. Glut's novelization",
+       "lay": "retelling",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Young readers' edition"
+      },
+      {
+       "id": "the-empire-strikes-back-marvel-comic-ada",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back (Marvel comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Marvel's telling of the second film, with its own opening crawl, longer Han and Leia exchanges taken from cut material, and a Yoda drawn from early McQuarrie designs.",
+       "n": "Marvel (1980–1981), Star Wars #39–44, by Archie Goodwin, art by Al Williamson and Carlos Garzon; also part of the 1977–86 series row",
+       "lay": "retelling",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "the-empire-strikes-back-the-adventures-o",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back: The Adventures of Luke Skywalker",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The story album of the second film, narrated by Malachi Throne, with John Williams's music played by the London Symphony Orchestra.",
+       "n": "RSO Records (1980), read by Malachi Throne",
+       "lay": "retelling",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Story record",
+       "asrc": "https://www.discogs.com/master/514871-The-Original-Star-Wars-Cast-With-Narration-By-Malachi-Throne-The-Empire-Strikes-Back-The-Adventures-"
+      },
+      {
+       "id": "the-empire-strikes-back-read-along-book-",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back (read-along book and record)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The second film retold as a Buena Vista read-along: an illustrated booklet with a record or cassette to follow page by page.",
+       "series": "Buena Vista read-alongs",
+       "n": "Buena Vista Records (1980), by Jymn Magon",
+       "lay": "retelling",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Read-along record",
+       "asrc": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+      },
+      {
+       "id": "the-empire-strikes-back-atari-2600-game",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back (Atari 2600 game)",
+       "k": "game",
+       "audio": "na",
+       "syn": "Covers the Battle of Hoth alone: as Luke in a snowspeeder, you try to stop Imperial AT-AT walkers before they destroy the Echo Base power generator.",
+       "n": "Parker Brothers (1982)",
+       "lay": "retelling",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "the-empire-strikes-back-the-original-rad",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back: The Original Radio Drama",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A 10-part radio serial of the second film that adds an Imperial attack on a Rebel convoy before the opening and a tense Han and Luke talk on Hoth.",
+       "series": "Star Wars radio dramas",
+       "n": "NPR and HighBridge (1983), by Brian Daley",
+       "lay": "retelling",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Radio drama",
+       "asrc": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series"
+      },
+      {
+       "id": "the-empire-strikes-back-step-up-movie-ad",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back (Step-Up Movie Adventures)",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Larry Weinberg's short Step-Up chapter-book version of Episode V, 72 pages for readers of about 7 to 10, running from Hoth to the confrontation with Vader.",
+       "series": "Step-Up Movie Adventures",
+       "n": "Random House (1985), by Larry Weinberg",
+       "lay": "retelling",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Young readers' edition"
+      },
+      {
+       "id": "the-empire-strikes-back-arcade-game",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back (arcade game)",
+       "k": "game",
+       "audio": "na",
+       "syn": "Play Luke in a snowspeeder against probe droids and walkers on Hoth, then Han in the Millennium Falcon facing TIE fighters and the asteroid field.",
+       "n": "Atari Games (1985)",
+       "lay": "retelling",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "the-empire-strikes-back-nes-game",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back (NES game)",
+       "k": "game",
+       "audio": "na",
+       "syn": "As Luke only, from the probe droid and wampa cave through Hoth, Yoda's training and Cloud City; you gain Force powers, and the finale departs from the film.",
+       "n": "Victor in Japan; JVC, 1992, developed by Sculptured Software with Lucasfilm Games",
+       "lay": "retelling",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "super-star-wars-the-empire-strikes-back",
+       "y": "3 ABY",
+       "t": "Super Star Wars: The Empire Strikes Back",
+       "k": "game",
+       "audio": "na",
+       "syn": "The second Super Nintendo action game, based on the 1980 film: you play Luke, Han and Chewbacca, with stages that include Hoth and Dagobah.",
+       "series": "Super Star Wars",
+       "n": "JVC Musical Industries (1993), developed by Sculptured Software and LucasArts",
+       "lay": "retelling",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "the-empire-strikes-back-manga-adaptation",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back (manga adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Toshiki Kudo's manga retelling of Episode V, first made for Japan. Dark Horse's English edition flipped the art to read left to right and split the story into more volumes.",
+       "n": "MediaWorks in Japan; Dark Horse in English, 1998–1999, 4 volumes, by Toshiki Kudo",
+       "lay": "retelling",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Manga adaptation"
+      },
+      {
+       "id": "the-empire-strikes-back-scholastic-junio",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back (Scholastic junior novelization)",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Windham's junior retelling of Episode V, following the Rebels after the Death Star's destruction and keeping the film's main characters and key scenes.",
+       "n": "Scholastic (2004), by Ryder Windham",
+       "lay": "retelling",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Junior novelization"
+      },
+      {
+       "id": "the-empire-strikes-back-photo-comic",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back (photo comic)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A comic built from stills of the second film, taking in Hoth, Luke's landing on Dagobah and the events over Bespin.",
+       "series": "Film photo comics",
+       "n": "Tokyopop in Europe (2005); reissued by Dark Horse in 2008",
+       "lay": "retelling",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Photo comic"
+      },
+      {
+       "id": "william-shakespeare-s-the-empire-striket",
+       "y": "3 ABY",
+       "t": "William Shakespeare's The Empire Striketh Back",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Episode V retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+       "series": "William Shakespeare's Star Wars",
+       "n": "Quirk Books (2014), by Ian Doescher",
+       "lay": "retelling",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Shakespearean play"
+      },
+      {
+       "id": "the-ewok-adventure-read-along",
+       "y": "3 ABY",
+       "t": "The Ewok Adventure (read-along)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The read-along version of the 1984 Ewok television film, released as a book-and-recording set in the United States but not in the UK.",
+       "series": "Buena Vista read-alongs",
+       "n": "Buena Vista Records (1984), by Ted Kryczko",
+       "lay": "retelling",
+       "of": [
+        "ewok-films"
+       ],
+       "form": "Read-along record",
+       "asrc": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+      },
+      {
+       "id": "ewoks-the-battle-for-endor-read-along",
+       "y": "3 ABY",
+       "t": "Ewoks: The Battle for Endor (read-along)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The read-along version of the second Ewok television film, told in an illustrated booklet with a record or cassette.",
+       "series": "Buena Vista read-alongs",
+       "n": "Buena Vista Records (1985), by Ted Kryczko",
+       "lay": "retelling",
+       "of": [
+        "ewok-films"
+       ],
+       "form": "Read-along record",
+       "asrc": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+      },
+      {
        "id": "shadows-of-the-empire",
        "y": "3.5 ABY",
        "t": "Shadows of the Empire",
@@ -4594,6 +6075,20 @@ window.SWDATA = {
        "n": "Game (1994)"
       },
       {
+       "id": "shadows-of-the-empire-comic",
+       "y": "3.5 ABY",
+       "t": "Shadows of the Empire (comic)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Starts where the novel and game do, then goes its own way, centring on the galaxy's villains and the bounty hunters, above all Boba Fett.",
+       "n": "Dark Horse (1996), 6 issues, by John Wagner, art by Kilian Plunkett",
+       "lay": "retelling",
+       "of": [
+        "shadows-of-the-empire"
+       ],
+       "form": "Companion comic"
+      },
+      {
        "id": "episode-vi-return-of-the-jedi",
        "y": "4 ABY",
        "t": "Episode VI — Return of the Jedi",
@@ -4613,7 +6108,11 @@ window.SWDATA = {
        "series": "Film novelizations",
        "qid": "rotjnov",
        "asrc": "https://www.penguinrandomhouse.com/books/89317/return-of-the-jedi-star-wars-episode-vi-by-james-kahn/",
-       "aeta": "2027-02-02"
+       "aeta": "2027-02-02",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Novelization"
       },
       {
        "id": "the-truce-at-bakura",
@@ -4790,6 +6289,293 @@ window.SWDATA = {
        "asrc": "https://www.goodreads.com/work/editions/562572?per_page=100"
       },
       {
+       "id": "star-wars-arcade",
+       "y": "0 BBY–4 ABY",
+       "t": "Star Wars Arcade",
+       "k": "game",
+       "audio": "na",
+       "syn": "Sega's 3D cockpit shooter mixing the first and third films: in an X-wing or Y-wing you fight through asteroids, hit a Super Star Destroyer and a Death Star.",
+       "n": "Sega and LucasArts (1994), developed by Sega AM3; one list gives 1993",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope",
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "star-wars-trilogy-arcade",
+       "y": "0 BBY–4 ABY",
+       "t": "Star Wars Trilogy Arcade",
+       "k": "game",
+       "audio": "na",
+       "syn": "Arcade highlights of all three films: the Death Star trench, Hoth and the Endor speeder bikes, plus lightsaber duels as Luke with Boba Fett and Vader.",
+       "n": "Sega (1998)",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope",
+        "episode-v-the-empire-strikes-back",
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "flight-of-the-falcon",
+       "y": "0 BBY–4 ABY",
+       "t": "Flight of the Falcon",
+       "k": "game",
+       "audio": "na",
+       "syn": "The original trilogy from the Millennium Falcon's side, with Han and Chewbacca: 14 missions that weave film events with new twists.",
+       "n": "THQ (2003), developed by Pocket Studios",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope",
+        "episode-v-the-empire-strikes-back",
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "star-wars-trilogy-apprentice-of-the-forc",
+       "y": "0 BBY–4 ABY",
+       "t": "Star Wars Trilogy: Apprentice of the Force",
+       "k": "game",
+       "audio": "na",
+       "syn": "A side-scrolling Game Boy Advance version of the original trilogy played as Luke throughout, from Tatooine onward, with vehicle stages and boss fights.",
+       "n": "Ubisoft (2004)",
+       "lay": "retelling",
+       "of": [
+        "episode-iv-a-new-hope",
+        "episode-v-the-empire-strikes-back",
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "droid-world-read-along",
+       "y": "0–4 ABY",
+       "t": "Droid World (read-along)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A 'Further Adventures' read-along that turns issue 47 of Marvel's Star Wars comic, the Droid World story, into a book with record or cassette.",
+       "series": "Buena Vista read-alongs",
+       "n": "Buena Vista Records (1983), from the comic by Archie Goodwin",
+       "lay": "retelling",
+       "of": [
+        "star-wars-marvel-1977-86"
+       ],
+       "form": "Read-along record",
+       "asrc": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+      },
+      {
+       "id": "planet-of-the-hoojibs-read-along",
+       "y": "0–4 ABY",
+       "t": "Planet of the Hoojibs (read-along)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A 'Further Adventures' read-along adapted from issue 55 of Marvel's Star Wars comic, retold as an illustrated booklet with record or cassette.",
+       "series": "Buena Vista read-alongs",
+       "n": "Buena Vista Records (1983), from the comic by David Michelinie",
+       "lay": "retelling",
+       "of": [
+        "star-wars-marvel-1977-86"
+       ],
+       "form": "Read-along record",
+       "asrc": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+      },
+      {
+       "id": "return-of-the-jedi-junior-novel",
+       "y": "4 ABY",
+       "t": "Return of the Jedi (junior novel)",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "The UK junior edition of James Kahn's Return of the Jedi novelisation, abridged for young readers and illustrated with pictures from the film.",
+       "n": "Futura (1983), shortened by an uncredited writer from James Kahn's novelization",
+       "lay": "retelling",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Young readers' edition"
+      },
+      {
+       "id": "return-of-the-jedi-step-up-movie-adventu",
+       "y": "4 ABY",
+       "t": "Return of the Jedi (Step-Up Movie Adventures)",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Elizabeth Levy's Step-Up adaptation of Episode VI, a short chapter book for children of about 7 to 10, reissued by Random House in 1995 and 2004.",
+       "series": "Step-Up Movie Adventures",
+       "n": "Random House (1983), by Elizabeth Levy",
+       "lay": "retelling",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Young readers' edition"
+      },
+      {
+       "id": "return-of-the-jedi-marvel-comic-adaptati",
+       "y": "4 ABY",
+       "t": "Return of the Jedi (Marvel comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A compressed 1983 version of the third film that drops some moments, changes some lines and scripts Leia's link to Luke differently, apparently working from early material.",
+       "n": "Marvel (1983–1984), 4 issues, by Archie Goodwin, art by Al Williamson, Carlos Garzon",
+       "lay": "retelling",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "the-story-of-return-of-the-jedi",
+       "y": "4 ABY",
+       "t": "The Story of Return of the Jedi",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "An LP retelling of the third film using soundtrack dialogue, effects and music, shortened to fit a record and packaged with a photo book.",
+       "n": "Buena Vista Records (1983)",
+       "lay": "retelling",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Story record",
+       "asrc": "https://swnz.co.nz/?p=6411"
+      },
+      {
+       "id": "return-of-the-jedi-read-along-book-and-r",
+       "y": "4 ABY",
+       "t": "Return of the Jedi (read-along book and record)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The third film retold as a Buena Vista read-along: a shortened, simplified version in an illustrated booklet with a record or cassette.",
+       "series": "Buena Vista read-alongs",
+       "n": "Buena Vista Records (1983), by Jymn Magon",
+       "lay": "retelling",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Read-along record",
+       "asrc": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+      },
+      {
+       "id": "the-ewoks-join-the-fight",
+       "y": "4 ABY",
+       "t": "The Ewoks Join the Fight",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A read-along from the Return of the Jedi line centred on the Ewoks, adapted from a Random House children's book rather than straight from the film.",
+       "series": "Buena Vista read-alongs",
+       "n": "Buena Vista Records (1983), by Bonnie Bogart",
+       "lay": "retelling",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Read-along record",
+       "asrc": "https://www.goodreads.com/series/360977-star-wars-read-along-adventures"
+      },
+      {
+       "id": "return-of-the-jedi-death-star-battle",
+       "y": "4 ABY",
+       "t": "Return of the Jedi: Death Star Battle",
+       "k": "game",
+       "audio": "na",
+       "syn": "A two-stage shooter on the film's space battle: you pilot the Millennium Falcon past TIE fighters and an energy shield, then attack the second Death Star.",
+       "n": "Parker Brothers (1983)",
+       "lay": "retelling",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "return-of-the-jedi-arcade-game",
+       "y": "4 ABY",
+       "t": "Return of the Jedi (arcade game)",
+       "k": "game",
+       "audio": "na",
+       "syn": "Stages switch between Leia on a speeder bike through Endor's forest, the Millennium Falcon attacking the second Death Star, and Chewbacca in a captured AT-ST.",
+       "n": "Atari (1984)",
+       "lay": "retelling",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "super-star-wars-return-of-the-jedi",
+       "y": "4 ABY",
+       "t": "Super Star Wars: Return of the Jedi",
+       "k": "game",
+       "audio": "na",
+       "syn": "Loosely follows the film with five heroes, including Leia and Wicket, and adds scenes such as Luke battling through the Death Star to reach the Emperor.",
+       "series": "Super Star Wars",
+       "n": "JVC Musical Industries (1994), developed by LucasArts and Sculptured Software",
+       "lay": "retelling",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "return-of-the-jedi-the-original-radio-dr",
+       "y": "4 ABY",
+       "t": "Return of the Jedi: The Original Radio Drama",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A six-part serial of the third film from HighBridge, adding a scene of Luke building his lightsaber on Tatooine; John Whitman contributed material.",
+       "series": "Star Wars radio dramas",
+       "n": "HighBridge (1996), by Brian Daley",
+       "lay": "retelling",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Radio drama",
+       "asrc": "https://en.wikipedia.org/wiki/Star_Wars_(radio_series"
+      },
+      {
+       "id": "return-of-the-jedi-manga-adaptation",
+       "y": "4 ABY",
+       "t": "Return of the Jedi (manga adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Shin-ichi Hiromoto's manga retelling of Episode VI, first made for Japan. Dark Horse's English edition flipped the art to read left to right and split the story into more volumes.",
+       "n": "MediaWorks in Japan; Dark Horse in English, 1999, 4 volumes, by Shin-ichi Hiromoto",
+       "lay": "retelling",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Manga adaptation"
+      },
+      {
+       "id": "return-of-the-jedi-scholastic-junior-nov",
+       "y": "4 ABY",
+       "t": "Return of the Jedi (Scholastic junior novelization)",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Windham's retelling of Episode VI for young readers, based on the screenplay by Lawrence Kasdan and George Lucas; a separate book from James Kahn's adult novel.",
+       "n": "Scholastic (2004), by Ryder Windham",
+       "lay": "retelling",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Junior novelization"
+      },
+      {
+       "id": "return-of-the-jedi-photo-comic",
+       "y": "4 ABY",
+       "t": "Return of the Jedi (photo comic)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "The third film as a pocket-sized, manga-format comic made entirely of stills, running to the showdown over the second Death Star.",
+       "series": "Film photo comics",
+       "n": "Tokyopop in Europe (2005); reissued by Dark Horse in 2008",
+       "lay": "retelling",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Photo comic"
+      },
+      {
        "id": "boba-fett-agent-of-doom",
        "y": "5 ABY",
        "t": "Boba Fett: Agent of Doom",
@@ -4927,6 +6713,457 @@ window.SWDATA = {
        "sn": 10,
        "st": 10,
        "n": "Dark Horse, X-Wing: Rogue Squadron #32–35, by Michael A. Stackpole"
+      },
+      {
+       "id": "skippy-the-jedi-droid-star-wars-tales",
+       "y": "—",
+       "t": "Skippy the Jedi Droid (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A Force-sensitive astromech on Tatooine learns that Luke's destiny depends on R2-D2, and gives himself up so that the right droid gets bought.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #1 (Dark Horse, 1999), by Peter David, art by Martin Egeland",
+       "lay": "other",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "star-wars-infinities-a-new-hope",
+       "y": "—",
+       "t": "Star Wars: Infinities: A New Hope",
+       "k": "comic",
+       "audio": "na",
+       "syn": "What if Luke's proton torpedoes had failed to destroy the Death Star? An alternate course for the events of the first film and what follows.",
+       "series": "Star Wars: Infinities",
+       "n": "Dark Horse (2001), 4 issues, by Chris Warner, art by Drew Johnson, Al Rio",
+       "lay": "other",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "What-if"
+      },
+      {
+       "id": "the-emperor-s-court-star-wars-tales",
+       "y": "—",
+       "t": "The Emperor's Court (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Courtroom parody: Greedo's mother sues Han Solo over her son's death, with Judge Palpatine presiding and the question of who shot first at issue.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #14 (Dark Horse, 2002), by Jason Hall, art by Ramón Bachs",
+       "lay": "other",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "the-rebel-club-star-wars-tales",
+       "y": "—",
+       "t": "The Rebel Club (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A New Hope crossed with The Breakfast Club: Han, Leia, Luke, Chewbacca and R2-D2 sit in detention with Darth Vader as their principal.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #19 (Dark Horse, 2004), by Scott Kurtz",
+       "lay": "other",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "lego-star-wars-ii-the-original-trilogy",
+       "y": "—",
+       "t": "LEGO Star Wars II: The Original Trilogy",
+       "k": "game",
+       "audio": "na",
+       "syn": "The original trilogy as playable brick comedy, six levels per film plus bonuses, adding character customisation and larger vehicle stages to the first game's formula.",
+       "series": "LEGO Star Wars",
+       "n": "LucasArts / TT Games (2006), developed by Traveller's Tales, directed by Jon Burton",
+       "lay": "other",
+       "of": [
+        "episode-iv-a-new-hope",
+        "episode-v-the-empire-strikes-back",
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "LEGO game"
+      },
+      {
+       "id": "robot-chicken-star-wars",
+       "y": "—",
+       "t": "Robot Chicken: Star Wars",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Stop-motion sketch comedy from the Robot Chicken team, a whole special of gags about the Star Wars films and their characters.",
+       "n": "Adult Swim (2007), by Seth Green, Matthew Senreich, Breckin Meyer, Doug Goldstein and others, directed by Seth Green",
+       "lay": "other",
+       "of": [
+        "episode-iv-a-new-hope",
+        "episode-v-the-empire-strikes-back",
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Parody"
+      },
+      {
+       "id": "family-guy-blue-harvest",
+       "y": "—",
+       "t": "Family Guy: Blue Harvest",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Family Guy spoof of A New Hope: during a power cut Peter tells the story, with the show's characters taking the film's roles.",
+       "n": "Fox (2007), by Kirker Butler, directed by Dominic Polcino",
+       "lay": "other",
+       "of": [
+        "episode-iv-a-new-hope"
+       ],
+       "form": "Parody"
+      },
+      {
+       "id": "robot-chicken-star-wars-episode-ii",
+       "y": "—",
+       "t": "Robot Chicken: Star Wars Episode II",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Second stop-motion sketch special, spoofing both the original trilogy and the prequels, with an opening that sends Boba Fett back from the Sarlacc.",
+       "n": "Adult Swim (2008), by Seth Green, Breckin Meyer, Tom Root, Matthew Senreich, Zeb Wells and others, directed by Seth Green",
+       "lay": "other",
+       "of": [
+        "episode-iv-a-new-hope",
+        "episode-v-the-empire-strikes-back",
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Parody"
+      },
+      {
+       "id": "angry-birds-star-wars",
+       "y": "—",
+       "t": "Angry Birds Star Wars",
+       "k": "game",
+       "audio": "na",
+       "syn": "Slingshot puzzle game with the Angry Birds cast as original trilogy heroes, firing at pigs across Tatooine, the Death Star, Dagobah, Hoth and Cloud City.",
+       "n": "Rovio Entertainment (2012)",
+       "lay": "other",
+       "of": [
+        "episode-iv-a-new-hope",
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Parody"
+      },
+      {
+       "id": "star-wars-infinities-the-empire-strikes-",
+       "y": "—",
+       "t": "Star Wars: Infinities: The Empire Strikes Back",
+       "k": "comic",
+       "audio": "na",
+       "syn": "An alternate telling of Episode V in which Luke freezes to death in the blizzard on Hoth, and the story goes on without him.",
+       "series": "Star Wars: Infinities",
+       "n": "Dark Horse (2002), 4 issues, by Dave Land, art by Davidé Fabbri",
+       "lay": "other",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "What-if"
+      },
+      {
+       "id": "who-s-your-daddy-star-wars-tales",
+       "y": "—",
+       "t": "Who's Your Daddy (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Vader carefully rehearses how to tell Luke that he is his father, but when the moment arrives in their duel he can only babble.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #20 (Dark Horse, 2004), by Jason",
+       "lay": "other",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "hunger-pains-star-wars-tales",
+       "y": "—",
+       "t": "Hunger Pains (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Hoth from the wampa's side: a father who cannot find tauntauns for his hungry young catches Luke Skywalker instead, with painful results.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #20 (Dark Horse, 2004), by Jim Campbell",
+       "lay": "other",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "family-guy-something-something-something",
+       "y": "—",
+       "t": "Family Guy: Something, Something, Something, Dark Side",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Family Guy's Empire Strikes Back spoof, with Chris as Luke, Stewie as Vader and Lois as Leia, running from Hoth through Yoda's training to Cloud City.",
+       "n": "20th Century Fox (2009), by Kirker Butler, directed by Dominic Polcino",
+       "lay": "other",
+       "of": [
+        "episode-v-the-empire-strikes-back"
+       ],
+       "form": "Parody"
+      },
+      {
+       "id": "star-wars-infinities-return-of-the-jedi",
+       "y": "—",
+       "t": "Star Wars: Infinities: Return of the Jedi",
+       "k": "comic",
+       "audio": "na",
+       "syn": "C-3PO is damaged in Jabba's throne room, leaving nobody to translate, and the events of Episode VI take a different path from there.",
+       "series": "Star Wars: Infinities",
+       "n": "Dark Horse (2003–2004), 4 issues, by Adam Gallardo, art by Ryan Benjamin",
+       "lay": "other",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "What-if"
+      },
+      {
+       "id": "family-guy-it-s-a-trap",
+       "y": "—",
+       "t": "Family Guy: It's a Trap!",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Family Guy's third parody retells Return of the Jedi with the show's cast, from Han's rescue at Jabba's palace to the battle of Endor.",
+       "n": "20th Century Fox (2010), by Cherry Chevapravatdumrong, David A. Goodman, directed by Peter Shin",
+       "lay": "other",
+       "of": [
+        "episode-vi-return-of-the-jedi"
+       ],
+       "form": "Parody"
+      },
+      {
+       "id": "what-they-called-me-star-wars-tales",
+       "y": "—",
+       "t": "What They Called Me (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A wealthy tourist visits the Ewoks on Endor, tries to modernise their culture, and ends up leaving with some unwelcome gifts.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #5 (Dark Horse, 2000), by Craig Thompson",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "tag-bink-are-dead",
+       "y": "—",
+       "t": "Tag & Bink Are Dead",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Two hapless Rebel soldiers disguise themselves as stormtroopers and blunder through the margins of the original films, offering comic explanations for what happens there.",
+       "series": "Tag & Bink",
+       "n": "Dark Horse (2001), 2 issues, by Kevin Rubio, art by Lucas Marangon",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "the-rebel-four-star-wars-tales",
+       "y": "—",
+       "t": "The Rebel Four (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Comic short in which a band of Rebels tries to stop an Imperial base going up on an abandoned world while Vader picks them off with traps.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #9 (Dark Horse, 2001), by Jay Stephens",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "the-revenge-of-tag-bink-star-wars-tales",
+       "y": "—",
+       "t": "The Revenge of Tag & Bink (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A short comic sequel that brings back the bumbling pair from Tag & Bink Are Dead for another gag story outside continuity.",
+       "series": "Tag & Bink",
+       "n": "Star Wars Tales #12 (Dark Horse, 2002), by Kevin Rubio",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "best-birthday-ever-star-wars-tales",
+       "y": "—",
+       "t": "Best Birthday Ever (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Bib Fortuna and Salacious Crumb scramble to get Jabba's late birthday present, a rancor, back from an interstellar parcel service before the Hutt notices.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #16 (Dark Horse, 2003), by Tod C. Parkhill, art by Joey Mason",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "into-the-great-unknown-star-wars-tales",
+       "y": "—",
+       "t": "Into the Great Unknown (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A blind hyperspace jump strands Han and Chewbacca on a strangely Earth-like planet; much later an archaeologist named Jones goes looking for a legend.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #19 (Dark Horse, 2004), by W. Haden Blackman, art by Sean Gordon Murphy",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "problem-solvers-star-wars-tales",
+       "y": "—",
+       "t": "Problem Solvers (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Months after Endor, Leia asks Han to find the New Republic a new tech team; he has passed the job to C-3PO, and Ewoks get into the computer room.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #20 (Dark Horse, 2004), by Chris Eliopoulos",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "melvin-fett-star-wars-tales",
+       "y": "—",
+       "t": "Melvin Fett (Star Wars Tales)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Boba Fett's cousin Melvin goes to Tatooine to claim a bounty on Jar Jar Binks and prove himself, and mistakes a Jawa with a souvenir cup for his target.",
+       "series": "Star Wars Tales, outside continuity",
+       "n": "Star Wars Tales #20 (Dark Horse, 2004), by James Kochalka",
+       "lay": "other",
+       "form": "Out-of-continuity short"
+      },
+      {
+       "id": "star-wars-manga-black",
+       "y": "—",
+       "t": "Star Wars Manga: Black",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Japanese-made anthology outside continuity: Perfect Evil part 1 by Hiromoto, plus Tantive IV, Evil Eyes and Dear Anakin by other creators. Companion to the Silver volume.",
+       "n": "Tokyopop (2005), art by Shin-ichi Hiromoto, Formalin, Nao and Furi Furi Company; one contributor calls it non-canon, the book itself does not say",
+       "lay": "other",
+       "form": "Manga anthology"
+      },
+      {
+       "id": "star-wars-manga-silver",
+       "y": "—",
+       "t": "Star Wars Manga: Silver",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Second half of the Japanese anthology: Perfect Evil concludes in part 2, alongside a Jawa comedy, Phantasmagoria, Vader against R2-D2 and C-3PO, and Dark Jedi.",
+       "n": "Tokyopop (2005), art by Shin-ichi Hiromoto, Hitoshi Ariga, Baron Ueda and others; one contributor calls it non-canon, the book itself does not say",
+       "lay": "other",
+       "form": "Manga anthology"
+      },
+      {
+       "id": "tag-bink-ii-the-return-of-tag-bink-speci",
+       "y": "—",
+       "t": "Tag & Bink II: The Return of Tag & Bink Special Edition",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A reworked take on the pair's sequel: Tag and Bink help Lando and a Rebel spy try to free Han Solo from Jabba's palace, and everything keeps going wrong.",
+       "series": "Tag & Bink",
+       "n": "Dark Horse (2006), by Kevin Rubio, art by Lucas Marangon",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "lego-star-wars-bombad-bounty",
+       "y": "—",
+       "t": "LEGO Star Wars: Bombad Bounty",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Darth Vader hires Boba Fett to get rid of Jar Jar Binks, whose clumsiness has wrecked his plans. The chase stumbles through scenes of the original trilogy. Told in two parts.",
+       "series": "LEGO Star Wars",
+       "n": "The LEGO Group (2010), made by M2Film; StarWars.com lists it under 2012",
+       "lay": "other",
+       "form": "LEGO special"
+      },
+      {
+       "id": "lego-star-wars-the-empire-strikes-out",
+       "y": "—",
+       "t": "LEGO Star Wars: The Empire Strikes Out",
+       "k": "tv",
+       "audio": "na",
+       "syn": "An original comic story mixing both trilogies: Luke goes after an Imperial base on Naboo while fans mob him, and Darth Vader finds himself with a rival in Darth Maul.",
+       "series": "LEGO Star Wars",
+       "n": "Cartoon Network (2012), by Michael Price, directed by Guy Vasilovich",
+       "lay": "other",
+       "form": "LEGO special"
+      },
+      {
+       "id": "darth-vader-and-son",
+       "y": "—",
+       "t": "Darth Vader and Son",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Gag cartoons imagining Vader as an involved, protective dad to young Luke, turning lightsaber practice, snacks and a day at the Death Star into family moments.",
+       "series": "Darth Vader and Son",
+       "n": "Chronicle Books (2012), by Jeffrey Brown",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "the-star-wars",
+       "y": "—",
+       "t": "The Star Wars",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Comic of George Lucas's 1974 rough draft, a very different Star Wars with a Jedi named Annikin Starkiller, General Luke Skywalker and a six-foot lizard called Han Solo.",
+       "n": "Dark Horse (2013–2014), 8 issues, by J. W. Rinzler, art by Mike Mayhew",
+       "lay": "other",
+       "form": "Rough-draft version"
+      },
+      {
+       "id": "vader-s-little-princess",
+       "y": "—",
+       "t": "Vader's Little Princess",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Follow-up with Vader raising Leia from sweet little girl to rebellious teenager, recasting classic moments as tea parties and fights over clothes and phone time.",
+       "series": "Darth Vader and Son",
+       "n": "Chronicle Books (2013), by Jeffrey Brown",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "goodnight-darth-vader",
+       "y": "—",
+       "t": "Goodnight Darth Vader",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Bedtime gag book: Vader tries to get the twins Luke and Leia to sleep, and his story looks in on Yoda, R2-D2, Han, Boba Fett and others turning in.",
+       "series": "Darth Vader and Son",
+       "n": "Chronicle Books (2014), by Jeffrey Brown",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "darth-vader-and-friends",
+       "y": "—",
+       "t": "Darth Vader and Friends",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Cartoons on friendship across the galaxy: Vader and the Emperor, Leia and the Ewoks, Han and Chewie, the droids and bounty hunters, with jealousy and parties.",
+       "series": "Darth Vader and Son",
+       "n": "Chronicle Books (2015), by Jeffrey Brown",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "a-vader-family-sithmas",
+       "y": "—",
+       "t": "A Vader Family Sithmas",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Holiday follow-up: Vader juggles running the Empire with his children's festivities, from an Imperial gift swap to gingerbread Death Stars and sledding.",
+       "series": "Darth Vader and Son",
+       "n": "Chronicle Books (2021), by Jeffrey Brown",
+       "lay": "other",
+       "form": "Comedy"
       }
      ]
     },
@@ -5066,6 +7303,36 @@ window.SWDATA = {
        "audio": "na",
        "qid": "darkforcesnovellas",
        "syn": "Kyle Katarn confronts the Dark Jedi Jerec on Ruusan, where the Valley of the Jedi is at stake, in the closing book of the Dark Forces illustrated trilogy."
+      },
+      {
+       "id": "dark-forces-rebel-agent-audio-drama",
+       "y": "5–6 ABY",
+       "t": "Dark Forces: Rebel Agent (audio drama)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Full-cast version of the second book: after learning his father was murdered, Kyle Katarn follows the trail of the Valley of the Jedi.",
+       "n": "HighBridge Audio (1998), 2 cassettes, by John Whitman",
+       "lay": "retelling",
+       "of": [
+        "dark-forces-rebel-agent"
+       ],
+       "form": "Audio drama",
+       "asrc": "https://starwars.archivum.wiki/article/dark_forces:_rebel_agent_audio_drama"
+      },
+      {
+       "id": "dark-forces-jedi-knight-audio-drama",
+       "y": "5–6 ABY",
+       "t": "Dark Forces: Jedi Knight (audio drama)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Full-cast version of the third book: the Dark Jedi Jerec marches on Ruusan for the Valley of the Jedi, while Kyle and Jan get there to oppose him.",
+       "n": "HighBridge Audio (1998), 2 cassettes, by John Whitman",
+       "lay": "retelling",
+       "of": [
+        "dark-forces-jedi-knight"
+       ],
+       "form": "Audio drama",
+       "asrc": "https://starwars.archivum.wiki/article/dark_forces:_jedi_knight_audio_drama"
       },
       {
        "id": "x-wing-rogue-squadron",
@@ -5241,6 +7508,48 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products/B0GN75YCQG?response_groups=product_attrs,contributors,product_desc"
       },
       {
+       "id": "heir-to-the-empire-comic-adaptation",
+       "y": "9 ABY",
+       "t": "Heir to the Empire (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "The first Thrawn novel condensed into six issues that keep mainly the plot-carrying dialogue, with stylised art that gives the Noghri and Pellaeon a different look.",
+       "n": "Dark Horse (1995–1996), 6 issues, by Mike Baron, art by Olivier Vatine, Fred Blanchard",
+       "lay": "retelling",
+       "of": [
+        "heir-to-the-empire"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "dark-force-rising-comic-adaptation",
+       "y": "9 ABY",
+       "t": "Dark Force Rising (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "The middle Thrawn novel as a six-issue comic, dense with plot, with a new art team whose Pellaeon is younger and sturdier than in the previous series.",
+       "n": "Dark Horse (1997), 6 issues, by Mike Baron, art by Terry Dodson, Kevin Nowlan",
+       "lay": "retelling",
+       "of": [
+        "dark-force-rising"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "the-last-command-comic-adaptation",
+       "y": "9 ABY",
+       "t": "The Last Command (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "The closing Thrawn novel in six issues, largely faithful, with heavier text and more splash pages than the earlier two and a new first-issue image not found in the book.",
+       "n": "Dark Horse (1997–1998), 6 issues, by Mike Baron, art by Edvin Biukovic, Eric Shanower",
+       "lay": "retelling",
+       "of": [
+        "the-last-command"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
        "id": "dark-empire",
        "y": "10 ABY",
        "t": "Dark Empire",
@@ -5292,6 +7601,36 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Jabba the Hutt hires Boba Fett to capture an intergalactic magician who is said to hold the key to Jabba’s future.",
        "n": "Three Dark Horse one-shots (1995–97), by John Wagner and Cam Kennedy; collected 1998"
+      },
+      {
+       "id": "dark-empire-audio-drama",
+       "y": "10 ABY",
+       "t": "Dark Empire (audio drama)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Full-cast version of the comic with fuller dialogue: Ackbar takes Dodonna's place, Luke and the twins get new hologram moments, and some action is cut.",
+       "n": "Time Warner AudioBooks (1994), 2 cassettes, by John Whitman",
+       "lay": "retelling",
+       "of": [
+        "dark-empire"
+       ],
+       "form": "Audio drama",
+       "asrc": "https://starwars.archivum.wiki/article/dark_empire_(audio"
+      },
+      {
+       "id": "dark-empire-ii-audio-drama",
+       "y": "10 ABY",
+       "t": "Dark Empire II (audio drama)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Full-cast version of the second series: it drops Lando and the droids, among others, adds a Luke and Kam Solusar duel and trims the Duros sequence.",
+       "n": "Time Warner AudioBooks (1995), 2 cassettes, by John Whitman",
+       "lay": "retelling",
+       "of": [
+        "dark-empire-ii"
+       ],
+       "form": "Audio drama",
+       "asrc": "https://starwars.archivum.wiki/article/dark_empire_ii_(audio"
       },
       {
        "id": "empire-s-end",
@@ -5396,6 +7735,36 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Kir Kanos, working as the bounty hunter Kenix Kil, goes after Massimo, who betrayed New Republic officer Mirith Sinn, although there is no bounty to collect.",
        "n": "Strip in Dark Horse Extra #21–24 (2000), by Randy Stradley"
+      },
+      {
+       "id": "empire-s-end-audio-drama",
+       "y": "11 ABY",
+       "t": "Empire's End (audio drama)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A 43-minute full-cast version on one CD, first issued as a bonus in the Dark Empire collector's set, with more dialogue than the comic and a female Jenks.",
+       "n": "Time Warner AudioBooks (1995), 1 CD, by John Whitman",
+       "lay": "retelling",
+       "of": [
+        "empire-s-end"
+       ],
+       "form": "Audio drama",
+       "asrc": "https://starwars.archivum.wiki/article/empire's_end_(audio"
+      },
+      {
+       "id": "crimson-empire-audio-drama",
+       "y": "11 ABY",
+       "t": "Crimson Empire (audio drama)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Full-cast version of the six-issue comic about Royal Guards Kir Kanos and Carnor Jax turned enemies, directed by Peter Moore with film music.",
+       "n": "HighBridge Audio (1999), 2 cassettes, from the comic by Mike Richardson and Randy Stradley; the adapter is not credited on the pages read",
+       "lay": "retelling",
+       "of": [
+        "crimson-empire"
+       ],
+       "form": "Audio drama",
+       "asrc": "https://starwars.archivum.wiki/article/crimson_empire_(audio"
       },
       {
        "id": "children-of-the-jedi",
@@ -7904,6 +10273,52 @@ window.SWDATA = {
        "n": "Dark Horse graphic novel (March 2025), by George Mann and Andrea Mutti; three moments of his life. Sources give 62–39 or 32 BBY"
       },
       {
+       "id": "c-william-shakespeare-s-the-phantom-of-men",
+       "y": "32 BBY",
+       "t": "William Shakespeare's The Phantom of Menace",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Episode I retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+       "series": "William Shakespeare's Star Wars",
+       "n": "Quirk Books (2015), by Ian Doescher",
+       "lay": "retelling",
+       "of": [
+        "c-tpm"
+       ],
+       "form": "Shakespearean play"
+      },
+      {
+       "id": "c-the-phantom-menace-read-along-storybook-",
+       "y": "32 BBY",
+       "t": "The Phantom Menace Read-Along Storybook and CD",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A newer storybook-and-CD telling of Episode I with art by Brian Rood, made to be read along with its recording.",
+       "series": "Read-Along Storybooks with CD",
+       "n": "Disney–Lucasfilm Press (2017), by Elizabeth Schaefer, art by Brian Rood",
+       "lay": "retelling",
+       "of": [
+        "c-tpm"
+       ],
+       "form": "Read-along book and CD",
+       "asrc": "https://starwars.archivum.wiki/article/The_Phantom_Menace_Read-Along_Storybook_and_CD"
+      },
+      {
+       "id": "c-the-phantom-menace-idw-graphic-novel-ada",
+       "y": "32 BBY",
+       "t": "The Phantom Menace (IDW graphic novel adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "About 80 pages retelling Episode I, in which Qui-Gon and Obi-Wan rescue Queen Amidala and meet Anakin; adapted by Alessandro Ferrari and first made for Europe.",
+       "series": "IDW film graphic novels",
+       "n": "IDW (2021), by Alessandro Ferrari",
+       "lay": "retelling",
+       "of": [
+        "c-tpm"
+       ],
+       "form": "Graphic novel adaptation"
+      },
+      {
        "id": "c-obi-wan-anakin-comic",
        "y": "29 BBY",
        "t": "Obi-Wan & Anakin",
@@ -8038,6 +10453,52 @@ window.SWDATA = {
        "n": "Dark Horse graphic novel (March 2026), by Michael Moreci and Caio Filipe. Sources give 22 or 21 BBY"
       },
       {
+       "id": "c-william-shakespeare-s-the-clone-army-att",
+       "y": "22 BBY",
+       "t": "William Shakespeare's The Clone Army Attacketh",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Episode II retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+       "series": "William Shakespeare's Star Wars",
+       "n": "Quirk Books (2015), by Ian Doescher",
+       "lay": "retelling",
+       "of": [
+        "c-aotc"
+       ],
+       "form": "Shakespearean play"
+      },
+      {
+       "id": "c-attack-of-the-clones-read-along-storyboo",
+       "y": "22 BBY",
+       "t": "Attack of the Clones Read-Along Storybook and CD",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "An illustrated storybook-and-CD set that goes back through Episode II, one of the prequel read-alongs issued in early 2017.",
+       "series": "Read-Along Storybooks with CD",
+       "n": "Disney–Lucasfilm Press (2017), by Elizabeth Schaefer",
+       "lay": "retelling",
+       "of": [
+        "c-aotc"
+       ],
+       "form": "Read-along book and CD",
+       "asrc": "https://youtini.com/book/attack-of-the-clones-read-along-storybook"
+      },
+      {
+       "id": "c-attack-of-the-clones-idw-graphic-novel-a",
+       "y": "22 BBY",
+       "t": "Attack of the Clones (IDW graphic novel adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "IDW's comic of Episode II for young readers and longtime fans: Obi-Wan and Anakin guard Padmé after an assassination attempt and uncover a threat to the Republic.",
+       "series": "IDW film graphic novels",
+       "n": "IDW (2021), by Alessandro Ferrari",
+       "lay": "retelling",
+       "of": [
+        "c-aotc"
+       ],
+       "form": "Graphic novel adaptation"
+      },
+      {
        "id": "c-age-of-republic",
        "y": "20 BBY",
        "t": "Star Wars: Age of Republic",
@@ -8127,6 +10588,170 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Dark Horse anthology of separate stories, from Yoda and Mace Windu fighting Count Dooku to Luke and Leia raiding a base and Rey and Chewbacca facing a bounty hunter.",
        "n": "Dark Horse anthology series (2022–23), twelve issues and an annual, by Cecil Castellucci, Amanda Deibert and Michael Moreci"
+      },
+      {
+       "id": "c-lego-star-wars-droid-tales",
+       "y": "—",
+       "t": "LEGO Star Wars: Droid Tales",
+       "k": "tv",
+       "audio": "na",
+       "syn": "C-3PO recounts the first six films in his own comic way, inside a new frame story in which R2-D2 is kidnapped after Endor and Threepio and Admiral Ackbar give chase.",
+       "series": "LEGO Star Wars",
+       "n": "Disney XD (2015), 5 episodes, by Michael Price, Matty Smith, Mick Kelly, directed by Michael Hegner, Martin Skov",
+       "lay": "other",
+       "of": [
+        "c-tpm",
+        "c-aotc",
+        "c-rots",
+        "c-anh",
+        "c-esb",
+        "c-rotj"
+       ],
+       "form": "LEGO series"
+      },
+      {
+       "id": "c-star-wars-the-prequel-trilogy-a-graphic-",
+       "y": "32–19 BBY",
+       "t": "Star Wars: The Prequel Trilogy – A Graphic Novel",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Single-volume comic version of Episodes I-III, from the meeting with young Anakin on Tatooine to his fall and transformation into Darth Vader.",
+       "n": "Disney Lucasfilm Press (2017), by Alessandro Ferrari, art by Matteo Piana, Ingo Römling and others",
+       "lay": "retelling",
+       "of": [
+        "c-tpm",
+        "c-aotc",
+        "c-rots"
+       ],
+       "form": "Graphic novel adaptation"
+      },
+      {
+       "id": "c-the-skywalker-saga",
+       "y": "32 BBY–34 ABY",
+       "t": "The Skywalker Saga",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Illustrated single-volume retelling of Episodes I to VIII for ages 10 to 14, seen through the eyes of Anakin, Luke, Leia and Rey.",
+       "n": "Published 2019, by Delilah S. Dawson, art by Brian Rood",
+       "lay": "retelling",
+       "of": [
+        "c-tpm",
+        "c-aotc",
+        "c-rots",
+        "c-anh",
+        "c-esb",
+        "c-rotj",
+        "c-tfa",
+        "c-tlj"
+       ],
+       "form": "Illustrated retelling"
+      },
+      {
+       "id": "c-lego-star-wars-the-skywalker-saga",
+       "y": "—",
+       "t": "LEGO Star Wars: The Skywalker Saga",
+       "k": "game",
+       "audio": "na",
+       "syn": "All nine saga films rebuilt as a new game: start with any trilogy, five main levels per film, explorable planets between them and an optional mumble-only mode.",
+       "series": "LEGO Star Wars",
+       "n": "Warner Bros. Games (2022), developed by Traveller's Tales, directed by James McLoughlin",
+       "lay": "other",
+       "of": [
+        "c-tpm",
+        "c-aotc",
+        "c-rots",
+        "c-anh",
+        "c-esb",
+        "c-rotj",
+        "c-tfa",
+        "c-tlj",
+        "c-tros"
+       ],
+       "form": "LEGO game"
+      },
+      {
+       "id": "c-star-wars-die-skywalker-saga-german-film",
+       "y": "32 BBY–35 ABY",
+       "t": "Star Wars: Die Skywalker Saga (German film audio dramas)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "German-language audio dramas of the nine saga films, built on the dubbed film voices and sound; gathered as a nine-CD box of about ten hours.",
+       "n": "Walt Disney Records, German (box set 2024, single discs earlier), by Oliver Döring and Gabriele Bingenheimer",
+       "lay": "retelling",
+       "of": [
+        "c-tpm",
+        "c-aotc",
+        "c-rots",
+        "c-anh",
+        "c-esb",
+        "c-rotj",
+        "c-tfa",
+        "c-tlj",
+        "c-tros"
+       ],
+       "form": "Audio drama",
+       "asrc": "https://www.exlibris.ch/de/musik/cd/star-wars/star-wars-die-skywalker-saga-9cd-hoerspielbox/id/0050087552954/"
+      },
+      {
+       "id": "c-the-clone-wars-season-7-volume-1-screen-",
+       "y": "22–19 BBY",
+       "t": "The Clone Wars: Season 7: Volume 1 (Screen Comix)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "320-page photo-comic retelling the first six episodes of the seventh season, using the show's own frames and dialogue.",
+       "series": "Screen Comix",
+       "n": "Random House (2020)",
+       "lay": "retelling",
+       "of": [
+        "c-clone-wars-tv"
+       ],
+       "form": "Photo comic"
+      },
+      {
+       "id": "c-the-clone-wars-ahsoka-vs-maul-screen-com",
+       "y": "22–19 BBY",
+       "t": "The Clone Wars: Ahsoka vs. Maul (Screen Comix)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Screen Comix paperback for young readers from The Clone Wars, listed by libraries as the second volume of its season seven photo-comic.",
+       "series": "Screen Comix",
+       "n": "Random House (2023)",
+       "lay": "retelling",
+       "of": [
+        "c-clone-wars-tv"
+       ],
+       "form": "Photo comic"
+      },
+      {
+       "id": "c-william-shakespeare-s-tragedy-of-the-sit",
+       "y": "19 BBY",
+       "t": "William Shakespeare's Tragedy of the Sith's Revenge",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Episode III retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+       "series": "William Shakespeare's Star Wars",
+       "n": "Quirk Books (2015), by Ian Doescher",
+       "lay": "retelling",
+       "of": [
+        "c-rots"
+       ],
+       "form": "Shakespearean play"
+      },
+      {
+       "id": "c-revenge-of-the-sith-read-along-storybook",
+       "y": "19 BBY",
+       "t": "Revenge of the Sith Read-Along Storybook and CD",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "An illustrated storybook-and-CD set that goes back through Episode III, one of the prequel read-alongs issued in early 2017.",
+       "series": "Read-Along Storybooks with CD",
+       "n": "Disney–Lucasfilm Press (2017), by Elizabeth Schaefer",
+       "lay": "retelling",
+       "of": [
+        "c-rots"
+       ],
+       "form": "Read-along book and CD",
+       "asrc": "https://youtini.com/book/revenge-of-the-sith-read-along-storybook"
       }
      ]
     },
@@ -8197,6 +10822,20 @@ window.SWDATA = {
        "syn": "Newly made Darth Vader, watched by the Emperor, hunts for a way to conquer death, a quest that pulls him toward a dark ritual on Mustafar and a Force-wielding shaman on Diso.",
        "n": "Adult novel by Adam Christopher (November 2025)",
        "asrc": "https://www.audible.com/pd/Star-Wars-Master-of-Evil-Audiobook/B0F8VZTJVZ"
+      },
+      {
+       "id": "c-the-bad-batch-junior-novelization",
+       "y": "19 BBY",
+       "t": "The Bad Batch (junior novelization)",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "French-market novel for young readers adapting the series: Clone Force 99 refuses the order to kill the Jedi and flees with Omega from Imperial pursuit.",
+       "n": "Hachette Jeunesse (2023), by S.T. Bende; published in French only",
+       "lay": "retelling",
+       "of": [
+        "c-bad-batch"
+       ],
+       "form": "Junior novelization"
       },
       {
        "id": "c-tales-of-the-empire",
@@ -8396,6 +11035,20 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Delilah%20S.%20Dawson&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
       },
       {
+       "id": "c-jedi-fallen-order-manga-adaptation",
+       "y": "14 BBY",
+       "t": "Jedi: Fallen Order (manga adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Manga of the 2019 game: Cal Kestis, a former Padawan hunted by the Inquisitorius, joins a former Jedi and a pilot to try to revive the Jedi Order. It condenses the game's puzzles and combat.",
+       "n": "Panini Manga in Europe (2026), 3 volumes so far, by Mangado and Sideranch; Random House Worlds publishes it in the US from 2027",
+       "lay": "retelling",
+       "of": [
+        "c-fallen-order"
+       ],
+       "form": "Manga adaptation"
+      },
+      {
        "id": "c-most-wanted",
        "y": "13 BBY",
        "t": "Most Wanted",
@@ -8511,7 +11164,71 @@ window.SWDATA = {
        "syn": "The Expanded Edition adds Han’s Imperial Navy years and his tribunal, Qi’ra’s past, the Rebellion’s first stirrings, and scenes salvaged from the Kasdans’ alternate script drafts.",
        "series": "Film novelizations",
        "qid": "solonov",
-       "asrc": "https://www.overdrive.com/media/4003694/solo"
+       "asrc": "https://www.overdrive.com/media/4003694/solo",
+       "of": [
+        "c-solo"
+       ],
+       "form": "Novelization"
+      },
+      {
+       "id": "c-solo-junior-novelization",
+       "y": "10 BBY",
+       "t": "Solo (junior novelization)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Joe Schreiber's prose retelling of Solo: A Star Wars Story for readers aged about 8 to 12, separate from Mur Lafferty's adult novelization.",
+       "n": "Published 2018, by Joe Schreiber",
+       "lay": "retelling",
+       "of": [
+        "c-solo"
+       ],
+       "form": "Junior novelization",
+       "asrc": "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN"
+      },
+      {
+       "id": "c-solo-a-star-wars-story-read-along-storyb",
+       "y": "10 BBY",
+       "t": "Solo: A Star Wars Story Read-Along Storybook and CD",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A 32-page book-and-CD version of the Han Solo film, with sound effects, word-for-word narration and character voices.",
+       "series": "Read-Along Storybooks with CD",
+       "n": "Disney–Lucasfilm Press (2018)",
+       "lay": "retelling",
+       "of": [
+        "c-solo"
+       ],
+       "form": "Read-along book and CD",
+       "asrc": "https://www.angusrobertson.com.au/books/solo-a-star-wars-story-read-along-storybook-and-cd-lucasfilm-press/p/9781368016261"
+      },
+      {
+       "id": "c-solo-comic-adaptation",
+       "y": "10 BBY",
+       "t": "Solo (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Marvel's seven-issue comic version of Solo: A Star Wars Story, written by Robbie Thompson. The collected edition also includes a Beckett one-shot.",
+       "n": "Marvel (2018–2019), 7 issues, by Robbie Thompson, art by Leonard Kirk",
+       "lay": "retelling",
+       "of": [
+        "c-solo"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "c-solo-idw-graphic-novel-adaptation",
+       "y": "10 BBY",
+       "t": "Solo (IDW graphic novel adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "IDW's compact all-ages retelling of Solo, about 80 pages, adapted by Alessandro Ferrari with art by Roberto Santillo, originally for European readers.",
+       "series": "IDW film graphic novels",
+       "n": "IDW (2019), by Alessandro Ferrari, art by Roberto Santillo",
+       "lay": "retelling",
+       "of": [
+        "c-solo"
+       ],
+       "form": "Graphic novel adaptation"
       },
       {
        "id": "c-jedi-survivor",
@@ -8546,6 +11263,20 @@ window.SWDATA = {
        "n": "Marvel miniseries (2024), four issues, by Rodney Barnes and Ramon Rosanas"
       },
       {
+       "id": "c-obi-wan-kenobi-comic-adaptation",
+       "y": "9 BBY",
+       "t": "Obi-Wan Kenobi (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Six-issue Marvel miniseries that retells the live-action Disney+ series Obi-Wan Kenobi in comic form, written by Jody Houser with pencils by Salvador Larroca.",
+       "n": "Marvel (2023–2024), 6 issues, by Jody Houser, art by Salvador Larroca",
+       "lay": "retelling",
+       "of": [
+        "c-obi-wan-kenobi"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
        "id": "c-edge-of-the-abyss",
        "y": "6 BBY",
        "t": "Edge of the Abyss",
@@ -8570,6 +11301,34 @@ window.SWDATA = {
        "sn": 1,
        "st": 3,
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Timothy%20Zahn&title=Thrawn&response_groups=product_desc,product_attrs,contributors,media&num_results=50&content_type=Product"
+      },
+      {
+       "id": "c-thrawn-comic-adaptation",
+       "y": "15–2 BBY",
+       "t": "Thrawn (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Marvel's six-issue version of Timothy Zahn's 2017 novel: Thrawn climbs the Imperial ranks with Eli Vanto as his aide, while Arihnda Pryce pursues a rise of her own.",
+       "n": "Marvel (2018), 6 issues, by Jody Houser, art by Luke Ross",
+       "lay": "retelling",
+       "of": [
+        "c-thrawn"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "c-thrawn-the-manga",
+       "y": "15–2 BBY",
+       "t": "Thrawn: The Manga",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Man Tsang's manga of Zahn's novel. Volume 1 covers roughly the first act, from Thrawn's exile from the Chiss Ascendancy into his early Imperial rise, staying closer to the book than Marvel did.",
+       "n": "Random House Worlds; Panini in Europe, 2026, volume 1 of a planned 4, art by Man Tsang",
+       "lay": "retelling",
+       "of": [
+        "c-thrawn"
+       ],
+       "form": "Manga adaptation"
       }
      ]
     },
@@ -8625,6 +11384,139 @@ window.SWDATA = {
        "n": "Junior novel (2014), by Ryder Windham; prelude to Star Wars Rebels"
       },
       {
+       "id": "c-star-wars-rebels-rise-of-the-rebels",
+       "y": "5 BBY",
+       "t": "Star Wars Rebels: Rise of the Rebels",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Prose versions of the four prelude shorts (The Machine in the Ghost, Art Attack, Entanglement, Property of Ezra Bridger) that introduce the Rebels crew.",
+       "series": "Star Wars Rebels chapter books",
+       "n": "Published 2014, by Michael Kogge",
+       "lay": "retelling",
+       "of": [
+        "c-rebels"
+       ],
+       "form": "Chapter book"
+      },
+      {
+       "id": "c-star-wars-rebels-droids-in-distress",
+       "y": "5 BBY",
+       "t": "Star Wars Rebels: Droids in Distress",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Chapter book adapting the Spark of Rebellion opener and the episodes Droids in Distress and Rise of the Old Masters from early season one of Rebels.",
+       "series": "Star Wars Rebels chapter books",
+       "n": "Published 2014, by Michael Kogge",
+       "lay": "retelling",
+       "of": [
+        "c-rebels"
+       ],
+       "form": "Chapter book"
+      },
+      {
+       "id": "c-star-wars-rebels-the-rebellion-begins",
+       "y": "5 BBY",
+       "t": "Star Wars Rebels: The Rebellion Begins",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Junior novelization of the start of Rebels season one, retelling Ezra's first encounter with the Ghost crew and his decision to join them.",
+       "n": "Published 2014, by Michael Kogge",
+       "lay": "retelling",
+       "of": [
+        "c-rebels"
+       ],
+       "form": "Junior novelization"
+      },
+      {
+       "id": "c-star-wars-rebels-ezra-s-duel-with-danger",
+       "y": "5 BBY",
+       "t": "Star Wars Rebels: Ezra's Duel with Danger",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Chapter book retelling three season one episodes of Rebels: Empire Day, Gathering Forces and Path of the Jedi, as one continuing read.",
+       "series": "Star Wars Rebels chapter books",
+       "n": "Published 2015, by Michael Kogge",
+       "lay": "retelling",
+       "of": [
+        "c-rebels"
+       ],
+       "form": "Chapter book"
+      },
+      {
+       "id": "c-star-wars-rebels-battle-to-the-end",
+       "y": "5 BBY",
+       "t": "Star Wars Rebels: Battle to the End",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Chapter book covering the last three episodes of Rebels season one: Call to Action, Rebel Resolve and Fire Across the Galaxy.",
+       "series": "Star Wars Rebels chapter books",
+       "n": "Published 2015, by Michael Kogge",
+       "lay": "retelling",
+       "of": [
+        "c-rebels"
+       ],
+       "form": "Chapter book"
+      },
+      {
+       "id": "c-spark-of-rebellion-a-star-wars-rebels-ci",
+       "y": "5 BBY",
+       "t": "Spark of Rebellion: A Star Wars Rebels Cinestory Comic",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Screen-still comic covering the opening episodes of Rebels season one, as Ezra Bridger falls in with Kanan and the crew of the Ghost.",
+       "series": "Cinestory comics",
+       "n": "Joe Books (2017), by Dave Filoni",
+       "lay": "retelling",
+       "of": [
+        "c-rebels"
+       ],
+       "form": "Photo comic"
+      },
+      {
+       "id": "c-path-of-the-jedi-a-star-wars-rebels-cine",
+       "y": "5 BBY",
+       "t": "Path of the Jedi: A Star Wars Rebels Cinestory Comic",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Screen-capture comic of later season one Rebels episodes, including Ezra and Kanan's visit to a Jedi temple on Lothal in search of guidance.",
+       "series": "Cinestory comics",
+       "n": "Joe Books (2017), by Dave Filoni",
+       "lay": "retelling",
+       "of": [
+        "c-rebels"
+       ],
+       "form": "Photo comic"
+      },
+      {
+       "id": "c-maul-a-star-wars-rebels-cinestory-comic",
+       "y": "5 BBY",
+       "t": "Maul: A Star Wars Rebels Cinestory Comic",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Gathers Rebels episodes from seasons two and three about Maul's return, his manipulation of Ezra and his hunt for Obi-Wan Kenobi, told with images from the show.",
+       "series": "Cinestory comics",
+       "n": "Joe Books (2018), by Dave Filoni",
+       "lay": "retelling",
+       "of": [
+        "c-rebels"
+       ],
+       "form": "Photo comic"
+      },
+      {
+       "id": "c-star-wars-rebels-manga-adaptation",
+       "y": "5 BBY",
+       "t": "Star Wars Rebels (manga adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Manga of the animated series: on Lothal, teenage con artist Ezra, who has latent Force ability, joins the Jedi survivor Kanan and the crew of the Ghost as a rebellion takes shape.",
+       "n": "LINE Manga in Japan; Yen Press in English, 2019–2022, 3 volumes, art by Akira Aoki",
+       "lay": "retelling",
+       "of": [
+        "c-rebels"
+       ],
+       "form": "Manga adaptation"
+      },
+      {
        "id": "c-leia-princess-alderaan",
        "y": "3 BBY",
        "t": "Leia: Princess of Alderaan",
@@ -8644,6 +11536,20 @@ window.SWDATA = {
        "n": "Marvel series (2022–23), ten issues, by Marc Guggenheim"
       },
       {
+       "id": "c-leia-princess-of-alderaan-manga-adaptati",
+       "y": "3 BBY",
+       "t": "Leia, Princess of Alderaan (manga adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Manga of Gray's novel: young Leia, preparing to be named heir, learns that her parents secretly lead the new Rebellion and must weigh duty to Alderaan against the fight with the Empire.",
+       "n": "LINE Manga in Japan; Yen Press in English, 2019–2022, 2 volumes, art by Haruichi",
+       "lay": "retelling",
+       "of": [
+        "c-leia-princess-alderaan"
+       ],
+       "form": "Manga adaptation"
+      },
+      {
        "id": "c-thrawn-alliances",
        "y": "2 BBY",
        "t": "Thrawn: Alliances",
@@ -8656,6 +11562,20 @@ window.SWDATA = {
        "sn": 2,
        "st": 3,
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Timothy%20Zahn&title=Thrawn&response_groups=product_desc,product_attrs,contributors,media&num_results=50&content_type=Product"
+      },
+      {
+       "id": "c-thrawn-alliances-comic-adaptation",
+       "y": "2 BBY",
+       "t": "Thrawn: Alliances (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Four-issue comic of Zahn's novel, co-written by Zahn. Thrawn and Darth Vader, rivals for the Emperor's favor, share a mission that echoes an earlier hunt for Padmé Amidala.",
+       "n": "Marvel (2024), 4 issues, by Jody Houser, Timothy Zahn, art by Pat Olliffe, Andrea Di Vito",
+       "lay": "retelling",
+       "of": [
+        "c-thrawn-alliances"
+       ],
+       "form": "Comic adaptation"
       },
       {
        "id": "c-thrawn-treason",
@@ -8756,6 +11676,20 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Beth%20Revis&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
       },
       {
+       "id": "c-guardians-of-the-whills-manga-adaptation",
+       "y": "1 BBY",
+       "t": "Guardians of the Whills (manga adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Manga of Greg Rucka's novel: on occupied Jedha, temple guardians Baze and Chirrut get an offer of help from Saw Gerrera and must decide how far they will compromise for peace.",
+       "n": "VIZ Media (2021), by Jon Tsuei (from Greg Rucka's novel), art by Subaru",
+       "lay": "retelling",
+       "of": [
+        "c-guardians-whills"
+       ],
+       "form": "Manga adaptation"
+      },
+      {
        "id": "c-rogue-one",
        "y": "0 BBY",
        "t": "Rogue One: A Star Wars Story",
@@ -8773,7 +11707,11 @@ window.SWDATA = {
        "syn": "Alexander Freed’s harder-edged adaptation follows Jyn Erso, Cassian Andor, and their doomed crew inside the desperate theft of the Death Star plans, with new scenes and expanded material beyond the film.",
        "series": "Film novelizations",
        "qid": "r1nov",
-       "asrc": "https://www.overdrive.com/media/3070066/rogue-one-a-star-wars-story"
+       "asrc": "https://www.overdrive.com/media/3070066/rogue-one-a-star-wars-story",
+       "of": [
+        "c-rogue-one"
+       ],
+       "form": "Novelization"
       },
       {
        "id": "c-anh",
@@ -8979,6 +11917,110 @@ window.SWDATA = {
        "n": "Young-reader novel (2015), by Greg Rucka, illustrated by Phil Noto; Journey to The Force Awakens"
       },
       {
+       "id": "c-rogue-one-junior-novelization",
+       "y": "0 BBY",
+       "t": "Rogue One (junior novelization)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Matt Forbeck's middle-grade prose version of the film Rogue One, published as a shorter companion to Alexander Freed's adult novelization.",
+       "n": "Disney Lucasfilm Press (2016), by Matt Forbeck",
+       "lay": "retelling",
+       "of": [
+        "c-rogue-one"
+       ],
+       "form": "Junior novelization",
+       "asrc": "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN"
+      },
+      {
+       "id": "c-rogue-one-comic-adaptation",
+       "y": "0 BBY",
+       "t": "Rogue One (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Six-issue Marvel retelling of the film that brings in material from the novelization and moments cut from the movie, with deeper character beats for Jyn, Cassian, Bodhi and others.",
+       "n": "Marvel (2017), 6 issues, by Jody Houser, art by Emilio Laiso",
+       "lay": "retelling",
+       "of": [
+        "c-rogue-one"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "c-rogue-one-idw-graphic-novel-adaptation",
+       "y": "0 BBY",
+       "t": "Rogue One (IDW graphic novel adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Roughly 80-page IDW comic of Rogue One for all ages, adapted by Alessandro Ferrari from the film and translated from a European edition.",
+       "series": "IDW film graphic novels",
+       "n": "IDW (2017), by Alessandro Ferrari, art by Andrea Parisi, Igor Chimisso, Matteo Piana",
+       "lay": "retelling",
+       "of": [
+        "c-rogue-one"
+       ],
+       "form": "Graphic novel adaptation"
+      },
+      {
+       "id": "c-the-princess-the-scoundrel-and-the-farm-",
+       "y": "0 BBY",
+       "t": "The Princess, the Scoundrel, and the Farm Boy",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Middle-grade retelling of A New Hope that centres on Leia, Han and Luke as they join forces against the Death Star while the Rebellion's hope runs short.",
+       "n": "Published 2015, by Alexandra Bracken",
+       "lay": "retelling",
+       "of": [
+        "c-anh"
+       ],
+       "form": "Middle-grade retelling"
+      },
+      {
+       "id": "c-a-new-hope-read-along-storybook-and-cd",
+       "y": "0 BBY",
+       "t": "A New Hope Read-Along Storybook and CD",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A newer read-along of the first film with Brian Rood's art and a CD of narration, music and character voices, from Luke meeting Obi-Wan to facing Vader.",
+       "series": "Read-Along Storybooks with CD",
+       "n": "Disney–Lucasfilm Press (2015), by Randy Thornton, art by Brian Rood",
+       "lay": "retelling",
+       "of": [
+        "c-anh"
+       ],
+       "form": "Read-along book and CD",
+       "asrc": "https://youtini.com/book/a-new-hope-read-along-storybook"
+      },
+      {
+       "id": "c-star-wars-a-new-hope-cinestory-comic",
+       "y": "0 BBY",
+       "t": "Star Wars: A New Hope Cinestory Comic",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A graphic novel built from screen captures of the 1977 film, issued by Joe Books to mark the saga's 40th anniversary.",
+       "series": "Cinestory comics",
+       "n": "Joe Books (2017)",
+       "lay": "retelling",
+       "of": [
+        "c-anh"
+       ],
+       "form": "Photo comic"
+      },
+      {
+       "id": "c-a-new-hope-idw-graphic-novel-adaptation",
+       "y": "0 BBY",
+       "t": "A New Hope (IDW graphic novel adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Standalone all-ages comic of Episode IV, about 80 pages, adapted by Alessandro Ferrari for the European market and translated by IDW.",
+       "series": "IDW film graphic novels",
+       "n": "IDW (2018), by Alessandro Ferrari, art by Alessandro Pastrovicchio, Davide Turotti, Igor Chimisso, Matteo Piana, Kawaii Studio",
+       "lay": "retelling",
+       "of": [
+        "c-anh"
+       ],
+       "form": "Graphic novel adaptation"
+      },
+      {
        "id": "c-the-ashes-of-jedha",
        "y": "1 ABY",
        "t": "The Ashes of Jedha",
@@ -9041,6 +12083,21 @@ window.SWDATA = {
        "audio": "na",
        "syn": "With the Death Star destroyed, Luke and Leia hunt for a new Rebel base and look to Crait, an old mining world where an ally of Leia's father comes into the story.",
        "n": "Marvel one-shot (2017) by Ben Acker and Ben Blacker, art by Mike Mayhew"
+      },
+      {
+       "id": "c-doctor-aphra-audio-drama",
+       "y": "0–1 ABY",
+       "t": "Doctor Aphra (audio drama)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A full-cast retelling of Aphra's part in Marvel's Darth Vader, told by Aphra herself as an unreliable recording, with added backstory and new scenes.",
+       "n": "Random House Audio (2020), by Sarah Kuhn",
+       "lay": "retelling",
+       "of": [
+        "c-darth-vader-2015"
+       ],
+       "form": "Audio drama",
+       "asrc": "https://books.apple.com/us/audiobook/doctor-aphra-star-wars-unabridged/id1524330964"
       },
       {
        "id": "c-the-escape",
@@ -9162,6 +12219,82 @@ window.SWDATA = {
        "audio": "na",
        "syn": "The Rebels dig in on the ice world Hoth while Darth Vader hunts for their base, Doctor Aphra faces life as a rebel, and Beilert Valance takes on a dangerous mission.",
        "n": "Marvel one-shot (December 2019), by Charles Soule, Greg Pak, Simon Spurrier and Ethan Sacks"
+      },
+      {
+       "id": "c-star-wars-galaxy-of-adventures",
+       "y": "0 BBY–3 ABY",
+       "t": "Star Wars Galaxy of Adventures",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Short animated reimaginings of key film moments for young viewers, such as Luke receiving his father's lightsaber, the wampa cave escape and Vader's entrance.",
+       "n": "Lucasfilm on YouTube (2018–2020), animated by Titmouse; the films linked are those the pages read mention",
+       "lay": "retelling",
+       "of": [
+        "c-rogue-one",
+        "c-anh",
+        "c-esb"
+       ],
+       "form": "Animated shorts"
+      },
+      {
+       "id": "c-so-you-want-to-be-a-jedi",
+       "y": "3 ABY",
+       "t": "So You Want to Be a Jedi?",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Retells The Empire Strikes Back with Luke's and Yoda's scenes in second person, casting the reader as Luke, and adds Jedi meditation exercises between chapters.",
+       "n": "Published 2015, by Adam Gidwitz",
+       "lay": "retelling",
+       "of": [
+        "c-esb"
+       ],
+       "form": "Middle-grade retelling"
+      },
+      {
+       "id": "c-the-empire-strikes-back-read-along-story",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back Read-Along Storybook and CD",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A newer read-along of the second film, illustrated by Brian Rood, with word-for-word narration and voices; it follows Luke's training with Yoda and Vader.",
+       "series": "Read-Along Storybooks with CD",
+       "n": "Disney–Lucasfilm Press (2015), art by Brian Rood",
+       "lay": "retelling",
+       "of": [
+        "c-esb"
+       ],
+       "form": "Read-along book and CD",
+       "asrc": "https://randomhousekids.com/books/809603/star-wars-the-empire-strikes-back-read-along-storybook-by-lucasfilm-press/"
+      },
+      {
+       "id": "c-the-empire-strikes-back-idw-graphic-nove",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back (IDW graphic novel adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Roughly 80-page IDW comic of Episode V for younger readers, written by Alessandro Ferrari and originally produced for Europe before its English translation.",
+       "series": "IDW film graphic novels",
+       "n": "IDW (2019), by Alessandro Ferrari, art by Andrea Parisi, Igor Chimisso, Matteo Piana",
+       "lay": "retelling",
+       "of": [
+        "c-esb"
+       ],
+       "form": "Graphic novel adaptation"
+      },
+      {
+       "id": "c-the-empire-strikes-back-screen-comix",
+       "y": "3 ABY",
+       "t": "The Empire Strikes Back (Screen Comix)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A 320-page retelling of Episode V assembled from the film's own frames and dialogue, following the Empire's pursuit of the Rebels after the first Death Star.",
+       "series": "Screen Comix",
+       "n": "Random House (2020)",
+       "lay": "retelling",
+       "of": [
+        "c-esb"
+       ],
+       "form": "Photo comic"
       },
       {
        "id": "c-rotj",
@@ -9292,6 +12425,230 @@ window.SWDATA = {
        "audio": "na",
        "syn": "One-shots set around the last film of the original trilogy, such as a plot to overthrow Jabba inside his palace and Ewoks trading tales round a fire on Endor.",
        "n": "Marvel one-shots (March to August 2023) for the film’s fortieth anniversary, each by a different team"
+      },
+      {
+       "id": "c-forces-of-destiny-daring-adventures-volu",
+       "y": "—",
+       "t": "Forces of Destiny: Daring Adventures, Volume 1",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Prose chapter book based on the Forces of Destiny animated shorts, with stories about Rey, Padmé and Sabine and introductions by Maz Kanata.",
+       "series": "Forces of Destiny chapter books",
+       "n": "Published 2017, by Emma Carlson Berne",
+       "lay": "retelling",
+       "of": [
+        "c-forces-of-destiny"
+       ],
+       "form": "Chapter book"
+      },
+      {
+       "id": "c-forces-of-destiny-daring-adventures-vo-2",
+       "y": "—",
+       "t": "Forces of Destiny: Daring Adventures, Volume 2",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Second prose chapter book based on the Forces of Destiny animated shorts, with adventures for Leia, Jyn Erso and Ahsoka and introductions by Maz Kanata.",
+       "series": "Forces of Destiny chapter books",
+       "n": "Published 2017, by Emma Carlson Berne",
+       "lay": "retelling",
+       "of": [
+        "c-forces-of-destiny"
+       ],
+       "form": "Chapter book"
+      },
+      {
+       "id": "c-forces-of-destiny-the-leia-chronicles",
+       "y": "—",
+       "t": "Forces of Destiny: The Leia Chronicles",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Chapter book based on the Forces of Destiny animated shorts, with three stories about Princess Leia, one of them among the Ewoks. For readers of about 6 to 8.",
+       "series": "Forces of Destiny chapter books",
+       "n": "Published 2018, by Emma Carlson Berne",
+       "lay": "retelling",
+       "of": [
+        "c-forces-of-destiny"
+       ],
+       "form": "Chapter book"
+      },
+      {
+       "id": "c-forces-of-destiny-the-rey-chronicles",
+       "y": "—",
+       "t": "Forces of Destiny: The Rey Chronicles",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Chapter book based on the Forces of Destiny animated shorts, the companion to The Leia Chronicles, with its stories given over to Rey, the scavenger who joins the Resistance.",
+       "series": "Forces of Destiny chapter books",
+       "n": "Published 2018, by Emma Carlson Berne",
+       "lay": "retelling",
+       "of": [
+        "c-forces-of-destiny"
+       ],
+       "form": "Chapter book"
+      },
+      {
+       "id": "c-lost-stars-manga-adaptation",
+       "y": "11 BBY–5 ABY",
+       "t": "Lost Stars (manga adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Manga of Claudia Gray's novel: friends Thane Kyrell and Ciena Ree, who share a love of flying on Jelucan, join the Imperial Academy after the Empire reaches their world.",
+       "n": "LINE in Japan; Yen Press in English, 2017–2019, 3 volumes, art by Yusaku Komiyama",
+       "lay": "retelling",
+       "of": [
+        "c-lost-stars"
+       ],
+       "form": "Manga adaptation"
+      },
+      {
+       "id": "c-phineas-and-ferb-star-wars",
+       "y": "—",
+       "t": "Phineas and Ferb: Star Wars",
+       "k": "tv",
+       "audio": "na",
+       "syn": "A New Hope seen from the sidelines: Phineas and Ferb are Tatooine moisture farmers who end up with the Death Star plans, with stormtroopers in pursuit.",
+       "n": "Disney Channel (2014), by Dani Vetere, Jim Bernstein, Martin Olson, Scott Peterson (story), directed by Robert F. Hughes, Sue Perrotto",
+       "lay": "other",
+       "of": [
+        "c-anh"
+       ],
+       "form": "Parody"
+      },
+      {
+       "id": "c-disney-infinity-3-0-rise-against-the-emp",
+       "y": "0 BBY–4 ABY",
+       "t": "Disney Infinity 3.0: Rise Against the Empire",
+       "k": "game",
+       "audio": "na",
+       "syn": "A toy-figure play set that condenses the original trilogy around Tatooine, Hoth and Endor, moving familiar scenes to new places or other characters.",
+       "series": "Disney Infinity 3.0",
+       "n": "Disney Interactive Studios (2015), developed by Avalanche Software and partner studios",
+       "lay": "retelling",
+       "of": [
+        "c-anh",
+        "c-esb",
+        "c-rotj"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "c-star-wars-hong-jacga-webtoon",
+       "y": "0 BBY–4 ABY",
+       "t": "Star Wars (Hong Jacga webtoon)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Korean full-colour webtoon retelling the original trilogy from young Luke Skywalker's point of view, starting with his youth on Tatooine. Also known as The Story Before The Force Awakens.",
+       "n": "Daum Webtoon in Korea; LINE Webtoon in English, 2015, 40 episodes, by Hong Jacga",
+       "lay": "retelling",
+       "of": [
+        "c-anh",
+        "c-esb",
+        "c-rotj"
+       ],
+       "form": "Webtoon adaptation"
+      },
+      {
+       "id": "c-star-wars-the-original-trilogy-a-graphic",
+       "y": "0 BBY–4 ABY",
+       "t": "Star Wars: The Original Trilogy – A Graphic Novel",
+       "k": "comic",
+       "audio": "na",
+       "syn": "All-ages single volume of Episodes IV-VI in a flat 2D style inspired by classic Disney animation, condensing each film to key moments at about a page per two minutes.",
+       "n": "Disney Lucasfilm Press (2016), by Alessandro Ferrari, art by Matteo Piana, Davide Turotti, Igor Chimisso, Kawaii Studio",
+       "lay": "retelling",
+       "of": [
+        "c-anh",
+        "c-esb",
+        "c-rotj"
+       ],
+       "form": "Graphic novel adaptation"
+      },
+      {
+       "id": "c-galaxy-of-adventures-chapter-book",
+       "y": "0 BBY–4 ABY",
+       "t": "Galaxy of Adventures Chapter Book",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "A short illustrated chapter book of mini-adventures drawn from moments in the saga, such as Luke receiving his lightsaber. Aimed at ages 5 to 8.",
+       "n": "Disney–Lucasfilm Press (2019); the publisher names scenes from these two films, and the full contents were not seen",
+       "lay": "retelling",
+       "of": [
+        "c-anh",
+        "c-rotj"
+       ],
+       "form": "Chapter book"
+      },
+      {
+       "id": "c-william-shakespeare-s-the-jedi-doth-retu",
+       "y": "4 ABY",
+       "t": "William Shakespeare's The Jedi Doth Return",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Episode VI retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+       "series": "William Shakespeare's Star Wars",
+       "n": "Quirk Books (2014), by Ian Doescher",
+       "lay": "retelling",
+       "of": [
+        "c-rotj"
+       ],
+       "form": "Shakespearean play"
+      },
+      {
+       "id": "c-beware-the-power-of-the-dark-side",
+       "y": "4 ABY",
+       "t": "Beware the Power of the Dark Side!",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Return of the Jedi told by a wry narrator who speaks straight to the reader, with footnotes on side matters and 'IN WHICH...' chapter titles.",
+       "n": "Published 2015, by Tom Angleberger",
+       "lay": "retelling",
+       "of": [
+        "c-rotj"
+       ],
+       "form": "Middle-grade retelling"
+      },
+      {
+       "id": "c-return-of-the-jedi-read-along-storybook-",
+       "y": "4 ABY",
+       "t": "Return of the Jedi Read-Along Storybook and CD",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A newer read-along of the third film, in which the Rebellion takes on a second Death Star, with music, sound effects and character voices.",
+       "series": "Read-Along Storybooks with CD",
+       "n": "Disney–Lucasfilm Press (2015)",
+       "lay": "retelling",
+       "of": [
+        "c-rotj"
+       ],
+       "form": "Read-along book and CD",
+       "asrc": "https://randomhousekids.com/books/809598/star-wars-return-of-the-jedi-read-along-storybook-by-lucasfilm-press/"
+      },
+      {
+       "id": "c-return-of-the-jedi-idw-graphic-novel-ada",
+       "y": "4 ABY",
+       "t": "Return of the Jedi (IDW graphic novel adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "IDW's short all-ages graphic novel of Episode VI, adapted by Alessandro Ferrari and translated into English from a version made for the European market.",
+       "series": "IDW film graphic novels",
+       "n": "IDW (2019), by Alessandro Ferrari, art by Andrea Parisi, Igor Chimisso, Matteo Piana",
+       "lay": "retelling",
+       "of": [
+        "c-rotj"
+       ],
+       "form": "Graphic novel adaptation"
+      },
+      {
+       "id": "c-lego-star-wars-the-freemaker-adventures",
+       "y": "—",
+       "t": "LEGO Star Wars: The Freemaker Adventures",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Between Empire and Jedi, the Freemaker siblings scavenge wrecks to build and sell ships, until young Rowan's Force sensitivity draws them into a hunt for the pieces of the Kyber Saber.",
+       "series": "LEGO Star Wars",
+       "n": "Disney XD (2016–2017), 2 seasons, 26 episodes, by Bill Motz and Bob Roth",
+       "lay": "other",
+       "form": "LEGO series"
       }
      ]
     },
@@ -9501,6 +12858,179 @@ window.SWDATA = {
        "n": "Young-reader novel (2023), by Mark Oshiro; prelude to the game Star Wars: Hunters"
       },
       {
+       "id": "c-the-mandalorian-junior-novelization",
+       "y": "9 ABY",
+       "t": "The Mandalorian (junior novelization)",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Joe Schreiber's junior novel retelling the whole first season of the Disney+ series The Mandalorian as a single prose book.",
+       "n": "Random House (2021), by Joe Schreiber",
+       "lay": "retelling",
+       "of": [
+        "c-mandalorian"
+       ],
+       "form": "Junior novelization"
+      },
+      {
+       "id": "c-the-mandalorian-season-1-volume-1-screen",
+       "y": "9 ABY",
+       "t": "The Mandalorian: Season 1: Volume 1 (Screen Comix)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A 320-page book that retells the first four episodes of season one with final frames and dialogue from the show, aimed at ages 8 to 12.",
+       "series": "Screen Comix",
+       "n": "Random House (2021)",
+       "lay": "retelling",
+       "of": [
+        "c-mandalorian"
+       ],
+       "form": "Photo comic"
+      },
+      {
+       "id": "c-the-mandalorian-season-2-junior-novel",
+       "y": "9 ABY",
+       "t": "The Mandalorian Season 2 Junior Novel",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Prose retelling of season two: the Mandalorian and Grogu search for more of Grogu's kind, meeting mysterious Jedi, old friends and Moff Gideon.",
+       "n": "Random House (2022), by Joe Schreiber",
+       "lay": "retelling",
+       "of": [
+        "c-mandalorian"
+       ],
+       "form": "Junior novelization"
+      },
+      {
+       "id": "c-the-mandalorian-the-manga",
+       "y": "9 ABY",
+       "t": "The Mandalorian: The Manga",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Manga of the first season: a lone bounty hunter hired by an Imperial remnant to capture the Child bonds with him and turns protector, on a journey from Sorgan to Tatooine and beyond.",
+       "n": "Art by Yusuke Osawa. Square Enix in Japan (2022–2024, 4 volumes); in English from VIZ Media, then Random House Worlds, volume 4 due February 2027",
+       "lay": "retelling",
+       "of": [
+        "c-mandalorian"
+       ],
+       "form": "Manga adaptation"
+      },
+      {
+       "id": "c-the-mandalorian-comic-adaptation-season-",
+       "y": "9 ABY",
+       "t": "The Mandalorian (comic adaptation, season 1)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Marvel's eight-issue retelling of the first Disney+ season, giving one issue to each episode.",
+       "n": "Marvel (2022–2023), 8 issues, by Rodney Barnes, art by Georges Jeanty",
+       "lay": "retelling",
+       "of": [
+        "c-mandalorian"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "c-the-mandalorian-the-rescue-screen-comix",
+       "y": "9 ABY",
+       "t": "The Mandalorian: The Rescue (Screen Comix)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Short photo-comic of Chapter 16: after Moff Gideon retakes Grogu, the Mandalorian sets out to get him back with Cara Dune, Boba Fett and Bo-Katan.",
+       "series": "Screen Comix",
+       "n": "Random House (2022)",
+       "lay": "retelling",
+       "of": [
+        "c-mandalorian"
+       ],
+       "form": "Photo comic"
+      },
+      {
+       "id": "c-the-mandalorian-season-2-comic-adaptatio",
+       "y": "9 ABY",
+       "t": "The Mandalorian Season 2 (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Eight-issue continuation of Marvel's adaptation, one issue per episode of the second season, opening with Chapter 9. Steven Cummings joins Georges Jeanty on art.",
+       "n": "Marvel (2023–2024), 8 issues, by Rodney Barnes, art by Georges Jeanty, Steven Cummings",
+       "lay": "retelling",
+       "of": [
+        "c-mandalorian"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "c-william-shakespeare-s-star-wars-the-mand",
+       "y": "9 ABY",
+       "t": "William Shakespeare's Star Wars: The Mandalorian of Nevarro",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Season one of The Mandalorian as a Shakespearean verse play, with stage directions, speeches for the main characters and twenty inked illustrations.",
+       "series": "William Shakespeare's Star Wars",
+       "n": "Insight Editions (2026), by Ian Doescher",
+       "lay": "retelling",
+       "of": [
+        "c-mandalorian"
+       ],
+       "form": "Shakespearean play"
+      },
+      {
+       "id": "c-the-book-of-boba-fett-junior-novel",
+       "y": "9 ABY",
+       "t": "The Book of Boba Fett Junior Novel",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Junior novelization of the series: after escaping the Sarlacc, Boba Fett lives among Tuskens, then moves to take over Jabba's palace with Fennec Shand.",
+       "n": "Published 2023, by Joe Schreiber",
+       "lay": "retelling",
+       "of": [
+        "c-boba-fett"
+       ],
+       "form": "Junior novelization",
+       "asrc": "https://www.audible.com/pd/B0FDMHPP88"
+      },
+      {
+       "id": "c-the-book-of-boba-fett-comic-adaptation",
+       "y": "9 ABY",
+       "t": "The Book of Boba Fett (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Seven-issue Marvel adaptation of the Disney+ series: after escaping the Sarlacc, Boba Fett takes over Jabba's syndicate and has to keep control of Tatooine.",
+       "n": "Marvel (2026), 7 issues, by Rodney Barnes, art by Will Sliney",
+       "lay": "retelling",
+       "of": [
+        "c-boba-fett"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "c-ahsoka-comic-adaptation",
+       "y": "9 ABY",
+       "t": "Ahsoka (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Marvel's eight-issue version of the eight-episode Ahsoka series, written by Rodney Barnes with Steven Cummings and Georges Jeanty alternating on art.",
+       "n": "Marvel (2024–2025), 8 issues, by Rodney Barnes, art by Steven Cummings, Georges Jeanty",
+       "lay": "retelling",
+       "of": [
+        "c-ahsoka-tv"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "c-william-shakespeare-s-star-wars-ahsoka-s",
+       "y": "9 ABY",
+       "t": "William Shakespeare's Star Wars: Ahsoka's Tale",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "The first season of Ahsoka turned into Shakespearean verse drama, with stage directions, dialogue for each main character and twenty inked illustrations.",
+       "series": "William Shakespeare's Star Wars",
+       "n": "Insight Editions (2026), by Ian Doescher",
+       "lay": "retelling",
+       "of": [
+        "c-ahsoka-tv"
+       ],
+       "form": "Shakespearean play"
+      },
+      {
        "id": "c-poe-free-fall",
        "y": "18 ABY",
        "t": "Poe Dameron: Free Fall",
@@ -9519,6 +13049,22 @@ window.SWDATA = {
        "syn": "Luke and Lando hunt a Sith threat stalking a young child named Rey, while cultists seek the dead Emperor's bloodline. Adam Christopher's key bridge to the sequels.",
        "qid": "shadowsith",
        "asrc": "https://api.audible.com/1.0/catalog/products?keywords=Star%20Wars%20Lost%20Stars&num_results=25&response_groups=product_desc,product_attrs,contributors,series"
+      },
+      {
+       "id": "c-lego-star-wars-the-mandalorian",
+       "y": "—",
+       "t": "LEGO Star Wars: The Mandalorian",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Comic retelling of the series: Mando and Grogu walk into a surprise party at the Mos Eisley cantina where friends recount stories from all three seasons as pirates gather outside.",
+       "series": "LEGO Star Wars",
+       "n": "Disney+ (2026), by Michael Price, directed by Chris Buckley",
+       "lay": "other",
+       "of": [
+        "c-mandalorian",
+        "c-boba-fett"
+       ],
+       "form": "LEGO special"
       }
      ]
     },
@@ -9600,7 +13146,11 @@ window.SWDATA = {
        "syn": "Alan Dean Foster’s official adaptation of J.J. Abrams’ film returns to the world of Leia, Han, Chewbacca, and Luke Skywalker while introducing a host of new heroes — and an evil that does not relent.",
        "series": "Film novelizations",
        "qid": "tfanov",
-       "asrc": "https://www.overdrive.com/media/2301078/the-force-awakens"
+       "asrc": "https://www.overdrive.com/media/2301078/the-force-awakens",
+       "of": [
+        "c-tfa"
+       ],
+       "form": "Novelization"
       },
       {
        "id": "c-poe-dameron-comic",
@@ -9639,7 +13189,11 @@ window.SWDATA = {
        "syn": "Jason Fry’s expanded adaptation adds a funeral for Han Solo, a dream of the life Luke might have led on Tatooine, and deeper interiority throughout — the film’s story given room to breathe.",
        "series": "Film novelizations",
        "qid": "tljnov",
-       "asrc": "https://www.overdrive.com/media/3488536/the-last-jedi"
+       "asrc": "https://www.overdrive.com/media/3488536/the-last-jedi",
+       "of": [
+        "c-tlj"
+       ],
+       "form": "Novelization"
       },
       {
        "id": "c-canto-bight",
@@ -9856,6 +13410,228 @@ window.SWDATA = {
        "n": "Marvel miniseries (2026), five issues, by Ethan Sacks"
       },
       {
+       "id": "c-the-force-awakens-junior-novelization",
+       "y": "34 ABY",
+       "t": "The Force Awakens (junior novelization)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Michael Kogge's shorter prose version of The Force Awakens for middle-grade readers, a separate book from Alan Dean Foster's adult novelization.",
+       "n": "Disney–Lucasfilm Press (2015), by Michael Kogge",
+       "lay": "retelling",
+       "of": [
+        "c-tfa"
+       ],
+       "form": "Junior novelization",
+       "asrc": "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN"
+      },
+      {
+       "id": "c-disney-infinity-3-0-the-force-awakens",
+       "y": "34 ABY",
+       "t": "Disney Infinity 3.0: The Force Awakens",
+       "k": "game",
+       "audio": "na",
+       "syn": "A play set following the film's outline from Jakku to Takodana and Starkiller Base, chiefly as Finn and Rey; it leaves out major reveals and moments.",
+       "series": "Disney Infinity 3.0",
+       "n": "Disney Interactive Studios (2015), developed by Avalanche Software and partner studios",
+       "lay": "retelling",
+       "of": [
+        "c-tfa"
+       ],
+       "form": "Video game"
+      },
+      {
+       "id": "c-the-force-awakens-rey-s-story",
+       "y": "34 ABY",
+       "t": "The Force Awakens: Rey's Story",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The Force Awakens as Rey lives it, for young readers: it follows her from scavenging on Jakku and leaves out what she does not take part in.",
+       "n": "Disney–Lucasfilm Press (2016), by Elizabeth Schaefer, art by Brian Rood",
+       "lay": "retelling",
+       "of": [
+        "c-tfa"
+       ],
+       "form": "Chapter book",
+       "asrc": "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN"
+      },
+      {
+       "id": "c-the-force-awakens-finn-s-story",
+       "y": "34 ABY",
+       "t": "The Force Awakens: Finn's Story",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "The Force Awakens told from the viewpoint of Finn, a First Order stormtrooper who leaves its ranks and is pulled into an unexpected adventure.",
+       "n": "Published 2016, by Jesse J. Holland, art by Brian Rood",
+       "lay": "retelling",
+       "of": [
+        "c-tfa"
+       ],
+       "form": "Chapter book"
+      },
+      {
+       "id": "c-the-force-awakens-read-along-storybook-a",
+       "y": "34 ABY",
+       "t": "The Force Awakens Read-Along Storybook and CD",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The seventh film retold as an illustrated 8x8 storybook with an audio CD, part of the Disney–Lucasfilm read-along line.",
+       "series": "Read-Along Storybooks with CD",
+       "n": "Disney–Lucasfilm Press (2016), by Elizabeth Schaefer",
+       "lay": "retelling",
+       "of": [
+        "c-tfa"
+       ],
+       "form": "Read-along book and CD",
+       "asrc": "https://youtini.com/media/the-force-awakens-read-along-storybook"
+      },
+      {
+       "id": "c-the-force-awakens-comic-adaptation",
+       "y": "34 ABY",
+       "t": "The Force Awakens (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Marvel's six-issue version of the film. It adds angles the camera did not show, including moments around shots and in Maz Kanata's castle, with some new bits and reworked dialogue.",
+       "n": "Marvel (2016), 6 issues, by Chuck Wendig, art by Luke Ross",
+       "lay": "retelling",
+       "of": [
+        "c-tfa"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "c-the-force-awakens-idw-graphic-novel-adap",
+       "y": "34 ABY",
+       "t": "The Force Awakens (IDW graphic novel adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Young-reader comic of Episode VII, about 80 pages, adapted by Alessandro Ferrari for the European market and translated by IDW; separate from Marvel's version.",
+       "series": "IDW film graphic novels",
+       "n": "IDW (2017), by Alessandro Ferrari, art by Alessandro Pastrovicchio, Davide Turotti, Igor Chimisso, Matteo Piana, Kawaii Studio",
+       "lay": "retelling",
+       "of": [
+        "c-tfa"
+       ],
+       "form": "Graphic novel adaptation"
+      },
+      {
+       "id": "c-william-shakespeare-s-the-force-doth-awa",
+       "y": "34 ABY",
+       "t": "William Shakespeare's The Force Doth Awaken",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Episode VII retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+       "series": "William Shakespeare's Star Wars",
+       "n": "Quirk Books (2017), by Ian Doescher",
+       "lay": "retelling",
+       "of": [
+        "c-tfa"
+       ],
+       "form": "Shakespearean play"
+      },
+      {
+       "id": "c-star-wars-resistance-animation-magazine-",
+       "y": "34 ABY",
+       "t": "Star Wars Resistance Animation magazine comic strips",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Short strips from the German magazine that loosely or partly adapt episodes of Resistance, including The Recruit, The Triple Dark and Fuel for the Fire.",
+       "n": "Panini Verlag / nextmedia (2019), 4 strips, by Alec Worley, art by Ingo Römling, Bob Molesworth, Cosmo White",
+       "lay": "retelling",
+       "of": [
+        "c-resistance"
+       ],
+       "form": "Comic strip"
+      },
+      {
+       "id": "c-the-last-jedi-junior-novelization",
+       "y": "34 ABY",
+       "t": "The Last Jedi (junior novelization)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Junior retelling of The Last Jedi: the Resistance flees the First Order while Rey seeks Luke's help on Ahch-To. Includes eight pages of film images.",
+       "n": "Published 2018, by Michael Kogge",
+       "lay": "retelling",
+       "of": [
+        "c-tlj"
+       ],
+       "form": "Junior novelization",
+       "asrc": "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN"
+      },
+      {
+       "id": "c-the-last-jedi-read-along-storybook-and-c",
+       "y": "34 ABY",
+       "t": "The Last Jedi Read-Along Storybook and CD",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The eighth film retold in 29 pages of colour art by Brian Rood with an audio CD produced by Randy Thornton, aimed at ages three and up.",
+       "series": "Read-Along Storybooks with CD",
+       "n": "Disney–Lucasfilm Press (2018), by Elizabeth Schaefer, art by Brian Rood",
+       "lay": "retelling",
+       "of": [
+        "c-tlj"
+       ],
+       "form": "Read-along book and CD",
+       "asrc": "https://search.schlowlibrary.org/Record/480732/Description"
+      },
+      {
+       "id": "c-the-last-jedi-comic-adaptation",
+       "y": "34 ABY",
+       "t": "The Last Jedi (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Marvel's adaptation retells many scenes from another character's side and adds new ones, with at least one addition per issue, including a moment for Admiral Ackbar, while keeping the film's events.",
+       "n": "Marvel (2018), 6 issues, by Gary Whitta, art by Michael Walsh",
+       "lay": "retelling",
+       "of": [
+        "c-tlj"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "c-the-last-jedi-idw-graphic-novel-adaptati",
+       "y": "34 ABY",
+       "t": "The Last Jedi (IDW graphic novel adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "IDW's all-ages version of Episode VIII, about 80 pages, by Alessandro Ferrari; a shorter take made for Europe and distinct from Gary Whitta's Marvel comic.",
+       "series": "IDW film graphic novels",
+       "n": "IDW (2018), by Alessandro Ferrari, art by Stefano Simeone, Davide Turotti, Igor Chimisso, Massimo Rocca, Kawaii Studio",
+       "lay": "retelling",
+       "of": [
+        "c-tlj"
+       ],
+       "form": "Graphic novel adaptation"
+      },
+      {
+       "id": "c-william-shakespeare-s-jedi-the-last",
+       "y": "34 ABY",
+       "t": "William Shakespeare's Jedi the Last",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Episode VIII retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+       "series": "William Shakespeare's Star Wars",
+       "n": "Quirk Books (2018), by Ian Doescher",
+       "lay": "retelling",
+       "of": [
+        "c-tlj"
+       ],
+       "form": "Shakespearean play"
+      },
+      {
+       "id": "c-the-legends-of-luke-skywalker-manga-adap",
+       "y": "34 ABY",
+       "t": "The Legends of Luke Skywalker (manga adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Manga anthology drawn by several artists from Ken Liu's book of tales about Luke. It keeps four of the six stories and drops the framing narrative.",
+       "n": "VIZ Media (2020), art by Akira Himekawa, Haruichi, Subaru, Akira Fukaya, Takashi Kisaki",
+       "lay": "retelling",
+       "of": [
+        "c-legends-luke"
+       ],
+       "form": "Manga adaptation"
+      },
+      {
        "id": "c-tros",
        "y": "35 ABY",
        "t": "Episode IX — The Rise of Skywalker",
@@ -9873,7 +13649,11 @@ window.SWDATA = {
        "syn": "Rae Carson’s Expanded Edition weaves in never-before-seen material and deleted scenes as Rey, Finn, Poe, and the Resistance confront an Emperor Palpatine returned from the dead.",
        "series": "Film novelizations",
        "qid": "trosnov",
-       "asrc": "https://www.overdrive.com/media/5019880/the-rise-of-skywalker"
+       "asrc": "https://www.overdrive.com/media/5019880/the-rise-of-skywalker",
+       "of": [
+        "c-tros"
+       ],
+       "form": "Novelization"
       },
       {
        "id": "c-timelines",
@@ -9910,7 +13690,9 @@ window.SWDATA = {
        "audio": "na",
        "syn": "An anthology of standalone shorts unbound by canon: Japanese studios like Trigger and Production I.G lead Volumes 1 and 3, while Volume 2 spans studios from Spain, Ireland, Chile, India, and beyond.",
        "n": "Outside continuity — standalone visions",
-       "qid": "visions"
+       "qid": "visions",
+       "lay": "other",
+       "form": "Anthology"
       },
       {
        "id": "c-revelations-2023",
@@ -10009,9 +13791,10 @@ window.SWDATA = {
        "y": "35 ABY",
        "t": "The Last Order",
        "k": "novel",
-       "audio": "unverified",
+       "audio": "orig",
        "syn": "After The Rise of Skywalker, Finn and Jannah hunt the First Order officer behind a kidnapping and face their own stormtrooper pasts.",
-       "n": "Young-adult novel (October 2025), by Kwame Mbalia. One timeline lists 27–28 ABY; two give 35 ABY"
+       "n": "Young-adult novel (October 2025), by Kwame Mbalia. One timeline lists 27–28 ABY; two give 35 ABY",
+       "asrc": "https://www.audible.com/pd/B0FDXD6FV2"
       },
       {
        "id": "c-the-jaws-of-jakku",
@@ -10040,6 +13823,305 @@ window.SWDATA = {
        "audio": "na",
        "syn": "An in-universe history of the galaxy’s star pilots, narrated by Wedge Antilles after the events of The Rise of Skywalker.",
        "n": "DK (October 2026), by Chris Kempshall; an in-universe history"
+      },
+      {
+       "id": "c-lego-star-wars-the-force-awakens",
+       "y": "—",
+       "t": "LEGO Star Wars: The Force Awakens",
+       "k": "game",
+       "audio": "na",
+       "syn": "Retells the film as brick comedy and adds new material: an Endor prologue and side stories filling the gap after Return of the Jedi, plus extra tales such as C-3PO's red arm.",
+       "series": "LEGO Star Wars",
+       "n": "Warner Bros. Interactive Entertainment (2016), developed by TT Fusion, written by Graham Goring",
+       "lay": "other",
+       "of": [
+        "c-tfa"
+       ],
+       "form": "LEGO game"
+      },
+      {
+       "id": "c-the-rise-of-skywalker-junior-novelizatio",
+       "y": "35 ABY",
+       "t": "The Rise of Skywalker (junior novelization)",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Junior novel of the ninth film for ages 8 to 12, which adds deleted and extended scenes to its retelling of the Skywalker Saga's conclusion.",
+       "n": "Published 2020, by Michael Kogge",
+       "lay": "retelling",
+       "of": [
+        "c-tros"
+       ],
+       "form": "Junior novelization",
+       "asrc": "https://audible.com.au/series/Star-Wars-Junior-Novelizations-Audiobooks/B07D4198DN"
+      },
+      {
+       "id": "c-the-rise-of-skywalker-screen-comix",
+       "y": "35 ABY",
+       "t": "The Rise of Skywalker (Screen Comix)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A 320-page photo-comic of Episode IX using film frames and dialogue, following Rey, Finn, Poe and Leia's Resistance against Kylo Ren and the First Order.",
+       "series": "Screen Comix",
+       "n": "Random House (2020)",
+       "lay": "retelling",
+       "of": [
+        "c-tros"
+       ],
+       "form": "Photo comic"
+      },
+      {
+       "id": "c-william-shakespeare-s-the-merry-rise-of-",
+       "y": "35 ABY",
+       "t": "William Shakespeare's The Merry Rise of Skywalker",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Episode IX retold as an Elizabethan stage play, mostly in blank verse with Early Modern English language and stock characters in place of film narration.",
+       "series": "William Shakespeare's Star Wars",
+       "n": "Quirk Books (2020), by Ian Doescher",
+       "lay": "retelling",
+       "of": [
+        "c-tros"
+       ],
+       "form": "Shakespearean play"
+      },
+      {
+       "id": "c-the-rise-of-skywalker-idw-graphic-novel-",
+       "y": "35 ABY",
+       "t": "The Rise of Skywalker (IDW graphic novel adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Streamlined 80-page version of Episode IX that trims most of the comedy, takes a slightly darker tone and gives Kylo Ren less room than the film does.",
+       "series": "IDW film graphic novels",
+       "n": "IDW (2021), by Alessandro Ferrari, art by Matteo Piana, Igor Chimisso",
+       "lay": "retelling",
+       "of": [
+        "c-tros"
+       ],
+       "form": "Graphic novel adaptation"
+      },
+      {
+       "id": "c-the-rise-of-skywalker-comic-adaptation",
+       "y": "35 ABY",
+       "t": "The Rise of Skywalker (comic adaptation)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Five-issue Marvel adaptation released more than five years after the 2019 film, announced as including all-new scenes that were not in the final cut.",
+       "n": "Marvel (2025), 5 issues, by Jody Houser, art by Will Sliney",
+       "lay": "retelling",
+       "of": [
+        "c-tros"
+       ],
+       "form": "Comic adaptation"
+      },
+      {
+       "id": "c-ronin-a-visions-novel",
+       "y": "—",
+       "t": "Ronin: A Visions Novel",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Grows out of the short The Duel: a former Sith in self-imposed exile wanders the Outer Rim with a loyal droid until a duel with a bandit claiming the Sith title drags his past back.",
+       "series": "Star Wars: Visions",
+       "n": "Del Rey (2021), by Emma Mieko Candon",
+       "lay": "other",
+       "of": [
+        "c-visions"
+       ],
+       "form": "Tie-in novel",
+       "asrc": "https://www.audiobooks.com/audiobook/star-wars-visions-ronin-a-visions-novel-inspired-by-the-duel/508700"
+      },
+      {
+       "id": "c-star-wars-visions-the-manga-anthology",
+       "y": "—",
+       "t": "Star Wars: Visions: The Manga Anthology",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Manga versions of four Visions shorts, The Elder, Lop and Ocho, The Ninth Jedi and The Twins, each by a different artist; first serialised in Japan in Big Gangan.",
+       "series": "Star Wars: Visions",
+       "n": "Square Enix Big Gangan in Japan; VIZ Media in English, 2022–2024, art by Kamome Shirahama, Yusuke Osawa, Haruichi, Keisuke Sato",
+       "lay": "other",
+       "of": [
+        "c-visions"
+       ],
+       "form": "Manga adaptation"
+      },
+      {
+       "id": "c-star-wars-visions-1-takashi-okazaki-2022",
+       "y": "—",
+       "t": "Star Wars: Visions #1 (Takashi Okazaki, 2022)",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A one-shot following the Ronin on from the Visions short The Duel, mixing Star Wars lore with the look and feel of feudal Japan.",
+       "series": "Star Wars: Visions",
+       "n": "Marvel (2022), by Takashi Okazaki",
+       "lay": "other",
+       "of": [
+        "c-visions"
+       ],
+       "form": "Tie-in comic"
+      },
+      {
+       "id": "c-star-wars-visions-takashi-okazaki-1",
+       "y": "—",
+       "t": "Star Wars: Visions – Takashi Okazaki #1",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Okazaki returns to the Ronin and his droid from The Duel, opening on a lightsaber fight with a masked foe in a straw hat and looking into the Ronin's Sith origins.",
+       "series": "Star Wars: Visions",
+       "n": "Marvel (2024), by Takashi Okazaki",
+       "lay": "other",
+       "of": [
+        "c-visions"
+       ],
+       "form": "Tie-in comic"
+      },
+      {
+       "id": "c-lego-star-wars-the-resistance-rises",
+       "y": "—",
+       "t": "LEGO Star Wars: The Resistance Rises",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Comic prequel to The Force Awakens: separate adventures for Poe and BB-8, Han and Chewbacca, Rey, and a stormtrooper called FN-2187 before the film begins.",
+       "series": "LEGO Star Wars",
+       "n": "Disney XD (2016), 5 episodes, by Michael Price, directed by Michael Hegner",
+       "lay": "other",
+       "form": "LEGO series"
+      },
+      {
+       "id": "c-lego-star-wars-all-stars",
+       "y": "—",
+       "t": "LEGO Star Wars: All-Stars",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Spin-off from The Freemaker Adventures that jumps between Star Wars eras, pairing other members of the Freemaker family with figures such as young Han, Lando, Kylo Ren and General Leia.",
+       "series": "LEGO Star Wars",
+       "n": "Disney XD (2018), 8 shorts, 4 half-hour episodes, by Bill Motz and Bob Roth",
+       "lay": "other",
+       "form": "LEGO series"
+      },
+      {
+       "id": "c-rey-and-pals",
+       "y": "—",
+       "t": "Rey and Pals",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Brown's cartoon treatment turned on the sequel trilogy, with child versions of Rey, Kylo Ren, Finn and Poe.",
+       "n": "Chronicle Books (2019), by Jeffrey Brown",
+       "lay": "other",
+       "form": "Comedy"
+      },
+      {
+       "id": "c-lego-star-wars-castaways",
+       "y": "—",
+       "t": "LEGO Star Wars: Castaways",
+       "k": "game",
+       "audio": "na",
+       "syn": "Apple Arcade online game: the player crash-lands on a mysterious island and, with other castaways, visits altered Star Wars locations to cleanse a corruption of historical records.",
+       "series": "LEGO Star Wars",
+       "n": "Gameloft (2021), developed by Gameloft Montreal",
+       "lay": "other",
+       "form": "LEGO game"
+      },
+      {
+       "id": "c-star-wars-visions-peach-momoko-1",
+       "y": "—",
+       "t": "Star Wars: Visions – Peach Momoko #1",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Centuries after a great Sith Lord's death, Ankok, who has dark powers, claims to be the successor. Kako and Gel set out to face the truth about her and her hold on the village.",
+       "series": "Star Wars: Visions",
+       "n": "Marvel (2023), by Peach Momoko",
+       "lay": "other",
+       "form": "Tie-in comic"
+      }
+     ]
+    },
+    {
+     "era": "New Jedi Order",
+     "range": "35+ ABY",
+     "items": [
+      {
+       "id": "c-the-lego-star-wars-holiday-special",
+       "y": "—",
+       "t": "The LEGO Star Wars Holiday Special",
+       "k": "tv",
+       "audio": "na",
+       "syn": "On Life Day after the war, Rey seeks help training Finn and finds a crystal that opens doorways to other moments of the saga, while Poe tries to throw a party on Kashyyyk.",
+       "series": "LEGO Star Wars",
+       "n": "Disney+ (2020), by David Shayne, directed by Ken Cunningham",
+       "lay": "other",
+       "form": "LEGO special"
+      },
+      {
+       "id": "c-lego-star-wars-terrifying-tales",
+       "y": "—",
+       "t": "LEGO Star Wars: Terrifying Tales",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Stranded on Mustafar, Poe and BB-8 tour Vader's castle, now being made into a Hutt's hotel, and hear three spooky tales about Ben Solo, Darth Maul and a cursed Wookiee paw.",
+       "series": "LEGO Star Wars",
+       "n": "Disney+ (2021), by David Shayne, directed by Ken Cunningham",
+       "lay": "other",
+       "form": "LEGO special"
+      },
+      {
+       "id": "c-lego-star-wars-summer-vacation",
+       "y": "—",
+       "t": "LEGO Star Wars: Summer Vacation",
+       "k": "tv",
+       "audio": "na",
+       "syn": "On a holiday cruise after The Rise of Skywalker, Finn is separated from his friends and hears vacation stories from the Force ghosts of Obi-Wan, Anakin and Leia.",
+       "series": "LEGO Star Wars",
+       "n": "Disney+ (2022), by David Shayne, directed by Ken Cunningham",
+       "lay": "other",
+       "form": "LEGO special"
+      },
+      {
+       "id": "c-lego-star-wars-rebuild-the-galaxy",
+       "y": "—",
+       "t": "LEGO Star Wars: Rebuild the Galaxy",
+       "k": "tv",
+       "audio": "na",
+       "syn": "What-if adventure: farm boy Sig Greebling pulls a relic from a Jedi temple and the galaxy is rebuilt wrong, swapping heroes and villains and turning his brother into a Sith.",
+       "series": "LEGO Star Wars",
+       "n": "Disney+ (2024), 4 episodes, by Dan Hernandez, Benji Samit, directed by Chris Buckley",
+       "lay": "other",
+       "form": "LEGO series"
+      },
+      {
+       "id": "c-lego-star-wars-rebuild-the-galaxy-pieces",
+       "y": "—",
+       "t": "LEGO Star Wars: Rebuild the Galaxy – Pieces of the Past",
+       "k": "tv",
+       "audio": "na",
+       "syn": "Sequel to Rebuild the Galaxy: Sig is training with Jedi Bob, now Master Afol, when visions lead them to Dathomir, his Sith brother Dev and a new enemy, the Jedi Master Solitus.",
+       "series": "LEGO Star Wars",
+       "n": "Disney+ (2025), 4 episodes, by Dan Hernandez, Benji Samit, directed by Chris Buckley",
+       "lay": "other",
+       "form": "LEGO series"
+      }
+     ],
+     "soon": [
+      {
+       "t": "Star Wars: Starfighter",
+       "k": "film",
+       "y": "c. 40 ABY",
+       "due": "2027-05-28",
+       "n": "Film directed by Shawn Levy, with Ryan Gosling. Lucasfilm sets it about five years after The Rise of Skywalker",
+       "src": [
+        "https://thedirect.com/article/star-wars-starfighter-historic-timeline-placement",
+        "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+       ]
+      },
+      {
+       "t": "Star Wars: Starfighter – Expanded Edition",
+       "k": "novel",
+       "y": "c. 40 ABY",
+       "due": "2027-06-22",
+       "n": "Novel of the film with added scenes, by Delilah S. Dawson. The year is the film's; none is stated for the book",
+       "src": [
+        "https://theholofiles.com/2026/10/09/star-wars-starfighter-nycc-books/",
+        "https://vulkk.com/2026/10/10/nycc-2026-all-new-star-wars-books-and-comics-announcements/"
+       ]
       }
      ]
     }
