@@ -583,7 +583,7 @@ window.SWDATA = {
        "t": "The Old Republic: Fatal Alliance",
        "k": "novel",
        "audio": "orig",
-       "syn": "A treasure buried on a remote world pulls spies, smugglers, Jedi, and Sith into an uneasy collision. The first Old Republic novel, juggling a large cast across the Cold War era.",
+       "syn": "A Hutt crime boss auctions wreckage that may point to a world’s riches, drawing spies, smugglers, Jedi and Sith into an uneasy collision. The first Old Republic novel, with a large cast.",
        "series": "The Old Republic",
        "sn": 1,
        "st": 4,
@@ -1251,7 +1251,7 @@ window.SWDATA = {
        "t": "Star Wars: Bounty Hunter",
        "k": "game",
        "audio": "na",
-       "syn": "Darth Tyranus posts five million credits for Komari Vosa, Dark Jedi mistress of the Bando Gora. Jango’s hunt runs from Coruscant to Oovo IV to Kohlma — and the true prize is the clone-army template.",
+       "syn": "Darth Tyranus puts a bounty on Komari Vosa, Dark Jedi leader of the Bando Gora, and Jango Fett takes up a hunt that runs from Coruscant to Oovo IV to Kohlma.",
        "qid": "bountyhuntergame"
       },
       {
@@ -1926,7 +1926,7 @@ window.SWDATA = {
        "st": 5,
        "k": "novel",
        "audio": "none",
-       "syn": "Four commandos — sole survivors of their original squads — are thrown together as Omega Squad and dropped on rural Qiilura with a green Padawan, Etain Tur-Mukan, to destroy a Separatist nanovirus.",
+       "syn": "Four clone commandos are sent behind enemy lines to sabotage a weapons lab. Separated on landing, demolitions expert Darman falls in with Etain, an inexperienced Padawan.",
        "qid": "hardcontact",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Karen%20Traviss&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -5549,7 +5549,7 @@ window.SWDATA = {
        "t": "The New Rebellion",
        "k": "novel",
        "audio": "abridged",
-       "syn": "A charismatic senator with a hidden dark-side agenda and an army of saboteur droids strikes at the heart of the New Republic. A former student of Luke's returns as a sprawling standalone thriller.",
+       "syn": "The Dark Jedi Kueller strikes at the New Republic with mass slaughter, a Senate bombing and booby-trapped droids, while Luke seeks answers from his former student Brakiss.",
        "qid": "newrebellion",
        "asrc": "https://api.audible.com/1.0/catalog/products?title=The%20New%20Rebellion&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
       },
@@ -7722,7 +7722,7 @@ window.SWDATA = {
        "t": "The Vow of Silver Dawn",
        "k": "novel",
        "audio": "unverified",
-       "syn": "A Jedi Padawan separated from his master joins a mercenary crew in the remote Aakaash system and pulls at a corporate conspiracy. The first Chinese-original Star Wars novel, serialized only on Qidian."
+       "syn": "A Jedi Padawan separated from his master joins a band of smugglers and pulls at a corporate conspiracy. The first Chinese-original Star Wars novel, serialized online in China."
       },
       {
        "id": "c-acolyte-wayseeker",

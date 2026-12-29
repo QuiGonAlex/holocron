@@ -22,7 +22,7 @@ window.SWSOURCES = {
    "pub": "West End Games",
    "system": "d6",
    "span": "1987–1997",
-   "count": 8
+   "count": 9
   },
   {
    "id": "weg-gg",
@@ -54,7 +54,7 @@ window.SWSOURCES = {
    "pub": "West End Games",
    "system": "d6",
    "span": "1988–1998",
-   "count": 30
+   "count": 35
   },
   {
    "id": "wotc",
@@ -78,7 +78,7 @@ window.SWSOURCES = {
    "pub": "Fantasy Flight Games",
    "system": "Narrative Dice",
    "span": "2012–2020",
-   "count": 47
+   "count": 50
   },
   {
    "id": "essential",
@@ -93,16 +93,16 @@ window.SWSOURCES = {
    "name": "Visual guides and cross-sections",
    "pub": "DK",
    "system": null,
-   "span": "1999–2025",
-   "count": 22
+   "span": "1999–2026",
+   "count": 25
   },
   {
    "id": "inuniverse",
    "name": "In-universe reference",
    "pub": "various",
    "system": null,
-   "span": "2002–2026",
-   "count": 19
+   "span": "2001–2026",
+   "count": 21
   },
   {
    "id": "digital",
@@ -182,6 +182,18 @@ window.SWSOURCES = {
    "src": "https://www.abebooks.com/book-search/title/star-wars-gamemaster-handbook/",
    "system": "d6",
    "note": "For the second edition; by Bill Smith and Ed Stark, ISBN 0874311853."
+  },
+  {
+   "id": "star-wars-adventure-journal",
+   "t": "Star Wars Adventure Journal",
+   "line": "weg-core",
+   "pub": "West End Games",
+   "year": 1994,
+   "scope": "Periodical — fiction, adventures, source material",
+   "syn": "West End's journal of 1994 to 1997, carrying short stories, roleplaying adventures and source material, and in-universe news.",
+   "cont": "legends",
+   "src": "https://en.wikipedia.org/wiki/Star_Wars_Adventure_Journal",
+   "note": "One row for the whole run, 1994 to 1997: fifteen printed issues, by many authors."
   },
   {
    "id": "star-wars-live-action-adventures",
@@ -1391,6 +1403,40 @@ window.SWSOURCES = {
    "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
+   "id": "jedi-s-honor",
+   "t": "Jedi's Honor",
+   "line": "weg-adv",
+   "pub": "West End Games",
+   "year": 1990,
+   "scope": "Solitaire gamebook",
+   "syn": "Troy Denning's solitaire gamebook: Luke, scouting an asteroid belt for a new Rebel base, meets a Jedi's son who favours passive resistance.",
+   "cont": "legends",
+   "src": "https://gamebooks.org/swsolo.htm",
+   "system": "d6",
+   "note": "Troy Denning, illustrated by Francis Mao; ISBN 0-87431-111-X.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://gamebooks.org/swsolo.htm"
+  },
+  {
+   "id": "scoundrel-s-luck",
+   "t": "Scoundrel's Luck",
+   "line": "weg-adv",
+   "pub": "West End Games",
+   "year": 1990,
+   "scope": "Solitaire gamebook",
+   "syn": "A dice-free solitaire gamebook by Troy Denning: Han Solo's trip to a casino is cut short when Princess Leia is abducted.",
+   "cont": "legends",
+   "src": "https://gamebooks.org/swsolo.htm",
+   "system": "d6",
+   "note": "Troy Denning, illustrated by Francis Mao; ISBN 0-87431-112-9.",
+   "eras": [
+    "Rebellion"
+   ],
+   "erasrc": "https://gamebooks.org/swsolo.htm"
+  },
+  {
    "id": "the-game-chambers-of-questal",
    "t": "The Game Chambers of Questal",
    "line": "weg-adv",
@@ -1447,6 +1493,19 @@ window.SWSOURCES = {
    "erasrc": "https://www.starwarstimeline.net/EraofRebellion.htm"
   },
   {
+   "id": "star-wars-gamemaster-kit",
+   "t": "Star Wars Gamemaster Kit",
+   "line": "weg-adv",
+   "pub": "West End Games",
+   "year": 1991,
+   "scope": "Gamemaster screen with campaign adventure",
+   "syn": "A gamemaster's screen for the West End roleplaying game, packaged with a campaign adventure.",
+   "cont": "legends",
+   "src": "https://en.wikipedia.org/wiki/Star_Wars_Gamemaster_Kit",
+   "system": "d6",
+   "note": "Product code 40048."
+  },
+  {
    "id": "mission-to-lianna",
    "t": "Mission to Lianna",
    "line": "weg-adv",
@@ -1483,7 +1542,7 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_Abduction",
    "system": "d6",
-   "note": "Wikipedia and retail listings (product 40053) use the full title; Wookieepedia files it as The Abduction. June 1992, by Chuck Truett; reprinted in Classic Adventures."
+   "note": "Retail listings (product 40053) use the full title; Wookieepedia files it as The Abduction. June 1992, by Chuck Truett; reprinted in Classic Adventures."
   },
   {
    "id": "the-politics-of-contraband",
@@ -1539,7 +1598,7 @@ window.SWSOURCES = {
    "pub": "West End Games",
    "year": 1995,
    "scope": "Adventure anthology",
-   "syn": "The first of West End's reprint anthologies: The Politics of Contraband and The Abduction of Crying Dawn Singer collected in one 120-page volume.",
+   "syn": "The first Classic Adventures reprint anthology: The Politics of Contraband and The Abduction of Crying Dawn Singer collected in one 120-page volume.",
    "cont": "legends",
    "src": "https://starwars.fandom.com/wiki/Classic_Adventures",
    "system": "d6",
@@ -1609,6 +1668,19 @@ window.SWSOURCES = {
    "note": "Youtini gives 1 January 1997. Contents: eleven Adventure Journal pieces, among them Stranded, The Gree Enclave, The Kaal Connection, Relic, Counterstrike and The Pentastar Alignment."
   },
   {
+   "id": "imperial-double-cross",
+   "t": "Imperial Double-Cross",
+   "line": "weg-adv",
+   "pub": "West End Games",
+   "year": 1997,
+   "scope": "Introductory solitaire adventure",
+   "syn": "Introduces roleplaying through a short story, brief rules and a solitaire adventure about a restless 14-year-old on a trading world.",
+   "cont": "legends",
+   "src": "https://gamebooks.org/swsolo.htm",
+   "system": "d6",
+   "note": "Peter Schweighofer; ISBN 0-87431-502-6."
+  },
+  {
    "id": "instant-adventures",
    "t": "Instant Adventures",
    "line": "weg-adv",
@@ -1620,6 +1692,19 @@ window.SWSOURCES = {
    "src": "https://en.wikipedia.org/wiki/Star_Wars_Instant_Adventures",
    "system": "d6",
    "note": "Wikipedia's article says 1997 and its product list 1996; 1997 is used here. 64 pages, six credited authors."
+  },
+  {
+   "id": "mos-eisley-adventure-set",
+   "t": "Mos Eisley Adventure Set",
+   "line": "weg-adv",
+   "pub": "West End Games",
+   "year": 1997,
+   "scope": "Boxed adventure set",
+   "syn": "Covers the hazards and opportunities of Mos Eisley, with adventures, characters and locations, plus a colour map and miniatures.",
+   "cont": "legends",
+   "src": "https://youtini.com/book/mos-eisley-adventure-set",
+   "system": "d6",
+   "note": "Released 1 April 1997, 32 pages."
   },
   {
    "id": "tapani-sector-instant-adventures",
@@ -2359,6 +2444,19 @@ window.SWSOURCES = {
    "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
+   "id": "operation-shadowpoint",
+   "t": "Operation: Shadowpoint",
+   "line": "ffg",
+   "pub": "Fantasy Flight Games",
+   "year": 2014,
+   "scope": "Free adventure — Age of Rebellion Beginner Game follow-up",
+   "syn": "Having captured the Imperial listening post Whisper Base on Onderon, the heroes must gather allies and gear to hold it against the Empire.",
+   "cont": "canon",
+   "src": "https://gamewire.belloflostsouls.net/?p=15244",
+   "system": "Narrative Dice",
+   "note": "Free PDF, 2014."
+  },
+  {
    "id": "rescue-at-glare-peak",
    "t": "Rescue at Glare Peak",
    "line": "ffg",
@@ -2529,6 +2627,19 @@ window.SWSOURCES = {
    "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
+   "id": "force-and-destiny-lure-of-the-lost",
+   "t": "Force and Destiny: Lure of the Lost",
+   "line": "ffg",
+   "pub": "Fantasy Flight Games",
+   "year": 2015,
+   "scope": "Free adventure — Force and Destiny Beginner Game follow-up",
+   "syn": "Following on from Mountaintop Rescue, players cross the planet Spintir to the city of Reles, facing hostile villagers and Imperial troops.",
+   "cont": "canon",
+   "src": "https://jedi-bibliothek.de/datenbank/werk/lure-of-the-lost",
+   "system": "Narrative Dice",
+   "note": "Released 18 June 2015, 41 pages, free e-book."
+  },
+  {
    "id": "keeping-the-peace",
    "t": "Keeping the Peace",
    "line": "ffg",
@@ -2646,6 +2757,23 @@ window.SWSOURCES = {
     "Age of Rebellion"
    ],
    "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
+  },
+  {
+   "id": "a-call-for-heroes",
+   "t": "A Call for Heroes",
+   "line": "ffg",
+   "pub": "Fantasy Flight Games",
+   "year": 2016,
+   "scope": "Free adventure — The Force Awakens Beginner Game follow-up",
+   "syn": "Now with the Resistance, the heroes follow up recovered Imperial data: an old research facility, a First Order relay, and Jakku again.",
+   "cont": "canon",
+   "src": "https://ossus.pl/biblioteka/A_Call_for_Heroes",
+   "system": "Narrative Dice",
+   "note": "Free PDF, 18 August 2016, 30 pages.",
+   "eras": [
+    "Rise of the First Order"
+   ],
+   "erasrc": "https://ossus.pl/biblioteka/A_Call_for_Heroes"
   },
   {
    "id": "endless-vigil",
@@ -3006,7 +3134,7 @@ window.SWSOURCES = {
    "pub": "Del Rey",
    "year": 2008,
    "scope": "Encyclopedia",
-   "syn": "Three-volume A-to-Z reference drawing on three decades of films, novels, comics, radio dramas and games. The largest single Legends reference set.",
+   "syn": "Three-volume A-to-Z reference drawing on three decades of films, novels, comics, radio dramas and games.",
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_Complete_Star_Wars_Encyclopedia",
    "note": "Second iteration of the 1998 Star Wars Encyclopedia, not a reprint: a boxed set of three volumes (A-G, H-O, P-Z) adding a decade of new material. By Stephen J. Sansweet and Pablo Hidalgo with Bob Vitas, Daniel Wallace and others. Published December 2008; sources disagree on extent (1,224 vs 1,408 pages)."
@@ -3216,6 +3344,18 @@ window.SWSOURCES = {
    "note": "By Jason Fry. Rebuilt from his 2010 DK book of the same base title, which is Legends-era; this 2021 edition carries the Join the Battle! subtitle and covers Clone Force 99."
   },
   {
+   "id": "star-wars-dawn-of-rebellion-the-visual-guide",
+   "t": "Star Wars: Dawn of Rebellion: The Visual Guide",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2023,
+   "scope": "Visual guide",
+   "syn": "Covers the years between Revenge of the Sith and A New Hope, with the characters, places, vehicles and weapons of the early Rebellion.",
+   "cont": "canon",
+   "src": "https://www.penguinrandomhouse.com/books/730975/star-wars-dawn-of-rebellion-the-visual-guide-by-dk/9780744087345/",
+   "note": "5 December 2023, 144 pages, ISBN 9780744087345."
+  },
+  {
    "id": "star-wars-the-high-republic-character-encycl",
    "t": "Star Wars: The High Republic Character Encyclopedia",
    "line": "visual",
@@ -3274,6 +3414,54 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.waterstones.com/book/star-wars-complete-locations-new-edition/jason-fry/emily-shkoukani/9780241658055",
    "note": "224 pages, credited to Jason Fry and Emily Shkoukani with the original authors. The most recent printed carrier of the official canon galaxy map."
+  },
+  {
+   "id": "star-wars-the-acolyte-visual-guide",
+   "t": "Star Wars: The Acolyte Visual Guide",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2025,
+   "scope": "Visual guide",
+   "syn": "A guide to the High Republic series The Acolyte, covering its characters, locations, vehicles and technology, with production details.",
+   "cont": "canon",
+   "src": "https://www.penguinrandomhouse.com/books/767822/star-wars-the-acolyte-visual-guide-by-pablo-hidalgo/9780593968024",
+   "note": "Pablo Hidalgo; 17 June 2025, 128 pages, ISBN 9780593958605 (hardcover)."
+  },
+  {
+   "id": "star-wars-the-mandalorian-visual-guide",
+   "t": "Star Wars: The Mandalorian Visual Guide",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2026,
+   "scope": "Visual guide",
+   "syn": "A guide to three seasons of The Mandalorian: Din Djarin's armour and gadgets, Grogu, the Way, and the workings of the Razor Crest.",
+   "cont": "canon",
+   "src": "https://www.penguinrandomhouse.com/books/807011/star-wars-the-mandalorian-visual-guide-by-pablo-hidalgo",
+   "note": "Pablo Hidalgo; 26 May 2026, 232 pages, ISBN 9798217136667."
+  },
+  {
+   "id": "star-wars-galactic-phrase-book-travel-guide",
+   "t": "Star Wars: Galactic Phrase Book & Travel Guide",
+   "line": "inuniverse",
+   "pub": "Del Rey",
+   "year": 2001,
+   "scope": "In-universe travel and language guide",
+   "syn": "A travel guide and phrase book covering greetings, directions, dining and bargaining in Huttese, Bocce, Ewokese, Gungan and Wookiee-speak.",
+   "cont": "legends",
+   "src": "https://penguinrandomhouse.com/books/21926/star-wars-galactic-phrase-book-and-travel-guide-by-ben-burtt/9780345440747",
+   "note": "Ben Burtt, illustrated by Sergio Aragonés; 7 August 2001, 192 pages, ISBN 9780345440747."
+  },
+  {
+   "id": "the-wildlife-of-star-wars-a-field-guide",
+   "t": "The Wildlife of Star Wars: A Field Guide",
+   "line": "inuniverse",
+   "pub": "Chronicle Books",
+   "year": 2001,
+   "scope": "In-universe field guide",
+   "syn": "A field guide to Star Wars creatures from the films and beyond, written as the journal of a fictional zoologist, Lyrre T'enna.",
+   "cont": "legends",
+   "src": "https://www.jedipedia.net/wiki/The_Wildlife_of_Star_Wars",
+   "note": "Terryl Whitlatch and Bob Carrau, 176 pages, ISBN 0811847365."
   },
   {
    "id": "holonet-news",
@@ -3390,7 +3578,7 @@ window.SWSOURCES = {
    "pub": "Insight Kids",
    "year": 2019,
    "scope": "In-universe guide - the Jedi Order",
-   "syn": "A guide to the Jedi Order in Luke Skywalker's voice, with fold-outs and inserts covering the Force, the Order and its history.",
+   "syn": "A guide to the Jedi Order in Luke Skywalker's voice, with lift-the-flaps and textures, covering the Force, the Order and its history.",
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_The_Secrets_of_the_Jedi",
    "note": "By Marc Sumerak, illustrated by Sergio Gomez Silvan; first of the Star Wars Secrets series. Not Jude Watson's 2005 Legends novel Secrets of the Jedi. A redesigned edition, Star Wars: The Secrets of the Jedi: The Chronicles of Luke Skywalker, was published by Titan Books on 12 May 2026."
@@ -3462,7 +3650,7 @@ window.SWSOURCES = {
    "pub": "Insight Editions",
    "year": 2023,
    "scope": "In-universe guide - Wookiees and Kashyyyk",
-   "syn": "Guide to Wookiee history, culture and Kashyyyk, continuing the illustrated in-universe series with fold-outs and inserts.",
+   "syn": "Guide to Wookiee history, culture and Kashyyyk, continuing the illustrated in-universe series with pop-ups, booklets and flaps.",
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Star_Wars:_The_Secrets_of_the_Wookiees",
    "note": "By Marc Sumerak, illustrated by Alberto Buscicchio; fourth in the Star Wars Secrets series. Wookieepedia disambiguates it from an in-universe book of the same name attributed to C-3PO."

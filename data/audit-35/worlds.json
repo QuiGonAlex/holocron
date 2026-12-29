@@ -1,0 +1,415 @@
+[
+ {
+  "t": "Allegiance",
+  "cont": "canon",
+  "worlds": [
+   "Mon Cala"
+  ]
+ },
+ {
+  "t": "Sana Starros: Family Matters",
+  "cont": "canon",
+  "worlds": [
+   "Hosnian Prime"
+  ]
+ },
+ {
+  "t": "Ewoks",
+  "cont": "canon",
+  "worlds": [
+   "Endor"
+  ]
+ },
+ {
+  "t": "The Last Jedi: Storms of Crait",
+  "cont": "canon",
+  "worlds": [
+   "Crait"
+  ]
+ },
+ {
+  "t": "The Last Jedi: DJ – Most Wanted",
+  "cont": "canon",
+  "worlds": [
+   "Canto Bight"
+  ]
+ },
+ {
+  "t": "Obi-Wan",
+  "cont": "canon",
+  "worlds": [
+   "Tatooine",
+   "Coruscant"
+  ]
+ },
+ {
+  "t": "Han Solo: Imperial Cadet",
+  "cont": "canon",
+  "worlds": [
+   "Corellia"
+  ]
+ },
+ {
+  "t": "Adventures in Wild Space: The Steal",
+  "cont": "canon",
+  "worlds": [
+   "Lothal"
+  ]
+ },
+ {
+  "t": "Jedi: The Dark Side",
+  "cont": "legends",
+  "worlds": [
+   "Telos IV"
+  ]
+ },
+ {
+  "t": "Qui-Gon and Obi-Wan: Last Stand on Ord Mantell",
+  "cont": "legends",
+  "worlds": [
+   "Ord Mantell",
+   "Coruscant"
+  ]
+ },
+ {
+  "t": "Jedi Academy: Leviathan",
+  "cont": "legends",
+  "worlds": [
+   "Yavin 4",
+   "Corbos"
+  ]
+ },
+ {
+  "t": "Invasion",
+  "cont": "legends",
+  "worlds": [
+   "Artorias",
+   "Coruscant"
+  ]
+ },
+ {
+  "t": "Darth Vader and the Ghost Prison",
+  "cont": "legends",
+  "worlds": [
+   "Coruscant"
+  ]
+ },
+ {
+  "t": "Agent of the Empire: Hard Targets",
+  "cont": "legends",
+  "worlds": [
+   "Serenno",
+   "Alderaan",
+   "Coruscant"
+  ]
+ },
+ {
+  "t": "Droids (Dark Horse comic)",
+  "cont": "legends",
+  "worlds": [
+   "Kalarba"
+  ]
+ },
+ {
+  "t": "Star Wars (newspaper strip)",
+  "cont": "legends",
+  "worlds": [
+   "Tatooine",
+   "Kashyyyk",
+   "Kessel",
+   "Ord Mantell",
+   "Yavin 4",
+   "Hoth"
+  ]
+ },
+ {
+  "t": "Starfighter: Crossbones",
+  "cont": "legends",
+  "worlds": [
+   "Rodia"
+  ]
+ },
+ {
+  "t": "Jango Fett (one-shot)",
+  "cont": "legends",
+  "worlds": [
+   "Coruscant"
+  ]
+ },
+ {
+  "t": "Zam Wesell (one-shot)",
+  "cont": "legends",
+  "worlds": [
+   "Coruscant"
+  ]
+ },
+ {
+  "t": "The Bounty Hunters: Aurra Sing",
+  "cont": "legends",
+  "worlds": [
+   "Hoth",
+   "Tatooine",
+   "Bespin",
+   "Endor"
+  ]
+ },
+ {
+  "t": "Luke Skywalker and the Treasure of the Dragonsnakes",
+  "cont": "legends",
+  "worlds": [
+   "Dagobah"
+  ]
+ },
+ {
+  "t": "Underworld: The Yavin Vassilika",
+  "cont": "legends",
+  "worlds": [
+   "Tatooine",
+   "Nar Shaddaa",
+   "Mon Cala",
+   "Yavin 4"
+  ]
+ },
+ {
+  "t": "Rebel Assault",
+  "cont": "legends",
+  "worlds": [
+   "Hoth"
+  ]
+ },
+ {
+  "t": "Jedi Knight: Mysteries of the Sith",
+  "cont": "legends",
+  "worlds": [
+   "Altyr V",
+   "Dromund Kaas"
+  ]
+ },
+ {
+  "t": "Starfighter (2001 game)",
+  "cont": "legends",
+  "worlds": [
+   "Naboo"
+  ]
+ },
+ {
+  "t": "Force Commander",
+  "cont": "legends",
+  "worlds": [
+   "Tatooine",
+   "Hoth",
+   "Endor",
+   "Coruscant"
+  ]
+ },
+ {
+  "t": "Episode I: Battle for Naboo",
+  "cont": "legends",
+  "worlds": [
+   "Naboo"
+  ]
+ },
+ {
+  "t": "Obi-Wan (2001 game)",
+  "cont": "legends",
+  "worlds": [
+   "Coruscant",
+   "Naboo",
+   "Tatooine"
+  ]
+ },
+ {
+  "t": "Lethal Alliance",
+  "cont": "legends",
+  "worlds": [
+   "Coruscant",
+   "Alderaan",
+   "Mustafar",
+   "Tatooine"
+  ]
+ },
+ {
+  "t": "Battlefront: Renegade Squadron",
+  "cont": "legends",
+  "worlds": [
+   "Endor"
+  ]
+ },
+ {
+  "t": "Battlefront: Elite Squadron",
+  "cont": "legends",
+  "worlds": [
+   "Tatooine",
+   "Coruscant",
+   "Cato Neimoidia",
+   "Dantooine",
+   "Hoth",
+   "Vjun",
+   "Mustafar"
+  ]
+ },
+ {
+  "t": "Empire at War: Forces of Corruption",
+  "cont": "legends",
+  "worlds": [
+   "Kessel",
+   "Saleucami",
+   "Hypori",
+   "Dathomir",
+   "Ryloth",
+   "Bespin",
+   "Carida",
+   "Coruscant",
+   "Kuat",
+   "Yavin 4"
+  ]
+ },
+ {
+  "t": "The New Droid Army",
+  "cont": "legends",
+  "worlds": [
+   "Tatooine",
+   "Coruscant"
+  ]
+ },
+ {
+  "t": "The Clone Wars: Republic Heroes",
+  "cont": "legends",
+  "worlds": [
+   "Ryloth",
+   "Alzoc III"
+  ]
+ },
+ {
+  "t": "The Clone Wars: Jedi Alliance",
+  "cont": "legends",
+  "worlds": [
+   "Rodia",
+   "Dathomir"
+  ]
+ },
+ {
+  "t": "Chewbacca and the Slavers of the Shadowlands",
+  "cont": "legends",
+  "worlds": [
+   "Kashyyyk"
+  ]
+ },
+ {
+  "t": "Battle of the Bounty Hunters",
+  "cont": "legends",
+  "worlds": [
+   "Tatooine"
+  ]
+ },
+ {
+  "t": "The Jabba Tape",
+  "cont": "legends",
+  "worlds": [
+   "Tatooine"
+  ]
+ },
+ {
+  "t": "Shadow Stalker",
+  "cont": "legends",
+  "worlds": [
+   "Corulag",
+   "Coruscant"
+  ]
+ },
+ {
+  "t": "A Valentine Story",
+  "cont": "legends",
+  "worlds": [
+   "Hoth"
+  ]
+ },
+ {
+  "t": "Into the Void",
+  "cont": "legends",
+  "worlds": [
+   "Tython"
+  ]
+ },
+ {
+  "t": "The Last Jedi (Coruscant Nights)",
+  "cont": "legends",
+  "worlds": [
+   "Coruscant"
+  ]
+ },
+ {
+  "t": "The Clone Wars (novelization)",
+  "cont": "legends",
+  "worlds": [
+   "Teth"
+  ]
+ },
+ {
+  "t": "Galaxies: The Ruins of Dantooine",
+  "cont": "legends",
+  "worlds": [
+   "Dantooine"
+  ]
+ },
+ {
+  "t": "Boba Fett: A Practical Man",
+  "cont": "legends",
+  "worlds": [
+   "Mandalore"
+  ]
+ },
+ {
+  "t": "A Forest Apart",
+  "cont": "legends",
+  "worlds": [
+   "Coruscant"
+  ]
+ },
+ {
+  "t": "Recovery",
+  "cont": "legends",
+  "worlds": [
+   "Corellia",
+   "Coruscant"
+  ]
+ },
+ {
+  "t": "Ylesia",
+  "cont": "legends",
+  "worlds": [
+   "Ylesia",
+   "Kashyyyk",
+   "Coruscant"
+  ]
+ },
+ {
+  "t": "The Hive",
+  "cont": "legends",
+  "worlds": [
+   "Ord Cestus"
+  ]
+ },
+ {
+  "t": "A New Hope: The Life of Luke Skywalker",
+  "cont": "legends",
+  "worlds": [
+   "Tatooine"
+  ]
+ },
+ {
+  "t": "The Wrath of Darth Maul",
+  "cont": "legends",
+  "worlds": [
+   "Mustafar"
+  ]
+ },
+ {
+  "t": "The Star Wars Holiday Special",
+  "cont": "legends",
+  "worlds": [
+   "Kashyyyk",
+   "Tatooine"
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "t": "Classic Adventures",
+  "set": {
+   "syn": "The first Classic Adventures reprint anthology: The Politics of Contraband and The Abduction of Crying Dawn Singer collected in one 120-page volume."
+  },
+  "finding": "Audit-35 re-check: \"first of West End's reprint anthologies\". Classic Campaigns (1994); Classic Adventures Vol 1 (1995)",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game"
+ },
+ {
+  "t": "The Abduction of Crying Dawn Singer",
+  "set": {
+   "note": "Retail listings (product 40053) use the full title; Wookieepedia files it as The Abduction. June 1992, by Chuck Truett; reprinted in Classic Adventures."
+  },
+  "finding": "Audit-35 re-check: Wikipedia use of full title. No dedicated article: the full-title URL returns the RPG page; product list says 'The Abduction (1992)'",
+  "source": "https://en.wikipedia.org/wiki/The_Abduction_of_Crying_Dawn_Singer"
+ },
+ {
+  "t": "The Complete Star Wars Encyclopedia",
+  "set": {
+   "syn": "Three-volume A-to-Z reference drawing on three decades of films, novels, comics, radio dramas and games."
+  },
+  "finding": "Audit-35 re-check: radio dramas confirmed; 'largest set' unsupported. PRH description lists radio dramas; nothing calls it the largest",
+  "source": "https://www.penguinrandomhouse.com/books/160596/the-complete-star-wars-encyclopedia-by-stephen-j-sansweet-pablo-hidalgo-bob-vitas-daniel-wallace/"
+ },
+ {
+  "t": "Star Wars: The Secrets of the Jedi",
+  "set": {
+   "syn": "A guide to the Jedi Order in Luke Skywalker's voice, with lift-the-flaps and textures, covering the Force, the Order and its history."
+  },
+  "finding": "Audit-35 re-check: Titan 2026 edition confirmed; 'fold-outs' wording. Lehmanns: Titan Books, 12 May 2026; publisher wording (earlier pass): 'lift-the-flaps, textures, and more'",
+  "source": "https://www.lehmanns.ch/shop/kunst-musik-theater/83423829-9781835417157-star-wars-the-secrets-of-the-jedi-the-chronicles-of-luke-skywalker"
+ },
+ {
+  "t": "Star Wars: The Secrets of the Wookiees",
+  "set": {
+   "syn": "Guide to Wookiee history, culture and Kashyyyk, continuing the illustrated in-universe series with pop-ups, booklets and flaps."
+  },
+  "finding": "Audit-35 re-check: fourth by date order; 'fold-outs'; C-3PO note unchecked. S&S lists it fourth, unnumbered; publisher (earlier pass): 'pop-ups, booklets, and lift-the-flap inserts'",
+  "source": "https://www.simonandschuster.com/series/Star-Wars-Secrets"
+ }
+]

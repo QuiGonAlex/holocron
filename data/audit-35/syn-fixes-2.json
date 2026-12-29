@@ -1,0 +1,32 @@
+[
+ {
+  "id": "the-old-republic-fatal-alliance",
+  "newSyn": "A Hutt crime boss auctions wreckage that may point to a world’s riches, drawing spies, smugglers, Jedi and Sith into an uneasy collision. The first Old Republic novel, with a large cast.",
+  "source": "https://jedi-bibliothek.de/datenbank/ausgabe/fatal-alliance-9780307796042/",
+  "basis": "Audit-35, second pass: Ours says the treasure is buried on a remote world; the blurb has a Hutt auctioning burned pieces of a starship that may point to a world's wealth."
+ },
+ {
+  "id": "republic-commando-hard-contact",
+  "newSyn": "Four clone commandos are sent behind enemy lines to sabotage a weapons lab. Separated on landing, demolitions expert Darman falls in with Etain, an inexperienced Padawan.",
+  "source": "https://jedi-bibliothek.de/datenbank/ausgabe/hard-contact-9780307795908/",
+  "basis": "Audit-35, second pass: Ours says the squad is dropped on Qiilura together with Etain; per the blurb four commandos go alone and Darman, separated on landing, ends up with her. Target is a weapons research facility."
+ },
+ {
+  "id": "the-new-rebellion",
+  "newSyn": "The Dark Jedi Kueller strikes at the New Republic with mass slaughter, a Senate bombing and booby-trapped droids, while Luke seeks answers from his former student Brakiss.",
+  "source": "https://starwars.archivum.wiki/article/the_new_rebellion",
+  "basis": "Audit-35, second pass: The villain is the Dark Jedi Kueller, not a senator; the droids are rigged to detonate rather than a saboteur army. Brakiss is a former student but does not 'return' as ally of the Republic."
+ },
+ {
+  "id": "c-the-vow-of-silver-dawn",
+  "newSyn": "A Jedi Padawan separated from his master joins a band of smugglers and pulls at a corporate conspiracy. The first Chinese-original Star Wars novel, serialized online in China.",
+  "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsTheVowOfSilverDawn",
+  "basis": "Audit-35, second pass: The page (summarised) calls the group Sean joins, the Silver Knights, a smuggling group, not mercenaries. Aakaash and Qidian not confirmed or denied."
+ },
+ {
+  "id": "bounty-hunter-game",
+  "newSyn": "Darth Tyranus puts a bounty on Komari Vosa, Dark Jedi leader of the Bando Gora, and Jango Fett takes up a hunt that runs from Coruscant to Oovo IV to Kohlma.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Bounty_Hunter",
+  "basis": "Audit-35, second pass: Facts agree (five million not mentioned). Note: 'the true prize is the clone-army template' gives away the ending reveal."
+ }
+]

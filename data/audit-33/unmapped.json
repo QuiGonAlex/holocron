@@ -238,5 +238,35 @@
   "t": "Starships and Speeders",
   "line": "ffg",
   "why": "compendium across all three lines, not tied to a period"
+ },
+ {
+  "t": "Star Wars Adventure Journal",
+  "line": "weg-core",
+  "why": "periodical; its contents span several periods"
+ },
+ {
+  "t": "Star Wars Gamemaster Kit",
+  "line": "weg-adv",
+  "why": "no source dates the packaged adventure"
+ },
+ {
+  "t": "Imperial Double-Cross",
+  "line": "weg-adv",
+  "why": "no source dates it"
+ },
+ {
+  "t": "Mos Eisley Adventure Set",
+  "line": "weg-adv",
+  "why": "no source dates it"
+ },
+ {
+  "t": "Operation: Shadowpoint",
+  "line": "ffg",
+  "why": "no source dates it"
+ },
+ {
+  "t": "Force and Destiny: Lure of the Lost",
+  "line": "ffg",
+  "why": "no source dates it"
  }
 ]

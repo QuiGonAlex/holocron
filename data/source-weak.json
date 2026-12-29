@@ -2,12 +2,6 @@
  "what": "Sourcebook records that nothing refuted but whose footing is thin: a claim no reachable source carried, or two sources that disagree (most often a release date). WEAK is NOT a defect. Audit-26 (2026-11-18) gave all 229 books one adversarial pass; books added after audit-26 are NOT yet covered.",
  "weak": [
   {
-   "t": "Classic Adventures",
-   "why": "Year, publisher, page count and contents confirmed by Archivum. The syn calls it \"the first of West End's reprint anthologies\", but Classic Campaigns (also first-edition material updated for second edition) is dated June 1995 by Archivum and December 1994 by Youtini, both before this July 1995 book, so \"first\" holds only within the Classic Adventures series.",
-   "source": "https://starwars.archivum.wiki/article/Classic_Adventures",
-   "batch": "part-3"
-  },
-  {
    "t": "Classic Adventures: Volume Two",
    "why": "Year 1995 and contents (Graveyard of Alderaan, Domain of Evil) confirmed by Youtini. Whether the reprints were \"updated for the second edition rules\" is not stated by Youtini; that is only confirmed for Volume Three (Wikipedia). Archivum has a placeholder only; Wookieepedia unreachable.",
    "source": "https://youtini.com/media/classic-adventures-volume-two",
@@ -116,12 +110,6 @@
    "batch": "part-3"
   },
   {
-   "t": "Threats of the Galaxy",
-   "why": "Confirmed; note Archivum also gives a second figure, \"over 140 different creatures, droids, and characters\", alongside the publisher's \"More than 150\".",
-   "source": "https://starwars.archivum.wiki/article/Threats_of_the_Galaxy",
-   "batch": "part-3"
-  },
-  {
    "t": "Galaxy at War",
    "why": "Confirmed except \"across every era\": Archivum says it spans \"the Clone Wars era through the Galactic Civil War\" and extends to the Sith-Imperial War; no mention of the Old Republic era.",
    "source": "https://starwars.archivum.wiki/article/Galaxy_at_War",
@@ -212,39 +200,15 @@
    "batch": "part-2"
   },
   {
-   "t": "The Isis Coordinates",
-   "why": "Youtini confirms June 1990, Christopher Kubasik and the plot (Imperial Survey Corps ship, Alliance factory world, stopping the report). The syn's \"six episodes\" is not stated on the page; unverified.",
-   "source": "https://youtini.com/book/the-isis-coordinates",
-   "batch": "part-2"
-  },
-  {
    "t": "Mission to Lianna",
    "why": "Youtini confirms April 1992, Joanne E. Wyrick, a delivery to a Rebel cell network on Lianna (home of Sienar Fleet Systems) and a secret Imperial cloaking-shield project. It does not say the project is at Sienar Fleet Systems itself, so that syn detail is unverified.",
    "source": "https://youtini.com/book/mission-to-lianna",
    "batch": "part-2"
   },
   {
-   "t": "The Abduction of Crying Dawn Singer",
-   "why": "Archivum mirror confirms June 1992, Chuck Truett, Crying Dawn Singer the Shashay kidnapped (Rayter sector) and the Classic Adventures reprint under the full title; it notes the cover reads \"The Abduction\" while spine and interior use the full title. Wikipedia's product list (the page fetched) lists it as \"The Abduction (1992)\", so the note's statement that Wikipedia uses the full title holds only for a dedicated article not fetched here.",
-   "source": "https://starwars.archivum.wiki/article/The_Abduction",
-   "batch": "part-2"
-  },
-  {
-   "t": "The New Essential Guide to Alien Species",
-   "why": "Year, publisher, species count, color, pronunciations and homeworlds confirmed. Page count differs within the archivum mirror (infobox 240, intro 224); Wookieepedia says 224. Prequel-era coverage and the 2001 date of the first guide were not checked.",
-   "source": "https://starwars.archivum.wiki/article/The_New_Essential_Guide_to_Alien_Species",
-   "batch": "part-5"
-  },
-  {
    "t": "The New Essential Guide to Droids",
    "why": "Confirmed: Del Rey, June 27, 2006, Daniel Wallace, illustrator Ian Fullwood, 224 pages, 90 droids plus four cyborgs in five classes, history and manufacturer summary. Not confirmed: 'schematics' in syn, and the note's claims that the 1999 original covered 100 droids in two-page spreads and was published in February 1999 (the page does not give them).",
    "source": "https://starwars.archivum.wiki/article/The_New_Essential_Guide_to_Droids",
-   "batch": "part-5"
-  },
-  {
-   "t": "The Complete Star Wars Encyclopedia",
-   "why": "Confirmed: Del Rey, December 9, 2008, three volumes A-G/H-O/P-Z, Sansweet and Hidalgo with Vitas, Wallace and others, second edition with a decade of new material (Wookieepedia). The archivum mirror gives 1,408 pages. Not confirmed: syn's 'radio dramas' (sources list films, novels, comics, video games) and 'the largest single Legends reference set' (no source says largest).",
-   "source": "https://starwars.archivum.wiki/article/The_Complete_Star_Wars_Encyclopedia",
    "batch": "part-5"
   },
   {
@@ -260,21 +224,9 @@
    "batch": "part-5"
   },
   {
-   "t": "Star Wars: Absolutely Everything You Need to Know",
-   "why": "The 256-page count of the 2017 Updated and Expanded edition could not be confirmed (no fetched page gives it); the release date in a non-US market could differ from the October 3, 2017 date both wiki sources give.",
-   "source": "https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know",
-   "batch": "part-5"
-  },
-  {
    "t": "Star Wars: Complete Locations",
    "why": "Confirmed: Dorling Kindersley, September 27, 2016, reissue of the 2005 edition with Force Awakens content and 'four new cross-section spreads', cross-sections and 3-D maps, Coruscant and Death Star. Not confirmed: Maz Kanata's castle (not named on the page) and the UK 'Updated Edition' subtitle.",
    "source": "https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations_(2016)",
-   "batch": "part-5"
-  },
-  {
-   "t": "Star Wars: Galactic Atlas",
-   "why": "Confirmed: Egmont UK, November 3, 2016, Emil Fortune, Tim McDonagh, 80 pages; US title Star Wars Galactic Maps from Disney-Lucasfilm Press, December 20, 2016. Not confirmed: the updated edition of 6 November 2025 adding seven locations (page silent) and 'hand-drawn' plates.",
-   "source": "https://starwars.archivum.wiki/article/Star_Wars:_Galactic_Atlas",
    "batch": "part-5"
   },
   {
@@ -308,39 +260,15 @@
    "batch": "part-5"
   },
   {
-   "t": "Star Wars Character Encyclopedia: Updated and Expanded Edition",
-   "why": "Confirmed: 2 November 2021, 288 pages, 'more than 275' characters, updated for The Rise of Skywalker and both seasons of The Mandalorian. Not confirmed: the five-author credit (listing gives only DK).",
-   "source": "https://www.penguin.com.au/books/star-wars-character-encyclopedia-updated-and-expanded-edition-9780241531624",
-   "batch": "part-5"
-  },
-  {
-   "t": "Star Wars: The High Republic Character Encyclopedia",
-   "why": "Confirmed: 7 November 2023, 200 pages, 'more than 250 characters', Nihil. Not confirmed: authors Amy Richau and Megan Crouse (listing gives only DK), and 'mercenaries and creatures' in syn.",
-   "source": "https://www.penguin.com.au/books/star-wars-the-high-republic-character-encyclopedia-9780241605875",
-   "batch": "part-5"
-  },
-  {
    "t": "Star Wars: The High Republic: Chronicles of the Jedi",
    "why": "Insight page confirms 3/21/2023, 160 pages, ISBN 9781647226442, Cole Horton and Yihyoung Li, 'ultimate in-universe guide'. Not confirmed: Titan UK edition of 28 February 2023 (penguin.com.au page failed), and syn's starships/lightsaber designs.",
    "source": "https://insighteditions.com/products/star-wars-the-high-republic-chronicles-of-the-jedi",
    "batch": "part-5"
   },
   {
-   "t": "Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy",
-   "why": "Confirmed: 448 pages, more than 2,200 entries, 'First published as Ultimate Star Wars (2015) and Ultimate Star Wars New Edition (2019)'. penguin.com.au gives a hardback date of 5 November 2024 (Australia), not the note's UK 7 November 2024; UK and US dates not independently fetched. Authors not confirmed (listing gives DK).",
-   "source": "https://www.penguin.com.au/books/star-wars-encyclopedia-9780241661628",
-   "batch": "part-5"
-  },
-  {
    "t": "Star Wars: The High Republic: The Lightsaber Collection",
    "why": "Sources disagree on the US date: the note cites Wookieepedia for 29 October 2024, while the Insight Editions product page gives 11/12/2024 (ISBN 9798886630848). Year 2024 holds either way. Confirmed: Daniel Wallace, Liszko and Valle, more than 50 lightsabers, 156 pages. Titan UK edition not checked.",
    "source": "https://insighteditions.com/products/star-wars-the-high-republic-the-lightsaber-collection",
-   "batch": "part-5"
-  },
-  {
-   "t": "Star Wars: Complete Locations, New Edition",
-   "why": "Confirmed: 4 March 2025, 224 pages, more than 60 cross-sections and 3D maps, The Mandalorian and Andor. Not confirmed: the official galaxy map (listing does not mention it) and the Jason Fry / Emily Shkoukani credit (listing gives DK).",
-   "source": "https://www.penguin.com.au/books/star-wars-complete-locations-new-edition-9780241658055",
    "batch": "part-5"
   },
   {
@@ -380,12 +308,6 @@
    "batch": "part-5"
   },
   {
-   "t": "Star Wars: The Secrets of the Jedi",
-   "why": "Confirmed: Insight Kids, November 12, 2019, Marc Sumerak, Sergio Gomez Silvan, 32 pages, Luke Skywalker's viewpoint, Star Wars Secrets series. Syn's 'fold-outs and inserts' is not how the publisher puts it ('lift-the-flaps, textures, and more'). Not confirmed: the Titan 12 May 2026 redesigned edition.",
-   "source": "https://starwars.archivum.wiki/article/Star_Wars:_The_Secrets_of_the_Jedi",
-   "batch": "part-5"
-  },
-  {
    "t": "Star Wars: TIE Fighter: Owners' Workshop Manual",
    "why": "Confirmed: Insight Editions, 5/28/2019, 128 pages, Windham, Reiff, Trevas, Sienar TIE variants for Imperial and First Order forces. Not confirmed: 'pilot equipment' in syn.",
    "source": "https://insighteditions.com/products/star-wars-tie-fighter",
@@ -407,12 +329,6 @@
    "t": "Star Wars: The Secrets of the Bounty Hunters",
    "why": "Confirmed: 11/22/2022, Marc Sumerak (Gomez Silvan also credited), 32 pages, Hondo Ohnaka narrates, Boba Fett, Fennec Shand, Din Djarin. Not confirmed: the Insight Kids imprint specifically and 'third in the series' (S&S page failed; archivum placeholder).",
    "source": "https://insighteditions.com/products/star-wars-the-secrets-of-the-bounty-hunters",
-   "batch": "part-5"
-  },
-  {
-   "t": "Star Wars: The Secrets of the Wookiees",
-   "why": "Confirmed: Insight, November 28, 2023, Sumerak and Alberto Buscicchio credited, in-universe, Kashyyyk and culture. Publisher lists 'pop-ups, booklets, and lift-the-flap inserts', no fold-outs. Not confirmed: fourth in series and the C-3PO disambiguation (Wookieepedia and archivum unavailable).",
-   "source": "https://insighteditions.com/products/star-wars-the-secrets-of-the-wookiees",
    "batch": "part-5"
   },
   {
@@ -452,18 +368,6 @@
    "batch": "part-4"
   },
   {
-   "t": "Dangerous Covenants",
-   "why": "Confirmed 28 February 2014 and Hired Gun career book (Wookieepedia, Wikipedia, Youtini). The specialization names Demolitionist, Enforcer and Heavy are not named on any page reached; Archivum is a placeholder.",
-   "source": "https://starwars.fandom.com/wiki/Dangerous_Covenants",
-   "batch": "part-4"
-  },
-  {
-   "t": "Stay on Target",
-   "why": "Date, pages and contents confirmed by Archivum; the SKU SWA25 in the note is not listed on Archivum and the FFG site redirects to its homepage, so it could not be confirmed.",
-   "source": "https://starwars.archivum.wiki/article/Stay_on_Target_(sourcebook)",
-   "batch": "part-4"
-  },
-  {
    "t": "Desperate Allies",
    "why": "Confirmed date, three specializations and the three species (Youtini, Wikipedia). Youtini describes \"rules for building Rebel bases\"; the syn's \"Rebel embassies and safehouses\" and the note's \"announced February 2015 for Q2\" could not be confirmed (FFG news pages redirect to the homepage; Wookieepedia and Archivum unavailable).",
    "source": "https://youtini.com/media/age-of-rebellion-desperate-allies",
@@ -488,18 +392,6 @@
    "batch": "part-4"
   },
   {
-   "t": "Strongholds of Resistance",
-   "why": "Everything confirmed except product code SWA30 in the note, which no reachable page lists (FFG product page redirects to homepage).",
-   "source": "https://youtini.com/media/age-of-rebellion-strongholds-of-resistance",
-   "batch": "part-4"
-  },
-  {
-   "t": "Forged in Battle",
-   "why": "Date and content types confirmed by Youtini and Wikipedia; the counts in the syn (three species, three specializations, two signature abilities) and the note's \"announced May 2016 for Q3\" could not be confirmed. Wookieepedia and Archivum unavailable; FFG news redirects.",
-   "source": "https://youtini.com/media/age-of-rebellion-forged-in-battle",
-   "batch": "part-4"
-  },
-  {
    "t": "Nexus of Power",
    "why": "Sources disagree on release date: Wikipedia line listing March 17, 2016 vs Youtini July 17, 2016 (year 2016 either way; note says March 2016). Youtini names Ilum, Dagobah, Ossus, Coruscant, Lothal and Mortis but not Bardotta, and gives no world count, so \"Twelve worlds\" and Bardotta are unconfirmed. Eight encounters and four species confirmed.",
    "source": "https://youtini.com/media/force-and-destiny-nexus-of-power",
@@ -509,18 +401,6 @@
    "t": "Savage Spirits",
    "why": "Syn and date confirmed by Archivum. The note's cover subtitle \"A Seeker Sourcebook\" is not given on Archivum. Archivum infobox says 98 pages while the publisher summary says 96 (the record states no page count).",
    "source": "https://starwars.archivum.wiki/article/Savage_Spirits",
-   "batch": "part-4"
-  },
-  {
-   "t": "Special Modifications",
-   "why": "Date and Technician focus confirmed; Wookieepedia lists cybernetics (biofeedback regulator, networked slicing uplink and others). New specializations, species and crafting rules for devices, weapons and droids are not described on the page reached; Archivum is a placeholder.",
-   "source": "https://starwars.fandom.com/wiki/Special_Modifications",
-   "batch": "part-4"
-  },
-  {
-   "t": "Disciples of Harmony",
-   "why": "Confirmed date and specializations (Youtini, Wikipedia). Not confirmed: three species (Youtini says only \"new races\"), diplomatic adventure hooks, product code SWF35, the retail title with subtitle, and the 13 January 2017 announcement. Wookieepedia unavailable; FFG news redirects.",
-   "source": "https://youtini.com/media/force-and-destiny-disciples-of-harmony",
    "batch": "part-4"
   },
   {
@@ -551,12 +431,6 @@
    "t": "Allies and Adversaries",
    "why": "Date, 130+ NPCs and three-line compatibility confirmed. The syn's \"notes on where they turn up and how to use them\" and the \"Essential Collection\" label in the note are not stated on Wikipedia, Wookieepedia or Youtini.",
    "source": "https://en.wikipedia.org/wiki/Star_Wars_Roleplaying_Game_(Fantasy_Flight_Games)",
-   "batch": "part-4"
-  },
-  {
-   "t": "Collapse of the Republic",
-   "why": "Date (Youtini, Wikipedia), Nightsisters, Death Watch, gazetteers and Order 66 confirmed. \"Clone trooper specializations\" in the syn is not mentioned on the pages reached; Wookieepedia, Jedipedia and Archivum were unavailable.",
-   "source": "https://youtini.com/media/collapse-of-the-republic",
    "batch": "part-4"
   },
   {
@@ -629,12 +503,6 @@
    "t": "Dark Empire Sourcebook",
    "why": "Core facts confirmed. Not confirmed: Carol Hutchings as co-author, the 126-page figure, and the \"essay on the Force\"; the mirror page has no table of contents.",
    "source": "https://starwars.archivum.wiki/article/Dark_Empire_Sourcebook",
-   "batch": "part-1"
-  },
-  {
-   "t": "Goroth: Slave of the Empire",
-   "why": "Year 1995 and ISBN confirmed. Author Nigel D. Findley not confirmed on any fetched page. Title varies: Dragon's Trove lists \"Goroth: Slave to the Empire\", Wikipedia \"Slave of the Empire\".",
-   "source": "https://www.dragonstrove.com/products/goroth-slave-to-the-empire",
    "batch": "part-1"
   },
   {

@@ -343,7 +343,9 @@ window.SWPLACES = {
     "Episode III — Revenge of the Sith",
     "Coruscant and the Core Worlds",
     "The Essential Atlas",
-    "Empire: Princess… Warrior"
+    "Empire: Princess… Warrior",
+    "Agent of the Empire: Hard Targets",
+    "Lethal Alliance"
    ],
    "mapok": 1,
    "idxok": 1,
@@ -455,7 +457,8 @@ window.SWPLACES = {
    "src": "https://starwars.fandom.com/wiki/Altyr_V",
    "note": "New Republic base fought over in the Jedi Knight games.",
    "works": [
-    "Star Wars Jedi Knight: Mysteries of the Sith"
+    "Star Wars Jedi Knight: Mysteries of the Sith",
+    "Jedi Knight: Mysteries of the Sith"
    ],
    "v": 1
   },
@@ -481,7 +484,8 @@ window.SWPLACES = {
    "src": "https://jedipedia.net/wiki/Alzoc_III",
    "note": "Frozen, mineral-rich Outer Rim planet in the Sujimis sector; original homeworld of the Talz.",
    "works": [
-    "Star Wars: Empire at War"
+    "Star Wars: Empire at War",
+    "The Clone Wars: Republic Heroes"
    ],
    "v": 1
   },
@@ -1223,7 +1227,9 @@ window.SWPLACES = {
    "sec": "Javin (Anoat)",
    "note": "Gas giant home to Cloud City, where Vader captures Han and Leia.",
    "works": [
-    "The Empire Strikes Back"
+    "The Empire Strikes Back",
+    "The Bounty Hunters: Aurra Sing",
+    "Empire at War: Forces of Corruption"
    ],
    "v": 1,
    "idxok": 1
@@ -1660,7 +1666,8 @@ window.SWPLACES = {
    "note": "Casino resort city on Cantonica visited by Finn and Rose.",
    "works": [
     "The Last Jedi",
-    "Canto Bight"
+    "Canto Bight",
+    "The Last Jedi: DJ – Most Wanted"
    ],
    "v": 1
   },
@@ -1733,7 +1740,8 @@ window.SWPLACES = {
    "note": "Imperial military academy world where Han Solo trained.",
    "works": [
     "The Han Solo Trilogy",
-    "Champions of the Force"
+    "Champions of the Force",
+    "Empire at War: Forces of Corruption"
    ],
    "mapok": 1,
    "v": 1,
@@ -1817,7 +1825,8 @@ window.SWPLACES = {
    "note": "Trade Federation purse world whose bridge cities are slung between giant rock arches above an acidic ocean; a recurring Clone Wars battleground.",
    "works": [
     "Revenge of the Sith",
-    "Star Wars: The Clone Wars"
+    "Star Wars: The Clone Wars",
+    "Battlefront: Elite Squadron"
    ],
    "mapok": 1,
    "v": 1,
@@ -2241,7 +2250,9 @@ window.SWPLACES = {
    "works": [
     "Solo: A Star Wars Story",
     "The Paradise Snare",
-    "The High Republic Adventures: Crash Landing"
+    "The High Republic Adventures: Crash Landing",
+    "Han Solo: Imperial Cadet",
+    "Recovery"
    ],
    "mapok": 1,
    "v": 1,
@@ -2276,7 +2287,8 @@ window.SWPLACES = {
    "note": "Core World known for its Imperial loyalty and military academies.",
    "works": [
     "The New Jedi Order: The Unifying Force",
-    "Jedi Emergency"
+    "Jedi Emergency",
+    "Shadow Stalker"
    ],
    "mapok": 1,
    "v": 1,
@@ -2303,7 +2315,25 @@ window.SWPLACES = {
     "Knights of the Old Republic: Vindication",
     "The Bad Batch: Ghost Agents",
     "Decide Your Destiny: Crisis on Coruscant",
-    "Poison Moon"
+    "Poison Moon",
+    "Obi-Wan",
+    "Qui-Gon and Obi-Wan: Last Stand on Ord Mantell",
+    "Invasion",
+    "Darth Vader and the Ghost Prison",
+    "Agent of the Empire: Hard Targets",
+    "Jango Fett (one-shot)",
+    "Zam Wesell (one-shot)",
+    "Force Commander",
+    "Obi-Wan (2001 game)",
+    "Lethal Alliance",
+    "Battlefront: Elite Squadron",
+    "Empire at War: Forces of Corruption",
+    "The New Droid Army",
+    "Shadow Stalker",
+    "The Last Jedi (Coruscant Nights)",
+    "A Forest Apart",
+    "Recovery",
+    "Ylesia"
    ],
    "v": 1,
    "idxok": 1
@@ -2332,7 +2362,8 @@ window.SWPLACES = {
    "sec": "Bon'nyuw-Luq",
    "note": "Abandoned Rebel base beneath a crust of white salt over red mineral soil.",
    "works": [
-    "The Last Jedi"
+    "The Last Jedi",
+    "The Last Jedi: Storms of Crait"
    ],
    "mapok": 1,
    "v": 1,
@@ -2447,7 +2478,8 @@ window.SWPLACES = {
    "note": "Yoda's swamp exile; where Luke trains in the Force.",
    "works": [
     "Episode V — The Empire Strikes Back",
-    "Episode VI — Return of the Jedi"
+    "Episode VI — Return of the Jedi",
+    "Luke Skywalker and the Treasure of the Dragonsnakes"
    ],
    "mapok": 1,
    "v": 1,
@@ -2516,7 +2548,9 @@ window.SWPLACES = {
    "works": [
     "Episode IV — A New Hope (mentioned)",
     "Star Wars: Knights of the Old Republic",
-    "Star Wars: The Old Republic"
+    "Star Wars: The Old Republic",
+    "Battlefront: Elite Squadron",
+    "Galaxies: The Ruins of Dantooine"
    ],
    "mapok": 1,
    "v": 1,
@@ -2613,7 +2647,9 @@ window.SWPLACES = {
     "Star Wars: The Clone Wars",
     "Star Wars Rebels",
     "Solo: A Star Wars Story (mentioned)",
-    "Republic: Infinity’s End"
+    "Republic: Infinity’s End",
+    "Empire at War: Forces of Corruption",
+    "The Clone Wars: Jedi Alliance"
    ],
    "v": 1,
    "idxok": 1
@@ -2936,7 +2972,8 @@ window.SWPLACES = {
    "works": [
     "Star Wars: The Old Republic",
     "The Old Republic: Revan",
-    "Star Wars: Jedi Knight: Mysteries of the Sith"
+    "Star Wars: Jedi Knight: Mysteries of the Sith",
+    "Jedi Knight: Mysteries of the Sith"
    ],
    "v": 1,
    "idxok": 1
@@ -3112,7 +3149,11 @@ window.SWPLACES = {
     "Episode VI — Return of the Jedi",
     "Star Wars: Ewoks",
     "The Mandalorian (mentioned)",
-    "Return of the Jedi one-shots (2023)"
+    "Return of the Jedi one-shots (2023)",
+    "Ewoks",
+    "The Bounty Hunters: Aurra Sing",
+    "Force Commander",
+    "Battlefront: Renegade Squadron"
    ],
    "mapok": 1,
    "v": 1,
@@ -4251,7 +4292,8 @@ window.SWPLACES = {
    "works": [
     "Episode VII — The Force Awakens",
     "Bloodline",
-    "Aftermath: Life Debt"
+    "Aftermath: Life Debt",
+    "Sana Starros: Family Matters"
    ],
    "map": "Hosnian Pr.",
    "v": 1,
@@ -4270,7 +4312,13 @@ window.SWPLACES = {
    "note": "Echo Base; the Rebellion's evacuation after the Empire finds their hidden base.",
    "works": [
     "Episode V — The Empire Strikes Back",
-    "Empire Ascendant"
+    "Empire Ascendant",
+    "Star Wars (newspaper strip)",
+    "The Bounty Hunters: Aurra Sing",
+    "Rebel Assault",
+    "Force Commander",
+    "Battlefront: Elite Squadron",
+    "A Valentine Story"
    ],
    "v": 1,
    "idxok": 1
@@ -4718,7 +4766,8 @@ window.SWPLACES = {
    "sec": "Hevvrol",
    "note": "Setting of the Dark Horse Droids comics; C-3PO and R2-D2 enter the service of the Pitareeze family here.",
    "works": [
-    "Star Wars: Droids — The Kalarba Adventures (comics)"
+    "Star Wars: Droids — The Kalarba Adventures (comics)",
+    "Droids (Dark Horse comic)"
    ],
    "mapok": 1,
    "v": 1,
@@ -4863,7 +4912,11 @@ window.SWPLACES = {
     "Episode III — Revenge of the Sith",
     "The Bad Batch",
     "Star Wars Jedi: Fallen Order",
-    "Republic: The Hidden Enemy"
+    "Republic: The Hidden Enemy",
+    "Star Wars (newspaper strip)",
+    "Chewbacca and the Slavers of the Shadowlands",
+    "Ylesia",
+    "The Star Wars Holiday Special"
    ],
    "mapok": 1,
    "v": 1,
@@ -4967,7 +5020,9 @@ window.SWPLACES = {
    "note": "Spice mines and the smugglers' proving ground of the Kessel Run.",
    "works": [
     "Solo: A Star Wars Story",
-    "The Clone Wars"
+    "The Clone Wars",
+    "Star Wars (newspaper strip)",
+    "Empire at War: Forces of Corruption"
    ],
    "mapok": 1,
    "v": 1,
@@ -5335,7 +5390,8 @@ window.SWPLACES = {
     "Aftermath: Life Debt",
     "Darth Vader (2015 comic) #20",
     "Darth Vader (2015 comic) #22-23",
-    "The Shape-Shifter Strikes"
+    "The Shape-Shifter Strikes",
+    "Empire at War: Forces of Corruption"
    ],
    "mapok": 1,
    "v": 1,
@@ -5661,7 +5717,8 @@ window.SWPLACES = {
     "Star Wars Rebels",
     "Ahsoka",
     "Thrawn",
-    "Ezra’s Gamble"
+    "Ezra’s Gamble",
+    "Adventures in Wild Space: The Steal"
    ],
    "mapok": 1,
    "v": 1,
@@ -5832,7 +5889,8 @@ window.SWPLACES = {
    "works": [
     "The Clone Wars",
     "The Mandalorian",
-    "Star Wars Rebels"
+    "Star Wars Rebels",
+    "Boba Fett: A Practical Man"
    ],
    "mapok": 1,
    "v": 1,
@@ -6135,7 +6193,9 @@ window.SWPLACES = {
    "works": [
     "The Clone Wars",
     "Legacy: The Fate of Dac",
-    "Legacy vol. 2: Outcasts of the Broken Ring"
+    "Legacy vol. 2: Outcasts of the Broken Ring",
+    "Allegiance",
+    "Underworld: The Yavin Vassilika"
    ],
    "mapok": 1,
    "v": 1,
@@ -6258,7 +6318,10 @@ window.SWPLACES = {
     "Episode III - Revenge of the Sith",
     "Obi-Wan Kenobi",
     "Rogue One",
-    "Terror on Mustafar"
+    "Terror on Mustafar",
+    "Lethal Alliance",
+    "Battlefront: Elite Squadron",
+    "The Wrath of Darth Maul"
    ],
    "mapok": 1,
    "v": 1,
@@ -6330,7 +6393,10 @@ window.SWPLACES = {
     "Episode II — Attack of the Clones",
     "Episode III — Revenge of the Sith",
     "Queen's Shadow",
-    "Festival of Warriors"
+    "Festival of Warriors",
+    "Starfighter (2001 game)",
+    "Episode I: Battle for Naboo",
+    "Obi-Wan (2001 game)"
    ],
    "v": 1,
    "idxok": 1
@@ -6489,7 +6555,8 @@ window.SWPLACES = {
     "The Hutt Gambit",
     "Aftermath: Life Debt",
     "Republic: Emissaries to Malastare",
-    "Republic: Rite of Passage"
+    "Republic: Rite of Passage",
+    "Underworld: The Yavin Vassilika"
    ],
    "v": 1
   },
@@ -6838,7 +6905,8 @@ window.SWPLACES = {
    "sec": "D'Astan",
    "note": "Manufacturing world where Cestus Cybernetics built JK Jedi-killer bio-droids for the Separatists, prompting a Republic mission by Obi-Wan Kenobi and Kit Fisto.",
    "works": [
-    "The Cestus Deception"
+    "The Cestus Deception",
+    "The Hive"
    ],
    "v": 1,
    "idxok": 1
@@ -6856,7 +6924,9 @@ window.SWPLACES = {
    "works": [
     "The Empire Strikes Back (mentioned)",
     "Star Wars: The Bad Batch",
-    "Rebel Mission to Ord Mantell"
+    "Rebel Mission to Ord Mantell",
+    "Qui-Gon and Obi-Wan: Last Stand on Ord Mantell",
+    "Star Wars (newspaper strip)"
    ],
    "mapok": 1,
    "v": 1,
@@ -7889,7 +7959,9 @@ window.SWPLACES = {
    "sec": "Savareen",
    "note": "Jungle homeworld of the Rodians (Greedo's people); border of the Mid Rim and Outer Rim.",
    "works": [
-    "Star Wars: The Clone Wars"
+    "Star Wars: The Clone Wars",
+    "Starfighter: Crossbones",
+    "The Clone Wars: Jedi Alliance"
    ],
    "mapok": 1,
    "v": 1,
@@ -8014,7 +8086,9 @@ window.SWPLACES = {
     "Star Wars: The Clone Wars",
     "Star Wars Rebels",
     "Republic: Rite of Passage",
-    "Empire: A Little Piece of Home"
+    "Empire: A Little Piece of Home",
+    "Empire at War: Forces of Corruption",
+    "The Clone Wars: Republic Heroes"
    ],
    "v": 1,
    "idxok": 1
@@ -8048,7 +8122,8 @@ window.SWPLACES = {
    "works": [
     "Star Wars: Episode III Revenge of the Sith",
     "Star Wars: The Clone Wars",
-    "Republic: Siege of Saleucami"
+    "Republic: Siege of Saleucami",
+    "Empire at War: Forces of Corruption"
    ],
    "v": 1,
    "idxok": 1
@@ -8194,7 +8269,8 @@ window.SWPLACES = {
     "The Clone Wars",
     "Dooku: Jedi Lost",
     "Dark Disciple",
-    "The Bad Batch"
+    "The Bad Batch",
+    "Agent of the Empire: Hard Targets"
    ],
    "mapok": 1,
    "idxok": 1,
@@ -8705,7 +8781,20 @@ window.SWPLACES = {
     "The Hunt for Anakin Skywalker",
     "Trouble on Tatooine",
     "Decide Your Destiny: Crisis on Coruscant",
-    "Podracing Tales"
+    "Podracing Tales",
+    "Obi-Wan",
+    "Star Wars (newspaper strip)",
+    "The Bounty Hunters: Aurra Sing",
+    "Underworld: The Yavin Vassilika",
+    "Force Commander",
+    "Obi-Wan (2001 game)",
+    "Lethal Alliance",
+    "Battlefront: Elite Squadron",
+    "The New Droid Army",
+    "Battle of the Bounty Hunters",
+    "The Jabba Tape",
+    "A New Hope: The Life of Luke Skywalker",
+    "The Star Wars Holiday Special"
    ],
    "mapok": 1,
    "v": 1,
@@ -8750,7 +8839,8 @@ window.SWPLACES = {
    "sec": "Kwymar sector",
    "note": "Devastated by Admiral Saul Karath's bombardment, then the site of the Ebon Hawk crew's restoration efforts.",
    "works": [
-    "Star Wars: Knights of the Old Republic II — The Sith Lords"
+    "Star Wars: Knights of the Old Republic II — The Sith Lords",
+    "Jedi: The Dark Side"
    ],
    "v": 1
   },
@@ -8832,7 +8922,8 @@ window.SWPLACES = {
    "note": "Isolated jungle world whose abandoned B'omarr monastery was where Asajj Ventress held Jabba's son Rotta; in Legends classed Wild Space in the Clone Wars era, later Outer Rim.",
    "works": [
     "Star Wars: The Clone Wars (2008 film)",
-    "Star Wars: The Clone Wars (TV series)"
+    "Star Wars: The Clone Wars (TV series)",
+    "The Clone Wars (novelization)"
    ],
    "v": 1,
    "idxok": 1
@@ -9173,7 +9264,8 @@ window.SWPLACES = {
    "works": [
     "The Mandalorian",
     "Star Wars: Dawn of the Jedi",
-    "Star Wars: The Old Republic"
+    "Star Wars: The Old Republic",
+    "Into the Void"
    ],
    "mapok": 1,
    "mapg": "K-10",
@@ -9482,7 +9574,8 @@ window.SWPLACES = {
    "works": [
     "Dark Empire II",
     "Star Wars Jedi Knight: Jedi Academy",
-    "Yoda: Dark Rendezvous"
+    "Yoda: Dark Rendezvous",
+    "Battlefront: Elite Squadron"
    ],
    "v": 1,
    "idxok": 1
@@ -9816,7 +9909,11 @@ window.SWPLACES = {
    "note": "Jungle moon of the gas giant Yavin; site of the first Death Star's destruction and the Rebel Alliance's Great Temple base. No grid coordinate is separately published for the moon; it shares its primary Yavin's system-level square.",
    "works": [
     "Episode IV — A New Hope",
-    "Rogue One: A Star Wars Story"
+    "Rogue One: A Star Wars Story",
+    "Jedi Academy: Leviathan",
+    "Star Wars (newspaper strip)",
+    "Underworld: The Yavin Vassilika",
+    "Empire at War: Forces of Corruption"
    ],
    "v": 1
   },
@@ -9863,7 +9960,8 @@ window.SWPLACES = {
    "sec": "Hutt Space",
    "note": "Hutt-run world hosting a fraudulent religious cult that drew in young Han Solo and Bria Tharen.",
    "works": [
-    "The Han Solo Trilogy"
+    "The Han Solo Trilogy",
+    "Ylesia"
    ],
    "mapok": 1,
    "v": 1,
