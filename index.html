@@ -692,7 +692,9 @@
   var localSaveFailed=false;
   function persistLocal(){
     if(ulayer){ulayer.progress.checks=state;ulayer.progress.levels=levels;}
-    try{localStorage.setItem(USERKEY,JSON.stringify(USER));
+    try{
+      try{localStorage.setItem(USERKEY,JSON.stringify(USER));}
+      catch(full){localStorage.removeItem(BASEKEY);localStorage.setItem(USERKEY,JSON.stringify(USER));}
       if(localSaveFailed){localSaveFailed=false;
         if(!isRemote())setStatus("Local only — not synced","local");}
     }catch(e){localSaveFailed=true;
@@ -704,8 +706,8 @@
   function adoptStored(raw){
     if(!raw||localSaveFailed)return;var u=null;try{u=JSON.parse(raw);}catch(e){}
     if(!u||!u.editions)return;USER=u;ensureSchema();setEdition(activeKey);render();}
-  window.addEventListener("storage",function(e){if(e.key===USERKEY)adoptStored(e.newValue);});
-  window.addEventListener("pageshow",function(e){if(e.persisted){try{adoptStored(localStorage.getItem(USERKEY));}catch(x){}}});
+  window.addEventListener("storage",function(e){if(e.key===USERKEY)adoptStored(e.newValue);else if(e.key===BASEKEY)readBase();});
+  window.addEventListener("pageshow",function(e){if(e.persisted){try{adoptStored(localStorage.getItem(USERKEY));readBase();}catch(x){}}});
   function establishLocal(){
     var raw=null;try{raw=localStorage.getItem(USERKEY);}catch(e){}
     if(raw){try{USER=JSON.parse(raw)||USER;}
@@ -724,57 +726,95 @@
     persistLocal();
   }
   /* "Dirty" means this browser holds edits the host has not confirmed. It is
-     stored, so it survives a closed tab. A dirty layer is merged into what the
-     host returns, never replaced by it. An uncheck made while dirty can come
-     back; nothing the reader ticked, wrote or earned is dropped. */
-  var DIRTYKEY="sw-legends-sync-dirty",remoteReady=false,editNo=0;
+     stored, so it survives a closed tab.
+
+     Every save reads the host first and merges, because another device may have
+     saved since. To tell "removed here" from "added there", the app remembers
+     what both sides last agreed on (the base): a value that differs from the base
+     was changed here and wins, anything else follows the host. The base holds
+     fingerprints, not values, so custom covers are not stored twice. With no base
+     (first sync, or storage was full) nothing is removed on either side. */
+  var DIRTYKEY="sw-legends-sync-dirty",BASEKEY="sw-legends-sync-base",syncBase=null,editNo=0;
   function setDirty(on){if(on)editNo++;try{on?localStorage.setItem(DIRTYKEY,"1"):localStorage.removeItem(DIRTYKEY);}catch(e){}}
   function isDirty(){try{return !!localStorage.getItem(DIRTYKEY)||localSaveFailed;}catch(e){return true;}}
-  function mergeLayers(mine,host){
-    if(!host.profile&&mine.profile)host.profile=mine.profile;
+  function readBase(){try{syncBase=JSON.parse(localStorage.getItem(BASEKEY));}catch(e){syncBase=null;}}
+  function setBase(b){syncBase=b;try{b?localStorage.setItem(BASEKEY,JSON.stringify(b)):localStorage.removeItem(BASEKEY);}
+    catch(e){try{localStorage.removeItem(BASEKEY);}catch(e2){}}}
+  function sortKeys(k,v){if(!v||typeof v!=="object"||Array.isArray(v))return v;
+    return Object.keys(v).sort().reduce(function(o,x){o[x]=v[x];return o;},{});}
+  function mark(v){if(v===undefined)return undefined;var s=JSON.stringify(v,sortKeys),h=5381,i;
+    for(i=0;i<s.length;i++)h=(h*33^s.charCodeAt(i))|0;return s.length+":"+h;}
+  function markMap(m){var o={},k;for(k in m||{})o[k]=mark(m[k]);return o;}
+  function byItem(list){var o={};(list||[]).forEach(function(a){if(a&&a.id)o[a.id]=a;});return o;}
+  function markLayer(u){
+    var o={profile:mark(u.profile),editions:{}},ek;
+    for(ek in u.editions||{}){var e=u.editions[ek]||{},p=e.progress||{};
+      o.editions[ek]={checks:markMap(p.checks),levels:markMap(p.levels),overrides:markMap(e.overrides),additions:markMap(byItem(e.additions))};}
+    return o;
+  }
+  function mergeMap(base,mine,host,both){
+    base=base||{};mine=mine||{};var out={},k;for(k in host||{})out[k]=host[k];
+    function each(k){
+      var m=mark(mine[k]);if(m===base[k])return;                      // not touched here
+      if(both&&mine[k]!==undefined&&out[k]!==undefined&&mark(out[k])!==base[k])out[k]=both(mine[k],out[k]);
+      else if(mine[k]===undefined)delete out[k];
+      else out[k]=mine[k];}
+    for(k in base)each(k);for(k in mine)if(!(k in base))each(k);
+    return out;
+  }
+  function higher(a,b){return Math.max(+a||0,+b||0);}
+  function mergeLayers(base,mine,host){
+    base=base||{editions:{}};
+    if(mine.profile&&(!host.profile||mark(mine.profile)!==base.profile))host.profile=mine.profile;
     for(var ek in mine.editions){
-      var m=mine.editions[ek],h=host.editions[ek],k;
+      var m=mine.editions[ek],h=host.editions[ek],b=base.editions[ek]||{};
       if(!h){host.editions[ek]=m;continue;}
-      var hp=h.progress=h.progress||{},mp=m.progress||{};hp.checks=hp.checks||{};hp.levels=hp.levels||{};
-      for(k in mp.checks||{})hp.checks[k]=mp.checks[k];
-      for(k in mp.levels||{})hp.levels[k]=Math.max(+hp.levels[k]||0,+mp.levels[k]||0);
-      h.overrides=h.overrides||{};for(k in m.overrides||{})h.overrides[k]=m.overrides[k];
-      var ids={};(m.additions||[]).forEach(function(a){ids[a.id]=1;});
-      h.additions=(h.additions||[]).filter(function(a){return a&&!ids[a.id];}).concat(m.additions||[]);
+      var hp=h.progress=h.progress||{},mp=m.progress||{};
+      hp.checks=mergeMap(b.checks,mp.checks,hp.checks);
+      hp.levels=mergeMap(b.levels,mp.levels,hp.levels,higher);
+      h.overrides=mergeMap(b.overrides,m.overrides,h.overrides);
+      var adds=mergeMap(b.additions,byItem(m.additions),byItem(h.additions));
+      h.additions=Object.keys(adds).map(function(id){return adds[id];});
       var g=h.gauntlet,n=m.gauntlet;
       if(!g)h.gauntlet=n;
-      else if(n){["dailyBest","endlessBest"].forEach(function(b){g[b]=Math.max(+g[b]||0,+n[b]||0);});
+      else if(n){["dailyBest","endlessBest"].forEach(function(x){g[x]=higher(g[x],n[x]);});
         if((n.lastDay||"")>(g.lastDay||"")){g.lastDay=n.lastDay;g.streak=n.streak;g.lastScore=n.lastScore;}}
     }
     return host;
   }
-  var loading=null;                      // one read at a time: a second, late answer would be stale
-  function remoteLoad(){
-    if(loading)return loading;
-    var ep=cfg.endpoint;
-    return loading=fetch(ep,{headers:{"x-progress-token":cfg.token}})
+  function keepMine(){if(ulayer){ulayer.progress.checks=state;ulayer.progress.levels=levels;}}
+  var busy=null;                         // one exchange at a time: a second, late answer would be stale
+  function exchange(){
+    if(busy)return busy.then(function(ok){return ok&&isRemote()&&isDirty()?exchange():ok;});
+    var ep=cfg.endpoint,token=cfg.token,read=false,run;
+    function gone(){return !isRemote()||cfg.endpoint!==ep||busy!==run;}   // disconnected or reconnected meanwhile
+    if(isDirty())setStatus("Saving…","");
+    run=busy=fetch(ep,{headers:{"x-progress-token":token},cache:"no-store"})
       .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
       .then(function(d){
-        loading=null;if(!isRemote()||cfg.endpoint!==ep)return false;   // disconnected meanwhile
-        if(ulayer){ulayer.progress.checks=state;ulayer.progress.levels=levels;}
-        var push=isDirty();remoteReady=true;
+        if(gone())return false;
+        read=true;keepMine();
+        var push=isDirty(),before=JSON.stringify(USER,sortKeys),held="";
         if(d&&!d.editions&&(nonEmpty(d.checks)||nonEmpty(d.levels)))   // the oldest host format: Legends progress only
           d={profile:USER.profile,editions:Object.assign({},USER.editions,{legends:Object.assign({},USER.editions.legends,{progress:{checks:d.checks||{},levels:d.levels||{}}})})};
-        if(d&&d.editions){USER=push?mergeLayers(USER,d):d;ensureSchema();setEdition(activeKey);setStatus("Synced","ok");}
-        else{setStatus("Synced — seeded","ok");push=true;}
-        persistLocal();render();
-        return push?remoteSave():true;})
-      .catch(function(){loading=null;setStatus("Sync error — using local","err");return false;});}
-  function remoteSave(){
-    setDirty(true);var sent=editNo;
-    if(!remoteReady)return remoteLoad();   // never write over a host copy that has not been read
-    setStatus("Saving…","");
-    if(ulayer){ulayer.progress.checks=state;ulayer.progress.levels=levels;}
-    return fetch(cfg.endpoint,{method:"PUT",headers:{"x-progress-token":cfg.token,"content-type":"application/json"},
-      body:JSON.stringify(USER)})
-      .then(function(r){if(!r.ok)throw new Error(r.status);setStatus("Synced","ok");if(sent===editNo)setDirty(false);return true;})
-      .catch(function(){setStatus("Save failed — will retry","err");
-        clearTimeout(saveTimer);saveTimer=setTimeout(remoteSave,30000);return false;});}
+        if(d&&d.editions){
+          held=JSON.stringify(d,sortKeys);
+          USER=push?mergeLayers(syncBase,USER,d):d;ensureSchema();
+          if(JSON.stringify(USER,sortKeys)!==before){setEdition(activeKey);persistLocal();render();}
+          else ulayer=USER.editions[activeKey];}
+        else push=true;                  // an empty host is seeded from this browser
+        var sent=editNo,body=JSON.stringify(USER),agreed=markLayer(USER);
+        function done(){setBase(agreed);if(sent===editNo)setDirty(false);setStatus("Synced","ok");return true;}
+        if(!push||JSON.stringify(USER,sortKeys)===held)return done();
+        return fetch(ep,{method:"PUT",headers:{"x-progress-token":token,"content-type":"application/json"},body:body})
+          .then(function(r){if(!r.ok)throw new Error(r.status);return gone()?false:done();});})
+      .catch(function(){if(gone())return false;
+        setStatus(read?"Save failed — will retry":"Sync error — using local","err");
+        if(isDirty()){clearTimeout(saveTimer);saveTimer=setTimeout(exchange,30000);}return false;})
+      .then(function(ok){if(busy===run)busy=null;return ok;});
+    return run;
+  }
+  function remoteSave(){setDirty(true);return exchange();}
   function save(){persistLocal();clearTimeout(saveTimer);if(isRemote()){setDirty(true);saveTimer=setTimeout(remoteSave,500);}}
   function saveLevels(){save();}
   function syncNow(){
@@ -2589,8 +2629,8 @@
     render();connect();                // draw first: a slow host must not leave the page empty
   }
   function connect(){
-    remoteReady=false;loading=null;clearTimeout(saveTimer);
-    if(isRemote()){setStatus("Connecting…","");remoteLoad();}
+    busy=null;clearTimeout(saveTimer);readBase();
+    if(isRemote()){setStatus("Connecting…","");exchange();}
     else setStatus("Local only — not synced","local");
   }
   var sBtn=document.getElementById("syncBtn"),sPanel=document.getElementById("syncPanel"),
@@ -2602,11 +2642,11 @@
   if(sSave)sSave.addEventListener("click",function(){
     cfg={endpoint:(sEnd.value||"").trim(),token:(sTok.value||"").trim()};
     try{localStorage.setItem(CFGKEY,JSON.stringify(cfg));}catch(e){}
-    sPanel.hidden=true;setDirty(true);connect();}); // not boot(): that re-reads storage and drops anything a full disk refused
+    sPanel.hidden=true;setBase(null);setDirty(true);connect();}); // not boot(): that re-reads storage and drops anything a full disk refused
   var sClear=document.getElementById("syncClear");
   if(sClear)sClear.addEventListener("click",function(){
     cfg={};try{localStorage.removeItem(CFGKEY);}catch(e){}
-    if(sTok)sTok.value="";sPanel.hidden=true;connect();});
+    if(sTok)sTok.value="";sPanel.hidden=true;setBase(null);connect();});
   boot();
 })();
 </script>

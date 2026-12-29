@@ -74,6 +74,27 @@ def sync_editor():
 def sync_second_device():
     p=fresh();conn(p);p.locator('.cb').nth(0).check();p.wait_for_timeout(900);k=Store.data;A.c.close();A.new();p=A.p;p.locator('.cb').nth(5).check();conn(p);p.wait_for_timeout(500);assert len(checks(A.ls()))==2,checks(A.ls());assert len(checks(json.loads(Store.data)))==2
 @t
+def sync_two_devices():
+    """each device holds a copy the other has since moved past"""
+    a=fresh();conn(a);c2=A.b.new_context(**A.k);c2.route('**/fonts.g*/**',lambda r:r.abort())
+    try:
+        b=c2.new_page();b.on('pageerror',lambda e:A.errs.append(str(e)));b.goto(f'http://127.0.0.1:{A.port}/index.html',wait_until='domcontentloaded');conn(b)
+        ids=a.evaluate("()=>[...document.querySelectorAll('.cb')].slice(0,9).map(x=>x.id)")
+        host=lambda:len(checks(json.loads(Store.data)));tick=lambda p,i:(p.locator('.cb').nth(i).click(),p.wait_for_timeout(900))
+        tick(a,0);tick(b,5);assert host()==2,('b overwrote a',host());assert b.locator('.cb').nth(0).is_checked(),'b should now show what a read'
+        tick(b,0);assert host()==1,'an untick on b must reach the host'
+        tick(a,7);assert host()==2,('a brought the untick back',host());assert not a.locator('.cb').nth(0).is_checked() and a.locator('.cb').nth(5).is_checked()
+        Store.down=True;tick(a,5);tick(b,8);Store.down=False;rel(a);a.wait_for_timeout(500);rel(b);b.wait_for_timeout(500)
+        assert host()==2,('offline edits on both',checks(json.loads(Store.data)));assert not b.locator('.cb').nth(5).is_checked() and b.locator('.cb').nth(7).is_checked()
+    finally:c2.close()
+@t
+def sync_no_rewrite():
+    """opening the app with nothing to send must not write to the host, and custom covers must not be stored twice"""
+    p=fresh();big='data:image/png;base64,'+'A'*200000
+    imp(p,L(progress={'checks':{'x':True},'levels':{}},overrides={'imperial-handbook':{'cover':big}}));conn(p);p.wait_for_timeout(500);n=Store.puts;assert big in Store.data
+    rel(p);p.wait_for_timeout(500);assert Store.puts==n,'wrote back what it had just read'
+    assert p.evaluate("()=>(localStorage.getItem('sw-legends-sync-base')||'').length")<5000
+@t
 def sync_slow():
     p=fresh();conn(p);Store.delay=3;p.reload(wait_until='domcontentloaded');p.wait_for_timeout(800);assert p.locator('.row').count()>300,'blank while host is slow';p.locator('.cb').nth(3).check();p.wait_for_timeout(4500);n=(len(checks(A.ls())),checks(json.loads(Store.data)),p.inner_text('#syncStatus'));assert n[0]==1,n;assert len(n[1])==1,n
 @t
