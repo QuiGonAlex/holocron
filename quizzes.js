@@ -653,7 +653,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Which Trade Federation Viceroy leads the invasion of Naboo?",
+   "q": "Which Viceroy leads the Trade Federation's invasion?",
    "c": [
     "Nute Gunray",
     "Rune Haako",
@@ -754,7 +754,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "What does Anakin lose in his duel with Count Dooku?",
+   "q": "What does Anakin lose in his duel with the Separatists' political leader?",
    "c": [
     "His right arm",
     "His left leg",
@@ -877,7 +877,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Who leads the Rebel strike team assaulting the shield bunker on Endor?",
+   "q": "Who leads the Rebel strike team assaulting the shield bunker on the forest moon?",
    "c": [
     "Han Solo",
     "Lando Calrissian",
@@ -978,7 +978,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Who kills Han Solo on Starkiller Base?",
+   "q": "Who kills Han Solo on the First Order's superweapon base?",
    "c": [
     "Kylo Ren",
     "General Hux",
@@ -1202,7 +1202,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "What ancient device do the heroes seek to locate Exegol?",
+   "q": "What ancient device do the heroes seek to locate the hidden Sith world?",
    "c": [
     "A Sith wayfinder",
     "A kyber compass",
@@ -1762,7 +1762,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Which Imperial warlord obsessively hunts Grogu?",
+   "q": "Which Imperial warlord obsessively hunts the Child?",
    "c": [
     "Moff Gideon",
     "Thrawn",
@@ -1784,7 +1784,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Which Jedi finds Grogu, reveals his name, and hunts Grand Admiral Thrawn?",
+   "q": "Which Jedi finds the Child, reveals his name, and hunts Grand Admiral Thrawn?",
    "c": [
     "Ahsoka Tano",
     "Luke Skywalker",
@@ -1795,7 +1795,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Who arrives to take Grogu for training at the end of Season 2?",
+   "q": "Who arrives to take the Child for training at the end of Season 2?",
    "c": [
     "Luke Skywalker",
     "Ahsoka Tano",
@@ -2210,7 +2210,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Which fortress world houses the Inquisitors' headquarters?",
+   "q": "Which fortress world houses the headquarters of the organization hunting surviving Jedi?",
    "c": [
     "Nur",
     "Mustafar",
@@ -2467,7 +2467,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "What is the name of Greez's saloon on Koboh?",
+   "q": "What is the name of Greez's saloon?",
    "c": [
     "Pyloon's Saloon",
     "Chalmun's Cantina",
@@ -3073,7 +3073,7 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "How many Sith does the Rule of Two permit at any time?",
+   "q": "How many Sith does Bane's famous doctrine permit at any time?",
    "c": [
     "Two — a master and an apprentice",
     "Three - a master and two students",
@@ -3532,7 +3532,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "To which species does Thrawn belong?",
+   "q": "To which species does the commander who destroys Outbound Flight belong?",
    "c": [
     "Chiss",
     "Twi'lek",
@@ -3543,7 +3543,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "At this point Thrawn commands a force belonging to which group?",
+   "q": "At this point, the commander who destroys Outbound Flight leads a force belonging to which group?",
    "c": [
     "The Chiss Ascendancy",
     "The Galactic Empire",
@@ -3565,7 +3565,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Jorus C'baoth's leadership is fatally marked by what trait?",
+   "q": "The leadership of the Jedi Master heading Outbound Flight is fatally marked by what trait?",
    "c": [
     "Arrogance and a lust for control",
     "Chronic self-doubt in a crisis",
@@ -3655,7 +3655,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "What has happened to Depa Billaba in the jungle?",
+   "q": "What has happened to Mace Windu's missing former pupil in the jungle?",
    "c": [
     "She has fallen into savagery and darkness",
     "She has been killed before Mace can reach her",
@@ -3677,7 +3677,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "The Force-sensitive native humans of Haruun Kal are called what?",
+   "q": "The Force-sensitive native humans of Mace Windu's homeworld are called what?",
    "c": [
     "Korunnai",
     "Ewoks",
@@ -3688,7 +3688,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "The jungle of Haruun Kal is lethal largely because of what?",
+   "q": "The jungle on Mace Windu's homeworld is lethal largely because of what?",
    "c": [
     "Deadly fungal and biological hazards",
     "Endless lightning storms off the peaks",
@@ -3868,7 +3868,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which disillusioned surviving Jedi Master does Vader confront?",
+   "q": "Which disillusioned Jedi Master, a survivor of Order 66, does Vader confront?",
    "c": [
     "Roan Shryne",
     "Kanan Jarrus",
@@ -4876,7 +4876,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Vergere had been missing as a Jedi since roughly which era?",
+   "q": "Jacen's captor-teacher had been missing as a Jedi since roughly which era?",
    "c": [
     "The years just before the Clone Wars",
     "The final months of the Clone Wars",
@@ -4887,7 +4887,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "A philosophy attributed to Vergere is that the Force is what?",
+   "q": "A philosophy attributed to Jacen's captor-teacher is that the Force is what?",
    "c": [
     "Everything, with no separate light or dark side",
     "A myth the Jedi invented to justify their authority",
@@ -4898,7 +4898,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Jacen endures torture in a Yuuzhan Vong device called the?",
+   "q": "Jacen endures torture in a device of his captors, called the?",
    "c": [
     "Embrace of Pain",
     "Carbonite chamber",
@@ -6152,7 +6152,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Her blades are white because she purified crystals taken from whom?",
+   "q": "Ahsoka's new blades get their unusual color because she purified crystals taken from whom?",
    "c": [
     "A defeated Inquisitor",
     "A fallen Jedi Master",
@@ -6556,7 +6556,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Parnassos is a world devastated by what?",
+   "q": "Phasma's homeworld is devastated by what?",
    "c": [
     "Environmental and radioactive collapse",
     "A century-long Separatist droid war",
@@ -6567,7 +6567,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "What is the name of Phasma's tribe on Parnassos?",
+   "q": "What is the name of Phasma's tribe on her harsh homeworld?",
    "c": [
     "The Scyre",
     "The Scavengers",
@@ -6578,7 +6578,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Which First Order figure discovers Phasma on Parnassos and recruits her?",
+   "q": "Which First Order figure discovers Phasma on her homeworld and recruits her?",
    "c": [
     "Brendol Hux",
     "Armitage Hux",
@@ -7362,7 +7362,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "What Solo family trophy does Shimrra keep — and Luke reclaim mid-duel?",
+   "q": "What Solo family trophy does the Supreme Overlord keep — and Luke reclaim mid-duel?",
    "c": [
     "Anakin Solo's lightsaber",
     "Han's DL-44 blaster",
@@ -8023,7 +8023,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Who is Darovit to Zannah?",
+   "q": "Who is Darovit to Bane's apprentice?",
    "c": [
     "Her cousin, maimed at Ruusan",
     "A smuggler who shelters her",
@@ -8045,7 +8045,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "How does Zannah cover their escape from the Jedi at the end?",
+   "q": "How does Bane's apprentice cover her and her master's escape from the Jedi at the end?",
    "c": [
     "She shatters Darovit's mind so he appears to be the Sith",
     "She lets the Jedi take her captive and slips away later",
@@ -8930,7 +8930,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Whose loyalty does Jacen's Kashyyyk order finally shatter within his own fleet?",
+   "q": "Within his own fleet, whose loyalty does Jacen's order to burn a world from orbit finally shatter?",
    "c": [
     "Officers who signed on for order, not atrocity",
     "The Moffs' loyalty to what remains of the old Empire",
@@ -9826,7 +9826,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "What catastrophe does Aleema Keto's detonation of the Cron Cluster hurl at the Jedi?",
+   "q": "What catastrophe does the detonation of the Cron Cluster hurl at the Jedi?",
    "c": [
     "A supernova shockwave racing toward Ossus and its Great Library",
     "A hyperspace storm that seals off the Core Worlds for a generation",
@@ -9949,7 +9949,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "What is Ulic's last act toward Sylvar?",
+   "q": "What is Ulic's last act toward the Cathar Jedi who hunts him?",
    "c": [
     "He refuses to fight her rage, and it breaks",
     "He disarms her and returns her lightsaber",
@@ -11383,7 +11383,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which Imperial world do the Wraiths raid while posing as the Hawk-bats?",
+   "q": "Which Imperial world do the Wraiths raid while posing as pirates?",
    "c": [
     "Halmad",
     "Ession",
@@ -12123,7 +12123,7 @@ window.SWQUIZ = {
   },
   {
    "d": 1,
-   "q": "Whom does Anakin Solo go back to Yavin 4 for?",
+   "q": "Whom does Anakin Solo go back to the captured Jedi academy for?",
    "c": [
     "Tahiri Veila",
     "Ben",
@@ -13522,7 +13522,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "Who built the Mass Shadow Generator - and carries the guilt of it still?",
+   "q": "Who built the device that made Malachor V a grave - and carries the guilt of it still?",
    "c": [
     "Bao-Dur",
     "Canderous",
@@ -14374,7 +14374,7 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "What does Saw's upbringing actually teach her?",
+   "q": "What does being raised by her guardian actually teach Jyn?",
    "c": [
     "War — forgery, demolition, and trusting no one twice",
     "Patience, and the slow discipline of a farmer's year",
@@ -16120,7 +16120,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "What surname does Avon wear now, shedding her mother's?",
+   "q": "What surname does Avon wear now, having dropped her old one?",
    "c": [
     "Sunvale",
     "Graf",
@@ -16972,7 +16972,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "Which Keshiri outcast — a geologist branded a heretic — first deals with the Sith?",
+   "q": "Which outcast among Kesh's natives — a geologist branded a heretic — first deals with the Sith?",
    "c": [
     "Adari Vaal",
     "Takara",
@@ -16983,7 +16983,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "What do the Keshiri take the newcomers to be?",
+   "q": "What do Kesh's natives take the newcomers to be?",
    "c": [
     "The Skyborn",
     "Demons",
@@ -16994,7 +16994,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "What beasts do the Keshiri ride?",
+   "q": "What beasts do Kesh's natives ride?",
    "c": [
     "Uvak — great flying reptiles",
     "Blurrgs, bred as pack beasts",
@@ -18035,7 +18035,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "In Street of Shadows, who sets the bounty hunter Aurra Sing on Jax Pavan's trail?",
+   "q": "In Street of Shadows, who sent the bounty hunter that is stalking Jax Pavan?",
    "c": [
     "Darth Vader, hunting the surviving Jedi",
     "Prince Xizor, protecting Black Sun's turf",
@@ -18797,7 +18797,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "What happens to Luke after he shoots down Shira Brie?",
+   "q": "What happens to Luke after he shoots down the Rebel pilot who later becomes Lumiya?",
    "c": [
     "He is disgraced until her true allegiance is proven",
     "He is commended by Alliance command for the kill",
@@ -20310,7 +20310,7 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "What terrible cost does Carida's destruction carry for Kyp personally?",
+   "q": "What terrible personal cost does Kyp's destruction of a world carry for him?",
    "c": [
     "His brother Zeth dies there",
     "Luke expels him for good",
@@ -20534,7 +20534,7 @@ window.SWQUIZ = {
   },
   {
    "d": 2,
-   "q": "Which Death Star engineer builds the Darksaber for Durga?",
+   "q": "Which Death Star engineer builds the Darksaber for its Hutt patron?",
    "c": [
     "Bevel Lemelisk",
     "Qwi Xux, the Death Star's designer",
@@ -24632,7 +24632,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "Which author wrote Apocalypse?",
+   "q": "Which author wrote the final Fate of the Jedi novel?",
    "c": [
     "Troy Denning",
     "Christie Golden",
@@ -28530,7 +28530,7 @@ window.SWQUIZ = {
   },
   {
    "d": 4,
-   "q": "What flying beasts do the Keshiri and their masters ride?",
+   "q": "What flying beasts do the native people of Kesh and their masters ride?",
    "c": [
     "Uvak",
     "Banthas",
@@ -31363,7 +31363,7 @@ window.SWQUIZ = {
   },
   {
    "d": 5,
-   "q": "What do the campaign missions of Rogue Squadron II: Rogue Leader draw on?",
+   "q": "What do the campaign missions of Rogue Leader draw on?",
    "c": [
     "The original trilogy films' named pilots",
     "The X-Wing novels' pilots and campaigns",
@@ -33671,7 +33671,7 @@ window.SWQUIZ = {
   },
   {
    "d": 3,
-   "q": "How does Grey, the clone commander of Caleb Dume's unit, respond to Order 66?",
+   "q": "How does the clone commander of Caleb Dume's unit respond to the order that ends Caleb's Jedi training?",
    "c": [
     "He obeys, and it destroys him",
     "He refuses, and is shot",

@@ -61,7 +61,7 @@ Counts as of 2026-11-18.
 | `claude/backup/data.js` | The catalogue: 691 entries (454 Legends, 237 Canon) with synopses and audio flags. |
 | `claude/backup/quizzes.js` | 354 trial banks, 3,540 questions. |
 | `claude/backup/sources.js` | 230 sourcebooks across 12 lines. |
-| `claude/backup/paths.js`, `flow.js` | 20 reading paths (195 stops); 22 Flow nodes. |
+| `claude/backup/paths.js`, `flow.js` | 26 reading paths (280 stops); 22 Flow nodes. |
 | `claude/backup/audio-evidence.json` | The source behind every audio flag, and the dead ends. |
 | `claude/backup/index.html` | The app. |
 | `claude/backup/verify.js` | The integrity check, kept separate so it can be read alone. |

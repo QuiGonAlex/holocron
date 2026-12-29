@@ -1,0 +1,533 @@
+{
+ "stops": [
+  {
+   "path": "clone-wars-ground",
+   "after": "imperial-commando-501st",
+   "id": "darth-vader-and-the-cry-of-shadows",
+   "why": "A clone left for dead comes out of the war hating the Jedi, and goes looking for Vader's respect in the new Empire.",
+   "basis": "Hock, a clone trooper left for dead in the Clone Wars, has come to hate the Jedi",
+   "reason": "The path follows commandos; this gives an embittered trooper's view of what the war left behind."
+  },
+  {
+   "path": "thrawn-thread",
+   "after": "vision-of-the-future",
+   "id": "fool-s-bargain",
+   "why": "A novella from the ranks: 501st stormtroopers, sent by the Empire of the Hand, must decide whether to trust the rebels who ambush them.",
+   "basis": "Stormtroopers of the 501st, sent by the Empire of the Hand",
+   "reason": "Adds the Empire of the Hand in action just before Survivor's Quest, which later reprinted it."
+  },
+  {
+   "path": "xwing-campaign",
+   "after": null,
+   "id": "x-wing-rogue-leader",
+   "why": "A week after Endor, the Rogues meet Luke and head to Corellia to check for Imperials.",
+   "basis": "A week after the Battle of Endor, the Rogue pilots meet Luke Skywalker",
+   "reason": "The path's earliest stop is 4.5 ABY; this covers the squadron's first days after Endor."
+  },
+  {
+   "path": "jacen-fall",
+   "after": "traitor",
+   "id": "ylesia",
+   "why": "Jacen proposes a risky raid to capture the Peace Brigade's leaders, Thrackan Sal-Solo among them.",
+   "basis": "Jacen Solo proposes a riskier raid to capture its leaders",
+   "reason": "Shows Jacen choosing a course of action in the eight-year gap after Traitor."
+  },
+  {
+   "path": "scoundrels-run",
+   "after": "han-solo-at-stars-end",
+   "id": "underworld-the-yavin-vassilika",
+   "why": "Jabba and two rival Hutts bet on a treasure race, and Han is in it with Lando and Boba Fett. Double-crosses follow.",
+   "basis": "Jabba and two rival Hutts bet on whose hired crew can seize a statue",
+   "reason": "Puts Han in Jabba's orbit just before A New Hope, which the path currently skips."
+  },
+  {
+   "path": "scoundrels-run",
+   "after": "scoundrels",
+   "id": "a-valentine-story",
+   "why": "A downed ship, a Hoth snowstorm, and the friction between Han and Leia turning into something else.",
+   "basis": "Han Solo and Princess Leia are trapped together on a downed ship",
+   "reason": "Leia is missing from the path, and it jumps from 0 ABY to the carbonite year without her."
+  },
+  {
+   "path": "fett-dossier",
+   "after": null,
+   "id": "blood-ties-a-tale-of-jango-and-boba-fett",
+   "why": "Young Boba rides along on one of Jango's jobs, one that will reach into his life some twenty years on.",
+   "basis": "Count Dooku sends Jango Fett to kill a masked target, and young Boba comes along",
+   "reason": "The dossier has nothing on Jango or Boba's childhood."
+  },
+  {
+   "path": "fett-dossier",
+   "after": "the-mandalorian-armor",
+   "id": "boba-fett-a-practical-man",
+   "why": "Fett and his Mandalorians end up serving the invading Yuuzhan Vong while he looks for a way to help the resistance.",
+   "basis": "end up serving the invading Yuuzhan Vong",
+   "reason": "Fills the jump from 4 ABY to 40 ABY and shows Fett leading Mandalorians before Bloodlines."
+  },
+  {
+   "path": "jedi-academy-thread",
+   "after": "planet-of-twilight",
+   "id": "jedi-academy-leviathan",
+   "why": "Luke sends Kyp Durron and Dorsk 82 to answer a distress call, and they find the colony abandoned.",
+   "basis": "Luke Skywalker sends Kyp Durron and Dorsk 82",
+   "reason": "Shows the first students working as Jedi in the field."
+  },
+  {
+   "path": "c-rebellion-birth",
+   "after": "c-rebel-rising",
+   "id": "c-cassian-k-2so",
+   "why": "How a morally grey Rebel spy and a blunt former Imperial droid first became partners.",
+   "basis": "how Cassian Andor, a morally grey Rebel spy, and K-2SO, a blunt former Imperial droid, first became partners",
+   "reason": "Links Andor to Rogue One by introducing the partnership."
+  },
+  {
+   "path": "c-high-republic-order",
+   "after": "c-rising-storm",
+   "id": "c-the-high-republic-trail-of-shadows",
+   "why": "A Jedi and a private detective, sent by different masters, both dig into what happened at the Republic Fair.",
+   "basis": "both dig into the shocking events at the Republic Fair",
+   "reason": "Follows up the attack the previous stop calls the first real wound."
+  },
+  {
+   "path": "c-high-republic-order",
+   "after": "c-fallen-star",
+   "id": "c-the-high-republic-eye-of-the-storm",
+   "why": "Where the Nihil came from and how Marchion Ro rose. It closes the first phase.",
+   "basis": "closes the first phase of the High Republic",
+   "reason": "The path has no stop on Marchion Ro's origin, and the note places it at the end of Phase I."
+  },
+  {
+   "path": "c-high-republic-order",
+   "after": "c-eye-of-darkness",
+   "id": "c-the-high-republic-tears-of-the-nameless",
+   "why": "Reath Silas is back, investigating the Nameless with Padawan Amadeo Azzazzo.",
+   "basis": "Reath Silas and Padawan Amadeo Azzazzo investigate the Nameless",
+   "reason": "Continues the Reath thread the path flags at Into the Dark."
+  },
+  {
+   "path": "c-high-republic-order",
+   "after": "c-defy-the-storm",
+   "id": "c-the-high-republic-tempest-breaker",
+   "why": "The Jedi make an uneasy pact with Lourna Dee to find the Nihil scientist who may know how to stop the blight.",
+   "basis": "The Jedi make an uneasy pact with Lourna Dee",
+   "reason": "Pays off the Tempest Runner stop."
+  },
+  {
+   "path": "c-road-sequels",
+   "after": "c-rise-of-kylo-ren",
+   "id": "c-han-solo-hunt-for-the-falcon",
+   "why": "An older, restless Han talks a reluctant Chewbacca into hunting for the Millennium Falcon.",
+   "basis": "An older, restless Han Solo talks a reluctant Chewbacca into hunting for the Millennium Falcon",
+   "reason": "The path never says where Han is before The Force Awakens."
+  },
+  {
+   "path": "c-vader-shadow",
+   "after": "c-rogue-one",
+   "id": "c-darth-vader-2015",
+   "why": "The Death Star is gone. Vader works to restore the Empire's grip and wants vengeance on the young pilot responsible.",
+   "basis": "torn between his duty to the Emperor and vengeance on the young pilot responsible",
+   "reason": "The path jumps from Rogue One to Empire with nothing on Vader's hunt for the pilot."
+  },
+  {
+   "path": "c-vader-shadow",
+   "after": "c-esb",
+   "id": "c-darth-vader-2020",
+   "why": "Luke has refused him, and Vader hunts down everyone who helped hide his son.",
+   "basis": "sets out to hunt down everyone who helped hide the existence of his son",
+   "reason": "Covers Vader between Bespin and Endor."
+  },
+  {
+   "path": "c-clone-wars-order",
+   "after": "c-brotherhood",
+   "id": "c-jedi-of-the-republic-mace-windu",
+   "why": "The Jedi find themselves generals, and Mace Windu leads a small unit of them into battle.",
+   "basis": "the Jedi find themselves generals in the Army of the Republic",
+   "reason": "The path claims every medium but has no comic, and this shows the Order taking command."
+  }
+ ],
+ "newpaths": [
+  {
+   "ed": "canon",
+   "id": "c-between-the-films",
+   "title": "Between the Films: The Comic Road",
+   "blurb": "What happened to everyone from the trench run to the second Death Star? The canon comics, with the three films as mileposts.",
+   "stops": [
+    {
+     "id": "c-anh",
+     "why": "The starting line: a farm boy, a smuggler and a princess land the first great blow.",
+     "basis": "strike the first great blow against the Empire"
+    },
+    {
+     "id": "c-star-wars-comic",
+     "why": "A raid on a weapons factory, under false pretences, puts the heroes face to face with Vader.",
+     "basis": "walk out having met Darth Vader face to face"
+    },
+    {
+     "id": "c-darth-vader-2015",
+     "why": "The same months from Vader's side: an Empire to steady and a pilot to find.",
+     "basis": "vengeance on the young pilot responsible"
+    },
+    {
+     "id": "c-vader-down",
+     "why": "Luke strands Vader alone, and the Alliance throws everything it has at him.",
+     "basis": "The Alliance throws everything it has at one man"
+    },
+    {
+     "id": "c-mutiny-at-mon-cala",
+     "why": "Leia goes after the shipyards a real fleet needs.",
+     "basis": "Leia needs Mon Cala's shipyards to build a real fleet"
+    },
+    {
+     "id": "c-hope-dies",
+     "why": "The Alliance masses its new fleet at Mako-Ta. The title is not a metaphor.",
+     "basis": "The Alliance masses its new fleet at Mako-Ta"
+    },
+    {
+     "id": "c-esb",
+     "why": "The middle milepost: the Rebellion reels and Luke trains with Yoda.",
+     "basis": "The Rebellion reels, Luke trains with Yoda"
+    },
+    {
+     "id": "c-war-bounty-hunters",
+     "why": "A crime war breaks out over Han Solo's carbonite slab.",
+     "basis": "fought over Han Solo’s carbonite slab"
+    },
+    {
+     "id": "c-star-wars-2020",
+     "why": "The scattered Rebels regroup while Luke and Leia plan how to get Han back.",
+     "basis": "plan how to get Han Solo back"
+    },
+    {
+     "id": "c-darth-vader-2020",
+     "why": "Vader goes after everyone who helped hide his son from him.",
+     "basis": "hunt down everyone who helped hide the existence of his son"
+    },
+    {
+     "id": "c-dark-droids",
+     "why": "A malevolent intelligence spreads through the galaxy's droids.",
+     "basis": "A malevolent intelligence spreads through the galaxy’s droids"
+    },
+    {
+     "id": "c-rotj",
+     "why": "The finish: the second Death Star, and Luke's father.",
+     "basis": "destroy the second Death Star and Luke redeems his father"
+    }
+   ]
+  },
+  {
+   "ed": "canon",
+   "id": "c-obi-wan-road",
+   "title": "Obi-Wan: The Long Watch",
+   "blurb": "One Jedi from his teens to old age on Tatooine. What did each stage ask of him?",
+   "stops": [
+    {
+     "id": "c-padawan",
+     "why": "A teenage Obi-Wan, left to himself, takes a trip nobody signed off on.",
+     "basis": "takes an unsanctioned trip to an abandoned world"
+    },
+    {
+     "id": "c-master-and-apprentice",
+     "why": "A fraught mission tests the bond between Obi-Wan and Qui-Gon.",
+     "basis": "navigate a fraught mission that tests their bond"
+    },
+    {
+     "id": "c-tpm",
+     "why": "A blockade, a gifted boy on Tatooine and the return of the Sith.",
+     "basis": "a gifted boy on Tatooine, and the return of the Sith"
+    },
+    {
+     "id": "c-obi-wan-anakin-comic",
+     "why": "Now he is the master, and neither of them is easy with it yet.",
+     "basis": "Master and young apprentice, still uneasy together"
+    },
+    {
+     "id": "c-brotherhood",
+     "why": "The war opens with Anakin newly knighted and the friendship forged under fire.",
+     "basis": "newly knighted Anakin and Obi-Wan are tested"
+    },
+    {
+     "id": "c-clone-wars-tv",
+     "why": "The war at full length, with Obi-Wan in the thick of it.",
+     "basis": "deepening Anakin, Obi-Wan"
+    },
+    {
+     "id": "c-rots",
+     "why": "The war ends, and Anakin becomes Darth Vader.",
+     "basis": "Anakin becomes Darth Vader"
+    },
+    {
+     "id": "c-obi-wan-kenobi",
+     "why": "Broken and hiding, he is pulled back to face Vader.",
+     "basis": "pulled back into action and a reckoning with Darth Vader"
+    },
+    {
+     "id": "c-obi-wan",
+     "why": "Old Ben writes it all down in leather journals. A fitting place to look back.",
+     "basis": "old Ben Kenobi writes in leather journals"
+    }
+   ]
+  },
+  {
+   "ed": "legends",
+   "id": "maul-apprentice",
+   "title": "Maul: The Apprentice",
+   "blurb": "Sidious's weapon, from a brutal childhood through the missions before Naboo and beyond.",
+   "stops": [
+    {
+     "id": "the-wrath-of-darth-maul",
+     "why": "The overview: neglect, brutal training on Mustafar and a school where he has to hide what he is.",
+     "basis": "a childhood of neglect and brutal training under Darth Sidious"
+    },
+    {
+     "id": "darth-maul-saboteur",
+     "why": "A short, covert job for his master at a mining operation.",
+     "basis": "sabotage a mining operation for his master"
+    },
+    {
+     "id": "maul-lockdown",
+     "why": "Sent into a space prison where convicts fight to the death, to seize a powerful object.",
+     "basis": "a space prison where convicts fight to the death"
+    },
+    {
+     "id": "darth-maul-shadow-hunter",
+     "why": "An informant knows too much about Naboo, and Maul hunts him through Coruscant's underlevels.",
+     "basis": "silence an informant who has learned too much"
+    },
+    {
+     "id": "darth-maul-2000",
+     "why": "Black Sun threatens the plan, so Sidious sends his apprentice to deal with it.",
+     "basis": "Black Sun crime syndicate threatens his plans"
+    },
+    {
+     "id": "episode-i-the-phantom-menace",
+     "why": "The first visible move of the plot, with a horned assassin at its edge.",
+     "basis": "a horned Sith assassin who shouldn't exist"
+    },
+    {
+     "id": "jedi-quest-comic",
+     "why": "Years on, young Anakin is still facing fears that centre on Maul.",
+     "basis": "facing fears that centre on Darth Maul"
+    },
+    {
+     "id": "darth-maul-death-sentence",
+     "why": "Maul and Savage Opress on the Outer Rim, with a bounty on them and Maul going after its source.",
+     "basis": "Maul decides to strike back at the source of the bounty"
+    }
+   ]
+  },
+  {
+   "ed": "legends",
+   "id": "vader-imperial-years",
+   "title": "Vader: The Imperial Years",
+   "blurb": "What the Emperor's enforcer was doing while the saga looked elsewhere, from the suit to the throne room.",
+   "stops": [
+    {
+     "id": "episode-iii-revenge-of-the-sith",
+     "why": "Where the armour comes from.",
+     "basis": "Anakin Skywalker's slide into Darth Vader"
+    },
+    {
+     "id": "dark-lord-the-rise-of-darth-vader",
+     "why": "Newly armoured, hunting Jedi and reckoning with what he lost.",
+     "basis": "the newly armored Vader hunts surviving Jedi"
+    },
+    {
+     "id": "purge-comic",
+     "why": "Surviving Jedi lay a trap for him on Kessel.",
+     "basis": "Shadday Potkin’s bait for Vader"
+    },
+    {
+     "id": "darth-vader-and-the-lost-command",
+     "why": "Still haunted, he goes into the Ghost Nebula after Tarkin's missing son.",
+     "basis": "find a missing Imperial expedition"
+    },
+    {
+     "id": "darth-vader-and-the-ghost-prison",
+     "why": "An uprising leaves Palpatine close to death, and Vader digs into Jedi Council secrets.",
+     "basis": "A traitorous uprising against the young Empire"
+    },
+    {
+     "id": "darth-vader-and-the-ninth-assassin",
+     "why": "A grieving industrialist pays for a masked assassin to go after him.",
+     "basis": "for a masked assassin to go after the Sith Lord"
+    },
+    {
+     "id": "darth-vader-and-the-cry-of-shadows",
+     "why": "A clone who hates the Jedi sets out to earn Vader's respect.",
+     "basis": "sets out to serve Darth Vader and earn his respect"
+    },
+    {
+     "id": "the-force-unleashed-novel",
+     "why": "He keeps a secret apprentice to hunt Jedi.",
+     "basis": "following Vader's secret apprentice Starkiller"
+    },
+    {
+     "id": "boba-fett-enemy-empire",
+     "why": "He hires Boba Fett, then sends assassins after him.",
+     "basis": "Vader hires Fett to find Colonel Abal Karda"
+    },
+    {
+     "id": "vaders-quest",
+     "why": "A captured Rebel gives up a name: Skywalker.",
+     "basis": "yields Vader a name"
+    },
+    {
+     "id": "shadow-stalker",
+     "why": "A governor plans to defect, and Vader wants him dead with the blame on the Rebels.",
+     "basis": "to kill an Imperial governor who plans to defect"
+    },
+    {
+     "id": "the-will-of-darth-vader",
+     "why": "A Rebel base in an asteroid field forces him into an alliance with a smuggler.",
+     "basis": "an uneasy alliance with Luca, a captured smuggler"
+    },
+    {
+     "id": "episode-vi-return-of-the-jedi",
+     "why": "The throne room, and Luke's attempt to reach him.",
+     "basis": "Luke risks all to redeem his father"
+    }
+   ]
+  },
+  {
+   "ed": "legends",
+   "id": "hunters-for-hire",
+   "title": "Hunters for Hire",
+   "blurb": "The comics that follow the bounty trade: Jango, Zam, Aurra Sing, Boba and whoever is paying.",
+   "stops": [
+    {
+     "id": "jango-fett-open-seasons",
+     "why": "Jango's life story, from orphan to clone template candidate.",
+     "basis": "orphaned by Death Watch, raised Mandalorian"
+    },
+    {
+     "id": "the-bounty-hunters-aurra-sing",
+     "why": "Aurra Sing stalks a fallen Jedi who has hired decoys.",
+     "basis": "Aurra Sing stalks a fallen Jedi"
+    },
+    {
+     "id": "jango-fett-one-shot",
+     "why": "A stolen artifact, a jungle world and Zam Wesell again.",
+     "basis": "recover a stolen artifact"
+    },
+    {
+     "id": "zam-wesell-one-shot",
+     "why": "Jango wants the artifact destroyed. Zam means to sell it.",
+     "basis": "she means to sell it"
+    },
+    {
+     "id": "blood-ties-a-tale-of-jango-and-boba-fett",
+     "why": "A job with young Boba along, and a long tail.",
+     "basis": "young Boba comes along"
+    },
+    {
+     "id": "agent-of-the-empire-hard-targets",
+     "why": "Boba seen from the other side, tangling with an Imperial spy on Serenno.",
+     "basis": "Jahan Cross tangles with Boba Fett"
+    },
+    {
+     "id": "underworld-the-yavin-vassilika",
+     "why": "Three Hutts, hired crews and one gem statue.",
+     "basis": "drawing Han Solo, Lando Calrissian and Boba Fett into a race"
+    },
+    {
+     "id": "boba-fett-enemy-empire",
+     "why": "Vader is the client, and a risky one.",
+     "basis": "then sends assassins after him"
+    },
+    {
+     "id": "blood-ties-boba-fett-is-dead",
+     "why": "Word says Boba is dead, and someone starts picking off the team responsible.",
+     "basis": "an unknown avenger starts picking off the team that killed him"
+    },
+    {
+     "id": "battle-of-the-bounty-hunters",
+     "why": "Fett has Han in carbonite, and the competition wants the reward.",
+     "basis": "rival bounty hunters mean to take the prize"
+    },
+    {
+     "id": "the-bounty-hunters-scoundrel-s-wages",
+     "why": "Lando, on Rebel business, finds Bossk and Dengar on his trail.",
+     "basis": "Bossk and Dengar among them"
+    },
+    {
+     "id": "boba-fett-agent-of-doom",
+     "why": "A cheap contract aboard a prison ship, taken partly to repair a reputation.",
+     "basis": "For a paltry fee and a chance to repair his reputation"
+    },
+    {
+     "id": "the-bounty-hunters-kenix-kil",
+     "why": "The hunted man poses as a hunter.",
+     "basis": "posing as one of them under the name Kenix Kil"
+    }
+   ]
+  },
+  {
+   "ed": "legends",
+   "id": "yavin-to-hoth",
+   "title": "Yavin to Hoth",
+   "blurb": "The three years between the first two films, when the Rebels had won once and had to keep running.",
+   "stops": [
+    {
+     "id": "episode-iv-a-new-hope",
+     "why": "The victory that starts the chase.",
+     "basis": "light the spark of galactic rebellion"
+    },
+    {
+     "id": "star-wars-dark-horse-2013",
+     "why": "The Empire hounds the Rebels and Leia suspects a spy.",
+     "basis": "Suspecting a spy, Leia forms a secret X-wing squadron"
+    },
+    {
+     "id": "river-of-chaos",
+     "why": "An Imperial pilot is sent to spy on a governor, with Leia on the same world.",
+     "basis": "sends an Imperial pilot to spy on the governor of M'Haeli"
+    },
+    {
+     "id": "scoundrels",
+     "why": "Han is broke and planning a heist.",
+     "basis": "assembles a ragtag crew for a high-risk heist"
+    },
+    {
+     "id": "allegiance",
+     "why": "Three heroes on separate threads, while some stormtroopers go rogue and Mara Jade hunts.",
+     "basis": "a squad of disillusioned stormtroopers goes rogue"
+    },
+    {
+     "id": "choices-of-one",
+     "why": "The sequel: Mara and those troopers again, as the Rebels weigh a risky alliance.",
+     "basis": "a dangerous alliance with a warlord"
+    },
+    {
+     "id": "honor-among-thieves",
+     "why": "Han goes in to pull out a Rebel spy before the Empire gets there.",
+     "basis": "extract a Rebel spy carrying intelligence"
+    },
+    {
+     "id": "razor-s-edge",
+     "why": "Leia, caught between pirate factions, one with ties to Alderaan.",
+     "basis": "caught between rival pirate factions"
+    },
+    {
+     "id": "splinter-of-the-mind-s-eye",
+     "why": "Luke and Leia race Vader for a crystal. Written before Empire, and it shows its age in interesting ways.",
+     "basis": "Written before Empire revealed their relationship"
+    },
+    {
+     "id": "princess-leia-and-the-royal-ransom",
+     "why": "An intelligence run picks up a kidnapped princess along the way.",
+     "basis": "saddles them with a kidnapped princess"
+    },
+    {
+     "id": "a-valentine-story",
+     "why": "A snowstorm on Hoth, with Han and Leia stuck in it.",
+     "basis": "in a Hoth snowstorm"
+    },
+    {
+     "id": "episode-v-the-empire-strikes-back",
+     "why": "The chase catches up.",
+     "basis": "The Rebellion reels"
+    }
+   ]
+  }
+ ]
+}

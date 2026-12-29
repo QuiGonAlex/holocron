@@ -117,7 +117,7 @@ console.log('  info  '+legacy+' audio flags predate the evidence file and carry 
 
 console.log('\n=== 2. PATHS & FLOW ===');
 let np=0,ns=0;Object.keys(P).forEach(ed=>P[ed].forEach(p=>{np++;ns+=p.stops.length;}));
-ok('20 paths / 195 stops',np===20&&ns===195,np+' / '+ns);
+ok('26 paths / 280 stops',np===26&&ns===280,np+' / '+ns);
 let fn=0;Object.keys(F).forEach(ed=>(F[ed].nodes||[]).forEach(n=>{if(!n.note)fn++;}));
 ok('22 flow content nodes',fn===22,fn+' found');
 
