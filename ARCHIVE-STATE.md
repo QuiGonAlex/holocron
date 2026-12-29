@@ -34,15 +34,15 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
   verified, but audit-24 re-audited 306 of those records adversarially and
   found 33 defects — read `v:1` as "a reviewer signed it off", not "true". Anaxes is a deliberate continuity split: canon at
   R-7/Outer Rim, legends at L-9/Core (`mapg` marks the override).
-- `sources.js` — **244 sourcebooks across 12 lines**, outside the timeline by
+- `sources.js` — **280 sourcebooks across 12 lines**, outside the timeline by
   design.
 - `quizzes.js` — 354 banks, 3,540 questions. Longest-choice exploit scores
-  24.0% (chance 25); 296 sibling-answer stem leaks measured, not gated.
-- `data/audio-evidence.json` — the URL behind every audio flag; 23 entries of
-  691 still unverified, each with the reason. Three `aeta` expiries remain (the
+  24.0% (chance 25); 256 sibling-answer stem leaks measured, not gated.
+- `data/audio-evidence.json` — the URL behind every audio flag; 39 entries of
+  897 still unverified, each with the reason. Three `aeta` expiries remain (the
   original-trilogy novelizations, 2027-02-02); verify fails on purpose when one
   passes unreviewed.
-- `data/forthcoming.json` — 22 staged records: announced releases, and published
+- `data/forthcoming.json` — 67 staged records: announced releases, and published
   works no source dates in-universe. Next release: Twin Crossroads 2027-04-06.
   Test 25 fails if a record stays here after its title is catalogued.
 - `sw-legends.html` — standalone build. **Never hand-edit** (suite-enforced).
@@ -565,3 +565,31 @@ by hand. Evidence is in `data/audit-34/`.
   fuzz test: three devices on a host that delays, drops, refuses and serves old
   copies must end up equal to what their readers last did. Run it after any
   change to sync. `test:browser` stays the quick one.
+- **Older entries re-checked.** Twelve agents compared the 543 entries from
+  before audit 34 with sources; two more rounds covered open synopses and
+  everything added since. 97 entries got a new year and 96 a new synopsis: some
+  told the wrong plot, more gave the ending away. The commonest year fault was a
+  series span standing in for one book.
+- **When a year changes:** two sources must agree against ours, or the entry
+  shows the range they give. Differences resting on one source are left alone
+  (Clone Wars novels: ours use halves, the lists whole years).
+- **Synopses do not give the ending away.** Now a rule for old and new alike.
+- **206 works added, 691 -> 897.** The arcs of nine long Dark Horse series have
+  their own rows beside the series row; the rest are books, comics and audio
+  originals. 50 books joined the shelf (230 -> 280); the Saga Edition line is
+  complete against Wikipedia's product list.
+- **Found but not added:** works with no sourced year or plot are in
+  `data/forthcoming.json`. Left out until Alex decides: retellings (junior
+  novelizations, film journals, comic versions of films and series, read-along
+  records, audio dramas of comics) and LEGO films.
+- **Still open:** 213 synopses with no plot page read (`syn-open.json`); 39
+  audiobook statuses; places the gazetteer lacks (Aargonar in Legends, Vodran,
+  Artorias, Corbos and others in the round-2 files); doubts to follow up: Mace
+  Windu (2017), Legacy: Loyalties, Rebel Mission to Ord Mantell, Assault at
+  Selonia, Vow of Justice's year.
+- **Evidence:** `redated*.json`, `syn-fixes*.json`, `add-*.json`, `arcs.json`,
+  `shelf-*.json`, and every agent's findings in `round-2/`. Agents read pages
+  through a summarizer, so their quoted words are often paraphrase.
+- **Agents:** 12 to 16 at once share one hourly fetch limit; 40 to 45 fetches
+  each and one wait worked. Some sites ask Alex for permission and block the
+  agent until he answers: tell agents to use another site.

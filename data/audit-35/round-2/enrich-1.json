@@ -1,0 +1,482 @@
+[
+ {
+  "id": "c-shadow-of-maul",
+  "t": "Shadow of Maul",
+  "year2": "18 BBY",
+  "year2_words": "Timeline: 18 BBY",
+  "year2_url": "https://youtini.com/media/shadow-of-maul-1-5202",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [
+   "Janix"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/shadow-of-maul-1-5202"
+ },
+ {
+  "id": "c-han-solo-hunt-for-the-falcon",
+  "t": "Han Solo: Hunt for the Falcon",
+  "year2": "31-34 ABY",
+  "year2_words": "31- 34 ABY",
+  "year2_url": "https://youtini.com/media/han-solo-hunt-for-the-falcon-3-5138",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/han-solo-hunt-for-the-falcon-3-5138"
+ },
+ {
+  "id": "c-jar-jar",
+  "t": "Jar Jar",
+  "year2": "22 BBY",
+  "year2_words": "Niedergang der Jedi (22 VSY)",
+  "year2_url": "https://jedi-bibliothek.de/2025/11/marvel-star-wars-comics-februar-2026/",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [
+   "Urubai"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/2025/11/marvel-star-wars-comics-februar-2026/"
+ },
+ {
+  "id": "c-yoda",
+  "t": "Yoda",
+  "year2": "252 BBY - 3 ABY",
+  "year2_words": "(252 VSY bis 3 NSY)",
+  "year2_url": "https://jedi-bibliothek.de/datenbank/ausgabe/yoda-9781302933081/",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/datenbank/ausgabe/yoda-9781302933081/"
+ },
+ {
+  "id": "c-vader-dark-visions",
+  "t": "Vader: Dark Visions",
+  "year2": "2 BBY",
+  "year2_words": "Timeline: 2 BBY",
+  "year2_url": "https://youtini.com/media/dark-visions-1",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/dark-visions-1"
+ },
+ {
+  "id": "c-tie-fighter",
+  "t": "TIE Fighter",
+  "year2": "3-4 ABY",
+  "year2_words": "3 ABY–4 ABY",
+  "year2_url": "https://starwars.archivum.wiki/article/Star_Wars:_TIE_Fighter_(comic_series)",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://starwars.archivum.wiki/article/Star_Wars:_TIE_Fighter_(comic_series)"
+ },
+ {
+  "id": "c-allegiance",
+  "t": "Allegiance",
+  "year2": "34 ABY",
+  "year2_words": "34 ABY",
+  "year2_url": "https://youtini.com/media/allegiance",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Mon Cala",
+    "words": "Resistance search for allies leads to Mon Cala",
+    "url": "https://youtini.com/media/allegiance"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/allegiance"
+ },
+ {
+  "id": "c-sana-starros-family-matters",
+  "t": "Sana Starros: Family Matters",
+  "year2": "3 ABY",
+  "year2_words": "3 ABY",
+  "year2_url": "https://youtini.com/media/sana-starros-tpb",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Hosnian Prime",
+    "words": "Sana returns to her family home on Hosnian Prime",
+    "url": "https://www.starwarsnewsnet.com/2023/02/review-sana-starros-1-family-matters-sees-sana-return-home-family-troubles.html"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.starwarsnewsnet.com/2023/02/review-sana-starros-1-family-matters-sees-sana-return-home-family-troubles.html"
+ },
+ {
+  "id": "c-jango-fett-trail-of-lost-hope",
+  "t": "Jango Fett: Trail of Lost Hope",
+  "year2": "32 BBY",
+  "year2_words": "32 BBY",
+  "year2_url": "https://youtini.com/media/jango-fett",
+  "year_agrees": false,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/jango-fett"
+ },
+ {
+  "id": "c-inquisitors",
+  "t": "Inquisitors",
+  "year2": "14 BBY",
+  "year2_words": "14 BBY",
+  "year2_url": "https://youtini.com/media/inquisitors-1",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [
+   "Targyon"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/inquisitors-1"
+ },
+ {
+  "id": "c-ewoks",
+  "t": "Ewoks",
+  "year2": "4 ABY",
+  "year2_words": "Ära der Rebellion (4 NSY)",
+  "year2_url": "https://jedi-bibliothek.de/datenbank/ausgabe/ewoks-9781302958602/",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Endor",
+    "words": "bounty hunters and scavengers arrive on the forest moon of Endor",
+    "url": "https://jedi-bibliothek.de/datenbank/ausgabe/ewoks-9781302958602/"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/datenbank/ausgabe/ewoks-9781302958602/"
+ },
+ {
+  "id": "c-darth-maul-black-white-red",
+  "t": "Darth Maul: Black, White & Red",
+  "year2": "33 BBY",
+  "year2_words": "33 BBY",
+  "year2_url": "https://youtini.com/media/darth-maul-black-white-red-trade-paperback-5060",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/darth-maul-black-white-red-trade-paperback-5060"
+ },
+ {
+  "id": "c-cassian-k-2so",
+  "t": "Cassian & K-2SO",
+  "year2": "1 BBY",
+  "year2_words": "timeline as 1 BBY",
+  "year2_url": "https://youtini.com/media/rogue-one-cassian-k2so-special",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/rogue-one-cassian-k2so-special"
+ },
+ {
+  "id": "c-c-3po-the-phantom-limb",
+  "t": "C-3PO: The Phantom Limb",
+  "year2": "33 ABY",
+  "year2_words": "Aufstieg der Ersten Ordnung (33 NSY)",
+  "year2_url": "https://jedi-bibliothek.de/datenbank/ausgabe/c-3po-1/",
+  "year_agrees": false,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/datenbank/ausgabe/c-3po-1/"
+ },
+ {
+  "id": "c-the-last-jedi-storms-of-crait",
+  "t": "The Last Jedi: Storms of Crait",
+  "year2": "1 ABY",
+  "year2_words": "Ära der Rebellion (1 NSY)",
+  "year2_url": "https://jedi-bibliothek.de/datenbank/ausgabe/storms-of-crait-1/",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Crait",
+    "words": "Leia and allies try to resettle the old Rebel base on Crait",
+    "url": "https://screenrant.com/star-wars-crait-comic-last-jedi-connections/"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/datenbank/ausgabe/storms-of-crait-1/"
+ },
+ {
+  "id": "c-the-last-jedi-dj-most-wanted",
+  "t": "The Last Jedi: DJ – Most Wanted",
+  "year2": "34 ABY",
+  "year2_words": "(34 NSY)",
+  "year2_url": "https://jedi-bibliothek.de/datenbank/literatur/dj-most-wanted-1",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Canto Bight",
+    "words": "The comic is set on Canto Bight, the casino world (summary of review)",
+    "url": "https://mynockmanor.com/canon-comic-review-the-last-jedi-dj-most-wanted/"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/datenbank/literatur/dj-most-wanted-1"
+ },
+ {
+  "id": "c-beckett",
+  "t": "Beckett",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/beckett-1"
+ },
+ {
+  "id": "c-obi-wan",
+  "t": "Obi-Wan",
+  "year2": "2 BBY",
+  "year2_words": "2 VSY",
+  "year2_url": "https://jedi-bibliothek.de/datenbank/ausgabe/obi-wan-9781302947132",
+  "year_agrees": false,
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "words": "Obi-Wan writes journals in his final days on Tatooine",
+    "url": "https://jedi-bibliothek.de/datenbank/ausgabe/obi-wan-9781302947132"
+   },
+   {
+    "n": "Coruscant",
+    "words": "a Coruscant adventure he survived at age eight",
+    "url": "https://jedi-bibliothek.de/datenbank/ausgabe/obi-wan-9781302947132"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/datenbank/ausgabe/obi-wan-9781302947132"
+ },
+ {
+  "id": "c-jedi-of-the-republic-mace-windu",
+  "t": "Jedi of the Republic — Mace Windu",
+  "year2": "22 BBY",
+  "year2_words": "22 BBY",
+  "year2_url": "https://youtini.com/media/jedi-of-the-republic-mace-windu-i",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [
+   "Hissrich"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://mynockmanor.com/canon-comic-review-jedi-of-the-republic-mace-windu-1/"
+ },
+ {
+  "id": "c-target-vader",
+  "t": "Target Vader",
+  "year2": "1 BBY",
+  "year2_words": "1 BBY",
+  "year2_url": "https://starwars.archivum.wiki/article/Star_Wars:_Target_Vader",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://starwars.archivum.wiki/article/Star_Wars:_Target_Vader"
+ },
+ {
+  "id": "c-jedi-fallen-order-dark-temple",
+  "t": "Jedi: Fallen Order — Dark Temple",
+  "year2": "14 BBY",
+  "year2_words": "Herrschaft des Imperiums (14 VSY)",
+  "year2_url": "https://jedi-bibliothek.de/datenbank/ausgabe/dark-temple-9781302919955/",
+  "year_agrees": false,
+  "worlds": [],
+  "worlds_uncharted": [
+   "Ontotho"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/datenbank/ausgabe/dark-temple-9781302919955/"
+ },
+ {
+  "id": "c-han-solo-imperial-cadet",
+  "t": "Han Solo: Imperial Cadet",
+  "year2": "13 BBY",
+  "year2_words": "13 BBY",
+  "year2_url": "https://youtini.com/media/imperial-cadet-1",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Corellia",
+    "words": "Han and Qi'ra try to escape from Corellia",
+    "url": "https://aiptcomics.com/2019/05/15/star-wars-han-solo-imperial-cadet-tpb-review/"
+   }
+  ],
+  "worlds_uncharted": [
+   "Carida (charted only as legends)",
+   "Qhvlosk"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/imperial-cadet-1"
+ },
+ {
+  "id": "c-lando-double-or-nothing",
+  "t": "Lando: Double or Nothing",
+  "year2": "11 BBY",
+  "year2_words": "Timeline: 11 BBY",
+  "year2_url": "https://youtini.com/media/lando-double-or-nothing-gn",
+  "year_agrees": false,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/lando-double-or-nothing-gn"
+ },
+ {
+  "id": "c-han-solo-and-chewbacca",
+  "t": "Han Solo and Chewbacca",
+  "year2": "5 BBY",
+  "year2_words": "Timeline: 5 BBY",
+  "year2_url": "https://youtini.com/media/han-solo-chewbacca-1",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/han-solo-chewbacca-1"
+ },
+ {
+  "id": "c-captain-phasma",
+  "t": "Captain Phasma",
+  "year2": "34 ABY",
+  "year2_words": "(34 NSY)",
+  "year2_url": "https://jedi-bibliothek.de/datenbank/ausgabe/captain-phasma-9780785194552/",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "n says illustrated by Phil Noto; jedi-bibliothek collected edition: 'Marco Checchetto (Zeichnungen)'; mynockmanor #1 review also names Checchetto as artist (https://mynockmanor.com/canon-comic-review-captain-phasma-1/)",
+  "url": "https://jedi-bibliothek.de/datenbank/ausgabe/captain-phasma-9780785194552/"
+ },
+ {
+  "id": "c-star-wars-2020",
+  "t": "Star Wars (2020)",
+  "year2": "3 ABY",
+  "year2_words": "Timeline: 3 ABY",
+  "year2_url": "https://youtini.com/media/star-wars-2020-1",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/star-wars-2020-1"
+ },
+ {
+  "id": "c-darth-vader-2015",
+  "t": "Darth Vader (2015)",
+  "year2": "0 ABY",
+  "year2_words": "Ära der Rebellion (0 NSY)",
+  "year2_url": "https://jedi-bibliothek.de/datenbank/ausgabe/darth-vader-omnibus-9781302934040/",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/datenbank/ausgabe/darth-vader-omnibus-9781302934040/"
+ },
+ {
+  "id": "c-darth-vader-2020",
+  "t": "Darth Vader (2020)",
+  "year2": "3 ABY",
+  "year2_words": "Timeline: 3 ABY",
+  "year2_url": "https://youtini.com/media/darth-vader-2020-vol-1",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/darth-vader-2020-vol-1"
+ },
+ {
+  "id": "c-star-wars-2025",
+  "t": "Star Wars (2025)",
+  "year2": "5 ABY",
+  "year2_words": "5 ABY",
+  "year2_url": "https://youtini.com/media/star-wars-(2025)-1",
+  "year_agrees": false,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/star-wars-(2025)-1"
+ },
+ {
+  "id": "c-doctor-aphra-chaos-agent",
+  "t": "Doctor Aphra: Chaos Agent",
+  "year2": "6 ABY",
+  "year2_words": "6 ABY",
+  "year2_url": "https://youtini.com/media/doctor-aphra-2025-chaos-agent-trade-paperback-5132",
+  "year_agrees": false,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/doctor-aphra-2025-chaos-agent-trade-paperback-5132"
+ }
+]

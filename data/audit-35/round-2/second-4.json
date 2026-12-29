@@ -1,0 +1,802 @@
+[
+ {
+  "id": "vector-prime",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_New_Jedi_Order",
+  "words": "Chewbacca dies at Sernpidal while protecting Anakin Solo (fetch summary)"
+ },
+ {
+  "id": "dark-tide-i-onslaught",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_New_Jedi_Order",
+  "words": "Vong push through the Outer Rim; Jacen captured on Belkaden (fetch summary)"
+ },
+ {
+  "id": "agents-of-chaos-ii-jedi-eclipse",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_New_Jedi_Order",
+  "words": "Han and Droma foil a plot; target turns out to be Fondor (fetch summary)"
+ },
+ {
+  "id": "balance-point",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_New_Jedi_Order",
+  "words": "On Duro, Jacen turns away from the Force (fetch summary)"
+ },
+ {
+  "id": "edge-of-victory-i-conquest",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_New_Jedi_Order",
+  "words": "Anakin rescues Tahiri from Master Shaper on Yavin 4 (fetch summary)"
+ },
+ {
+  "id": "star-by-star",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_New_Jedi_Order",
+  "words": "Anakin leads a strike team into a worldship over Myrkr (fetch summary)"
+ },
+ {
+  "id": "dark-journey",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_New_Jedi_Order",
+  "words": "Jaina escapes ... and is tempted by the dark side (fetch summary)"
+ },
+ {
+  "id": "traitor",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_New_Jedi_Order",
+  "words": "Jacen, tortured by the Vong ... defies Vergere (fetch summary)"
+ },
+ {
+  "id": "destiny-s-way",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_New_Jedi_Order",
+  "words": "New Republic becomes the Galactic Alliance (fetch summary)"
+ },
+ {
+  "id": "force-heretic-i-remnant",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_New_Jedi_Order",
+  "words": "Luke searches for Zonama Sekot, the Remnant is attacked (fetch summary)"
+ },
+ {
+  "id": "force-heretic-ii-refugee",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_New_Jedi_Order",
+  "words": "Luke's team uncovers Zonama Sekot's hiding place (fetch summary)"
+ },
+ {
+  "id": "force-heretic-iii-reunion",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_New_Jedi_Order",
+  "words": "Zonama Sekot agrees to join the war (fetch summary)"
+ },
+ {
+  "id": "the-unifying-force",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_New_Jedi_Order",
+  "words": "The Vong War ends with the Battle of Yuuzhan'tar (fetch summary)"
+ },
+ {
+  "id": "betrayal",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Legacy_of_the_Force",
+  "words": "Jacen has a vision of galactic war; spares Lumiya (fetch summary)"
+ },
+ {
+  "id": "bloodlines",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Page confirms Fett and the death of Ailyn Vel, not a search for an heir.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Legacy_of_the_Force",
+  "words": ""
+ },
+ {
+  "id": "tempest",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Legacy_of_the_Force",
+  "words": "fires on the Millennium Falcon while his parents are aboard"
+ },
+ {
+  "id": "sacrifice",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Legacy_of_the_Force",
+  "words": "Mara Jade tracks him down, and he kills her"
+ },
+ {
+  "id": "inferno",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Legacy_of_the_Force",
+  "words": "As Caedus, Jacen fights his former allies"
+ },
+ {
+  "id": "fury",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Legacy_of_the_Force",
+  "words": "disowned by his family and sought by Luke and Ben"
+ },
+ {
+  "id": "revelation",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Legacy_of_the_Force",
+  "words": "Admiral Niathal arranges a cease-fire without his consent"
+ },
+ {
+  "id": "invincible",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Legacy_of_the_Force",
+  "words": "Jaina sets out to defeat her brother"
+ },
+ {
+  "id": "heir-to-the-empire",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_Thrawn_trilogy",
+  "words": "Five years after Return of the Jedi, Thrawn returns"
+ },
+ {
+  "id": "dark-force-rising",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_Thrawn_trilogy",
+  "words": "locate the Katana fleet, a group of automated heavy cruisers"
+ },
+ {
+  "id": "the-last-command",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_Thrawn_trilogy",
+  "words": "Luke and Leia destroy the Wayland cloning facility"
+ },
+ {
+  "id": "champions-of-the-force",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Jedi_Academy_trilogy",
+  "words": "the apprentices unite to destroy Exar Kun"
+ },
+ {
+  "id": "the-mandalorian-armor",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_Bounty_Hunter_Wars",
+  "words": "Dengar stays with the injured Fett; they meet Neelah (fetch summary)"
+ },
+ {
+  "id": "hard-merchandise",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_Bounty_Hunter_Wars",
+  "words": "Neelah realizes she comes from an elite Kuat family (fetch summary)"
+ },
+ {
+  "id": "slave-ship",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Theft and replacement confirmed; page does not clearly say it follows a joint hunt (capture of Voss'on't may be a different point).",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_Bounty_Hunter_Wars",
+  "words": "Fett abandons Slave I ... and instead steals Bossk's ship (fetch summary)"
+ },
+ {
+  "id": "the-unseen-queen",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Page says the Jedi learn in book 1 that Raynar steers the hive; whether book 2 hinges on who guides it is not settled.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_Dark_Nest_trilogy",
+  "words": "find evidence that the Gorog, or \"Dark Nest,\" survive (fetch summary)"
+ },
+ {
+  "id": "the-swarm-war",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_Dark_Nest_trilogy",
+  "words": "Luke Skywalker declares himself Grand Master of the Jedi (fetch summary)"
+ },
+ {
+  "id": "i-jedi",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/I,_Jedi",
+  "words": "uses his CorSec training to infiltrate the pirates (fetch summary)"
+ },
+ {
+  "id": "darksaber",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Darksaber_(novel)",
+  "words": "Durga the Hutt gets Death Star plans (fetch summary)"
+ },
+ {
+  "id": "planet-of-twilight",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Darksaber_(novel)",
+  "words": "Leia is kidnapped by Beldorion the Hutt (fetch summary)"
+ },
+ {
+  "id": "the-crystal-star",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_Crystal_Star",
+  "words": "Leia and Chewbacca rescue the children (fetch summary)"
+ },
+ {
+  "id": "the-courtship-of-princess-leia",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_Courtship_of_Princess_Leia",
+  "words": "abducts Leia using the Gun of Command, and flees to Dathomir (fetch summary)"
+ },
+ {
+  "id": "splinter-of-the-mind-s-eye",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Splinter_of_the_Mind%27s_Eye",
+  "words": "find the Kaiburr crystal (fetch summary)"
+ },
+ {
+  "id": "x-wing-wraith-squadron",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Wraith_Squadron",
+  "words": "pilots who were near discharge (fetch summary)"
+ },
+ {
+  "id": "x-wing-iron-fist",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Wraith_Squadron",
+  "words": "poses as pirates to infiltrate Zsinj's forces (fetch summary)"
+ },
+ {
+  "id": "x-wing-solo-command",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Wraith_Squadron",
+  "words": "Han Solo leads a task force against Zsinj (fetch summary)"
+ },
+ {
+  "id": "x-wing-wedge-s-gamble",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Wraith_Squadron",
+  "words": "members help the Alliance take Coruscant (fetch summary)"
+ },
+ {
+  "id": "x-wing-the-krytos-trap",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Wraith_Squadron",
+  "words": "deadly virus on Coruscant that only humans resist (fetch summary)"
+ },
+ {
+  "id": "x-wing-the-bacta-war",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Wraith_Squadron",
+  "words": "Rogue Squadron quits the New Republic (fetch summary)"
+ },
+ {
+  "id": "x-wing-isard-s-revenge",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Wraith_Squadron",
+  "words": "The real Isard helps them, then steals the repaired Lusankya (fetch summary)"
+ },
+ {
+  "id": "starfighters-of-adumar",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Wraith_Squadron",
+  "words": "go to Adumar, where only pilots may negotiate (fetch summary)"
+ },
+ {
+  "id": "x-wing-mercy-kill",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Wraith_Squadron",
+  "words": "asked to reform Wraith Squadron to hunt a suspected traitor (fetch summary)"
+ },
+ {
+  "id": "the-truce-at-bakura",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_Truce_at_Bakura",
+  "words": "Rebels must team up with the remaining Imperial garrison (fetch summary)"
+ },
+ {
+  "id": "ambush-at-corellia",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Ambush_at_Corellia",
+  "words": "finds the Corellian system ... on the brink of civil war (fetch summary)"
+ },
+ {
+  "id": "specter-of-the-past",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Specter_of_the_Past",
+  "words": "Thrawn seemingly returns about ten years after his death (fetch summary)"
+ },
+ {
+  "id": "vision-of-the-future",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Specter_of_the_Past",
+  "words": "Moff Disra hires the con artist Flim (fetch summary)"
+ },
+ {
+  "id": "survivor-s-quest",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Survivor%27s_Quest",
+  "words": "Chiss have found the wreckage of Outbound Flight (fetch summary)"
+ },
+ {
+  "id": "the-new-rebellion",
+  "verdict": "WRONG",
+  "syn_problem": "The villain is the Dark Jedi Kueller, not a senator; the droids are rigged to detonate rather than a saboteur army. Brakiss is a former student but does not 'return' as ally of the Republic.",
+  "new_syn": "The Dark Jedi Kueller strikes at the New Republic with mass slaughter, a Senate bombing and booby-trapped droids, while Luke seeks answers from his former student Brakiss.",
+  "syn_url": "https://starwars.archivum.wiki/article/the_new_rebellion",
+  "words": "Kueller: a Dark Jedi who plans to dismantle the New Republic (fetch summary)"
+ },
+ {
+  "id": "agents-of-chaos-i-hero-s-trial",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Doubtful: pages give Elan infiltrating the Jedi and Han pursuing the Peace Brigade with Droma; no agent who engineered the friend's death. Needs a book plot page.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Agents_of_Chaos:_Hero%27s_Trial",
+  "words": "Vergere and the Vong agent Elan infiltrate the Jedi (fetch summary)"
+ },
+ {
+  "id": "tales-new-republic",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Count confirmed; story plot not given. Page spells 'Darknell', we have 'Darkknell'; verify before changing.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Tales_from_the_New_Republic",
+  "words": "11 stories; spells \"Interlude at Darknell\" (fetch summary)"
+ },
+ {
+  "id": "before-the-storm",
+  "verdict": "OK",
+  "syn_problem": "Lando's ship not mentioned.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Tyrant%27s_Test",
+  "words": "Nil Spaar ... sees this as a chance to exploit her (fetch summary)"
+ },
+ {
+  "id": "shield-of-lies",
+  "verdict": "UNCHECKED",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Tyrant%27s_Test",
+  "words": "page gives no summary of this book (fetch summary)"
+ },
+ {
+  "id": "tyrant-s-test",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Han as hostage confirmed for the trilogy; page places it under the trilogy opening, so which book holds the capture is not settled.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Tyrant%27s_Test",
+  "words": "must defend itself and rescue hostages, including Han Solo (fetch summary)"
+ },
+ {
+  "id": "shadows-of-the-empire",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Shadows_of_the_Empire",
+  "words": "Xizor is a Falleen crime lord who leads the Black Sun (fetch summary)"
+ },
+ {
+  "id": "tatooine-ghost",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Tatooine_Ghost",
+  "words": "painting hides a code key that New Republic agents ... need (fetch summary)"
+ },
+ {
+  "id": "spore",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-doomsday-ship",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "clones",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-hunger",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "razor-s-edge",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "esb-novelization",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "tales-from-jabba-s-palace",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "tales-of-the-bounty-hunters",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "luke-skywalker-and-the-shadows-of-mindor",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-glove-of-darth-vader",
+  "verdict": "OK",
+  "syn_problem": "Series-level summary; premise only.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Jedi_Prince",
+  "words": "Trioculus, a self-proclaimed son of Palpatine, seeks the glove (fetch summary)"
+ },
+ {
+  "id": "the-lost-city-of-the-jedi",
+  "verdict": "OK",
+  "syn_problem": "Series-level summary; premise only (vision, droids, Yavin 4 not stated).",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Jedi_Prince",
+  "words": "Ken, a boy raised in the hidden Lost City (fetch summary)"
+ },
+ {
+  "id": "zorba-the-hutt-s-revenge",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "mission-from-mount-yoda",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "queen-of-the-empire",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "prophets-of-the-dark-side",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "dark-apprentice",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "assault-at-selonia",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "showdown-at-centerpoint",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "scourge",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-golden-globe",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "lyric-s-world",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "anakin-s-quest",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "vader-s-fortress",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "heirs-of-the-force",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Young_Jedi_Knights",
+  "words": "the group finds a crashed TIE fighter; surviving pilot Qorl (fetch summary)"
+ },
+ {
+  "id": "shadow-academy",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "lightsabers",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "darkest-knight",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "jedi-under-siege",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "diversity-alliance",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "delusions-of-grandeur",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "jedi-bounty",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "return-to-ord-mantell",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "trouble-on-cloud-city",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "crisis-at-crystal-reef",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "dark-tide-ii-ruin",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "riptide",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "millennium-falcon",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "allies",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "ascension",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "apocalypse",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "crucible",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "insider-short-fiction",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Not reached: fetch limit.",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ }
+]

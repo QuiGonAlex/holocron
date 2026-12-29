@@ -1,0 +1,735 @@
+[
+ {
+  "id": "jango-fett-one-shot",
+  "t": "Jango Fett (one-shot)",
+  "year2": "27 BBY",
+  "year2_words": "Ära des Aufstiegs des Imperiums (27 VSY)",
+  "year2_url": "https://jedi-bibliothek.de/datenbank/ausgabe/jango-fett-9781569716236",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Kamino",
+    "words": "Jango goes home to his son Boba; Zam visits to warn him",
+    "url": "https://www.marvel.com/articles/comics/star-wars-spotlight-jango-fett-zam-wesell"
+   },
+   {
+    "n": "Coruscant",
+    "words": "Jango meets Fernooda about a job for a collector",
+    "url": "https://www.marvel.com/articles/comics/star-wars-spotlight-jango-fett-zam-wesell"
+   }
+  ],
+  "worlds_uncharted": [
+   "Seylott"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.marvel.com/articles/comics/star-wars-spotlight-jango-fett-zam-wesell"
+ },
+ {
+  "id": "zam-wesell-one-shot",
+  "t": "Zam Wesell (one-shot)",
+  "year2": "27 BBY",
+  "year2_words": "Ära des Aufstiegs des Imperiums (27 VSY)",
+  "year2_url": "https://jedi-bibliothek.de/datenbank/ausgabe/zam-wesell-9781569716243",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "words": "Khorda plots there; fight ends in the planet power core",
+    "url": "https://www.marvel.com/articles/comics/star-wars-spotlight-jango-fett-zam-wesell"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "No page read confirms that Zam means to sell the artifact",
+  "facts_check": "",
+  "url": "https://www.marvel.com/articles/comics/star-wars-spotlight-jango-fett-zam-wesell"
+ },
+ {
+  "id": "the-bounty-hunters-aurra-sing",
+  "t": "The Bounty Hunters: Aurra Sing",
+  "year2": "27 BBY",
+  "year2_words": "youtini timeline: \"27 BBY\"",
+  "year2_url": "https://youtini.com/media/bounty-hunters-aurra-sing",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Hoth",
+    "words": "Aurra Sing searches here and kills a Shi'ido impersonator (review)",
+    "url": "https://www.theforce.net/comics/darkhorse/cp_bh1.asp"
+   },
+   {
+    "n": "Tatooine",
+    "words": "Aurra Sing searches here and kills a Shi'ido impersonator (review)",
+    "url": "https://www.theforce.net/comics/darkhorse/cp_bh1.asp"
+   },
+   {
+    "n": "Bespin",
+    "words": "Aurra Sing searches here and kills a Shi'ido impersonator (review)",
+    "url": "https://www.theforce.net/comics/darkhorse/cp_bh1.asp"
+   },
+   {
+    "n": "Endor",
+    "words": "meets a blind priestess of Ffib who hires her (review)",
+    "url": "https://www.theforce.net/comics/darkhorse/cp_bh1.asp"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "Release date differs between pages: Dark Horse Aug 11 1999, youtini Apr 11 1999",
+  "url": "https://www.theforce.net/comics/darkhorse/cp_bh1.asp"
+ },
+ {
+  "id": "the-bounty-hunters-scoundrel-s-wages",
+  "t": "The Bounty Hunters: Scoundrel's Wages",
+  "year2": "4 ABY",
+  "year2_words": "youtini timeline: \"4 ABY\"",
+  "year2_url": "https://youtini.com/media/bounty-hunters-scoundrels-wages",
+  "year_agrees": false,
+  "worlds": [],
+  "worlds_uncharted": [
+   "Xokhal"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.darkhorse.com/comics/99-014/star-wars-the-bounty-hunters-scoundrels-wages/"
+ },
+ {
+  "id": "star-wars-3-d",
+  "t": "Star Wars 3-D",
+  "year2": "0 ABY",
+  "year2_words": "timeline 0 ABY (issue 1 only)",
+  "year2_url": "https://www.youtini.com/book/star-wars-3-d-1",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "youtini page has no plot; only one input source (review) supports syn",
+  "facts_check": "youtini credits artist \"Glen Johnson\" for issue 1 (writer Len Wein); n says Len Wein and John Stephenson",
+  "url": "https://www.youtini.com/book/star-wars-3-d-1"
+ },
+ {
+  "id": "han-solo-and-the-hollow-moon-of-khorya",
+  "t": "Han Solo and the Hollow Moon of Khorya",
+  "year2": "1 BBY",
+  "year2_words": "in-universe timeline is listed as 1 BBY",
+  "year2_url": "https://starwars.archivum.wiki/article/Star_Wars_Adventures:_Han_Solo_and_the_Hollow_Moon_of_Khorya",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [
+   "Khorya (hollow moon, named only in the title as read)"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.darkhorse.com/books/15-577/star-wars-adventures-volume-1-han-solo-and-the-hollow-moon-of-khorya-tpb/"
+ },
+ {
+  "id": "princess-leia-and-the-royal-ransom",
+  "t": "Princess Leia and the Royal Ransom",
+  "year2": "2 ABY",
+  "year2_words": "The story is set in 2 ABY",
+  "year2_url": "https://starwars.archivum.wiki/article/Star_Wars_Adventures:_Princess_Leia_and_the_Royal_Ransom",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://starwars.archivum.wiki/article/Star_Wars_Adventures:_Princess_Leia_and_the_Royal_Ransom"
+ },
+ {
+  "id": "luke-skywalker-and-the-treasure-of-the-d",
+  "t": "Luke Skywalker and the Treasure of the Dragonsnakes",
+  "year2": "3 ABY",
+  "year2_words": "is set in 3 ABY",
+  "year2_url": "https://starwars.archivum.wiki/article/Star_Wars_Adventures:_Luke_Skywalker_and_the_Treasure_of_the_Dragonsnakes",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Dagobah",
+    "words": "Luke Skywalker undergoes Jedi training on the planet Dagobah",
+    "url": "https://starwars.archivum.wiki/article/Star_Wars_Adventures:_Luke_Skywalker_and_the_Treasure_of_the_Dragonsnakes"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "Page text as returned confirms Dagobah training, not Yoda sending him after a treasure",
+  "facts_check": "",
+  "url": "https://starwars.archivum.wiki/article/Star_Wars_Adventures:_Luke_Skywalker_and_the_Treasure_of_the_Dragonsnakes"
+ },
+ {
+  "id": "the-will-of-darth-vader",
+  "t": "The Will of Darth Vader",
+  "year2": "3 ABY",
+  "year2_words": "approximately 3 ABY",
+  "year2_url": "https://starwars.archivum.wiki/article/Star_Wars_Adventures:_The_Will_of_Darth_Vader",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://starwars.archivum.wiki/article/Star_Wars_Adventures:_The_Will_of_Darth_Vader"
+ },
+ {
+  "id": "jabba-the-hutt-the-art-of-the-deal",
+  "t": "Jabba the Hutt: The Art of the Deal",
+  "year2": "5–0 BBY",
+  "year2_words": "timeline is listed as 5–0 BBY",
+  "year2_url": "https://starwars.archivum.wiki/article/Jabba_the_Hutt:_The_Art_of_the_Deal",
+  "year_agrees": false,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://starwars.archivum.wiki/article/Jabba_the_Hutt:_The_Art_of_the_Deal"
+ },
+ {
+  "id": "evasive-action",
+  "t": "Evasive Action",
+  "year2": "19 BBY",
+  "year2_words": "timeline \"19 BBY\" (Prey arc only)",
+  "year2_url": "https://youtini.com/media/evasive-action-prey",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "starwarstimeline page was blocked for this run; youtini has no synopsis",
+  "facts_check": "",
+  "url": "https://youtini.com/media/evasive-action-prey"
+ },
+ {
+  "id": "boba-fett-agent-of-doom",
+  "t": "Boba Fett: Agent of Doom",
+  "year2": "10 ABY",
+  "year2_words": "Timeline year: 10 ABY",
+  "year2_url": "https://youtini.com/media/boba-fett-agent-of-doom",
+  "year_agrees": false,
+  "worlds": [],
+  "worlds_uncharted": [
+   "Azgoghk (Imperial ship, not a planet)"
+  ],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "youtini: last survivor of a species seeks revenge against the Azgoghk; does not name Slique, Murthé or Mir Tork",
+  "facts_check": "",
+  "url": "https://youtini.com/media/boba-fett-agent-of-doom"
+ },
+ {
+  "id": "underworld-the-yavin-vassilika",
+  "t": "Underworld: The Yavin Vassilika",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "words": "listed by the page as a setting of the story",
+    "url": "https://starwars.archivum.wiki/article/Underworld:_The_Yavin_Vassilika"
+   },
+   {
+    "n": "Nar Shaddaa",
+    "words": "listed by the page as a setting of the story",
+    "url": "https://starwars.archivum.wiki/article/Underworld:_The_Yavin_Vassilika"
+   },
+   {
+    "n": "Mon Cala",
+    "words": "listed by the page as a setting of the story (page spells it Mon Calamari)",
+    "url": "https://starwars.archivum.wiki/article/Underworld:_The_Yavin_Vassilika"
+   },
+   {
+    "n": "Yavin 4",
+    "words": "listed by the page as a setting of the story (page spells it Yavin IV)",
+    "url": "https://starwars.archivum.wiki/article/Underworld:_The_Yavin_Vassilika"
+   }
+  ],
+  "worlds_uncharted": [
+   "Kalkovak"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "Page gives 5 issues, writer Mike Kennedy (n has no issue count)",
+  "url": "https://starwars.archivum.wiki/article/Underworld:_The_Yavin_Vassilika"
+ },
+ {
+  "id": "rebel-assault",
+  "t": "Rebel Assault",
+  "year2": null,
+  "year2_words": "sequences on Hoth from The Empire Strikes Back are included",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars:_Rebel_Assault",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Hoth",
+    "words": "defends the Rebel base on Hoth",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Rebel_Assault"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars:_Rebel_Assault"
+ },
+ {
+  "id": "jedi-knight-mysteries-of-the-sith",
+  "t": "Jedi Knight: Mysteries of the Sith",
+  "year2": "10 ABY",
+  "year2_words": "is set in the year 10 ABY",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Mysteries_of_the_Sith",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Altyr V",
+    "words": "first level takes place in a New Republic outpost on Altyr V",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Mysteries_of_the_Sith"
+   },
+   {
+    "n": "Dromund Kaas",
+    "words": "Katarn investigates a Sith temple; Jade finds him there",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Mysteries_of_the_Sith"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars_Jedi_Knight:_Mysteries_of_the_Sith"
+ },
+ {
+  "id": "starfighter-2001-game",
+  "t": "Starfighter (2001 game)",
+  "year2": null,
+  "year2_words": "It takes place right before the Battle of Naboo.",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter_(video_game)",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Naboo",
+    "words": "to help stop the invasion that threatens Naboo; defend the Royal Guard's outpost",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter_(video_game)"
+   }
+  ],
+  "worlds_uncharted": [
+   "Eos",
+   "Lok"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars:_Starfighter_(video_game)"
+ },
+ {
+  "id": "masters-of-ter-s-k-si",
+  "t": "Masters of Teräs Käsi",
+  "year2": null,
+  "year2_words": "takes place during The Empire Strikes Back and Return of the Jedi",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars:_Masters_of_Ter%C3%A4s_K%C3%A4si",
+  "year_agrees": false,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars:_Masters_of_Ter%C3%A4s_K%C3%A4si"
+ },
+ {
+  "id": "force-commander",
+  "t": "Force Commander",
+  "year2": null,
+  "year2_words": "between the events of A New Hope and Return of the Jedi (no year)",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars:_Force_Commander",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "words": "training missions: search for an escape pod and droids",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Force_Commander"
+   },
+   {
+    "n": "Hoth",
+    "words": "Battle of Hoth from the Imperial side",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Force_Commander"
+   },
+   {
+    "n": "Endor",
+    "words": "Battle of Endor played as a Rebel",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Force_Commander"
+   },
+   {
+    "n": "Coruscant",
+    "words": "final battle to capture the Imperial Palace",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Force_Commander"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars:_Force_Commander"
+ },
+ {
+  "id": "episode-i-battle-for-naboo",
+  "t": "Episode I: Battle for Naboo",
+  "year2": null,
+  "year2_words": "Set during The Phantom Menace (no year stated)",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars_Episode_I:_Battle_for_Naboo",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Naboo",
+    "words": "15 missions that take place on Naboo or in the space surrounding it",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_Episode_I:_Battle_for_Naboo"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars_Episode_I:_Battle_for_Naboo"
+ },
+ {
+  "id": "obi-wan-2001-game",
+  "t": "Obi-Wan (2001 game)",
+  "year2": "c. 32 BBY",
+  "year2_words": "about 32 years before the Battle of Yavin",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars:_Obi-Wan",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "words": "Obi-Wan survives a Black Heth assassination attempt on Coruscant",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Obi-Wan"
+   },
+   {
+    "n": "Naboo",
+    "words": "Obi-Wan fights through the invasion to the royal palace in Theed",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Obi-Wan"
+   },
+   {
+    "n": "Tatooine",
+    "words": "Tusken Raiders abduct Amidala here",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Obi-Wan"
+   }
+  ],
+  "worlds_uncharted": [
+   "Obredaan"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars:_Obi-Wan"
+ },
+ {
+  "id": "lethal-alliance",
+  "t": "Lethal Alliance",
+  "year2": null,
+  "year2_words": "takes place between Revenge of the Sith and A New Hope (no year stated)",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars:_Lethal_Alliance",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "words": "destroy an Imperial mirkanite shipment moving through a Black Sun warehouse",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Lethal_Alliance"
+   },
+   {
+    "n": "Alderaan",
+    "words": "fight through an Imperial base and blow up a lab",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Lethal_Alliance"
+   },
+   {
+    "n": "Mustafar",
+    "words": "search an Imperial mining facility on Mustafar",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Lethal_Alliance"
+   },
+   {
+    "n": "Tatooine",
+    "words": "Rianna tracks Kheev there; arena Rancor fight",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Lethal_Alliance"
+   }
+  ],
+  "worlds_uncharted": [
+   "Despayre"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars:_Lethal_Alliance"
+ },
+ {
+  "id": "battlefront-renegade-squadron",
+  "t": "Battlefront: Renegade Squadron",
+  "year2": null,
+  "year2_words": "mostly during and in-between ESB and RotJ (model paraphrase/quote; no year)",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Renegade_Squadron",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Endor",
+    "words": "The final mission features the Battle of Endor",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Renegade_Squadron"
+   },
+   {
+    "n": "Sullust",
+    "words": "you'll get to take part in that attack",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Renegade_Squadron"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "WRONG",
+  "syn_problem": "Han Solo asks for it; Col Serra assembles it: \"Serra agrees to Solo's request and puts together a unit\"",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Renegade_Squadron"
+ },
+ {
+  "id": "battlefront-elite-squadron",
+  "t": "Battlefront: Elite Squadron",
+  "year2": null,
+  "year2_words": "from around Revenge of the Sith up to Return of the Jedi (page's plot also runs past Endor; no year)",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Elite_Squadron",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "words": "X2 and X1 defend a training camp",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Elite_Squadron"
+   },
+   {
+    "n": "Coruscant",
+    "words": "Battle of Coruscant",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Elite_Squadron"
+   },
+   {
+    "n": "Cato Neimoidia",
+    "words": "battle where Order 66 is issued",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Elite_Squadron"
+   },
+   {
+    "n": "Dantooine",
+    "words": "X2 trains with Falon Grey; Imperial assault",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Elite_Squadron"
+   },
+   {
+    "n": "Hoth",
+    "words": "X2 plants explosives on a Star Destroyer, duels X1",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Elite_Squadron"
+   },
+   {
+    "n": "Vjun",
+    "words": "Grey Squadron finds X1 base at Vader's castle",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Elite_Squadron"
+   },
+   {
+    "n": "Mustafar",
+    "words": "X2 defeats X1 in a final duel",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Elite_Squadron"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars_Battlefront:_Elite_Squadron"
+ },
+ {
+  "id": "empire-at-war-forces-of-corruption",
+  "t": "Empire at War: Forces of Corruption",
+  "year2": null,
+  "year2_words": "campaign story begins just prior to the Battle of Yavin",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War:_Forces_of_Corruption",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Kessel",
+    "words": "Zann rescued from prison",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War:_Forces_of_Corruption"
+   },
+   {
+    "n": "Saleucami",
+    "words": "Urai captures Jabba's communications outpost",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War:_Forces_of_Corruption"
+   },
+   {
+    "n": "Hypori",
+    "words": "Zann takes Jabba's droideka factory",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War:_Forces_of_Corruption"
+   },
+   {
+    "n": "Dathomir",
+    "words": "frees Silri and the Nightsisters",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War:_Forces_of_Corruption"
+   },
+   {
+    "n": "Ryloth",
+    "words": "return to the Consortium stronghold",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War:_Forces_of_Corruption"
+   },
+   {
+    "n": "Bespin",
+    "words": "steals Tibanna gas",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War:_Forces_of_Corruption"
+   },
+   {
+    "n": "Carida",
+    "words": "fights Thrawn in space",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War:_Forces_of_Corruption"
+   },
+   {
+    "n": "Coruscant",
+    "words": "raid on the Emperor's data center",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War:_Forces_of_Corruption"
+   },
+   {
+    "n": "Kuat",
+    "words": "assault on the Eclipse",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War:_Forces_of_Corruption"
+   },
+   {
+    "n": "Yavin 4",
+    "words": "Zann learns of the Emperor's vaults (page spells it Yavin IV)",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War:_Forces_of_Corruption"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "Campaign runs past Endor (page: assault after the Death Star II is destroyed), so y '0 BBY' marks only the start",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars:_Empire_at_War:_Forces_of_Corruption"
+ },
+ {
+  "id": "the-new-droid-army",
+  "t": "The New Droid Army",
+  "year2": null,
+  "year2_words": "shortly after Attack of the Clones (no year)",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars:_The_New_Droid_Army",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "words": "Anakin investigates; held captive by Jabba",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_New_Droid_Army"
+   },
+   {
+    "n": "Coruscant",
+    "words": "chases Trenox, stops Dooku's Archives plot",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_New_Droid_Army"
+   }
+  ],
+  "worlds_uncharted": [
+   "Metalorn"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_New_Droid_Army"
+ },
+ {
+  "id": "the-clone-wars-republic-heroes",
+  "t": "The Clone Wars: Republic Heroes",
+  "year2": null,
+  "year2_words": "between the events of the series' first and second seasons",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Republic_Heroes",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Ryloth",
+    "words": "opening assault on a Separatist stronghold",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Republic_Heroes"
+   },
+   {
+    "n": "Alzoc III",
+    "words": "Secura and Unduli investigate, fight Ventress",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Republic_Heroes"
+   }
+  ],
+  "worlds_uncharted": [
+   "Juma 9 (space station)",
+   "Behpour"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Republic_Heroes"
+ },
+ {
+  "id": "the-clone-wars-jedi-alliance",
+  "t": "The Clone Wars: Jedi Alliance",
+  "year2": null,
+  "year2_words": "As the Clone Wars gets underway (no year)",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Jedi_Alliance",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Rodia",
+    "words": "Jedi break a shield and kill Yansu Grjak",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Jedi_Alliance"
+   },
+   {
+    "n": "Dathomir",
+    "words": "raid a Nightsister temple, rescue Luminara",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Jedi_Alliance"
+   }
+  ],
+  "worlds_uncharted": [
+   "Christophsis"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Jedi_Alliance"
+ },
+ {
+  "id": "the-clone-wars-lightsaber-duels",
+  "t": "The Clone Wars: Lightsaber Duels",
+  "year2": null,
+  "year2_words": "during the film and select episodes from the first season (no year)",
+  "year2_url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Lightsaber_Duels",
+  "year_agrees": null,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_%E2%80%93_Lightsaber_Duels"
+ },
+ {
+  "id": "boba-fett-and-the-ship-of-fear",
+  "t": "Boba Fett and the Ship of Fear",
+  "year2": "2 ABY",
+  "year2_words": "Timeline: \"2 ABY\"",
+  "year2_url": "https://youtini.com/media/boba-fett-and-the-ship-of-fear",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/boba-fett-and-the-ship-of-fear"
+ },
+ {
+  "id": "chewbacca-and-the-slavers-of-the-shadowl",
+  "t": "Chewbacca and the Slavers of the Shadowlands",
+  "year2": "0 ABY",
+  "year2_words": "\"0 ABY\" (6 months after A New Hope)",
+  "year2_url": "https://youtini.com/media/chewbacca-and-the-slavers",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Kashyyyk",
+    "words": "story from his youth on Kashyyyk, in the Shadowlands",
+    "url": "https://youtini.com/media/chewbacca-and-the-slavers"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "youtini names the artist \"Jennifer L. Mayer\"; n says Jennifer Meyer",
+  "url": "https://youtini.com/media/chewbacca-and-the-slavers"
+ }
+]

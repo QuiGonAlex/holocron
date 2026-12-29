@@ -78,23 +78,23 @@ window.SWSOURCES = {
    "pub": "Fantasy Flight Games",
    "system": "Narrative Dice",
    "span": "2012–2020",
-   "count": 50
+   "count": 51
   },
   {
    "id": "essential",
    "name": "Essential Guides",
    "pub": "Del Rey",
    "system": null,
-   "span": "2006–2008",
-   "count": 3
+   "span": "2000–2008",
+   "count": 9
   },
   {
    "id": "visual",
    "name": "Visual guides and cross-sections",
    "pub": "DK",
    "system": null,
-   "span": "1999–2026",
-   "count": 25
+   "span": "1998–2026",
+   "count": 53
   },
   {
    "id": "inuniverse",
@@ -102,7 +102,7 @@ window.SWSOURCES = {
    "pub": "various",
    "system": null,
    "span": "2001–2026",
-   "count": 21
+   "count": 22
   },
   {
    "id": "digital",
@@ -2895,6 +2895,23 @@ window.SWSOURCES = {
    "erasrc": "https://www.fantasyflightgames.com/en/news/2015/2/9/use-the-force-rpg/"
   },
   {
+   "id": "star-wars-the-force-awakens-beginner-game",
+   "t": "Star Wars: The Force Awakens Beginner Game",
+   "line": "ffg",
+   "pub": "Fantasy Flight Games",
+   "year": 2016,
+   "scope": "Introductory boxed set",
+   "syn": "Introductory roleplaying boxed set starting on Jakku just before The Force Awakens, with pre-generated characters and custom dice for three to five players.",
+   "cont": "canon",
+   "src": "https://www.asmodee.co.uk/products/esswr01en_star-wars-the-force-awakens-rpg-beginner-game",
+   "system": "Narrative Dice",
+   "note": "Boxed set, 2016.",
+   "eras": [
+    "Rise of the First Order"
+   ],
+   "erasrc": "https://www.asmodee.co.uk/products/esswr01en_star-wars-the-force-awakens-rpg-beginner-game"
+  },
+  {
    "id": "disciples-of-harmony",
    "t": "Disciples of Harmony",
    "line": "ffg",
@@ -3104,6 +3121,66 @@ window.SWSOURCES = {
    "note": "Publisher page gives 144 pages and 'more than 130 vehicles ... from civilian speeders to mighty battleships', compiled from all three lines plus never-before-profiled craft; not standalone, a core rulebook is required. The publisher's page shows 6 November 2019 (the announcement); Wikipedia gives 28 February 2020, used here. ISBN 9781633443679."
   },
   {
+   "id": "the-essential-chronology",
+   "t": "The Essential Chronology",
+   "line": "essential",
+   "pub": "Del Rey",
+   "year": 2000,
+   "scope": "Essential Guide",
+   "syn": "In-universe history of the Star Wars saga from before the Republic to just before the Yuuzhan Vong invasion, reconciling Expanded Universe sources.",
+   "cont": "legends",
+   "src": "https://youtini.com/media/the-essential-chronology",
+   "note": "Kevin J. Anderson and Daniel Wallace; illustrated by Bill Hughes; 4 April 2000."
+  },
+  {
+   "id": "the-new-essential-guide-to-characters",
+   "t": "The New Essential Guide to Characters",
+   "line": "essential",
+   "pub": "Del Rey",
+   "year": 2002,
+   "scope": "Essential Guide",
+   "syn": "Illustrated biographies of more than 130 characters from across the Star Wars saga, with vital statistics, homeworlds and political affiliations.",
+   "cont": "legends",
+   "src": "https://youtini.com/media/the-new-essential-guide-to-characters",
+   "note": "Daniel Wallace; illustrated by Michael Sutfin; 23 April 2002."
+  },
+  {
+   "id": "the-new-essential-guide-to-vehicles-and-vess",
+   "t": "The New Essential Guide to Vehicles and Vessels",
+   "line": "essential",
+   "pub": "Del Rey",
+   "year": 2003,
+   "scope": "Essential Guide",
+   "syn": "Spreads and schematics on 100 ships, fighters and flying machines from the original trilogy, the first two prequels and the Expanded Universe, including The New Jedi Order.",
+   "cont": "legends",
+   "src": "https://youtini.com/media/the-new-essential-guide-to-vehicles-and-vessels",
+   "note": "W. Haden Blackman; 30 September 2003."
+  },
+  {
+   "id": "the-new-essential-guide-to-weapons-and-techn",
+   "t": "The New Essential Guide to Weapons and Technology",
+   "line": "essential",
+   "pub": "Del Rey",
+   "year": 2004,
+   "scope": "Essential Guide",
+   "syn": "Updated guide to Star Wars weapons and devices: their history, the makers behind them, and entries on more than 100 weapons and over 100 other pieces of technology.",
+   "cont": "legends",
+   "src": "https://penguinrandomhouse.com/books/14273/the-new-essential-guide-to-weapons-and-technology-revised-edition-star-wars-by-w-haden-blackman",
+   "note": "W. Haden Blackman; 26 October 2004; 224 pages; ISBN 9780345449030."
+  },
+  {
+   "id": "the-new-essential-chronology",
+   "t": "The New Essential Chronology",
+   "line": "essential",
+   "pub": "Del Rey",
+   "year": 2005,
+   "scope": "Essential Guide",
+   "syn": "Illustrated history of the galaxy from the Knights of the Old Republic era through The New Jedi Order, including the Clone Wars, key battles and major characters.",
+   "cont": "legends",
+   "src": "https://jedi-bibliothek.de/?p=105381",
+   "note": "Daniel Wallace and Kevin J. Anderson; art by John Van Fleet, Mark Chiarello, Tommy Lee Edwards; 256 pages paperback; ISBN 9780345449016; Del Rey, 2005-10-25."
+  },
+  {
    "id": "the-new-essential-guide-to-alien-species",
    "t": "The New Essential Guide to Alien Species",
    "line": "essential",
@@ -3128,6 +3205,18 @@ window.SWSOURCES = {
    "note": "Updated edition of Daniel Wallace's The Essential Guide to Droids (Del Rey, February 1999). Same author; the 1999 book gave each of 100 droids a two-page spread, while the 2006 edition reorganizes around the five droid classes, covers 90 droids plus four cyborgs, and adds prequel and Clone Wars models. Illustrated by Ian Fullwood. Published June 27, 2006."
   },
   {
+   "id": "jedi-vs-sith-the-essential-guide-to-the-forc",
+   "t": "Jedi vs. Sith: The Essential Guide to the Force",
+   "line": "essential",
+   "pub": "Del Rey",
+   "year": 2007,
+   "scope": "Essential Guide",
+   "syn": "A guide to the Force and its history: Jedi and Sith teachings, key battles, holocrons, Force powers, lightsabers and the seven forms of lightsaber combat.",
+   "cont": "legends",
+   "src": "https://www.penguinrandomhouse.com/books/192144/jedi-vs-sith-star-wars-the-essential-guide-to-the-force-by-ryder-windham/9780345493347",
+   "note": "Ryder Windham; 27 November 2007; 256 pages; ISBN 9780345493347."
+  },
+  {
    "id": "the-complete-star-wars-encyclopedia",
    "t": "The Complete Star Wars Encyclopedia",
    "line": "essential",
@@ -3138,6 +3227,42 @@ window.SWSOURCES = {
    "cont": "legends",
    "src": "https://starwars.archivum.wiki/article/The_Complete_Star_Wars_Encyclopedia",
    "note": "Second iteration of the 1998 Star Wars Encyclopedia, not a reprint: a boxed set of three volumes (A-G, H-O, P-Z) adding a decade of new material. By Stephen J. Sansweet and Pablo Hidalgo with Bob Vitas, Daniel Wallace and others. Published December 2008; sources disagree on extent (1,224 vs 1,408 pages)."
+  },
+  {
+   "id": "star-wars-incredible-cross-sections",
+   "t": "Star Wars: Incredible Cross-Sections",
+   "line": "visual",
+   "pub": "DK",
+   "year": 1998,
+   "scope": "Incredible cross-sections",
+   "syn": "Cutaway artwork of the main Star Wars vehicles, including the Millennium Falcon and Darth Vader's TIE fighter, showing weapons, propulsion, armor and control systems.",
+   "cont": "legends",
+   "src": "https://jedi-bibliothek.de/?p=103135",
+   "note": "David West Reynolds; art by Hans Jenssen and Richard Chasemore; 32 pages hardcover; ISBN 9780789434807; DK, 1998-10-05."
+  },
+  {
+   "id": "star-wars-the-visual-dictionary",
+   "t": "Star Wars: The Visual Dictionary",
+   "line": "visual",
+   "pub": "DK",
+   "year": 1998,
+   "scope": "Visual dictionary",
+   "syn": "Photo-led reference to the main and supporting characters of the original trilogy, with character backstories and sections on their clothing, weapons and equipment.",
+   "cont": "legends",
+   "src": "https://www.publishersweekly.com/9780789434814",
+   "note": "David West Reynolds; 64 pages; ISBN 9780789434814."
+  },
+  {
+   "id": "star-wars-episode-i-incredible-cross-section",
+   "t": "Star Wars: Episode I Incredible Cross-Sections",
+   "line": "visual",
+   "pub": "DK",
+   "year": 1999,
+   "scope": "Incredible cross-sections",
+   "syn": "Large cutaway artworks of the key vehicles and spacecraft of The Phantom Menace, with data files and annotations on each craft.",
+   "cont": "legends",
+   "src": "https://blackwells.co.uk/bookshop/product/Star-Wars-Episode-1-by-David-West-Reynolds-Hans-Jenssen-Richard-Chasemore/9780751370584",
+   "note": "David West Reynolds; art by Hans Jenssen and Richard Chasemore; 32 pages hardback; ISBN 9780751370584."
   },
   {
    "id": "star-wars-episode-i-the-visual-dictionary",
@@ -3164,6 +3289,198 @@ window.SWSOURCES = {
    "note": "US edition subtitled The Complete Guide to the Incredible Locations. 48 pages, October 2000; text by Kristin Lund, edited by Cynthia O'Neill, cross-section art by Hans Jenssen and Richard Chasemore. This volume covers locations, not vehicles. Two collision risks: Inside the Worlds of Star Wars Trilogy (James Luceno, DK, 2004) is a different book, and DK's Incredible Cross-Sections line is a separate series covering craft."
   },
   {
+   "id": "star-wars-attack-of-the-clones-incredible-cr",
+   "t": "Star Wars: Attack of the Clones Incredible Cross-Sections",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2002,
+   "scope": "Incredible cross-sections",
+   "syn": "Cross-section drawings of Episode II's new ships and vehicles, among them Obi-Wan's starfighter, Anakin's speeder, Padmé's starship and bounty hunter craft.",
+   "cont": "legends",
+   "src": "https://jedi-bibliothek.de/datenbank/ausgabe/attack-of-the-clones-incredible-cross-sections-9780789485748",
+   "note": "Curtis Saxton; drawings by Hans Jenssen and Richard Chasemore; 32 pages hardcover; ISBN 9780789485748; DK, 2002-04-23."
+  },
+  {
+   "id": "star-wars-attack-of-the-clones-visual-dictio",
+   "t": "Star Wars: Attack of the Clones Visual Dictionary",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2002,
+   "scope": "Visual dictionary",
+   "syn": "Visual guide to Episode II's people and forces, including Anakin, Obi-Wan, Padmé, Mace Windu, Count Dooku, young Boba Fett, bounty hunters, battle droids and clone troopers.",
+   "cont": "legends",
+   "src": "https://jedi-bibliothek.de/datenbank/ausgabe/attack-of-the-clones-visual-dictionary-9780789485885",
+   "note": "David West Reynolds; 64 pages; ISBN 9780789485885."
+  },
+  {
+   "id": "inside-the-worlds-of-star-wars-attack-of-the",
+   "t": "Inside the Worlds of Star Wars: Attack of the Clones",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2003,
+   "scope": "Inside the Worlds guide",
+   "syn": "Guide to Episode II's locations, including Coruscant, Kamino, Naboo and Tatooine, using maps and cross-sections to show their cities, cultures, people and politics.",
+   "cont": "legends",
+   "src": "https://youtini.com/media/inside-the-worlds-of-star-wars-attack-of-the-clones",
+   "note": "Simon Beecroft and Curtis Saxton; illustrated by Richard Chasemore and Hans Jenssen; 40 pages; ISBN 9780789492272."
+  },
+  {
+   "id": "inside-the-worlds-of-star-wars-trilogy",
+   "t": "Inside the Worlds of Star Wars Trilogy",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2004,
+   "scope": "Inside the Worlds guide",
+   "syn": "Guide to the planets and dwellings of the original trilogy, from the Hoth battlefield to Jabba's palace on Tatooine, with detailed cutaway illustrations.",
+   "cont": "legends",
+   "src": "https://publishersweekly.com/9780756603076",
+   "note": "James Luceno; illustrated by Richard Chasemore and Hans Jenssen; 47 pages; ISBN 9780756603076."
+  },
+  {
+   "id": "star-wars-complete-locations-2005",
+   "t": "Star Wars: Complete Locations (2005)",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2005,
+   "scope": "Locations atlas",
+   "syn": "Compiles the Inside the Worlds books and adds Episode III, with more than 50 cross-section artworks and 3-D maps of locations across the six films.",
+   "cont": "legends",
+   "src": "https://youtini.com/media/complete-locations-2005",
+   "note": "Kristin Lund, Simon Beecroft, Kerrie Dougherty and James Luceno; 176 pages; 17 October 2005."
+  },
+  {
+   "id": "star-wars-revenge-of-the-sith-incredible-cro",
+   "t": "Star Wars: Revenge of the Sith Incredible Cross-Sections",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2005,
+   "scope": "Incredible cross-sections",
+   "syn": "Cutaway drawings of more than eighteen vehicles from Revenge of the Sith, showing cockpits, engines, hyperdrives and construction details.",
+   "cont": "legends",
+   "src": "https://jedi-bibliothek.de/datenbank/ausgabe/revenge-of-the-sith-incredible-cross-sections-9780756611293",
+   "note": "Curtis Saxton; drawings by Hans Jenssen and Richard Chasemore; 32 pages hardcover; ISBN 9780756611293; DK, 2005-04-02."
+  },
+  {
+   "id": "star-wars-revenge-of-the-sith-visual-diction",
+   "t": "Star Wars: Revenge of the Sith Visual Dictionary",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2005,
+   "scope": "Visual dictionary",
+   "syn": "Annotated photographs and film stills of Episode III's characters, creatures, costumes, droids and equipment, with a first look beneath General Grievous's head armor.",
+   "cont": "legends",
+   "src": "https://jedi-bibliothek.de/datenbank/ausgabe/revenge-of-the-sith-visual-dictionary-9780756611286",
+   "note": "James Luceno; 64 pages hardcover; ISBN 9780756611286; DK, 2005-04-02."
+  },
+  {
+   "id": "star-wars-the-ultimate-visual-guide",
+   "t": "Star Wars: The Ultimate Visual Guide",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2005,
+   "scope": "Visual guide",
+   "syn": "Illustrated reference with over 1,000 images covering the films, the Expanded Universe, behind-the-scenes production, collectibles and fandom; foreword by Ian McDiarmid.",
+   "cont": "legends",
+   "src": "https://youtini.com/media/star-wars-the-ultimate-visual-guide",
+   "note": "Ryder Windham; 19 September 2005."
+  },
+  {
+   "id": "star-wars-the-complete-visual-dictionary",
+   "t": "Star Wars: The Complete Visual Dictionary",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2006,
+   "scope": "Visual dictionary",
+   "syn": "Gathers the four earlier film Visual Dictionaries on characters, weapons, droids and creatures, with new pages on Mustafar, Utapau, Order 66 and the sarlacc.",
+   "cont": "legends",
+   "src": "https://youtini.com/media/star-wars-the-complete-visual-dictionary",
+   "note": "David West Reynolds, James Luceno and Ryder Windham; 25 September 2006; reissued in 2012."
+  },
+  {
+   "id": "star-wars-complete-cross-sections",
+   "t": "Star Wars: Complete Cross-Sections",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2007,
+   "scope": "Incredible cross-sections",
+   "syn": "Collects the four Incredible Cross-Sections books in one volume, with cutaways of the saga's ships and vehicles and notes on their weapons, defenses and propulsion.",
+   "cont": "legends",
+   "src": "https://www.biblio.com/star-wars-complete-cross-by-saxton-curtis-dougherty/work/405337",
+   "note": "Curtis Saxton, Kerrie Dougherty and others; 19 March 2007; ISBN 9780756627041."
+  },
+  {
+   "id": "star-wars-the-clone-wars-the-visual-guide",
+   "t": "Star Wars: The Clone Wars: The Visual Guide",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2008,
+   "scope": "Visual guide",
+   "syn": "A guide to the characters, locations, battles and vehicles of The Clone Wars, covering both the 2008 cinema film and the animated television series.",
+   "cont": "legends",
+   "src": "https://jedi-bibliothek.de/?p=106551",
+   "note": "Heather Scott and Jason Fry; 144 pages, hardcover; ISBN 978-0-7566-4121-4; 26 July 2008."
+  },
+  {
+   "id": "star-wars-the-clone-wars-the-visual-guide-ul",
+   "t": "Star Wars: The Clone Wars: The Visual Guide: Ultimate Battles",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2009,
+   "scope": "Visual guide",
+   "syn": "Uses images, illustrations and diagrams to cover the battles of The Clone Wars television series, along with its weapons, starships, strategies and spies.",
+   "cont": "legends",
+   "src": "https://jedi-bibliothek.de/?p=106577",
+   "note": "Jason Fry; 144 pages; ISBN 978-0-7566-5202-9; August 2009."
+  },
+  {
+   "id": "star-wars-the-clone-wars-the-visual-guide-ne",
+   "t": "Star Wars: The Clone Wars: The Visual Guide: New Battlefronts",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2010,
+   "scope": "Visual guide",
+   "syn": "Follows the first two seasons of The Clone Wars to new battlefronts, covering bounty hunters, other characters, vehicles, weapons, equipment and exotic worlds.",
+   "cont": "legends",
+   "src": "https://jedi-bibliothek.de/?p=106682",
+   "note": "Jason Fry; 128 pages, hardcover; ISBN 978-0-7566-6532-6; 30 August 2010."
+  },
+  {
+   "id": "star-wars-the-clone-wars-incredible-vehicles",
+   "t": "Star Wars: The Clone Wars: Incredible Vehicles",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2011,
+   "scope": "Incredible cross-sections",
+   "syn": "Cross-sections of Republic and Separatist spacecraft, aircraft and land vehicles from The Clone Wars series, with ten annotated cutaways by Richard Chasemore.",
+   "cont": "legends",
+   "src": "https://jedi-bibliothek.de/datenbank/ausgabe/the-clone-wars-incredible-vehicles-9780756686918",
+   "note": "Jason Fry; art by Richard Chasemore; August 2011; ISBN 978-0-7566-8691-8."
+  },
+  {
+   "id": "star-wars-rebels-the-visual-guide",
+   "t": "Star Wars Rebels: The Visual Guide",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2014,
+   "scope": "Visual guide",
+   "syn": "A companion to the Star Wars Rebels animated series, covering its episodes, characters, weapons, vehicles and locations, with annotated vehicle art.",
+   "cont": "canon",
+   "src": "https://blackwells.co.uk/bookshop/product/Star-Wars-Rebels-by-Adam-Bray-author-David-Fentiman-editor-Lucasfilm-Ltd/9781409353300",
+   "note": "Adam Bray; August 2014; UK ISBN 9781409353300."
+  },
+  {
+   "id": "star-wars-rebels-epic-battles",
+   "t": "Star Wars Rebels: Epic Battles",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2015,
+   "scope": "Visual guide",
+   "syn": "A fact-filled companion to the first two series of Star Wars Rebels, covering key scenes, characters, weapons, vehicles and locations from the show.",
+   "cont": "canon",
+   "src": "https://blackwells.co.uk/bookshop/product/Epic-Battles-by-Adam-Bray-author-Walt-Disney-Pictures-associated-with-work/9780241198247",
+   "note": "Adam Bray; 141 pages; October 2015; UK ISBN 9780241198247."
+  },
+  {
    "id": "star-wars-absolutely-everything-you-need-to-",
    "t": "Star Wars: Absolutely Everything You Need to Know",
    "line": "visual",
@@ -3176,6 +3493,30 @@ window.SWSOURCES = {
    "note": "An Updated and Expanded edition followed on 3 October 2017. Wookieepedia records that the book carries a disclaimer and that a few details were later declared non-canon."
   },
   {
+   "id": "star-wars-the-force-awakens-incredible-cross",
+   "t": "Star Wars: The Force Awakens: Incredible Cross-Sections",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2015,
+   "scope": "Incredible cross-sections",
+   "syn": "Labeled cutaway art of craft from The Force Awakens, including Poe's X-wing, TIE fighters, the Millennium Falcon and the Finalizer, with notes on how they work.",
+   "cont": "canon",
+   "src": "https://www.parkablogs.com/content/book-review-star-wars-force-awakens-incredible-cross-sections",
+   "note": "Jason Fry; illustrated by Kemp Remillard; 48 pages; 18 December 2015."
+  },
+  {
+   "id": "star-wars-the-force-awakens-the-visual-dicti",
+   "t": "Star Wars: The Force Awakens: The Visual Dictionary",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2015,
+   "scope": "Visual dictionary",
+   "syn": "Guide to the film's characters, droids, aliens and creatures, with their costumes, weapons and accessories, plus three cutaway models made by an ILM model maker.",
+   "cont": "canon",
+   "src": "https://penguinrandomhouse.com/books/533307/star-wars-the-force-awakens-the-visual-dictionary-by-pablo-hidalgo",
+   "note": "Pablo Hidalgo; 80 pages; 18 December 2015; ISBN 9781465438164."
+  },
+  {
    "id": "star-wars-character-encyclopedia-updated-and",
    "t": "Star Wars Character Encyclopedia: Updated and Expanded",
    "line": "visual",
@@ -3186,6 +3527,18 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.waterstones.com/book/star-wars-character-encyclopedia-updated-and-expanded/dk/9780241232217",
    "note": "Revision of DK's 2011 Star Wars Character Encyclopedia (Legends-era). Near-collision with the 2021 Updated and Expanded Edition listed separately below; the two are different books."
+  },
+  {
+   "id": "star-wars-aliens-and-ships-of-the-galaxy",
+   "t": "Star Wars: Aliens and Ships of the Galaxy",
+   "line": "visual",
+   "pub": "Studio Fun International",
+   "year": 2016,
+   "scope": "Reference guide",
+   "syn": "Combines Aliens of the Galaxy and Ships of the Galaxy, covering creatures and then craft such as Jedi starfighters and the Millennium Falcon, with two posters.",
+   "cont": "canon",
+   "src": "https://youtini.com/media/aliens-and-ships-of-the-galaxy",
+   "note": "Jason Fry and Benjamin Harper; 1 November 2016."
   },
   {
    "id": "star-wars-complete-locations",
@@ -3236,6 +3589,30 @@ window.SWSOURCES = {
    "note": "By Christian Blauvelt. An out-of-universe primer to the saga rather than a gazetteer of the galaxy."
   },
   {
+   "id": "star-wars-the-last-jedi-incredible-cross-sec",
+   "t": "Star Wars: The Last Jedi: Incredible Cross-Sections",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2017,
+   "scope": "Incredible cross-sections",
+   "syn": "Shows the inner workings of 13 vehicles from The Last Jedi through full-color cutaway illustrations with labeled callouts and explanatory text.",
+   "cont": "canon",
+   "src": "https://cbcbooks.org/cbc_book/star-wars-the-last-jedi-incredible-cross-sections/",
+   "note": "Jason Fry; illustrated by Kemp Remillard; 15 December 2017; ISBN 9781465455529."
+  },
+  {
+   "id": "star-wars-the-last-jedi-the-visual-dictionar",
+   "t": "Star Wars: The Last Jedi: The Visual Dictionary",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2017,
+   "scope": "Visual dictionary",
+   "syn": "Explores the characters, creatures, droids, locations and technology of The Last Jedi with more than 100 images and text by Pablo Hidalgo.",
+   "cont": "canon",
+   "src": "https://www.penguinrandomhouse.com/books/558520/star-wars-the-last-jedi-the-visual-dictionary-by-pablo-hidalgo/9781465495785",
+   "note": "Pablo Hidalgo; 80 pages; 15 December 2017; ISBN 9781465455512."
+  },
+  {
    "id": "star-wars-the-visual-encyclopedia",
    "t": "Star Wars: The Visual Encyclopedia",
    "line": "visual",
@@ -3246,6 +3623,18 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars:_The_Visual_Encyclopedia",
    "note": "Not a DK Visual Dictionary despite the name; it is a standalone thematic encyclopedia by Adam Bray, Cole Horton and Tricia Barr."
+  },
+  {
+   "id": "solo-a-star-wars-story-the-official-guide",
+   "t": "Solo: A Star Wars Story: The Official Guide",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2018,
+   "scope": "Visual guide",
+   "syn": "Visual guide to the young Han Solo film: the planets, vehicles, aliens, characters and props, plus a Millennium Falcon cross-section by Richard Chasemore.",
+   "cont": "canon",
+   "src": "https://cbcbooks.org/cbc_book/solo-a-star-wars-story-the-official-guide/",
+   "note": "Pablo Hidalgo; ISBN 9781465466907."
   },
   {
    "id": "star-wars-encyclopedia-of-starfighters-and-o",
@@ -3272,6 +3661,18 @@ window.SWSOURCES = {
    "note": "UK subtitle: An Illustrated Guide to the Species of the Galaxy. Egmont UK, 4 October 2018, 160 pages, ISBN 9781405288477, illustrated by Tim McDonagh; US edition from Disney-Lucasfilm Press 29 April 2019. In-universe conceit is an unknown traveller's journal found in the Graf Archive and restored by an archivist, covering locations such as the Mos Eisley cantina, Maz's castle and Jedha. Half in-universe in voice."
   },
   {
+   "id": "star-wars-the-complete-visual-dictionary-new",
+   "t": "Star Wars: The Complete Visual Dictionary, New Edition",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2018,
+   "scope": "Visual dictionary",
+   "syn": "Reference to characters, creatures, vehicles, weapons and props with more than 1,500 images, updated to include The Force Awakens and The Last Jedi.",
+   "cont": "canon",
+   "src": "https://penguinrandomhouse.com/books/586309/star-wars-the-complete-visual-dictionary-new-edition-by-pablo-hidalgo",
+   "note": "Pablo Hidalgo, David Reynolds, James Luceno, Ryder Windham, Jason Fry; 352 pages; ISBN 9781465475473; on sale 18 September 2018."
+  },
+  {
    "id": "star-wars-women-of-the-galaxy",
    "t": "Star Wars: Women of the Galaxy",
    "line": "visual",
@@ -3282,6 +3683,30 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://www.waterstones.com/book/star-wars-women-of-the-galaxy/amy-ratcliffe/9781452166315",
    "note": "By Amy Ratcliffe. Out-of-universe in voice, and a handful of profiles reach into Legends and Infinities material. An Updated and Expanded edition of 288 pages followed on 24 April 2025."
+  },
+  {
+   "id": "star-wars-the-rise-of-skywalker-the-visual-d",
+   "t": "Star Wars: The Rise of Skywalker: The Visual Dictionary",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2019,
+   "scope": "Visual dictionary",
+   "syn": "A companion to the final chapter of the Skywalker saga, with more than 600 images and five cross-section artworks.",
+   "cont": "canon",
+   "src": "https://penguinrandomhouse.com/books/607902/star-wars-the-rise-of-skywalker-the-visual-dictionary-by-pablo-hidalgo",
+   "note": "Pablo Hidalgo; foreword by Chris Terrio; 200 pages; ISBN 9781465479037; hardcover 20 December 2019, ebook 23 December 2019."
+  },
+  {
+   "id": "ultimate-star-wars-new-edition",
+   "t": "Ultimate Star Wars, New Edition",
+   "line": "visual",
+   "pub": "DK",
+   "year": 2019,
+   "scope": "Encyclopedic guide",
+   "syn": "Encyclopedia of major characters, creatures, locations, battles, droids and vehicles, updated to take in The Last Jedi, Solo, Resistance and part of The Rise of Skywalker.",
+   "cont": "canon",
+   "src": "https://penguinrandomhouse.com/books/608236/ultimate-star-wars-new-edition-by-dk/",
+   "note": "Adam Bray, Cole Horton, Tricia Barr, Ryder Windham, Daniel Wallace; foreword by Anthony Daniels; 352 pages; ISBN 9781465495648; on sale 12 November 2019."
   },
   {
    "id": "star-wars-the-lightsaber-collection",
@@ -3498,6 +3923,18 @@ window.SWSOURCES = {
    "cont": "canon",
    "src": "https://starwars.archivum.wiki/article/Star_Wars_Propaganda:_A_History_of_Persuasive_Art_in_the_Galaxy",
    "note": "By Pablo Hidalgo; Harper Design with becker&mayer!, 25 October 2016, 112 pages, fifty artworks created specifically for the volume plus ten detachable prints. Covers all seven films then released, including The Force Awakens."
+  },
+  {
+   "id": "star-wars-poe-dameron-flight-log",
+   "t": "Star Wars: Poe Dameron: Flight Log",
+   "line": "inuniverse",
+   "pub": "Studio Fun International",
+   "year": 2016,
+   "scope": "In-universe pilot's log",
+   "syn": "An in-universe flight log about the life of Poe Dameron, the best pilot in the galaxy, before he joined the Resistance.",
+   "cont": "canon",
+   "src": "https://mitpressbookstore.mit.edu/book/9780794437183",
+   "note": "Michael Kogge; Studio Fun International; 96 pages; ISBN 9780794437183; 1 November 2016."
   },
   {
    "id": "star-wars-the-rebel-files-collected-intellig",

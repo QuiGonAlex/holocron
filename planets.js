@@ -4819,7 +4819,7 @@ window.SWPLACES = {
    "works": [
     "Episode II — Attack of the Clones",
     "The Clone Wars",
-    "Republic: The Battle of Kamino"
+    "Republic: The Defense of Kamino"
    ],
    "v": 1
   },

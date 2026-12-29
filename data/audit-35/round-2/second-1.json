@@ -1,0 +1,674 @@
+[
+ {
+  "id": "skyborn",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Skyborn",
+  "words": "Daughter of the Skyborn"
+ },
+ {
+  "id": "paragon",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Paragon",
+  "words": "by any means necessary"
+ },
+ {
+  "id": "savior",
+  "verdict": "OK",
+  "syn_problem": "Matches. Note our text gives the ending away.",
+  "new_syn": null,
+  "syn_url": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Savior",
+  "words": ""
+ },
+ {
+  "id": "pantheon",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Pantheon",
+  "words": "true history"
+ },
+ {
+  "id": "secrets",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "pandemonium",
+  "verdict": "OK",
+  "syn_problem": "Matches. Note our text gives the ending away.",
+  "new_syn": null,
+  "syn_url": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Pandemonium",
+  "words": "Bright Tuash"
+ },
+ {
+  "id": "the-old-republic-revan",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic:_Revan",
+  "words": ""
+ },
+ {
+  "id": "the-old-republic-deceived",
+  "verdict": "OK",
+  "syn_problem": "Malgus, Coruscant and Jedi avenger confirmed; the smuggler is not mentioned.",
+  "new_syn": null,
+  "syn_url": "https://jedi-bibliothek.de/datenbank/ausgabe/deceived-9780593498941/",
+  "words": "a jedi with nothing left to lose to avenge her slain master"
+ },
+ {
+  "id": "the-old-republic-fatal-alliance",
+  "verdict": "WRONG",
+  "syn_problem": "Ours says the treasure is buried on a remote world; the blurb has a Hutt auctioning burned pieces of a starship that may point to a world's wealth.",
+  "new_syn": "A Hutt crime boss auctions wreckage that may point to a world's riches, drawing spies, smugglers, Jedi and Sith into an uneasy collision. The first Old Republic novel, with a large cast.",
+  "syn_url": "https://jedi-bibliothek.de/datenbank/ausgabe/fatal-alliance-9780307796042/",
+  "words": "Tassaa Bareesh, a matriarch in the Hutt crime cartel, is holding an auction"
+ },
+ {
+  "id": "the-old-republic-annihilation",
+  "verdict": "OK",
+  "syn_problem": "Superweapon hunt confirmed; \"battlecruiser\" not mentioned.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Old_Republic:_Revan",
+  "words": "can a Force-blind agent truly stop a Dark Lord of the Sith"
+ },
+ {
+  "id": "knight-errant-novel",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "darth-bane-path-of-destruction",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Darth_Bane:_Path_of_Destruction",
+  "words": "One to embody power and one to crave it"
+ },
+ {
+  "id": "darth-bane-rule-of-two",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://jedi-bibliothek.de/datenbank/ausgabe/rule-of-two-9780307795861/",
+  "words": "a student to train in the ways of the dark side"
+ },
+ {
+  "id": "darth-bane-dynasty-of-evil",
+  "verdict": "UNCHECKED",
+  "syn_problem": "database page had no plot",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "darth-plagueis",
+  "verdict": "OK",
+  "syn_problem": "Short overview only; \"cheating death\" not mentioned.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Darth_Plagueis_(novel)",
+  "words": ""
+ },
+ {
+  "id": "the-rising-force",
+  "verdict": "OK",
+  "syn_problem": "Xanatos not named on the page.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_Rising_Force",
+  "words": "Qui-Gon is Obi-Wan's only hope"
+ },
+ {
+  "id": "the-dark-rival",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-mark-of-the-crown",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-defenders-of-the-dead",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-uncertain-path",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-shattered-peace",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-deadly-hunter",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-ties-that-bind",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-death-of-hope",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-threat-within",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "deceptions",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "legacy-of-the-jedi",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "secrets-of-the-jedi",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "cloak-of-deception",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://jedi-bibliothek.de/datenbank/ausgabe/cloak-of-deception-9780307795700/",
+  "words": ""
+ },
+ {
+  "id": "darth-maul-saboteur",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "darth-maul-shadow-hunter",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://jedi-bibliothek.de/datenbank/ausgabe/darth-maul-shadow-hunter-9780345435392/",
+  "words": ""
+ },
+ {
+  "id": "tpm-novelization",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "outbound-flight",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Wikipedia URL served Heir to the Empire",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "path-to-truth",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-master-of-disguise",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-moment-of-truth",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-changing-of-the-guard",
+  "verdict": "OK",
+  "syn_problem": "Page numbers it 8 (counting Path to Truth as unnumbered); ours is 9.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Jedi_Quest",
+  "words": ""
+ },
+ {
+  "id": "the-false-peace",
+  "verdict": "UNCHECKED",
+  "syn_problem": "page confirms Palpatine drawing Anakin close, not the Senate defunding the Order",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "aotc-novelization",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "maze-of-deception",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "republic-commando-hard-contact",
+  "verdict": "WRONG",
+  "syn_problem": "Ours says the squad is dropped on Qiilura together with Etain; per the blurb four commandos go alone and Darman, separated on landing, ends up with her. Target is a weapons research facility.",
+  "new_syn": "Four clone commandos are sent behind enemy lines to sabotage a weapons lab. Separated on landing, demolitions expert Darman falls in with Etain, an inexperienced Padawan.",
+  "syn_url": "https://jedi-bibliothek.de/datenbank/ausgabe/hard-contact-9780307795908/",
+  "words": "a virtual suicide mission for anyone–anyone except Republic Commandos"
+ },
+ {
+  "id": "clone-wars-wild-space",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "shatterpoint",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Shatterpoint",
+  "words": ""
+ },
+ {
+  "id": "clone-wars-gambit-stealth",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "clone-wars-gambit-siege",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "republic-commando-triple-zero",
+  "verdict": "OK",
+  "syn_problem": "Skirata and the Null ARCs not named (Omega, Delta, an ARC trooper are).",
+  "new_syn": null,
+  "syn_url": "https://jedi-bibliothek.de/datenbank/ausgabe/triple-zero-9780307795922/",
+  "words": "they're not the only ones penetrating the heart of the enemy"
+ },
+ {
+  "id": "medstar-i-battle-surgeons",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "medstar-ii-jedi-healer",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "yoda-dark-rendezvous",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Wikipedia URL served the Yoda character article",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "a-new-threat",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "labyrinth-of-evil",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Labyrinth_of_Evil",
+  "words": ""
+ },
+ {
+  "id": "rots-novelization",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "republic-commando-order-66",
+  "verdict": "UNCHECKED",
+  "syn_problem": "blurb confirms Order 66 timing but not Skirata or the escape to Mandalore",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "dark-lord-the-rise-of-darth-vader",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://jedi-bibliothek.de/datenbank/ausgabe/dark-lord-the-rise-of-darth-vader-9780307795816/",
+  "words": "the deadliest threat"
+ },
+ {
+  "id": "kenobi",
+  "verdict": "OK",
+  "syn_problem": "Exile, farmers vs Tuskens confirmed; Annileen and the store not named.",
+  "new_syn": null,
+  "syn_url": "https://jedi-bibliothek.de/datenbank/ausgabe/kenobi-9780345546845/",
+  "words": ""
+ },
+ {
+  "id": "jedi-twilight",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://jedi-bibliothek.de/datenbank/ausgabe/jedi-twilight-9780345477507/",
+  "words": "one Jedi who escaped the massacre is slated for a date with destiny"
+ },
+ {
+  "id": "street-of-shadows",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "patterns-of-force",
+  "verdict": "UNCHECKED",
+  "syn_problem": "blurb does not mention the Force prodigy or Whiplash",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "against-the-empire",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "master-of-deception",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "shadow-games",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-hutt-gambit",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-force-unleashed-novel",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-force-unleashed-ii-novel",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "death-troopers",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Death_Troopers",
+  "words": "The Imperial prison barge Purge breaks down in a distant, uninhabited part of space."
+ },
+ {
+  "id": "death-star",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Wikipedia page only retells the film plot",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "tales-from-the-empire",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "jedi-dawn",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "rebel-dawn",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "anh-novelization",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "tales-mos-eisley",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "scoundrels",
+  "verdict": "OK",
+  "syn_problem": "Heist and need for money confirmed; crime lord not mentioned.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Star_Wars:_Scoundrels",
+  "words": "just after the events of the originating 1977 film"
+ },
+ {
+  "id": "allegiance",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Allegiance_(novel)",
+  "words": "three different people and groups with allegiance issues"
+ },
+ {
+  "id": "eaten-alive",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "city-of-the-dead",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "planet-plague",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-nightmare-machine",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "ghost-of-the-jedi",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "army-of-terror",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-brain-spiders",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "the-swarm",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "target",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "hostage",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ },
+ {
+  "id": "renegade",
+  "verdict": "UNCHECKED",
+  "syn_problem": "fetch cap reached or no plot page reached",
+  "new_syn": null,
+  "syn_url": "",
+  "words": ""
+ }
+]

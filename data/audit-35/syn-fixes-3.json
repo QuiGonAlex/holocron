@@ -1,0 +1,434 @@
+[
+ {
+  "id": "republic-rite-of-passage",
+  "newSyn": "The heir of Clan Secura is kidnapped along with Jedi Master Tholme, and Aayla Secura goes after the captors, a hunt that brings her to Quinlan Vos on Nar Shaddaa.",
+  "source": "https://jedi-bibliothek.de/datenbank/ausgabe/star-wars-republic-42",
+  "basis": "Audit-35, second round (spoiler): Names Count Dooku as the hidden hand behind the kidnapping. Judgement call: the Wikipedia mirror states it, but the #42 blurb does not."
+ },
+ {
+  "id": "republic-loyalties",
+  "newSyn": "Palpatine presents Darth Vader to his top officers. Sagoro Autem wants to get away from the new Empire, and Vader, who punishes opposition with his blade, means to stop him.",
+  "source": "https://jedi-bibliothek.de/datenbank/ausgabe/star-wars-republic-78",
+  "basis": "Audit-35, second round (spoiler): Says Autem has escaped and Vader goes after his helpers; the blurb leaves open whether the defector gets away."
+ },
+ {
+  "id": "empire-what-sin-loyalty",
+  "newSyn": "Days before the Battle of Yavin, stormtrooper TK-622 saves Commander Akobi from Rebels on Ralltiir, then follows him to the Death Star, where he suspects a saboteur is at work.",
+  "source": "https://starwars.archivum.wiki/article/Empire_13",
+  "basis": "Audit-35, second round (ok): Not contradicted, but incomplete: only the opening is on Ralltiir. The saboteur is aboard the Death Star, and the syn reads as if the agent works on Ralltiir"
+ },
+ {
+  "id": "x-wing-rogue-squadron-the-rebel-oppositi",
+  "newSyn": "Wedge Antilles and Rogue Squadron go to Cilpar to guard a supply run, a simple-looking job until Imperial forces show up and they must win back the trust of the locals.",
+  "source": "https://www.marvel.com/articles/comics/star-wars-spotlight-x-wing-rogue-squadron-the-rebel-opposition",
+  "basis": "Audit-35, second round (wrong): Arc is set on Cilpar, not Mrisst; Mrlsst is the planet of the next arc, The Phantom Affair. The mission is guarding a supply run; no 'downed man' stated. Single publisher-owner source (marvel.com)"
+ },
+ {
+  "id": "c-the-high-republic-adventures-the-quest-o",
+  "newSyn": "On the ancient world of Angcord, Jedi Knight Barnabas Vim and his Padawan seek a mysterious artifact of the Force known as an Echo Stone.",
+  "source": "https://www.darkhorse.com/comics/3013-009/star-wars-the-high-republic-adventures-quest-of-the-jedi-one-shot-fico-ossio-variant-cover",
+  "basis": "Audit-35, second round (wrong): Surname is Vim, not Bim. Dark Horse spells 'Barnabus Vim'; youtini and laughingplace spell 'Barnabas Vim'. Dark Horse also says they arrive seeking the artifact, not that they chance on it."
+ },
+ {
+  "id": "c-galaxy-s-edge-echoes-of-the-empire",
+  "newSyn": "Luke Skywalker, Leia and Chewbacca travel to Batuu looking for vital intelligence, and turn up a dangerous relic that puts them on a collision course with the Empire.",
+  "source": "https://www.fanthatracks.com/news/literature-art/marvel-august-2026-solicitations-ren-chirrut-and-baze-echoes/",
+  "basis": "Audit-35, second round (spoiler): Synopsis is the solicitation for the final issue (#5): relic's secret exposed, creature comes out. Series premise: https://www.gamesradar.com/comics/marvel-comics/star-wars-galaxys-edge-gets-a-marvel-tie-in-comic-featuring-luke-skywalker-princess-leia-chewie-boba-fett-darth-vader-and-more-that-sets-up-the-new-story-of-the-disney-attraction/ ('head to Batuu in search of important intel'; 'dangerous relic')."
+ },
+ {
+  "id": "search-for-the-lost-jedi",
+  "newSyn": "Qui-Gon Jinn takes Obi-Wan Kenobi on a mission to find Jedi Master Adi Gallia, who has vanished while investigating a fleet of droid starfighters.",
+  "source": "https://www.theforce.net/books/reviews/ep1adventures-1.asp",
+  "basis": "Audit-35, second round (wrong): Low severity: 'hostile fortress' conflicts with two pages, which put the rescue at a droid starfighter plant/factory."
+ },
+ {
+  "id": "the-hostage-princess",
+  "newSyn": "Mace Windu and Kit Fisto look into a sudden droid attack on a Fondor spaceport, and the capture of a Nallastian noble sends them in pursuit to save a captive princess.",
+  "source": "https://youtini.com/book/star-wars-adventures-3-the-hostage-princess",
+  "basis": "Audit-35, second round (wrong): Low confidence: ours reads as the Jedi chasing a Nallastian noble; the page says the noble's capture starts the pursuit."
+ },
+ {
+  "id": "hard-currency",
+  "newSyn": "Kir Kanos, working as the bounty hunter Kenix Kil, goes after Massimo, who betrayed New Republic officer Mirith Sinn, although there is no bounty to collect.",
+  "source": "https://reviewsfrommycouch.com/?p=2849",
+  "basis": "Audit-35, second round (spoiler): Synopsis tells the outcome of a four-page story (Kanos kills Massimo)."
+ },
+ {
+  "id": "the-third-time-pays-for-all",
+  "newSyn": "Kir Kanos captures a man for a 10,000-credit bounty, then learns what his prisoner has done and has to weigh the money against his own sense of justice.",
+  "source": "https://reviewsfrommycouch.com/?p=2849",
+  "basis": "Audit-35, second round (spoiler): Synopsis tells the ending: he kills the captive and gives up part of the reward."
+ },
+ {
+  "id": "poison-moon",
+  "newSyn": "Anakin and Obi-Wan investigate a stricken ship whose crew is dead, where Alysun Celz says she is taking the Dark Jedi Et Rex to Coruscant for trial.",
+  "source": "https://reviewsfrommycouch.com/?p=3260",
+  "basis": "Audit-35, second round (wrong): Review says the Jedi investigate a crashed ship on an asteroid, not an adrift cruiser. Single secondary source; ship name and dead crew not mentioned."
+ },
+ {
+  "id": "c-hr-path-of-vengeance",
+  "newSyn": "Cousins Marda and Yana Ro are split by faith: Marda joins a risky trip to Planet X for creatures to use against the Jedi, while Yana schemes to take the Path away from the Mother.",
+  "source": "https://mitpressbookstore.mit.edu/book/9781368082884",
+  "basis": "Audit-35, second round (spoiler): Judgement call: states where the Path ends up (Closed Fist) and the Mother's secret; the publisher teaser stops at the cousins' split. The teaser does not itself confirm or deny either claim."
+ },
+ {
+  "id": "c-hr-out-of-the-shadows",
+  "newSyn": "Cargo hauler Syl Yarrow is roped into a tycoon’s plan and finds she knew only part of the truth about her mother, as Jedi Knight Vernestra Rwoh’s hyperspace visions return.",
+  "source": "https://starwars.com/news/spoiler-talk-justina-ireland-the-high-republic-out-of-the-shadows",
+  "basis": "Audit-35, second round (spoiler): Reveals that Syl's mother, believed dead, is alive and building the Gravity's Heart (confirmed by the starwars.com 'spoiler talk' interview). Berenge sector not verified."
+ },
+ {
+  "id": "c-tarkin",
+  "newSyn": "A taut character study of Governor Wilhuff Tarkin as he hunts elusive insurgents with Vader and rises through the Imperial ranks. James Luceno fills in the Death Star’s architect.",
+  "source": "https://www.penguinrandomhouse.com/books/7871/tarkin-star-wars-by-james-luceno",
+  "basis": "Audit-35, second round (wrong): Minor: calls him Grand Moff, but the publisher copy has him as Governor during this story and youtini says he has yet to rise through the ranks."
+ },
+ {
+  "id": "c-aftermath-empires-end",
+  "newSyn": "The fight between the New Republic and the remnants of the Empire comes to Jakku, with Sloane and Rax both in play. The last book of Chuck Wendig’s Aftermath trilogy.",
+  "source": "https://en.wikipedia.org/wiki/Aftermath_(Star_Wars_novel)",
+  "basis": "Audit-35, second round (spoiler): 'sealing the New Republic's victory — and seeding the First Order' is the ending."
+ },
+ {
+  "id": "c-hr-adventures",
+  "newSyn": "Young Padawans and a band of misfits face the Nihil crisis from the frontier in an all-ages High Republic comic line, begun at IDW and continued at Dark Horse.",
+  "source": "https://www.starwars.com/news/star-wars-the-high-republic-adventures-interview",
+  "basis": "Audit-35, second round (wrong): Calls the line IDW's, but the run continued at Dark Horse (our own note says so)"
+ },
+ {
+  "id": "c-rots",
+  "newSyn": "As the Clone Wars near their climax, Anakin is torn between the Jedi and Chancellor Palpatine while fear for Padmé consumes him. The tragic hinge of the saga.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith",
+  "basis": "Audit-35, second round (spoiler): Tells the outcome: Anakin becomes Vader (also 'The Clone Wars end, Order 66 falls'). Saga common knowledge, so may be deliberate"
+ },
+ {
+  "id": "c-solo",
+  "newSyn": "A young Han Solo escapes Corellia, falls in with a crew of thieves, and meets Chewbacca and Lando on the way to a dangerous heist. The scoundrel’s canon origin.",
+  "source": "https://en.wikipedia.org/wiki/Solo:_A_Star_Wars_Story",
+  "basis": "Audit-35, second round (spoiler): 'wins the Millennium Falcon' is how the film ends"
+ },
+ {
+  "id": "c-rogue-one",
+  "newSyn": "A ragtag band of rebels goes after the plans for the Death Star, the mission that leads straight into A New Hope. The grittiest of the canon films.",
+  "source": "https://en.wikipedia.org/wiki/Rogue_One",
+  "basis": "Audit-35, second round (spoiler): 'in a sacrifice' gives away that the team dies"
+ },
+ {
+  "id": "c-vader-down",
+  "newSyn": "Luke rams Vader’s TIE and strands him alone on Vrogas Vas. The Alliance seizes its chance and throws troops at one man, while others close in on the planet with aims of their own.",
+  "source": "https://marvel.com/articles/comics/star-wars-spotlight-vader-down",
+  "basis": "Audit-35, second round (spoiler): Last sentence gives the outcome of the assault on Vader ('it is not enough')."
+ },
+ {
+  "id": "c-rotj",
+  "newSyn": "Luke and his friends set out to free Han, then the Rebels strike at a second Death Star while Luke faces Vader and the Emperor. The original trilogy’s close.",
+  "source": "https://en.wikipedia.org/wiki/Return_of_the_Jedi",
+  "basis": "Audit-35, second round (spoiler): States both endings: the station destroyed and Vader redeemed."
+ },
+ {
+  "id": "secrets",
+  "newSyn": "Archivist Varner Hilts braves a forbidden temple holding the wreck of Korsin’s ship, hoping a last secret left there can answer the turmoil gripping the Lost Tribe.",
+  "source": "https://www.theforce.net/books/reviews/r_losttribesecrets.asp",
+  "basis": "Audit-35, second round (spoiler): Gives the ending: civil war ended and Hilts elected Grand Lord (review neither confirms nor contradicts these)"
+ },
+ {
+  "id": "the-dark-rival",
+  "newSyn": "Xanatos, Qui-Gon’s former apprentice, comes back for revenge on Bandomeer, where a mining dispute turns dangerous and Obi-Wan is abducted to work on an offshore platform.",
+  "source": "https://www.theforce.net/books/reviews/r_ja-thedarkrival.asp",
+  "basis": "Audit-35, second round (spoiler): Gives the outcome: bombs foiled, escape, Obi-Wan taken as apprentice"
+ },
+ {
+  "id": "the-mark-of-the-crown",
+  "newSyn": "Qui-Gon and Obi-Wan go to Gala to watch over elections ordered by a dying queen, whose son opposes the change, and Obi-Wan uncovers signs of a plot against her.",
+  "source": "https://www.theforce.net/books/reviews/r_ja-themarkofthecrown.asp",
+  "basis": "Audit-35, second round (spoiler): Reveals the twist that the hill-country exile is the true heir. The review does not mention a poisoning (silent, not contradicted)"
+ },
+ {
+  "id": "the-defenders-of-the-dead",
+  "newSyn": "Sent to free the captive Jedi Tahl on war-torn Melida/Daan, Qui-Gon and Obi-Wan shelter with the Young, orphans of both sides, and Obi-Wan is drawn into their cause.",
+  "source": "https://www.theforce.net/books/reviews/r_ja-dod.asp",
+  "basis": "Audit-35, second round (spoiler): Gives the closing choice: Obi-Wan surrenders his lightsaber to stay"
+ },
+ {
+  "id": "the-uncertain-path",
+  "newSyn": "Having left the Jedi to fight alongside the Young on Melida/Daan, Obi-Wan finds the peace hard to build, while Qui-Gon hunts a vandal and thief at the Temple on Coruscant.",
+  "source": "https://www.theforce.net/books/reviews/r_ja-uncertainpath.asp",
+  "basis": "Audit-35, second round (spoiler): Narrates the whole book to its end, including Cerasi's death and the end of the war. Review page gives only the setup"
+ },
+ {
+  "id": "the-shattered-peace",
+  "newSyn": "On Rutan and Senali, old enemies who exchange heirs to keep the peace, Prince Leed refuses to return home and his father threatens war, so Qui-Gon and Obi-Wan step in.",
+  "source": "https://www.theforce.net/books/reviews/r_ja-peace.asp",
+  "basis": "Audit-35, second round (spoiler): Reveals the twist of the brother's plot for the throne. Review mentions betrayals but does not name the plotter"
+ },
+ {
+  "id": "the-deadly-hunter",
+  "newSyn": "On Coruscant, Qui-Gon’s old friend Didi says a female bounty hunter is trying to kill him, and the trail leads the Jedi toward a Senator and the Trade Federation.",
+  "source": "https://www.theforce.net/books/reviews/r_ja-evil-experiment.asp",
+  "basis": "Audit-35, second round (spoiler): Qui-Gon's capture is the closing cliffhanger (next book opens with him held prisoner)"
+ },
+ {
+  "id": "the-ties-that-bind",
+  "newSyn": "Tahl returns in secret to strife-torn New Apsolon to protect twins she once guarded; when she is overdue, Qui-Gon rushes after her and faces what she means to him.",
+  "source": "https://www.theforce.net/books/reviews/r_ja-ties.asp",
+  "basis": "Audit-35, second round (spoiler): Reveals that the security chief's kidnapping was staged (page is silent on this)"
+ },
+ {
+  "id": "the-death-of-hope",
+  "newSyn": "On New Apsolon, the search for Tahl, the Jedi Qui-Gon has come to love, pits him and Obi-Wan against Balog and the Absolutes and tests Qui-Gon’s calm.",
+  "source": "https://theforce.net/books/story/Jedi_Apprentice_15_The_Death_of_Hope_72609.asp",
+  "basis": "Audit-35, second round (spoiler): Gives away Tahl's death and Qui-Gon's turn to revenge. No plot text reached to check the facts (news post has no plot; review redirects)"
+ },
+ {
+  "id": "the-threat-within",
+  "newSyn": "In the series finale, Vorzyd 4 blames rival Vorzyd 5 for sabotage, but Obi-Wan traces pranks to a youth gang called the Freelies as tensions turn dangerous.",
+  "source": "https://www.theforce.net/books/reviews/r_ja-18.asp",
+  "basis": "Audit-35, second round (spoiler): Gives the resolution: the crisis is steered to reform. Page says Vorzyd 4/5 and Freelies, which matches"
+ },
+ {
+  "id": "deceptions",
+  "newSyn": "Bruck’s family charges Obi-Wan over the boy’s death. Twelve years later, he and Anakin investigate a colony of space nomads and find that its leader is Bruck’s brother Kad.",
+  "source": "https://www.theforce.net/books/reviews/r_ja-deceptions.asp",
+  "basis": "Audit-35, second round (spoiler): Gives the outcome of the inquiry into Bruck's death (cleared). Page calls the later group a colony of space nomads and says 'twelve years later'; BioCruiser and surname Chun are not on it. 'Twelve years later' also sits oddly with our end year 29 BBY (15 years after 44)"
+ },
+ {
+  "id": "secrets-of-the-jedi",
+  "newSyn": "Jedi guard a boy and his family from an assassination plot, in linked stories of the forbidden attachments of Qui-Gon and Tahl, Obi-Wan and Siri, and Anakin and Padmé.",
+  "source": "https://youtini.com/media/secrets-of-the-jedi",
+  "basis": "Audit-35, second round (spoiler): Says how the Obi-Wan/Siri love ends (renounced). youtini dates the book 20 BBY, the list page 39-22 BBY"
+ },
+ {
+  "id": "clone-wars-gambit-siege",
+  "newSyn": "The sequel to Stealth: Anakin and Obi-Wan are still trying to stop a Separatist scientist from completing a devastating bioweapon, in the close of the two-part story.",
+  "source": "https://youtini.com/media/clone-wars-gambit-siege",
+  "basis": "Audit-35, second round (spoiler): Gives the whole ending: Fhernan's death and the fleet breaking through. youtini dates it 22 BBY against our 21"
+ },
+ {
+  "id": "master-of-deception",
+  "newSyn": "Double agent Ferus Olin, under the Emperor’s orders, hunts a secret on peaceful Alderaan that matters to the Jedi’s future, a search that sets him against Darth Vader.",
+  "source": "https://penguinrandomhouse.com/books/809322/star-wars-the-last-of-the-jedi-master-of-deception-by-jude-watson",
+  "basis": "Audit-35, second round (spoiler): Reveals that Ferus learns Vader is Anakin Skywalker. Publisher blurb is silent on this and on Leia (timing within the book not confirmed)"
+ },
+ {
+  "id": "shadow-games",
+  "newSyn": "Broke smuggler Dash Rendar signs on as bodyguard to pop star Javul Charn, whose tour is stalked by murder and Black Sun, with Han Solo joining for the ride.",
+  "source": "https://www.theforce.net/books/reviews/r_shadowgames.asp",
+  "basis": "Audit-35, second round (spoiler): Reveals what Dash learns: the tour covers Rebel courier runs for Bail Organa. Review is silent on this and on the assassin Edge"
+ },
+ {
+  "id": "eaten-alive",
+  "newSyn": "Stranded on D’vouran with their guardian Hoole, Tash and Zak Arranda find the Enzeen all smiles and welcome, yet people on the planet keep vanishing without a trace.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/GalaxyOfFear",
+  "basis": "Audit-35, second round (spoiler): Tells how the Arrandas escape (Falcon rescue at the end)."
+ },
+ {
+  "id": "planet-plague",
+  "newSyn": "On Gobindi, Tash suspects an Imperial plot to spread a deadly virus, and as a brown bump grows on her own arm she begins to wonder whether Uncle Hoole is working for the Empire.",
+  "source": "https://jedi-bibliothek.de/datenbank/ausgabe/planet-plague-9780553484526",
+  "basis": "Audit-35, second round (spoiler): Reveals the hidden villain (a Shi'ido running the hospital). 'Zak's hospital' not confirmed: the blurb has Tash as the infected one; no page mentions a hospital."
+ },
+ {
+  "id": "the-nightmare-machine",
+  "newSyn": "At Hologram Fun World, Zak and Tash try the Nightmare Machine, which reads visitors’ minds and turns their worst fears into holograms, and daytime fun becomes night-time terror.",
+  "source": "https://jedi-bibliothek.de/?p=105706",
+  "basis": "Audit-35, second round (spoiler): Gives the way out (dying inside the machine), which reads as the climax. The fetched blurb stops at the premise, so that solution is not confirmed either."
+ },
+ {
+  "id": "ghost-of-the-jedi",
+  "newSyn": "Fleeing the Imperial scientist Gog, the Arrandas hide on Nespis 8, an abandoned station whose great Jedi library is said to be cursed and haunted, and something worse than a ghost waits.",
+  "source": "https://jedi-bibliothek.de/?p=105614",
+  "basis": "Audit-35, second round (spoiler): Reveals the twist that the mentor Forceflow is Gog. No fetched page confirms that identity."
+ },
+ {
+  "id": "army-of-terror",
+  "newSyn": "On Kiva, digging into Project Starscream, Tash and Zak meet a spectral army and rescue a baby called Eppon from an abandoned laboratory. Luke, Leia and Han turn up as well.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/GalaxyOfFear",
+  "basis": "Audit-35, second round (spoiler): Reveals that the infant Eppon is Gog's weapon, a twist found during the story."
+ },
+ {
+  "id": "the-swarm",
+  "newSyn": "On S’krrr, Zak accidentally kills a batlike shreev, and ravenous beetles are soon overrunning the gardens. A young officer named Thrawn is there too.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/GalaxyOfFear",
+  "basis": "Audit-35, second round (wrong): We say Zak's mistake unleashes the plague. TVTropes says the gardener Vroon killed the beetles' predators; the publisher blurb (jedipedia) only shows Zak killing a shreev and asks if something sinister is behind it."
+ },
+ {
+  "id": "hostage",
+  "newSyn": "X-7, the assassin who has wormed his way into the Rebels’ and Leia’s trust, still needs one secret from her, and her return home looks like his chance to get it.",
+  "source": "https://youtini.com/media/rebel-force-2-hostage",
+  "basis": "Audit-35, second round (spoiler): 'learns that Luke destroyed the Death Star' is the answer to the hunt the arc is about. The drugging is not confirmed by the page."
+ },
+ {
+  "id": "spore",
+  "newSyn": "At a mining colony in an asteroid belt, Tash and Zak run into Spore, an ancient life-form freed from its tomb that takes over living bodies. The Dark Jedi Jerec is drawn to it too.",
+  "source": "https://jedi-bibliothek.de/datenbank/ausgabe/spore-9780553486391",
+  "basis": "Audit-35, second round (spoiler): 'which escapes his control instead' gives the outcome."
+ },
+ {
+  "id": "the-hunger",
+  "newSyn": "Boba Fett wrecks the Arrandas’ ship and strands them on a swamp planet, among the Children, a tribe descended from a lost expedition with a gruesome way of staying fed.",
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/GalaxyOfFear",
+  "basis": "Audit-35, second round (spoiler): Narrates the ending: the flight 'reaches its end' and Yoda gets the fugitives off-world."
+ },
+ {
+  "id": "esb-novelization",
+  "newSyn": "Donald F. Glut’s adaptation of the saga’s darkest chapter: the Empire strikes at Hoth, Luke seeks out Yoda, and Han and Leia run for their lives toward Cloud City.",
+  "source": "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+  "basis": "Audit-35, second round (spoiler): Our own text states the film's big reveal (Vader is Luke's father). No page fetched; judged from the synopsis. Keep if the film's twist is treated as common knowledge."
+ },
+ {
+  "id": "zorba-the-hutt-s-revenge",
+  "newSyn": "Zorba the Hutt, Jabba’s father, arrives at Cloud City to claim what was his son’s, and cheats Lando out of the city in a game of sabacc with cards only a Hutt can read.",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Prince_series",
+  "basis": "Audit-35, second round (spoiler): Narrates the ending: Trioculus frozen in carbonite. A 'forced trade' is not in the series summary."
+ },
+ {
+  "id": "queen-of-the-empire",
+  "newSyn": "Han proposes to Leia and they plan to elope to Hologram Fun World, but Trioculus is still alive and Zorba’s spy has word of her, putting the wedding in danger.",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Prince_series",
+  "basis": "Audit-35, second round (wrong): We say Han proposes at Hologram Fun World. The series summary has him propose after a hurricane on Chad, with a plan to elope to Hologram Fun World. The synopsis also gives away Trioculus's death."
+ },
+ {
+  "id": "prophets-of-the-dark-side",
+  "newSyn": "Kadann, Supreme Prophet of the Dark Side, works to make his own prophecies come true, and uses false word from Triclops to lure Ken into giving away the Lost City.",
+  "source": "https://en.wikipedia.org/wiki/Jedi_Prince_series",
+  "basis": "Audit-35, second round (spoiler): Gives the closing reveal (Ken's parentage) and Kadann's fate."
+ },
+ {
+  "id": "anakin-s-quest",
+  "newSyn": "Drawn by dreams of a secret cave, Anakin wins Luke’s leave to seek it on Dagobah with Tahiri, Artoo and Ikrit, and the swamps prove more dangerous than any of them expected.",
+  "source": "https://jedi-bibliothek.de/?p=105758",
+  "basis": "Audit-35, second round (spoiler): Says what is in the cave; the blurb deliberately leaves that open."
+ },
+ {
+  "id": "lightsabers",
+  "newSyn": "With new Dark Jedi training at the Shadow Academy, Luke’s students are at last ready to build their own lightsabers, and learn that a careless bond with the blade has a price.",
+  "source": "https://jedi-bibliothek.de/?p=105658",
+  "basis": "Audit-35, second round (spoiler): Gives the climax: Tenel Ka loses her arm, and what follows."
+ },
+ {
+  "id": "darkest-knight",
+  "newSyn": "While Jacen and Jaina back Lowbacca’s sister through a perilous Wookiee rite on Kashyyyk, Zekk is sent to raid Thikkiiana, where success would make him the Darkest Knight.",
+  "source": "https://jedi-bibliothek.de/?p=105666",
+  "basis": "Audit-35, second round (wrong): We say Zekk claims the Darkest Knight title in a duel and then leads the raid. The blurb says success in the Thikkiiana raid would earn him that title. The Vilas duel is not mentioned."
+ },
+ {
+  "id": "jedi-under-siege",
+  "newSyn": "The Second Imperium’s Shadow Academy descends on Yavin 4, and Luke’s students must defend their academy against Brakiss, Tamith Kai and their old friend Zekk.",
+  "source": "https://starwars.archivum.wiki/article/Young_Jedi_Knights:_Jedi_Under_Siege",
+  "basis": "Audit-35, second round (spoiler): Gives the outcome: Luke-Brakiss duel, Zekk turning back, Shadow Academy self-destruct."
+ },
+ {
+  "id": "crisis-at-crystal-reef",
+  "newSyn": "Black Sun’s Czethros is moving on the Kessel spice operation, and Jacen, Jaina and their friends set out to stop him while Anja Gallandro struggles with her andris addiction.",
+  "source": "https://reactormag.com/looking-for-spice-in-all-the-wrong-places-star-wars-young-jedi-knights-crisis-at-crystal-reef/",
+  "basis": "Audit-35, second round (spoiler): Gives the villain's fate and Anja's cure."
+ },
+ {
+  "id": "episode-iii-revenge-of-the-sith",
+  "newSyn": "As the Clone Wars near their climax, Anakin Skywalker fears for Padmé and is drawn toward the dark side. The tragic hinge the whole saga turns on.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_prequel_trilogy",
+  "basis": "Audit-35, second round (spoiler): States the outcome: Order 66, Anakin becomes Vader, Republic becomes Empire."
+ },
+ {
+  "id": "delusions-of-grandeur",
+  "newSyn": "Zekk’s bounty-hunting career lands him a job for a secretive employer, while Jacen, Jaina and their friends keep searching for Raynar’s missing father, Bornan Thul.",
+  "source": "https://reactormag.com/is-anyone-excited-to-see-dengar-star-wars-young-jedi-knights-delusions-of-grandeur/",
+  "basis": "Audit-35, second round (spoiler): Gives away the twist: the mysterious employer is Bornan Thul (revealed late in the book)."
+ },
+ {
+  "id": "purge-comic",
+  "newSyn": "In Ostrander and Wheatley’s opening one-shot, Jedi who survived Order 66 gather on Kessel, where Shadday Potkin’s rumour of Obi-Wan is meant to lure Darth Vader into a trap.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Purge",
+  "basis": "Audit-35, second round (spoiler): States the ending: all eight Jedi die in the trap."
+ },
+ {
+  "id": "dark-tide-ii-ruin",
+  "newSyn": "As the Yuuzhan Vong push through the Outer Rim, Luke struggles to hold the Jedi together while Jacen Solo and Corran Horn scout occupied Garqi for a secret that could weaken the invaders.",
+  "source": "https://www.penguinrandomhouse.com/books/171503/ruin-star-wars-legends-by-michael-a-stackpole/9780345467423",
+  "basis": "Audit-35, second round (spoiler): Gives the ending: the defence of Ithor fails catastrophically. The page read is silent on Ithor."
+ },
+ {
+  "id": "agents-of-chaos-i-hero-s-trial",
+  "newSyn": "Still grieving for Chewbacca, Han Solo reconnects with his old mentor Roa and follows the Peace Brigade’s trail, while the Yuuzhan Vong send the priestess Elan to infiltrate the Jedi.",
+  "source": "https://en.wikipedia.org/wiki/The_New_Jedi_Order",
+  "basis": "Audit-35, second round (wrong): Han's grief is for Chewbacca, and he does not chase a Yuuzhan Vong agent who engineered that death; he follows a lead to Reck Desh of the Peace Brigade."
+ },
+ {
+  "id": "apocalypse",
+  "newSyn": "The Jedi face both the resurgent Sith and the ancient dark power Abeloth as the Fate of the Jedi series reaches its final reckoning.",
+  "source": "https://en.wikipedia.org/wiki/Fate_of_the_Jedi",
+  "basis": "Audit-35, second round (wrong): 'The last great Legends novel' is contradicted: Apocalypse came out April 2012, Denning's Crucible in July 2013. Plot half of the synopsis not checked."
+ },
+ {
+  "id": "the-fall-of-the-sith-empire",
+  "newSyn": "The Sith lord Naga Sadow turns his ambitions on the Republic, and Jori Daragon is caught at the centre of a war that pits the old Sith Empire against an unprepared galaxy.",
+  "source": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)",
+  "basis": "Audit-35, second round (spoiler): Gives the ending (the Sith Empire collapses, remnants survive). Judged from our own wording; the page read does not narrate the outcome."
+ },
+ {
+  "id": "trouble-on-cloud-city",
+  "newSyn": "Lando offers the young Jedi a holiday at his new Cloud City amusement park, where his partner’s death raises questions and Anja Gallandro is pursuing a plan of her own.",
+  "source": "https://ossus.pl/biblioteka/Young_Jedi_Knights:_Trouble_on_Cloud_City",
+  "basis": "Audit-35, second round (spoiler): Reveals the mystery's solution (the suicide was a Black Sun murder). Judged from our own wording; the page has only the blurb."
+ },
+ {
+  "id": "obsession",
+  "newSyn": "Certain Asajj Ventress survived, Obi-Wan pulls Anakin into an unsanctioned hunt for her that strains the bond between them. Dark Horse’s last Clone Wars arc.",
+  "source": "https://www.darkhorse.com/comics/10-641/star-wars-obsession-5-of-5",
+  "basis": "Audit-35, second round (spoiler): Names the closing battle (assault on Boz Pity), which is issue #5 of 5. jedi-bibliothek gives 20-19 BBY against our 19 BBY."
+ },
+ {
+  "id": "dark-forces-soldier-for-the-empire",
+  "newSyn": "Stormtrooper cadet Kyle Katarn learns the Empire hid the truth about his father’s death, and a Rebel request to steal the Death Star plans offers him a chance to strike back.",
+  "source": "https://youtini.com/media/dark-forces-soldier-for-the-empire",
+  "basis": "Audit-35, second round (spoiler): Gives the outcome: Kyle defects and steals the plans. youtini's premise only has the Alliance asking him to (borderline). youtini year 1 BBY against our 0-5 ABY series span."
+ },
+ {
+  "id": "dark-forces-jedi-knight",
+  "newSyn": "Kyle Katarn confronts the Dark Jedi Jerec on Ruusan, where the Valley of the Jedi is at stake, in the closing book of the Dark Forces illustrated trilogy.",
+  "source": "https://youtini.com/media/dark-forces-jedi-knight",
+  "basis": "Audit-35, second round (spoiler): States the final outcome: Kyle defeats Jerec and offers redemption."
+ },
+ {
+  "id": "crimson-empire-ii-council-of-blood",
+  "newSyn": "With the Interim Council’s members being assassinated and Kir Kanos the prime suspect, the last Royal Guardsman is pulled into a struggle over who will rule the Empire.",
+  "source": "https://marvel.com/articles/comics/star-wars-spotlight-crimson-empire-ii",
+  "basis": "Audit-35, second round (spoiler): Borderline: naming Carivus as the man Kanos hunts gives away the climax (Marvel: Kanos arrives to unseat him)."
+ },
+ {
+  "id": "boba-fett-enemy-empire",
+  "newSyn": "Vader hires Fett to find the rogue Colonel Abal Karda and a casket holding the prophetic head of Queen Selestrine, then sets his own assassins on the bounty hunter’s trail.",
+  "source": "https://youtini.com/media/boba-fett-enemy-of-the-empire",
+  "basis": "Audit-35, second round (spoiler): Gives away the final confrontation: Fett and Vader duel on Maryx Minor."
+ },
+ {
+  "id": "battlefront-legends",
+  "newSyn": "The Clone Wars and the Empire that followed, narrated in retrospect by a 501st veteran, from Geonosis and Coruscant to the Tantive IV and the hunt for the Rebel Alliance.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Battlefront_II_(2005_video_game)",
+  "basis": "Audit-35, second round (wrong): Says the campaign runs through Hoth, the Tantive IV and Endor. Page: no Endor campaign mission (only a PSP challenge); the campaign ends at Hoth, after the Tantive IV."
+ },
+ {
+  "id": "radio-dramas",
+  "newSyn": "Brian Daley’s NPR full-cast dramatizations, 13, 10 and 6 parts, restore cut scenes and add new backstory. Anthony Daniels returns as C-3PO; Mark Hamill plays Luke in the first two.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_(radio)",
+  "basis": "Audit-35, second round (wrong): Says Mark Hamill reprised his role across the 13, 10 and 6 parts. Page: Joshua Fardon played Luke in Return of the Jedi."
+ },
+ {
+  "id": "shadows-of-the-empire-game",
+  "newSyn": "Dash Rendar’s side of the Xizor affair: flying snowspeeders at Hoth, hunting Boba Fett and Slave I off Gall, taking on swoop gangs on Tatooine, and going after Xizor on Coruscant.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)",
+  "basis": "Audit-35, second round (spoiler): Gives the finale: Dash blows up Xizor's Skyhook."
+ },
+ {
+  "id": "tales-of-the-jedi-the-saga-of-nomi-sunri",
+  "newSyn": "Bogga the Hutt wants Adegan crystals, and a travelling family with a Jedi Knight among them stands in his way.",
+  "source": "https://youtini.com/",
+  "basis": "Audit-35: reworded, the old text followed a publisher blurb too closely"
+ },
+ {
+  "id": "c-the-high-republic-adventures-echoes-of-f",
+  "newSyn": "Jedi Knight Reath Silas and Padawan Amadeo Azzazzo research the fabled Echo Stones, and come upon the legend of a Sith Lord and his quest to solve an ancient puzzle.",
+  "source": "https://www.starwars.com/",
+  "basis": "Audit-35: no page supported the claim about Marchion Ro"
+ }
+]

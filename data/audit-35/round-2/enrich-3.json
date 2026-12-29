@@ -1,0 +1,541 @@
+[
+ {
+  "id": "darth-maul-2000",
+  "t": "Darth Maul (2000)",
+  "year2": "33 BBY",
+  "year2_words": "Timeline: 33 BBY",
+  "year2_url": "https://youtini.com/media/darth-maul-2000-1",
+  "year_agrees": false,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/darth-maul-2000-1"
+ },
+ {
+  "id": "darth-maul-death-sentence",
+  "t": "Darth Maul: Death Sentence",
+  "year2": "20 BBY",
+  "year2_words": "Timeline: 20 BBY",
+  "year2_url": "https://youtini.com/media/darth-maul-death-sentence",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.darkhorse.com/comics/21-329/star-wars-darth-mauldeath-sentence-3"
+ },
+ {
+  "id": "jedi-the-dark-side",
+  "t": "Jedi: The Dark Side",
+  "year2": "53 BBY",
+  "year2_words": "53 BBY",
+  "year2_url": "https://youtini.com/media/jedi-the-dark-side-1",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Telos IV",
+    "words": "The situation on Telos IV is getting darker",
+    "url": "https://www.darkhorse.com/comics/18-036/star-wars-jedithe-dark-side-4"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.darkhorse.com/comics/18-036/star-wars-jedithe-dark-side-4"
+ },
+ {
+  "id": "qui-gon-and-obi-wan-last-stand-on-ord-ma",
+  "t": "Qui-Gon and Obi-Wan: Last Stand on Ord Mantell",
+  "year2": "37 BBY",
+  "year2_words": "37 years before A New Hope (WebFetch rendering)",
+  "year2_url": "https://en.wikipedia.org/wiki/Qui-Gon_%26_Obi-Wan",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Ord Mantell",
+    "words": "trail leads to Ord Mantell; main story (WebFetch summary)",
+    "url": "https://en.wikipedia.org/wiki/Qui-Gon_%26_Obi-Wan"
+   },
+   {
+    "n": "Coruscant",
+    "words": "guard attempts to assassinate Baroness Omnino on Coruscant (summary)",
+    "url": "https://en.wikipedia.org/wiki/Qui-Gon_%26_Obi-Wan"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Qui-Gon_%26_Obi-Wan"
+ },
+ {
+  "id": "qui-gon-and-obi-wan-the-aurorient-expres",
+  "t": "Qui-Gon and Obi-Wan: The Aurorient Express",
+  "year2": "38 BBY",
+  "year2_words": "38 years before A New Hope (WebFetch rendering)",
+  "year2_url": "https://en.wikipedia.org/wiki/Qui-Gon_%26_Obi-Wan",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [
+   "Yorn Skot"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Qui-Gon_%26_Obi-Wan"
+ },
+ {
+  "id": "jedi-academy-leviathan",
+  "t": "Jedi Academy: Leviathan",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Yavin 4",
+    "words": "Luke trains students; Dorsk 82 arrives, Tionne researches there (summary)",
+    "url": "https://marvel.com/articles/comics/star-wars-spotlight-jedi-academy-leviathan"
+   },
+   {
+    "n": "Corbos",
+    "words": "Kyp and Dorsk 82 find the mining colony wrecked (summary)",
+    "url": "https://marvel.com/articles/comics/star-wars-spotlight-jedi-academy-leviathan"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://marvel.com/articles/comics/star-wars-spotlight-jedi-academy-leviathan"
+ },
+ {
+  "id": "mara-jade-by-the-emperor-s-hand",
+  "t": "Mara Jade: By the Emperor's Hand",
+  "year2": "4 ABY",
+  "year2_words": "Timeline: 4 ABY",
+  "year2_url": "https://youtini.com/media/by-the-emperors-hand",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/by-the-emperors-hand"
+ },
+ {
+  "id": "river-of-chaos",
+  "t": "River of Chaos",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [],
+  "worlds_uncharted": [
+   "M'Haeli"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://theslingsandarrows.com/?p=46931"
+ },
+ {
+  "id": "star-wars-dark-horse-2013",
+  "t": "Star Wars (Dark Horse 2013)",
+  "year2": "0 ABY",
+  "year2_words": "0 ABY",
+  "year2_url": "https://youtini.com/media/starwars-2013-v1",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/starwars-2013-v1"
+ },
+ {
+  "id": "invasion",
+  "t": "Invasion",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Artorias",
+    "words": "the Vong's target; homeworld 'has been ravaged' (guide)",
+    "url": "https://marvel.com/comics/guides/350/star-wars-invasion"
+   },
+   {
+    "n": "Coruscant",
+    "words": "Finn infiltrates it to uncover secrets (summary)",
+    "url": "https://marvel.com/comics/guides/350/star-wars-invasion"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://marvel.com/comics/guides/350/star-wars-invasion"
+ },
+ {
+  "id": "darth-vader-and-the-lost-command",
+  "t": "Darth Vader and the Lost Command",
+  "year2": "19 BBY",
+  "year2_words": "Ära des Aufstiegs des Imperiums (19 VSY)",
+  "year2_url": "https://jedi-bibliothek.de/?p=104504",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/?p=104504"
+ },
+ {
+  "id": "darth-vader-and-the-ghost-prison",
+  "t": "Darth Vader and the Ghost Prison",
+  "year2": "19 BBY",
+  "year2_words": "Ära des Aufstiegs des Imperiums (19 VSY)",
+  "year2_url": "https://jedi-bibliothek.de/?p=104530",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "words": "Gantis's plot targets Palpatine and large parts of Coruscant (summary)",
+    "url": "https://marvel.com/articles/comics/star-wars-spotlight-darth-vader-and-the-ghost-prison"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://marvel.com/articles/comics/star-wars-spotlight-darth-vader-and-the-ghost-prison"
+ },
+ {
+  "id": "darth-vader-and-the-ninth-assassin",
+  "t": "Darth Vader and the Ninth Assassin",
+  "year2": "19–0 BBY",
+  "year2_words": "19 VSY bis 0 VSY",
+  "year2_url": "https://jedi-bibliothek.de/?p=102265",
+  "year_agrees": null,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/?p=102265"
+ },
+ {
+  "id": "darth-vader-and-the-cry-of-shadows",
+  "t": "Darth Vader and the Cry of Shadows",
+  "year2": "17 BBY",
+  "year2_words": "Ära des Aufstiegs des Imperiums (17 VSY)",
+  "year2_url": "https://jedi-bibliothek.de/?p=102315",
+  "year_agrees": false,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/?p=102315"
+ },
+ {
+  "id": "agent-of-the-empire-iron-eclipse",
+  "t": "Agent of the Empire: Iron Eclipse",
+  "year2": "3 BBY",
+  "year2_words": "Timeline: 3 BBY",
+  "year2_url": "https://youtini.com/media/agent-of-the-empire-volume-1",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/agent-of-the-empire-volume-1"
+ },
+ {
+  "id": "agent-of-the-empire-hard-targets",
+  "t": "Agent of the Empire: Hard Targets",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Serenno",
+    "words": "story opens with Cross fighting Boba Fett (summary)",
+    "url": "https://marvel.com/articles/comics/star-wars-spotlight-agent-of-the-empire-hard-targets"
+   },
+   {
+    "n": "Alderaan",
+    "words": "Cross meets Bail Organa there (summary)",
+    "url": "https://marvel.com/articles/comics/star-wars-spotlight-agent-of-the-empire-hard-targets"
+   },
+   {
+    "n": "Coruscant",
+    "words": "Cross receives his next mission (summary)",
+    "url": "https://marvel.com/articles/comics/star-wars-spotlight-agent-of-the-empire-hard-targets"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://marvel.com/articles/comics/star-wars-spotlight-agent-of-the-empire-hard-targets"
+ },
+ {
+  "id": "rebel-heist",
+  "t": "Rebel Heist",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/RebelHeist"
+ },
+ {
+  "id": "the-clone-wars-dark-horse-comic",
+  "t": "The Clone Wars (Dark Horse comic)",
+  "year2": "21 BBY",
+  "year2_words": "Klonkriege (21 VSY)",
+  "year2_url": "https://jedi-bibliothek.de/?p=104407",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [
+   "Kiros (charted only for canon; blurb calls it a city)"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/?p=104407"
+ },
+ {
+  "id": "the-clone-wars-graphic-novellas",
+  "t": "The Clone Wars (graphic novellas)",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": ""
+ },
+ {
+  "id": "x-wing-rogue-leader",
+  "t": "X-Wing: Rogue Leader",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": ""
+ },
+ {
+  "id": "shadows-of-the-empire-evolution",
+  "t": "Shadows of the Empire: Evolution",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": ""
+ },
+ {
+  "id": "blood-ties-a-tale-of-jango-and-boba-fett",
+  "t": "Blood Ties: A Tale of Jango and Boba Fett",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": ""
+ },
+ {
+  "id": "blood-ties-boba-fett-is-dead",
+  "t": "Blood Ties: Boba Fett Is Dead",
+  "year2": "1 BBY",
+  "year2_words": "1 VSY",
+  "year2_url": "https://jedi-bibliothek.de/?p=103457",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/?p=103457"
+ },
+ {
+  "id": "droids-dark-horse-comic",
+  "t": "Droids (Dark Horse comic)",
+  "year2": "6 BBY",
+  "year2_words": "Ära des Aufstiegs des Imperiums (6 VSY)",
+  "year2_url": "https://jedi-bibliothek.de/datenbank/ausgabe/the-kalarba-adventures-1",
+  "year_agrees": false,
+  "worlds": [
+   {
+    "n": "Kalarba",
+    "words": "droids' adventures take place in the Kalarba system (summary of blurb)",
+    "url": "https://jedi-bibliothek.de/datenbank/ausgabe/the-kalarba-adventures-1"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/datenbank/ausgabe/the-kalarba-adventures-1"
+ },
+ {
+  "id": "droids-marvel-comic",
+  "t": "Droids (Marvel comic)",
+  "year2": "15 BBY",
+  "year2_words": "15 BBY (issue #1)",
+  "year2_url": "https://youtini.com/book/star-wars-droids-1-the-destroyer",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [
+   "Dodz"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/book/star-wars-droids-1-the-destroyer"
+ },
+ {
+  "id": "ewoks-marvel-comic",
+  "t": "Ewoks (Marvel comic)",
+  "year2": "3 ABY",
+  "year2_words": "3 ABY (issue #1)",
+  "year2_url": "https://youtini.com/book/ewoks-01-the-rainbow-bridge",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/book/ewoks-01-the-rainbow-bridge"
+ },
+ {
+  "id": "star-wars-newspaper-strip",
+  "t": "Star Wars (newspaper strip)",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "words": "Squills infect Jawas; Luke fights Tusken Raiders and stormtroopers (WebFetch summary)",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_(comic_strip)"
+   },
+   {
+    "n": "Kashyyyk",
+    "words": "Chewbacca calms sentient plants collecting roots for Life Day (WebFetch summary)",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_(comic_strip)"
+   },
+   {
+    "n": "Kessel",
+    "words": "a scientist's weather-changing ship is seized by the Empire (WebFetch summary)",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_(comic_strip)"
+   },
+   {
+    "n": "Ord Mantell",
+    "words": "Skorr captures Leia and Han surrenders (WebFetch summary)",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_(comic_strip)"
+   },
+   {
+    "n": "Yavin 4",
+    "words": "Rebel base attacked and later evacuated (WebFetch summary)",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_(comic_strip)"
+   },
+   {
+    "n": "Hoth",
+    "words": "used as a hiding place (WebFetch summary)",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_(comic_strip)"
+   }
+  ],
+  "worlds_uncharted": [
+   "Constancia"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars_(comic_strip)"
+ },
+ {
+  "id": "general-grievous-comic",
+  "t": "General Grievous (comic)",
+  "year2": "20 BBY",
+  "year2_words": "20 VSY",
+  "year2_url": "https://jedi-bibliothek.de/?p=104228",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [
+   "Vandos",
+   "Gentes"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/?p=104228"
+ },
+ {
+  "id": "starfighter-crossbones",
+  "t": "Starfighter: Crossbones",
+  "year2": "24 BBY",
+  "year2_words": "Ära des Aufstiegs des Imperiums (24 VSY)",
+  "year2_url": "https://jedi-bibliothek.de/?p=103417",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Rodia",
+    "words": "Nym takes the job there and must first lead a Rodian tribe in a clan war (summary; Marvel article treats the clan war as backstory)",
+    "url": "https://jedi-bibliothek.de/?p=103417"
+   }
+  ],
+  "worlds_uncharted": [
+   "Maramere"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "Not an error, but a year note: jedi-bibliothek (24 VSY, eight years after Naboo) and the list give 24 BBY; Marvel's article says six years after The Phantom Menace (26 BBY)",
+  "url": "https://jedi-bibliothek.de/?p=103417"
+ },
+ {
+  "id": "jedi-quest-comic",
+  "t": "Jedi Quest (comic)",
+  "year2": "28 BBY",
+  "year2_words": "28 BBY",
+  "year2_url": "https://youtini.com/media/jedi-quest-1",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/jedi-quest-1"
+ }
+]

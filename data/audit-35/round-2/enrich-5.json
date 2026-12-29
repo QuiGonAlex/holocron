@@ -1,0 +1,543 @@
+[
+ {
+  "id": "tales-from-mos-eisley",
+  "t": "Tales from Mos Eisley",
+  "year2": "3 ABY",
+  "year2_words": "set at 3 ABY (tool paraphrase)",
+  "year2_url": "https://youtini.com/media/tales-from-mos-eisley",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/tales-from-mos-eisley",
+  "note": "Same page as an earlier source. It names no planets or plot; names Bret Blevins as artist. Story titles: Light Duty, Mostly Automatic, Heggs' Tale."
+ },
+ {
+  "id": "battle-of-the-bounty-hunters",
+  "t": "Battle of the Bounty Hunters",
+  "year2": "3 ABY",
+  "year2_words": "Ära der Rebellion (3 NSY)",
+  "year2_url": "https://jedi-bibliothek.de/datenbank/ausgabe/battle-of-the-bounty-hunters-9781569711293",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "words": "Tatooine, home of Jabba the Hutt (Fett is bound there with Solo)",
+    "url": "https://jedi-bibliothek.de/datenbank/ausgabe/battle-of-the-bounty-hunters-9781569711293"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/datenbank/ausgabe/battle-of-the-bounty-hunters-9781569711293",
+  "note": "World is the destination of the delivery; page also says hyperspace. Confirm it is a setting."
+ },
+ {
+  "id": "the-jabba-tape",
+  "t": "The Jabba Tape",
+  "year2": "4 ABY",
+  "year2_words": "c. 4 ABY",
+  "year2_url": "https://starwars.archivum.wiki/article/the_jabba_tape",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "words": "greedy Hutt relatives descend on Tatooine",
+    "url": "https://www.darkhorse.com/comics/97-342/star-wars-jabba-the-hutt-the-jabba-tape/"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.darkhorse.com/comics/97-342/star-wars-jabba-the-hutt-the-jabba-tape/"
+ },
+ {
+  "id": "shadow-stalker",
+  "t": "Shadow Stalker",
+  "year2": "0 ABY",
+  "year2_words": "0 NSY",
+  "year2_url": "https://www.jedipedia.net/wiki/Shadow_Stalker",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Corulag",
+    "words": "Jixton sent to eliminate Governor Torlock; most action there (paraphrase)",
+    "url": "https://www.jedipedia.net/wiki/Shadow_Stalker"
+   },
+   {
+    "n": "Coruscant",
+    "words": "Jixton breaks into Vader's fortress there",
+    "url": "https://www.jedipedia.net/wiki/Shadow_Stalker"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.jedipedia.net/wiki/Shadow_Stalker",
+  "note": "Page summary does not mention the governor planning to defect. It gives first publication as 19 Nov 1997 in Galaxy Magazine; input has Jan-Nov 1997 serial."
+ },
+ {
+  "id": "a-valentine-story",
+  "t": "A Valentine Story",
+  "year2": "3 ABY",
+  "year2_words": "3 NSY",
+  "year2_url": "https://jedi-bibliothek.de/?p=104199",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Hoth",
+    "words": "the frozen wastelands of Hoth",
+    "url": "https://jedi-bibliothek.de/?p=104199"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/?p=104199",
+  "note": "Same page as an earlier source."
+ },
+ {
+  "id": "the-bounty-hunters-kenix-kil",
+  "t": "The Bounty Hunters: Kenix Kil",
+  "year2": "11 ABY",
+  "year2_words": "Ära der Neuen Republik (11 NSY)",
+  "year2_url": "https://jedi-bibliothek.de/?p=103426",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://jedi-bibliothek.de/?p=103426",
+  "note": "Same page as an earlier source; names no worlds."
+ },
+ {
+  "id": "into-the-void",
+  "t": "Into the Void",
+  "year2": "25,793 BBY",
+  "year2_words": "ca. 25793 VSY",
+  "year2_url": "https://www.jedipedia.net/wiki/Into_the_Void",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Tython",
+    "words": "Set on the primordial world of Tython",
+    "url": "https://starwars.archivum.wiki/article/Dawn_of_the_Jedi:_Into_the_Void"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://starwars.archivum.wiki/article/Dawn_of_the_Jedi:_Into_the_Void",
+  "note": "CONFLICT: https://starwarsbooks.info/legends-bby-aby-timeline/ gives '3,954 BBY – 3,950 BBY'."
+ },
+ {
+  "id": "maul-lockdown",
+  "t": "Maul: Lockdown",
+  "year2": "33 BBY",
+  "year2_words": "33 BBY",
+  "year2_url": "https://starwars.archivum.wiki/article/Maul:_Lockdown",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [
+   "Cog Hive Seven"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://starwars.archivum.wiki/article/Maul:_Lockdown",
+  "note": "CONFLICT: https://starwarsbooks.info/legends-bby-aby-timeline/ gives '32 BBY'."
+ },
+ {
+  "id": "the-last-jedi-coruscant-nights",
+  "t": "The Last Jedi (Coruscant Nights)",
+  "year2": "10 BBY",
+  "year2_words": "10 BBY",
+  "year2_url": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "year_agrees": false,
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "words": "fled to the depths of Coruscant",
+    "url": "https://youtini.com/media/the-last-jedi"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://youtini.com/media/the-last-jedi",
+  "note": "CONFLICT: Wikipedia and youtini 18 BBY; starwarsbooks.info 10 BBY."
+ },
+ {
+  "id": "the-clone-wars-novelization",
+  "t": "The Clone Wars (novelization)",
+  "year2": "22 BBY",
+  "year2_words": "22 BBY",
+  "year2_url": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Teth",
+    "words": "the Battle of Teth takes place (paraphrase)",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(novel)"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(novel)"
+ },
+ {
+  "id": "galaxies-the-ruins-of-dantooine",
+  "t": "Galaxies: The Ruins of Dantooine",
+  "year2": "1 ABY",
+  "year2_words": "1 ABY",
+  "year2_url": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Dantooine",
+    "words": "Holocron is hidden in the Jedi ruins of Dantooine",
+    "url": "https://starwars.archivum.wiki/article/Star_Wars_Galaxies:_The_Ruins_of_Dantooine"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://starwars.archivum.wiki/article/Star_Wars_Galaxies:_The_Ruins_of_Dantooine"
+ },
+ {
+  "id": "winner-lose-all",
+  "t": "Winner Lose All",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.jedipedia.net/wiki/Winner_Lose_All",
+  "note": "Page gives no in-universe year and no planets."
+ },
+ {
+  "id": "boba-fett-a-practical-man",
+  "t": "Boba Fett: A Practical Man",
+  "year2": "25 ABY",
+  "year2_words": "[25 NSY]",
+  "year2_url": "https://www.jedipedia.net/wiki/A_Practical_Man",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Mandalore",
+    "words": "Mandalore (Keldabe) listed among locations",
+    "url": "https://www.jedipedia.net/wiki/A_Practical_Man"
+   }
+  ],
+  "worlds_uncharted": [
+   "Neu-Holgha (German name), Shirb system"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.jedipedia.net/wiki/A_Practical_Man",
+  "note": "Page also lists Nar Shaddaa, Helska 4, Birgis without saying what happens there; not added. Release August 2006."
+ },
+ {
+  "id": "fool-s-bargain",
+  "t": "Fool's Bargain",
+  "year2": "22 ABY",
+  "year2_words": "22 NSY",
+  "year2_url": "https://www.jedipedia.net/wiki/Fool%27s_Bargain",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [
+   "Kariek"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.jedipedia.net/wiki/Fool%27s_Bargain"
+ },
+ {
+  "id": "a-forest-apart",
+  "t": "A Forest Apart",
+  "year2": "8 ABY",
+  "year2_words": "8 NSY",
+  "year2_url": "https://www.jedipedia.net/wiki/A_Forest_Apart",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "words": "Auf Coruscant wird Chewbacca von seiner Frau Malla",
+    "url": "https://www.jedipedia.net/wiki/A_Forest_Apart"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.jedipedia.net/wiki/A_Forest_Apart"
+ },
+ {
+  "id": "recovery",
+  "t": "Recovery",
+  "year2": "26 ABY",
+  "year2_words": "26 NSY",
+  "year2_url": "https://www.jedipedia.net/wiki/Recovery",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Corellia",
+    "words": "story mainly takes place in Coronet (paraphrase)",
+    "url": "https://www.jedipedia.net/wiki/Recovery"
+   },
+   {
+    "n": "Coruscant",
+    "words": "Leia presents evidence against Senator Viqi Shesh",
+    "url": "https://www.jedipedia.net/wiki/Recovery"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.jedipedia.net/wiki/Recovery",
+  "note": "Syn partly unchecked: page says Leia was wounded at Duro, recovers on Corellia while assassins hunt her, later goes to Coruscant. It does not mention torture or planets turning them away."
+ },
+ {
+  "id": "ylesia",
+  "t": "Ylesia",
+  "year2": "28 ABY",
+  "year2_words": "28 NSY",
+  "year2_url": "https://www.jedipedia.net/wiki/Ylesia_(Roman)",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Ylesia",
+    "words": "main setting, Peace Brigade headquarters and Peace City (paraphrase)",
+    "url": "https://www.jedipedia.net/wiki/Ylesia_(Roman)"
+   },
+   {
+    "n": "Kashyyyk",
+    "words": "Republic fleet stationed there before the attack (paraphrase)",
+    "url": "https://www.jedipedia.net/wiki/Ylesia_(Roman)"
+   },
+   {
+    "n": "Coruscant",
+    "words": "as Yuuzhan'tar, where Sal-Solo negotiates (paraphrase)",
+    "url": "https://www.jedipedia.net/wiki/Ylesia_(Roman)"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.jedipedia.net/wiki/Ylesia_(Roman)",
+  "note": "Syn partly unchecked: the Kyp Durron / Jacen Solo plan is not in the summary; the raid and Sal-Solo's capture are."
+ },
+ {
+  "id": "the-hive",
+  "t": "The Hive",
+  "year2": "22 BBY",
+  "year2_words": "22 VSY",
+  "year2_url": "https://www.jedipedia.net/wiki/The_Hive",
+  "year_agrees": true,
+  "worlds": [
+   {
+    "n": "Ord Cestus",
+    "words": "the Outer Rim planet Ord Cestus",
+    "url": "https://www.jedipedia.net/wiki/The_Hive"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.jedipedia.net/wiki/The_Hive",
+  "note": "Release 18 May 2004 per page."
+ },
+ {
+  "id": "breakout-squad",
+  "t": "Breakout Squad",
+  "year2": "22 BBY",
+  "year2_words": "22 BBY",
+  "year2_url": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.theforce.net/books/reviews/r_secretmiss-1.asp",
+  "note": "Review names no planets (Wild Space, a Trade Federation planet). Same page as an earlier source."
+ },
+ {
+  "id": "curse-of-the-black-hole-pirates",
+  "t": "Curse of the Black Hole Pirates",
+  "year2": "22 BBY",
+  "year2_words": "22 BBY",
+  "year2_url": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://starwarsbooks.info/legends-bby-aby-timeline/"
+ },
+ {
+  "id": "duel-at-shattered-rock",
+  "t": "Duel at Shattered Rock",
+  "year2": "22 BBY",
+  "year2_words": "22 BBY",
+  "year2_url": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://starwarsbooks.info/legends-bby-aby-timeline/"
+ },
+ {
+  "id": "guardians-of-the-chiss-key",
+  "t": "Guardians of the Chiss Key",
+  "year2": "22 BBY",
+  "year2_words": "22 BBY",
+  "year2_url": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://starwarsbooks.info/legends-bby-aby-timeline/"
+ },
+ {
+  "id": "the-rise-and-fall-of-darth-vader",
+  "t": "The Rise and Fall of Darth Vader",
+  "year2": "4 ABY",
+  "year2_words": "4 ABY",
+  "year2_url": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "year_agrees": true,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "note": "Timeline gives a single point, matching only the end of the range."
+ },
+ {
+  "id": "the-life-and-legend-of-obi-wan-kenobi",
+  "t": "The Life and Legend of Obi-Wan Kenobi",
+  "year2": "3.5 ABY – 4 ABY",
+  "year2_words": "3.5 ABY – 4 ABY",
+  "year2_url": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "year_agrees": false,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "note": "Timeline range looks like the frame story only; does not support 44 BBY or 9 ABY."
+ },
+ {
+  "id": "a-new-hope-the-life-of-luke-skywalker",
+  "t": "A New Hope: The Life of Luke Skywalker",
+  "year2": "5 ABY",
+  "year2_words": "5 ABY",
+  "year2_url": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "year_agrees": false,
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "words": "He returns to Tatooine; childhood on Tatooine",
+    "url": "https://www.theforce.net/books/reviews/r_lukelife.asp"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.theforce.net/books/reviews/r_lukelife.asp",
+  "note": "Timeline 5 ABY is a single point (likely the frame), outside 15 BBY-4 ABY."
+ },
+ {
+  "id": "the-wrath-of-darth-maul",
+  "t": "The Wrath of Darth Maul",
+  "year2": "20 BBY",
+  "year2_words": "20 BBY",
+  "year2_url": "https://starwarsbooks.info/legends-bby-aby-timeline/",
+  "year_agrees": false,
+  "worlds": [
+   {
+    "n": "Mustafar",
+    "words": "the fiery world of Mustafar",
+    "url": "https://www.theforce.net/books/reviews/r_wrathmaul.asp"
+   }
+  ],
+  "worlds_uncharted": [
+   "Orsis"
+  ],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://www.theforce.net/books/reviews/r_wrathmaul.asp",
+  "note": "Timeline single point 20 BBY vs range ending 21 BBY. Review says it also has post-duel Clone Wars scenes, so syn's 'to The Phantom Menace' may be incomplete."
+ },
+ {
+  "id": "the-star-wars-holiday-special",
+  "t": "The Star Wars Holiday Special",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [
+   {
+    "n": "Kashyyyk",
+    "words": "on Kashyyyk, Chewbacca's family is preparing for his return",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_Holiday_Special"
+   },
+   {
+    "n": "Tatooine",
+    "words": "Mos Eisley cantina scenes set there (paraphrase)",
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_Holiday_Special"
+   }
+  ],
+  "worlds_uncharted": [],
+  "syn_check": "OK",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://en.wikipedia.org/wiki/Star_Wars_Holiday_Special",
+  "note": "No BBY/ABY year on page (between the first two films). Panna appears only in the cartoon within the special; not counted. Same page as input source."
+ },
+ {
+  "id": "star-wars-missions",
+  "t": "Star Wars Missions",
+  "year2": null,
+  "year2_words": "",
+  "year2_url": "",
+  "year_agrees": null,
+  "worlds": [],
+  "worlds_uncharted": [],
+  "syn_check": "UNCHECKED",
+  "syn_problem": "",
+  "facts_check": "",
+  "url": "https://starwars.archivum.wiki/article/Star_Wars_Missions",
+  "note": "This fetch showed no in-universe year (only 1997 publication), although input evidence cites archivum '0 ABY'. Recheck before relying on it."
+ }
+]

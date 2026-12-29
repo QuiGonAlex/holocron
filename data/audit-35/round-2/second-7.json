@@ -1,0 +1,258 @@
+[
+ {
+  "id": "c-master-and-apprentice",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://www.penguinrandomhouse.com/books/574531/master-and-apprentice-star-wars-by-claudia-gray/9781984886460/",
+  "words": "An unexpected offer threatens the bond between Qui-Gon Jinn and Obi-Wan"
+ },
+ {
+  "id": "c-padawan",
+  "verdict": "OK",
+  "syn_problem": "Page (summarised) says he finds Force-using teenagers who seem the only inhabitants; 'abandoned world' is loose.",
+  "new_syn": null,
+  "syn_url": "https://www.penguinrandomhouse.com/books/727601/star-wars-padawan-by-kiersten-white/9781368093774/",
+  "words": "Summary: group of wild, Force-using teenagers, seemingly the only inhabitants"
+ },
+ {
+  "id": "c-queens-hope",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://www.penguinrandomhouse.com/books/727602/queens-hope-by-e-k-johnston/9781368075930",
+  "words": "Summary: Sabé takes over as Senator Amidala"
+ },
+ {
+  "id": "c-brotherhood",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://www.penguinrandomhouse.com/books/678652/star-wars-brotherhood-by-mike-chen/9780593606278",
+  "words": "Summary: Anakin, newly made a Jedi Knight; Cato Neimoidia"
+ },
+ {
+  "id": "c-the-vow-of-silver-dawn",
+  "verdict": "WRONG",
+  "syn_problem": "The page (summarised) calls the group Sean joins, the Silver Knights, a smuggling group, not mercenaries. Aakaash and Qidian not confirmed or denied.",
+  "new_syn": "A Jedi Padawan separated from his master joins a band of smugglers and pulls at a corporate conspiracy. The first Chinese-original Star Wars novel, serialized online in China.",
+  "syn_url": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsTheVowOfSilverDawn",
+  "words": "Summary: joins the Silver Knights, a smuggling group"
+ },
+ {
+  "id": "c-mace-windu-glass-abyss",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://www.penguinrandomhouse.com/books/735099/star-wars-mace-windu-the-glass-abyss-by-steven-barnes/9780593723456/",
+  "words": "Summary: grieving Qui-Gon; beliefs and relationship to the Force are challenged"
+ },
+ {
+  "id": "c-hr-path-of-vengeance",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Page does not mention the Closed Fist or a hidden Force use. Note for review: naming what Marda turns the flock into may give away the ending.",
+  "new_syn": null,
+  "syn_url": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsPathOfVengeance",
+  "words": ""
+ },
+ {
+  "id": "c-the-high-republic-quest-for-planet-x",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Page confirms prospectors, Padawans and the era, not Dass, Sky, Rooper or Travyx Prime.",
+  "new_syn": null,
+  "syn_url": "https://youtini.com/media/the-high-republic-quest-for-planet-x",
+  "words": ""
+ },
+ {
+  "id": "c-hr-out-of-the-shadows",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Page is a pre-release blurb with no plot.",
+  "new_syn": null,
+  "syn_url": "https://youtini.com/media/the-high-republic-out-of-the-shadows",
+  "words": ""
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-cold",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://cavanscott.com/books/star-wars-adventures-in-wild-space-the-cold",
+  "words": "an ambush in the depths of Wild Space; desolate ice planet (summarised)"
+ },
+ {
+  "id": "c-black-spire",
+  "verdict": "OK",
+  "syn_problem": "Lieutenant Kath and Kylo Ren's legion not mentioned; nothing contradicted.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Star_Wars:_Galaxy%27s_Edge:_Black_Spire",
+  "words": "Summary: Leia sends Vi Moradi to set up a base on Batuu"
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-rescue",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://books.disney.com/?p=17335",
+  "words": "Summary: infiltrate a secret base despite a large force of Imperial troops"
+ },
+ {
+  "id": "c-a-crash-of-fate",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://books.disney.com/book/a-crash-of-fate/",
+  "words": "Summary: thirteen years later, Izzy returns to deliver a mysterious parcel"
+ },
+ {
+  "id": "c-spark-of-the-resistance",
+  "verdict": "OK",
+  "syn_problem": "BB-8, Zixon and jungle not mentioned; nothing contradicted.",
+  "new_syn": null,
+  "syn_url": "https://penguinrandomhouse.com/books/728061/journey-to-star-wars-the-rise-of-skywalker-spark-of-the-resistance-by-justina-ireland-illustrated-by-phil-noto",
+  "words": "Summary: distress call from the remote planet Minfar"
+ },
+ {
+  "id": "c-hiding-from-the-dark",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://www.penguinrandomhouse.com/books/813448/hiding-from-the-dark-a-star-wars-horror-novel-by-kiersten-white/9780736447034/",
+  "words": "Summary: Bia has to flee Coruscant to look for her mother"
+ },
+ {
+  "id": "c-the-high-republic-escape-from-valo",
+  "verdict": "OK",
+  "syn_problem": "Zoo and hidden identity not mentioned; nothing contradicted.",
+  "new_syn": null,
+  "syn_url": "https://books.disney.com/?p=32040",
+  "words": "Summary: Ram Jomaram and Jedi younglings try to escape enemy space"
+ },
+ {
+  "id": "c-the-high-republic-race-to-crashpoint-tow",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://books.disney.com/?p=23998",
+  "words": "Summary: Valo's communications tower has been sabotaged"
+ },
+ {
+  "id": "c-the-high-republic-the-battle-for-starlig",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Publisher page had no description.",
+  "new_syn": null,
+  "syn_url": "https://penguinrandomhouse.ca/books/728503/star-wars-the-high-republic-the-battle-for-starlight-by-george-mann/9781368069854",
+  "words": ""
+ },
+ {
+  "id": "c-princess-scoundrel",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://www.penguin.co.uk/books/451576/star-wars-the-princess-and-the-scoundrel-by-revis-beth/9781804940365",
+  "words": "Summary: honeymoon aboard the Halcyon is threatened by Imperial remnants"
+ },
+ {
+  "id": "c-alphabet-shadow-fall",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://www.penguin.co.uk/books/440886/star-wars-shadow-fall-by-alexander-freed/9781529101447",
+  "words": "Summary: Soran Keize, Quell's former mentor, now leads Shadow Wing"
+ },
+ {
+  "id": "c-the-high-republic-tales-of-light-and-lif",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Page gives no story count (it lists nine authors) and names no settings.",
+  "new_syn": null,
+  "syn_url": "https://books.disney.com/book/tales-of-light-and-life/",
+  "words": "bridge Phases, resolve mysteries"
+ },
+ {
+  "id": "c-trials-of-the-jedi",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://www.penguinrandomhouse.com/books/734822/star-wars-trials-of-the-jedi-the-high-republic-by-charles-soule/9798217021192/",
+  "words": "Summary: sixth and final book; confrontation against Marchion Ro"
+ },
+ {
+  "id": "c-tempest-runner",
+  "verdict": "OK",
+  "syn_problem": "Audio-drama format not mentioned on the page.",
+  "new_syn": null,
+  "syn_url": "https://books.disney.com/?p=26994",
+  "words": "Summary: Lourna Dee is captured by the Jedi and hides her identity"
+ },
+ {
+  "id": "c-inferno-squad",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Battlefront_II:_Inferno_Squad",
+  "words": "Summary: asked to lead Inferno Squad; ordered to destroy the Dreamers"
+ },
+ {
+  "id": "c-aftermath-life-debt",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Aftermath:_Life_Debt",
+  "words": "Summary: Han went missing while freeing Wookiees on Kashyyyk"
+ },
+ {
+  "id": "c-legends-luke",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Page fetched was about the publishing programme, with no plot.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/The_Legends_of_Luke_Skywalker",
+  "words": ""
+ },
+ {
+  "id": "c-from-certain-pov",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Page fetched was the book list; no story count.",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/From_a_Certain_Point_of_View",
+  "words": ""
+ },
+ {
+  "id": "dark-times",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Times",
+  "words": "follows a group of survivors and exiles across the early Empire (summarised)"
+ },
+ {
+  "id": "bounty-hunter-game",
+  "verdict": "OK",
+  "syn_problem": "Facts agree (five million not mentioned). Note: 'the true prize is the clone-army template' gives away the ending reveal.",
+  "new_syn": "Darth Tyranus puts a bounty on Komari Vosa, Dark Jedi leader of the Bando Gora, and Jango Fett takes up a hunt that runs from Coruscant to Oovo IV to Kohlma.",
+  "syn_url": "https://en.wikipedia.org/wiki/Star_Wars:_Bounty_Hunter",
+  "words": "Summary: Tyranus reveals the bounty was a test (after Vosa is defeated)"
+ },
+ {
+  "id": "jedi-starfighter-game",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Star_Wars:_Jedi_Starfighter",
+  "words": "Summary: Adi Gallia tests the new Jedi Starfighter, teams with Nym"
+ },
+ {
+  "id": "the-clone-wars-2002-game",
+  "verdict": "UNCHECKED",
+  "syn_problem": "Page confirms Geonosis opening and Rhen Var; it does not mention Raxus Prime (it names Alaris Prime and Thule).",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(2002_video_game)",
+  "words": ""
+ },
+ {
+  "id": "the-force-unleashed-ii-game",
+  "verdict": "OK",
+  "syn_problem": "",
+  "new_syn": null,
+  "syn_url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed_II",
+  "words": "Summary: Starkiller, a clone; Juno Eclipse"
+ }
+]

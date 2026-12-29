@@ -1,0 +1,84 @@
+[
+ {
+  "id": "death-star",
+  "t": "Death Star",
+  "from": "1–0 BBY",
+  "to": "3–0 BBY",
+  "basis": "Wikipedia book list 3–0; starwarsbooks.info 2–0"
+ },
+ {
+  "id": "c-solo-novelization",
+  "t": "Solo (novelization)",
+  "from": "10 BBY",
+  "to": "13–10 BBY",
+  "basis": "Wikipedia book list; youtini"
+ },
+ {
+  "id": "han-solo-at-stars-end",
+  "t": "Han Solo at Stars’ End",
+  "from": "2 BBY",
+  "to": "2–1 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info (1 BBY for the last two)"
+ },
+ {
+  "id": "han-solo-s-revenge",
+  "t": "Han Solo’s Revenge",
+  "from": "2 BBY",
+  "to": "2–1 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info (1 BBY for the last two)"
+ },
+ {
+  "id": "han-solo-and-the-lost-legacy",
+  "t": "Han Solo and the Lost Legacy",
+  "from": "2 BBY",
+  "to": "2–1 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info (1 BBY for the last two)"
+ },
+ {
+  "id": "dark-forces-soldier-for-the-empire",
+  "t": "Dark Forces: Soldier for the Empire",
+  "from": "0–5 ABY",
+  "to": "1 BBY",
+  "basis": "Wikipedia comics list; youtini"
+ },
+ {
+  "id": "dark-forces-rebel-agent",
+  "t": "Dark Forces: Rebel Agent",
+  "from": "0–5 ABY",
+  "to": "5–6 ABY",
+  "basis": "Wikipedia comics list 6; youtini and starwarstimeline.net 5"
+ },
+ {
+  "id": "dark-forces-jedi-knight",
+  "t": "Dark Forces: Jedi Knight",
+  "from": "0–5 ABY",
+  "to": "5–6 ABY",
+  "basis": "Wikipedia comics list 6; youtini and starwarstimeline.net 5"
+ },
+ {
+  "id": "shield-of-lies",
+  "t": "Shield of Lies",
+  "from": "17 ABY",
+  "to": "16–17 ABY",
+  "basis": "Wikipedia: 16 years after A New Hope; its book list 16–17"
+ },
+ {
+  "id": "tyrant-s-test",
+  "t": "Tyrant's Test",
+  "from": "17 ABY",
+  "to": "16–17 ABY",
+  "basis": "Wikipedia: 16 years after A New Hope; its book list 16–17"
+ },
+ {
+  "id": "c-the-high-republic-adventures-the-monster",
+  "t": "The High Republic Adventures: The Monster of Temple Peak",
+  "from": "231 BBY",
+  "to": "232–231 BBY",
+  "basis": "vulkk.com 231; Wikipedia comics list c. 232"
+ },
+ {
+  "id": "empire-the-short-happy-life-of-roons-sew",
+  "to": "0 BBY",
+  "basis": "Wikipedia: shortly before the Battle of Yavin"
+ }
+]
