@@ -91,9 +91,9 @@ def sync_two_devices():
 def sync_no_rewrite():
     """opening the app with nothing to send must not write to the host, and custom covers must not be stored twice"""
     p=fresh();big='data:image/png;base64,'+'A'*200000
-    imp(p,L(progress={'checks':{'x':True},'levels':{}},overrides={'imperial-handbook':{'cover':big}}));conn(p);p.wait_for_timeout(500);n=Store.puts;assert big in Store.data
-    rel(p);p.wait_for_timeout(500);assert Store.puts==n,'wrote back what it had just read'
-    assert p.evaluate("()=>(localStorage.getItem('sw-legends-sync-base')||'').length")<5000
+    imp(p,L(progress={'checks':{'x':True},'levels':{}},overrides={'imperial-handbook':{'cover':big}}));conn(p);p.wait_for_timeout(500);n=Store.puts;was=Store.data;assert big in Store.data
+    rel(p);p.wait_for_timeout(500);assert Store.puts==n,("wrote back what it had just read",was.replace(big,"B")[:900],Store.data.replace(big,"B")[:900])
+    assert p.evaluate("()=>Object.keys(localStorage).reduce((n,k)=>n+localStorage.getItem(k).length,0)")<210000
 @t
 def sync_slow():
     p=fresh();conn(p);Store.delay=3;p.reload(wait_until='domcontentloaded');p.wait_for_timeout(800);assert p.locator('.row').count()>300,'blank while host is slow';p.locator('.cb').nth(3).check();p.wait_for_timeout(4500);n=(len(checks(A.ls())),checks(json.loads(Store.data)),p.inner_text('#syncStatus'));assert n[0]==1,n;assert len(n[1])==1,n
@@ -230,4 +230,4 @@ for n in (sys.argv[1:] or T):
     except Exception as e:
         bad+=1;print('FAIL',n,'--',' '.join((str(e) or traceback.format_exc()).split())[-330:])
     if os.environ.get('ERR') and A.errs:print('   errs',A.errs)
-print('failed',bad);A.close()
+print('failed',bad);A.close();sys.exit(bool(bad))

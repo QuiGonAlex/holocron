@@ -1,0 +1,2777 @@
+[
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "33 BBY",
+  "t": "Republic: Prelude to Rebellion",
+  "k": "comic",
+  "audio": "na",
+  "syn": "On Cerea, Jedi Ki-Adi-Mundi resists a faction hungry for offworld technology, then is framed for murder and drawn into a plot that may involve Jabba the Hutt and the Trade Federation.",
+  "series": "Republic",
+  "sn": 1,
+  "n": "Dark Horse, Republic #1–6 (1998–1999), by Jan Strnad",
+  "worlds": [
+   "Cerea"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/48-336/Star-Wars-Prelude-to-Rebellion-TPB",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Republic",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/"
+  ],
+  "evidence": "Wikipedia comic list: \"Prelude to Rebellion\" (#1-6); Wikipedia Republic: Dec 1998–May 1999; jedi-bibliothek reading order: issues listed under '-33' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "67 BBY",
+  "t": "Republic: Vow of Justice",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Newly knighted Ki-Adi-Mundi returns to Cerea and, remembering the raiders who terrorized his village as a child, goes to their camp to confront their chief.",
+  "series": "Republic",
+  "sn": 2,
+  "n": "Dark Horse, Republic #4–6, backup story (1999), by Jan Strnad",
+  "worlds": [
+   "Cerea"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Vow_of_Justice"
+  ],
+  "evidence": "Wikipedia comic list: \"Vow of Justice\" (#4-6 (backup)); listed with year 67 BBY",
+  "confidence": "medium",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "32 BBY",
+  "t": "Republic: Outlander",
+  "k": "comic",
+  "audio": "na",
+  "syn": "New to the Jedi Council, Ki-Adi-Mundi goes to Tatooine to find the wayward Jedi Sharad Hett, facing a krayt dragon, the hunter Aurra Sing and the price of asking Jabba the Hutt for help.",
+  "series": "Republic",
+  "sn": 3,
+  "n": "Dark Horse, Republic #7–12 (1999), by Timothy Truman",
+  "worlds": [
+   "Tatooine"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/40-220/Star-Wars-Outlander-TPB",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Republic",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/"
+  ],
+  "evidence": "Wikipedia comic list: \"Outlander\" (#7-12); Wikipedia Republic: June–Nov 1999; jedi-bibliothek reading order: issues listed under '-32' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "32 BBY",
+  "t": "Republic: Emissaries to Malastare",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Half the Jedi Council goes to Malastare to make peace between two warring sides, while a hidden party works to assassinate them amid the dangers of Podracing.",
+  "series": "Republic",
+  "sn": 4,
+  "n": "Dark Horse, Republic #13–18 (1999–2000), by Timothy Truman",
+  "worlds": [
+   "Malastare",
+   "Nar Shaddaa"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/40-387/star-wars-emissaries-to-malastare-tpb/",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Republic",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/"
+  ],
+  "evidence": "Wikipedia comic list: \"Emissaries to Malastare\" (#13-18); Wikipedia Republic: Dec 1999–May 2000; jedi-bibliothek reading order: issues listed under '-32' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "31 BBY",
+  "t": "Republic: Twilight",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Quinlan Vos, a Jedi robbed of his memory, tries to recover his past and find his missing Padawan Aayla Secura, among gamblers, false Jedi, crooked officials and the lure of the dark side.",
+  "series": "Republic",
+  "sn": 5,
+  "n": "Dark Horse, Republic #19–22 (2000), by John Ostrander",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://youtini.com/media/republic-twilight",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/2020/09/rezension-comic-kollektion-101/"
+  ],
+  "evidence": "Wikipedia comic list: \"Twilight\" (#19-22); youtini republic-twilight: Timeline '31 BBY'; jedi-bibliothek reading order: issues listed under '-31' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "31 BBY",
+  "t": "Republic: Infinity’s End",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Sent to Dathomir while still without his memories, Quinlan Vos faces witches trying to open a Portal of Infinity, an ancient travel route whose misuse destroys the planet Ova.",
+  "series": "Republic",
+  "sn": 6,
+  "n": "Dark Horse, Republic #23–26 (2000–2001), by Pat Mills",
+  "worlds": [
+   "Dathomir"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/2020/09/rezension-comic-kollektion-101/",
+   "https://jedi-bibliothek.de/datenbank/werk/das-dunkle-portal/"
+  ],
+  "evidence": "Wikipedia comic list: \"Infinity's End\" (#23-26); jedi-bibliothek reading order: issues listed under '-31' (VSY); review: Infinity's End #23-26",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "31 BBY",
+  "t": "Republic: Starcrash",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Shot down on a remote planetoid, new Jedi Knight Yoshi Raph-Elan finds a village ruled by war droids and a princess about to marry the tyrant behind them.",
+  "series": "Republic",
+  "sn": 7,
+  "n": "Dark Horse, Republic #27 (2001), by Doug Petrie",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://www.theforce.net/comics/darkhorse/cp_sw27.asp"
+  ],
+  "evidence": "Wikipedia comic list: \"Starcrash\" (#27); jedi-bibliothek reading order: issues listed under '-31' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "30 BBY",
+  "t": "Republic: The Hunt for Aurra Sing",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Jedi Ki-Adi-Mundi, A’Sharad Hett and Adi Gallia join forces to track down Aurra Sing, the bounty hunter known for hunting Jedi.",
+  "series": "Republic",
+  "sn": 8,
+  "n": "Dark Horse, Republic #28–31 (2001), by Timothy Truman",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/datenbank/werk/die-jagd-nach-aurra-sing/",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Republic",
+   "https://www.darkhorse.com/Books/40-220/Star-Wars-Outlander-TPB"
+  ],
+  "evidence": "Wikipedia comic list: \"The Hunt for Aurra Sing\" (#28-31); jedi-bibliothek reading order: issues listed under '-30' (VSY)",
+  "confidence": "medium",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "30 BBY",
+  "t": "Republic: Darkness",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Still piecing together his lost past, Quinlan Vos is asked by relatives to look into trouble at home. The Council reluctantly sends him, with his old master Tholme quietly backing him.",
+  "series": "Republic",
+  "sn": 9,
+  "n": "Dark Horse, Republic #32–35 (2001), by John Ostrander",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/datenbank/werk/das-ewige-dunkel/",
+   "https://jedi-bibliothek.de/2020/12/rezension-comic-kollektion-105/"
+  ],
+  "evidence": "Wikipedia comic list: \"Darkness\" (#32-35); jedi-bibliothek reading order: issues listed under '-30' (VSY); review covers #33 (Darkness part 2) only",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "44–30 BBY",
+  "t": "Republic: The Stark Hyperspace War",
+  "k": "comic",
+  "audio": "na",
+  "syn": "In a tale told back to Aayla Secura: a bacta shortage lets Iaco Stark’s syndicate raid the few supply ships, splitting the Republic between Valorum’s diplomacy and Tarkin’s call for an army.",
+  "series": "Republic",
+  "sn": 10,
+  "n": "Dark Horse, Republic #36–39 (2001–2002), by John Ostrander. Told in 30 BBY; the war itself is a flashback to 44 BBY",
+  "worlds": [
+   "Coruscant",
+   "Thyferra"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/datenbank/werk/der-stark-hyperraum-krieg/",
+   "https://jedi-bibliothek.de/2021/01/rezension-comic-kollektion-112/"
+  ],
+  "evidence": "Wikipedia comic list: \"The Stark Hyperspace War\" (#36-39); jedi-bibliothek reading order: issues listed under '-30' (VSY); review 112: #36-41, Ostrander and Fabbri; frame story 30 BBY, flashbacks to 44 BBY (jedi-bibliothek werk page)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "30 BBY",
+  "t": "Republic: The Devaronian Version",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Vilmarh Grahrk tells his own embellished version of the events of Jedi Council: Acts of War, the story of the Jedi Council’s clash with the Yinchorri.",
+  "series": "Republic",
+  "sn": 11,
+  "n": "Dark Horse, Republic #40–41 (2002), by John Ostrander",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Republic"
+  ],
+  "evidence": "Wikipedia comic list: \"The Devaronian Version\" (#40-41); jedi-bibliothek reading order: issues listed under '-30' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "30 BBY",
+  "t": "Republic: Rite of Passage",
+  "k": "comic",
+  "audio": "na",
+  "syn": "The heir of Clan Secura is kidnapped along with Jedi Master Tholme. Aayla Secura goes after the captors alone and finds Quinlan Vos on Nar Shaddaa; Count Dooku is behind the scheme.",
+  "series": "Republic",
+  "sn": 12,
+  "n": "Dark Horse, Republic #42–45, by John Ostrander",
+  "worlds": [
+   "Ryloth",
+   "Nar Shaddaa"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/rite-of-passage-9781593070427/",
+   "https://jedi-bibliothek.de/2021/05/rezension-comic-kollektion-117/"
+  ],
+  "evidence": "Wikipedia comic list: \"Rite of Passage\" (#42-45); jedi-bibliothek reading order: issues listed under '-30' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "23 BBY",
+  "t": "Republic: Honor and Duty",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Senate guard Sagoro Autem, fourth of his family in the job, is drawn into a murder case that exposes corruption in the Senate, with Obi-Wan, Anakin and Chancellor Palpatine involved.",
+  "series": "Republic",
+  "sn": 13,
+  "n": "Dark Horse, Republic #46–48, by John Ostrander",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/2021/05/rezension-comic-kollektion-117/"
+  ],
+  "evidence": "Wikipedia comic list: \"Honor and Duty\" (#46-48); jedi-bibliothek reading order: issues listed under '-23' (VSY); review 117: 'Attentäter' ends at #48; CONFLICT: jedi-bibliothek review 117 places it about seven years before the Clone Wars",
+  "confidence": "medium",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22 BBY",
+  "t": "Republic: Sacrifice",
+  "k": "comic",
+  "audio": "na",
+  "syn": "On the Wheel space station, Aayla Secura seeks Quinlan Vos, undercover as a mercenary, as a stolen data disc exposes a Separatist plan to attack Kamino.",
+  "series": "Republic",
+  "sn": 14,
+  "n": "Dark Horse, Republic #49 (2003), by John Ostrander",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://www.theforce.net/comics/darkhorse/cp_sw49.asp"
+  ],
+  "evidence": "Wikipedia comic list: \"Sacrifice\" (#49); jedi-bibliothek reading order: issues listed under '-22' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22 BBY",
+  "t": "Republic: The Battle of Kamino",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Months into the war, the Confederacy moves to seize Kamino and cut off the Republic’s supply of clones, with a self-doubting Anakin Skywalker and Mon Calamari commander Merai in the thick of it.",
+  "series": "Republic",
+  "sn": 15,
+  "n": "Dark Horse, Republic #50",
+  "worlds": [
+   "Kamino"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/2017/11/rezension-star-wars-comic-kollektion-band-29-im-visier-des-boesen/",
+   "https://jedi-bibliothek.de/2015/05/rezension-klonkriege-die-verteidigung-von-kamino-ostrander-blackman-allie/"
+  ],
+  "evidence": "Wikipedia comic list: \"The Battle of Kamino\" (#50); jedi-bibliothek reading order: issues listed under '-22' (VSY); review 29 names Republic #50",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22 BBY",
+  "t": "Republic: The New Face of War",
+  "k": "comic",
+  "audio": "na",
+  "syn": "The Separatists unleash the war’s first chemical weapon, massacring Gungans on a moon of Naboo. Anakin, Obi-Wan, Glaive and Zule Xiss go to investigate, opposed by Ventress and Durge.",
+  "series": "Republic",
+  "sn": 16,
+  "n": "Dark Horse, Republic #51–52",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/2017/11/rezension-star-wars-comic-kollektion-band-29-im-visier-des-boesen/"
+  ],
+  "evidence": "Wikipedia comic list: \"The New Face of War\" (#51-52); jedi-bibliothek reading order: issues listed under '-22' (VSY); review 29 'Im Visier des Bösen'; reading order gives that title to #51-52",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22 BBY",
+  "t": "Republic: Blast Radius",
+  "k": "comic",
+  "audio": "na",
+  "syn": "On the volcanic planet Queyta, where the Techno Union runs a bioweapons plant, Obi-Wan and four legendary Jedi hunt an antidote to the gas that wiped out the Gungans, with Ventress in their way.",
+  "series": "Republic",
+  "sn": 17,
+  "n": "Dark Horse, Republic #53",
+  "worlds": [
+   "Queyta"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/2017/11/rezension-star-wars-comic-kollektion-band-29-im-visier-des-boesen/"
+  ],
+  "evidence": "Wikipedia comic list: \"Blast Radius\" (#53); jedi-bibliothek reading order: issues listed under '-22' (VSY); review 29 'Welle der Vernichtung'; reading order gives that title to #53",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "22 BBY",
+  "t": "Republic: Double Blind",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Quinlan Vos runs his own spy network, trading information outside the control of Republic, Separatists or Hutts, until Master Agen Kolar arrives suspecting he has gone over to Count Dooku.",
+  "series": "Republic",
+  "sn": 18,
+  "n": "Dark Horse, Republic #54, by John Ostrander",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/2015/05/rezension-klonkriege-iv-licht-und-schatten-john-ostrander/"
+  ],
+  "evidence": "Wikipedia comic list: \"Double Blind\" (#54); jedi-bibliothek reading order: issues listed under '-22' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "21 BBY",
+  "t": "Republic: The Battle of Jabiim",
+  "k": "comic",
+  "audio": "na",
+  "syn": "On rain-lashed Jabiim, Obi-Wan and Anakin lead clone troops against Alto Stratus and his Nimbus warriors while storms cut off reinforcements and a band of masterless Padawans holds the line.",
+  "series": "Republic",
+  "sn": 19,
+  "n": "Dark Horse, Republic #55–58 (2003), by Haden Blackman",
+  "worlds": [
+   "Jabiim"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/12-623/Star-Wars-Clone-Wars-Volume-3Last-Stand-on-Jabiim-TPB",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/2016/12/rezension-star-wars-comic-kollektion-band-8-das-letzte-gefecht-um-jabiim/"
+  ],
+  "evidence": "Wikipedia comic list: \"The Battle of Jabiim\" (#55-58); Dark Horse: TPB collects Republic #55-59; jedi-bibliothek reading order: issues listed under '-21' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "21 BBY",
+  "t": "Republic: Enemy Lines",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Stranded on Aargonar, Anakin must reach Republic lines beside A’Sharad Hett, a Jedi raised by Tuskens, while facing his hatred of them and hiding what he once did.",
+  "series": "Republic",
+  "sn": 20,
+  "n": "Dark Horse, Republic #59 (2003), by John Ostrander",
+  "worlds": [
+   "Aargonar"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://youtini.com/media/republic-59-enemy-lines"
+  ],
+  "evidence": "Wikipedia comic list: \"Enemy Lines\" (#59); jedi-bibliothek reading order: issues listed under '-21' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "21 BBY",
+  "t": "Republic: Hate and Fear",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Held in Asajj Ventress’s castle, Obi-Wan Kenobi and ARC trooper Alpha plan an escape that may force Obi-Wan to set aside Jedi training and fight as ruthlessly as she does.",
+  "series": "Republic",
+  "sn": 21,
+  "n": "Dark Horse, Republic #60 (2004), by W. Haden Blackman",
+  "worlds": [
+   "Rattatak"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://youtini.com/media/republic-60-hate-and-fear"
+  ],
+  "evidence": "Wikipedia comic list: \"Hate and Fear\" (#60); jedi-bibliothek reading order: issues listed under '-21' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "21 BBY",
+  "t": "Republic: Dead Ends",
+  "k": "comic",
+  "audio": "na",
+  "syn": "With the Jedi away at war, pirates attack Senator Bail Organa’s ship, and former Chancellor Valorum warns him that treachery is at work in the Senate.",
+  "series": "Republic",
+  "sn": 22,
+  "n": "Dark Horse, Republic #61 (2004), by John Ostrander",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://youtini.com/media/republic-61-dead-ends"
+  ],
+  "evidence": "Wikipedia comic list: \"Dead Ends\" (#61); jedi-bibliothek reading order: issues listed under '-21' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "21 BBY",
+  "t": "Republic: No Man’s Land",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Fleeing Rattatak in Ventress’s ship, Obi-Wan and Alpha crash on volcanic Riflor, while Anakin, sure from a vision that his master lives, sets out to find him.",
+  "series": "Republic",
+  "sn": 23,
+  "n": "Dark Horse, Republic #62 (2004), by John Ostrander",
+  "worlds": [
+   "Rattatak",
+   "Riflor"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://www.theforce.net/comics/darkhorse/cp_sw62.asp"
+  ],
+  "evidence": "Wikipedia comic list: \"No Man's Land\" (#62); jedi-bibliothek reading order: issues listed under '-21' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "21 BBY",
+  "t": "Republic: Striking from the Shadows",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Continuing his double game, Quinlan Vos is carried by a tangle of events steadily upward toward the leadership of the Separatists.",
+  "series": "Republic",
+  "sn": 24,
+  "n": "Dark Horse, Republic #63, by John Ostrander",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/2015/05/rezension-klonkriege-iv-licht-und-schatten-john-ostrander/"
+  ],
+  "evidence": "Wikipedia comic list: \"Striking from the Shadows\" (#63); jedi-bibliothek reading order: issues listed under '-21' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "21 BBY",
+  "t": "Republic: Bloodlines",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Jedi Ronhar Kim befriends a rising politician, and years later, amid the Clone Wars, that bond makes him the target of a powerful enemy.",
+  "series": "Republic",
+  "sn": 25,
+  "n": "Dark Horse, Republic #64 (2004), by John Ostrander",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://youtini.com/media/republic-64-bloodlines"
+  ],
+  "evidence": "Wikipedia comic list: \"Bloodlines\" (#64); jedi-bibliothek reading order: issues listed under '-21' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "21 BBY",
+  "t": "Republic: Show of Force",
+  "k": "comic",
+  "audio": "na",
+  "syn": "When someone offers a bounty for dead Jedi, Mace Windu gathers the toughest Jedi he can find to warn the Bounty Hunters Guild that attacking them is a grave mistake.",
+  "series": "Republic",
+  "sn": 26,
+  "n": "Dark Horse, Republic #65–66 (2004), by John Ostrander",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://www.darkhorse.com/Comics/13-079/Star-Wars-Republic-65Show-of-Force-Part-1-of-2"
+  ],
+  "evidence": "Wikipedia comic list: \"Show of Force\" (#65-66); jedi-bibliothek reading order: issues listed under '-21' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "21 BBY",
+  "t": "Republic: Forever Young",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Obi-Wan’s clones must draw off a large Separatist force while new Jedi Knight Tohno goes after a droid factory, and Anakin, haunted by Jabiim, balks at the risk to her.",
+  "series": "Republic",
+  "sn": 27,
+  "n": "Dark Horse, Republic #67 (2004), by Randy Stradley",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://youtini.com/media/republic-67-forever-young"
+  ],
+  "evidence": "Wikipedia comic list: \"Forever Young\" (#67); jedi-bibliothek reading order: issues listed under '-21' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "20 BBY",
+  "t": "Republic: Armor",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Clone Commander Bly watches as Aayla Secura, hunting lost plans for a Separatist superweapon, confronts Quinlan Vos, her old master and friend who has turned dark.",
+  "series": "Republic",
+  "sn": 28,
+  "n": "Dark Horse, Republic #68 (2004), by John Ostrander",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://youtini.com/media/republic-68-armor"
+  ],
+  "evidence": "Wikipedia comic list: \"Armor\" (#68); jedi-bibliothek reading order: issues listed under '-20' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "20 BBY",
+  "t": "Republic: The Dreadnaughts of Rendili",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Jedi Saesee Tiin and Plo Koon fight to keep a fleet from the Separatists, while Obi-Wan, on a derelict research ship, is thrown together with the wanted Quinlan Vos.",
+  "series": "Republic",
+  "sn": 29,
+  "n": "Dark Horse, Republic #69–71 (2004), by John Ostrander",
+  "worlds": [
+   "Rendili"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/datenbank/werk/schlachtschiffe-ueber-rendili/",
+   "https://youtini.com/media/republic-69-dreadnaughts-of-rendili-part-1",
+   "https://www.darkhorse.com/comics/13-084/star-wars-republic-70/",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/star-wars-republic-69"
+  ],
+  "evidence": "Wikipedia comic list: \"The Dreadnaughts of Rendili\" (#69-71); jedi-bibliothek reading order: issues listed under '-20' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "20 BBY",
+  "t": "Republic: Trackdown",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Quinlan Vos is still trying to unmask a second Sith Lord, and his fellow Jedi are no longer sure which side he is fighting on.",
+  "series": "Republic",
+  "sn": 30,
+  "n": "Dark Horse, Republic #72–73, by John Ostrander",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/2019/12/rezension-star-wars-comic-kollektion-band-64/"
+  ],
+  "evidence": "Wikipedia comic list: \"Trackdown\" (#72-73); jedi-bibliothek reading order: issues listed under '-20' (VSY); review 64: 'Aayla Undercover' #72-73",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Republic: Siege of Saleucami",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Jedi Master Oppo Rancisis leads Republic forces on Saleucami, and Aayla Secura must break through the Separatist fleet with reinforcements as Sora Bulq’s allies gather.",
+  "series": "Republic",
+  "sn": 31,
+  "n": "Dark Horse, Republic #74–77 (2005), by John Ostrander",
+  "worlds": [
+   "Saleucami"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/2019/12/rezension-star-wars-comic-kollektion-band-64/",
+   "https://www.darkhorse.com/Comics/10-440/Star-Wars-Republic-74"
+  ],
+  "evidence": "Wikipedia comic list: \"Siege of Saleucami\" (#74-77); jedi-bibliothek reading order: issues listed under '-19' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Republic: Loyalties",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Palpatine presents Darth Vader to Imperial officers. Vader then moves against those who helped Sagoro Autem escape and hires bounty hunters to track the fugitive down.",
+  "series": "Republic",
+  "sn": 32,
+  "n": "Dark Horse, Republic #78 (2005), by John Ostrander",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Republic"
+  ],
+  "evidence": "Wikipedia comic list: \"Loyalties\" (#78); jedi-bibliothek reading order: issues listed under '-19' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Republic: Into the Unknown",
+  "k": "comic",
+  "audio": "na",
+  "syn": "After Order 66, the Jedi Hudorra and Na hide from clone troopers, while Dass Jennir throws in with the people of New Plympto to fight the new Empire.",
+  "series": "Republic",
+  "sn": 33,
+  "n": "Dark Horse, Republic #79–80 (2005), by Randy Stradley",
+  "worlds": [
+   "Coruscant"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Republic",
+   "https://jedi-bibliothek.de/2015/07/rezension-klonkriege-viii-der-unsichtbare-feind-von-john-ostrander-randy-stradley/"
+  ],
+  "evidence": "Wikipedia comic list: \"Into the Unknown\" (#79-80); jedi-bibliothek reading order: issues listed under '-19' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Republic: The Hidden Enemy",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Quinlan Vos is on Kashyyyk when Order 66 strikes and has to survive repeated brushes with death, just as his son is about to be born.",
+  "series": "Republic",
+  "sn": 34,
+  "n": "Dark Horse, Republic #81–83, by John Ostrander",
+  "worlds": [
+   "Kashyyyk"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/2021/04/panini-star-wars-comic-kollektion-timeline/",
+   "https://jedi-bibliothek.de/2015/07/rezension-klonkriege-viii-der-unsichtbare-feind-von-john-ostrander-randy-stradley/"
+  ],
+  "evidence": "Wikipedia comic list: \"The Hidden Enemy\" (#81-83); jedi-bibliothek reading order: issues listed under '-19' (VSY)",
+  "confidence": "high",
+  "st": 34
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Dark Times: The Path to Nowhere",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Jedi Dass Jennir and his friend Bomo Greenbark, the only survivors of the Empire’s war on Bomo’s homeworld, go searching amid slavers, at the risk of exposing what Jennir is.",
+  "series": "Dark Times",
+  "sn": 1,
+  "n": "Dark Horse, Dark Times #1–5 (2006–2007), by Mick Harrison (Randy Stradley)",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Times"
+  ],
+  "evidence": "Wikipedia list: Dark Times 19 BBY for all entries; #1-5 The Path to Nowhere",
+  "confidence": "medium",
+  "st": 7
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Dark Times: Parallels",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Jedi Master K’Kruhk flees the Empire with younglings in his care, while Bomo’s shipmates head to Mimban, where a capture and a double-cross set off fresh trouble.",
+  "series": "Dark Times",
+  "sn": 2,
+  "n": "Dark Horse, Dark Times #6–10 (2007–2008), by Mick Harrison (Randy Stradley)",
+  "worlds": [
+   "Mimban"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Times"
+  ],
+  "evidence": "Wikipedia list: Dark Times 19 BBY for all entries; #6-10 Parallels",
+  "confidence": "medium",
+  "st": 7
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Dark Times: Vector",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Darth Vader interrogates the captured Janks as the crew learns what is in their mystery crate, and a trap laid by Vader brings out the ancient Jedi Celeste Morne.",
+  "series": "Dark Times",
+  "sn": 3,
+  "n": "Dark Horse, Dark Times #11–12 (2008), by Mick Harrison (Randy Stradley)",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Times"
+  ],
+  "evidence": "Wikipedia list: Dark Times 19 BBY for all entries; #11-12 Vector",
+  "confidence": "medium",
+  "st": 7
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Dark Times: Blue Harvest",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Three months after Order 66, Dass Jennir, living as an outlaw, takes a mysterious woman’s job to clear slavers from a town, though he suspects she is not telling him everything.",
+  "series": "Dark Times",
+  "sn": 4,
+  "n": "Dark Horse, Dark Times #0, #13–17 (2009–2010), by Mick Harrison (Randy Stradley)",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/?p=103377"
+  ],
+  "evidence": "jedi-bibliothek: 19 VSY; collects #13–17 plus prologue from #0",
+  "confidence": "high",
+  "st": 7
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Dark Times: Out of the Wilderness",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Stranded after a crash on the desert world Prine, Dass Jennir and Ember face the heat and land pirates, with Vader, Falco Sang and the crew of the Uhumele all after them.",
+  "series": "Dark Times",
+  "sn": 5,
+  "n": "Dark Horse miniseries #1–5 (2011–2012), by Mick Harrison (Randy Stradley)",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Times"
+  ],
+  "evidence": "Wikipedia list: Dark Times 19 BBY for all entries; Out of the Wilderness #1-5 Out of the Wilderness",
+  "confidence": "medium",
+  "st": 7
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Dark Times: Fire Carrier",
+  "k": "comic",
+  "audio": "na",
+  "syn": "K’Kruhk and his younglings crash on Imperial-held Arkinnea, where a refugee camp conceals a massacre, while on Coruscant Darth Vader trains Falco Sang.",
+  "series": "Dark Times",
+  "sn": 6,
+  "n": "Dark Horse miniseries #1–5 (2013), by Mick Harrison (Randy Stradley)",
+  "worlds": [
+   "Coruscant"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Times"
+  ],
+  "evidence": "Wikipedia list: Dark Times 19 BBY for all entries; Fire Carrier #1-5 Fire Carrier",
+  "confidence": "medium",
+  "st": 7
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "19 BBY",
+  "t": "Dark Times: A Spark Remains",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Beyghor Sahdett puts forward a plan to assassinate Darth Vader, drawing the crew into recruiting Kai Hudorra at a casino on Kestavel, with a betrayal in the works.",
+  "series": "Dark Times",
+  "sn": 7,
+  "n": "Dark Horse miniseries #1–5 (2013), by Mick Harrison (Randy Stradley)",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Times"
+  ],
+  "evidence": "Wikipedia list: Dark Times 19 BBY for all entries; A Spark Remains #1-5 A Spark Remains",
+  "confidence": "medium",
+  "st": 7
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "1 BBY",
+  "t": "Empire: Betrayal",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A cabal of disgruntled Imperial officers, backed by hired assassins and a private army, plots to kill Palpatine and Vader, though some mean to double-cross their partners.",
+  "series": "Empire",
+  "sn": 1,
+  "n": "Dark Horse, Empire #1–4 (2002), by Scott Allie",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+   "https://youtini.com/media/empire-01-betrayal-part-1"
+  ],
+  "evidence": "youtini: '1 BBY (two weeks before A New Hope)'; #1-4",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "0 BBY",
+  "t": "Empire: Princess… Warrior",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Three weeks before Yavin, Princess Leia slips undercover to Ralltiir, where Lord Tion has ordered the people purged, and joins forces with a local Rebel band.",
+  "series": "Empire",
+  "sn": 2,
+  "n": "Dark Horse, Empire #5–6 (2003), by Randy Stradley",
+  "worlds": [
+   "Ralltiir",
+   "Alderaan"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+   "https://www.marvel.com/articles/comics/star-wars-spotlight-princess-warrior"
+  ],
+  "evidence": "Marvel: three weeks before the Battle of Yavin; #5-6 (Wikipedia list)",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Empire: Sacrifice",
+  "k": "comic",
+  "audio": "na",
+  "syn": "After the events of A New Hope, the bounty hunter Boba Fett takes up the hunt for Yolan Bren, a man the Rebellion holds up as a figurehead.",
+  "series": "Empire",
+  "sn": 3,
+  "n": "Dark Horse, Empire #7 (2003), by John Wagner. Set after A New Hope; the year follows from the series ending within the first year after it",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+   "https://www.marvel.com/articles/comics/star-wars-spotlight-princess-warrior"
+  ],
+  "evidence": "Marvel: #7 follows Boba Fett after A New Hope",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "1–0 BBY",
+  "t": "Empire: Darklighter",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Luke’s boyhood friend Biggs Darklighter leaves Tatooine for the Imperial Academy, only to turn against the Empire, lead a mutiny and throw in with the Rebellion.",
+  "series": "Empire",
+  "sn": 4,
+  "n": "Dark Horse, Empire #8–9, #12, #15 (2003), by Paul Chadwick",
+  "worlds": [
+   "Tatooine"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+   "https://jedi-bibliothek.de/?p=104157"
+  ],
+  "evidence": "jedi-bibliothek vol.2: timeline 1 VSY to 0 VSY (whole volume); issues per Wikipedia list",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "1 BBY–0 ABY",
+  "t": "Empire: The Short, Happy Life of Roons Sewell",
+  "k": "comic",
+  "audio": "na",
+  "syn": "General Dodonna pays tribute to Roons Sewell, a onetime actor who joined the Rebellion and died in battle shortly before the Battle of Yavin.",
+  "series": "Empire",
+  "sn": 5,
+  "n": "Dark Horse, Empire #10–11 (2003), by Paul Chadwick. No source dates this arc; the span is the series’ own",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+   "https://jedi-bibliothek.de/?p=104157"
+  ],
+  "evidence": "Wikipedia list: Empire #10-11 The Short, Happy Life of Roons Sewell; series span 1 BBY–0.5 ABY",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "0 BBY",
+  "t": "Empire: What Sin Loyalty?",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Days before the Death Star’s destruction, Commander Akobi and stormtrooper TK-622 come through Rebel attacks on Ralltiir while a Rebel agent works from the inside.",
+  "series": "Empire",
+  "sn": 6,
+  "n": "Dark Horse, Empire #13 (2003)",
+  "worlds": [
+   "Ralltiir"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+  ],
+  "evidence": "Wikipedia Empire: Ralltiir, 4 days BBY; #13",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "1 BBY–0 ABY",
+  "t": "Empire: The Savage Heart",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Darth Vader crash-lands on Vaal, where he must face a pack of hunting beasts and make his way to an Imperial communications outpost and its crew.",
+  "series": "Empire",
+  "sn": 7,
+  "n": "Dark Horse, Empire #14 (2003). No source dates this arc; the span is the series’ own",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+  ],
+  "evidence": "Wikipedia list: Empire #14 The Savage Heart; series span 1 BBY–0.5 ABY",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rise of the Empire",
+  "y": "1 BBY–0 ABY",
+  "t": "Empire: To the Last Man",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A young Imperial lieutenant leading a small company of stormtroopers comes under attack from thousands of angry aliens.",
+  "series": "Empire",
+  "sn": 8,
+  "n": "Dark Horse, Empire #16–18 (2004), by Welles Hartley. No source dates this arc; the span is the series’ own",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+   "https://www.darkhorse.com/books/10-180/star-wars-empire-volume-3-the-imperial-perspective-tpb/"
+  ],
+  "evidence": "Wikipedia list: Empire #16-18 To the Last Man; series span 1 BBY–0.5 ABY",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Empire: Target: Vader",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Some months after Yavin, Darth Vader hunts the Bothan information broker Jib Kopatha, only to find that Falleen assassins are lying in wait for him.",
+  "series": "Empire",
+  "sn": 9,
+  "n": "Dark Horse, Empire #19 (2004)",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+  ],
+  "evidence": "Wikipedia Empire: about 5 months after Yavin; issues #19",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Empire: A Little Piece of Home",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Six months after Yavin, Leia visits Raal Panteer on a moon of Ryloth while scouting it as a possible Rebel base, and the jungle proves deadly.",
+  "series": "Empire",
+  "sn": 10,
+  "n": "Dark Horse, Empire #20–21 (2004), by Ron Marz",
+  "worlds": [
+   "Ryloth"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+  ],
+  "evidence": "Wikipedia Empire: about 6 months after Yavin; issues #20-21",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Empire: Alone Together",
+  "k": "comic",
+  "audio": "na",
+  "syn": "As the Rebel fleet evacuates some six months after Yavin, supply officer Deena Shan finds herself thrown in with Han Solo, Chewbacca and Princess Leia.",
+  "series": "Empire",
+  "sn": 11,
+  "n": "Dark Horse, Empire #22 (2004)",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+  ],
+  "evidence": "Wikipedia Empire: about 6 months after Yavin; issues #22",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Empire: The Bravery of Being Out of Range",
+  "k": "comic",
+  "audio": "na",
+  "syn": "BoShek, a smuggler gone straight, expects easy work escorting a young woman across the desert, but lands between a militant Rebel cell and Imperial operatives.",
+  "series": "Empire",
+  "sn": 12,
+  "n": "Dark Horse, Empire #23 (2004), by Jeremy Barlow",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+   "https://youtini.com/media/empire-23-the-bravery-of-being-out-of-range"
+  ],
+  "evidence": "Wikipedia Empire: about 6 months after Yavin; issues #23",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Empire: Idiot’s Array",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Han Solo is betrayed by Sheel Odala and subjected to torture, leaving Chewbacca to decide whether to trust Odala when she turns and asks for his help.",
+  "series": "Empire",
+  "sn": 13,
+  "n": "Dark Horse, Empire #24–25 (2004), by Ron Marz",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+  ],
+  "evidence": "Wikipedia Empire: about 6 months after Yavin; issues #24-25",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Empire: “General” Skywalker",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Luke and Red Squadron escort Rebel intelligence to a supposedly empty planet, where an Imperial patrol strands half the squad and a Clone Wars relic turns up.",
+  "series": "Empire",
+  "sn": 14,
+  "n": "Dark Horse, Empire #26–27 (2004), by Ron Marz",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+   "https://www.darkhorse.com/comics/10-175/star-wars-empire-26/"
+  ],
+  "evidence": "Wikipedia Empire: about 7 months after Yavin; issues #26-27",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Empire: Wreckage",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Boba Fett must retrieve a holo-projector with a one-of-a-kind recording from a wrecked Star Destroyer that Imperial fighters guard and the Empire means to destroy.",
+  "series": "Empire",
+  "sn": 15,
+  "n": "Dark Horse, Empire #28 (2004), by Ron Marz",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+   "https://youtini.com/media/empire-28-wreckage"
+  ],
+  "evidence": "Wikipedia Empire: about 7 months after Yavin; issues #28",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Empire: In the Shadows of Their Fathers",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Luke and Leia seek new allies for the Rebellion on Jabiim, where Luke confronts his father’s Clone Wars legacy, Rebel turns on Rebel, and Darth Vader is drawn in.",
+  "series": "Empire",
+  "sn": 16,
+  "n": "Dark Horse, Empire #29–30, #32–34 (2005), by Thomas Andrews",
+  "worlds": [
+   "Jabiim"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/13-977/star-wars-empire-volume-6-in-the-shadows-of-their-fathers-tpb",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+  ],
+  "evidence": "Wikipedia Empire: about 8 months after Yavin; issues #29-30, #32-34",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Empire: The Price of Power",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Darth Vader arrives unannounced on Tiss’sharl, whose reptilian people often climb in business and politics by assassination, to teach them a hard lesson in force.",
+  "series": "Empire",
+  "sn": 17,
+  "n": "Dark Horse, Empire #31 (2005), by Scott Allie",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+   "https://youtini.com/media/empire-31-the-price-of-power"
+  ],
+  "evidence": "Wikipedia Empire: about 8 months after Yavin; issues #31",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Empire: A Model Officer",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A prisoner taken on Jabiim tells Darth Vader where the Rebel fleet is, and the Rebels’ one hope of surviving the pursuit rests with a single Imperial officer.",
+  "series": "Empire",
+  "sn": 18,
+  "n": "Dark Horse, Empire #35 (2005), by John Jackson Miller",
+  "worlds": [
+   "Jabiim"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+   "https://www.darkhorse.com/Comics/10-428/Star-Wars-Empire-35"
+  ],
+  "evidence": "Wikipedia Empire: about 8 months after Yavin; issues #35",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Empire: The Wrong Side of the War",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Imperial Lieutenant Janek Sunber, posted to the prison base on Kalist VI, faces a Rebel raid for fuel and a prisoner Vader wants, and an old friend on the other side.",
+  "series": "Empire",
+  "sn": 19,
+  "n": "Dark Horse, Empire #36–40 (2005–2006), by Welles Hartley",
+  "worlds": [
+   "Jabiim"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/14-367/star-wars-empire-volume-7-the-wrong-side-of-the-war/",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+  ],
+  "evidence": "Wikipedia Empire: about 8 months after Yavin; issues #36-40",
+  "confidence": "medium",
+  "st": 19
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Rebellion: Crossroads",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Before the events of The Empire Strikes Back, the paths of Luke Skywalker, the Rebel Jorin Sol and the Imperial officer Janek Sunber begin to cross.",
+  "series": "Rebellion",
+  "sn": 1,
+  "n": "Dark Horse, Rebellion #0 (2006), by Thomas Andrews",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://youtini.com/media/rebellion-0-crossroads"
+  ],
+  "evidence": "Wikipedia list: Rebellion 0 ABY; #0 Crossroads",
+  "confidence": "medium",
+  "st": 5
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Rebellion: My Brother, My Enemy",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Nine months after Yavin, a wronged Janek Sunber takes his grievance against Luke to Darth Vader, while a captive aboard a Rebel flagship turns violent and imperils the fleet.",
+  "series": "Rebellion",
+  "sn": 2,
+  "n": "Dark Horse, Rebellion #1–5 (2006), by Rob Williams",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://en.wikipedia.org/wiki/Star_Wars:_Rebellion_(comics)"
+  ],
+  "evidence": "Wikipedia list: Rebellion 0 ABY; #1-5 My Brother, My Enemy",
+  "confidence": "medium",
+  "st": 5
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Rebellion: The Ahakista Gambit",
+  "k": "comic",
+  "audio": "na",
+  "syn": "With a bomb in his skull, Wyl Tarson, a crimelord’s lieutenant who informed for the Rebels, leads a team of misfits into an Imperial stronghold on Ahakista.",
+  "series": "Rebellion",
+  "sn": 3,
+  "n": "Dark Horse, Rebellion #6–10 (2007), by Rob Williams",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/14-956/Star-Wars-Rebellion-Volume-2-The-Ahakista-Gambit-TPB"
+  ],
+  "evidence": "Wikipedia list: Rebellion 0 ABY; #6-10 The Ahakista Gambit",
+  "confidence": "medium",
+  "st": 5
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Rebellion: Small Victories",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Doubting herself after botched missions, Lieutenant Deena Shan means to quit, until Luke and Leia are captured and saving them falls to her alone.",
+  "series": "Rebellion",
+  "sn": 4,
+  "n": "Dark Horse, Rebellion #11–14 (2006–2008), by Jeremy Barlow",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/15-307/star-wars-rebellion-vol-3-small-victories-tpb"
+  ],
+  "evidence": "Wikipedia list: Rebellion 0 ABY; #11-14 Small Victories",
+  "confidence": "medium",
+  "st": 5
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "0 ABY",
+  "t": "Rebellion: Vector",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Darth Vader plants false intelligence to draw Luke, Leia, Han and a commando team to a moon where Celeste Morne and the Muur Talisman have raised a Rakghoul threat.",
+  "series": "Rebellion",
+  "sn": 5,
+  "n": "Dark Horse, Rebellion #15–16 (2008), by Rob Williams",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.theforce.net/comics/darkhorse/cp_rebellion15.asp"
+  ],
+  "evidence": "Wikipedia list: Rebellion 0 ABY; #15-16 Vector",
+  "confidence": "medium",
+  "st": 5
+ },
+ {
+  "cont": "legends",
+  "era": "The New Jedi Order",
+  "y": "25 ABY",
+  "t": "Invasion: Refugees",
+  "k": "comic",
+  "audio": "na",
+  "syn": "The Yuuzhan Vong fall on the peaceful world of Artorias, scattering the royal Galfridian family, who are left to fight for survival apart from one another.",
+  "series": "Invasion",
+  "sn": 1,
+  "n": "Dark Horse, Invasion #0–5 (2009), by Tom Taylor",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/15-948/star-wars-invasion-volume-1-refugees-tpb/"
+  ],
+  "evidence": "Wikipedia list: Invasion 25 ABY; #0-5 Refugees",
+  "confidence": "high",
+  "st": 3
+ },
+ {
+  "cont": "legends",
+  "era": "The New Jedi Order",
+  "y": "25 ABY",
+  "t": "Invasion: Rescues",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Prince Finn flies into danger with Jacen and Jaina Solo, Kaye and Queen Nina turn a captured Vong ship on its makers, and King Caled wages underground war on Artorias.",
+  "series": "Invasion",
+  "sn": 2,
+  "n": "Dark Horse miniseries #1–6 (2010), by Tom Taylor",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/16-509/star-wars-invasion-volume-2-rescues"
+  ],
+  "evidence": "Wikipedia list: Invasion 25 ABY; Rescues #1-6 Rescues",
+  "confidence": "high",
+  "st": 3
+ },
+ {
+  "cont": "legends",
+  "era": "The New Jedi Order",
+  "y": "25 ABY",
+  "t": "Invasion: Revelations",
+  "k": "comic",
+  "audio": "na",
+  "syn": "The Galfridians lead refugees toward a haven under Imperial rule that may not be safe, while Finn and Jedi Master Dray slip into Coruscant and dig up secrets.",
+  "series": "Invasion",
+  "sn": 3,
+  "n": "Dark Horse miniseries #1–5 (2011), by Tom Taylor",
+  "worlds": [
+   "Coruscant"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/17-881/star-wars-invasion-volume-3revelations-tpb"
+  ],
+  "evidence": "Wikipedia list: Invasion 25 ABY; Revelations #1-5 Revelations",
+  "confidence": "medium",
+  "st": 3
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "5 ABY",
+  "t": "X-Wing Rogue Squadron: The Rebel Opposition",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Wedge Antilles leads Rogue Squadron to retrieve a downed man on Mrisst, where the locals resent the Rebel Alliance even more than they resent the Empire.",
+  "series": "X-Wing: Rogue Squadron",
+  "sn": 1,
+  "n": "Dark Horse, X-Wing: Rogue Squadron #1–4 (1995), by Michael A. Stackpole and Mike Baron",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Comics/94-432/Star-Wars-X-Wing-Rogue-Squadron-1The-Rebel-Opposition-Part-1-of-4"
+  ],
+  "evidence": "List arc \"The Rebel Opposition\" #1–4; year is series-level: \"X-Wing Rogue Squadron ... 5 ABY\"",
+  "confidence": "medium",
+  "st": 10
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "5 ABY",
+  "t": "X-Wing Rogue Squadron: The Phantom Affair",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A group spreads the lie that the Battle of Endor never happened. Wedge Antilles and Rogue Squadron, who fought there, set out to defend the memory of the friends they lost.",
+  "series": "X-Wing: Rogue Squadron",
+  "sn": 2,
+  "n": "Dark Horse, X-Wing: Rogue Squadron #5–8, by Michael A. Stackpole and Darko Macan",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/46-995/star-wars-x-wing-rogue-squadron-the-phantom-affair-tpb/"
+  ],
+  "evidence": "List arc \"The Phantom Affair\" #5–8; year is series-level: \"X-Wing Rogue Squadron ... 5 ABY\"",
+  "confidence": "medium",
+  "st": 10
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "5 ABY",
+  "t": "X-Wing Rogue Squadron: Battleground: Tatooine",
+  "k": "comic",
+  "audio": "na",
+  "syn": "On Tatooine, Jabba the Hutt has left behind a hidden cache of stolen Imperial hardware and weapons, and Rogue Squadron must keep it out of the hands of his would-be successors.",
+  "series": "X-Wing: Rogue Squadron",
+  "sn": 3,
+  "n": "Dark Horse, X-Wing: Rogue Squadron #9–12, by Michael A. Stackpole and Jan Strnad",
+  "worlds": [
+   "Tatooine"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/47-506/Star-Wars-X-Wing-Rogue-Squadron---Battleground-Tatooine-TPB",
+   "https://www.darkhorse.com/Books/13-911/Star-Wars-Omnibus--X-Wing-Rogue-Squadron-Vol-2-TPB"
+  ],
+  "evidence": "List arc \"Battleground: Tatooine\" #9–12; year is series-level: \"X-Wing Rogue Squadron ... 5 ABY\"; Omnibus 2: keep a weapons cache from Jabba's would-be successors",
+  "confidence": "medium",
+  "st": 10
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "5 ABY",
+  "t": "X-Wing Rogue Squadron: The Warrior Princess",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Rogue pilot Plourr is called back to her home planet, which is torn by civil strife, and finds that she is wanted there as a princess. The squadron is drawn into the fight for peace.",
+  "series": "X-Wing: Rogue Squadron",
+  "sn": 4,
+  "n": "Dark Horse, X-Wing: Rogue Squadron #13–16",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/47-694/star-wars-x-wing-rogue-squadron-the-warrior-princess-tpb/",
+   "https://www.darkhorse.com/Books/13-911/Star-Wars-Omnibus--X-Wing-Rogue-Squadron-Vol-2-TPB"
+  ],
+  "evidence": "List arc \"The Warrior Princess\" #13–16; year is series-level: \"X-Wing Rogue Squadron ... 5 ABY\"; DH: 'requested to return to her home planet . . . as a princess'",
+  "confidence": "medium",
+  "st": 10
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "5 ABY",
+  "t": "X-Wing Rogue Squadron: Requiem for a Rogue",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Rogue Squadron sets out to rescue a downed cruiser that has fallen into the grip of an ancient evil, a mission that pits its X-wing pilots against far more than Imperial fighters.",
+  "series": "X-Wing: Rogue Squadron",
+  "sn": 5,
+  "n": "Dark Horse, X-Wing: Rogue Squadron #17–20",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/13-911/Star-Wars-Omnibus--X-Wing-Rogue-Squadron-Vol-2-TPB"
+  ],
+  "evidence": "List arc \"Requiem for a Rogue\" #17–20; year is series-level: \"X-Wing Rogue Squadron ... 5 ABY\"",
+  "confidence": "low",
+  "st": 10
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "5 ABY",
+  "t": "X-Wing Rogue Squadron: In the Empire’s Service",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Wedge Antilles and the Rogues are sent to settle the score with the Imperial 181st Fighter Division, led by Baron Fel, the officer who once trained Wedge and many of his pilots.",
+  "series": "X-Wing: Rogue Squadron",
+  "sn": 6,
+  "n": "Dark Horse, X-Wing: Rogue Squadron #21–24",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/48-392/star-wars-x-wing-rogue-squadron-in-the-empires-service-tpb/",
+   "https://www.darkhorse.com/Books/13-912/Star-Wars-Omnibus--X-Wing-Rogue-Squadron-Volume-3"
+  ],
+  "evidence": "List arc \"In the Empire's Service\" #21–24; year is series-level: \"X-Wing Rogue Squadron ... 5 ABY\"; DH Omnibus 3 lists this title, issues #21-35 overall",
+  "confidence": "medium",
+  "st": 10
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "5 ABY",
+  "t": "X-Wing Rogue Squadron: The Making of Baron Fel",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Shot down over Brentaal, the Empire’s top ace, Baron Soontir Fel, tells his Rebel interrogators of the corruption and deceit that set him on the road to defection.",
+  "series": "X-Wing: Rogue Squadron",
+  "sn": 7,
+  "n": "Dark Horse, X-Wing: Rogue Squadron #25 (1997), by Michael A. Stackpole",
+  "worlds": [
+   "Brentaal IV"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/13-912/Star-Wars-Omnibus--X-Wing-Rogue-Squadron-Volume-3",
+   "https://www.darkhorse.com/comics/96-858/star-wars-x-wing-rogue-squadron-25-the-making-of-baron-fel/"
+  ],
+  "evidence": "List arc \"The Making of Baron Fel\" #25; year is series-level: \"X-Wing Rogue Squadron ... 5 ABY\"; DH Omnibus 3 lists this title, issues #21-35 overall",
+  "confidence": "medium",
+  "st": 10
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "5 ABY",
+  "t": "X-Wing Rogue Squadron: Family Ties",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Wedge has unwelcome news for Rogue Squadron: the pilots who were already wary of fighting Baron Fel, the Empire’s best ace, may now have to fly beside him.",
+  "series": "X-Wing: Rogue Squadron",
+  "sn": 8,
+  "n": "Dark Horse, X-Wing: Rogue Squadron #26–27 (1998), by Michael A. Stackpole",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/13-912/Star-Wars-Omnibus--X-Wing-Rogue-Squadron-Volume-3",
+   "https://www.darkhorse.com/Comics/96-863/Star-Wars-X-Wing-Rogue-Squadron-26Family-Ties-Part-1-of-2"
+  ],
+  "evidence": "List arc \"Family Ties\" #26–27; year is series-level: \"X-Wing Rogue Squadron ... 5 ABY\"; DH Omnibus 3 lists this title, issues #21-35 overall",
+  "confidence": "medium",
+  "st": 10
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "5 ABY",
+  "t": "X-Wing Rogue Squadron: Masquerade",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Interim Emperor Sate Pestage wants to defect to the Alliance and hand it Coruscant. Ysanne Isard sees the move coming, and a deadly game begins with Rogue Squadron’s fate at stake.",
+  "series": "X-Wing: Rogue Squadron",
+  "sn": 9,
+  "n": "Dark Horse, X-Wing: Rogue Squadron #28–31, by Michael A. Stackpole",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/13-912/Star-Wars-Omnibus--X-Wing-Rogue-Squadron-Volume-3",
+   "https://www.darkhorse.com/books/49-456/star-wars-x-wing-rogue-squadron-masquerade-tpb/"
+  ],
+  "evidence": "List arc \"Masquerade\" #28–31; year is series-level: \"X-Wing Rogue Squadron ... 5 ABY\"; DH Omnibus 3 lists this title, issues #21-35 overall",
+  "confidence": "medium",
+  "st": 10
+ },
+ {
+  "cont": "legends",
+  "era": "Rebellion",
+  "y": "5 ABY",
+  "t": "X-Wing Rogue Squadron: Mandatory Retirement",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Acting Emperor Pestage has been captured. Rogue Squadron must get him out while Ysanne Isard, who wants the Imperial throne for herself, closes in with her Star Destroyers.",
+  "series": "X-Wing: Rogue Squadron",
+  "sn": 10,
+  "n": "Dark Horse, X-Wing: Rogue Squadron #32–35, by Michael A. Stackpole",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/13-912/Star-Wars-Omnibus--X-Wing-Rogue-Squadron-Volume-3",
+   "https://www.darkhorse.com/Books/49-533/Star-Wars-X-Wing-Rogue-Squadron---Mandatory-Retirement-TPB"
+  ],
+  "evidence": "List arc \"Mandatory Retirement\" #32–35; year is series-level: \"X-Wing Rogue Squadron ... 5 ABY\"; DH Omnibus 3 lists this title, issues #21-35 overall",
+  "confidence": "medium",
+  "st": 10
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964 BBY",
+  "t": "Knights of the Old Republic: Crossroads",
+  "k": "comic",
+  "audio": "na",
+  "syn": "On Taris, a Jedi trainee whose ability is in doubt crosses paths with an older, more accomplished Jedi who is busy with a major mission of his own.",
+  "series": "Knights of the Old Republic",
+  "sn": 1,
+  "n": "Dark Horse, Knights of the Old Republic #0 (2006), by John Jackson Miller",
+  "worlds": [
+   "Taris"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/commencement-9781593076405",
+   "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic0/"
+  ],
+  "evidence": "List arc \"Crossroads\" #0; year is series-level: \"3964–3963 BBY\"; jedi-bibliothek: Commencement #0-6, '3964 VSY'",
+  "confidence": "high",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964 BBY",
+  "t": "Knights of the Old Republic: Commencement",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Padawan Zayne Carrick is accused of murdering his fellow students and hunted by his own Masters. In the under-city of Taris he turns to criminals and a salvaged droid for help.",
+  "series": "Knights of the Old Republic",
+  "sn": 2,
+  "n": "Dark Horse, Knights of the Old Republic #1–6 (2006), by John Jackson Miller",
+  "worlds": [
+   "Taris"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/commencement-9781593076405",
+   "https://www.darkhorse.com/books/13-990/star-wars-knights-of-the-old-republic-vol-1-commencement-tpb/"
+  ],
+  "evidence": "List arc \"Commencement\" #1–6; year is series-level: \"3964–3963 BBY\"; jedi-bibliothek: Commencement #0-6, '3964 VSY'",
+  "confidence": "high",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Flashpoint",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Wanted for murder, Zayne Carrick travels with the crook Gryph, the droid Elbee and the crew of the Last Resort, and lands in the middle of the Mandalorian Wars.",
+  "series": "Knights of the Old Republic",
+  "sn": 3,
+  "n": "Dark Horse, Knights of the Old Republic #7–8, #10, by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/13-472/Star-Wars-Knights-of-the-Old-Republic-Vol-2--Flashpoint-TPB"
+  ],
+  "evidence": "List arc \"Flashpoint\" #7–8, #10; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,963 BBY",
+  "t": "Knights of the Old Republic: Flashpoint Interlude: Homecoming",
+  "k": "comic",
+  "audio": "na",
+  "syn": "After the Sith War, a Jedi trains only the most gifted seers to head off a Sith return, but her single focus leaves room for dark influences inside the Order.",
+  "series": "Knights of the Old Republic",
+  "sn": 4,
+  "n": "Dark Horse, Knights of the Old Republic #9 (2006), by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://jedi-bibliothek.de/?p=104250",
+   "https://farawaypress.com/?p=19229"
+  ],
+  "evidence": "List arc \"Flashpoint Interlude: Homecoming\" #9; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Reunion",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Short of money and still on the run, Zayne Carrick and the crew of the Last Resort plan a heist, unaware that bounty hunters, the Moomo Brothers among them, are closing in.",
+  "series": "Knights of the Old Republic",
+  "sn": 5,
+  "n": "Dark Horse, Knights of the Old Republic #11–12 (2006–2007), by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic11/"
+  ],
+  "evidence": "List arc \"Reunion\" #11–12; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Days of Fear",
+  "k": "comic",
+  "audio": "na",
+  "syn": "With the Last Resort’s crew split up and a mysterious figure hunting for Camper, fugitive Zayne is driven to his enemies as he tries to head off a catastrophe.",
+  "series": "Knights of the Old Republic",
+  "sn": 6,
+  "n": "Dark Horse, Knights of the Old Republic #13–15 (2007), by John Jackson Miller",
+  "worlds": [
+   "Ralltiir"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/14-957/Star-Wars-Knights-of-the-Old-Republic-Volume-3--Days-of-Fear-Nights-of-Anger-TPB",
+   "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic13/",
+   "https://farawaypress.com/?p=19239"
+  ],
+  "evidence": "List arc \"Days of Fear\" #13–15; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Nights of Anger",
+  "k": "comic",
+  "audio": "na",
+  "syn": "To find a cure for Camper, Jarael ventures into hostile territory on Arkania, a world that scorns offshoots like the two of them and treats them as criminals.",
+  "series": "Knights of the Old Republic",
+  "sn": 7,
+  "n": "Dark Horse, Knights of the Old Republic #16–18 (2007), by John Jackson Miller",
+  "worlds": [
+   "Arkania"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/14-957/Star-Wars-Knights-of-the-Old-Republic-Volume-3--Days-of-Fear-Nights-of-Anger-TPB",
+   "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic16/"
+  ],
+  "evidence": "List arc \"Nights of Anger\" #16–18; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Daze of Hate",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Lord Adasca, a megalomaniac tycoon, gathers key players, Zayne and a cornered Jarael among them, to reveal a scheme that threatens both the Republic and the Mandalorians.",
+  "series": "Knights of the Old Republic",
+  "sn": 8,
+  "n": "Dark Horse, Knights of the Old Republic #19–21 (2007), by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/15-042/Star-Wars-Knights-of-the-Old-Republic-Volume-4--Daze-of-Hate-Knights-of-Suffering-TPB",
+   "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic19/"
+  ],
+  "evidence": "List arc \"Daze of Hate\" #19–21; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Knights of Suffering",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Zayne Carrick, still a fugitive, goes back to Taris, where the crime he is accused of took place, and finds the planet overrun by the Mandalorian army.",
+  "series": "Knights of the Old Republic",
+  "sn": 9,
+  "n": "Dark Horse, Knights of the Old Republic #22–24 (2007), by John Jackson Miller",
+  "worlds": [
+   "Taris"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/15-042/Star-Wars-Knights-of-the-Old-Republic-Volume-4--Daze-of-Hate-Knights-of-Suffering-TPB",
+   "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic22/"
+  ],
+  "evidence": "List arc \"Knights of Suffering\" #22–24; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Vector",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A vision draws the Jedi Covenant’s eye to Taris, where its agent Celeste Morne is activated. She faces an ancient Sith artifact, a Mandalorian army and the fugitive Zayne Carrick.",
+  "series": "Knights of the Old Republic",
+  "sn": 10,
+  "n": "Dark Horse, Knights of the Old Republic #25–28, by John Jackson Miller",
+  "worlds": [
+   "Taris"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/15-828/Star-Wars-Vector-Volume-1-of-2"
+  ],
+  "evidence": "List arc \"Vector\" #25–28; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Exalted",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Seeking to clear his name, Zayne is led to Odryn, a closed Feeorin world, and a hidden store of Sith artifacts gathered by the Jedi Masters who framed him.",
+  "series": "Knights of the Old Republic",
+  "sn": 11,
+  "n": "Dark Horse, Knights of the Old Republic #29–30 (2008), by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic29/"
+  ],
+  "evidence": "List arc \"Exalted\" #29–30; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Turnabout",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Fugitive Padawan Zayne heads to the authorities, hoping to clear himself of killing his fellow students and to expose the Jedi Masters and secret Covenant that framed him.",
+  "series": "Knights of the Old Republic",
+  "sn": 12,
+  "n": "Dark Horse, Knights of the Old Republic #31 (2008), by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/comics/15-494/star-wars-knights-of-the-old-republic-31-turnabout/"
+  ],
+  "evidence": "List arc \"Turnabout\" #31; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Vindication",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Still a fugitive, Zayne Carrick makes his decisive bid to clear his name, which means going to Coruscant and confronting his own Master, Lucien Draay.",
+  "series": "Knights of the Old Republic",
+  "sn": 13,
+  "n": "Dark Horse, Knights of the Old Republic #32–35, by John Jackson Miller",
+  "worlds": [
+   "Coruscant"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/16-017/star-wars-knights-of-the-old-republic-volume-6-vindication-tpb/"
+  ],
+  "evidence": "List arc \"Vindication\" #32–35; year is series-level: \"3964–3963 BBY\"; collection is #29-35",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Prophet Motive",
+  "k": "comic",
+  "audio": "na",
+  "syn": "On Metellos 3, where promises are traded like financial instruments, a long-shot swindle goes wrong, drawing in Gryph, Jarael and the Mandalorian Rohlan.",
+  "series": "Knights of the Old Republic",
+  "sn": 14,
+  "n": "Dark Horse, Knights of the Old Republic #36–37 (2008–2009), by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/16-329/Star-Wars-Knights-of-the-Old-Republic-Volume-7----Dueling-Ambitions-TPB",
+   "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic36/"
+  ],
+  "evidence": "List arc \"Prophet Motive\" #36–37; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Faithful Execution",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Aboard the drifting luxury liner Chancellor Fillorean, Zayne, Jarael, Slyssk and Rohlan look into what seems to be a haunted-ship mystery.",
+  "series": "Knights of the Old Republic",
+  "sn": 15,
+  "n": "Dark Horse, Knights of the Old Republic #38 (2009), by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/16-329/Star-Wars-Knights-of-the-Old-Republic-Volume-7----Dueling-Ambitions-TPB",
+   "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic38/"
+  ],
+  "evidence": "List arc \"Faithful Execution\" #38; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Dueling Ambitions",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Zayne, now settled on Taris and taking an interest in its sporting heroes, enters the Open, a contest mixing combat sports and racing in the arenas of Jervo’s World.",
+  "series": "Knights of the Old Republic",
+  "sn": 16,
+  "n": "Dark Horse, Knights of the Old Republic #39–41 (2009), by John Jackson Miller",
+  "worlds": [
+   "Taris"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/16-329/Star-Wars-Knights-of-the-Old-Republic-Volume-7----Dueling-Ambitions-TPB",
+   "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic39/"
+  ],
+  "evidence": "List arc \"Dueling Ambitions\" #39–41; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Masks",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A quarrel with Zayne leaves Jarael unsure of her place in his life, and as the Jedi Malak pushes her toward a choice, the Mandalorian Rohlan has his own interest in her.",
+  "series": "Knights of the Old Republic",
+  "sn": 17,
+  "n": "Dark Horse, Knights of the Old Republic #42 (2009), by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/16-380/Star-Wars-Knights-of-the-Old-Republic-Volume-8----Destroyer-TPB",
+   "https://www.darkhorse.com/comics/15-954/star-wars-knights-of-the-old-republic-42-masks"
+  ],
+  "evidence": "List arc \"Masks\" #42; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: The Reaping",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Zayne and his crew slip into a comet mine. Gryph expects a quick-cash con, but Zayne and Jarael mean to free the enslaved miners, and their cover may not hold.",
+  "series": "Knights of the Old Republic",
+  "sn": 18,
+  "n": "Dark Horse, Knights of the Old Republic #43–44 (2009), by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/16-380/Star-Wars-Knights-of-the-Old-Republic-Volume-8----Destroyer-TPB",
+   "https://www.darkhorse.com/comics/15-955/star-wars-knights-of-the-old-republic-43-the-reaping-part-1"
+  ],
+  "evidence": "List arc \"The Reaping\" #43–44; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,963 BBY",
+  "t": "Knights of the Old Republic: Destroyer",
+  "k": "comic",
+  "audio": "na",
+  "syn": "To break the slaving Crucible from inside, Zayne lets himself be captured and taken to its training facility, where an old enemy of Jarael’s turns up.",
+  "series": "Knights of the Old Republic",
+  "sn": 19,
+  "n": "Dark Horse, Knights of the Old Republic #45–46 (2009), by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/16-380/Star-Wars-Knights-of-the-Old-Republic-Volume-8----Destroyer-TPB",
+   "https://jedi-bibliothek.de/?p=104297"
+  ],
+  "evidence": "List arc \"Destroyer\" #45–46; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,964–3,963 BBY",
+  "t": "Knights of the Old Republic: Demon",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Zayne and his con-artist partner Gryph uncover the truth about Jarael and the Mandalorian deserter Rohlan, as one companion’s past returns and puts them all in deadly danger.",
+  "series": "Knights of the Old Republic",
+  "sn": 20,
+  "n": "Dark Horse, Knights of the Old Republic #47–50, by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/16-646/Star-Wars-Knights-of-the-Old-Republic-Volume-9---Demon-TPB"
+  ],
+  "evidence": "List arc \"Demon\" #47–50; year is series-level: \"3964–3963 BBY\"",
+  "confidence": "medium",
+  "st": 21
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Broken",
+  "k": "comic",
+  "audio": "na",
+  "syn": "More than a century after the films, the Jedi Temple comes under attack, an Emperor is betrayed and the Sith rise anew, setting the stage for Cade Skywalker’s story.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 1,
+  "n": "Dark Horse, Legacy vol. 1 #1–3, #5–7 (2006–2007), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/13-459/Star-Wars-Legacy-Volume-1--Broken-TPB/"
+  ],
+  "evidence": "List arc \"Broken\" #1–3, #5–7; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Noob",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Stormtrooper recruit Anson Trask joins the 407th’s Joker Squad, overseen by Darth Maleval, as it is sent from Yinchorr to storm a defecting legion loyal to Roan Fel.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 2,
+  "n": "Dark Horse, Legacy vol. 1 #4 (2006), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [
+   "Yinchorr"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/14-990/Star-Wars-Legacy-Volume-2--Shards-TPB",
+   "https://www.theforce.net/comics/darkhorse/cp_legacy04.asp",
+   "https://youtini.com/media/legacy-04-noob"
+  ],
+  "evidence": "List arc \"Noob\" #4; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Allies",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Behind the attack on Ossus and the betrayal of Emperor Roan Fel lie secret alliances, as Grand Moff Nyna Calixte and Darth Maladi run intelligence for Empire and Sith.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 3,
+  "n": "Dark Horse, Legacy vol. 1 #8 (2007), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/14-990/Star-Wars-Legacy-Volume-2--Shards-TPB",
+   "https://www.darkhorse.com/Comics/14-071/Star-Wars-Legacy-8",
+   "https://youtini.com/media/legacy-08-allies"
+  ],
+  "evidence": "List arc \"Allies\" #8; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Trust Issues",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Emperor Roan Fel reaches out to the remnants of the Galactic Alliance, the Sith send an agent to wreck the pact, and Nyna Calixte wakes a long-dormant spy.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 4,
+  "n": "Dark Horse, Legacy vol. 1 #9–10 (2007), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/14-990/Star-Wars-Legacy-Volume-2--Shards-TPB",
+   "https://www.darkhorse.com/comics/14-072/star-wars-legacy-9-trust-issues-part-1/"
+  ],
+  "evidence": "List arc \"Trust Issues\" #9–10; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: The Ghosts of Ossus",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Cade Skywalker takes up a lightsaber again, though not as the Jedi hoped, while Deliah Blue and Jariah Syn, betrayed to a deadly enemy, must tell what they know of him.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 5,
+  "n": "Dark Horse, Legacy vol. 1 #11–12 (2007), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/14-990/Star-Wars-Legacy-Volume-2--Shards-TPB",
+   "https://www.darkhorse.com/comics/14-074/star-wars-legacy-11/",
+   "https://youtini.com/media/legacy-11-ghosts-part-1"
+  ],
+  "evidence": "List arc \"The Ghosts of Ossus\" #11–12; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Ready to Die",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Darth Krayt is close to ruling the whole galaxy, and he is growing tired of the resistance that the deposed Emperor Roan Fel still puts up against the Sith.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 6,
+  "n": "Dark Horse, Legacy vol. 1 #13 (2007), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/14-990/Star-Wars-Legacy-Volume-2--Shards-TPB",
+   "https://youtini.com/media/legacy-13-ready-to-die"
+  ],
+  "evidence": "List arc \"Ready to Die\" #13; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Claws of the Dragon",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Cade Skywalker is taken captive by the Sith and faces a hard choice: stay the prisoner of their Emperor, Darth Krayt, or become his thrall.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 7,
+  "n": "Dark Horse, Legacy vol. 1 #14–19 (2007–2008), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/15-258/star-wars-legacy-volume-3-claws-of-the-dragon-tpb/"
+  ],
+  "evidence": "List arc \"Claws of the Dragon\" #14–19; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Indomitable",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Admiral Gar Stazi, seven years into a hit-and-run war on the Sith Empire, stakes his whole Alliance fleet on seizing a secret Imperial project that is nearly finished.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 8,
+  "n": "Dark Horse, Legacy vol. 1 #20–21 (2008), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/15-830/Star-Wars-Legacy-Volume-4--Alliance-TPB",
+   "https://youtini.com/media/legacy-20-indomitable-part-1"
+  ],
+  "evidence": "List arc \"Indomitable\" #20–21; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: The Wrath of the Dragon",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Emperor Darth Krayt makes a whole race suffer for betraying him, with effects reaching the Outer Rim, and punishes failure harshly among his own Sith.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 9,
+  "n": "Dark Horse, Legacy vol. 1 #22 (2008), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/15-830/Star-Wars-Legacy-Volume-4--Alliance-TPB",
+   "https://www.darkhorse.com/Comics/14-883/Star-Wars-Legacy-22",
+   "https://youtini.com/media/legacy-22-the-wrath-of-the-dragon"
+  ],
+  "evidence": "List arc \"The Wrath of the Dragon\" #22; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Loyalties",
+  "k": "comic",
+  "audio": "na",
+  "syn": "The pirate Rav has set nearly every bounty hunter in the galaxy on Cade Skywalker’s trail, so Cade turns the hunt around and goes after Rav himself.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 10,
+  "n": "Dark Horse, Legacy vol. 1 #23–24 (2008), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/15-834/Star-Wars-Legacy-Volume-5--The-Hidden-Temple-TPB",
+   "https://youtini.com/media/legacy-23-loyalties-part-1"
+  ],
+  "evidence": "List arc \"Loyalties\" #23–24; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: The Hidden Temple",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Cade Skywalker and his uncle seek a hidden Jedi temple on Taivas to ask the Jedi to help assassinate Darth Krayt, unaware that Imperial Knights are tracking them.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 11,
+  "n": "Dark Horse, Legacy vol. 1 #25–26 (2008), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/15-834/Star-Wars-Legacy-Volume-5--The-Hidden-Temple-TPB",
+   "https://www.theforce.net/comics/darkhorse/cp_legacy25.asp",
+   "https://youtini.com/media/legacy-25-the-hidden-temple-part-1"
+  ],
+  "evidence": "List arc \"The Hidden Temple\" #25–26; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Into the Core",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Darth Wyyrlok sees Darth Krayt weakening from Yuuzhan Vong bioforms and braves the Deep Core, seeking a cure at the birthplace of the ancient Sith Lord Andeddu.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 12,
+  "n": "Dark Horse, Legacy vol. 1 #27 (2008), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/15-830/Star-Wars-Legacy-Volume-4--Alliance-TPB",
+   "https://www.darkhorse.com/comics/15-530/star-wars-legacy-27/",
+   "https://youtini.com/book/legacy-27-into-the-core"
+  ],
+  "evidence": "List arc \"Into the Core\" #27; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Vector",
+  "k": "comic",
+  "audio": "na",
+  "syn": "A powerful Force-related threat that has crossed earlier eras, beginning more than 4,000 years before, reaches Cade Skywalker’s time and the heirs of his family.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 13,
+  "n": "Dark Horse, Legacy vol. 1 #28–31 (2008), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/comics/15-531/star-wars-legacy-28-vector-part-9/"
+  ],
+  "evidence": "List arc \"Vector\" #28–31; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Fight Another Day",
+  "k": "comic",
+  "audio": "na",
+  "syn": "As Darth Krayt tries to wipe out the Mon Calamari, only the Mon Cal Rangers guard the refugees, and a Sith weapon drives them to seek help from an unlikely source.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 14,
+  "n": "Dark Horse, Legacy vol. 1 #32–33 (2009), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/16-331/Star-Wars-Legacy-Volume-7----Storms-TPB",
+   "https://www.darkhorse.com/comics/15-535/star-wars-legacy-32-fight-another-day-part-1",
+   "https://youtini.com/media/legacy-32-fight-another-day-part-1"
+  ],
+  "evidence": "List arc \"Fight Another Day\" #32–33; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Storms",
+  "k": "comic",
+  "audio": "na",
+  "syn": "After battling Darth Krayt, Cade and his crew fly through a lightning storm with the badly wounded Azlyn Rae and Shado Vao, hoping Bantha Rawk can help save Azlyn.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 15,
+  "n": "Dark Horse, Legacy vol. 1 #34–35 (2009), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/16-331/Star-Wars-Legacy-Volume-7----Storms-TPB",
+   "https://www.darkhorse.com/comics/15-537/star-wars-legacy-34-storms-part-1/",
+   "https://youtini.com/media/legacy-34-storms-part-1"
+  ],
+  "evidence": "List arc \"Storms\" #34–35; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Renegade",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Admiral Gar Stazi’s Alliance fleet joins Roan Fel’s Imperials to strike the Sith Empire, and Stazi must hold the shaky pact together and keep its members from cruelty.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 16,
+  "n": "Dark Horse, Legacy vol. 1 #36 (2009), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/16-331/Star-Wars-Legacy-Volume-7----Storms-TPB",
+   "https://www.darkhorse.com/comics/15-976/star-wars-legacy-36-renegade/",
+   "https://youtini.com/media/legacy-36-renegade"
+  ],
+  "evidence": "List arc \"Renegade\" #36; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Tatooine",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Cade has turned his back on the Jedi to seek quick money as a pirate, but Imperial agents and Black Sun assassins hunt him to Tatooine, where his family’s legacy waits.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 17,
+  "n": "Dark Horse, Legacy vol. 1 #37–40 (2009), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [
+   "Tatooine"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/16-552/star-wars-legacy-volume-8-tatooine-tpb/"
+  ],
+  "evidence": "List arc \"Tatooine\" #37–40; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Rogue’s End",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Rogue Squadron tries to rescue Mon Calamari refugees, but a Sith and a Mandalorian bounty hunter complicate the mission, which puts Hondo Karr at the centre of danger.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 18,
+  "n": "Dark Horse, Legacy vol. 1 #41 (2009), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/comics/16-140/star-wars-legacy-41-rogues-end/",
+   "https://youtini.com/media/legacy-41-rogue-s-end"
+  ],
+  "evidence": "List arc \"Rogue's End\" #41; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Divided Loyalties",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Alliance ships, Roan Fel’s Imperials and Jedi out of hiding take on the Sith together, with a traitor aboard and each side rethinking what it is fighting for.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 19,
+  "n": "Dark Horse, Legacy vol. 1 #42 (2009), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/comics/16-141/star-wars-legacy-42-divided-loyalties/",
+   "https://youtini.com/media/legacy-42-divided-loyalties"
+  ],
+  "evidence": "List arc \"Divided Loyalties\" #42; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Monster",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Cade and his friends are lured back to Wayland, now warped by alien biotechnology, where his father suffered his worst failure and Cade himself nearly died.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 20,
+  "n": "Dark Horse, Legacy vol. 1 #43–46 (2009–2010), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [
+   "Wayland"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/16-778/Star-Wars-Legacy-Volume-9--Monster-TPB"
+  ],
+  "evidence": "List arc \"Monster\" #43–46; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: The Fate of Dac",
+  "k": "comic",
+  "audio": "na",
+  "syn": "The Sith are poisoning the oceans of Dac to kill all life there, and Admiral Gar Stazi races to evacuate the Mon Calamari, unsure if his Imperial allies will help.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 21,
+  "n": "Dark Horse, Legacy vol. 1 #47 (2010), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [
+   "Mon Cala"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://marvel.com/comics/issue/54419/star_wars_legacy_2006_47"
+  ],
+  "evidence": "List arc \"The Fate of Dac\" #47; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "130–137 ABY",
+  "t": "Legacy: Extremes",
+  "k": "comic",
+  "audio": "na",
+  "syn": "The Galactic Alliance, Roan Fel’s exiled forces and the reunited Jedi prepare to strike the Sith Empire, while Cade Skywalker pursues a personal vendetta of his own.",
+  "series": "Legacy — Cade Skywalker",
+  "sn": 22,
+  "n": "Dark Horse, Legacy vol. 1 #48–50 (2010), by John Ostrander. Sources date the arcs 130 or 137 ABY, so the series’ span is given",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/17-549/Star-Wars-Legacy-Volume-10-Extremes"
+  ],
+  "evidence": "List arc \"Extremes\" #48–50; year is series-level: \"Legacy #0, 0½, 1–50 ... 130 ABY\"; DH Extremes says 133 years after Luke's final stand (differs from 130 ABY)",
+  "confidence": "medium",
+  "st": 23
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "138–140 ABY",
+  "t": "Legacy vol. 2: Prisoner of the Floating World",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Junk dealer Ania Solo comes across a broken communications droid and a missing lightsaber, and what looks like a small adventure lands her and her friends in serious trouble.",
+  "series": "Legacy — Ania Solo",
+  "sn": 1,
+  "n": "Dark Horse, Legacy vol. 2 #1–5, by Corinna Bechko and Gabriel Hardman",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/Books/22-246/Star-Wars-Legacy-Volume-II-Book-1-Prisoner-of-the-Floating-World-TPB"
+  ],
+  "evidence": "List arc \"Prisoner of the Floating World\" #1–5; year is series-level: \"Legacy Volume 2 #1–18 ... 138–140 ABY\"",
+  "confidence": "medium",
+  "st": 4
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "138–140 ABY",
+  "t": "Legacy vol. 2: Outcasts of the Broken Ring",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Ania Solo and Imperial Knight Jao Assam set out to hunt the Sith Lord Darth Wredd. The trail leads to the dead world of Mon Calamari and another Sith with an army of pirates.",
+  "series": "Legacy — Ania Solo",
+  "sn": 2,
+  "n": "Dark Horse, Legacy vol. 2 #6–10, by Corinna Bechko and Gabriel Hardman",
+  "worlds": [
+   "Mon Cala"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/22-247/star-wars-legacy-volume-2outcasts-of-the-broken-ring-tpb/"
+  ],
+  "evidence": "List arc \"Outcasts of the Broken Ring\" #6–10; year is series-level: \"Legacy Volume 2 #1–18 ... 138–140 ABY\"",
+  "confidence": "medium",
+  "st": 4
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "140 ABY",
+  "t": "Legacy vol. 2: Wanted: Ania Solo",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Accused of killing an Imperial Knight, Ania Solo is a wanted woman. With her friends wary, her ship compromised and the group split, bounty hunters close in on her.",
+  "series": "Legacy — Ania Solo",
+  "sn": 3,
+  "n": "Dark Horse, Legacy vol. 2 #11–15, by Corinna Bechko and Gabriel Hardman",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/23-651/star-wars-legacy-volume-3wanted-ania-solo-tpb/"
+  ],
+  "evidence": "List arc \"Wanted: Ania Solo\" #11–15; year is series-level: \"Legacy Volume 2 #1–18 ... 138–140 ABY\"; DH: set 140 years after A New Hope",
+  "confidence": "medium",
+  "st": 4
+ },
+ {
+  "cont": "legends",
+  "era": "Legacy",
+  "y": "138–140 ABY",
+  "t": "Legacy vol. 2: Empire of One",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Ania Solo and her companions mount a covert rescue that brings them into a showdown with the Sith, one that could shift the balance of power across the galaxy.",
+  "series": "Legacy — Ania Solo",
+  "sn": 4,
+  "n": "Dark Horse, Legacy vol. 2 #16–18, by Corinna Bechko and Gabriel Hardman",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://darkhorse.com/Books/23-652/Star-Wars-Legacy-Volume-4-Empire-of-One-TPB"
+  ],
+  "evidence": "List arc \"Empire of One\" #16–18; year is series-level: \"Legacy Volume 2 #1–18 ... 138–140 ABY\"; DH: collects #16-18 and #0½",
+  "confidence": "medium",
+  "st": 4
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "1,032 BBY",
+  "t": "Knight Errant: Aflame",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Eighteen-year-old Jedi Kerra Holt is left alone in Sith space after a mission fails, and must protect a colony caught between two warring Sith brothers, Odion and Daiman.",
+  "series": "Knight Errant — comics",
+  "sn": 1,
+  "n": "Dark Horse miniseries #0–5 (2010–2011), by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/17-161/star-wars-knight-errantaflame-trade-paperback-collection/"
+  ],
+  "evidence": "List arc \"Aflame\" #0–5; year is series-level: \"all 1,032 BBY\"",
+  "confidence": "high",
+  "st": 3
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "1,032 BBY",
+  "t": "Knight Errant: Deluge",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Working alone behind enemy lines, Kerra Holt aims to free her homeworld from the Sith, but a Hutt mastermind’s ambush makes her rescue mission look like suicide.",
+  "series": "Knight Errant — comics",
+  "sn": 2,
+  "n": "Dark Horse miniseries #1–5 (2011), by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/17-786/star-wars-knight-errant-volume-2deluge-tpb/"
+  ],
+  "evidence": "List arc \"Deluge\" #1–5; year is series-level: \"all 1,032 BBY\"",
+  "confidence": "high",
+  "st": 3
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "1,032 BBY",
+  "t": "Knight Errant: Escape",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Kerra Holt joins a hunt for an evil relic in hopes of learning what became of her missing parents, a quest that could put a weapon of terrible destruction in Sith hands.",
+  "series": "Knight Errant — comics",
+  "sn": 3,
+  "n": "Dark Horse miniseries #1–5, by John Jackson Miller",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/books/18-908/star-wars-knight-errant-volume-3escape-tpb/"
+  ],
+  "evidence": "List arc \"Escape\" #1–5; year is series-level: \"all 1,032 BBY\"; Wikipedia dates Escape June–Oct 2011, before Deluge; likely an error, published left null",
+  "confidence": "medium",
+  "st": 3
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "4,000 BBY",
+  "t": "Tales of the Jedi: Ulic Qel-Droma and the Beast Wars of Onderon",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Master Arca sends Ulic, Cay and Tott to Iziz on Onderon to end the 300-year Beast Wars, but Beast Riders soon seize Princess Galia and the Jedi must go after her.",
+  "series": "Tales of the Jedi",
+  "n": "Dark Horse, Tales of the Jedi #1–2 (1993), by Tom Veitch",
+  "worlds": [
+   "Onderon"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.youtini.com/book/tales-of-the-jedi-1-ulic-qel-droma-and-the-beast-wars-of-onderon-part-1"
+  ],
+  "evidence": "List arc \"Ulic Qel-Droma and the Beast Wars of Onderon\" #1–2; year is series-level: \"4,000–3,999 BBY\"",
+  "confidence": "medium"
+ },
+ {
+  "cont": "legends",
+  "era": "The Old Republic",
+  "y": "3,999 BBY",
+  "t": "Tales of the Jedi: The Saga of Nomi Sunrider",
+  "k": "comic",
+  "audio": "na",
+  "syn": "Bogga the Hutt is hunting for Adegan crystals, and his search puts a family that includes a Jedi Knight squarely in his sights.",
+  "series": "Tales of the Jedi",
+  "n": "Dark Horse, Tales of the Jedi #3–5 (1993), by Tom Veitch",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://youtini.com/media/tales-of-the-jedi-3-the-saga-of-nomi-sunrider-part-1"
+  ],
+  "evidence": "List arc \"The Saga of Nomi Sunrider\" #3–5; year is series-level: \"4,000–3,999 BBY\"",
+  "confidence": "medium"
+ }
+]

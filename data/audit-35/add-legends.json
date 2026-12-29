@@ -1,0 +1,628 @@
+[
+ {
+  "t": "Search for the Lost Jedi",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "Qui-Gon Jinn and Obi-Wan Kenobi set out to rescue the missing Jedi Master Adi Gallia, who is trapped in a hostile fortress.",
+  "worlds": [],
+  "sources": [
+   "https://gamebooks.org/Series/328/Show",
+   "https://www.goodreads.com/series/54323-star-wars-episode-i-adventures",
+   "https://starwarsbooks.info/episode-i-adventures-1-search-for-the-lost-jedi/"
+  ],
+  "evidence": "1. Search for the Lost Jedi (1999)",
+  "y": "32 BBY",
+  "series": "Episode I Adventures",
+  "sn": 1,
+  "st": 15,
+  "n": "Scholastic, Episode I Adventures #1 (1999), by Ryder Windham; issued as a story and a companion game book",
+  "cont": "legends"
+ },
+ {
+  "t": "The Bartokk Assassins",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "A gamebook chase after a freighter of stolen spacecraft seized by insectoid Bartokk assassins, with a hostage to free and a high-tech device to recover.",
+  "worlds": [],
+  "sources": [
+   "https://gamebooks.org/Series/328/Show",
+   "https://www.goodreads.com/series/54323-star-wars-episode-i-adventures",
+   "https://starwarsbooks.info/legends-bby-aby-timeline/",
+   "https://gamebooks.org/swe1list.htm"
+  ],
+  "evidence": "2. The Bartokk Assassins (1999) / starwarsbooks timeline lists it at 32 BBY",
+  "y": "32 BBY",
+  "series": "Episode I Adventures",
+  "sn": 2,
+  "st": 15,
+  "n": "Scholastic, Episode I Adventures #2 (1999), by Ryder Windham; issued as a story and a companion game book",
+  "cont": "legends"
+ },
+ {
+  "t": "The Fury of Darth Maul",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "The player, as a Sith agent, sets out to recover the remaining droid starfighters and to take revenge on the Bartokk assassins who now hold them.",
+  "worlds": [],
+  "sources": [
+   "https://gamebooks.org/Series/328/Show",
+   "https://www.goodreads.com/series/54323-star-wars-episode-i-adventures",
+   "https://starwarsbooks.info/legends-bby-aby-timeline/",
+   "https://gamebooks.org/swe1list.htm"
+  ],
+  "evidence": "3. The Fury of Darth Maul (1999) / starwarsbooks timeline lists it at 32 BBY",
+  "y": "32 BBY",
+  "series": "Episode I Adventures",
+  "sn": 3,
+  "st": 15,
+  "n": "Scholastic, Episode I Adventures #3 (1999), by Ryder Windham; issued as a story and a companion game book",
+  "cont": "legends"
+ },
+ {
+  "t": "Jedi Emergency",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "At an academy on Corulag, the player must save a Force-sensitive child from a misguided scientist while also stopping Bartokk bombs.",
+  "worlds": [
+   "Corulag"
+  ],
+  "sources": [
+   "https://gamebooks.org/Series/328/Show",
+   "https://www.goodreads.com/series/54323-star-wars-episode-i-adventures",
+   "https://starwarsbooks.info/legends-bby-aby-timeline/",
+   "https://gamebooks.org/swe1list.htm"
+  ],
+  "evidence": "4. Jedi Emergency (1999) / starwarsbooks timeline lists it at 33 BBY",
+  "y": "33 BBY",
+  "series": "Episode I Adventures",
+  "sn": 4,
+  "st": 15,
+  "n": "Scholastic, Episode I Adventures #4 (1999), by Ryder Windham; issued as a story and a companion game book",
+  "cont": "legends"
+ },
+ {
+  "t": "The Ghostling Children",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "Playing a slave on Tatooine, the reader must get into Gardulla the Hutt’s fortress and rescue Ghostling children who have been kidnapped to be sold.",
+  "worlds": [
+   "Tatooine"
+  ],
+  "sources": [
+   "https://gamebooks.org/Series/328/Show",
+   "https://www.goodreads.com/series/54323-star-wars-episode-i-adventures",
+   "https://starwarsbooks.info/legends-bby-aby-timeline/",
+   "https://gamebooks.org/swe1list.htm",
+   "https://youtini.com/media/episode-i-adventures-5-the-ghostling-children"
+  ],
+  "evidence": "5. The Ghostling Children (2000) / Sources differ: starwarsbooks timeline 33 BBY; youtini 32 BBY, a week before The Phantom Menace",
+  "y": "33–32 BBY",
+  "series": "Episode I Adventures",
+  "sn": 5,
+  "st": 15,
+  "n": "Scholastic, Episode I Adventures #5 (2000), by Dave Wolverton; issued as a story and a companion game book",
+  "cont": "legends"
+ },
+ {
+  "t": "The Hunt for Anakin Skywalker",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "The reader plays Sebulba or one of his friends and sets out to track down one of the children who helped free the captive Ghostlings.",
+  "worlds": [
+   "Tatooine"
+  ],
+  "sources": [
+   "https://gamebooks.org/Series/328/Show",
+   "https://www.goodreads.com/series/54323-star-wars-episode-i-adventures",
+   "https://starwarsbooks.info/legends-bby-aby-timeline/",
+   "https://gamebooks.org/swe1list.htm"
+  ],
+  "evidence": "6. The Hunt for Anakin Skywalker (2000) / starwarsbooks timeline lists it at 33 BBY",
+  "y": "33 BBY",
+  "series": "Episode I Adventures",
+  "sn": 6,
+  "st": 15,
+  "n": "Scholastic, Episode I Adventures #6 (2000), by Dave Wolverton; issued as a story and a companion game book",
+  "cont": "legends"
+ },
+ {
+  "t": "Capture Arawynne",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "This time the reader plays one of the villains, with the job of hunting down and recapturing the Ghostling children who have escaped.",
+  "worlds": [],
+  "sources": [
+   "https://gamebooks.org/Series/328/Show",
+   "https://www.goodreads.com/series/54323-star-wars-episode-i-adventures",
+   "https://starwarsbooks.info/legends-bby-aby-timeline/",
+   "https://gamebooks.org/swe1list.htm"
+  ],
+  "evidence": "7. Capture Arawynne (2000) / starwarsbooks timeline lists it at 33 BBY",
+  "y": "33 BBY",
+  "series": "Episode I Adventures",
+  "sn": 7,
+  "st": 15,
+  "n": "Scholastic, Episode I Adventures #7 (2000), by Dave Wolverton; issued as a story and a companion game book",
+  "cont": "legends"
+ },
+ {
+  "t": "Trouble on Tatooine",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "The reader must guide the Ghostling children through sand drainage tunnels beneath an arena so that they escape being executed there.",
+  "worlds": [
+   "Tatooine"
+  ],
+  "sources": [
+   "https://gamebooks.org/Series/328/Show",
+   "https://www.goodreads.com/series/54323-star-wars-episode-i-adventures",
+   "https://starwarsbooks.info/legends-bby-aby-timeline/",
+   "https://gamebooks.org/swe1list.htm"
+  ],
+  "evidence": "8. Trouble on Tatooine (2000) / starwarsbooks timeline lists it at 33 BBY",
+  "y": "33 BBY",
+  "series": "Episode I Adventures",
+  "sn": 8,
+  "st": 15,
+  "n": "Scholastic, Episode I Adventures #8 (2000), by Dave Wolverton; issued as a story and a companion game book",
+  "cont": "legends"
+ },
+ {
+  "t": "Rescue in the Core",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "A seaquake strikes, and the player must survive it, help others caught in the damage and round up endangered animals loose from a research facility.",
+  "worlds": [],
+  "sources": [
+   "https://gamebooks.org/Series/328/Show",
+   "https://www.goodreads.com/series/54323-star-wars-episode-i-adventures",
+   "https://starwarsbooks.info/legends-bby-aby-timeline/",
+   "https://gamebooks.org/swe1list.htm"
+  ],
+  "evidence": "9. Rescue in the Core (2000) / starwarsbooks timeline lists it at 33 BBY",
+  "y": "33 BBY",
+  "series": "Episode I Adventures",
+  "sn": 9,
+  "st": 15,
+  "n": "Scholastic, Episode I Adventures #9 (2000), by Ryder Windham; issued as a story and a companion game book",
+  "cont": "legends"
+ },
+ {
+  "t": "Festival of Warriors",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "The player enters the Gungans’ annual Big Nasty Free-For-All contest while droids from offworld stir up trouble around the event.",
+  "worlds": [
+   "Naboo"
+  ],
+  "sources": [
+   "https://gamebooks.org/Series/328/Show",
+   "https://www.goodreads.com/series/54323-star-wars-episode-i-adventures",
+   "https://starwarsbooks.info/legends-bby-aby-timeline/",
+   "https://gamebooks.org/swe1list.htm"
+  ],
+  "evidence": "10. Festival of Warriors (2000) / starwarsbooks timeline lists it at 33 BBY",
+  "y": "33 BBY",
+  "series": "Episode I Adventures",
+  "sn": 10,
+  "st": 15,
+  "n": "Scholastic, Episode I Adventures #10 (2000), by Ryder Windham; issued as a story and a companion game book",
+  "cont": "legends"
+ },
+ {
+  "t": "Hunt the Sun Runner",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "A mysterious ship appears near Fondor, and Fondor and its moon Nallastia near civil war over who should claim it. The Jedi are called to settle it.",
+  "worlds": [],
+  "sources": [
+   "https://gamebooks.org/Series/873/Show",
+   "https://starwarsbooks.info/star-wars-adventures-1-hunt-the-sun-runner/"
+  ],
+  "evidence": "1. Hunt the Sun Runner (2002)",
+  "y": "23 BBY",
+  "series": "Star Wars Adventures (gamebooks)",
+  "sn": 1,
+  "st": 6,
+  "n": "Scholastic gamebook (2002), by Ryder Windham",
+  "cont": "legends"
+ },
+ {
+  "t": "The Cavern of Screaming Skulls",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "Stranded on Nallastia after the Sun Runner affair, the Jedi are sent by hostile natives to recover sacred gems bound up with an ancient prophecy.",
+  "worlds": [],
+  "sources": [
+   "https://gamebooks.org/Series/873/Show",
+   "https://starwarsbooks.info/star-wars-adventures-1-hunt-the-sun-runner/",
+   "https://youtini.com/media/star-wars-adventures-2-the-cavern-of-screaming-skulls",
+   "https://starwarsbooks.info/legends-bby-aby-timeline/"
+  ],
+  "evidence": "2. The Cavern of Screaming Skulls (2002) / youtini and starwarsbooks: 23 BBY",
+  "y": "23 BBY",
+  "series": "Star Wars Adventures (gamebooks)",
+  "sn": 2,
+  "st": 6,
+  "n": "Scholastic gamebook (2002), by Ryder Windham",
+  "cont": "legends"
+ },
+ {
+  "t": "The Hostage Princess",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "Mace Windu and Kit Fisto look into a sudden droid attack on a Fondor spaceport, then give chase after a Nallastian noble to save a captive princess.",
+  "worlds": [
+   "Fondor"
+  ],
+  "sources": [
+   "https://gamebooks.org/Series/873/Show",
+   "https://starwarsbooks.info/star-wars-adventures-1-hunt-the-sun-runner/",
+   "https://youtini.com/media/star-wars-adventures-3-the-hostage-princess",
+   "https://starwarsbooks.info/legends-bby-aby-timeline/"
+  ],
+  "evidence": "3. The Hostage Princess (2002) / youtini and starwarsbooks: 23 BBY",
+  "y": "23 BBY",
+  "series": "Star Wars Adventures (gamebooks)",
+  "sn": 3,
+  "st": 6,
+  "n": "Scholastic gamebook (2002), by Ryder Windham",
+  "cont": "legends"
+ },
+ {
+  "t": "Jango Fett vs. the Razor Eaters",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "Count Dooku uncovers a conspiracy that he wants crushed and turns to the one bounty hunter he believes can do the job, Jango Fett.",
+  "worlds": [],
+  "sources": [
+   "https://gamebooks.org/Series/873/Show",
+   "https://starwarsbooks.info/star-wars-adventures-1-hunt-the-sun-runner/",
+   "https://youtini.com/media/star-wars-adventures-4-jango-fett-vs-the-razor-eaters",
+   "https://starwarsbooks.info/legends-bby-aby-timeline/"
+  ],
+  "evidence": "4. Jango Fett vs. the Razor Eaters (2003) / youtini and starwarsbooks: 23 BBY",
+  "y": "23 BBY",
+  "series": "Star Wars Adventures (gamebooks)",
+  "sn": 4,
+  "st": 6,
+  "n": "Scholastic gamebook (2003), by Ryder Windham",
+  "cont": "legends"
+ },
+ {
+  "t": "The Shape-Shifter Strikes",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "Darth Tyranus puts a bounty on droid engineer Hurlo Holowan, holed up in a fortified estate on Kuat that only the shapeshifter Zam Wesell can crack.",
+  "worlds": [
+   "Kuat"
+  ],
+  "sources": [
+   "https://gamebooks.org/Series/873/Show",
+   "https://starwarsbooks.info/star-wars-adventures-1-hunt-the-sun-runner/",
+   "https://youtini.com/book/star-wars-adventures-5-the-shape-shifter-strikes",
+   "https://starwarsbooks.info/legends-bby-aby-timeline/"
+  ],
+  "evidence": "5. The Shape-Shifter Strikes (2003) / youtini and starwarsbooks: 23 BBY",
+  "y": "23 BBY",
+  "series": "Star Wars Adventures (gamebooks)",
+  "sn": 5,
+  "st": 6,
+  "n": "Scholastic gamebook (2003), by Ryder Windham",
+  "cont": "legends"
+ },
+ {
+  "t": "The Warlords of Balmorra",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "Count Dooku sets about getting what he wants, even from a Senator and a Hutt, with the help of bounty hunters Jango Fett and Aurra Sing.",
+  "worlds": [
+   "Balmorra"
+  ],
+  "sources": [
+   "https://gamebooks.org/Series/873/Show",
+   "https://starwarsbooks.info/star-wars-adventures-1-hunt-the-sun-runner/",
+   "https://youtini.com/media/star-wars-adventures-6-the-warlords-of-balmorra",
+   "https://starwarsbooks.info/legends-bby-aby-timeline/"
+  ],
+  "evidence": "6. The Warlords of Balmorra (2003) / Sources differ: youtini 23 BBY; starwarsbooks timeline 22 BBY",
+  "y": "23–22 BBY",
+  "series": "Star Wars Adventures (gamebooks)",
+  "sn": 6,
+  "st": 6,
+  "n": "Scholastic gamebook (2003), by Ryder Windham",
+  "cont": "legends"
+ },
+ {
+  "t": "Decide Your Destiny: Dooku’s Secret Army",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "As Plo Koon’s apprentice, the reader searches several planets for the training ground of Count Dooku’s secret army and must choose whom to trust.",
+  "worlds": [],
+  "sources": [
+   "https://gamebooks.org/Series/1286",
+   "https://qbd.com.au/star-wars-the-clone-wars-decide-your-destiny-dookus-secret-army/sue-behrent/9781409390060",
+   "https://youtini.com/book/the-clone-wars-decide-your-destiny-dookus-secret-army"
+  ],
+  "evidence": "Dooku's Secret Army (2010) / youtini: 21 BBY",
+  "y": "21 BBY",
+  "n": "The Clone Wars gamebook (UK, 2010), by Sue Behrent",
+  "cont": "legends"
+ },
+ {
+  "t": "Decide Your Destiny: Crisis on Coruscant",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the Empire",
+  "syn": "As Shaak Ti’s Padawan, the reader must rescue Chancellor Palpatine and unmask a plot, on a trail from Coruscant’s underlevels to Jabba’s palace.",
+  "worlds": [
+   "Coruscant",
+   "Tatooine"
+  ],
+  "sources": [
+   "https://gamebooks.org/Series/1286",
+   "https://qbd.com.au/star-wars-the-clone-wars-decide-your-destiny-crisis-on-coruscant/jonathan-green/9781409390077",
+   "https://youtini.com/media/the-clone-wars-decide-your-destiny-crisis-on-coruscant"
+  ],
+  "evidence": "Crisis on Coruscant (2010) / youtini: 22 BBY",
+  "y": "22 BBY",
+  "n": "The Clone Wars gamebook (UK, 2010), by Jonathan Green",
+  "cont": "legends"
+ },
+ {
+  "t": "Wicket Finds a Way",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rebellion",
+  "syn": "Judged too young to be Logray’s apprentice, Wicket slips into the snowy forest with his bordok Baga to find the plant needed to cure the sick Latara.",
+  "worlds": [],
+  "sources": [
+   "https://thriftbooks.com/series/star-wars-ewok-adventures/203989",
+   "https://youtini.com/media/wicket-finds-a-way-an-ewok-adventure"
+  ],
+  "evidence": "Listed in the Star Wars Ewok Adventures series / youtini: 3 ABY",
+  "y": "3 ABY",
+  "n": "Children’s storybook, by Melinda Luke",
+  "cont": "legends"
+ },
+ {
+  "t": "Emergency in Escape Pod Four",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rebellion",
+  "syn": "Rebel youngster Stuart Zissu, R2-D2, C-3PO and the droid Forbee-X are trapped in an out-of-control escape pod with asteroids in their way.",
+  "worlds": [],
+  "sources": [
+   "https://starwarsbooks.info/legends-bby-aby-timeline/",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/emergency-in-escape-pod-four-9780590202275/",
+   "https://youtini.com/media/star-wars-science-adventures-emergency-in-escape-pod-four"
+  ],
+  "evidence": "starwarsbooks '0 ABY'; jedi-bibliothek '0 NSY'; youtini '0 ABY'. / both at 0 ABY (summary of page)",
+  "y": "0 ABY",
+  "series": "Science Adventures",
+  "sn": 1,
+  "st": 2,
+  "n": "Science-themed chapter book (1999), by Jude Watson and K. D. Burkett",
+  "cont": "legends"
+ },
+ {
+  "t": "Journey Across Planet X",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rebellion",
+  "syn": "Stuart Zissu, Forbee-X, R2-D2 and C-3PO are stranded on a mysterious planet of strange creatures, weird weather and killer twisters, with one chance of rescue.",
+  "worlds": [],
+  "sources": [
+   "https://starwarsbooks.info/legends-bby-aby-timeline/",
+   "https://youtini.com/media/star-wars-science-adventures-journey-across-planet-x"
+  ],
+  "evidence": "starwarsbooks '0 ABY'; youtini '0 ABY'. / both at 0 ABY (summary of page)",
+  "y": "0 ABY",
+  "series": "Science Adventures",
+  "sn": 2,
+  "st": 2,
+  "n": "Science-themed chapter book (1999), by Jude Watson and K. D. Burkett",
+  "cont": "legends"
+ },
+ {
+  "t": "Rebel Mission to Ord Mantell",
+  "k": "novel",
+  "audio": "orig",
+  "era": "Rebellion",
+  "syn": "With the Rebels moving to Hoth, Leia plans to hijack money bound for the Empire on Ord Mantell, where a bounty hunter turns the tables.",
+  "worlds": [
+   "Ord Mantell"
+  ],
+  "sources": [
+   "https://www.cultureslate.com/tv-reviews/retrospective-1980s-star-wars-childrens-audio-dramas-rebel-mission-to-ord-mantell-planet-of-the-hoojibs",
+   "https://thelogbook.com/logbook/series/star-wars/star-wars-kids-audio",
+   "https://swholonet.shoutwiki.com/wiki/Book-and-record"
+  ],
+  "evidence": "cultureslate: '3 ABY, between A New Hope and The Empire Strikes Back'",
+  "y": "3 ABY",
+  "n": "Audio drama on record (Buena Vista, 1983), written by Brian Daley",
+  "cont": "legends"
+ },
+ {
+  "t": "Boba Fett: Death, Lies & Treachery",
+  "k": "comic",
+  "audio": "na",
+  "era": "New Republic",
+  "syn": "Jabba the Hutt hires Boba Fett to capture an intergalactic magician who is said to hold the key to Jabba’s future.",
+  "worlds": [],
+  "sources": [
+   "https://youtini.com/media/boba-fett-death-lies-and-treachery",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Timeline: 10 ABY (youtini); Wikipedia: Boba Fett (Dec 1995-Apr 2006), 5-10 ABY",
+  "y": "10 ABY",
+  "n": "Three Dark Horse one-shots (1995–97), by John Wagner and Cam Kennedy; collected 1998",
+  "cont": "legends"
+ },
+ {
+  "t": "Boba Fett: Twin Engines of Destruction",
+  "k": "comic",
+  "audio": "na",
+  "era": "New Republic",
+  "syn": "Boba Fett discovers someone is impersonating him and sets out to show the impostor, the armoured hunter Jodo Kast, who the real Fett is.",
+  "worlds": [],
+  "sources": [
+   "https://www.darkhorse.com/comics/96-438/star-wars-boba-fett-twin-engines-of-destruction/",
+   "https://youtini.com/media/boba-fett-twin-engines-of-destruction",
+   "https://www.theforce.net/comics/darkhorse/cp_bobated.asp"
+  ],
+  "evidence": "Timeline year: 5 ABY",
+  "y": "5 ABY",
+  "n": "Dark Horse one-shot (January 1997), by Andy Mangels and John Nadeau; first run in Star Wars Galaxy Magazine",
+  "cont": "legends"
+ },
+ {
+  "t": "Boba Fett: Overkill",
+  "k": "comic",
+  "audio": "na",
+  "era": "Rebellion",
+  "syn": "Boba Fett takes on a dangerous contract in a stand-alone story that proves deadly for everyone involved in it.",
+  "worlds": [],
+  "sources": [
+   "https://youtini.com/media/boba-fett-overkill"
+  ],
+  "evidence": "Timeline: 0 ABY",
+  "y": "0 ABY",
+  "n": "Dark Horse one-shot (April 2006), by Thomas Andrews and Francisco Ruiz Velasco",
+  "cont": "legends"
+ },
+ {
+  "t": "Podracing Tales",
+  "k": "comic",
+  "audio": "na",
+  "era": "Rise of the Empire",
+  "syn": "Eight vignettes about the podracers who contest the Boonta Eve Classic seen in The Phantom Menace.",
+  "worlds": [
+   "Tatooine"
+  ],
+  "sources": [
+   "https://youtini.com/media/podracing-tales",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "Timeline year: 32 BBY",
+  "y": "32 BBY",
+  "n": "StarWars.com web comic (2000), by Ryder Windham and Ken Steacy",
+  "cont": "legends"
+ },
+ {
+  "t": "Hard Currency",
+  "k": "comic",
+  "audio": "na",
+  "era": "New Republic",
+  "syn": "Kir Kanos, working as the bounty hunter Kenix Kil, kills Massimo, who had betrayed New Republic officer Mirith Sinn, though no bounty is offered.",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://reviewsfrommycouch.com/2015/10/comic-books/star-wars-flashbabck-hard-currency-2000-and-the-third-time-pays-for-all-2011/"
+  ],
+  "evidence": "#21–24: March 2000; Hard Currency; 11 ABY",
+  "y": "11 ABY",
+  "n": "Strip in Dark Horse Extra #21–24 (2000), by Randy Stradley",
+  "cont": "legends"
+ },
+ {
+  "t": "The Third Time Pays for All",
+  "k": "comic",
+  "audio": "na",
+  "era": "New Republic",
+  "syn": "Kir Kanos captures a man for a bounty, learns that he killed younglings and kills him anyway, giving up 4,000 credits of the reward.",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://reviewsfrommycouch.com/2015/10/comic-books/star-wars-flashbabck-hard-currency-2000-and-the-third-time-pays-for-all-2011/"
+  ],
+  "evidence": "The Third Time Pays for All (#1): April 2011; 13 ABY",
+  "y": "13 ABY",
+  "n": "Short in Dark Horse Presents #1 (April 2011), by Randy Stradley and Mike Richardson",
+  "cont": "legends"
+ },
+ {
+  "t": "Poison Moon",
+  "k": "comic",
+  "audio": "na",
+  "era": "Rise of the Empire",
+  "syn": "Anakin and Obi-Wan board the adrift cruiser Radiant IX, find its crew dead, and must work out whether a woman survivor or her Dark Jedi prisoner did it.",
+  "worlds": [
+   "Coruscant"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.darkhorse.com/products/16-016/star-wars-omnibus-menace-revealed/",
+   "https://www.jedipedia.net/wiki/Poison_Moon_(Comic)"
+  ],
+  "evidence": "#44–47: February 2002; Poison Moon; 25 BBY / jedipedia: \"25 VSY\"; Wikipedia 25 BBY",
+  "y": "25 BBY",
+  "n": "Strip in Dark Horse Extra #44–47 (2002), by Michael Carriglitto",
+  "cont": "legends"
+ },
+ {
+  "t": "Routine Valor",
+  "k": "comic",
+  "audio": "na",
+  "era": "Rise of the Empire",
+  "syn": "During the Clone Wars battle of Sarrish, Commander Cody and his troops are pinned in a position they cannot defend against an enemy they cannot overcome.",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://youtini.com/media/routine-valor"
+  ],
+  "evidence": "2006 Free Comic Book Day: May 2009; Routine Valor; 20 BBY / youtini and Wikipedia: 20 BBY",
+  "y": "20 BBY",
+  "n": "Free Comic Book Day story (Dark Horse, 2006), by Randy Stradley",
+  "cont": "legends"
+ },
+ {
+  "t": "The Clone Wars: Gauntlet of Death",
+  "k": "comic",
+  "audio": "na",
+  "era": "Rise of the Empire",
+  "syn": "A Free Comic Book Day one-shot from the Clone Wars in which Jedi Master Kit Fisto takes on Geonosian forces on the world of Rishi.",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://youtini.com/media/the-clone-wars-the-gauntlet-of-death"
+  ],
+  "evidence": "May 2009; Gauntlet of Death; 21 BBY / Sources differ: Wikipedia 21 BBY; youtini 20 BBY",
+  "y": "21–20 BBY",
+  "n": "Free Comic Book Day comic (Dark Horse, May 2009), by Henry Gilroy. Sources give 21 or 20 BBY",
+  "cont": "legends"
+ },
+ {
+  "t": "The Keeper’s World / The Kingdom of Ice",
+  "k": "comic",
+  "audio": "na",
+  "era": "Rebellion",
+  "syn": "After A New Hope, Artoo and Threepio quarrel and the party drops out of hyperspace into an Imperial fleet; later the rebels search a frozen world.",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://www.jedinews.com/literature/articles/jedi-news-comic-review-star-wars-omnibus-wild-space-vol-1/"
+  ],
+  "evidence": "Pizzazz ... 0 ABY",
+  "y": "0 ABY",
+  "n": "Marvel serial in Pizzazz magazine (1977–79), by Roy Thomas and Archie Goodwin",
+  "cont": "legends"
+ }
+]

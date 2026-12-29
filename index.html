@@ -100,6 +100,7 @@
   .cb:checked{background:var(--done);border-color:var(--done);}
   .cb:checked::after{content:"";position:absolute;left:6px;top:2px;width:5px;height:10px;border:solid #0a0d16;border-width:0 2px 2px 0;transform:rotate(45deg);}
   .cb:focus-visible{outline:2px solid var(--amber);outline-offset:2px;}
+  @media(pointer:coarse){.cb{width:26px;height:26px;}.cb:checked::after{left:9px;top:5px;}}
   .yr{font-family:var(--mono);font-size:11px;color:var(--kyber);padding-top:3px;}
   .title{font-size:15px;cursor:pointer;}
   .title .series{color:var(--muted);font-style:italic;font-size:13px;}
@@ -646,6 +647,7 @@
     setSub();
   }
   function editionByKey(k){for(var i=0;i<EDITIONS.length;i++){if(EDITIONS[i].key===k)return EDITIONS[i];}return EDITIONS[0];}
+  function plain(x){return x&&typeof x==="object"&&!Array.isArray(x)?x:null;}
   function ensureSchema(){
     if(!USER.editions){
       USER.editions={};
@@ -654,9 +656,11 @@
         delete USER.progress;delete USER.overrides;delete USER.additions;
       }
     }
-    EDITIONS.forEach(function(e){var L=USER.editions[e.key];if(!L){L=USER.editions[e.key]={};}
-      if(!L.progress)L.progress={checks:{},levels:{}};if(!L.overrides)L.overrides={};
+    EDITIONS.forEach(function(e){var L=plain(USER.editions[e.key]);if(!L){L=USER.editions[e.key]={};}
+      if(!plain(L.progress))L.progress={checks:{},levels:{}};if(!plain(L.overrides))L.overrides={};
       L.additions=(Array.isArray(L.additions)?L.additions:[]).filter(function(a){return a&&typeof a==="object";});
+      var ids={};(e.eras||[]).forEach(function(x){x.items.forEach(function(it){ids[it.id]=1;});});L.additions.forEach(function(a){if(a.id)ids[a.id]=1;});
+      L.additions.forEach(function(a){if(a.id)return;var b=slug(a.t)||"entry",u=b,n=2;while(ids[u])u=b+"-"+(n++);ids[a.id=u]=1;});
       if(!L.gauntlet)L.gauntlet={lastDay:"",streak:0,dailyBest:0,lastScore:-1,endlessBest:0};});
   }
   function setEdition(key){
@@ -690,26 +694,34 @@
   // The whole personal layer (both editions: progress + overrides + additions +
   // label) lives in USER and persists in this browser — no server needed.
   var localSaveFailed=false;
+  // Tabs share one stored layer: one that this tab has not seen is merged in, never written over.
+  var lastRaw=null;
+  function takeStored(raw){              // true if this tab's layer may have changed
+    if(!raw||lastRaw===null||raw===lastRaw||localSaveFailed)return false;
+    var u=null;try{u=JSON.parse(raw);}catch(e){}
+    if(!u||!plain(u.editions))return false;
+    noteEdits();lastRaw=raw;take(mergeLayers(USER,u));return true;}
   function persistLocal(){
-    if(ulayer){ulayer.progress.checks=state;ulayer.progress.levels=levels;}
+    noteEdits();
+    try{takeStored(localStorage.getItem(USERKEY));}catch(e){}
+    var raw=JSON.stringify(USER);
     try{
-      try{localStorage.setItem(USERKEY,JSON.stringify(USER));}
-      catch(full){localStorage.removeItem(BASEKEY);localStorage.setItem(USERKEY,JSON.stringify(USER));}
+      localStorage.setItem(USERKEY,raw);lastRaw=raw;
       if(localSaveFailed){localSaveFailed=false;
         if(!isRemote())setStatus("Local only — not synced","local");}
     }catch(e){localSaveFailed=true;
       setStatus("⚠ Local save FAILED — storage full. Export your layer now.","err");}
     try{localStorage.setItem(ACTKEY,activeKey);}catch(e){}
   }
-  // Another tab saved: adopt its layer, or this tab's next save would write its
-  // own older copy over it.
   function adoptStored(raw){
-    if(!raw||localSaveFailed)return;var u=null;try{u=JSON.parse(raw);}catch(e){}
-    if(!u||!u.editions)return;USER=u;ensureSchema();setEdition(activeKey);render();}
-  window.addEventListener("storage",function(e){if(e.key===USERKEY)adoptStored(e.newValue);else if(e.key===BASEKEY)readBase();});
-  window.addEventListener("pageshow",function(e){if(e.persisted){try{adoptStored(localStorage.getItem(USERKEY));readBase();}catch(x){}}});
+    if(!takeStored(raw))return;
+    if(JSON.stringify(USER,sortKeys)!==JSON.stringify(JSON.parse(raw),sortKeys))persistLocal();
+    render();}
+  window.addEventListener("storage",function(e){if(e.key===USERKEY)adoptStored(e.newValue);
+    else if(e.key===CFGKEY){try{cfg=JSON.parse(e.newValue)||{};}catch(x){cfg={};}connect();}});
+  window.addEventListener("pageshow",function(e){if(e.persisted){try{adoptStored(localStorage.getItem(USERKEY));}catch(x){}}});
   function establishLocal(){
-    var raw=null;try{raw=localStorage.getItem(USERKEY);}catch(e){}
+    var raw=null;try{raw=localStorage.getItem(USERKEY);}catch(e){}lastRaw=raw;
     if(raw){try{USER=JSON.parse(raw)||USER;}
       catch(e){try{localStorage.setItem(USERKEY+"-corrupt-backup",raw);}catch(e2){} /* keep the bytes; start fresh */ }}
     else{ // one-time migration from older single-edition local saves
@@ -723,99 +735,122 @@
     var savedKey=null;try{savedKey=localStorage.getItem(ACTKEY);}catch(e){}
     if(savedKey&&editionByKey(savedKey).key===savedKey)activeKey=savedKey;
     setEdition(activeKey);
+    keepMine();flatWas=flat(USER);      // what is found here is not an edit of now
+    for(var k in plain(USER.at)||{})clockMax=Math.max(clockMax,+USER.at[k]||0);
     persistLocal();
   }
   /* "Dirty" means this browser holds edits the host has not confirmed. It is
-     stored, so it survives a closed tab.
-
-     Every save reads the host first and merges, because another device may have
-     saved since. To tell "removed here" from "added there", the app remembers
-     what both sides last agreed on (the base): a value that differs from the base
-     was changed here and wins, anything else follows the host. The base holds
-     fingerprints, not values, so custom covers are not stored twice. With no base
-     (first sync, or storage was full) nothing is removed on either side. */
-  var DIRTYKEY="sw-legends-sync-dirty",BASEKEY="sw-legends-sync-base",syncBase=null,editNo=0;
-  function setDirty(on){if(on)editNo++;try{on?localStorage.setItem(DIRTYKEY,"1"):localStorage.removeItem(DIRTYKEY);}catch(e){}}
-  function isDirty(){try{return !!localStorage.getItem(DIRTYKEY)||localSaveFailed;}catch(e){return true;}}
-  function readBase(){try{syncBase=JSON.parse(localStorage.getItem(BASEKEY));}catch(e){syncBase=null;}}
-  function setBase(b){syncBase=b;try{b?localStorage.setItem(BASEKEY,JSON.stringify(b)):localStorage.removeItem(BASEKEY);}
-    catch(e){try{localStorage.removeItem(BASEKEY);}catch(e2){}}}
+     stored, so it survives a closed tab. The stamp is unique per edit: a save that
+     finishes may only clear the edits it carried, also those of another tab. */
+  var DIRTYKEY="sw-legends-sync-dirty",editNo=0,unsent=false;
+  try{localStorage.removeItem("sw-legends-sync-base");}catch(e){}     // an earlier version's record
+  function stamp(){try{return localStorage.getItem(DIRTYKEY);}catch(e){return null;}}
+  function setDirty(on){unsent=on;if(on)editNo++;try{on?localStorage.setItem(DIRTYKEY,Date.now()+"-"+Math.random()):localStorage.removeItem(DIRTYKEY);}catch(e){}}
+  function isDirty(){return unsent||!!stamp()||localSaveFailed;}
   function sortKeys(k,v){if(!v||typeof v!=="object"||Array.isArray(v))return v;
     return Object.keys(v).sort().reduce(function(o,x){o[x]=v[x];return o;},{});}
-  function mark(v){if(v===undefined)return undefined;var s=JSON.stringify(v,sortKeys),h=5381,i;
-    for(i=0;i<s.length;i++)h=(h*33^s.charCodeAt(i))|0;return s.length+":"+h;}
-  function markMap(m){var o={},k;for(k in m||{})o[k]=mark(m[k]);return o;}
-  function byItem(list){var o={};(list||[]).forEach(function(a){if(a&&a.id)o[a.id]=a;});return o;}
-  function markLayer(u){
-    var o={profile:mark(u.profile),editions:{}},ek;
-    for(ek in u.editions||{}){var e=u.editions[ek]||{},p=e.progress||{};
-      o.editions[ek]={checks:markMap(p.checks),levels:markMap(p.levels),overrides:markMap(e.overrides),additions:markMap(byItem(e.additions))};}
-    return o;
-  }
-  function mergeMap(base,mine,host,both){
-    base=base||{};mine=mine||{};var out={},k;for(k in host||{})out[k]=host[k];
-    function each(k){
-      var m=mark(mine[k]);if(m===base[k])return;                      // not touched here
-      if(both&&mine[k]!==undefined&&out[k]!==undefined&&mark(out[k])!==base[k])out[k]=both(mine[k],out[k]);
-      else if(mine[k]===undefined)delete out[k];
-      else out[k]=mine[k];}
-    for(k in base)each(k);for(k in mine)if(!(k in base))each(k);
-    return out;
-  }
-  function higher(a,b){return Math.max(+a||0,+b||0);}
-  function mergeLayers(base,mine,host){
-    base=base||{editions:{}};
-    if(mine.profile&&(!host.profile||mark(mine.profile)!==base.profile))host.profile=mine.profile;
-    for(var ek in mine.editions){
-      var m=mine.editions[ek],h=host.editions[ek],b=base.editions[ek]||{};
-      if(!h){host.editions[ek]=m;continue;}
-      var hp=h.progress=h.progress||{},mp=m.progress||{};
-      hp.checks=mergeMap(b.checks,mp.checks,hp.checks);
-      hp.levels=mergeMap(b.levels,mp.levels,hp.levels,higher);
-      h.overrides=mergeMap(b.overrides,m.overrides,h.overrides);
-      var adds=mergeMap(b.additions,byItem(m.additions),byItem(h.additions));
-      h.additions=Object.keys(adds).map(function(id){return adds[id];});
-      var g=h.gauntlet,n=m.gauntlet;
-      if(!g)h.gauntlet=n;
-      else if(n){["dailyBest","endlessBest"].forEach(function(x){g[x]=higher(g[x],n[x]);});
-        if((n.lastDay||"")>(g.lastDay||"")){g.lastDay=n.lastDay;g.streak=n.streak;g.lastScore=n.lastScore;}}
-    }
-    return host;
-  }
+
+  /* Merging two copies of the layer (this browser and the host, or two tabs).
+     Copies overlap, arrive late, or come back old, so neither can be trusted as
+     the newer whole. Instead USER.at holds when each single value last changed: a
+     tick, a level, one field of one entry. The later change wins, and a removal is
+     a time without a value. Merging in any order, any number of times, gives the
+     same layer. A value without a time predates this and is only ever added. */
+  var flatWas={},clockMax=0;
+  function flat(u){                      // {"legends\tc\t<id>":true, "…\to\t<id>\t<field>":value, …}
+    var o={},ek,k,f;
+    if(u.profile&&u.profile.label)o.profile=u.profile.label;
+    for(ek in u.editions||{}){var e=plain(u.editions[ek])||{},p=plain(e.progress)||{},c=plain(p.checks)||{},l=plain(p.levels)||{},v=plain(e.overrides)||{};
+      for(k in c)if(c[k])o[ek+"\tc\t"+k]=true;
+      for(k in l)if(+l[k]>0)o[ek+"\tl\t"+k]=+l[k];
+      for(k in v)for(f in plain(v[k])||{})o[ek+"\to\t"+k+"\t"+f]=v[k][f];
+      (Array.isArray(e.additions)?e.additions:[]).forEach(function(a){if(a&&a.id)for(var g in a)if(g!=="id")o[ek+"\ta\t"+a.id+"\t"+g]=a[g];});}
+    return o;}
+  function sameValue(a,b){return a===b||(typeof a==="object"&&typeof b==="object"&&JSON.stringify(a,sortKeys)===JSON.stringify(b,sortKeys));}
   function keepMine(){if(ulayer){ulayer.progress.checks=state;ulayer.progress.levels=levels;}}
+  function noteEdits(){                  // date what changed here since the last look
+    keepMine();var now=flat(USER),t=0,k;
+    function changed(k){if(!t)clockMax=t=Math.max(Date.now(),clockMax+1);(USER.at=USER.at||{})[k]=t;}
+    for(k in now)if(!(k in flatWas)||!sameValue(now[k],flatWas[k]))changed(k);
+    for(k in flatWas)if(!(k in now))changed(k);
+    flatWas=now;}
+  function take(u){                      // make a merged layer the current one, without dating its values as edits
+    USER=u;ensureSchema();setEdition(activeKey);keepMine();flatWas=flat(USER);}
+  function mergeLayers(mine,host){
+    var M=flat(mine),H=flat(host),ma=plain(mine.at)||{},ha=plain(host.at)||{},at={},out={},adds={},k,ek;
+    function side(k){var a=+ma[k]||0,b=+ha[k]||0;at[k]=Math.max(a,b);if(at[k]>clockMax)clockMax=at[k];
+      return a>b?M:b>a?H:k in H?H:M;}
+    [H,M,ha,ma].forEach(function(o){for(var k in o)if(!(k in at)){var s=side(k);if(k in s)out[k]=s[k];if(!at[k])at[k]=0;}});
+    // an entry removed on one side and edited later on the other comes back whole
+    for(k in out){var p=k.split("\t");if(p[1]==="a")adds[p[0]+"\ta\t"+p[2]+"\t"]=1;}
+    for(var pre in adds)if(!(pre+"t" in out)){var from=pre+"t" in M?M:H;clockMax=Math.max(Date.now(),clockMax+1);
+      for(k in from)if(k.indexOf(pre)===0&&!(k in out)){out[k]=from[k];at[k]=clockMax;}}
+    for(k in M)if(k.split("\t")[1]==="l"&&!(out[k]>=M[k]))out[k]=M[k];     // a level, once earned, stays
+    for(k in H)if(k.split("\t")[1]==="l"&&!(out[k]>=H[k]))out[k]=H[k];
+    var u=Object.assign({},mine,host);u.at={};for(k in at)if(at[k])u.at[k]=at[k];
+    if(mine.profile||host.profile)u.profile=Object.assign({},mine.profile,host.profile,{label:out.profile||""});u.editions={};
+    for(ek in Object.assign({},mine.editions,host.editions)){
+      var m=plain(mine.editions[ek])||{},h=plain(host.editions[ek])||{};
+      u.editions[ek]=Object.assign({},m,h,{progress:{checks:{},levels:{}},overrides:{},additions:[],gauntlet:mergeGauntlet(m.gauntlet,h.gauntlet)});}
+    var byId={};
+    for(k in out){var q=k.split("\t"),e=u.editions[q[0]];if(!e)continue;
+      if(q[1]==="c")e.progress.checks[q[2]]=true;
+      else if(q[1]==="l")e.progress.levels[q[2]]=out[k];
+      else if(q[1]==="o")(e.overrides[q[2]]=e.overrides[q[2]]||{})[q[3]]=out[k];
+      else{var n=q[0]+"\t"+q[2];if(!byId[n])e.additions.push(byId[n]={id:q[2]});byId[n][q[3]]=out[k];}}
+    return u;}
+  function mergeGauntlet(a,b){
+    a=plain(a);b=plain(b);if(!a||!b)return Object.assign({},a||b||{lastDay:"",streak:0,dailyBest:0,lastScore:-1,endlessBest:0});
+    var late=(a.lastDay||"")>(b.lastDay||"")?a:b,early=late===a?b:a,g=Object.assign({},early,late),run=+late.streak||0;
+    ["dailyBest","endlessBest"].forEach(function(x){g[x]=Math.max(+a[x]||0,+b[x]||0);});
+    if(early.lastDay&&early.lastDay===late.lastDay)run=Math.max(run,+early.streak||0);
+    else if(early.lastDay&&daysApart(early.lastDay,late.lastDay)===1)run=Math.max(run,(+early.streak||0)+1);
+    g.streak=run;return g;}
+  // The host's answer as a layer; null if it holds nothing yet. Anything else is not overwritten.
+  function readHost(d){
+    if(!d||(typeof d==="object"&&!nonEmpty(d)))return null;
+    if(typeof d!=="object"||Array.isArray(d))throw new Error("not a save");
+    if(!d.editions&&(d.checks||d.levels))d={progress:{checks:d.checks,levels:d.levels}};      // the two single-edition formats
+    if(!d.editions&&(d.progress||d.overrides||d.additions))d={profile:d.profile,editions:{legends:{progress:d.progress,overrides:d.overrides,additions:d.additions}}};
+    if(!d.editions)throw new Error("not a save");
+    d.editions=Object.assign({},d.editions);return d;}
   var busy=null;                         // one exchange at a time: a second, late answer would be stale
   function exchange(){
     if(busy)return busy.then(function(ok){return ok&&isRemote()&&isDirty()?exchange():ok;});
     var ep=cfg.endpoint,token=cfg.token,read=false,run;
     function gone(){return !isRemote()||cfg.endpoint!==ep||busy!==run;}   // disconnected or reconnected meanwhile
+    function call(o){if(window.AbortSignal&&AbortSignal.timeout)o.signal=AbortSignal.timeout(60000);   // a hung request would hold up every tab
+      return fetch(ep,o).then(function(r){if(!r.ok)throw new Error(r.status);return r;});}
     if(isDirty())setStatus("Saving…","");
-    run=busy=fetch(ep,{headers:{"x-progress-token":token},cache:"no-store"})
-      .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+    function go(){return call({headers:{"x-progress-token":token},cache:"no-store"})
+      .then(function(r){return r.json();})
       .then(function(d){
         if(gone())return false;
-        read=true;keepMine();
-        var push=isDirty(),before=JSON.stringify(USER,sortKeys),held="";
-        if(d&&!d.editions&&(nonEmpty(d.checks)||nonEmpty(d.levels)))   // the oldest host format: Legends progress only
-          d={profile:USER.profile,editions:Object.assign({},USER.editions,{legends:Object.assign({},USER.editions.legends,{progress:{checks:d.checks||{},levels:d.levels||{}}})})};
-        if(d&&d.editions){
+        read=true;d=readHost(d);noteEdits();
+        var raw=null;try{raw=localStorage.getItem(USERKEY);}catch(e){}
+        if(takeStored(raw))render();
+        var old=USER,edit=stamp(),before=JSON.stringify(USER,sortKeys),held="";
+        if(d){
           held=JSON.stringify(d,sortKeys);
-          USER=push?mergeLayers(syncBase,USER,d):d;ensureSchema();
-          if(JSON.stringify(USER,sortKeys)!==before){setEdition(activeKey);persistLocal();render();}
-          else ulayer=USER.editions[activeKey];}
-        else push=true;                  // an empty host is seeded from this browser
-        var sent=editNo,body=JSON.stringify(USER),agreed=markLayer(USER);
-        function done(){setBase(agreed);if(sent===editNo)setDirty(false);setStatus("Synced","ok");return true;}
-        if(!push||JSON.stringify(USER,sortKeys)===held)return done();
-        return fetch(ep,{method:"PUT",headers:{"x-progress-token":token,"content-type":"application/json"},body:body})
-          .then(function(r){if(!r.ok)throw new Error(r.status);return gone()?false:done();});})
+          // nothing dated and nothing unsent: a browser that has only ever followed
+          var next=USER.at||isDirty()?mergeLayers(USER,d):mergeLayers({editions:{}},d);
+          if(JSON.stringify(next,sortKeys)!==before){take(next);persistLocal();render();}
+          else USER=old;}                // open views hold parts of the old object
+        var sent=editNo;
+        function done(){if(sent===editNo&&stamp()===edit)setDirty(false);setStatus("Synced","ok");return true;}
+        if(d&&JSON.stringify(USER,sortKeys)===held)return done();
+        return call({method:"PUT",headers:{"x-progress-token":token,"content-type":"application/json"},body:JSON.stringify(USER)})
+          .then(function(){return gone()?false:done();});})
       .catch(function(){if(gone())return false;
         setStatus(read?"Save failed — will retry":"Sync error — using local","err");
-        if(isDirty()){clearTimeout(saveTimer);saveTimer=setTimeout(exchange,30000);}return false;})
+        if(isDirty()){clearTimeout(saveTimer);saveTimer=setTimeout(exchange,30000);}return false;});}
+    run=busy=(navigator.locks?navigator.locks.request("sw-legends-sync",go):Promise.resolve().then(go))   // one tab at a time
+      .catch(function(){return false;})
       .then(function(ok){if(busy===run)busy=null;return ok;});
     return run;
   }
   function remoteSave(){setDirty(true);return exchange();}
-  function save(){persistLocal();clearTimeout(saveTimer);if(isRemote()){setDirty(true);saveTimer=setTimeout(remoteSave,500);}}
+  function save(){setDirty(true);persistLocal();clearTimeout(saveTimer);if(isRemote()){saveTimer=setTimeout(remoteSave,500);}}
   function saveLevels(){save();}
   function syncNow(){
     var b=document.getElementById("syncNow");
@@ -839,11 +874,12 @@
     if(typeof p.path==="string")openPath=p.path;
     density=!!p.density;audioOnly=!!p.audioOnly;trialOnly=!!p.trialOnly;hideDone=!!p.hideDone;
     if(p.filters)for(var k in filters)if(k in p.filters)filters[k]=!!p.filters[k];}catch(e){}}
-  var quizOpen={},quizAns={},quizResult={},quizOrder={};
+  var quizOpen={},quizAns={},quizResult={},quizOrder={},quizTier={};
   // Randomize the displayed order of choices for each attempt so answer
   // position carries no signal (banks may be authored correct-first).
   // Answers are stored by ORIGINAL index, so grading logic never changes.
   function shuffleTier(qid,target){
+    quizTier[qid]=target;
     var qs=(QUIZ[qid]||[]).filter(function(q){return q.d===target;});
     quizOrder[qid]=qs.map(function(q){
       var idx=q.c.map(function(_,i){return i;});
@@ -2061,7 +2097,7 @@
     var row=document.createElement("div");row.className="row"+(state[it.id]?" done":"");
     var main=document.createElement("div");main.className="row-main";
 
-    var cb=document.createElement("input");cb.type="checkbox";cb.className="cb";cb.checked=!!state[it.id];
+    var cb=document.createElement("input");cb.type="checkbox";cb.className="cb";cb.autocomplete="off";cb.checked=!!state[it.id];
     cb.setAttribute("aria-label",it.t);
     cb.addEventListener("change",function(){
       if(cb.checked)state[it.id]=true;else delete state[it.id];
@@ -2142,7 +2178,8 @@
       m.textContent="✦ Mastered — all five tiers cleared. Grand Master of this title.";
       wrap.appendChild(m);return wrap;
     }
-    var target=passed?lvl:lvl+1, tierName=TIERS[target-1];
+    var target=passed?(quizTier[qid]||lvl):lvl+1, tierName=TIERS[target-1];
+    if(quizOpen[qid]&&!passed&&quizTier[qid]!==target){quizAns[qid]={};quizResult[qid]=null;shuffleTier(qid,target);}   // passed on another device meanwhile
     var meta=document.createElement("div");meta.className="meta";
     meta.textContent="Level "+lvl+" / 5 · next trial: "+tierName+" (tier "+target+")";
     wrap.appendChild(meta);
@@ -2329,8 +2366,8 @@
     var eds=obj.editions,known=(eds&&typeof eds==="object")
       ?EDITIONS.some(function(e){return eds[e.key];}):!!(obj.progress||obj.overrides||obj.additions);
     if(!known){flashImport("⚠ Not a save file");return;}   // never replace a layer with someone else's JSON
-    persistLocal();var had=USER.editions||{};
-    USER=obj;
+    persistLocal();var had=USER.editions||{},at=USER.at;
+    USER=obj;USER.at=at;               // the file's values count as edits made now
     ensureSchema();                    // accepts both new (editions) and old (flat) files
     for(var hk in had)if(!(eds?eds[hk]:hk==="legends"))USER.editions[hk]=had[hk]; // an edition the file does not hold is kept
     reconcileShared();                 // keep shared titles consistent across editions
@@ -2369,7 +2406,7 @@
     else{setFields(it);if(showEra)byId("f-era").value=eraOf(it.id)||(DATA[0]&&DATA[0].era);}
     byId("editorReset").hidden=add||it._added||!(ulayer.overrides&&ulayer.overrides[it.id]);
     byId("editorDelete").hidden=!(it&&it._added);
-    byId("editorBackdrop").hidden=false;byId("f-t").style.borderColor="";byId("f-t").focus();
+    ed.was=readForm();byId("editorBackdrop").hidden=false;byId("f-t").style.borderColor="";byId("f-t").focus();
   }
   function closeEditor(){byId("editorBackdrop").hidden=true;}
   function readForm(){return {t:byId("f-t").value.trim(),y:byId("f-y").value.trim(),series:byId("f-series").value.trim(),
@@ -2380,8 +2417,11 @@
   function commitEditor(){
     var f=readForm(); if(!f.t){byId("f-t").style.borderColor="#c2596a";byId("f-t").focus();return;}
     if(!ulayer.overrides)ulayer.overrides={}; if(!ulayer.additions)ulayer.additions=[];
+    var now=null;DATA.forEach(function(e){e.items.forEach(function(it){if(it.id===ed.id)now=it;});});
+    if(ed.mode!=="add"&&now)for(var fk in f)if(f[fk]===ed.was[fk])f[fk]=now[fk]!=null?now[fk]:(fk==="sn"||fk==="st"?0:"");
+    if(ed.isAdd&&ed.mode!=="add"&&!now)ulayer.additions.push({id:ed.id});
     if(ed.mode==="add"){
-      var a={id:uniqueId("my-"+(slug(f.t)||"entry")),era:byId("f-era").value,t:f.t,y:f.y,k:f.k,audio:f.audio,syn:f.syn};
+      var a={id:uniqueId("my-"+(slug(f.t)||"entry")+"-"+Date.now().toString(36)),era:byId("f-era").value,t:f.t,y:f.y,k:f.k,audio:f.audio,syn:f.syn};
       if(f.series)a.series=f.series; if(f.sn>0)a.sn=f.sn; if(f.st>0)a.st=f.st; if(f.n)a.n=f.n; if(f.cover)a.cover=f.cover; ulayer.additions.push(a);
     }else if(ed.isAdd){
       for(var i=0;i<ulayer.additions.length;i++){if(ulayer.additions[i].id===ed.id){
@@ -2629,7 +2669,7 @@
     render();connect();                // draw first: a slow host must not leave the page empty
   }
   function connect(){
-    busy=null;clearTimeout(saveTimer);readBase();
+    busy=null;clearTimeout(saveTimer);
     if(isRemote()){setStatus("Connecting…","");exchange();}
     else setStatus("Local only — not synced","local");
   }
@@ -2642,11 +2682,11 @@
   if(sSave)sSave.addEventListener("click",function(){
     cfg={endpoint:(sEnd.value||"").trim(),token:(sTok.value||"").trim()};
     try{localStorage.setItem(CFGKEY,JSON.stringify(cfg));}catch(e){}
-    sPanel.hidden=true;setBase(null);setDirty(true);connect();}); // not boot(): that re-reads storage and drops anything a full disk refused
+    sPanel.hidden=true;setDirty(true);connect();}); // not boot(): that re-reads storage and drops anything a full disk refused
   var sClear=document.getElementById("syncClear");
   if(sClear)sClear.addEventListener("click",function(){
     cfg={};try{localStorage.removeItem(CFGKEY);}catch(e){}
-    if(sTok)sTok.value="";sPanel.hidden=true;setBase(null);connect();});
+    if(sTok)sTok.value="";sPanel.hidden=true;connect();});
   boot();
 })();
 </script>

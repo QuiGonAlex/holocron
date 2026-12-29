@@ -474,11 +474,10 @@ by hand. Evidence is in `data/audit-34/`.
   malformed import left the app blank for good; sync dropped unconfirmed
   changes; the service worker cached the sync answer; cover search wrote into
   the wrong edition. Twenty more controls were wrong or dead (the Map could
-  not be dragged at all). 26 of 27 are fixed. **Open:** two devices on one
-  sync host still overwrite each other; that needs a change on the host.
+  not be dragged at all). All 27 are fixed (the last, two devices on
+  one sync host, in audit 35).
 - **Choices made, Alex may reverse:** the toolbar is not pinned on phones;
-  every view is remembered on reload; when sync merges, an untick made before
-  the host confirmed it can come back, because losing a tick is worse.
+  every view is remembered on reload.
 - **`npm run test:browser`** runs the 38 browser checks. Run it after any
   change to index.html or sw.js. The node suite went 43 -> 67.
 - **Synopses:** the 53 over-long ones were cut with `syn-trim.js`, which
@@ -551,3 +550,18 @@ by hand. Evidence is in `data/audit-34/`.
    Thompson, 15 h 38 min, now `elc`). The three original-trilogy
    novelizations are due 2027-02-02.
 9. Opportunistically: drive leakcheck's 298 down; the other Legends comic runs at arc level.
+
+## Audit 35 (28 December 2026)
+
+- **Sync now merges value by value.** `USER.at` in the layer holds when each
+  tick, level and field last changed; the later change wins, on every device
+  and in every tab. The first attempt (9ddd445, live for some hours) compared
+  whole copies against a remembered base. An independent review reproduced 20
+  faults in it and the older code: overlapping saves, lost answers, a full
+  disk, two tabs, and unfamiliar host data could each lose ticks or notes.
+  All are fixed. A level never falls when copies merge. Only an edit made by
+  the old app version on another device, after this one, can lose out.
+- **`npm run test:sync`** (about ten minutes) holds the review's checks and a
+  fuzz test: three devices on a host that delays, drops, refuses and serves old
+  copies must end up equal to what their readers last did. Run it after any
+  change to sync. `test:browser` stays the quick one.

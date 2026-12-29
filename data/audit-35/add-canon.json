@@ -1,0 +1,817 @@
+[
+ {
+  "t": "The Perfect Weapon",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the First Order",
+  "syn": "Mercenary Bazine Netal, a master of disguise, trains a green recruit to get a ship for her next job: finding an ex-stormtrooper and recovering the package he guards.",
+  "worlds": [],
+  "sources": [
+   "https://www.audible.com/pd/B0179WTHB4",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://en.wikipedia.org/wiki/Journey_to_Star_Wars:_The_Rise_of_Skywalker",
+   "https://www.penguin.co.uk/books/434007/star-wars-the-perfect-weapon-short-story-by-delilah-s-dawson/9781473537545",
+   "https://youtini.com/media/the-perfect-weapon"
+  ],
+  "evidence": "No year stated. Wikipedia: 'The Perfect Weapon,' Delilah S. Dawson, November 2015 / Page calls it a prequel to The Force Awakens; no year given / youtini: 29 ABY",
+  "y": "29 ABY",
+  "n": "E-book short (2015), by Delilah S. Dawson; a prelude to The Force Awakens",
+  "cont": "canon"
+ },
+ {
+  "t": "The Clone Wars: Stories of Light and Dark",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Fall of the Jedi",
+  "syn": "Eleven stories revisit moments of the Clone Wars series: assassination attempts, stolen bounties and lost loves, with Anakin, Yoda, Ahsoka Tano and Count Dooku.",
+  "worlds": [],
+  "sources": [
+   "https://books.disney.com/book/the-clone-wars-stories-of-light-and-dark/",
+   "https://starwarsbooks.info/canon-bby-aby-timeline/"
+  ],
+  "evidence": "No year stated; era assigned from the Clone Wars setting / starwarsbooks.info lists it at 22 BBY – 19 BBY / starwarsbooks.info: 22 BBY – 19 BBY",
+  "y": "22–19 BBY",
+  "n": "Young-reader anthology (2020) of eleven stories, ten of them retelling episodes of the series, by eleven authors",
+  "cont": "canon"
+ },
+ {
+  "t": "Myths & Fables",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the First Order",
+  "syn": "Nine original fairy tales, myths and fables told across the Star Wars galaxy, including on Batuu, the Outer Rim world of Galaxy’s Edge.",
+  "worlds": [],
+  "sources": [
+   "https://penguinrandomhouse.com/books/728100/star-wars-myths-and-fables-by-lucasfilm-press-george-mann-illustrated-by-grant-griffin"
+  ],
+  "evidence": "No in-universe year stated on any page read / In-universe folklore anthology; no year found",
+  "y": "—",
+  "n": "Anthology (2019), by George Mann, illustrated by Grant Griffin; tales told in-universe, so undated",
+  "cont": "canon"
+ },
+ {
+  "t": "Dark Legends",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the First Order",
+  "syn": "Six spooky tales and ghost stories from around the Star Wars galaxy, told as dark legends for readers aged eight to twelve.",
+  "worlds": [],
+  "sources": [
+   "https://books.disney.com/book/dark-legends/"
+  ],
+  "evidence": "No in-universe year stated on the page / In-universe folklore anthology; no year found",
+  "y": "—",
+  "n": "Anthology (2020), by George Mann, companion to Myths & Fables; tales told in-universe, so undated",
+  "cont": "canon"
+ },
+ {
+  "t": "Life Day Treasury",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the First Order",
+  "syn": "Eight midwinter myths and fables for Life Day, with feasts, ghostly apparitions and snowbound adventures featuring Jedi, Ewoks, Wookiees and droids.",
+  "worlds": [],
+  "sources": [
+   "https://books.disney.com/book/star-wars-life-day-treasury/"
+  ],
+  "evidence": "No in-universe year stated on the page / No year found",
+  "y": "—",
+  "n": "Anthology (2021), by George Mann and Cavan Scott, illustrated by Grant Griffin; undated",
+  "cont": "canon"
+ },
+ {
+  "t": "Before the Awakening",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the First Order",
+  "syn": "Before The Force Awakens: FN-2187 begins to doubt as a stormtrooper, Rey survives alone on Jakku, and Poe serves a Republic losing ground to the First Order.",
+  "worlds": [
+   "Jakku"
+  ],
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/768408/star-wars-the-force-awakens-before-the-awakening-by-greg-rucka-illustrated-by-phil-noto/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://starwarsbooks.info/canon-bby-aby-timeline/",
+   "https://www.penguinrandomhouse.com/books/768408/star-wars-the-force-awakens-before-the-awakening-by-greg-rucka/9798217294916/"
+  ],
+  "evidence": "Wikipedia list: 'Before the Awakening ... 31–34 ABY' / starwarsbooks: \"Before the Awakening: 31 ABY – 34 ABY\" / starwarsbooks.info: 31 ABY – 34 ABY",
+  "y": "31–34 ABY",
+  "n": "Young-reader anthology (2015), three novellas by Greg Rucka, illustrated by Phil Noto",
+  "cont": "canon"
+ },
+ {
+  "t": "Smuggler’s Run",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Age of Rebellion",
+  "syn": "Han Solo and Chewbacca star in a smuggling adventure set between the events of the original Star Wars film and The Empire Strikes Back.",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Journey_to_Star_Wars:_The_Rise_of_Skywalker",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "Wikipedia list: Smuggler's Run, Greg Rucka, 0 ABY",
+  "y": "0 ABY",
+  "n": "Young-reader novel (2015), by Greg Rucka, illustrated by Phil Noto; Journey to The Force Awakens",
+  "cont": "canon"
+ },
+ {
+  "t": "Moving Target",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Age of Rebellion",
+  "syn": "Princess Leia leads a small rebel group on a dangerous mission against the Empire, in a story framed as an older Leia’s memoir.",
+  "worlds": [],
+  "sources": [
+   "https://youtini.com/book/moving-target",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://en.wikipedia.org/wiki/Journey_to_Star_Wars:_The_Rise_of_Skywalker"
+  ],
+  "evidence": "youtini: 4 ABY, between Empire and Return of the Jedi",
+  "y": "4 ABY",
+  "n": "Young-reader novel (2015), by Cecil Castellucci and Jason Fry, illustrated by Phil Noto; set just before Return of the Jedi",
+  "cont": "canon"
+ },
+ {
+  "t": "Cobalt Squadron",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the First Order",
+  "syn": "Sisters Rose and Paige Tico try to help save a planet, at the risk that their actions lead to all-out war.",
+  "worlds": [],
+  "sources": [
+   "https://www.penguinrandomhouse.com/books/730080/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.elizabethwein.com/cobalt-squadron",
+   "https://starwarsbooks.info/canon-bby-aby-timeline/"
+  ],
+  "evidence": "Wikipedia list: The Last Jedi: Cobalt Squadron, 34 ABY / starwarsbooks: \"The Last Jedi: Cobalt Squadron: 34 ABY\"",
+  "y": "34 ABY",
+  "n": "Young-reader novel (2017), by Elizabeth Wein, illustrated by Phil Noto",
+  "cont": "canon"
+ },
+ {
+  "t": "Join the Resistance",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the First Order",
+  "syn": "Mattis Banz, a 14-year-old orphan, is recruited by the Resistance and joins a band of unruly trainees whose first mission takes them to the swamps of Vodran.",
+  "worlds": [
+   "Vodran"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.penguinrandomhouse.com/series/JR1/join-the-resistance/",
+   "https://starwarsbooks.info/canon-bby-aby-timeline/",
+   "https://kirkusreviews.com/book-reviews/ben-acker/join-resistance",
+   "https://youtini.com/media/join-the-resistance"
+  ],
+  "evidence": "Wikipedia list: Join the Resistance, 2017-03-07, 34 ABY / starwarsbooks: \"Join the Resistance: 33 ABY – 34 ABY\" / youtini: 34 ABY; starwarsbooks.info: 33 ABY – 34 ABY",
+  "y": "33–34 ABY",
+  "n": "Young-reader novel (2017), by Ben Acker and Ben Blacker, illustrated by Annie Wu",
+  "series": "Join the Resistance",
+  "sn": 1,
+  "st": 2,
+  "cont": "canon"
+ },
+ {
+  "t": "Join the Resistance: Escape from Vodran",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the First Order",
+  "syn": "The First Order captures Mattis and his squadron mates on the swamp planet Vodran; Mattis and Lorica must find a way to escape.",
+  "worlds": [
+   "Vodran"
+  ],
+  "sources": [
+   "https://www.youtini.com/book/join-the-resistance-escape-from-vodran",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://youtini.com/book/join-the-resistance-escape-from-vodran",
+   "https://www.penguinrandomhouse.com/series/JR1/join-the-resistance/",
+   "https://starwarsbooks.info/canon-bby-aby-timeline/"
+  ],
+  "evidence": "youtini: 34 ABY, concurrent with The Force Awakens / starwarsbooks: \"Escape from Vodran: 34 ABY\"",
+  "y": "34 ABY",
+  "n": "Young-reader novel (2017), by Ben Acker and Ben Blacker, illustrated by Annie Wu",
+  "series": "Join the Resistance",
+  "sn": 2,
+  "st": 2,
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic: Mission to Disaster",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "The High Republic",
+  "syn": "Jedi Knight prodigy Vernestra Rwoh and her Padawan Imri Cantaros get in over their heads with the Nihil.",
+  "worlds": [],
+  "sources": [
+   "https://books.disney.com/?p=26654",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://starwarsbooks.info/canon-bby-aby-timeline/"
+  ],
+  "evidence": "Wikipedia list: Mission to Disaster, 2022-01-04, 230 BBY / starwarsbooks: \"Mission to Disaster: 230 BBY\"",
+  "y": "230 BBY",
+  "n": "Young-reader novel (2022), by Justina Ireland",
+  "series": "The High Republic — Phase I",
+  "cont": "canon"
+ },
+ {
+  "t": "Hunters: Battle for the Arena",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "The New Republic",
+  "syn": "On Vespaara, where Hunters fight in teams, Force-sensitive Corellian orphan Rieve fears her past has caught up with her as a stranger stalks the Arena.",
+  "worlds": [],
+  "sources": [
+   "https://books.disney.com/book/star-wars-hunters-battle-for-the-arena/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "Wikipedia list: Hunters: Battle for the Arena, 9 ABY",
+  "y": "9 ABY",
+  "n": "Young-reader novel (2023), by Mark Oshiro; prelude to the game Star Wars: Hunters",
+  "cont": "canon"
+ },
+ {
+  "t": "Ezra’s Gamble",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Age of Rebellion",
+  "syn": "Fourteen-year-old Ezra Bridger is living by himself on Lothal, a planet out on the Outer Rim, in a junior novel tied to Rebels.",
+  "worlds": [
+   "Lothal"
+  ],
+  "sources": [
+   "https://youtini.com/book/rebels-ezras-gamble",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://jedi-bibliothek.de/datenbank/literatur/ezras-gamble-9781484702727/",
+   "https://starwarsbooks.info/canon-bby-aby-timeline/"
+  ],
+  "evidence": "youtini: timeline 5 BBY; released August 5, 2014 / starwarsbooks: \"Ezra's Gamble: 5 BBY\"; jedi-bibliothek \"5 VSY\"",
+  "y": "5 BBY",
+  "n": "Junior novel (2014), by Ryder Windham; prelude to Star Wars Rebels",
+  "cont": "canon"
+ },
+ {
+  "t": "The Last Order",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "Rise of the First Order",
+  "syn": "After The Rise of Skywalker, Finn and Jannah hunt the First Order officer behind a kidnapping and face their own stormtrooper pasts.",
+  "worlds": [],
+  "sources": [
+   "https://youtini.com/media/the-last-order-5078",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books",
+   "https://www.penguinrandomhouse.com/books/764033/star-wars-the-last-order-by-kwame-mbalia",
+   "https://starwarsbooks.info/canon-bby-aby-timeline/"
+  ],
+  "evidence": "youtini: timeline 35 ABY; YA novel; released Oct 21, 2025 / Wikipedia timeline column \"35 ABY\"; starwarsbooks says \"27 ABY -28 ABY\"",
+  "y": "35 ABY",
+  "n": "Young-adult novel (October 2025), by Kwame Mbalia. One timeline lists 27–28 ABY; two give 35 ABY",
+  "cont": "canon"
+ },
+ {
+  "t": "Terror on Mustafar",
+  "k": "novel",
+  "audio": "orig",
+  "era": "Age of Rebellion",
+  "syn": "Imperial cadets trapped on Mustafar near Vader’s castle must work together to escape an evil scientist, his experiments and Darth Vader.",
+  "worlds": [
+   "Mustafar"
+  ],
+  "sources": [
+   "https://jedi-bibliothek.de/?p=243086",
+   "https://starwarsbooks.info/canon-bby-aby-timeline/"
+  ],
+  "evidence": "starwarsbooks: \"Terror on Mustafar: 1 BBY – 4 ABY\"",
+  "y": "1 BBY–4 ABY",
+  "n": "Audio original (April 2026), by Cavan Scott, read by Marc Thompson",
+  "cont": "canon"
+ },
+ {
+  "t": "The Jaws of Jakku",
+  "k": "novel",
+  "audio": "orig",
+  "era": "Rise of the First Order",
+  "syn": "Rey returns to Jakku with Finn and BB-8 to train, and meets a young girl on a dangerous mission to save her family in tunnels beneath the sand, home to gnaw-jaws.",
+  "worlds": [
+   "Jakku"
+  ],
+  "sources": [
+   "https://comicbook.com/movies/news/star-wars-the-jaws-of-jakku-last-jedi-sequel-rey",
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/",
+   "https://starwarsbooks.info/canon-bby-aby-timeline/"
+  ],
+  "evidence": "Set between The Last Jedi and The Rise of Skywalker (comicbook.com; no ABY year stated) / vulkk and starwarsbooks.info: 34–35 ABY",
+  "y": "34–35 ABY",
+  "n": "Audible original (October 2025), by Cavan Scott, read by Helen Sadler; set between The Last Jedi and The Rise of Skywalker",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic Adventures: The Monster of Temple Peak",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "Ty Yorrick, a former Jedi who now sells her lightsaber for hire, takes on a job to rid a community of a fearsome beast called a gretalax.",
+  "worlds": [],
+  "sources": [
+   "https://starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_High_Republic",
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "vulkk: '231 BBY' (one reading); Wikipedia list estimates around 232 BBY / vulkk Period column: 231 BBY",
+  "y": "231 BBY",
+  "n": "IDW miniseries (2021), four issues, by Cavan Scott and Rachael Stott",
+  "series": "The High Republic — Phase I",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic Adventures: The Nameless Terror",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "A routine Jedi mission to the planet Dalna turns dangerous when the team comes face to face with a Nameless, a creature that preys on users of the Force.",
+  "worlds": [
+   "Dalna"
+  ],
+  "sources": [
+   "https://starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://www.darkhorse.com/newsfeed/complete-the-high-republic-adventures-with-new-col/",
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/"
+  ],
+  "evidence": "No in-universe year stated / vulkk Period column: 382 BBY",
+  "y": "382 BBY",
+  "n": "Dark Horse miniseries (2023), four issues, by George Mann",
+  "series": "The High Republic — Phase II",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic Adventures: The Quest of the Jedi",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "On the ancient world of Angcord, Jedi Barnabus Bim and his apprentice come across a mysterious artifact of the Force known as an Echo Stone.",
+  "worlds": [],
+  "sources": [
+   "https://starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://www.darkhorse.com/newsfeed/complete-the-high-republic-adventures-with-new-col/",
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/"
+  ],
+  "evidence": "No in-universe year stated / vulkk Period column: 382 BBY",
+  "y": "382 BBY",
+  "n": "Dark Horse one-shot (April 2023), by Claudia Gray",
+  "series": "The High Republic — Phase II",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic Adventures: Crash Landing",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "Crash Ongwa and her ragtag crew carry on their fight against everyone who had a hand in helping the Nihil infiltrate and take hold of their corner of the galaxy.",
+  "worlds": [
+   "Corellia"
+  ],
+  "sources": [
+   "https://starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://www.darkhorse.com/newsfeed/complete-the-high-republic-adventures-with-new-col/",
+   "https://youtini.com/media/the-high-republic-adventures-crash-landing"
+  ],
+  "evidence": "No in-universe year stated / youtini: 228 BBY, concurrent with Adventures #3",
+  "y": "228 BBY",
+  "n": "Dark Horse one-shot (March 2024), by Daniel José Older",
+  "series": "The High Republic — Phase III",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic Adventures: Saber for Hire",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "Saber-for-hire Ty Yorrick learns what real fear is when she confronts a Nameless, in a struggle that bears on the fate of those who are sensitive to the Force.",
+  "worlds": [],
+  "sources": [
+   "https://starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://www.darkhorse.com/newsfeed/complete-the-high-republic-adventures-with-new-col/",
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/"
+  ],
+  "evidence": "No in-universe year stated / vulkk Period column: 228 BBY",
+  "y": "228 BBY",
+  "n": "Dark Horse miniseries (2024), four issues, by Cavan Scott",
+  "series": "The High Republic — Phase III",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic Adventures: Echoes of Fear",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "Jedi Reath and Amadeo search for answers that could reveal how Marchion Ro is able to control the Nameless, the creatures that hunt users of the Force.",
+  "worlds": [],
+  "sources": [
+   "https://starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://mynockmanor.com/high-republic-dispatches-from-occlusion-zone-echoes-of-fear-june-2025-phase-3-ends/",
+   "https://www.darkhorse.com/newsfeed/complete-the-high-republic-adventures-with-new-col/",
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/"
+  ],
+  "evidence": "No in-universe year stated / vulkk Period column: 228 BBY",
+  "y": "228 BBY",
+  "n": "Dark Horse miniseries (2024), four issues, by George Mann, art by Vincenzo Riccardi",
+  "series": "The High Republic — Phase III",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic Adventures: Crash and Burn",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "Crash Ongwa joins forces with Krix Kamerat, once a member of the Nihil, to attempt what seems impossible: tracking down their leader, Marchion Ro.",
+  "worlds": [],
+  "sources": [
+   "https://starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://www.darkhorse.com/newsfeed/complete-the-high-republic-adventures-with-new-col/",
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/"
+  ],
+  "evidence": "No in-universe year stated / vulkk Period column: 228 BBY",
+  "y": "228 BBY",
+  "n": "Dark Horse one-shot (September 2024), by Daniel José Older",
+  "series": "The High Republic — Phase III",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic Adventures: Dispatches from the Occlusion Zone",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "With modern technology useless inside the Occlusion Zone, the Jedi must find other ways to communicate with one another across Nihil-held space.",
+  "worlds": [],
+  "sources": [
+   "https://starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://mynockmanor.com/high-republic-dispatches-from-occlusion-zone-echoes-of-fear-june-2025-phase-3-ends/",
+   "https://www.darkhorse.com/newsfeed/complete-the-high-republic-adventures-with-new-col/",
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/"
+  ],
+  "evidence": "No in-universe year stated / vulkk Period column: 228 BBY",
+  "y": "228 BBY",
+  "n": "Dark Horse miniseries (2024–25), four issues, by Daniel José Older, Alyssa Wong and Cavan Scott",
+  "series": "The High Republic — Phase III",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic Adventures: The Wedding Spectacular",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "Guests from across the galaxy gather on Eriadu for the wedding of Lula Talisola and Zeen Mrala, young freedom fighters who have been resisting the Nihil.",
+  "worlds": [
+   "Eriadu"
+  ],
+  "sources": [
+   "https://starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://www.darkhorse.com/newsfeed/complete-the-high-republic-adventures-with-new-col/",
+   "https://youtini.com/media/the-high-republic-adventures-phase-iii-the-wedding-spectacular"
+  ],
+  "evidence": "No in-universe year stated / youtini: 228 BBY",
+  "y": "228 BBY",
+  "n": "Dark Horse one-shot (December 2024), by Daniel José Older",
+  "series": "The High Republic — Phase III",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic Adventures: The Battle of Eriadu",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "As war comes to Eriadu, two friends find themselves standing on opposite sides of a battle between the Nihil and those who are resisting them.",
+  "worlds": [
+   "Eriadu"
+  ],
+  "sources": [
+   "https://starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://www.darkhorse.com/newsfeed/complete-the-high-republic-adventures-with-new-col/",
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/"
+  ],
+  "evidence": "No in-universe year stated / vulkk Period column: 228 BBY",
+  "y": "228 BBY",
+  "n": "Dark Horse one-shot (April 2025), by Alyssa Wong",
+  "series": "The High Republic — Phase III",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic Adventures Annual 2025",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "Five stories of bravery and Nihil treachery, with Vernestra Rwoh, young Jedi, Churo the Hutt and Baron Boolan, lead toward the looming Battle of Eriadu.",
+  "worlds": [
+   "Eriadu"
+  ],
+  "sources": [
+   "https://starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://www.darkhorse.com/newsfeed/complete-the-high-republic-adventures-with-new-col/",
+   "https://jedi-bibliothek.de/?p=220407"
+  ],
+  "evidence": "No in-universe year stated / jedi-bibliothek: 229 VSY (vulkk puts the Battle of Eriadu one-shot at 228 BBY)",
+  "y": "229 BBY",
+  "n": "Dark Horse annual (January 2025), five stories by several writers. One source gives 229 BBY; the one-shot it leads into is dated 228 BBY",
+  "series": "The High Republic — Phase III",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic: The Edge of Balance",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "Jedi Knight Lily Tora-Asi must protect displaced civilians from the Drengir, and later defends the Jedi temple on Banchii against the Nihil and the Nameless.",
+  "worlds": [],
+  "sources": [
+   "https://starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_High_Republic",
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books"
+  ],
+  "evidence": "No in-universe year stated / vulkk: v1 232-231, v2 231-230, v3 and v4 228 BBY",
+  "y": "232–228 BBY",
+  "n": "Viz original manga (2021–25), four volumes, by Shima Shinya, Justina Ireland and Daniel José Older, art by Mizuki Sakakibara",
+  "series": "The High Republic — Phase I",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic: The Edge of Balance: Precedent",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "Wookiee Jedi Arkoff and Master Ravna join the battle on Dalna, in a story that reaches across two points in the history of the High Republic.",
+  "worlds": [
+   "Dalna"
+  ],
+  "sources": [
+   "https://starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://en.wikipedia.org/wiki/Star_Wars:_The_High_Republic",
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/"
+  ],
+  "evidence": "No in-universe year stated / vulkk: '382 BBY, 232 BBY'",
+  "y": "382–232 BBY",
+  "n": "Viz original manga (May 2023), by Daniel José Older, art by Tomio Ogata; the Battle of Dalna, with a frame in 232 BBY",
+  "series": "The High Republic — Phase II",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic: The Edge of Balance: Premonition",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "While Jedi Knights fight to defend the temple on Banchii, Master Yoda must keep the younglings safe from the weapon that Marchion Ro has turned on the Jedi.",
+  "worlds": [],
+  "sources": [
+   "https://starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series",
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/"
+  ],
+  "evidence": "No in-universe year stated / vulkk: 228 BBY",
+  "y": "228 BBY",
+  "n": "Viz manga (April 2025), by Daniel José Older",
+  "series": "The High Republic — Phase III",
+  "cont": "canon"
+ },
+ {
+  "t": "Galaxy’s Edge: Echoes of the Empire",
+  "k": "comic",
+  "audio": "na",
+  "era": "The New Republic",
+  "syn": "Luke and Leia return to Batuu on a mission that exposes a relic’s secret and brings an ancient creature out into the open.",
+  "worlds": [
+   "Batuu"
+  ],
+  "sources": [
+   "https://mynockmanor.com/star-wars-comics-august-2026-solicitations/",
+   "https://youtini.com/media/galaxys-edge-echoes-of-the-empire-1-5199"
+  ],
+  "evidence": "No in-universe year stated / youtini: 4 ABY - 34 ABY",
+  "y": "4–34 ABY",
+  "n": "Marvel miniseries (2026), five issues, by Ethan Sacks",
+  "cont": "canon"
+ },
+ {
+  "t": "Hyperspace Stories: Mace",
+  "k": "comic",
+  "audio": "na",
+  "era": "Fall of the Jedi",
+  "syn": "After bungling a sensitive assignment, a young Mace Windu is sent to protect an alien king, whose abduction pulls him into a conspiracy of politicians and revolutionaries.",
+  "worlds": [],
+  "sources": [
+   "https://www.darkhorse.com/newsfeed/go-on-an-adventure-with-mace-windu-before-the-phantom-menace-before-in-all-new-hyperspace-stories-graphic-novel",
+   "https://youtini.com/media/hyperspace-stories-mace-trade-paperback-5226"
+  ],
+  "evidence": "'before The Phantom Menace'; no year stated / youtini: 48 BBY",
+  "y": "48 BBY",
+  "n": "Dark Horse graphic novel (2026), by Justina Ireland, art by Georges Duarte",
+  "cont": "canon"
+ },
+ {
+  "t": "Halcyon Legacy",
+  "k": "comic",
+  "audio": "na",
+  "era": "Rise of the First Order",
+  "syn": "Pirates led by Crimson Jack attack the starcruiser Halcyon, and the droid D3-O9 recalls an earlier High Republic assault when Jedi defended the ship against the Nihil.",
+  "worlds": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://butwhytho.net/2022/02/02/review-star-wars-halcyon-legacy-issue-1/",
+   "https://youtini.com/timeline/canon"
+  ],
+  "evidence": "Set between The Last Jedi and The Rise of Skywalker; no year stated / Wikipedia: 35 ABY; youtini lists #1 flashback story at 231 BBY",
+  "y": "35 ABY",
+  "n": "Marvel miniseries (2022), five issues, by Ethan Sacks and Will Sliney; the frame is dated here, the droid’s memories reach back to 231 BBY",
+  "cont": "canon"
+ },
+ {
+  "t": "Return of the Jedi one-shots (2023)",
+  "k": "comic",
+  "audio": "na",
+  "era": "Age of Rebellion",
+  "syn": "One-shots set around the last film of the original trilogy, such as a plot to overthrow Jabba inside his palace and Ewoks trading tales round a fire on Endor.",
+  "worlds": [
+   "Endor"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+   "https://starwars.fandom.com/wiki/Star_Wars:_Return_of_the_Jedi_(Marvel_Comics_2023)",
+   "https://www.space.com/return-of-the-jedi-jabba-ewoks-40th-anniversary-comics"
+  ],
+  "evidence": "Wikipedia list: 'Return of the Jedi (2023 series)'; no year stated / Wikipedia: 4 ABY; space.com: Jabba and Ewoks issues 'just before' the film",
+  "y": "4 ABY",
+  "n": "Marvel one-shots (2023–24) for the film’s fortieth anniversary, each by a different team",
+  "cont": "canon"
+ },
+ {
+  "t": "The Acolyte: Kelnacca",
+  "k": "comic",
+  "audio": "na",
+  "era": "The High Republic",
+  "syn": "Dying Jedi Master Yarzion Vell thinks back to his training as a Padawan under Kelnacca, a silent Wookiee Jedi, while his own student wonders who will teach her.",
+  "worlds": [],
+  "sources": [
+   "https://www.marvel.com/comics/issue/121386/star_wars_the_acolyte_-_kelnacca_2024_1_variant",
+   "https://youtini.com/book/the-acolyte-kelnacca-1",
+   "https://www.laughingplace.com/w/disney-entertainment/star-wars-acolyte-kelnacca-one-shot-comic-review/"
+  ],
+  "evidence": "Search result title only / youtini: '230 BBY - 133 BBY' (a range; low precision)",
+  "y": "230–133 BBY",
+  "n": "Marvel one-shot (2024); the span runs from the remembered training to the frame",
+  "cont": "canon"
+ },
+ {
+  "t": "Empire Ascendant",
+  "k": "comic",
+  "audio": "na",
+  "era": "Age of Rebellion",
+  "syn": "The Rebels dig in on the ice world Hoth while Darth Vader hunts for their base, Doctor Aphra faces life as a rebel, and Beilert Valance takes on a dangerous mission.",
+  "worlds": [
+   "Hoth"
+  ],
+  "sources": [
+   "https://jedi-bibliothek.de/datenbank/ausgabe/empire-ascendant-1/",
+   "https://youtini.com/media/empire-ascendant"
+  ],
+  "evidence": "jedi-bibliothek: '3 NSY'; youtini: '3 ABY'. / 3 NSY",
+  "y": "3 ABY",
+  "n": "Marvel one-shot (December 2019), by Charles Soule, Greg Pak, Simon Spurrier and Ethan Sacks",
+  "cont": "canon"
+ },
+ {
+  "t": "The High Republic: Starlight Stories",
+  "k": "novel",
+  "audio": "unverified",
+  "era": "The High Republic",
+  "syn": "Five short High Republic stories by Charles Soule, Cavan Scott and Justina Ireland, set aboard the Starlight Beacon and collected from Star Wars Insider.",
+  "worlds": [],
+  "sources": [
+   "https://jedi-bibliothek.de/datenbank/ausgabe/starlight-stories-9781787745209",
+   "https://youtini.com/media/star-wars-insider-the-fiction-collection-volume-3-ae69050501"
+  ],
+  "evidence": "jedi-bibliothek '232 VSY bis 230 VSY'; youtini '232 - 230 BBY' (youtini page lists a different story set, possibly the fiction collection vol. 3).",
+  "y": "232–230 BBY",
+  "n": "Titan collection of Star Wars Insider stories, by Charles Soule, Cavan Scott and Justina Ireland",
+  "series": "The High Republic — Phase I",
+  "cont": "canon"
+ },
+ {
+  "t": "Star Pilots",
+  "k": "ref",
+  "audio": "unverified",
+  "era": "Rise of the First Order",
+  "syn": "An in-universe history of the galaxy’s star pilots, narrated by Wedge Antilles after the events of The Rise of Skywalker.",
+  "worlds": [],
+  "sources": [
+   "https://mynockmanor.com/news-star-pilots-announced-second-reign-of-the-empire-novel-gets-cover-synopsis-release-date-revealed/",
+   "https://en.wikipedia.org/wiki/List_of_Star_Wars_books"
+  ],
+  "evidence": "c. 35 ABY, released 2026-10-06",
+  "y": "c. 35 ABY",
+  "n": "DK (October 2026), by Chris Kempshall; an in-universe history",
+  "cont": "canon"
+ },
+ {
+  "t": "The Bad Batch: Ghost Agents",
+  "k": "comic",
+  "audio": "na",
+  "era": "Fall of the Jedi",
+  "syn": "Hunter, Wrecker, Crosshair and Tech track a Separatist ghost agent behind a heist on Coruscant into the galaxy’s seedier corners, among kingpins and thugs.",
+  "worlds": [
+   "Coruscant"
+  ],
+  "sources": [
+   "https://jedi-bibliothek.de/datenbank/ausgabe/ghost-agents-1/",
+   "https://youtini.com/media/hyperspace-stories-the-bad-batch-ghost-agents-1",
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/"
+  ],
+  "evidence": "jedi-bibliothek '20 VSY'; youtini '20 BBY'; vulkk '21-19 BBY' (range containing 20). / 20 VSY",
+  "y": "20 BBY",
+  "n": "Dark Horse Hyperspace Stories miniseries (2025), five issues, by Michael Moreci and Reese Hannigan",
+  "cont": "canon"
+ },
+ {
+  "t": "Hyperspace Stories: Codebreaker",
+  "k": "comic",
+  "audio": "na",
+  "era": "Rise of the First Order",
+  "syn": "Poe Dameron and BB-8 hunt a rumoured First Order code-breaking device, find it is a captive Munn girl, and flee with her from an infamous TIE pilot.",
+  "worlds": [],
+  "sources": [
+   "https://jedi-bibliothek.de/datenbank/ausgabe/codebreaker-2/",
+   "https://youtini.com/media/hyperspace-stories-codebreaker-trade-paperback-5040"
+  ],
+  "evidence": "jedi-bibliothek issue 2 '34 NSY' (from releases check); youtini '34 ABY'. / 34 NSY",
+  "y": "34 ABY",
+  "n": "Dark Horse miniseries (2025), four issues, by Ethan Sacks and Marc Yarza",
+  "cont": "canon"
+ },
+ {
+  "t": "Hyperspace Stories: Tides of Terror",
+  "k": "comic",
+  "audio": "na",
+  "era": "Fall of the Jedi",
+  "syn": "Kit Fisto, Mace Windu, Shaak Ti and Nahdar Vebb investigate an underwater research station on Tordus, where flooding and giant sea monsters threaten those inside.",
+  "worlds": [],
+  "sources": [
+   "https://youtini.com/media/hyperspace-stories-tides-of-terror-5121",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/tides-of-terror-1/"
+  ],
+  "evidence": "youtini '24 BBY' (only year found; jedi-bibliothek gives era only). / Niedergang der Jedi",
+  "y": "24 BBY",
+  "n": "Dark Horse miniseries (2025), by George Mann and Luis Morocco",
+  "cont": "canon"
+ },
+ {
+  "t": "Hyperspace Stories: Grievous",
+  "k": "comic",
+  "audio": "na",
+  "era": "Fall of the Jedi",
+  "syn": "Count Dooku sends General Grievous to conquer the jungle world Katou, where Jedi Knight Cardiff Baye and his clones arrive and are hunted through the forest.",
+  "worlds": [],
+  "sources": [
+   "https://youtini.com/media/hyperspace-stories-grievous-5123",
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/",
+   "https://jedi-bibliothek.de/?p=234144",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/grievous-9781506739878/"
+  ],
+  "evidence": "CONFLICT: youtini '22 BBY'; vulkk '21 BBY'. Plot from jedi-bibliothek (no year there). / Niedergang der Jedi",
+  "y": "22–21 BBY",
+  "n": "Dark Horse graphic novel (March 2026), by Michael Moreci and Caio Filipe. Sources give 22 or 21 BBY",
+  "cont": "canon"
+ },
+ {
+  "t": "Hyperspace Stories: Qui-Gon Jinn",
+  "k": "comic",
+  "audio": "na",
+  "era": "Fall of the Jedi",
+  "syn": "Across his life, Qui-Gon Jinn pieces together clues about the Brotherhood of the Ninth Door, Force users who may be allies or enemies of the Jedi.",
+  "worlds": [],
+  "sources": [
+   "https://vulkk.com/2025/10/30/the-star-wars-canon-timeline-books-comics-movies-and-tv/",
+   "https://youtini.com/media/qui-gon-trade-paperback",
+   "https://jedi-bibliothek.de/datenbank/ausgabe/qui-gon-9781506739847/"
+  ],
+  "evidence": "CONFLICT: vulkk row 'Hyperspace Stories: Qui-Gon' 32 BBY (dated Mar 4 2025); youtini '62 BBY - 39 BBY'. The story spans three life stages, so the range fits better. / Niedergang der Jedi",
+  "y": "62–32 BBY",
+  "n": "Dark Horse graphic novel (March 2025), by George Mann and Andrea Mutti; three moments of his life. Sources give 62–39 or 32 BBY",
+  "cont": "canon"
+ },
+ {
+  "t": "Hyperspace Stories",
+  "k": "comic",
+  "audio": "na",
+  "era": "Fall of the Jedi",
+  "syn": "Dark Horse anthology of separate stories, from Yoda and Mace Windu fighting Count Dooku to Luke and Leia raiding a base and Rey and Chewbacca facing a bounty hunter.",
+  "worlds": [],
+  "sources": [
+   "https://youtini.com/media/hyperspace-stories-vol-1-trade-paperback",
+   "https://youtini.com/media/hyperspace-stories-library-edition-volume-1-hardcover-omnibus-5084"
+  ],
+  "evidence": "youtini vol. 1 and library edition both '22 BBY - 35 ABY' (one site; covers the collected 12 issues).",
+  "y": "22 BBY–35 ABY",
+  "n": "Dark Horse anthology series (2022–23), twelve issues and an annual, by Cecil Castellucci, Amanda Deibert and Michael Moreci",
+  "cont": "canon"
+ }
+]

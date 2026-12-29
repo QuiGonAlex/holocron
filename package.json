@@ -7,6 +7,7 @@
     "build": "node scripts/build.js",
     "test": "node test/run.js",
     "test:browser": "python3 test/browser/verify.py",
+    "test:sync": "python3 test/browser/sync_faults.py && python3 test/browser/sync_held.py && python3 test/browser/sync_fuzz.py",
     "package": "node scripts/package.js"
   }
 }
