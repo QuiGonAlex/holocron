@@ -496,3 +496,60 @@ c-inferno-squad  247 -> 176  TRIM
 dark-lords-of-the-sith  249 -> 204  TRIM
     was: The Krath cult ambushes a gathering of Jedi, killing Ulic Qel-Droma's master; bent on revenge, Ulic infiltrates the enemy and is seduced by the dark side, while the ambitious Jedi Exar Kun falls under the sway of the dead Sith Freedon Nadd's spirit.
     cut: Dropped 'a gathering of', 'bent on revenge', 'the ambitious' (reviewer rewrote the cut)
+purgatory  105 -> 129 chars
+    Audit-35: Ori does not flee: her family is blamed, enslaved, and she is put to work on the farm. Page: "Ori was given a spade to mark her new status as a slave"; theforce.net review says she is condemned to slavery.
+    https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Purgatory
+the-dangerous-games  93 -> 133 chars
+    Audit-35: Wikipedia: "a rigged podrace sets Anakin against Sebulba's son". https://ossuslibrary.tripod.com/StarWars/DangerousGames.htm : "his son Hekula will be racing in Anakin's old racer". Caveat: the publisher blurb on https://starwars.archivum.wiki/article/Jedi_Quest:_The_Dangerous_Games frames it as competing against Sebulba himself.
+    https://en.wikipedia.org/wiki/Jedi_Quest
+clone-wars-no-prisoners  100 -> 173 chars
+    Audit-35: Page tells a rescue of Republic spy Hallena Devis on JanFathal, with Pellaeon and Jedi Master Djinn Altis; Altis "also questioned the Jedi Order" and invites Anakin to his sect. No shipful of civilians or clones' questions appears. Single source.
+    https://starwars.archivum.wiki/article/The_Clone_Wars:_No_Prisoners
+the-cestus-deception  196 -> 190 chars
+    Audit-35: Kit Fisto is missing: publisher description has "Obi-Wan and Kit Fisto" uncovering the plot; the clone is a "clone warrior" alongside them.
+    https://www.penguin.co.uk/books/371637/star-wars-the-cestus-deception-by-steven-barnes/9781448164110
+death-on-naboo  177 -> 179 chars
+    Audit-35: Minor: Malorum did not pry the secret from her. The page says he deduced it from Ryoo Thule's reaction to his questions and then left her to die. Single source, AI-relayed.
+    https://starwars.archivum.wiki/article/the_last_of_the_jedi:_death_on_naboo
+jedi-search  204 -> 191 chars
+    Audit-35: Han and Chewie are not imprisoned in the Maw. Wikipedia: captured on Kessel, forced to work in a spice mine, then escape to an Imperial research facility surrounded by black holes.
+    https://en.wikipedia.org/wiki/Jedi_Search
+children-of-the-jedi  163 -> 154 chars
+    Audit-35: Page: Eye of Palpatine is 'impossibly reactivated after thirty years' and Luke is abducted aboard with C-3PO, Nichos and Cray. He does not awaken it (inferred from the abduction; page does not name the trigger).
+    https://en.wikipedia.org/wiki/Children_of_the_Jedi
+edge-of-victory-ii-rebirth  168 -> 184 chars
+    Audit-35: The plot summary shows no Jedi strike against a shaper experiment. It has Anakin, Tahiri and Corran at Yag'Dhul, Kyp leading an attack on the Sernpidal shipyards, and Nen Yim's own thread. Summarized page text, not verbatim.
+    https://starwars.archivum.wiki/article/the_new_jedi_order:_edge_of_victory_ii:_rebirth
+enemy-lines-i-rebel-dream  174 -> 158 chars
+    Audit-35: Borleias is not a hidden base. Page quotes the publisher: the presence there is 'a ploy to gain time that deceives no one'.
+    https://starwars.archivum.wiki/article/the_new_jedi_order:_enemy_lines_i:_rebel_dream
+enemy-lines-ii-rebel-stand  136 -> 150 chars
+    Audit-35: No living planet in this book: Luke, Mara and Tahiri 'make[] [their] way to Coruscant' and pursue Lord Nyax (Irek Ismaren). The living-planet hunt appears to be borrowed from the Force Heretic books.
+    https://starwars.archivum.wiki/article/the_new_jedi_order:_enemy_lines_ii:_rebel_stand
+exile  165 -> 170 chars
+    Audit-35: Boba Fett is absent from the page, including a full list of characters in its plot summary (about 40 names). The Fett thread seems borrowed from the Traviss volumes. Rests on one page's full character list; publisher page not checked.
+    https://starwars.archivum.wiki/article/legacy_of_the_force:_exile
+crosscurrent  168 -> 160 chars
+    Audit-35: Time travel runs the other way: 'An ancient Sith ship hurtles into the future', 'from the past into the present'. No Jedi is flung back.
+    https://penguinrandomhouse.com/books/91407/crosscurrent-star-wars-legends-by-paul-s-kemp/ebook
+omen  186 -> 169 chars
+    Audit-35: Luke and Ben do not uncover the Sith tribe here: their thread is the Aing-Tii and then the Maw, while the Lost Tribe stays on Kesh. A second copy (ipfs Wikipedia mirror) agrees their paths never cross.
+    https://starwars.archivum.wiki/article/fate_of_the_jedi:_omen
+c-hr-quest-hidden-city  94 -> 171 chars
+    Audit-35: Planet is not a jungle world and the quest is for a missing team: "planet Gloam, a ravaged world said to be haunted by mythical monsters"; sent "to find the missing team members". Path of the Open Hand role not confirmed by this page.
+    https://www.starwarsnewsnet.com/2022/09/the-high-republic-path-of-deceit-and-quest-for-the-hidden-city-official-synopses-released.html
+c-acolyte-wayseeker  157 -> 162 chars
+    Audit-35: Judgement call: "in the High Republic's final days" clashes with "Decades before Star Wars: The Acolyte" and "a galaxy at peace".
+    https://www.penguinrandomhouse.com/books/761123/star-wars-the-acolyte-wayseeker-by-justina-ireland/9780593874448
+c-inquisitor-red-blade  133 -> 168 chars
+    Audit-35: She is not broken into it: the publisher description says that at Order 66 she takes the chance to forge her own path as an Inquisitor (paraphrase from fetch).
+    https://www.penguinrandomhouse.com/books/717152/star-wars-inquisitor-rise-of-the-red-blade-by-delilah-s-dawson/
+threat-of-peace-blood-of-the-empire  174 -> 174 chars
+    Audit-35: Blood of the Empire follows Teneb Kel, a disgraced Sith apprentice, not a Sith Intelligence agent (vulkk: "a disgraced Sith apprentice"; youtini: Sith apprentice Teneb Kel). It is also set 3678 BBY, before Threat of Peace.
+    https://vulkk.com/2026/12/14/anniversary-revisit-of-dark-horses-star-wars-the-old-republic-comics/
+lost-tribe-spiral  114 -> 156 chars
+    Audit-35: Youtini plot (paraphrased by fetch tool): a Sith outcast turned gangster teams with a Dark Lord's princess to stop an ancient Dark Jedi threatening Kesh. Nothing about reaching for the stars or rival factions. Single source.
+    https://youtini.com/media/lost-tribe-of-the-sith-spiral-gn
+jedi-vs-sith  100 -> 161 chars
+    Audit-35: Minor: the story follows three children, not one boy (Wikipedia, paraphrase: three children from a backwater planet are recruited as Jedi; one, Zannah, becomes Bane's apprentice).
+    https://en.wikipedia.org/wiki/Jedi_vs._Sith

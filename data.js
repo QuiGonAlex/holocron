@@ -80,7 +80,7 @@ window.SWDATA = {
      "items": [
       {
        "id": "precipice",
-       "y": "5,000–2,975 BBY",
+       "y": "5,000 BBY",
        "t": "Precipice",
        "series": "Lost Tribe of the Sith",
        "sn": 1,
@@ -93,7 +93,7 @@ window.SWDATA = {
       },
       {
        "id": "skyborn",
-       "y": "5,000–2,975 BBY",
+       "y": "5,000 BBY",
        "t": "Skyborn",
        "series": "Lost Tribe of the Sith",
        "sn": 2,
@@ -103,97 +103,6 @@ window.SWDATA = {
        "qid": "lostribe",
        "syn": "Adari Vaal, geologist branded heretic by the Neshtovar priesthood, flees to the crashed Omen and presents the Sith to the Keshiri as their Skyborn gods — handing Korsin’s castaways rule of Tahv.",
        "asrc": "https://www.goodreads.com/work/editions/6826128?per_page=100"
-      },
-      {
-       "id": "paragon",
-       "y": "5,000–2,975 BBY",
-       "t": "Paragon",
-       "series": "Lost Tribe of the Sith",
-       "sn": 3,
-       "st": 10,
-       "k": "novel",
-       "audio": "none",
-       "qid": "lostribe",
-       "syn": "After Ravilan’s Fifty-Seven taint Tetsubal’s water, Seelah Korsin poisons more Keshiri cities to damn all the Red Sith; Yaru orders their overnight purge, leaving a purely human Tribe.",
-       "asrc": "https://api.audible.com/1.0/catalog/products?author=John+Jackson+Miller&num_results=50&response_groups=product_desc,contributors,media,product_attrs"
-      },
-      {
-       "id": "savior",
-       "y": "5,000–2,975 BBY",
-       "t": "Savior",
-       "series": "Lost Tribe of the Sith",
-       "sn": 4,
-       "st": 10,
-       "k": "novel",
-       "audio": "none",
-       "qid": "lostribe",
-       "syn": "Yaru Korsin dies fending off stepson Jariad’s coup, and daughter Nida succeeds him as Grand Lord.",
-       "asrc": "https://www.goodreads.com/work/editions/12877560?per_page=100"
-      },
-      {
-       "id": "purgatory",
-       "y": "5,000–2,975 BBY",
-       "t": "Purgatory",
-       "series": "Lost Tribe of the Sith",
-       "sn": 5,
-       "st": 10,
-       "k": "novel",
-       "audio": "none",
-       "qid": "lostribe",
-       "syn": "Framed for a Grand Lord’s attempted assassination, Ori Kitai flees to a farm and finds a buried starship.",
-       "asrc": "https://www.goodreads.com/work/editions/14538488?per_page=100"
-      },
-      {
-       "id": "sentinel",
-       "y": "5,000–2,975 BBY",
-       "t": "Sentinel",
-       "series": "Lost Tribe of the Sith",
-       "sn": 6,
-       "st": 10,
-       "k": "novel",
-       "audio": "none",
-       "qid": "lostribe",
-       "syn": "Jelph Marrian reveals himself as a Jedi and rigs an explosion that kills Grand Lord Lillia Venn.",
-       "asrc": "https://api.audible.com/1.0/catalog/products?author=John+Jackson+Miller&num_results=50&response_groups=product_desc,contributors,media,product_attrs"
-      },
-      {
-       "id": "pantheon",
-       "y": "5,000–2,975 BBY",
-       "t": "Pantheon",
-       "series": "Lost Tribe of the Sith",
-       "sn": 7,
-       "st": 10,
-       "k": "novel",
-       "audio": "none",
-       "qid": "lostribe",
-       "syn": "Archivist Varner Hilts learns the Tribe’s founders were slaves, not conquerors, and Kesh erupts into riots.",
-       "asrc": "https://www.goodreads.com/work/editions/17044581?per_page=100"
-      },
-      {
-       "id": "secrets",
-       "y": "5,000–2,975 BBY",
-       "t": "Secrets",
-       "series": "Lost Tribe of the Sith",
-       "sn": 8,
-       "st": 10,
-       "k": "novel",
-       "audio": "none",
-       "qid": "lostribe",
-       "syn": "Varner Hilts uncovers proof of a second continent, ending the Tribe’s civil war, and is elected Grand Lord.",
-       "asrc": "https://www.goodreads.com/work/editions/19067337?per_page=100"
-      },
-      {
-       "id": "pandemonium",
-       "y": "5,000–2,975 BBY",
-       "t": "Pandemonium",
-       "series": "Lost Tribe of the Sith",
-       "sn": 9,
-       "st": 10,
-       "k": "novel",
-       "audio": "none",
-       "qid": "lostribe",
-       "syn": "Edell Vrai’s airships probe Alanciar, a Keshiri continent armed against Sith return; captive Quarra Thayn guides him, Korsin Bentado’s invasion turns renegade, and Grand Lord Hilts’s ruse wins the land.",
-       "asrc": "https://api.audible.com/1.0/catalog/products?author=John+Jackson+Miller&num_results=50&response_groups=product_desc,contributors,media,product_attrs"
       },
       {
        "id": "the-golden-age-of-the-sith",
@@ -214,6 +123,32 @@ window.SWDATA = {
        "audio": "na",
        "syn": "The Sith lord Naga Sadow launches a doomed invasion of the Republic, and only Jori Daragon can sound the alarm. The Sith Empire collapses, but buried remnants will haunt the galaxy for millennia.",
        "qid": "fallsith"
+      },
+      {
+       "id": "paragon",
+       "y": "4,985 BBY",
+       "t": "Paragon",
+       "series": "Lost Tribe of the Sith",
+       "sn": 3,
+       "st": 10,
+       "k": "novel",
+       "audio": "none",
+       "qid": "lostribe",
+       "syn": "After Ravilan’s Fifty-Seven taint Tetsubal’s water, Seelah Korsin poisons more Keshiri cities to damn all the Red Sith; Yaru orders their overnight purge, leaving a purely human Tribe.",
+       "asrc": "https://api.audible.com/1.0/catalog/products?author=John+Jackson+Miller&num_results=50&response_groups=product_desc,contributors,media,product_attrs"
+      },
+      {
+       "id": "savior",
+       "y": "4,975 BBY",
+       "t": "Savior",
+       "series": "Lost Tribe of the Sith",
+       "sn": 4,
+       "st": 10,
+       "k": "novel",
+       "audio": "none",
+       "qid": "lostribe",
+       "syn": "Yaru Korsin dies fending off stepson Jariad’s coup, and daughter Nida succeeds him as Grand Lord.",
+       "asrc": "https://www.goodreads.com/work/editions/12877560?per_page=100"
       },
       {
        "id": "tales-knights-of-the-old-republic",
@@ -280,7 +215,7 @@ window.SWDATA = {
       },
       {
        "id": "war",
-       "y": "3,963 BBY",
+       "y": "3,962 BBY",
        "t": "War",
        "series": "Knights of the Old Republic",
        "k": "comic",
@@ -290,6 +225,32 @@ window.SWDATA = {
        "st": 2,
        "n": "Follow-up mini-series",
        "qid": "kotorwar"
+      },
+      {
+       "id": "purgatory",
+       "y": "3,960 BBY",
+       "t": "Purgatory",
+       "series": "Lost Tribe of the Sith",
+       "sn": 5,
+       "st": 10,
+       "k": "novel",
+       "audio": "none",
+       "qid": "lostribe",
+       "syn": "Blamed for a failed attempt on the Grand Lord, Ori Kitai is condemned to slavery on a farm, where she unearths a buried starship.",
+       "asrc": "https://www.goodreads.com/work/editions/14538488?per_page=100"
+      },
+      {
+       "id": "sentinel",
+       "y": "3,960 BBY",
+       "t": "Sentinel",
+       "series": "Lost Tribe of the Sith",
+       "sn": 6,
+       "st": 10,
+       "k": "novel",
+       "audio": "none",
+       "qid": "lostribe",
+       "syn": "Jelph Marrian reveals himself as a Jedi and rigs an explosion that kills Grand Lord Lillia Venn.",
+       "asrc": "https://api.audible.com/1.0/catalog/products?author=John+Jackson+Miller&num_results=50&response_groups=product_desc,contributors,media,product_attrs"
       },
       {
        "id": "knights-of-the-old-republic-kotor",
@@ -336,6 +297,18 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Paul%20S.%20Kemp&title=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
       },
       {
+       "id": "threat-of-peace-blood-of-the-empire",
+       "y": "3,678–3,653 BBY",
+       "t": "Threat of Peace / Blood of the Empire",
+       "series": "The Old Republic — comics",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Two web-comic series tied to the MMO: the fragile treaty that paused the war between Republic and Sith Empire, and Sith apprentice Teneb Kel’s secret mission for the Emperor.",
+       "qid": "threatofpeace",
+       "sn": 1,
+       "st": 2
+      },
+      {
        "id": "the-old-republic-red-harvest",
        "y": "3,645 BBY",
        "t": "Red Harvest",
@@ -358,18 +331,6 @@ window.SWDATA = {
        "st": 4,
        "qid": "fatalalliance",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Sean%20Williams&title=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
-      },
-      {
-       "id": "threat-of-peace-blood-of-the-empire",
-       "y": "3,643 BBY",
-       "t": "Threat of Peace / Blood of the Empire",
-       "series": "The Old Republic — comics",
-       "k": "comic",
-       "audio": "na",
-       "syn": "Two web-comic series setting up the MMO: the fragile treaty that paused the war between Republic and resurgent Sith Empire, and the making of a young Sith Intelligence agent.",
-       "qid": "threatofpeace",
-       "sn": 1,
-       "st": 2
       },
       {
        "id": "star-wars-the-old-republic-swtor",
@@ -407,12 +368,51 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Drew%20Karpyshyn&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
       {
-       "id": "lost-tribe-spiral",
+       "id": "pantheon",
+       "y": "3,000 BBY",
+       "t": "Pantheon",
+       "series": "Lost Tribe of the Sith",
+       "sn": 7,
+       "st": 10,
+       "k": "novel",
+       "audio": "none",
+       "qid": "lostribe",
+       "syn": "Archivist Varner Hilts learns the Tribe’s founders were slaves, not conquerors, and Kesh erupts into riots.",
+       "asrc": "https://www.goodreads.com/work/editions/17044581?per_page=100"
+      },
+      {
+       "id": "secrets",
+       "y": "3,000 BBY",
+       "t": "Secrets",
+       "series": "Lost Tribe of the Sith",
+       "sn": 8,
+       "st": 10,
+       "k": "novel",
+       "audio": "none",
+       "qid": "lostribe",
+       "syn": "Varner Hilts uncovers proof of a second continent, ending the Tribe’s civil war, and is elected Grand Lord.",
+       "asrc": "https://www.goodreads.com/work/editions/19067337?per_page=100"
+      },
+      {
+       "id": "pandemonium",
        "y": "2,975 BBY",
+       "t": "Pandemonium",
+       "series": "Lost Tribe of the Sith",
+       "sn": 9,
+       "st": 10,
+       "k": "novel",
+       "audio": "none",
+       "qid": "lostribe",
+       "syn": "Edell Vrai’s airships probe Alanciar, a Keshiri continent armed against Sith return; captive Quarra Thayn guides him, Korsin Bentado’s invasion turns renegade, and Grand Lord Hilts’s ruse wins the land.",
+       "asrc": "https://api.audible.com/1.0/catalog/products?author=John+Jackson+Miller&num_results=50&response_groups=product_desc,contributors,media,product_attrs"
+      },
+      {
+       "id": "lost-tribe-spiral",
+       "y": "2,974 BBY",
        "t": "Lost Tribe of the Sith: Spiral",
        "k": "comic",
        "audio": "na",
-       "syn": "Generations after the Omen crash, the Sith of Kesh reach for the stars again as rival factions tear at each other.",
+       "syn": "Generations after the Omen crash, a Sith outcast turned gangster teams with a powerful Dark Lord’s princess to stop an ancient Dark Jedi who threatens Kesh.",
        "series": "Lost Tribe of the Sith",
        "qid": "spiral",
        "sn": 10,
@@ -462,12 +462,12 @@ window.SWDATA = {
        "t": "Jedi vs. Sith",
        "k": "comic",
        "audio": "na",
-       "syn": "The Ruusan campaign that ends the Brotherhood of Darkness, seen through a boy caught between armies.",
+       "syn": "The Ruusan campaign that ends the Brotherhood of Darkness, seen through three children from a backwater world, one of whom becomes Darth Bane’s first apprentice.",
        "qid": "jedivssith"
       },
       {
        "id": "darth-bane-rule-of-two",
-       "y": "1,000 BBY",
+       "y": "1,000–990 BBY",
        "t": "Darth Bane: Rule of Two",
        "series": "Darth Bane",
        "k": "novel",
@@ -518,7 +518,7 @@ window.SWDATA = {
       },
       {
        "id": "the-rising-force",
-       "y": "44–40 BBY",
+       "y": "44 BBY",
        "t": "The Rising Force",
        "series": "Jedi Apprentice",
        "sn": 1,
@@ -531,7 +531,7 @@ window.SWDATA = {
       },
       {
        "id": "the-dark-rival",
-       "y": "44–40 BBY",
+       "y": "44 BBY",
        "t": "The Dark Rival",
        "series": "Jedi Apprentice",
        "sn": 2,
@@ -544,7 +544,7 @@ window.SWDATA = {
       },
       {
        "id": "the-hidden-past",
-       "y": "44–40 BBY",
+       "y": "44 BBY",
        "t": "The Hidden Past",
        "series": "Jedi Apprentice",
        "sn": 3,
@@ -557,7 +557,7 @@ window.SWDATA = {
       },
       {
        "id": "the-mark-of-the-crown",
-       "y": "44–40 BBY",
+       "y": "44 BBY",
        "t": "The Mark of the Crown",
        "series": "Jedi Apprentice",
        "sn": 4,
@@ -570,7 +570,7 @@ window.SWDATA = {
       },
       {
        "id": "the-defenders-of-the-dead",
-       "y": "44–40 BBY",
+       "y": "44 BBY",
        "t": "The Defenders of the Dead",
        "series": "Jedi Apprentice",
        "sn": 5,
@@ -583,7 +583,7 @@ window.SWDATA = {
       },
       {
        "id": "the-uncertain-path",
-       "y": "44–40 BBY",
+       "y": "44 BBY",
        "t": "The Uncertain Path",
        "series": "Jedi Apprentice",
        "sn": 6,
@@ -596,7 +596,7 @@ window.SWDATA = {
       },
       {
        "id": "the-captive-temple",
-       "y": "44–40 BBY",
+       "y": "44 BBY",
        "t": "The Captive Temple",
        "series": "Jedi Apprentice",
        "sn": 7,
@@ -609,7 +609,7 @@ window.SWDATA = {
       },
       {
        "id": "the-day-of-reckoning",
-       "y": "44–40 BBY",
+       "y": "44 BBY",
        "t": "The Day of Reckoning",
        "series": "Jedi Apprentice",
        "sn": 8,
@@ -622,7 +622,7 @@ window.SWDATA = {
       },
       {
        "id": "the-fight-for-truth",
-       "y": "44–40 BBY",
+       "y": "44 BBY",
        "t": "The Fight for Truth",
        "series": "Jedi Apprentice",
        "sn": 9,
@@ -635,7 +635,7 @@ window.SWDATA = {
       },
       {
        "id": "the-shattered-peace",
-       "y": "44–40 BBY",
+       "y": "44 BBY",
        "t": "The Shattered Peace",
        "series": "Jedi Apprentice",
        "sn": 10,
@@ -648,7 +648,7 @@ window.SWDATA = {
       },
       {
        "id": "the-deadly-hunter",
-       "y": "44–40 BBY",
+       "y": "43 BBY",
        "t": "The Deadly Hunter",
        "series": "Jedi Apprentice",
        "sn": 11,
@@ -661,7 +661,7 @@ window.SWDATA = {
       },
       {
        "id": "the-evil-experiment",
-       "y": "44–40 BBY",
+       "y": "43 BBY",
        "t": "The Evil Experiment",
        "series": "Jedi Apprentice",
        "sn": 12,
@@ -674,7 +674,7 @@ window.SWDATA = {
       },
       {
        "id": "the-dangerous-rescue",
-       "y": "44–40 BBY",
+       "y": "43 BBY",
        "t": "The Dangerous Rescue",
        "series": "Jedi Apprentice",
        "sn": 13,
@@ -687,7 +687,7 @@ window.SWDATA = {
       },
       {
        "id": "the-ties-that-bind",
-       "y": "44–40 BBY",
+       "y": "41–40 BBY",
        "t": "The Ties That Bind",
        "series": "Jedi Apprentice",
        "sn": 14,
@@ -700,7 +700,7 @@ window.SWDATA = {
       },
       {
        "id": "the-death-of-hope",
-       "y": "44–40 BBY",
+       "y": "41–40 BBY",
        "t": "The Death of Hope",
        "series": "Jedi Apprentice",
        "sn": 15,
@@ -713,7 +713,7 @@ window.SWDATA = {
       },
       {
        "id": "the-call-to-vengeance",
-       "y": "44–40 BBY",
+       "y": "41–40 BBY",
        "t": "The Call to Vengeance",
        "series": "Jedi Apprentice",
        "sn": 16,
@@ -726,7 +726,7 @@ window.SWDATA = {
       },
       {
        "id": "the-only-witness",
-       "y": "44–40 BBY",
+       "y": "40 BBY",
        "t": "The Only Witness",
        "series": "Jedi Apprentice",
        "sn": 17,
@@ -739,7 +739,7 @@ window.SWDATA = {
       },
       {
        "id": "the-threat-within",
-       "y": "44–40 BBY",
+       "y": "40 BBY",
        "t": "The Threat Within",
        "series": "Jedi Apprentice",
        "sn": 18,
@@ -749,39 +749,6 @@ window.SWDATA = {
        "qid": "jediapprentice",
        "syn": "In the series finale, sabotage Vorzyd 4 blames on rival Vorzyd 5 proves the work of the Freelies, a youth gang; Obi-Wan, nearly grown, goes undercover among them and steers the crisis to reform.",
        "asrc": "https://www.goodreads.com/work/editions/349925?per_page=100"
-      },
-      {
-       "id": "deceptions",
-       "y": "44–40 BBY",
-       "t": "Deceptions",
-       "series": "Jedi Apprentice",
-       "sn": 19,
-       "st": 20,
-       "k": "novel",
-       "audio": "none",
-       "qid": "jediapprentice",
-       "syn": "Cleared of Bruck Chun’s death when Qui-Gon proves Xanatos’s sabotage, Obi-Wan meets the grudge again years later, when Kad Chun commands the sabotaged BioCruiser he and Anakin investigate.",
-       "asrc": "https://www.goodreads.com/work/editions/349905?per_page=100"
-      },
-      {
-       "id": "legacy-of-the-jedi",
-       "y": "88–22 BBY",
-       "t": "Legacy of the Jedi",
-       "k": "novel",
-       "audio": "none",
-       "syn": "Four generations of Jedi — Dooku, Qui-Gon, Obi-Wan, Anakin — and the slow shadow of a fall.",
-       "qid": "legacyjedi",
-       "asrc": "https://www.audible.com/search?keywords=Jude+Watson+Star+Wars"
-      },
-      {
-       "id": "secrets-of-the-jedi",
-       "y": "44–21 BBY",
-       "t": "Secrets of the Jedi",
-       "k": "novel",
-       "audio": "none",
-       "syn": "Guarding a boy who intercepted an assassination plot, young Obi-Wan and Siri fall in love and renounce it; twenty years on the boy returns, as Anakin and Padmé hide the marriage the Code forbids.",
-       "qid": "secretsjedi",
-       "asrc": "https://www.goodreads.com/book/editions/359830"
       },
       {
        "id": "qui-gon-and-obi-wan-the-aurorient-expres",
@@ -960,6 +927,19 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Greg%20Bear&keywords=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
       {
+       "id": "deceptions",
+       "y": "44–29 BBY",
+       "t": "Deceptions",
+       "series": "Jedi Apprentice",
+       "sn": 19,
+       "st": 20,
+       "k": "novel",
+       "audio": "none",
+       "qid": "jediapprentice",
+       "syn": "Cleared of Bruck Chun’s death when Qui-Gon proves Xanatos’s sabotage, Obi-Wan meets the grudge again years later, when Kad Chun commands the sabotaged BioCruiser he and Anakin investigate.",
+       "asrc": "https://www.goodreads.com/work/editions/349905?per_page=100"
+      },
+      {
        "id": "the-followers",
        "y": "39–29 BBY",
        "t": "The Followers",
@@ -994,7 +974,7 @@ window.SWDATA = {
       },
       {
        "id": "path-to-truth",
-       "y": "27–22 BBY",
+       "y": "28–27 BBY",
        "t": "Path to Truth",
        "series": "Jedi Quest",
        "sn": 1,
@@ -1003,11 +983,12 @@ window.SWDATA = {
        "audio": "none",
        "qid": "jediquest",
        "syn": "After forging his lightsaber on Ilum, Anakin faces Krayn — the slaver he knew from Tatooine — while Obi-Wan works to keep his Padawan’s hunger for vengeance from consuming the mission.",
-       "asrc": "https://starwars.fandom.com/wiki/Jedi_Quest:_Path_to_Truth"
+       "asrc": "https://starwars.fandom.com/wiki/Jedi_Quest:_Path_to_Truth",
+       "n": "Unnumbered introduction to the series: Book 1 on the covers is The Way of the Apprentice, so the volumes here count one higher"
       },
       {
        "id": "the-way-of-the-apprentice",
-       "y": "27–22 BBY",
+       "y": "27 BBY",
        "t": "The Way of the Apprentice",
        "series": "Jedi Quest",
        "sn": 2,
@@ -1020,7 +1001,7 @@ window.SWDATA = {
       },
       {
        "id": "the-trail-of-the-jedi",
-       "y": "27–22 BBY",
+       "y": "27 BBY",
        "t": "The Trail of the Jedi",
        "series": "Jedi Quest",
        "sn": 3,
@@ -1030,110 +1011,6 @@ window.SWDATA = {
        "qid": "jediquest",
        "syn": "A survival exercise on Ragoon VI turns out to be bounty hunters testing the Jedi for Granta Omega.",
        "asrc": "https://starwars.fandom.com/wiki/Jedi_Quest:_The_Trail_of_the_Jedi"
-      },
-      {
-       "id": "the-dangerous-games",
-       "y": "27–22 BBY",
-       "t": "The Dangerous Games",
-       "series": "Jedi Quest",
-       "sn": 4,
-       "st": 11,
-       "k": "novel",
-       "audio": "abridged",
-       "qid": "jediquest",
-       "syn": "Illegal podracing lures Anakin into facing old rival Sebulba again, defying Obi-Wan’s orders.",
-       "asrc": "https://www.penguinrandomhouse.com/books/187356/star-wars-jedi-quest-3-the-dangerous-games-by-jude-watson/audio/"
-      },
-      {
-       "id": "the-master-of-disguise",
-       "y": "27–22 BBY",
-       "t": "The Master of Disguise",
-       "series": "Jedi Quest",
-       "sn": 5,
-       "st": 11,
-       "k": "novel",
-       "audio": "abridged",
-       "qid": "jediquest",
-       "syn": "Granta Omega exploits a volcanic eruption on Haariden, then disguises himself to bait Anakin.",
-       "asrc": "https://www.penguinrandomhouse.com/books/187357/star-wars-jedi-quest-4-the-master-of-disguise-by-jude-watson/audio/"
-      },
-      {
-       "id": "the-school-of-fear",
-       "y": "27–22 BBY",
-       "t": "The School of Fear",
-       "series": "Jedi Quest",
-       "sn": 6,
-       "st": 11,
-       "k": "novel",
-       "audio": "none",
-       "qid": "jediquest",
-       "syn": "Undercover at Andara’s Leadership School, Anakin and rival Ferus search for a senator’s missing son.",
-       "asrc": "https://starwars.archivum.wiki/article/Jedi_Quest:_The_School_of_Fear"
-      },
-      {
-       "id": "the-shadow-trap",
-       "y": "27–22 BBY",
-       "t": "The Shadow Trap",
-       "series": "Jedi Quest",
-       "sn": 7,
-       "st": 11,
-       "k": "novel",
-       "audio": "none",
-       "qid": "jediquest",
-       "syn": "A diplomatic mission to clear Mawan’s crime lords proves an engineered trap; Yaddle is killed, Anakin shoulders the blame, and it takes Yoda, Obi-Wan and Anakin together to win the battle.",
-       "asrc": "https://starwars.archivum.wiki/article/Jedi_Quest:_The_Shadow_Trap"
-      },
-      {
-       "id": "the-moment-of-truth",
-       "y": "27–22 BBY",
-       "t": "The Moment of Truth",
-       "series": "Jedi Quest",
-       "sn": 8,
-       "st": 11,
-       "k": "novel",
-       "audio": "none",
-       "qid": "jediquest",
-       "syn": "Captured on Vanqor, Anakin becomes test subject for Jenna Zan Arbor’s Zone of Self-Containment drug.",
-       "asrc": "https://starwars.fandom.com/wiki/Jedi_Quest:_The_Moment_of_Truth"
-      },
-      {
-       "id": "the-changing-of-the-guard",
-       "y": "27–22 BBY",
-       "t": "The Changing of the Guard",
-       "series": "Jedi Quest",
-       "sn": 9,
-       "st": 11,
-       "k": "novel",
-       "audio": "none",
-       "qid": "jediquest",
-       "syn": "Posing as thieves on criminal world Romin, the Jedi close in on Zan Arbor until their cover unravels.",
-       "asrc": "https://starwars.archivum.wiki/article/Jedi_Quest:_The_Changing_of_the_Guard"
-      },
-      {
-       "id": "the-false-peace",
-       "y": "27–22 BBY",
-       "t": "The False Peace",
-       "series": "Jedi Quest",
-       "sn": 10,
-       "st": 11,
-       "k": "novel",
-       "audio": "none",
-       "qid": "jediquest",
-       "syn": "As the Senate moves to defund the Jedi Order, Palpatine quietly pulls Anakin toward politics.",
-       "asrc": "https://starwars.archivum.wiki/article/Jedi_Quest:_The_False_Peace"
-      },
-      {
-       "id": "the-final-showdown",
-       "y": "27–22 BBY",
-       "t": "The Final Showdown",
-       "series": "Jedi Quest",
-       "sn": 11,
-       "st": 11,
-       "k": "novel",
-       "audio": "none",
-       "qid": "jediquest",
-       "syn": "The chase ends on Korriban, among the tombs of the ancient Sith Lords, where Omega means to help the Sith destroy the Jedi Order — and rivals Anakin and Ferus each pursue him, Anakin bent on winning.",
-       "asrc": "https://starwars.archivum.wiki/article/Jedi_Quest:_The_Final_Showdown"
       },
       {
        "id": "jango-fett-one-shot",
@@ -1170,6 +1047,110 @@ window.SWDATA = {
        "audio": "na",
        "syn": "An ambassador pays the pirate Nym to deal with Sol Sixxa, a rival raider who has sunk a Trade Federation ship over Maramere and made off with mysterious cargo.",
        "n": "Dark Horse miniseries (2002), three issues, by Haden Blackman and Ramon Bachs. Sources differ on the year within this range"
+      },
+      {
+       "id": "the-dangerous-games",
+       "y": "27–25 BBY",
+       "t": "The Dangerous Games",
+       "series": "Jedi Quest",
+       "sn": 4,
+       "st": 11,
+       "k": "novel",
+       "audio": "abridged",
+       "qid": "jediquest",
+       "syn": "Illegal podracing at the Galactic Games lures Anakin, defying Obi-Wan’s orders, into a race against the son of his old rival Sebulba.",
+       "asrc": "https://www.penguinrandomhouse.com/books/187356/star-wars-jedi-quest-3-the-dangerous-games-by-jude-watson/audio/"
+      },
+      {
+       "id": "the-master-of-disguise",
+       "y": "25 BBY",
+       "t": "The Master of Disguise",
+       "series": "Jedi Quest",
+       "sn": 5,
+       "st": 11,
+       "k": "novel",
+       "audio": "abridged",
+       "qid": "jediquest",
+       "syn": "Granta Omega exploits a volcanic eruption on Haariden, then disguises himself to bait Anakin.",
+       "asrc": "https://www.penguinrandomhouse.com/books/187357/star-wars-jedi-quest-4-the-master-of-disguise-by-jude-watson/audio/"
+      },
+      {
+       "id": "the-school-of-fear",
+       "y": "25 BBY",
+       "t": "The School of Fear",
+       "series": "Jedi Quest",
+       "sn": 6,
+       "st": 11,
+       "k": "novel",
+       "audio": "none",
+       "qid": "jediquest",
+       "syn": "Undercover at Andara’s Leadership School, Anakin and rival Ferus search for a senator’s missing son.",
+       "asrc": "https://starwars.archivum.wiki/article/Jedi_Quest:_The_School_of_Fear"
+      },
+      {
+       "id": "the-shadow-trap",
+       "y": "25 BBY",
+       "t": "The Shadow Trap",
+       "series": "Jedi Quest",
+       "sn": 7,
+       "st": 11,
+       "k": "novel",
+       "audio": "none",
+       "qid": "jediquest",
+       "syn": "A diplomatic mission to clear Mawan’s crime lords proves an engineered trap; Yaddle is killed, Anakin shoulders the blame, and it takes Yoda, Obi-Wan and Anakin together to win the battle.",
+       "asrc": "https://starwars.archivum.wiki/article/Jedi_Quest:_The_Shadow_Trap"
+      },
+      {
+       "id": "the-moment-of-truth",
+       "y": "25–24 BBY",
+       "t": "The Moment of Truth",
+       "series": "Jedi Quest",
+       "sn": 8,
+       "st": 11,
+       "k": "novel",
+       "audio": "none",
+       "qid": "jediquest",
+       "syn": "Captured on Vanqor, Anakin becomes test subject for Jenna Zan Arbor’s Zone of Self-Containment drug.",
+       "asrc": "https://starwars.fandom.com/wiki/Jedi_Quest:_The_Moment_of_Truth"
+      },
+      {
+       "id": "the-changing-of-the-guard",
+       "y": "24 BBY",
+       "t": "The Changing of the Guard",
+       "series": "Jedi Quest",
+       "sn": 9,
+       "st": 11,
+       "k": "novel",
+       "audio": "none",
+       "qid": "jediquest",
+       "syn": "Posing as thieves on criminal world Romin, the Jedi close in on Zan Arbor until their cover unravels.",
+       "asrc": "https://starwars.archivum.wiki/article/Jedi_Quest:_The_Changing_of_the_Guard"
+      },
+      {
+       "id": "the-false-peace",
+       "y": "24–23 BBY",
+       "t": "The False Peace",
+       "series": "Jedi Quest",
+       "sn": 10,
+       "st": 11,
+       "k": "novel",
+       "audio": "none",
+       "qid": "jediquest",
+       "syn": "As the Senate moves to defund the Jedi Order, Palpatine quietly pulls Anakin toward politics.",
+       "asrc": "https://starwars.archivum.wiki/article/Jedi_Quest:_The_False_Peace"
+      },
+      {
+       "id": "the-final-showdown",
+       "y": "23 BBY",
+       "t": "The Final Showdown",
+       "series": "Jedi Quest",
+       "sn": 11,
+       "st": 11,
+       "k": "novel",
+       "audio": "none",
+       "qid": "jediquest",
+       "syn": "The chase ends on Korriban, among the tombs of the ancient Sith Lords, where Omega means to help the Sith destroy the Jedi Order — and rivals Anakin and Ferus each pursue him, Anakin bent on winning.",
+       "asrc": "https://starwars.archivum.wiki/article/Jedi_Quest:_The_Final_Showdown"
       },
       {
        "id": "the-approaching-storm",
@@ -1465,6 +1446,26 @@ window.SWDATA = {
        "n": "Young-reader novel by Ryder Windham, illustrated by Wayne Lo (2012); series finale"
       },
       {
+       "id": "legacy-of-the-jedi",
+       "y": "89–22 BBY",
+       "t": "Legacy of the Jedi",
+       "k": "novel",
+       "audio": "none",
+       "syn": "Four generations of Jedi — Dooku, Qui-Gon, Obi-Wan, Anakin — and the slow shadow of a fall.",
+       "qid": "legacyjedi",
+       "asrc": "https://www.audible.com/search?keywords=Jude+Watson+Star+Wars"
+      },
+      {
+       "id": "secrets-of-the-jedi",
+       "y": "39–22 BBY",
+       "t": "Secrets of the Jedi",
+       "k": "novel",
+       "audio": "none",
+       "syn": "Guarding a boy who intercepted an assassination plot, young Obi-Wan and Siri fall in love and renounce it; twenty years on the boy returns, as Anakin and Padmé hide the marriage the Code forbids.",
+       "qid": "secretsjedi",
+       "asrc": "https://www.goodreads.com/book/editions/359830"
+      },
+      {
        "id": "shatterpoint",
        "y": "21.5 BBY",
        "t": "Shatterpoint",
@@ -1480,7 +1481,7 @@ window.SWDATA = {
        "t": "The Clone Wars: No Prisoners",
        "k": "novel",
        "audio": "orig",
-       "syn": "Ahsoka, Rex, and a shipful of civilians caught in a Separatist trap — and the clones’ own questions.",
+       "syn": "Rex, Ahsoka and Captain Pellaeon rush to rescue a Republic spy on JanFathal, joined by Jedi Master Djinn Altis, whose unorthodox sect offers Anakin another way to be a Jedi.",
        "qid": "noprisoners",
        "asrc": "https://www.penguinrandomhouse.com/books/180096/no-prisoners-star-wars-legends-the-clone-wars-by-karen-traviss/"
       },
@@ -1516,7 +1517,7 @@ window.SWDATA = {
        "t": "The Cestus Deception",
        "k": "novel",
        "audio": "abridged",
-       "syn": "Obi-Wan Kenobi and a clone trooper are sent to stop the world of Ord Cestus from mass-producing deadly anti-Jedi assassin droids for the Separatists. Diplomacy gives way to a hard moral reckoning.",
+       "syn": "Obi-Wan Kenobi and Kit Fisto are sent to stop the world of Ord Cestus from mass-producing deadly anti-Jedi assassin droids for the Separatists. Diplomacy gives way to a hard moral reckoning.",
        "qid": "cestus",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Steven%20Barnes&keywords=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -1751,32 +1752,6 @@ window.SWDATA = {
        "asrc": "https://www.penguinrandomhouse.com/series/CCN/star-wars-coruscant-nights---legends/"
       },
       {
-       "id": "street-of-shadows",
-       "y": "19 BBY",
-       "t": "Coruscant Nights II: Street of Shadows",
-       "series": "Coruscant Nights",
-       "sn": 2,
-       "st": 4,
-       "k": "novel",
-       "audio": "none",
-       "syn": "Jax takes on the murder of a celebrated Caamasi artist whose light sculptures captivated Coruscant — while the bounty hunter Aurra Sing stalks him through the underworld. A whodunit wrapped in Imperial menace.",
-       "qid": "streetshadows",
-       "asrc": "https://www.penguinrandomhouse.com/books/139648/street-of-shadows-star-wars-legends-coruscant-nights-book-ii-by-michael-reaves/"
-      },
-      {
-       "id": "patterns-of-force",
-       "y": "19 BBY",
-       "t": "Coruscant Nights III: Patterns of Force",
-       "series": "Coruscant Nights",
-       "sn": 3,
-       "st": 4,
-       "k": "novel",
-       "audio": "none",
-       "syn": "Jax shelters a raw, untrained Force prodigy as the Whiplash resistance network grows bolder and Vader's hunters finally close the distance.",
-       "qid": "patternsforce",
-       "asrc": "https://www.penguinrandomhouse.com/books/139647/patterns-of-force-star-wars-legends-coruscant-nights-book-iii-by-michael-reaves/"
-      },
-      {
        "id": "dark-times",
        "y": "19 BBY",
        "t": "Dark Times",
@@ -1945,7 +1920,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "lastofthejedi",
-       "syn": "Escaped from Dontamo Prison, Ferus hunts Malorum on Naboo — the Inquisitor has pried Padmé’s secret from her dying grandmother — and sends him into the abyss where Qui-Gon fell.",
+       "syn": "Escaped from Dontamo Prison, Ferus hunts Malorum on Naboo — the Inquisitor has read Padmé’s secret in her grandmother’s reaction — and sends him into the abyss where Qui-Gon fell.",
        "asrc": "https://www.penguinrandomhouse.com/books/809317/star-wars-the-last-of-the-jedi-death-on-naboo-by-jude-watson/"
       },
       {
@@ -2027,16 +2002,6 @@ window.SWDATA = {
        "asrc": "https://www.penguinrandomhouse.com/books/809323/star-wars-the-last-of-the-jedi-reckoning-by-jude-watson/"
       },
       {
-       "id": "shadow-games",
-       "y": "18 BBY",
-       "t": "Shadow Games",
-       "k": "novel",
-       "audio": "none",
-       "syn": "Bodyguarding star Javul Charn against saboteurs, the assassin Edge and Black Sun’s wrath, Dash Rendar learns her tours cover Rebel courier runs — data bound for Bail Organa, with Han Solo along for the ride.",
-       "qid": "shadowgames",
-       "asrc": "https://www.penguinrandomhouse.com/books/7869/shadow-games-star-wars-legends-by-michael-reaves-and-maya-kaathryn-bohnhoff/"
-      },
-      {
        "id": "evasive-action",
        "y": "19–18 BBY",
        "t": "Evasive Action",
@@ -2044,6 +2009,32 @@ window.SWDATA = {
        "audio": "na",
        "syn": "As the Clone Wars enter their last year on Felucia, young padawans and known Jedi face a conflict that carries on past Order 66 into the Empire's first days and the origins of Baron Tagge.",
        "n": "Starwars.com Hyperspace web strip (2004–06) in four arcs, by Paul Ens and Tom Hodges"
+      },
+      {
+       "id": "street-of-shadows",
+       "y": "18 BBY",
+       "t": "Coruscant Nights II: Street of Shadows",
+       "series": "Coruscant Nights",
+       "sn": 2,
+       "st": 4,
+       "k": "novel",
+       "audio": "none",
+       "syn": "Jax takes on the murder of a celebrated Caamasi artist whose light sculptures captivated Coruscant — while the bounty hunter Aurra Sing stalks him through the underworld. A whodunit wrapped in Imperial menace.",
+       "qid": "streetshadows",
+       "asrc": "https://www.penguinrandomhouse.com/books/139648/street-of-shadows-star-wars-legends-coruscant-nights-book-ii-by-michael-reaves/"
+      },
+      {
+       "id": "patterns-of-force",
+       "y": "18 BBY",
+       "t": "Coruscant Nights III: Patterns of Force",
+       "series": "Coruscant Nights",
+       "sn": 3,
+       "st": 4,
+       "k": "novel",
+       "audio": "none",
+       "syn": "Jax shelters a raw, untrained Force prodigy as the Whiplash resistance network grows bolder and Vader's hunters finally close the distance.",
+       "qid": "patternsforce",
+       "asrc": "https://www.penguinrandomhouse.com/books/139647/patterns-of-force-star-wars-legends-coruscant-nights-book-iii-by-michael-reaves/"
       },
       {
        "id": "the-last-jedi-coruscant-nights",
@@ -2455,6 +2446,16 @@ window.SWDATA = {
        "audio": "unverified",
        "syn": "Back on Tatooine after Return of the Jedi, Luke grapples with his father's legacy and learns secrets kept from him, as the book retells his life from a childhood there as a supposed orphan.",
        "n": "Young-reader biographical novel by Ryder Windham (2009); collected in the Lives & Adventures e-book (2014)"
+      },
+      {
+       "id": "shadow-games",
+       "y": "0 BBY",
+       "t": "Shadow Games",
+       "k": "novel",
+       "audio": "none",
+       "syn": "Bodyguarding star Javul Charn against saboteurs, the assassin Edge and Black Sun’s wrath, Dash Rendar learns her tours cover Rebel courier runs — data bound for Bail Organa, with Han Solo along for the ride.",
+       "qid": "shadowgames",
+       "asrc": "https://www.penguinrandomhouse.com/books/7869/shadow-games-star-wars-legends-by-michael-reaves-and-maya-kaathryn-bohnhoff/"
       }
      ]
     },
@@ -2736,19 +2737,6 @@ window.SWDATA = {
        "asrc": "https://www.penguinrandomhouse.com/books/809329/star-wars-rebel-force-uprising-by-alex-wheeler/"
       },
       {
-       "id": "dark-forces",
-       "y": "0 ABY",
-       "t": "Dark Forces",
-       "k": "game",
-       "audio": "na",
-       "n": "Kyle Katarn",
-       "syn": "The first-person shooter that introduced mercenary-turned-hero Kyle Katarn, who steals the Death Star plans and uncovers a secret Imperial Dark Trooper army.",
-       "series": "Jedi Knight",
-       "sn": 1,
-       "st": 4,
-       "qid": "darkforces"
-      },
-      {
        "id": "dark-forces-soldier-for-the-empire",
        "y": "0–5 ABY",
        "t": "Dark Forces: Soldier for the Empire",
@@ -2898,6 +2886,26 @@ window.SWDATA = {
        "n": "Serialized in Star Wars Galaxy magazine, collected as a Dark Horse one-shot (1997), by Ryder Windham and Nick Choles"
       },
       {
+       "id": "choices-of-one",
+       "y": "0 ABY",
+       "t": "Choices of One",
+       "k": "novel",
+       "audio": "elc",
+       "syn": "A sequel to Allegiance reuniting Mara Jade and the rogue stormtroopers of the Hand of Judgment as the Rebels weigh a dangerous alliance with a warlord. Zahn at his intricate, character-driven best.",
+       "qid": "choicesofone",
+       "asrc": "https://www.audible.com/pd/B0HC2PFGGK"
+      },
+      {
+       "id": "rebellion",
+       "y": "0 ABY",
+       "t": "Rebellion",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A follow-up ongoing focused on the early Rebel Alliance and the personal costs of fighting the Empire. Character-driven war stories set just after the first film.",
+       "n": "Comic series",
+       "qid": "rebellioncomic"
+      },
+      {
        "id": "spore",
        "y": "1 ABY",
        "t": "Spore",
@@ -2950,16 +2958,6 @@ window.SWDATA = {
        "asrc": "https://openlibrary.org/works/OL3271000W/editions.json?limit=100"
       },
       {
-       "id": "choices-of-one",
-       "y": "1 ABY",
-       "t": "Choices of One",
-       "k": "novel",
-       "audio": "elc",
-       "syn": "A sequel to Allegiance reuniting Mara Jade and the rogue stormtroopers of the Hand of Judgment as the Rebels weigh a dangerous alliance with a warlord. Zahn at his intricate, character-driven best.",
-       "qid": "choicesofone",
-       "asrc": "https://www.audible.com/pd/B0HC2PFGGK"
-      },
-      {
        "id": "empire",
        "y": "1 ABY",
        "t": "Empire",
@@ -2992,14 +2990,17 @@ window.SWDATA = {
        "n": "Novel by Voronica Whitney-Robinson and Haden Blackman (2003), tie-in to Star Wars Galaxies"
       },
       {
-       "id": "rebellion",
-       "y": "2 ABY",
-       "t": "Rebellion",
-       "k": "comic",
+       "id": "dark-forces",
+       "y": "0 BBY–1 ABY",
+       "t": "Dark Forces",
+       "k": "game",
        "audio": "na",
-       "syn": "A follow-up ongoing focused on the early Rebel Alliance and the personal costs of fighting the Empire. Character-driven war stories set just after the first film.",
-       "n": "Comic series",
-       "qid": "rebellioncomic"
+       "n": "Kyle Katarn",
+       "syn": "The first-person shooter that introduced mercenary-turned-hero Kyle Katarn, who steals the Death Star plans and uncovers a secret Imperial Dark Trooper army.",
+       "series": "Jedi Knight",
+       "sn": 1,
+       "st": 4,
+       "qid": "darkforces"
       },
       {
        "id": "splinter-of-the-mind-s-eye",
@@ -3805,7 +3806,7 @@ window.SWDATA = {
        "series": "Jedi Academy Trilogy",
        "k": "novel",
        "audio": "abridged",
-       "syn": "Luke begins refounding the Jedi Order, recruiting students like Kyp Durron, while Han and Chewie are thrown into prison in the black-hole cluster called the Maw, where the Empire's superweapons were born.",
+       "syn": "Luke begins refounding the Jedi Order, recruiting students like Kyp Durron, while Han and Chewie, enslaved in Kessel's spice mines, escape into the Maw, where Imperial superweapons were born.",
        "qid": "jedisearch",
        "sn": 1,
        "st": 3,
@@ -3862,7 +3863,7 @@ window.SWDATA = {
        "t": "Children of the Jedi",
        "k": "novel",
        "audio": "abridged",
-       "syn": "Luke and a group of students awaken a long-dormant automated Imperial dreadnought and the disembodied spirit of a Jedi woman, Callista, lingering in its computers.",
+       "syn": "Luke and two students are caught aboard a reawakened automated Imperial dreadnought, where the spirit of a Jedi woman, Callista, lingers in its computers.",
        "qid": "childrenjedi",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Barbara%20Hambly&keywords=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -4110,8 +4111,18 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?title=Survivor%27s%20Quest&response_groups=product_desc,product_attrs,contributors,media&num_results=50"
       },
       {
+       "id": "fool-s-bargain",
+       "y": "22 ABY",
+       "t": "Fool's Bargain",
+       "k": "novel",
+       "audio": "none",
+       "syn": "Stormtroopers of the 501st, sent by the Empire of the Hand to back a revolt on Kariek and capture its Warlord, must decide whether to trust the freedom fighters who ambush them.",
+       "n": "eBook novella, Timothy Zahn; later reprinted in Survivor's Quest",
+       "asrc": "https://www.penguinrandomhouse.com/books/195396/fools-bargain-star-wars-legends-novella-by-timothy-zahn/9780345470904/"
+      },
+      {
        "id": "the-golden-globe",
-       "y": "22–23 ABY",
+       "y": "22 ABY",
        "t": "The Golden Globe",
        "series": "Junior Jedi Knights",
        "sn": 1,
@@ -4124,7 +4135,7 @@ window.SWDATA = {
       },
       {
        "id": "lyric-s-world",
-       "y": "22–23 ABY",
+       "y": "22 ABY",
        "t": "Lyric’s World",
        "series": "Junior Jedi Knights",
        "sn": 2,
@@ -4137,7 +4148,7 @@ window.SWDATA = {
       },
       {
        "id": "promises",
-       "y": "22–23 ABY",
+       "y": "22 ABY",
        "t": "Promises",
        "series": "Junior Jedi Knights",
        "sn": 3,
@@ -4150,7 +4161,7 @@ window.SWDATA = {
       },
       {
        "id": "anakin-s-quest",
-       "y": "22–23 ABY",
+       "y": "22 ABY",
        "t": "Anakin’s Quest",
        "series": "Junior Jedi Knights",
        "sn": 4,
@@ -4163,7 +4174,7 @@ window.SWDATA = {
       },
       {
        "id": "vader-s-fortress",
-       "y": "22–23 ABY",
+       "y": "22 ABY",
        "t": "Vader’s Fortress",
        "series": "Junior Jedi Knights",
        "sn": 5,
@@ -4176,7 +4187,7 @@ window.SWDATA = {
       },
       {
        "id": "kenobi-s-blade",
-       "y": "22–23 ABY",
+       "y": "22 ABY",
        "t": "Kenobi’s Blade",
        "series": "Junior Jedi Knights",
        "sn": 6,
@@ -4186,16 +4197,6 @@ window.SWDATA = {
        "qid": "juniorjedi",
        "syn": "Uldir steals Obi-Wan’s lightsaber and a holocron, seeking real training from the fraudulent Mage Orloc on Exis Station — until Anakin, Tahiri and Ikrit expose the mage’s staged powers.",
        "asrc": "https://www.goodreads.com/work/editions/1558754?per_page=100"
-      },
-      {
-       "id": "fool-s-bargain",
-       "y": "22 ABY",
-       "t": "Fool's Bargain",
-       "k": "novel",
-       "audio": "none",
-       "syn": "Stormtroopers of the 501st, sent by the Empire of the Hand to back a revolt on Kariek and capture its Warlord, must decide whether to trust the freedom fighters who ambush them.",
-       "n": "eBook novella, Timothy Zahn; later reprinted in Survivor's Quest",
-       "asrc": "https://www.penguinrandomhouse.com/books/195396/fools-bargain-star-wars-legends-novella-by-timothy-zahn/9780345470904/"
       },
       {
        "id": "heirs-of-the-force",
@@ -4276,8 +4277,18 @@ window.SWDATA = {
        "asrc": "https://www.goodreads.com/work/editions/163202?per_page=100"
       },
       {
+       "id": "boba-fett-a-practical-man",
+       "y": "24–25 ABY",
+       "t": "Boba Fett: A Practical Man",
+       "k": "novel",
+       "audio": "none",
+       "syn": "Boba Fett and his Mandalorians take a job from a mysterious client and end up serving the invading Yuuzhan Vong, while Fett looks for a way to help the resistance.",
+       "n": "eBook novella, Karen Traviss",
+       "asrc": "https://www.penguinrandomhouse.com/books/180084/boba-fett-a-practical-man-star-wars-legends-short-story-by-karen-traviss"
+      },
+      {
        "id": "shards-of-alderaan",
-       "y": "23 ABY",
+       "y": "23–24 ABY",
        "t": "Shards of Alderaan",
        "series": "Young Jedi Knights",
        "sn": 7,
@@ -4290,7 +4301,7 @@ window.SWDATA = {
       },
       {
        "id": "diversity-alliance",
-       "y": "23 ABY",
+       "y": "24 ABY",
        "t": "Diversity Alliance",
        "series": "Young Jedi Knights",
        "sn": 8,
@@ -4303,7 +4314,7 @@ window.SWDATA = {
       },
       {
        "id": "delusions-of-grandeur",
-       "y": "23 ABY",
+       "y": "24 ABY",
        "t": "Delusions of Grandeur",
        "series": "Young Jedi Knights",
        "sn": 9,
@@ -4316,7 +4327,7 @@ window.SWDATA = {
       },
       {
        "id": "jedi-bounty",
-       "y": "23 ABY",
+       "y": "24 ABY",
        "t": "Jedi Bounty",
        "series": "Young Jedi Knights",
        "sn": 10,
@@ -4329,7 +4340,7 @@ window.SWDATA = {
       },
       {
        "id": "the-emperor-s-plague",
-       "y": "23 ABY",
+       "y": "24 ABY",
        "t": "The Emperor’s Plague",
        "series": "Young Jedi Knights",
        "sn": 11,
@@ -4342,7 +4353,7 @@ window.SWDATA = {
       },
       {
        "id": "return-to-ord-mantell",
-       "y": "23 ABY",
+       "y": "24 ABY",
        "t": "Return to Ord Mantell",
        "series": "Young Jedi Knights",
        "sn": 12,
@@ -4355,7 +4366,7 @@ window.SWDATA = {
       },
       {
        "id": "trouble-on-cloud-city",
-       "y": "23 ABY",
+       "y": "24 ABY",
        "t": "Trouble on Cloud City",
        "series": "Young Jedi Knights",
        "sn": 13,
@@ -4368,7 +4379,7 @@ window.SWDATA = {
       },
       {
        "id": "crisis-at-crystal-reef",
-       "y": "23 ABY",
+       "y": "24 ABY",
        "t": "Crisis at Crystal Reef",
        "series": "Young Jedi Knights",
        "sn": 14,
@@ -4378,16 +4389,6 @@ window.SWDATA = {
        "qid": "youngjediknights",
        "syn": "Cornered on Kessel, Black Sun’s Czethros chooses carbonite over capture, while Cilghal heals Anja’s spice addiction.",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Rebecca+Moesta&num_results=50&response_groups=product_desc,contributors,media,product_attrs"
-      },
-      {
-       "id": "boba-fett-a-practical-man",
-       "y": "24–25 ABY",
-       "t": "Boba Fett: A Practical Man",
-       "k": "novel",
-       "audio": "none",
-       "syn": "Boba Fett and his Mandalorians take a job from a mysterious client and end up serving the invading Yuuzhan Vong, while Fett looks for a way to help the resistance.",
-       "n": "eBook novella, Karen Traviss",
-       "asrc": "https://www.penguinrandomhouse.com/books/180084/boba-fett-a-practical-man-star-wars-legends-short-story-by-karen-traviss"
       }
      ]
     },
@@ -4467,7 +4468,7 @@ window.SWDATA = {
       },
       {
        "id": "agents-of-chaos-ii-jedi-eclipse",
-       "y": "26 ABY",
+       "y": "25 ABY",
        "t": "Agents of Chaos II: Jedi Eclipse",
        "series": "New Jedi Order",
        "k": "novel",
@@ -4511,7 +4512,7 @@ window.SWDATA = {
        "series": "New Jedi Order",
        "k": "novel",
        "audio": "abridged",
-       "syn": "The Jedi strike back against a Vong shaper's monstrous experiments while debate rages over how far they should go to win. Anakin Solo's arc accelerates toward its peak.",
+       "syn": "Anakin Solo, Tahiri and Corran Horn help defend Yag'Dhul, while Kyp Durron's strike on a Vong shipyard sharpens the debate over how far to go. Anakin's arc accelerates toward its peak.",
        "sn": 8,
        "st": 19,
        "qid": "eov2",
@@ -4560,7 +4561,7 @@ window.SWDATA = {
        "series": "New Jedi Order",
        "k": "novel",
        "audio": "abridged",
-       "syn": "Besieged at a hidden base, the New Republic and Jedi wage a guerrilla resistance against the occupiers, with Wedge Antilles leading a desperate defense. The war's lowest ebb.",
+       "syn": "At the exposed outpost of Borleias, Wedge Antilles leads a desperate holding action to buy time, while a resistance network takes shape. The war's lowest ebb.",
        "sn": 11,
        "st": 19,
        "qid": "rebeldream",
@@ -4573,7 +4574,7 @@ window.SWDATA = {
        "series": "New Jedi Order",
        "k": "novel",
        "audio": "abridged",
-       "syn": "The trap at the secret base springs as Luke pursues a mysterious living planet that may hold the war's key. Action and mystery converge.",
+       "syn": "The stand at Borleias goes on while Luke, Mara and Tahiri slip into fallen Coruscant and pursue the mysterious Lord Nyax. Action and mystery converge.",
        "sn": 12,
        "st": 19,
        "qid": "rebelstand",
@@ -4771,7 +4772,7 @@ window.SWDATA = {
        "series": "Legacy of the Force",
        "k": "novel",
        "audio": "abridged",
-       "syn": "The conflict widens as Jacen consolidates power and an aging Boba Fett confronts the secrets of his own bloodline. Allegiances keep shifting as the body count rises.",
+       "syn": "The conflict widens as Jacen consolidates power, Ben is sent after a Sith amulet and Lumiya keeps manipulating the war. Allegiances keep shifting as the body count rises.",
        "sn": 4,
        "st": 9,
        "qid": "lotfexile",
@@ -4848,7 +4849,7 @@ window.SWDATA = {
        "t": "Crosscurrent",
        "k": "novel",
        "audio": "none",
-       "syn": "A Jedi pursuing a Sith threat is flung back in time aboard an ancient warship, colliding the Old Republic past with the present. A standalone bridging two distant eras.",
+       "syn": "An ancient Sith dreadnaught is hurled five thousand years into the future, where a Jedi must face the threat it carries. A standalone bridging two distant eras.",
        "qid": "crosscurrent",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Paul%20S.%20Kemp&keywords=Star%20Wars&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -4893,7 +4894,7 @@ window.SWDATA = {
        "series": "Fate of the Jedi",
        "k": "novel",
        "audio": "orig",
-       "syn": "As young Jedi succumb to a mysterious madness, Luke and his son Ben uncover a hidden Sith tribe on a remote world with ambitions of its own. The threats on both fronts begin to converge.",
+       "syn": "As young Jedi succumb to a mysterious madness, Luke and Ben seek answers among the Aing-Tii, while on a remote world a hidden Sith tribe stirs with ambitions of its own.",
        "sn": 2,
        "st": 9,
        "qid": "fotjomen",
@@ -5305,7 +5306,7 @@ window.SWDATA = {
        "t": "The High Republic: Quest for the Hidden City",
        "k": "novel",
        "audio": "orig",
-       "syn": "Young Jedi search a jungle world for a lost city — and find the Path of the Open Hand waiting.",
+       "syn": "Jedi Knight Silandra Sho and Padawan Rooper Nitani trace a missing Pathfinder team to Gloam, a ravaged world said to be haunted by monsters, with a city hidden beneath it.",
        "series": "The High Republic — Phase II",
        "qid": "hrquesthidden",
        "asrc": "https://www.penguinrandomhouse.com/books/728202/star-wars-the-high-republic-quest-for-the-hidden-city-by-george-mann/"
@@ -5531,15 +5532,6 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=George+Mann&response_groups=product_desc,product_attrs,contributors&num_results=50"
       },
       {
-       "id": "c-the-high-republic-shadows-of-starlight",
-       "y": "230–229 BBY",
-       "t": "The High Republic: Shadows of Starlight",
-       "k": "comic",
-       "audio": "na",
-       "syn": "In the lost year after Starlight Beacon's fall, the scattered Jedi feel out the Nihil's Stormwall while Yoda stakes everything on a plan of his own. Charles Soule's four-issue bridge into Phase III.",
-       "series": "The High Republic — Phase III"
-      },
-      {
        "id": "c-the-high-republic-tales-of-light-and-lif",
        "y": "c. 396–229 BBY",
        "t": "The High Republic: Tales of Light and Life",
@@ -5558,6 +5550,15 @@ window.SWDATA = {
        "syn": "Ram Jomaram hides his Jedi identity under the Nihil occupation of Valo and takes charge of three young Jedi stranded in an abandoned zoo. A Phase III junior novel.",
        "series": "The High Republic — Phase III",
        "asrc": "https://thunder.api.overdrive.com/v2/libraries/lapl/media?query=Escape%20from%20Valo&format=audiobook-overdrive,audiobook-mp3&perPage=12"
+      },
+      {
+       "id": "c-the-high-republic-shadows-of-starlight",
+       "y": "229 BBY",
+       "t": "The High Republic: Shadows of Starlight",
+       "k": "comic",
+       "audio": "na",
+       "syn": "In the lost year after Starlight Beacon's fall, the scattered Jedi feel out the Nihil's Stormwall while Yoda stakes everything on a plan of his own. Charles Soule's four-issue bridge into Phase III.",
+       "series": "The High Republic — Phase III"
       },
       {
        "id": "c-defy-the-storm",
@@ -5669,7 +5670,7 @@ window.SWDATA = {
        "t": "The Acolyte: Wayseeker",
        "k": "novel",
        "audio": "orig",
-       "syn": "Jedi Master Vernestra Rwoh, now a wandering Wayseeker, is drawn back toward Coruscant and intrigue in the High Republic's final days. A tie-in to the series.",
+       "syn": "Jedi Master Vernestra Rwoh, long a wandering Wayseeker, is drawn back to Coruscant, where a senator has asked for her and dangerous weapons threaten the Republic.",
        "qid": "wayseeker",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Justina%20Ireland&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
       },
@@ -5700,7 +5701,7 @@ window.SWDATA = {
      "items": [
       {
        "id": "c-mace-windu",
-       "y": "c. 48 BBY",
+       "y": "c. 44 BBY",
        "t": "Mace Windu",
        "k": "comic",
        "audio": "na",
@@ -5745,13 +5746,14 @@ window.SWDATA = {
        "syn": "Barred from hunting Jedi, Maul defies Sidious and joins Cad Bane and Aurra Sing at a crime lord's auction to take a captured Padawan for himself. Cullen Bunn's Marvel miniseries."
       },
       {
-       "id": "c-jango-fett-trail-of-lost-hope",
+       "id": "c-the-living-force",
        "y": "33 BBY",
-       "t": "Jango Fett: Trail of Lost Hope",
-       "k": "comic",
-       "audio": "na",
-       "syn": "Jango Fett takes on a new bounty tied to a stolen artifact at the center of a planetwide war, with Aurra Sing posing a threat along the way.",
-       "n": "Marvel miniseries (2024), four issues, by Ethan Sacks"
+       "t": "The Living Force",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The whole Jedi Council leaves the Temple for a failing outpost world, one year before the blockade of Naboo.",
+       "qid": "livingforce",
+       "asrc": "https://www.penguinrandomhouse.com/books/714038/star-wars-the-living-force-by-john-jackson-miller/"
       },
       {
        "id": "c-tpm",
@@ -5762,27 +5764,6 @@ window.SWDATA = {
        "syn": "Two Jedi uncover a trade blockade of Naboo, a gifted boy on Tatooine, and the return of the Sith. The opening movement of the prequel saga.",
        "shared": "film-ep1",
        "qid": "tpm"
-      },
-      {
-       "id": "c-dooku-jedi-lost",
-       "y": "32 BBY",
-       "t": "Dooku: Jedi Lost",
-       "k": "novel",
-       "audio": "orig",
-       "syn": "The path of the young Count Dooku from idealistic Jedi to disillusioned aristocrat, traced through his apprentice Asajj Ventress's investigation. A full-cast audio drama.",
-       "n": "Audio drama",
-       "qid": "dookulost",
-       "asrc": "https://api.audible.com/1.0/catalog/products?author=Cavan%20Scott&keywords=Dooku&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
-      },
-      {
-       "id": "c-the-living-force",
-       "y": "32 BBY",
-       "t": "The Living Force",
-       "k": "novel",
-       "audio": "orig",
-       "syn": "The whole Jedi Council leaves the Temple for a failing outpost world, one year before the blockade of Naboo.",
-       "qid": "livingforce",
-       "asrc": "https://www.penguinrandomhouse.com/books/714038/star-wars-the-living-force-by-john-jackson-miller/"
       },
       {
        "id": "c-queens-peril",
@@ -5826,6 +5807,24 @@ window.SWDATA = {
        "n": "Marvel anthology miniseries (2024), four issues, by Benjamin Percy, Greg Pak and Erica Schultz"
       },
       {
+       "id": "c-jango-fett-trail-of-lost-hope",
+       "y": "33–32 BBY",
+       "t": "Jango Fett: Trail of Lost Hope",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Jango Fett takes on a new bounty tied to a stolen artifact at the center of a planetwide war, with Aurra Sing posing a threat along the way.",
+       "n": "Marvel miniseries (2024), four issues, by Ethan Sacks"
+      },
+      {
+       "id": "c-obi-wan-anakin-comic",
+       "y": "29 BBY",
+       "t": "Obi-Wan & Anakin",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Master and young apprentice, still uneasy together, marooned on a world at war with itself.",
+       "qid": "obiwananakin"
+      },
+      {
        "id": "c-queens-shadow",
        "y": "28 BBY",
        "t": "Queen's Shadow",
@@ -5837,15 +5836,6 @@ window.SWDATA = {
        "st": 3,
        "qid": "queensshadow",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=E.+K.+Johnston&response_groups=product_desc,product_attrs,contributors&num_results=50"
-      },
-      {
-       "id": "c-obi-wan-anakin-comic",
-       "y": "28 BBY",
-       "t": "Obi-Wan & Anakin",
-       "k": "comic",
-       "audio": "na",
-       "syn": "Master and young apprentice, still uneasy together, marooned on a world at war with itself.",
-       "qid": "obiwananakin"
       },
       {
        "id": "c-aotc",
@@ -5931,14 +5921,15 @@ window.SWDATA = {
        "n": "Marvel miniseries (2017), five issues, by Matt Owens and Denys Cowan — distinct from the 2024 Mace Windu series"
       },
       {
-       "id": "c-dark-disciple",
-       "y": "20 BBY",
-       "t": "Dark Disciple",
+       "id": "c-dooku-jedi-lost",
+       "y": "23–22 BBY",
+       "t": "Dooku: Jedi Lost",
        "k": "novel",
        "audio": "orig",
-       "syn": "The Jedi sanction an assassination of Dooku, pairing rogue Jedi Quinlan Vos with the former Sith acolyte Asajj Ventress. Adapted from unproduced Clone Wars episodes.",
-       "qid": "darkdisciple",
-       "asrc": "https://api.audible.com/1.0/catalog/products?author=Christie%20Golden&keywords=Star%20Wars&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
+       "syn": "The path of the young Count Dooku from idealistic Jedi to disillusioned aristocrat, traced through his apprentice Asajj Ventress's investigation. A full-cast audio drama.",
+       "n": "Audio drama",
+       "qid": "dookulost",
+       "asrc": "https://api.audible.com/1.0/catalog/products?author=Cavan%20Scott&keywords=Dooku&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
       },
       {
        "id": "c-age-of-republic",
@@ -5956,7 +5947,7 @@ window.SWDATA = {
        "k": "comic",
        "audio": "na",
        "syn": "Clone Force 99 hunts a vanished Separatist scientist and his dangerous invention, only to find rivals on the same trail, including Aurra Sing and her rogue agents.",
-       "n": "Dark Horse Hyperspace Stories, four issues (Dec 2025 to Jul 2026), collected Nov 2026; sequel to Ghost Agents"
+       "n": "Dark Horse Hyperspace Stories, four issues (Dec 2025 to Jun 2026), collected Nov 2026; sequel to Ghost Agents"
       },
       {
        "id": "c-rots",
@@ -5993,6 +5984,16 @@ window.SWDATA = {
        "audio": "na",
        "syn": "Late in the Clone Wars, former Republic officer Hawks leads an elite squad of operatives for hire against an emerging threat that could consume the whole galaxy.",
        "n": "Tactics game by Bit Reactor with Respawn, published by Electronic Arts (27 August 2026). The year comes from one source"
+      },
+      {
+       "id": "c-dark-disciple",
+       "y": "19 BBY",
+       "t": "Dark Disciple",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The Jedi sanction an assassination of Dooku, pairing rogue Jedi Quinlan Vos with the former Sith acolyte Asajj Ventress. Adapted from unproduced Clone Wars episodes.",
+       "qid": "darkdisciple",
+       "asrc": "https://api.audible.com/1.0/catalog/products?author=Christie%20Golden&keywords=Star%20Wars&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
       }
      ]
     },
@@ -6095,16 +6096,6 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=James%20Luceno&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
       },
       {
-       "id": "c-inquisitor-red-blade",
-       "y": "18 BBY",
-       "t": "Inquisitor: Rise of the Red Blade",
-       "k": "novel",
-       "audio": "orig",
-       "syn": "A surviving Jedi is broken and remade into an Imperial Inquisitor, hunting her former kind. Delilah S. Dawson's dark character study.",
-       "qid": "inquisitorred",
-       "asrc": "https://api.audible.com/1.0/catalog/products?author=Delilah%20S.%20Dawson&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
-      },
-      {
        "id": "c-tales-of-the-underworld",
        "y": "18 BBY",
        "t": "Tales of the Underworld",
@@ -6113,6 +6104,54 @@ window.SWDATA = {
        "syn": "Animated shorts following a resurrected Asajj Ventress in the early Empire and a young Cad Bane's hard road into bounty hunting. The third Tales anthology.",
        "n": "TV (2025)",
        "qid": "talesunderworld"
+      },
+      {
+       "id": "c-adventures-in-wild-space-the-snare",
+       "y": "18 BBY",
+       "t": "Adventures in Wild Space: The Snare",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Milo and Lina, with their monkey-lizard Morq and droid CR-8R, fly the Whisper Bird to Thune looking for help, only to find Captain Korda has laid a trap.",
+       "series": "Adventures in Wild Space",
+       "sn": 1,
+       "st": 6,
+       "n": "Young-readers book 1 of the series, by Cavan Scott (February 2016)"
+      },
+      {
+       "id": "c-adventures-in-wild-space-the-nest",
+       "y": "18 BBY",
+       "t": "Adventures in Wild Space: The Nest",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Having got away from Captain Korda, Milo and Lina Graf follow a rebel transmission to a jungle planet as they keep searching for their captured parents.",
+       "series": "Adventures in Wild Space",
+       "sn": 2,
+       "st": 6,
+       "n": "Young-readers book 2 of the series, by Tom Huddleston (February 2016)"
+      },
+      {
+       "id": "c-adventures-in-wild-space-the-steal",
+       "y": "18 BBY",
+       "t": "Adventures in Wild Space: The Steal",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "The Graf children head to Lothal to find an ally in the hunt for their parents, but while they are there something precious is stolen from them.",
+       "series": "Adventures in Wild Space",
+       "sn": 3,
+       "st": 6,
+       "n": "Young-readers book 3 of the series, by Cavan Scott"
+      },
+      {
+       "id": "c-adventures-in-wild-space-the-dark",
+       "y": "18 BBY",
+       "t": "Adventures in Wild Space: The Dark",
+       "k": "novel",
+       "audio": "unverified",
+       "syn": "Milo and Lina are prisoners aboard the bounty hunter Shade's ship, bound for Captain Korda, when a mysterious species attacks and they must rely on fellow captives.",
+       "series": "Adventures in Wild Space",
+       "sn": 4,
+       "st": 6,
+       "n": "Young-readers book 4 of the series, by Tom Huddleston"
       },
       {
        "id": "c-adventures-in-wild-space-the-cold",
@@ -6176,54 +6215,6 @@ window.SWDATA = {
        "n": "Young-readers prelude (unnumbered) by Cavan Scott (February 2016)"
       },
       {
-       "id": "c-adventures-in-wild-space-the-snare",
-       "y": "18 BBY",
-       "t": "Adventures in Wild Space: The Snare",
-       "k": "novel",
-       "audio": "unverified",
-       "syn": "Milo and Lina, with their monkey-lizard Morq and droid CR-8R, fly the Whisper Bird to Thune looking for help, only to find Captain Korda has laid a trap.",
-       "series": "Adventures in Wild Space",
-       "sn": 1,
-       "st": 6,
-       "n": "Young-readers book 1 of the series, by Cavan Scott (February 2016)"
-      },
-      {
-       "id": "c-adventures-in-wild-space-the-nest",
-       "y": "18 BBY",
-       "t": "Adventures in Wild Space: The Nest",
-       "k": "novel",
-       "audio": "unverified",
-       "syn": "Having got away from Captain Korda, Milo and Lina Graf follow a rebel transmission to a jungle planet as they keep searching for their captured parents.",
-       "series": "Adventures in Wild Space",
-       "sn": 2,
-       "st": 6,
-       "n": "Young-readers book 2 of the series, by Tom Huddleston (February 2016)"
-      },
-      {
-       "id": "c-adventures-in-wild-space-the-steal",
-       "y": "18 BBY",
-       "t": "Adventures in Wild Space: The Steal",
-       "k": "novel",
-       "audio": "unverified",
-       "syn": "The Graf children head to Lothal to find an ally in the hunt for their parents, but while they are there something precious is stolen from them.",
-       "series": "Adventures in Wild Space",
-       "sn": 3,
-       "st": 6,
-       "n": "Young-readers book 3 of the series, by Cavan Scott"
-      },
-      {
-       "id": "c-adventures-in-wild-space-the-dark",
-       "y": "18 BBY",
-       "t": "Adventures in Wild Space: The Dark",
-       "k": "novel",
-       "audio": "unverified",
-       "syn": "Milo and Lina are prisoners aboard the bounty hunter Shade's ship, bound for Captain Korda, when a mysterious species attacks and they must rely on fellow captives.",
-       "series": "Adventures in Wild Space",
-       "sn": 4,
-       "st": 6,
-       "n": "Young-readers book 4 of the series, by Tom Huddleston"
-      },
-      {
        "id": "c-fallen-order",
        "y": "14 BBY",
        "t": "Jedi: Fallen Order",
@@ -6257,6 +6248,16 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Paul%20S.%20Kemp&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
       },
       {
+       "id": "c-inquisitor-red-blade",
+       "y": "22–14 BBY",
+       "t": "Inquisitor: Rise of the Red Blade",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Padawan Iskat Akaris, long distrusted by her fellow Jedi, takes the chance Order 66 offers and becomes an Imperial Inquisitor. Delilah S. Dawson's dark character study.",
+       "qid": "inquisitorred",
+       "asrc": "https://api.audible.com/1.0/catalog/products?author=Delilah%20S.%20Dawson&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
+      },
+      {
        "id": "c-most-wanted",
        "y": "13 BBY",
        "t": "Most Wanted",
@@ -6277,17 +6278,17 @@ window.SWDATA = {
        "asrc": "https://www.penguinrandomhouse.com/books/727531/crimson-climb-by-e-k-johnston/"
       },
       {
-       "id": "c-thrawn",
-       "y": "14–2 BBY",
-       "t": "Thrawn",
-       "series": "Thrawn trilogy",
+       "id": "c-jedi-battle-scars",
+       "y": "12 BBY",
+       "t": "Star Wars Jedi: Battle Scars",
        "k": "novel",
        "audio": "orig",
-       "syn": "The definitive canon origin of Grand Admiral Thrawn: his discovery by the Empire and his ruthless, brilliant ascent. Timothy Zahn reintroduces his signature character.",
-       "qid": "thrawncanon",
-       "sn": 1,
+       "syn": "An Imperial deserter buys the Mantis crew’s help with intelligence on a weapon against the Empire — and the chase drags Cal, Cere, Merrin, Greez, and BD-1 across the Fifth Brother’s path.",
+       "series": "Star Wars Jedi",
+       "qid": "battlescars",
+       "sn": 2,
        "st": 3,
-       "asrc": "https://api.audible.com/1.0/catalog/products?author=Timothy%20Zahn&title=Thrawn&response_groups=product_desc,product_attrs,contributors,media&num_results=50&content_type=Product"
+       "asrc": "https://www.penguinrandomhouse.com/books/717213/star-wars-jedi-battle-scars-by-sam-maggs/"
       },
       {
        "id": "c-a-new-dawn",
@@ -6356,15 +6357,6 @@ window.SWDATA = {
        "n": "Marvel miniseries (2018–19), five issues, by Robbie Thompson"
       },
       {
-       "id": "c-lando-double-or-nothing",
-       "y": "10 BBY",
-       "t": "Lando: Double or Nothing",
-       "k": "comic",
-       "audio": "na",
-       "syn": "A young Lando Calrissian, before the Rebellion, before Cloud City and before he lost the Millennium Falcon, stars in a tale that leads up to his appearance in Solo.",
-       "n": "Marvel miniseries (2018), five issues, by Rodney Barnes"
-      },
-      {
        "id": "c-outlaws-low-red-moon",
        "y": "19–10 BBY",
        "t": "Outlaws: Low Red Moon",
@@ -6375,17 +6367,13 @@ window.SWDATA = {
        "asrc": "https://www.audible.com/pd/Star-Wars-Outlaws-Low-Red-Moon-Audiobook/B0FK6KMP2T"
       },
       {
-       "id": "c-jedi-battle-scars",
-       "y": "9 BBY",
-       "t": "Star Wars Jedi: Battle Scars",
-       "k": "novel",
-       "audio": "orig",
-       "syn": "An Imperial deserter buys the Mantis crew’s help with intelligence on a weapon against the Empire — and the chase drags Cal, Cere, Merrin, Greez, and BD-1 across the Fifth Brother’s path.",
-       "series": "Star Wars Jedi",
-       "qid": "battlescars",
-       "sn": 2,
-       "st": 3,
-       "asrc": "https://www.penguinrandomhouse.com/books/717213/star-wars-jedi-battle-scars-by-sam-maggs/"
+       "id": "c-lando-double-or-nothing",
+       "y": "11–10 BBY",
+       "t": "Lando: Double or Nothing",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A young Lando Calrissian, before the Rebellion, before Cloud City and before he lost the Millennium Falcon, stars in a tale that leads up to his appearance in Solo.",
+       "n": "Marvel miniseries (2018), five issues, by Rodney Barnes"
       },
       {
        "id": "c-jedi-survivor",
@@ -6431,6 +6419,19 @@ window.SWDATA = {
        "st": 3,
        "n": "Trilogy in progress",
        "asrc": "https://penguinrandomhouse.com/books/755774/star-wars-edge-of-the-abyss-reign-of-the-empire-by-rebecca-roanhorse"
+      },
+      {
+       "id": "c-thrawn",
+       "y": "15–2 BBY",
+       "t": "Thrawn",
+       "series": "Thrawn trilogy",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "The definitive canon origin of Grand Admiral Thrawn: his discovery by the Empire and his ruthless, brilliant ascent. Timothy Zahn reintroduces his signature character.",
+       "qid": "thrawncanon",
+       "sn": 1,
+       "st": 3,
+       "asrc": "https://api.audible.com/1.0/catalog/products?author=Timothy%20Zahn&title=Thrawn&response_groups=product_desc,product_attrs,contributors,media&num_results=50&content_type=Product"
       }
      ]
     },
@@ -6477,16 +6478,6 @@ window.SWDATA = {
        "asrc": "https://www.goodreads.com/work/editions/40026670?per_page=100"
       },
       {
-       "id": "c-rebel-rising",
-       "y": "3 BBY",
-       "t": "Rebel Rising",
-       "k": "novel",
-       "audio": "orig",
-       "syn": "After Saw Gerrera takes her in, a young Jyn Erso is forged into a hardened fighter — then abandoned. Beth Revis fills in Jyn's years before Rogue One.",
-       "qid": "rebelrising",
-       "asrc": "https://api.audible.com/1.0/catalog/products?author=Beth%20Revis&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
-      },
-      {
        "id": "c-leia-princess-alderaan",
        "y": "3 BBY",
        "t": "Leia: Princess of Alderaan",
@@ -6507,14 +6498,14 @@ window.SWDATA = {
       },
       {
        "id": "c-thrawn-alliances",
-       "y": "1 BBY",
+       "y": "2 BBY",
        "t": "Thrawn: Alliances",
        "series": "Thrawn trilogy",
        "k": "novel",
        "audio": "orig",
        "syn": "Thrawn and Vader are forced to work together on a mission spanning the Clone Wars and the Empire. Zahn pairs the tactician with the Sith Lord across two timelines.",
        "qid": "thrawnalliances",
-       "n": "Present 1 BBY · flashbacks 19 BBY",
+       "n": "Present 2 BBY · flashbacks 19 BBY",
        "sn": 2,
        "st": 3,
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Timothy%20Zahn&title=Thrawn&response_groups=product_desc,product_attrs,contributors,media&num_results=50&content_type=Product"
@@ -6606,6 +6597,16 @@ window.SWDATA = {
        "syn": "A job Chewbacca took for simple tooka cat ferrying proves far bigger, landing him and K-2SO in a blue forest of fear-causing mist, after a sacred book and a way to save Han Solo.",
        "n": "Young-readers novel by Tom Angleberger (May 2018)",
        "asrc": "https://origin-www.audible.com/pd/Star-Wars-The-Mighty-Chewbacca-in-the-Forest-of-Fear-Audiobook/B07BL5B82P"
+      },
+      {
+       "id": "c-rebel-rising",
+       "y": "13–1 BBY",
+       "t": "Rebel Rising",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "After Saw Gerrera takes her in, a young Jyn Erso is forged into a hardened fighter — then abandoned. Beth Revis fills in Jyn's years before Rogue One.",
+       "qid": "rebelrising",
+       "asrc": "https://api.audible.com/1.0/catalog/products?author=Beth%20Revis&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
       },
       {
        "id": "c-rogue-one",
@@ -7138,6 +7139,17 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Chuck+Wendig&response_groups=product_desc,product_attrs,contributors&num_results=50"
       },
       {
+       "id": "c-alphabet-squadron",
+       "y": "4 ABY",
+       "t": "Alphabet Squadron",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "A misfit New Republic squadron flying mismatched starfighters hunts an elite Imperial wing in the war's aftermath. Alexander Freed's trilogy (Alphabet Squadron, Shadow Fall, Victory's Price).",
+       "n": "Trilogy — one entry",
+       "qid": "alphabet",
+       "asrc": "https://api.audible.com/1.0/catalog/products?author=Alexander%20Freed&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
+      },
+      {
        "id": "c-aftermath-life-debt",
        "y": "5 ABY",
        "t": "Aftermath: Life Debt",
@@ -7174,17 +7186,6 @@ window.SWDATA = {
        "qid": "squadrons"
       },
       {
-       "id": "c-alphabet-squadron",
-       "y": "5 ABY",
-       "t": "Alphabet Squadron",
-       "k": "novel",
-       "audio": "orig",
-       "syn": "A misfit New Republic squadron flying mismatched starfighters hunts an elite Imperial wing in the war's aftermath. Alexander Freed's trilogy (Alphabet Squadron, Shadow Fall, Victory's Price).",
-       "n": "Trilogy — one entry",
-       "qid": "alphabet",
-       "asrc": "https://api.audible.com/1.0/catalog/products?author=Alexander%20Freed&num_results=50&response_groups=product_desc,product_attrs,contributors,series"
-      },
-      {
        "id": "c-alphabet-shadow-fall",
        "y": "5 ABY",
        "t": "Alphabet Squadron: Shadow Fall",
@@ -7211,15 +7212,6 @@ window.SWDATA = {
        "asrc": "https://www.penguinrandomhouse.com/books/609685/victorys-price-star-wars-by-alexander-freed/"
       },
       {
-       "id": "c-doctor-aphra-chaos-agent",
-       "y": "c. 5 ABY",
-       "t": "Doctor Aphra: Chaos Agent",
-       "k": "comic",
-       "audio": "na",
-       "syn": "Now officially an agent of the New Republic, Chelli Aphra works alongside Luke, Han and Chewbacca on jobs ranging from a rare artifact to a threatened diplomatic mission.",
-       "n": "Marvel series (2025–), by Cherish Chen; art by Gabriel Guzman, Kieran McKeown and Steven Cummings; #1–10 collected 2026. The year is provisional in its source"
-      },
-      {
        "id": "c-the-battle-of-jakku",
        "y": "c. 4–5 ABY",
        "t": "The Battle of Jakku",
@@ -7230,12 +7222,21 @@ window.SWDATA = {
       },
       {
        "id": "c-star-wars-2025",
-       "y": "c. 6 ABY",
+       "y": "5–6 ABY",
        "t": "Star Wars (2025)",
        "k": "comic",
        "audio": "na",
        "syn": "With the New Republic taking shape after Jakku, Luke takes on a band of mercenaries, Han digs into an underworld mystery and Leia confronts a new alliance opposed to it.",
        "n": "Marvel series (2025–), by Alex Segura with art by Phil Noto"
+      },
+      {
+       "id": "c-doctor-aphra-chaos-agent",
+       "y": "5–6 ABY",
+       "t": "Doctor Aphra: Chaos Agent",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Now officially an agent of the New Republic, Chelli Aphra works alongside Luke, Han and Chewbacca on jobs ranging from a rare artifact to a threatened diplomatic mission.",
+       "n": "Marvel series (2025–), by Cherish Chen; art by Gabriel Guzman, Kieran McKeown and Steven Cummings; #1–10 collected 2026. The year is provisional in its source"
       },
       {
        "id": "c-last-shot",
@@ -7299,7 +7300,7 @@ window.SWDATA = {
       },
       {
        "id": "c-poe-free-fall",
-       "y": "16 ABY",
+       "y": "18 ABY",
        "t": "Poe Dameron: Free Fall",
        "k": "novel",
        "audio": "orig",
@@ -7316,16 +7317,6 @@ window.SWDATA = {
        "syn": "Luke and Lando hunt a Sith threat stalking a young child named Rey, while cultists seek the dead Emperor's bloodline. Adam Christopher's key bridge to the sequels.",
        "qid": "shadowsith",
        "asrc": "https://api.audible.com/1.0/catalog/products?keywords=Star%20Wars%20Lost%20Stars&num_results=25&response_groups=product_desc,product_attrs,contributors,series"
-      },
-      {
-       "id": "c-legends-luke",
-       "y": "28 ABY",
-       "t": "The Legends of Luke Skywalker",
-       "k": "novel",
-       "audio": "orig",
-       "syn": "Ken Liu’s anthology: aboard a cargo ship bound for Canto Bight, young travelers swap six wildly contradictory tall tales of Luke Skywalker, debating whether the legendary Jedi is real at all.",
-       "qid": "legendsluke",
-       "asrc": "https://www.penguinrandomhouse.com/books/730148/journey-to-star-wars-the-last-jedi-the-legends-of-luke-skywalker-by-ken-liu/"
       }
      ]
     },
@@ -7363,15 +7354,6 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Kevin+Shinick&response_groups=product_desc,product_attrs,contributors&num_results=50"
       },
       {
-       "id": "c-c-3po-the-phantom-limb",
-       "y": "c. 31–32 ABY",
-       "t": "C-3PO: The Phantom Limb",
-       "k": "comic",
-       "audio": "na",
-       "syn": "A crash strands C-3PO and other droids on a hostile world, and they trek toward a distant beacon with a prisoner who knows where Admiral Ackbar is held.",
-       "n": "Marvel one-shot (2016) by James Robinson, art by Tony Harris"
-      },
-      {
        "id": "c-eyes-like-stars",
        "y": "33 ABY",
        "t": "Eyes Like Stars",
@@ -7379,6 +7361,15 @@ window.SWDATA = {
        "audio": "orig",
        "syn": "Ardent Quay, raised aboard her family's cruise liner Starfarer, hides a fugitive stranger from the First Order and is pulled into the romance-serial adventure she has only ever read about.",
        "asrc": "https://www.penguinrandomhouse.com/books/826176/star-wars-eyes-like-stars-by-ashley-poston/"
+      },
+      {
+       "id": "c-c-3po-the-phantom-limb",
+       "y": "c. 31–33 ABY",
+       "t": "C-3PO: The Phantom Limb",
+       "k": "comic",
+       "audio": "na",
+       "syn": "A crash strands C-3PO and other droids on a hostile world, and they trek toward a distant beacon with a prisoner who knows where Admiral Ackbar is held.",
+       "n": "Marvel one-shot (2016) by James Robinson, art by Tony Harris"
       },
       {
        "id": "c-tfa",
@@ -7571,7 +7562,7 @@ window.SWDATA = {
        "k": "comic",
        "audio": "na",
        "syn": "Starkiller Base has been destroyed, but Captain Phasma was not lost with it. The series follows what she did after The Force Awakens and how she got off the doomed world.",
-       "n": "Marvel miniseries (2017), four issues, by Kelly Thompson; illustrated by Phil Noto per the collection page"
+       "n": "Marvel miniseries (2017), four issues, by Kelly Thompson; illustrated by Marco Checchetto per the collection page"
       },
       {
        "id": "c-pirate-s-price",
@@ -7582,6 +7573,16 @@ window.SWDATA = {
        "syn": "Han Solo and Chewbacca, flying the Millennium Falcon, are caught up in new adventures that also involve the pirate Hondo Ohnaka. Part of the Flight of the Falcon books.",
        "n": "Young-readers novel by Lou Anders (January 2019)",
        "asrc": "https://www.audible.com/pd/Star-Wars-Pirates-Price-Audiobook/1984886525"
+      },
+      {
+       "id": "c-legends-luke",
+       "y": "34 ABY",
+       "t": "The Legends of Luke Skywalker",
+       "k": "novel",
+       "audio": "orig",
+       "syn": "Ken Liu’s anthology: aboard a cargo ship bound for Canto Bight, young travelers swap six wildly contradictory tall tales of Luke Skywalker, debating whether the legendary Jedi is real at all.",
+       "qid": "legendsluke",
+       "asrc": "https://www.penguinrandomhouse.com/books/730148/journey-to-star-wars-the-last-jedi-the-legends-of-luke-skywalker-by-ken-liu/"
       },
       {
        "id": "c-tros",

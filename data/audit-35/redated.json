@@ -1,0 +1,598 @@
+[
+ {
+  "id": "precipice",
+  "t": "Precipice",
+  "from": "5,000–2,975 BBY",
+  "to": "5,000 BBY",
+  "basis": "Wikipedia book list; greatbooksguy review \"about 5,000 BBY\""
+ },
+ {
+  "id": "skyborn",
+  "t": "Skyborn",
+  "from": "5,000–2,975 BBY",
+  "to": "5,000 BBY",
+  "basis": "Wikipedia book list; greatbooksguy review \"about 5,000 BBY\""
+ },
+ {
+  "id": "paragon",
+  "t": "Paragon",
+  "from": "5,000–2,975 BBY",
+  "to": "4,985 BBY",
+  "basis": "Wikipedia book list; the series span was a placeholder"
+ },
+ {
+  "id": "savior",
+  "t": "Savior",
+  "from": "5,000–2,975 BBY",
+  "to": "4,975 BBY",
+  "basis": "Wikipedia book list; the series span was a placeholder"
+ },
+ {
+  "id": "purgatory",
+  "t": "Purgatory",
+  "from": "5,000–2,975 BBY",
+  "to": "3,960 BBY",
+  "basis": "Wikipedia book list; review: over a thousand years after the crash"
+ },
+ {
+  "id": "sentinel",
+  "t": "Sentinel",
+  "from": "5,000–2,975 BBY",
+  "to": "3,960 BBY",
+  "basis": "Wikipedia book list; Archivum"
+ },
+ {
+  "id": "pantheon",
+  "t": "Pantheon",
+  "from": "5,000–2,975 BBY",
+  "to": "3,000 BBY",
+  "basis": "Wikipedia book list; review: about two thousand years after the crash"
+ },
+ {
+  "id": "secrets",
+  "t": "Secrets",
+  "from": "5,000–2,975 BBY",
+  "to": "3,000 BBY",
+  "basis": "Wikipedia book list; review: about two thousand years after the crash"
+ },
+ {
+  "id": "pandemonium",
+  "t": "Pandemonium",
+  "from": "5,000–2,975 BBY",
+  "to": "2,975 BBY",
+  "basis": "Wikipedia book list"
+ },
+ {
+  "id": "lost-tribe-spiral",
+  "t": "Lost Tribe of the Sith: Spiral",
+  "from": "2,975 BBY",
+  "to": "2,974 BBY",
+  "basis": "Wikipedia comics list; youtini"
+ },
+ {
+  "id": "the-rising-force",
+  "t": "The Rising Force",
+  "from": "44–40 BBY",
+  "to": "44 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline; theforce.net timeline"
+ },
+ {
+  "id": "the-dark-rival",
+  "t": "The Dark Rival",
+  "from": "44–40 BBY",
+  "to": "44 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline; theforce.net timeline"
+ },
+ {
+  "id": "the-hidden-past",
+  "t": "The Hidden Past",
+  "from": "44–40 BBY",
+  "to": "44 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline; theforce.net timeline"
+ },
+ {
+  "id": "the-mark-of-the-crown",
+  "t": "The Mark of the Crown",
+  "from": "44–40 BBY",
+  "to": "44 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline; theforce.net timeline"
+ },
+ {
+  "id": "the-defenders-of-the-dead",
+  "t": "The Defenders of the Dead",
+  "from": "44–40 BBY",
+  "to": "44 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline; theforce.net timeline"
+ },
+ {
+  "id": "the-uncertain-path",
+  "t": "The Uncertain Path",
+  "from": "44–40 BBY",
+  "to": "44 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline; theforce.net timeline"
+ },
+ {
+  "id": "the-captive-temple",
+  "t": "The Captive Temple",
+  "from": "44–40 BBY",
+  "to": "44 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline; theforce.net timeline"
+ },
+ {
+  "id": "the-day-of-reckoning",
+  "t": "The Day of Reckoning",
+  "from": "44–40 BBY",
+  "to": "44 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline; theforce.net timeline"
+ },
+ {
+  "id": "the-fight-for-truth",
+  "t": "The Fight for Truth",
+  "from": "44–40 BBY",
+  "to": "44 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline (theforce.net timeline says 43)"
+ },
+ {
+  "id": "the-shattered-peace",
+  "t": "The Shattered Peace",
+  "from": "44–40 BBY",
+  "to": "44 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline (theforce.net timeline says 43)"
+ },
+ {
+  "id": "the-deadly-hunter",
+  "t": "The Deadly Hunter",
+  "from": "44–40 BBY",
+  "to": "43 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline; theforce.net timeline"
+ },
+ {
+  "id": "the-evil-experiment",
+  "t": "The Evil Experiment",
+  "from": "44–40 BBY",
+  "to": "43 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline; theforce.net timeline"
+ },
+ {
+  "id": "the-dangerous-rescue",
+  "t": "The Dangerous Rescue",
+  "from": "44–40 BBY",
+  "to": "43 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline; theforce.net timeline"
+ },
+ {
+  "id": "the-ties-that-bind",
+  "t": "The Ties That Bind",
+  "from": "44–40 BBY",
+  "to": "41–40 BBY",
+  "basis": "Wikipedia book list 41; theforce.net timeline 40"
+ },
+ {
+  "id": "the-death-of-hope",
+  "t": "The Death of Hope",
+  "from": "44–40 BBY",
+  "to": "41–40 BBY",
+  "basis": "Wikipedia book list 41; theforce.net timeline 40"
+ },
+ {
+  "id": "the-call-to-vengeance",
+  "t": "The Call to Vengeance",
+  "from": "44–40 BBY",
+  "to": "41–40 BBY",
+  "basis": "Wikipedia book list 41; theforce.net timeline 40"
+ },
+ {
+  "id": "the-only-witness",
+  "t": "The Only Witness",
+  "from": "44–40 BBY",
+  "to": "40 BBY",
+  "basis": "Wikipedia book list; theforce.net timeline"
+ },
+ {
+  "id": "the-threat-within",
+  "t": "The Threat Within",
+  "from": "44–40 BBY",
+  "to": "40 BBY",
+  "basis": "Wikipedia book list; theforce.net timeline"
+ },
+ {
+  "id": "deceptions",
+  "t": "Deceptions",
+  "from": "44–40 BBY",
+  "to": "44–29 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline"
+ },
+ {
+  "id": "path-to-truth",
+  "t": "Path to Truth",
+  "from": "27–22 BBY",
+  "to": "28–27 BBY",
+  "basis": "Wikipedia book list 28; starwarsbooks.info timeline 27"
+ },
+ {
+  "id": "the-way-of-the-apprentice",
+  "t": "The Way of the Apprentice",
+  "from": "27–22 BBY",
+  "to": "27 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline"
+ },
+ {
+  "id": "the-trail-of-the-jedi",
+  "t": "The Trail of the Jedi",
+  "from": "27–22 BBY",
+  "to": "27 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline"
+ },
+ {
+  "id": "the-dangerous-games",
+  "t": "The Dangerous Games",
+  "from": "27–22 BBY",
+  "to": "27–25 BBY",
+  "basis": "Wikipedia book list 27; starwarsbooks.info timeline 25"
+ },
+ {
+  "id": "the-master-of-disguise",
+  "t": "The Master of Disguise",
+  "from": "27–22 BBY",
+  "to": "25 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline"
+ },
+ {
+  "id": "the-school-of-fear",
+  "t": "The School of Fear",
+  "from": "27–22 BBY",
+  "to": "25 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline"
+ },
+ {
+  "id": "the-shadow-trap",
+  "t": "The Shadow Trap",
+  "from": "27–22 BBY",
+  "to": "25 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline"
+ },
+ {
+  "id": "the-moment-of-truth",
+  "t": "The Moment of Truth",
+  "from": "27–22 BBY",
+  "to": "25–24 BBY",
+  "basis": "Wikipedia book list 25; starwarsbooks.info timeline 24"
+ },
+ {
+  "id": "the-changing-of-the-guard",
+  "t": "The Changing of the Guard",
+  "from": "27–22 BBY",
+  "to": "24 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline"
+ },
+ {
+  "id": "the-false-peace",
+  "t": "The False Peace",
+  "from": "27–22 BBY",
+  "to": "24–23 BBY",
+  "basis": "Wikipedia book list 24; starwarsbooks.info timeline 23"
+ },
+ {
+  "id": "the-final-showdown",
+  "t": "The Final Showdown",
+  "from": "27–22 BBY",
+  "to": "23 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline"
+ },
+ {
+  "id": "darth-bane-rule-of-two",
+  "t": "Darth Bane: Rule of Two",
+  "from": "1,000 BBY",
+  "to": "1,000–990 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline"
+ },
+ {
+  "id": "legacy-of-the-jedi",
+  "t": "Legacy of the Jedi",
+  "from": "88–22 BBY",
+  "to": "89–22 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline"
+ },
+ {
+  "id": "secrets-of-the-jedi",
+  "t": "Secrets of the Jedi",
+  "from": "44–21 BBY",
+  "to": "39–22 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline"
+ },
+ {
+  "id": "street-of-shadows",
+  "t": "Coruscant Nights II: Street of Shadows",
+  "from": "19 BBY",
+  "to": "18 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline"
+ },
+ {
+  "id": "patterns-of-force",
+  "t": "Coruscant Nights III: Patterns of Force",
+  "from": "19 BBY",
+  "to": "18 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline"
+ },
+ {
+  "id": "shadow-games",
+  "t": "Shadow Games",
+  "from": "18 BBY",
+  "to": "0 BBY",
+  "basis": "Wikipedia book list; starwarsbooks.info timeline; Archivum"
+ },
+ {
+  "id": "choices-of-one",
+  "t": "Choices of One",
+  "from": "1 ABY",
+  "to": "0 ABY",
+  "basis": "Wikipedia book list; youtini"
+ },
+ {
+  "id": "agents-of-chaos-ii-jedi-eclipse",
+  "t": "Agents of Chaos II: Jedi Eclipse",
+  "from": "26 ABY",
+  "to": "25 ABY",
+  "basis": "Wikipedia book list; youtini"
+ },
+ {
+  "id": "diversity-alliance",
+  "t": "Diversity Alliance",
+  "from": "23 ABY",
+  "to": "24 ABY",
+  "basis": "Wikipedia book list; youtini"
+ },
+ {
+  "id": "delusions-of-grandeur",
+  "t": "Delusions of Grandeur",
+  "from": "23 ABY",
+  "to": "24 ABY",
+  "basis": "Wikipedia book list; youtini"
+ },
+ {
+  "id": "jedi-bounty",
+  "t": "Jedi Bounty",
+  "from": "23 ABY",
+  "to": "24 ABY",
+  "basis": "Wikipedia book list; youtini"
+ },
+ {
+  "id": "the-emperor-s-plague",
+  "t": "The Emperor’s Plague",
+  "from": "23 ABY",
+  "to": "24 ABY",
+  "basis": "Wikipedia book list; youtini"
+ },
+ {
+  "id": "return-to-ord-mantell",
+  "t": "Return to Ord Mantell",
+  "from": "23 ABY",
+  "to": "24 ABY",
+  "basis": "Wikipedia book list; youtini"
+ },
+ {
+  "id": "trouble-on-cloud-city",
+  "t": "Trouble on Cloud City",
+  "from": "23 ABY",
+  "to": "24 ABY",
+  "basis": "Wikipedia book list; youtini"
+ },
+ {
+  "id": "crisis-at-crystal-reef",
+  "t": "Crisis at Crystal Reef",
+  "from": "23 ABY",
+  "to": "24 ABY",
+  "basis": "Wikipedia book list; youtini"
+ },
+ {
+  "id": "shards-of-alderaan",
+  "t": "Shards of Alderaan",
+  "from": "23 ABY",
+  "to": "23–24 ABY",
+  "basis": "Wikipedia book list 23-24; youtini 24"
+ },
+ {
+  "id": "the-golden-globe",
+  "t": "The Golden Globe",
+  "from": "22–23 ABY",
+  "to": "22 ABY",
+  "basis": "Wikipedia book list; youtini for books 3-6"
+ },
+ {
+  "id": "lyric-s-world",
+  "t": "Lyric’s World",
+  "from": "22–23 ABY",
+  "to": "22 ABY",
+  "basis": "Wikipedia book list; youtini for books 3-6"
+ },
+ {
+  "id": "promises",
+  "t": "Promises",
+  "from": "22–23 ABY",
+  "to": "22 ABY",
+  "basis": "Wikipedia book list; youtini for books 3-6"
+ },
+ {
+  "id": "anakin-s-quest",
+  "t": "Anakin’s Quest",
+  "from": "22–23 ABY",
+  "to": "22 ABY",
+  "basis": "Wikipedia book list; youtini for books 3-6"
+ },
+ {
+  "id": "vader-s-fortress",
+  "t": "Vader’s Fortress",
+  "from": "22–23 ABY",
+  "to": "22 ABY",
+  "basis": "Wikipedia book list; youtini for books 3-6"
+ },
+ {
+  "id": "kenobi-s-blade",
+  "t": "Kenobi’s Blade",
+  "from": "22–23 ABY",
+  "to": "22 ABY",
+  "basis": "Wikipedia book list; youtini for books 3-6"
+ },
+ {
+  "id": "war",
+  "t": "War",
+  "from": "3,963 BBY",
+  "to": "3,962 BBY",
+  "basis": "Wikipedia comics list; youtini"
+ },
+ {
+  "id": "threat-of-peace-blood-of-the-empire",
+  "t": "Threat of Peace / Blood of the Empire",
+  "from": "3,643 BBY",
+  "to": "3,678–3,653 BBY",
+  "basis": "Wikipedia comics list; youtini 3678 for Blood of the Empire"
+ },
+ {
+  "id": "dark-forces",
+  "t": "Dark Forces",
+  "from": "0 ABY",
+  "to": "0 BBY–1 ABY",
+  "basis": "twinsunsgaming.com; Wikipedia: opens shortly before the film, Dark Trooper mission a year later"
+ },
+ {
+  "id": "rebellion",
+  "t": "Rebellion",
+  "from": "2 ABY",
+  "to": "0 ABY",
+  "basis": "Wikipedia comics list; series article: nine months after Yavin"
+ },
+ {
+  "id": "c-the-living-force",
+  "t": "The Living Force",
+  "from": "32 BBY",
+  "to": "33 BBY",
+  "basis": "Wikipedia book list; tlbranson.com"
+ },
+ {
+  "id": "c-dark-disciple",
+  "t": "Dark Disciple",
+  "from": "20 BBY",
+  "to": "19 BBY",
+  "basis": "Wikipedia book list; tlbranson.com"
+ },
+ {
+  "id": "c-dooku-jedi-lost",
+  "t": "Dooku: Jedi Lost",
+  "from": "32 BBY",
+  "to": "23–22 BBY",
+  "basis": "Wikipedia book list 23; tlbranson.com c. 22"
+ },
+ {
+  "id": "c-inquisitor-red-blade",
+  "t": "Inquisitor: Rise of the Red Blade",
+  "from": "18 BBY",
+  "to": "22–14 BBY",
+  "basis": "Wikipedia book list; tlbranson.com"
+ },
+ {
+  "id": "c-thrawn",
+  "t": "Thrawn",
+  "from": "14–2 BBY",
+  "to": "15–2 BBY",
+  "basis": "Wikipedia book list; tlbranson.com"
+ },
+ {
+  "id": "c-thrawn-alliances",
+  "t": "Thrawn: Alliances",
+  "from": "1 BBY",
+  "to": "2 BBY",
+  "basis": "Wikipedia book list; tlbranson.com"
+ },
+ {
+  "id": "c-jedi-battle-scars",
+  "t": "Star Wars Jedi: Battle Scars",
+  "from": "9 BBY",
+  "to": "12 BBY",
+  "basis": "Wikipedia book list; youtini"
+ },
+ {
+  "id": "c-rebel-rising",
+  "t": "Rebel Rising",
+  "from": "3 BBY",
+  "to": "13–1 BBY",
+  "basis": "tlbranson.com; youtini (Wikipedia book list 13-0)"
+ },
+ {
+  "id": "c-alphabet-squadron",
+  "t": "Alphabet Squadron",
+  "from": "5 ABY",
+  "to": "4 ABY",
+  "basis": "Wikipedia book list; tlbranson.com"
+ },
+ {
+  "id": "c-poe-free-fall",
+  "t": "Poe Dameron: Free Fall",
+  "from": "16 ABY",
+  "to": "18 ABY",
+  "basis": "Wikipedia book list; tlbranson.com"
+ },
+ {
+  "id": "c-legends-luke",
+  "t": "The Legends of Luke Skywalker",
+  "from": "28 ABY",
+  "to": "34 ABY",
+  "basis": "Wikipedia book list; youtini",
+  "era": "The New Republic -> Rise of the First Order"
+ },
+ {
+  "id": "c-obi-wan-anakin-comic",
+  "t": "Obi-Wan & Anakin",
+  "from": "28 BBY",
+  "to": "29 BBY",
+  "basis": "Wikipedia comics list; vulkk.com"
+ },
+ {
+  "id": "c-mace-windu",
+  "t": "Mace Windu",
+  "from": "c. 48 BBY",
+  "to": "c. 44 BBY",
+  "basis": "youtini 44; Wikipedia comics list \"before 42 BBY\""
+ },
+ {
+  "id": "c-the-high-republic-shadows-of-starlight",
+  "t": "The High Republic: Shadows of Starlight",
+  "from": "230–229 BBY",
+  "to": "229 BBY",
+  "basis": "Wikipedia comics list; vulkk.com"
+ },
+ {
+  "id": "c-star-wars-2025",
+  "t": "Star Wars (2025)",
+  "from": "c. 6 ABY",
+  "to": "5–6 ABY",
+  "basis": "Wikipedia comics list and youtini differ by a year"
+ },
+ {
+  "id": "c-doctor-aphra-chaos-agent",
+  "t": "Doctor Aphra: Chaos Agent",
+  "from": "c. 5 ABY",
+  "to": "5–6 ABY",
+  "basis": "Wikipedia comics list and youtini differ by a year"
+ },
+ {
+  "id": "c-c-3po-the-phantom-limb",
+  "t": "C-3PO: The Phantom Limb",
+  "from": "c. 31–32 ABY",
+  "to": "c. 31–33 ABY",
+  "basis": "Wikipedia comics list c. 31-32; jedi-bibliothek 33"
+ },
+ {
+  "id": "c-lando-double-or-nothing",
+  "t": "Lando: Double or Nothing",
+  "from": "10 BBY",
+  "to": "11–10 BBY",
+  "basis": "Wikipedia comics list 10; youtini 11"
+ },
+ {
+  "id": "c-jango-fett-trail-of-lost-hope",
+  "t": "Jango Fett: Trail of Lost Hope",
+  "from": "33 BBY",
+  "to": "33–32 BBY",
+  "basis": "Wikipedia comics list 33; youtini 32"
+ }
+]
