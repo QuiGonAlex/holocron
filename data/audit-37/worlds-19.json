@@ -1,0 +1,528 @@
+[
+ {
+  "id": "shadow-games",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Review: broke Dash Rendar bodyguards pop star Javul Charn on tour amid murders; Black Sun link; Han joins. No planets named.",
+  "src": "https://www.theforce.net/books/reviews/r_shadowgames.asp",
+  "doubt": "A review mentions a Mos Eisley cantina setting only in passing; not enough to list Tatooine."
+ },
+ {
+  "id": "shadows-of-the-empire-evolution",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Black Sun leadership fight and Rebel talks",
+    "src": "https://starwars.archivum.wiki/article/Shadows_of_the_Empire:_Evolution_(TPB)"
+   },
+   {
+    "n": "Hurd's Moon",
+    "detail": "Thrumble's lab; Guri reprogrammed, final fight",
+    "src": "https://starwars.archivum.wiki/article/Shadows_of_the_Empire:_Evolution_(TPB)"
+   },
+   {
+    "n": "Murninkam",
+    "detail": "Guri rescues Doc from Spinda Caveel's estate",
+    "src": "https://starwars.archivum.wiki/article/Shadows_of_the_Empire:_Evolution_(TPB)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Page: after Xizor dies, replica droid Guri seeks to shed programming and find humanity, via creator Massad Thrumble.",
+  "src": "https://starwars.archivum.wiki/article/Shadows_of_the_Empire:_Evolution_(TPB)",
+  "doubt": ""
+ },
+ {
+  "id": "star-wars-dark-horse-2013",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "scenes in issues 9 and 10",
+    "src": "https://bigshinyrobot.com/tag/star-wars-ongoing-comic"
+   },
+   {
+    "n": "Endor",
+    "detail": "Vader at the second Death Star",
+    "src": "https://bigshinyrobot.com/tag/star-wars-ongoing-comic"
+   },
+   {
+    "n": "Arrochar",
+    "detail": "Leia's wedding and space battle",
+    "src": "https://bigshinyrobot.com/tag/star-wars-ongoing-comic"
+   },
+   {
+    "n": "Lotho Minor",
+    "detail": "rescue of agent Seren Song",
+    "src": "https://reviewsfrommycouch.com/?p=3072"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rebels hunted after the Death Star; Leia forms secret X-wing squadron to find a spy; Han and Chewie on a covert mission.",
+  "src": "https://www.darkhorse.com/books/19-824/star-wars-volume-1-in-the-shadow-of-yavin-tpb",
+  "doubt": ""
+ },
+ {
+  "id": "star-wars-marvel-1977-86",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ran April 1977 to May 1986, adapting the films with original stories around them.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_(1977_comic_book)",
+  "doubt": "It also adapted the films, which the synopsis does not mention."
+ },
+ {
+  "id": "star-wars-3-d",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Luke gives the Lars farm deed to smuggler Throgg",
+    "src": "https://reviewsfrommycouch.com/?p=3382"
+   },
+   {
+    "n": "Yavin 4",
+    "detail": "Rebels abandon the base",
+    "src": "https://reviewsfrommycouch.com/?p=3382"
+   },
+   {
+    "n": "Hoth",
+    "detail": "Rebels move to Hoth",
+    "src": "https://reviewsfrommycouch.com/?p=3382"
+   },
+   {
+    "n": "Dantooine",
+    "detail": "black-market buy; Vader Force vision duel",
+    "src": "https://reviewsfrommycouch.com/?p=3382"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Review of three issues: deed to smuggler; Yavin evacuation to Hoth; Vader confronts Luke in a dreamscape on Dantooine.",
+  "src": "https://reviewsfrommycouch.com/?p=3382",
+  "doubt": ""
+ },
+ {
+  "id": "hunt-the-sun-runner",
+  "worlds": [
+   {
+    "n": "Fondor",
+    "detail": "Jedi mediate the Sun Runner dispute",
+    "src": "https://starwars.archivum.wiki/article/star_wars_adventures_1:_hunt_the_sun_runner"
+   },
+   {
+    "n": "Nallastia",
+    "detail": "Fondor moon in the dispute",
+    "src": "https://starwars.archivum.wiki/article/star_wars_adventures_1:_hunt_the_sun_runner"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Publisher summary: Sun Runner sparks a dispute between Fondor and its moon; Jedi sent to mediate.",
+  "src": "https://starwars.archivum.wiki/article/star_wars_adventures_1:_hunt_the_sun_runner",
+  "doubt": ""
+ },
+ {
+  "id": "the-cavern-of-screaming-skulls",
+  "worlds": [
+   {
+    "n": "Nallastia",
+    "detail": "Jedi stranded in jungle, quest for gems",
+    "src": "https://youtini.com/book/star-wars-adventures-game-book-2-the-cavern-of-screaming-skulls"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi stranded on Nallastia; natives send them for sacred gems tied to a prophecy.",
+  "src": "https://youtini.com/book/star-wars-adventures-game-book-2-the-cavern-of-screaming-skulls",
+  "doubt": "Page dates it 22 BBY; input says 23 BBY."
+ },
+ {
+  "id": "jango-fett-vs-the-razor-eaters",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "One-line summary matches; no planets named.",
+  "src": "https://youtini.com/book/star-wars-adventures-game-book-4-jango-fett-vs-the-razor-eaters",
+  "doubt": "Page dates it 22 BBY; input says 23 BBY."
+ },
+ {
+  "id": "han-solo-and-the-hollow-moon-of-khorya",
+  "worlds": [
+   {
+    "n": "Khorya",
+    "detail": "hollow moon of the title",
+    "src": "https://reviewsfrommycouch.com/?p=2555"
+   },
+   {
+    "n": "Arbra",
+    "detail": "Han drops Billal off",
+    "src": "https://reviewsfrommycouch.com/?p=2555"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Review roundup; Dark Horse page: Han and Chewie caught between gangsters and Empire.",
+  "src": "https://reviewsfrommycouch.com/?p=2555",
+  "doubt": ""
+ },
+ {
+  "id": "princess-leia-and-the-royal-ransom",
+  "worlds": [
+   {
+    "n": "Fallowan",
+    "detail": "Han and Leia steal Imperial data",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_swadventures02.asp"
+   },
+   {
+    "n": "Cataalda",
+    "detail": "old Rebel outpost, final showdown",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_swadventures02.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Review: data theft, smuggler hub Kishpaugh, kidnapped Princess Mi, pursuers.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_swadventures02.asp",
+  "doubt": "Kishpaugh Spaceport hosts much of the trouble but page names no planet; Raltac III only proposed destination, not listed."
+ },
+ {
+  "id": "boba-fett-and-the-ship-of-fear",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Action aboard the derelict liner Reverie; map, relic, two bounty-hunter brothers with a grudge. No planets.",
+  "src": "https://bobafettfanclub.com/bounty/books/comics/boba-fett-ship-of-fear",
+  "doubt": "Set aboard the derelict liner Reverie; no world named."
+ },
+ {
+  "id": "luke-skywalker-and-the-treasure-of-the-d",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Yoda sends Luke into the dragonsnake king's lair on Dagobah to retrieve an object, a test of will and faith.",
+  "src": "https://starwars.com/news/happy-rancor-the-charming-wit-and-wisdom-of-luke-skywalker-and-the-treasure-of-the-dragonsnakes",
+  "doubt": ""
+ },
+ {
+  "id": "the-will-of-darth-vader",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vader targets a Rebel base in a shifting asteroid field, forcing captured Luca to help. Planet unnamed.",
+  "src": "https://starwars.archivum.wiki/article/star_wars_adventures:_the_will_of_darth_vader",
+  "doubt": "Page says Vader captures Luca; the Emperor sending him is not stated in the summary read. Also a Death Star component subplot."
+ },
+ {
+  "id": "star-wars-galaxies",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "MMO set between ANH and ESB; players had professions, houses, cities; NGE overhauled it in 2005.",
+  "src": "https://en.wikipedia.org/wiki/Hal_Horn",
+  "doubt": "Page sets it between Ep IV and V (about 0-3 ABY), input says 0-4 ABY."
+ },
+ {
+  "id": "star-wars-missions",
+  "worlds": [
+   {
+    "n": "Yavin 4",
+    "detail": "book 1, Assault on Yavin Four",
+    "src": "https://gamebooks.org/Series/411"
+   },
+   {
+    "n": "Thyferra",
+    "detail": "book 2, Escape from Thyferra",
+    "src": "https://gamebooks.org/Series/411"
+   },
+   {
+    "n": "Delrakkin",
+    "detail": "book 3, Attack on Delrakkin",
+    "src": "https://gamebooks.org/Series/411"
+   },
+   {
+    "n": "Vactooine",
+    "detail": "book 12, The Vactooine Disaster",
+    "src": "https://gamebooks.org/Series/411"
+   },
+   {
+    "n": "Bonadan",
+    "detail": "book 19, Bounty on Bonadan",
+    "src": "https://gamebooks.org/Series/411"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Linear chapters, then card choices and dice; score does not affect the story.",
+  "src": "https://gamebooks.org/Series/411",
+  "doubt": "Worlds are inferred from book titles only; no plot page read. Drop them if titles are not enough."
+ },
+ {
+  "id": "star-wars-tales-comic",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "several stories",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+   },
+   {
+    "n": "Naboo",
+    "detail": "Jar Jar stories",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+   },
+   {
+    "n": "Ord Mantell",
+    "detail": "Jedi cook-off",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+   },
+   {
+    "n": "Raxus Prime",
+    "detail": "Han Solo junkyard story",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+   },
+   {
+    "n": "Kuat",
+    "detail": "Boba Fett's first job with Jango",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Tales"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dark Horse anthology 1999-2005, issues 1-20 labelled Infinities.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Tales",
+  "doubt": "Anthology; many more worlds named, five picked."
+ },
+ {
+  "id": "bounty-hunter-game",
+  "worlds": [
+   {
+    "n": "Outland Station",
+    "detail": "Jango captures Meeko Ghintee",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Bounty_Hunter"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "interrogation, plant, penthouse infiltration",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Bounty_Hunter"
+   },
+   {
+    "n": "Oovo IV",
+    "detail": "asteroid prison breakout",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Bounty_Hunter"
+   },
+   {
+    "n": "Malastare",
+    "detail": "Sebolto's death stick factory",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Bounty_Hunter"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "Jabba, Gardulla's castle",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Bounty_Hunter"
+   },
+   {
+    "n": "Kohlma",
+    "detail": "Bando Gora headquarters, Vosa's citadel",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Bounty_Hunter"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Plot runs through these locations to Vosa and the Bando Gora on Bogden's moon Kohlma.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Bounty_Hunter",
+  "doubt": "Tyranus bounty wording was not in the fetched summary."
+ },
+ {
+  "id": "jedi-starfighter-game",
+  "worlds": [
+   {
+    "n": "Maramere",
+    "detail": "Mount Merakan and Point Modie missions",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_jedi_starfighter"
+   },
+   {
+    "n": "Nod Kartha",
+    "detail": "trihexalon factory",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_jedi_starfighter"
+   },
+   {
+    "n": "Lok",
+    "detail": "Nym's base retaken",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_jedi_starfighter"
+   },
+   {
+    "n": "Geonosis",
+    "detail": "Republic assault, Toth defeated",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_jedi_starfighter"
+   },
+   {
+    "n": "Khons",
+    "detail": "moon of Lok, mission 12",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_jedi_starfighter"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Adi Gallia in the prototype fighter allies with Nym against Toth and Sabaoth building trihexalon.",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_jedi_starfighter",
+  "doubt": "Synopsis calls the weapon the Hex missile; page calls it trihexalon."
+ },
+ {
+  "id": "rebellion-supremacy-games",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Begins right after Yavin, then open-ended; sectors, fleets, characters, diplomacy.",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_rebellion_(video_game)",
+  "doubt": ""
+ },
+ {
+  "id": "xwing-tie-fighter-games",
+  "worlds": [
+   {
+    "n": "Hoth system",
+    "detail": "Tour I",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars:_TIE_Fighter"
+   },
+   {
+    "n": "Sepan system",
+    "detail": "Tour II, civil war",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars:_TIE_Fighter"
+   },
+   {
+    "n": "Pakuuni system",
+    "detail": "Tour III",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars:_TIE_Fighter"
+   },
+   {
+    "n": "Mylok system",
+    "detail": "Tour IV",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars:_TIE_Fighter"
+   },
+   {
+    "n": "Parmel system",
+    "detail": "Tours V and VII",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars:_TIE_Fighter"
+   },
+   {
+    "n": "Parmic system",
+    "detail": "Tour VI",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars:_TIE_Fighter"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Seven base tours flown for the Empire after Hoth; expansions lead up to just before the Endor climax (Wikipedia Maarek Stele).",
+  "src": "https://en.wikipedia.org/wiki/Maarek_Stele",
+  "doubt": "Seven tours is the base game; reaching Endor's approaches needs the expansions."
+ },
+ {
+  "id": "star-wars-x-wing-vs-tie-fighter",
+  "worlds": [
+   {
+    "n": "Mylok system",
+    "detail": "Rebels attack an Imperial convoy",
+    "src": "https://starwars.archivum.wiki/article/balance_of_power_in_the_airam_sector"
+   },
+   {
+    "n": "Talcim Cluster",
+    "detail": "hidden Imperial base, weapons intercept",
+    "src": "https://starwars.archivum.wiki/article/balance_of_power_in_the_airam_sector"
+   },
+   {
+    "n": "Fondor",
+    "detail": "raid on Depot XLS shipyard",
+    "src": "https://starwars.archivum.wiki/article/balance_of_power_in_the_airam_sector"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Balance of Power campaign: eight separate missions in the Airam sector, either side.",
+  "src": "https://starwars.archivum.wiki/article/balance_of_power_in_the_airam_sector",
+  "doubt": "Page covers the Balance of Power expansion; the line about the lead designer taking the blame is not on it."
+ },
+ {
+  "id": "survivor-s-quest",
+  "worlds": [
+   {
+    "n": "Nirauan",
+    "detail": "Luke and Mara learn of the message",
+    "src": "https://en.wikipedia.org/wiki/Survivor%27s_Quest"
+   },
+   {
+    "n": "Redoubt",
+    "detail": "star cluster in Chiss space the expedition crosses",
+    "src": "https://en.wikipedia.org/wiki/Survivor%27s_Quest"
+   },
+   {
+    "n": "Outbound Flight",
+    "detail": "wreck site, survivors found",
+    "src": "https://en.wikipedia.org/wiki/Survivor%27s_Quest"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke and Mara join a Chiss expedition to the Outbound Flight wreck.",
+  "src": "https://en.wikipedia.org/wiki/Survivor%27s_Quest",
+  "doubt": "Page does not call them newly married; they married some years before this book's date (not checked on the page)."
+ },
+ {
+  "id": "tales-from-jabba-s-palace",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Jabba's palace, Great Pit of Carkoon, Mos Eisley",
+    "src": "https://starwars.archivum.wiki/article/tales_from_jabba's_palace"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Twenty stories in and around Jabba's palace on Tatooine.",
+  "src": "https://starwars.archivum.wiki/article/tales_from_jabba's_palace",
+  "doubt": ""
+ },
+ {
+  "id": "tales-from-mos-eisley",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Light Duty is told in a Mos Eisley cantina",
+    "src": "https://swcomiccollector.blogspot.com/2017/10/retro-dark-horse-star-wars-tales-from.html?m=0"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Light Duty: mercenary runs an Imperial lighthouse guiding prison ships to a penal colony, on an unnamed planet.",
+  "src": "https://swcomiccollector.blogspot.com/2017/10/retro-dark-horse-star-wars-tales-from.html?m=0",
+  "doubt": "Only one of three stories is summarised; the romance and Rebel triumph claims are unverified. Tatooine comes from that story's framing scene."
+ },
+ {
+  "id": "tales-from-the-empire",
+  "worlds": [],
+  "syn": "wrong",
+  "newSyn": "Ten stories from the Star Wars Adventure Journal, edited by Peter Schweighofer, ranging from before the Battle of Yavin to years into the New Republic era.",
+  "why": "Ten Adventure Journal stories dated 11 BBY to 11 ABY, so not all Imperial-era.",
+  "src": "https://en.wikipedia.org/wiki/Tales_from_the_Empire",
+  "doubt": "Row year 1 BBY does not fit: stories span 11 BBY to 11 ABY."
+ },
+ {
+  "id": "tales-of-the-jedi-the-saga-of-nomi-sunri",
+  "worlds": [
+   {
+    "n": "Ambria",
+    "detail": "Master Thon's homestead, pirate attack",
+    "src": "https://starwars.archivum.wiki/article/tales_of_the_jedi:_the_saga_of_nomi_sunrider"
+   },
+   {
+    "n": "Stenness system",
+    "detail": "hyperspace terminal where the Sunriders are ambushed",
+    "src": "https://starwars.archivum.wiki/article/tales_of_the_jedi:_the_saga_of_nomi_sunrider"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Bogga the Hutt sends his gang after the Adegan crystals that Jedi apprentice Andur Sunrider is carrying to Master Thon, with his wife Nomi and their daughter Vima alongside.",
+  "why": "Page calls Andur a Jedi apprentice, not a Knight.",
+  "src": "https://starwars.archivum.wiki/article/tales_of_the_jedi:_the_saga_of_nomi_sunrider",
+  "doubt": "Minor error: apprentice versus Knight."
+ }
+]

@@ -1,0 +1,351 @@
+[
+ {
+  "id": "droids-ewoks-cartoons",
+  "worlds": [
+   {
+    "n": "Endor",
+    "detail": "Ewoks series, on the forest moon",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Ewoks"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Droids follow R2 and 3PO through new masters; Ewoks is set before A New Hope on Endor's forest moon",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Droids",
+  "doubt": "Pages do not state the Saturday-morning slot."
+ },
+ {
+  "id": "honor-among-thieves",
+  "worlds": [
+   {
+    "n": "Cioran",
+    "detail": "Han extracts Scarlet Hark",
+    "src": "https://starwars.archivum.wiki/article/honor_among_thieves"
+   },
+   {
+    "n": "Kiamurr",
+    "detail": "rebel sympathizer gathering, Imperial attack",
+    "src": "https://starwars.archivum.wiki/article/honor_among_thieves"
+   },
+   {
+    "n": "Seymarti V",
+    "detail": "K'kybak temple",
+    "src": "https://starwars.archivum.wiki/article/honor_among_thieves"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Han extracts rebel agent Scarlet Hark and joins her pursuit of stolen secrets",
+  "src": "https://starwars.archivum.wiki/article/honor_among_thieves",
+  "doubt": ""
+ },
+ {
+  "id": "razor-s-edge",
+  "worlds": [
+   {
+    "n": "Arnot Station",
+    "detail": "the crew flees there and finds the Aegis",
+    "src": "https://starwars.archivum.wiki/article/razor's_edge"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Leia meets Alderaanian refugees turned pirates who owe a debt to Viest's pirates",
+  "src": "https://starwars.archivum.wiki/article/razor's_edge",
+  "doubt": "The pirate base system is unnamed."
+ },
+ {
+  "id": "empire-betrayal",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Vader tests new stormtroopers",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_empire01.asp"
+   },
+   {
+    "n": "Dargulli",
+    "detail": "Vader on a mission",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_empire01.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Trachta's officers plot against Palpatine and Vader",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_empire01.asp",
+  "doubt": "Review covers part 1. Assassins and private army not checked."
+ },
+ {
+  "id": "empire-princess-warrior",
+  "worlds": [
+   {
+    "n": "Ralltiir",
+    "detail": "Leia arrives with medical supplies under martial law",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_empire05.asp"
+   },
+   {
+    "n": "Kattada",
+    "detail": "Leia meets Ikova; battle with an Imperial patrol",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_empire06.asp"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Carrying medical supplies to rebels on Ralltiir, where the Empire has declared martial law, Princess Leia goes to Kattada to seek help shipping them.",
+  "why": "Leia arrives openly on the Tantive IV and gets Tion's leave to go; the local fight is on Kattada, not alongside a Ralltiir band",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_empire05.asp",
+  "doubt": "newSyn: the supplies are for Ralltiir. Wikipedia dates the arc one year before Yavin; the synopsis says three weeks."
+ },
+ {
+  "id": "empire-the-savage-heart",
+  "worlds": [
+   {
+    "n": "Vaal",
+    "detail": "Vader lands, fights beasts, reaches an Imperial outpost",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vader comes down on Vaal, faces native beasts and reaches a relay outpost",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+  "doubt": "Wikipedia places it after Yavin, so 0 ABY."
+ },
+ {
+  "id": "empire-to-the-last-man",
+  "worlds": [
+   {
+    "n": "Maridun",
+    "detail": "Imperial company attacked by the Amani",
+    "src": "https://www.jedipedia.net/wiki/Bis_zum_letzten_Mann"
+   },
+   {
+    "n": "Carida",
+    "detail": "Sunber faces a board of inquiry",
+    "src": "https://www.jedipedia.net/wiki/Bis_zum_letzten_Mann"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "On the jungle world Maridun, an Imperial company finds a mining outpost destroyed, and young Lieutenant Janek Sunber faces wave after wave of Amani attackers.",
+  "why": "The company is under General Ziering; Lt. Sunber is one of its officers and does not lead it at the outset",
+  "src": "https://www.jedipedia.net/wiki/Bis_zum_letzten_Mann",
+  "doubt": "Mild error: Sunber does command a front trench."
+ },
+ {
+  "id": "empire-the-short-happy-life-of-roons-sew",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dodonna eulogizes Sewell, a former actor who later died in battle",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+  "doubt": "No page read names a world."
+ },
+ {
+  "id": "empire",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Arcs follow Imperial officers, troopers and Rebels around A New Hope",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+  "doubt": ""
+ },
+ {
+  "id": "empire-sacrifice",
+  "worlds": [
+   {
+    "n": "Solem",
+    "detail": "Fett hunts Yolan Bren in the city of G'ai Solem",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_empire07.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Governor Malvander hires Fett to capture his brother Bren, a rebel inspiration",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_empire07.asp",
+  "doubt": ""
+ },
+ {
+  "id": "empire-target-vader",
+  "worlds": [
+   {
+    "n": "Void Station",
+    "detail": "asteroid city where Vader meets Kopatha",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vader seeks Jib Kopatha and is led into a Falleen ambush",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+  "doubt": ""
+ },
+ {
+  "id": "empire-a-little-piece-of-home",
+  "worlds": [
+   {
+    "n": "Ryloth",
+    "detail": "on one of its moons; jungle attack",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Empire"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Leia visits Raal Panteer to scout a base; creatures attack",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Empire",
+  "doubt": ""
+ },
+ {
+  "id": "empire-alone-together",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Deena Shan flees with Han, Chewie and Leia and answers a distress call",
+  "src": "https://www.jedipedia.net/wiki/Gemeinsam_einsam",
+  "doubt": "The jungle world is unnamed. Jedipedia has her repairing the Falcon; Wikipedia calls her a supply officer."
+ },
+ {
+  "id": "empire-the-bravery-of-being-out-of-range",
+  "worlds": [
+   {
+    "n": "Stoga",
+    "detail": "BoShek helps Rasha Bex",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_empire23.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ex-smuggler BoShek helps a woman on a remote planet",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_empire23.asp",
+  "doubt": ""
+ },
+ {
+  "id": "empire-idiot-s-array",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Sheel Odala betrays Han to Kopatha, then has a change of heart",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_empire25.asp",
+  "doubt": "No page names the planet of the action."
+ },
+ {
+  "id": "empire-general-skywalker",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Red Squadron is pinned on an uncharted planet and finds a stranded clone",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_empire27.asp",
+  "doubt": "Planet is unnamed."
+ },
+ {
+  "id": "empire-wreckage",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Fett boards a wrecked Star Destroyer on a moon",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_empire28.asp",
+  "doubt": "The moon is unnamed; the Coruscant-like city is only the reviewer's guess."
+ },
+ {
+  "id": "empire-the-price-of-power",
+  "worlds": [
+   {
+    "n": "Tiss'sharl",
+    "detail": "Vader pressures League president Si-Di-Ri",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_empire31.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vader returns to Tiss'sharl with demands while hunting Rebels",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_empire31.asp",
+  "doubt": ""
+ },
+ {
+  "id": "the-hunt-for-anakin-skywalker",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Player is Sebulba or an ally tracking a child who freed the Ghostlings",
+  "src": "https://gamebooks.org/swe1list.htm",
+  "doubt": "World rests on Mos Espa; the page does not name Tatooine. Not requested."
+ },
+ {
+  "id": "capture-arawynne",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Trackers hunt the Ghostlings in Gardulla's pleasure garden",
+  "src": "https://theforce.net/books/reviews/ep1adventures-7.asp",
+  "doubt": "No page read names the planet."
+ },
+ {
+  "id": "rescue-in-the-core",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Underwater storm or seaquake; rescue of survivors and escaped animals",
+  "src": "https://gamebooks.org/swe1list.htm",
+  "doubt": "Pages name Otoh Gunga and the Core but no planet."
+ },
+ {
+  "id": "search-for-the-lost-jedi",
+  "worlds": [
+   {
+    "n": "Esseles",
+    "detail": "rescue of the captured Jedi Master at a droid factory",
+    "src": "https://gamebooks.org/swe1list.htm"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Qui-Gon, with Obi-Wan, searches for Adi Gallia",
+  "src": "https://theforce.net/books/reviews/ep1adventures-1.asp",
+  "doubt": ""
+ },
+ {
+  "id": "the-bartokk-assassins",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Pursuit of a freighter of stolen starfighters with a hostage",
+  "src": "https://theforce.net/books/reviews/ep1adventures-2.asp",
+  "doubt": "No planet named."
+ },
+ {
+  "id": "the-fury-of-darth-maul",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Maul goes after the Bartokks to recover droid starfighters",
+  "src": "https://theforce.net/books/reviews/ep1adventures-3.asp",
+  "doubt": "The hideout planet is unnamed."
+ },
+ {
+  "id": "episode-i-anakin-skywalker",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Anakin's day in Mos Espa",
+    "src": "https://geeksofdoom.com/2011/12/21/comic-review-star-wars-episode-i-adventures"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Anakin's day in Mos Espa before he meets Qui-Gon and Padmé",
+  "src": "https://geeksofdoom.com/2011/12/21/comic-review-star-wars-episode-i-adventures",
+  "doubt": "Short review; errands and Sebulba not confirmed."
+ },
+ {
+  "id": "episode-i-queen-amidala",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Mos Espa podracer garage and a moisture farm",
+    "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-episode-i-queen-amidala"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Just before the podrace, a flying creature steals a part from Anakin's racer, and Padmé goes with Jar Jar on the chase, hoping to keep slavers from seizing him.",
+  "why": "Jar Jar is fleeing a flying creature that stole a podracer part, not slavers; Padme follows to keep slavers from taking him",
+  "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-episode-i-queen-amidala",
+  "doubt": ""
+ }
+]

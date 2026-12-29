@@ -1,0 +1,87 @@
+[
+ {
+  "id": "traitor",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Vergere breaks Jacen; chase through ruins",
+    "src": "https://www.theforce.net/books/reviews/r_traitor.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vergere tortures Jacen as Coruscant is remade",
+  "src": "https://www.theforce.net/books/reviews/r_traitor.asp",
+  "doubt": ""
+ },
+ {
+  "id": "destiny-s-way",
+  "worlds": [
+   {
+    "n": "Mon Calamari",
+    "detail": "seat of government, Chief of State vote",
+    "src": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Destiny%27s_Way"
+   },
+   {
+    "n": "Ebaq 9",
+    "detail": "final battle on the moon",
+    "src": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Destiny%27s_Way"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Nom Anor among the Yuuzhan Vong (Yuuzhan'tar)",
+    "src": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Destiny%27s_Way"
+   },
+   {
+    "n": "Obroa-skai",
+    "detail": "battle against a worldship",
+    "src": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Destiny%27s_Way"
+   },
+   {
+    "n": "Fondor",
+    "detail": "Luke persuades Bel Iblis",
+    "src": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Destiny%27s_Way"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "New government, trap battle at Ebaq 9",
+  "src": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Destiny%27s_Way",
+  "doubt": ""
+ },
+ {
+  "id": "force-heretic-i-remnant",
+  "worlds": [
+   {
+    "n": "Galantos",
+    "detail": "Han, Leia and Jaina's mission",
+    "src": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+   },
+   {
+    "n": "Bastion",
+    "detail": "Luke's party visits the Imperial capital",
+    "src": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+   },
+   {
+    "n": "Borosk",
+    "detail": "Pellaeon fights the Vong",
+    "src": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Nom Anor joins the Shamed Ones (Yuuzhan'tar)",
+    "src": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+   },
+   {
+    "n": "Barab I",
+    "detail": "Saba finds it destroyed",
+    "src": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Search for Zonama Sekot; Remnant joins Alliance",
+  "src": "https://starwars.archivum.wiki/article/The_New_Jedi_Order:_Force_Heretic_I:_Remnant",
+  "doubt": ""
+ }
+]

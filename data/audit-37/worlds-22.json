@@ -1,0 +1,385 @@
+[
+ {
+  "id": "x-wing-rogue-squadron-requiem-for-a-rogu",
+  "worlds": [
+   {
+    "n": "Malrev IV",
+    "detail": "ancient Sith temple, search for lost cruiser",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_x-wing_rogue_squadron:_requiem_for_a_rogue"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rogues seek a missing Bothan cruiser; a Sith temple's dark energies drive events beyond the Imperial TIE attack. Given text broadly supported.",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_x-wing_rogue_squadron:_requiem_for_a_rogue",
+  "doubt": "Page says the cruiser is 'missing' and ties the evil to a temple, not to the ship. Malrev IV is taken from the page's link target."
+ },
+ {
+  "id": "x-wing-rogue-squadron-the-making-of-baro",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dark Horse: Fel, downed over Brentaal, tells interrogators of corruption and deceit leading to defection.",
+  "src": "https://www.darkhorse.com/comics/96-858/star-wars-x-wing-rogue-squadron-25-the-making-of-baron-fel/",
+  "doubt": ""
+ },
+ {
+  "id": "x-wing-rogue-squadron-family-ties",
+  "worlds": [
+   {
+    "n": "Corellia",
+    "detail": "search for Syal Fel, kidnapped child rescue",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars:_X-Wing_Rogue_Squadron:_Family_Ties"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Squadron has mixed feelings about Fel joining; mission to Corellia.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_xwing26.asp",
+  "doubt": ""
+ },
+ {
+  "id": "x-wing-rogue-squadron-masquerade",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dark Horse TPB: Pestage wants to defect offering Coruscant; Isard anticipates.",
+  "src": "https://www.darkhorse.com/books/49-456/star-wars-x-wing-rogue-squadron-masquerade-tpb/",
+  "doubt": "No page tied scene locations to this arc."
+ },
+ {
+  "id": "x-wing-rogue-squadron-mandatory-retireme",
+  "worlds": [
+   {
+    "n": "Ciutric",
+    "detail": "Pestage flees there; Rogues sent to retrieve him",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars:_X-Wing_Rogue_Squadron:_Mandatory_Retirement"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dark Horse TPB: Pestage captured, Rogues sent to rescue him, Isard pursues with Star Destroyers.",
+  "src": "https://www.darkhorse.com/books/49-533/star-wars-x-wing-rogue-squadron-mandatory-retirement-tpb/",
+  "doubt": "Page calls it the Ciutric Hegemony."
+ },
+ {
+  "id": "x-wing-rogue-leader",
+  "worlds": [
+   {
+    "n": "Endor",
+    "detail": "post-battle cleanup on the moon",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_rogueleader1.asp"
+   },
+   {
+    "n": "Corellia",
+    "detail": "Imperial attack in Coronet",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_rogueleader1.asp"
+   },
+   {
+    "n": "Tralus",
+    "detail": "Ten Numb held and tortured",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_X-wing_%E2%80%93_Rogue_Squadron"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Week after Endor, Luke sends pilots to Corellia; attacked in a Coronet cantina.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_rogueleader1.asp",
+  "doubt": ""
+ },
+ {
+  "id": "x-wing-rogue-squadron-comic",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Series follows Rogue Squadron defending the New Republic against Imperial remnants.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_X-wing_%E2%80%93_Rogue_Squadron",
+  "doubt": ""
+ },
+ {
+  "id": "x-wing-the-krytos-trap",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "occupation, plague, Tycho's trial, Corran's prison",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_X-wing_(book_series)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Krytos virus on Coruscant, Tycho tried, traitor exposed.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_X-wing_(book_series)",
+  "doubt": ""
+ },
+ {
+  "id": "x-wing-solo-command",
+  "worlds": [
+   {
+    "n": "Saffalore",
+    "detail": "Wraiths destroy Binring Biomedical facility",
+    "src": "https://mynockmanor.com/legendary-adventures-x-wing-solo-command"
+   },
+   {
+    "n": "Selaggis",
+    "detail": "assault on Zsinj's Iron Fist",
+    "src": "https://mynockmanor.com/legendary-adventures-x-wing-solo-command"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Han Solo's task force and Wraiths hunt Zsinj through a trap.",
+  "src": "https://mynockmanor.com/legendary-adventures-x-wing-solo-command",
+  "doubt": "Page also spells it Staffalore."
+ },
+ {
+  "id": "x-wing-mercy-kill",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Wraiths investigate General Thaal over a suspected plot; no worlds named on Wikipedia, Kirkus or scifi4me.",
+  "src": "https://kirkusreviews.com/book-reviews/aaron-allston/mercy-kill-allston/print",
+  "doubt": ""
+ },
+ {
+  "id": "ylesia",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "PRH: Kyp wants a fast strike on Ylesia; Jacen proposes raid to capture leaders incl. Thrackan.",
+  "src": "https://www.penguinrandomhouse.com/books/191481/ylesia-star-wars-legends-by-walter-jon-williams/",
+  "doubt": ""
+ },
+ {
+  "id": "heirs-of-the-force",
+  "worlds": [
+   {
+    "n": "Yavin 4",
+    "detail": "Jedi academy, TIE wreck found, Qorl attacks",
+    "src": "https://reactormag.com/fast-times-at-jedi-high-star-wars-young-jedi-knights-heirs-of-the-force/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Students find an old TIE wreck on Yavin 4; its pilot Qorl attacks.",
+  "src": "https://reactormag.com/fast-times-at-jedi-high-star-wars-young-jedi-knights-heirs-of-the-force/",
+  "doubt": "Review covers only part of the book."
+ },
+ {
+  "id": "the-lost-ones",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "undercity, palace banquet, orbital satellite",
+    "src": "https://reactormag.com/how-to-make-sith-and-infuriate-solos-star-wars-young-jedi-knights-the-lost-ones/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Zekk on Coruscant ends up recruiting for the Second Imperium.",
+  "src": "https://reactormag.com/how-to-make-sith-and-infuriate-solos-star-wars-young-jedi-knights-the-lost-ones/",
+  "doubt": "Synopsis reveals Zekk turning dark, which may be late-book; page does not settle it."
+ },
+ {
+  "id": "lightsabers",
+  "worlds": [
+   {
+    "n": "Yavin 4",
+    "detail": "students build lightsabers and train",
+    "src": "https://reactormag.com/tenel-ka-warrior-princess-star-wars-young-jedi-knights-lightsabers/"
+   },
+   {
+    "n": "Hapes",
+    "detail": "Tenel Ka treated; plot against Ta'a Chume",
+    "src": "https://reactormag.com/tenel-ka-warrior-princess-star-wars-young-jedi-knights-lightsabers/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Students build lightsabers; Tenel Ka's rushed build costs her an arm.",
+  "src": "https://reactormag.com/tenel-ka-warrior-princess-star-wars-young-jedi-knights-lightsabers/",
+  "doubt": ""
+ },
+ {
+  "id": "darkest-knight",
+  "worlds": [
+   {
+    "n": "Kashyyyk",
+    "detail": "Sirra's rite of passage; Zekk raids computer factory",
+    "src": "https://reactormag.com/feed-me-lowie-feed-me-now-star-wars-young-jedi-knights-darkest-knight/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rite on Kashyyyk and Zekk's raid there.",
+  "src": "https://reactormag.com/feed-me-lowie-feed-me-now-star-wars-young-jedi-knights-darkest-knight/",
+  "doubt": "Review does not name Thikkiiana; Wikipedia series page does."
+ },
+ {
+  "id": "jedi-under-siege",
+  "worlds": [
+   {
+    "n": "Yavin 4",
+    "detail": "Shadow Academy assault on the Jedi academy",
+    "src": "https://reactormag.com/we-will-get-fooled-again-by-the-emperor-star-wars-young-jedi-knights-jedi-under-siege/"
+   },
+   {
+    "n": "Shadow Academy",
+    "detail": "Brakiss's station, destroyed",
+    "src": "https://reactormag.com/we-will-get-fooled-again-by-the-emperor-star-wars-young-jedi-knights-jedi-under-siege/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dark Jedi attack Luke's academy; Tamith Kai, Zekk.",
+  "src": "https://reactormag.com/we-will-get-fooled-again-by-the-emperor-star-wars-young-jedi-knights-jedi-under-siege/",
+  "doubt": ""
+ },
+ {
+  "id": "shards-of-alderaan",
+  "worlds": [
+   {
+    "n": "Alderaan",
+    "detail": "the planet's remains, gift search",
+    "src": "https://en.wikipedia.org/wiki/Young_Jedi_Knights"
+   }
+  ],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Only a series page naming the location.",
+  "src": "https://en.wikipedia.org/wiki/Young_Jedi_Knights",
+  "doubt": "Series page does not attribute the location by book title; matched by the Alderaan arc and the synopsis."
+ },
+ {
+  "id": "diversity-alliance",
+  "worlds": [
+   {
+    "n": "Kuar",
+    "detail": "search for Bornan Thul, droid and arachnid attack",
+    "src": "https://reactormag.com/space-arachnophobia-star-wars-young-jedi-knights-diversity-alliance/"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Jacen, Jaina and friends search the empty world Kuar for Raynar's missing father, Bornan Thul, and are attacked by combat arachnids and assassin droids.",
+  "why": "Bornan Thul is missing, not kidnapped (the later book's review says so too); the one kidnapped here is Tyko Thul.",
+  "src": "https://reactormag.com/space-arachnophobia-star-wars-young-jedi-knights-diversity-alliance/",
+  "doubt": "Review does not cover Raaba serving the Alliance in detail."
+ },
+ {
+  "id": "delusions-of-grandeur",
+  "worlds": [
+   {
+    "n": "Mechis III",
+    "detail": "Thul business; Tyko's ruse, Dengar attacks",
+    "src": "https://reactormag.com/is-anyone-excited-to-see-dengar-star-wars-young-jedi-knights-delusions-of-grandeur/"
+   },
+   {
+    "n": "Kashyyyk",
+    "detail": "Lowie and Raaba return",
+    "src": "https://reactormag.com/is-anyone-excited-to-see-dengar-star-wars-young-jedi-knights-delusions-of-grandeur/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Zekk now works for Bornan Thul; friends keep looking.",
+  "src": "https://reactormag.com/is-anyone-excited-to-see-dengar-star-wars-young-jedi-knights-delusions-of-grandeur/",
+  "doubt": "Kashyyyk is where the review places Raaba's return; minor."
+ },
+ {
+  "id": "jedi-bounty",
+  "worlds": [
+   {
+    "n": "Ryloth",
+    "detail": "Diversity Alliance headquarters; rescue of Lowie",
+    "src": "https://youtini.com/media/young-jedi-knights-10-jedi-bounty"
+   },
+   {
+    "n": "Yavin 4",
+    "detail": "friends at the academy learn of the danger",
+    "src": "https://youtini.com/media/young-jedi-knights-10-jedi-bounty"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Lowie goes to Ryloth; friends must rescue him.",
+  "src": "https://youtini.com/media/young-jedi-knights-10-jedi-bounty",
+  "doubt": "Page does not mention spice mines."
+ },
+ {
+  "id": "the-emperor-s-plague",
+  "worlds": [
+   {
+    "n": "Emperor's plague storehouse asteroid",
+    "detail": "unnamed asteroid; facility destroyed",
+    "src": "https://reactormag.com/life-as-a-plague-storehouse-star-wars-young-jedi-knights-the-emperors-plague/"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Senate deals with the Diversity Alliance",
+    "src": "https://reactormag.com/life-as-a-plague-storehouse-star-wars-young-jedi-knights-the-emperors-plague/"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Jacen, Jaina and their friends follow Zekk's tracking beacon to Bornan Thul's ship, while others also want the location of the Emperor's hidden plague storehouse.",
+  "why": "Synopsis gives away the rescue and Thul's fatal infection; review says Bornan dies.",
+  "src": "https://reactormag.com/life-as-a-plague-storehouse-star-wars-young-jedi-knights-the-emperors-plague/",
+  "doubt": "Asteroid is unnamed."
+ },
+ {
+  "id": "return-to-ord-mantell",
+  "worlds": [
+   {
+    "n": "Ord Mantell",
+    "detail": "starship race",
+    "src": "https://en.wikipedia.org/wiki/Young_Jedi_Knights"
+   }
+  ],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Series page places a race on Ord Mantell.",
+  "src": "https://en.wikipedia.org/wiki/Young_Jedi_Knights",
+  "doubt": ""
+ },
+ {
+  "id": "trouble-on-cloud-city",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": "Series page names Cloud City as the destination but no page opened names Bespin; reactor review could not be fetched."
+ },
+ {
+  "id": "crisis-at-crystal-reef",
+  "worlds": [
+   {
+    "n": "Kessel",
+    "detail": "Czethros moves on the spice mines",
+    "src": "https://reactormag.com/looking-for-spice-in-all-the-wrong-places-star-wars-young-jedi-knights-crisis-at-crystal-reef/"
+   },
+   {
+    "n": "Mon Calamari",
+    "detail": "spice cache under ice cap; Crystal Reef resort",
+    "src": "https://reactormag.com/looking-for-spice-in-all-the-wrong-places-star-wars-young-jedi-knights-crisis-at-crystal-reef/"
+   },
+   {
+    "n": "Yavin 4",
+    "detail": "return and honours",
+    "src": "https://reactormag.com/looking-for-spice-in-all-the-wrong-places-star-wars-young-jedi-knights-crisis-at-crystal-reef/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Czethros targets Kessel spice; Anja's addiction.",
+  "src": "https://reactormag.com/looking-for-spice-in-all-the-wrong-places-star-wars-young-jedi-knights-crisis-at-crystal-reef/",
+  "doubt": ""
+ },
+ {
+  "id": "zam-wesell-one-shot",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dark Horse: Jango and Zam seek to destroy an artifact; Zam plans to sell it; hunters after them.",
+  "src": "https://www.darkhorse.com/books/11-342/star-wars-zam-wesell-gn/",
+  "doubt": ""
+ }
+]

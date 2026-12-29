@@ -1,0 +1,416 @@
+[
+ {
+  "id": "c-the-acolyte-the-crystal-crown",
+  "worlds": [
+   {
+    "n": "Siline",
+    "detail": "Crowning Convocation challenges",
+    "src": "https://youtini.com/article/the-acolyte-the-crystal-crown-review"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jecki and Yord arrive on Siline for the Crowning Convocation and must compete; publisher says ritual turns deadly",
+  "src": "https://youtini.com/article/the-acolyte-the-crystal-crown-review",
+  "doubt": "'who don't get along' not stated by the pages read"
+ },
+ {
+  "id": "c-the-acolyte-kelnacca",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dying Yarzion Vell recalls training under Kelnacca; Padawan Ordea wonders who will train her",
+  "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-acolyte-kelnacca-one-shot-comic-review/",
+  "doubt": "review names no planets"
+ },
+ {
+  "id": "c-the-bad-batch-rogue-agents",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Clone Force 99 seeks a missing Separatist scientist; others hunt him too; Aurra Sing appears (#3 review)",
+  "src": "https://www.darkhorse.com/comics/3017-522/star-wars-hyperspace-stories-the-bad-batch-rogue-agents-1/",
+  "doubt": "no planet named on the pages read"
+ },
+ {
+  "id": "c-the-battle-of-jakku",
+  "worlds": [
+   {
+    "n": "Jakku",
+    "detail": "the Empire's last stand",
+    "src": "https://marvel.com/articles/comics/the-final-battle-of-the-galactic-civil-war-three-new-star-wars-comic-series"
+   },
+   {
+    "n": "Chandrila",
+    "detail": "Leia receives a distress call",
+    "src": "https://laughingplace.com/w/disney-entertainment/star-wars-battle-jakku-republic-under-siege-1-comic-review"
+   },
+   {
+    "n": "Lehanis",
+    "detail": "Luke and Rynn hunt an artifact",
+    "src": "https://laughingplace.com/w/disney-entertainment/star-wars-battle-jakku-republic-under-siege-1-comic-review"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "action in Insurgency Rising #2",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-battle-jakku-insurgency-rising-2-comic-review/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Scattered Empire makes last stand on Jakku after Rebels find its secret base",
+  "src": "https://marvel.com/articles/comics/the-final-battle-of-the-galactic-civil-war-three-new-star-wars-comic-series",
+  "doubt": "'dead Emperor's contingency plans' not mentioned on the pages read"
+ },
+ {
+  "id": "c-the-clone-wars-stories-of-light-and-dark",
+  "worlds": [
+   {
+    "n": "Naboo",
+    "detail": "Cad Bane's story (includes 'Crisis on Naboo')",
+    "src": "https://starwars.com/news/star-wars-the-clone-wars-stories-of-light-and-dark-authors-reveal-their-chapters"
+   },
+   {
+    "n": "Umbara",
+    "detail": "'The Shadow of Umbara'",
+    "src": "https://starwars.com/news/star-wars-the-clone-wars-stories-of-light-and-dark-authors-reveal-their-chapters"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Eleven stories, mostly retelling episodes, including Dooku's capture, Bane, Umbara",
+  "src": "https://starwars.com/news/star-wars-the-clone-wars-stories-of-light-and-dark-authors-reveal-their-chapters",
+  "doubt": "page is a chapter list; 'Yoda' and 'lost loves' not confirmed; the two worlds rest partly on episode titles"
+ },
+ {
+  "id": "c-the-fall-of-kylo-ren",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Kylo as Supreme Leader gives in to rage while Hux and Pryde fight over power",
+  "src": "https://youtini.com/article/comic-review-the-fall-of-kylo-ren-1",
+  "doubt": "reviews of #1, #5 and the series name no world for this series' own action"
+ },
+ {
+  "id": "c-thr-comic",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Keeve is knighted in #1 at Starlight's dedication and serves there; Nihil and Drengir threaten",
+  "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsTheHighRepublic2021",
+  "doubt": "she is a Padawan only at the start; knighted in issue #1"
+ },
+ {
+  "id": "c-hr-out-of-the-shadows",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Syl arrives to warn the Republic; much of the plot",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsOutOfTheShadows"
+   },
+   {
+    "n": "Haileap",
+    "detail": "Syl leaves her copilot there",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsOutOfTheShadows"
+   },
+   {
+    "n": "Gravity's Heart",
+    "detail": "station where the gravity well projector is developed",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsOutOfTheShadows"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Syl loses ship to Nihil, goes to Coruscant; Vernestra and Imri involved",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsOutOfTheShadows",
+  "doubt": ""
+ },
+ {
+  "id": "c-tempest-runner",
+  "worlds": [
+   {
+    "n": "Starlight Beacon",
+    "detail": "security head Gar Tarfin talks with Lourna",
+    "src": "https://youtini.com/article/the-high-republic-tempest-runner-review"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Lourna Dee's life told through conversations and flashbacks; prison ship Restitution",
+  "src": "https://youtini.com/article/the-high-republic-tempest-runner-review",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-trail-of-shadows",
+  "worlds": [
+   {
+    "n": "Starlight Beacon",
+    "detail": "Emerick and Sian board the doomed station (#5)",
+    "src": "https://www.laughingplace.com/w/articles/2022/02/09/comic-review-a-mystery-is-partially-solved-in-star-wars-the-high-republic-trail-of-shadows-5/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Wikipedia: Emerick Caphtor and Sian Holt investigate events at the Republic Fair",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_High_Republic",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-adventures-the-monster",
+  "worlds": [
+   {
+    "n": "Loreth",
+    "detail": "gretalax attacks a village; Ty is hired; Temple Peak is there",
+    "src": "https://www.starwarsnewsnet.com/?p=113351"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ty Yorrick hired to deal with the gretalax",
+  "src": "https://www.starwarsnewsnet.com/?p=113351",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-the-battle-for-starlig",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "storybook pages carry only a generic blurb (adapts The Fallen Star); no plot",
+  "src": "https://youtini.com/book/the-high-republic-the-battle-for-starlight-280151a578",
+  "doubt": "Padawan rank of Bell Zettifar at this point not verified"
+ },
+ {
+  "id": "c-the-high-republic-eye-of-the-storm",
+  "worlds": [
+   {
+    "n": "Everon",
+    "detail": "Evereni origins of Marchion Ro (#1)",
+    "src": "https://www.starwarsnewsnet.com/?p=125367"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "History of the Evereni and Ro's brutal upbringing; rise to Eye of the Nihil",
+  "src": "https://www.starwarsnewsnet.com/?p=125367",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-mission-to-disaster",
+  "worlds": [
+   {
+    "n": "Dalna",
+    "detail": "Vernestra and Imri search for Avon",
+    "src": "https://youtini.com/article/the-high-republic-mission-to-disaster-review"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Nihil capture Avon Starros; Vernestra and Imri investigate",
+  "src": "https://youtini.com/article/the-high-republic-mission-to-disaster-review",
+  "doubt": "synopsis omits Avon Starros, the captive at the centre of the plot"
+ },
+ {
+  "id": "c-the-high-republic-starlight-stories",
+  "worlds": [
+   {
+    "n": "Starlight Beacon",
+    "detail": "setting of the five stories",
+    "src": "https://www.penguinrandomhouse.com/books/714671/star-wars-insider-the-high-republic-starlight-stories-by-written-by-titan-magazines/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "five stories by Soule, Scott and Ireland set on Starlight Beacon",
+  "src": "https://www.penguinrandomhouse.com/books/714671/star-wars-insider-the-high-republic-starlight-stories-by-written-by-titan-magazines/",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-the-edge-of-balance",
+  "worlds": [
+   {
+    "n": "Banchii",
+    "detail": "Lily Tora-Asi helps settlers; Jedi temple attacked",
+    "src": "https://youtini.com/article/comic-review-the-edge-of-balance-volume-4"
+   },
+   {
+    "n": "Ta'Klah",
+    "detail": "Jedi help evacuate after debris strikes",
+    "src": "https://www.laughingplace.com/w/articles/2021/09/07/manga-review-star-wars-high-republic-edge-of-balance-vol-1/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Lily protects settlers on Banchii; Nihil attacks",
+  "src": "https://www.laughingplace.com/w/articles/2021/09/07/manga-review-star-wars-high-republic-edge-of-balance-vol-1/",
+  "doubt": ""
+ },
+ {
+  "id": "c-battle-of-jedha",
+  "worlds": [
+   {
+    "n": "Jedha",
+    "detail": "treaty signing attacked",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_High_Republic"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Path of the Open Hand plans to attack a treaty signing on Jedha",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_High_Republic",
+  "doubt": ""
+ },
+ {
+  "id": "c-hr-quest-hidden-city",
+  "worlds": [
+   {
+    "n": "Gloam",
+    "detail": "search for the missing Pathfinders",
+    "src": "https://www.starwarsnewsnet.com/?p=136185"
+   },
+   {
+    "n": "Aubadas",
+    "detail": "Silandra and Rooper meet the Katikoot and their underground city",
+    "src": "https://www.starwarsnewsnet.com/?p=136185"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi search Gloam for a missing Pathfinder team",
+  "src": "https://www.starwarsnewsnet.com/?p=136185",
+  "doubt": "synopsis puts the hidden city beneath Gloam, but this review implies the underground city is on the sibling planet Aubadas (not stated outright); worth checking"
+ },
+ {
+  "id": "c-hr-path-of-vengeance",
+  "worlds": [
+   {
+    "n": "Jedha",
+    "detail": "first act, Battle of Jedha",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsPathOfVengeance"
+   },
+   {
+    "n": "Dalna",
+    "detail": "the Path's compound; Battle of Dalna",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsPathOfVengeance"
+   },
+   {
+    "n": "Planet X",
+    "detail": "Marda's expedition for more creatures",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsPathOfVengeance"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Marda goes to Planet X; story centres on the Path",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsPathOfVengeance",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-the-blade",
+  "worlds": [
+   {
+    "n": "Gansevor",
+    "detail": "Porter and Barash answer the plea; city of Firevale",
+    "src": "https://www.laughingplace.com/w/articles/2023/01/30/comic-review-porter-engle-and-barash-arrive-on-gansevor-in-star-wars-the-high-republic-the-blade-2/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Porter Engle and Barash, his sister-by-choice, arrive on Gansevor",
+  "src": "https://www.laughingplace.com/w/articles/2023/01/30/comic-review-porter-engle-and-barash-arrive-on-gansevor-in-star-wars-the-high-republic-the-blade-2/",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-adventures-the-quest-o",
+  "worlds": [
+   {
+    "n": "Angcord",
+    "detail": "Vim and his Padawan seek the Echo Stone",
+    "src": "https://laughingplace.com/w/?p=2049398"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Barnabas Vim and Vix Fonnick seek the Echo Stone on Angcord",
+  "src": "https://laughingplace.com/w/?p=2049398",
+  "doubt": "year: the Angcord story is a flashback more than a century before the Phase II frame, so 382 BBY is only the frame"
+ },
+ {
+  "id": "c-eye-of-darkness",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Elzar Mann works the politics",
+    "src": "https://www.slashfilm.com/1445540/star-wars-the-high-republic-the-eye-of-darkness-review"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Occlusion Zone behind the Nihil Stormwall; fight goes on after Starlight",
+  "src": "https://www.slashfilm.com/1445540/star-wars-the-high-republic-the-eye-of-darkness-review",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-tales-of-light-and-lif",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "anthology across phases: nine stories, a tenth in the Barnes & Noble edition",
+  "src": "https://spacewizardbooks.substack.com/p/swbc-tales-of-light-and-life-review",
+  "doubt": "'Ten' holds only for the B&N edition (standard has nine); 'a student's night on Reena' not confirmed"
+ },
+ {
+  "id": "c-defy-the-storm",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Avon studies at a university under an assumed name",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-high-republic-defy-storm-book-review/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vernestra, Avon and Jordanna go beyond the Stormwall",
+  "src": "https://www.penguinrandomhouse.com/books/736467/star-wars-the-high-republic-defy-the-storm-by-tessa-gratton-justina-ireland/9781368095167",
+  "doubt": "most action is in the Occlusion Zone, with no world named"
+ },
+ {
+  "id": "c-trials-of-the-jedi",
+  "worlds": [
+   {
+    "n": "Planet X",
+    "detail": "mission to return the Nameless",
+    "src": "https://www.laughingplace.com/disney-entertainment/star-wars-high-republic-trials-of-the-jedi-book-review"
+   },
+   {
+    "n": "Eriadu",
+    "detail": "Battle of Eriadu thread",
+    "src": "https://www.laughingplace.com/disney-entertainment/star-wars-high-republic-trials-of-the-jedi-book-review"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "final mission to Planet X against the Nameless and Nihil",
+  "src": "https://www.laughingplace.com/disney-entertainment/star-wars-high-republic-trials-of-the-jedi-book-review",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-into-the-light",
+  "worlds": [
+   {
+    "n": "Kashyyyk",
+    "detail": "most of the novel; blight",
+    "src": "https://dorksideoftheforce.com/review-into-the-light-takes-the-high-republic-to-kashyyyk-in-final-ya-novel"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "opening before the mission",
+    "src": "https://dorksideoftheforce.com/review-into-the-light-takes-the-high-republic-to-kashyyyk-in-final-ya-novel"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi team fights the blight, Dr. Mkampa and Drengir on Kashyyyk",
+  "src": "https://dorksideoftheforce.com/review-into-the-light-takes-the-high-republic-to-kashyyyk-in-final-ya-novel",
+  "doubt": ""
+ }
+]

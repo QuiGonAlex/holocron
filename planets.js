@@ -12,6 +12,10 @@
             the name), mapg (the poster's square, where we deliberately store
             a different one — requires a note saying why).
 
+            at: ids of the stories set there, each from a page that describes
+            the story (evidence in data/audit-37). `works` documents the
+            place; `at` places the story.
+
    atlas    the BASE LAYER — every system in the official Star Systems index
             the archive does not cover. k is always "system" and cont always
             "unknown", because the index lists systems and states no
@@ -72,7 +76,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "maze-of-deception"
+   ]
   },
   {
    "id": "aargonar",
@@ -80,15 +87,18 @@ window.SWPLACES = {
    "g": "Q-7",
    "r": "Mid Rim",
    "k": "planet",
-   "cont": "canon",
+   "cont": "both",
    "src": "https://jedipedia.net/wiki/Aargonar",
    "sec": "Perkell",
-   "note": "Separatist-aligned world known to canon only from Mina Bonteri's account of her husband's death there, killed by clone troopers while setting up a Confederate base during the Clone Wars.",
+   "note": "In canon, a Separatist-aligned world known only from Mina Bonteri's account of her husband's death there. In Legends, Anakin Skywalker is stranded here behind enemy lines in the Republic comics.",
    "works": [
     "Star Wars: The Clone Wars (mentioned)"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "republic-enemy-lines"
+   ]
   },
   {
    "id": "abafar",
@@ -169,6 +179,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "abtin",
+   "n": "Abtin",
+   "g": "N-19",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Danjar",
+   "note": "The Nihil threaten a chancellor's son here in The High Republic Adventures: Saber for Hire.",
+   "at": [
+    "c-the-high-republic-adventures-saber-for-h"
+   ]
+  },
+  {
    "id": "actlyon",
    "n": "Actlyon",
    "g": "K-19",
@@ -226,7 +250,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "betrayal"
+   ]
   },
   {
    "id": "aeten-ii",
@@ -278,6 +305,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "ahakista",
+   "n": "Ahakista",
+   "g": "K-3",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Myto",
+   "note": "A Rebel team slips into an Imperial stronghold here in Rebellion: The Ahakista Gambit.",
+   "at": [
+    "rebellion-the-ahakista-gambit"
+   ]
+  },
+  {
    "id": "ahch-to",
    "n": "Ahch-To",
    "g": "F-13",
@@ -308,7 +349,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-the-last-order"
+   ]
   },
   {
    "id": "akiva",
@@ -325,7 +369,25 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-outlaws"
+   ]
+  },
+  {
+   "id": "akuria-ii",
+   "n": "Akuria II",
+   "g": "M-5",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Oplovis",
+   "note": "An ice world of snow fortresses in the Kingdom of Ice storyline.",
+   "map": "Akuria",
+   "at": [
+    "the-keeper-s-world-the-kingdom-of-ice"
+   ]
   },
   {
    "id": "alderaan",
@@ -349,7 +411,15 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "idxok": 1,
-   "v": 1
+   "v": 1,
+   "at": [
+    "the-old-republic-deceived",
+    "threat-of-peace-blood-of-the-empire",
+    "master-of-deception",
+    "reckoning",
+    "shadow-games",
+    "shards-of-alderaan"
+   ]
   },
   {
    "id": "aldhani",
@@ -413,6 +483,20 @@ window.SWPLACES = {
     "Living Force Campaign Guide"
    ],
    "v": 1
+  },
+  {
+   "id": "aloxor",
+   "n": "Aloxor",
+   "g": "R-11",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Kontahr",
+   "note": "Eli Vanto and his party go looking for answers at its Tiquwe Spaceport in Thrawn: Treason.",
+   "at": [
+    "c-thrawn-treason"
+   ]
   },
   {
    "id": "alpinn",
@@ -508,6 +592,20 @@ window.SWPLACES = {
    "sec": "Tunka"
   },
   {
+   "id": "ambria",
+   "n": "Ambria",
+   "g": "O-10",
+   "r": "Inner Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Airon",
+   "note": "Home of Master Thon's homestead, where Nomi Sunrider comes in The Saga of Nomi Sunrider.",
+   "at": [
+    "tales-of-the-jedi-the-saga-of-nomi-sunri"
+   ]
+  },
+  {
    "id": "anantapar",
    "n": "Anantapar",
    "g": "K-18",
@@ -577,6 +675,19 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "angcord",
+   "n": "Angcord",
+   "g": "I-13",
+   "r": "Inner Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Where a Jedi and his Padawan look for the Echo Stone in The High Republic Adventures: The Quest of the Jedi.",
+   "at": [
+    "c-the-high-republic-adventures-the-quest-o"
+   ]
+  },
+  {
    "id": "anoat",
    "n": "Anoat",
    "g": "K-18",
@@ -593,6 +704,20 @@ window.SWPLACES = {
    "mapok": 1,
    "v": 1,
    "idxok": 1
+  },
+  {
+   "id": "anobis",
+   "n": "Anobis",
+   "g": "L-7",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Bright Jewel",
+   "note": "Farmers and miners are at war here in Young Jedi Knights: Return to Ord Mantell.",
+   "at": [
+    "return-to-ord-mantell"
+   ]
   },
   {
    "id": "anoth",
@@ -644,7 +769,10 @@ window.SWPLACES = {
    "mapok": 1,
    "v": 1,
    "idxok": 1,
-   "sec": "Bryx"
+   "sec": "Bryx",
+   "at": [
+    "republic-trackdown"
+   ]
   },
   {
    "id": "apatros",
@@ -692,7 +820,10 @@ window.SWPLACES = {
     "Star Wars Episode I: Racer"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "knight-errant-deluge"
+   ]
   },
   {
    "id": "arbra",
@@ -708,7 +839,10 @@ window.SWPLACES = {
     "Star Wars (1977 Marvel comics run)"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "han-solo-and-the-hollow-moon-of-khorya"
+   ]
   },
   {
    "id": "arcana",
@@ -743,6 +877,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "aricho",
+   "n": "Aricho",
+   "g": "N-18",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Danjar (Siannach)",
+   "note": "Imri Cantaros runs into scav droids here in The High Republic: A Valiant Vow.",
+   "at": [
+    "c-the-high-republic-a-valiant-vow"
+   ]
+  },
+  {
    "id": "arkania",
    "n": "Arkania",
    "g": "M-8",
@@ -774,7 +922,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-servants-of-the-empire"
+   ]
   },
   {
    "id": "arkax-sta",
@@ -788,6 +939,48 @@ window.SWPLACES = {
    "idxok": 1,
    "note": "Inner Rim space station where Jedi fought Separatist battle droids during the Clone Wars; the battle killed the parents of the Mos Eisley bartender Wuher.",
    "v": 1
+  },
+  {
+   "id": "arnot-station",
+   "n": "Arnot Station",
+   "g": "P-16",
+   "r": "Mid Rim",
+   "k": "station",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Far Xandil",
+   "note": "A station the crew flees to in Razor's Edge.",
+   "at": [
+    "razor-s-edge"
+   ]
+  },
+  {
+   "id": "arrochar",
+   "n": "Arrochar",
+   "g": "S-8",
+   "r": "Hutt Space",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "The setting of a planned royal wedding for Leia in the 2013 Star Wars series.",
+   "at": [
+    "star-wars-dark-horse-2013"
+   ]
+  },
+  {
+   "id": "artorias",
+   "n": "Artorias",
+   "g": "K-3",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Myto",
+   "note": "The royal world overrun by the Yuuzhan Vong at the start of Invasion.",
+   "at": [
+    "invasion-refugees",
+    "invasion-rescues"
+   ]
   },
   {
    "id": "artus-prime",
@@ -821,6 +1014,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "arzid",
+   "n": "Arzid",
+   "g": "T-9",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Calaron",
+   "note": "Luke and Ken are caught here in Prophets of the Dark Side.",
+   "at": [
+    "prophets-of-the-dark-side"
+   ]
+  },
+  {
    "id": "at-attin",
    "n": "At Attin",
    "g": "N-6",
@@ -836,6 +1043,20 @@ window.SWPLACES = {
    "mapok": 1,
    "v": 1,
    "idxok": 1
+  },
+  {
+   "id": "atoa",
+   "n": "Atoa",
+   "g": "P-10",
+   "r": "Expansion Region",
+   "k": "system",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Ghost Nebula",
+   "note": "The system Vader and Captain Shale search in Darth Vader and the Lost Command.",
+   "at": [
+    "darth-vader-and-the-lost-command"
+   ]
   },
   {
    "id": "atollon",
@@ -865,6 +1086,33 @@ window.SWPLACES = {
    "sec": "Atravis",
    "note": "Outer Rim world of the Western Reaches, in the sector that shares its name; known only from galactic maps.",
    "v": 1
+  },
+  {
+   "id": "atzerri",
+   "n": "Atzerri",
+   "g": "M-13",
+   "r": "Inner Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Jango Fett takes on its defenses in Blood Ties: A Tale of Jango and Boba Fett.",
+   "at": [
+    "blood-ties-a-tale-of-jango-and-boba-fett"
+   ]
+  },
+  {
+   "id": "aubadas",
+   "n": "Aubadas",
+   "g": "I-19",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Tunka",
+   "note": "Home of the Katikoot and twin of Gloam, visited by Silandra Sho and Rooper Nitani in Quest for the Hidden City.",
+   "at": [
+    "c-hr-quest-hidden-city"
+   ]
   },
   {
    "id": "aynaboni",
@@ -976,6 +1224,35 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "banas",
+   "n": "Banas",
+   "g": "O-17",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Sanbra",
+   "note": "Luke and Leia slip past Imperial forces here in the second issue of Hyperspace Stories.",
+   "at": [
+    "c-hyperspace-stories"
+   ]
+  },
+  {
+   "id": "banchii",
+   "n": "Banchii",
+   "g": "K-19",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Jjannex",
+   "note": "A settlers' world where Lily Tora-Asi serves at the Jedi temple in The Edge of Balance.",
+   "at": [
+    "c-the-high-republic-the-edge-of-balance",
+    "c-the-high-republic-the-edge-of-balance--2"
+   ]
+  },
+  {
    "id": "bandomeer",
    "n": "Bandomeer",
    "g": "O-6",
@@ -989,7 +1266,11 @@ window.SWPLACES = {
     "Jedi Apprentice: The Rising Force"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-dark-rival",
+    "dark-times-blue-harvest"
+   ]
   },
   {
    "id": "banfoden-prime",
@@ -1004,6 +1285,21 @@ window.SWPLACES = {
    "idxok": 1,
    "note": "Terrestrial Expansion Region world where an uprising was put down by the Jedi Padawan Rooper Nitani during the High Republic Era.",
    "v": 1
+  },
+  {
+   "id": "bannistar-station",
+   "n": "Bannistar Station",
+   "g": "O-15",
+   "r": "Mid Rim",
+   "k": "station",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Hevvrol",
+   "note": "An Imperial fuel depot raided by Rebels in Rebellion: Small Victories, and a concert stop in Shadow Games.",
+   "at": [
+    "shadow-games",
+    "rebellion-small-victories"
+   ]
   },
   {
    "id": "bar-leth",
@@ -1023,6 +1319,35 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "barab-i",
+   "n": "Barab I",
+   "g": "U-12",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Albanin",
+   "note": "Homeworld of Saba Sebatyne, revisited in Force Heretic: Remnant.",
+   "map": "Barab",
+   "at": [
+    "force-heretic-i-remnant"
+   ]
+  },
+  {
+   "id": "baramorra",
+   "n": "Baramorra",
+   "g": "J-4",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Carrion",
+   "note": "Kir Kanos works his way into a crime syndicate here as Kenix Kil.",
+   "at": [
+    "the-bounty-hunters-kenix-kil"
+   ]
+  },
+  {
    "id": "bardotta",
    "n": "Bardotta",
    "g": "K-13",
@@ -1039,6 +1364,34 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "barlok",
+   "n": "Barlok",
+   "g": "L-8",
+   "r": "Inner Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Marcol",
+   "note": "The Jedi step into trade talks here at the start of Outbound Flight.",
+   "at": [
+    "outbound-flight"
+   ]
+  },
+  {
+   "id": "basteel",
+   "n": "Basteel",
+   "g": "P-3",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Corva",
+   "note": "The first stop on Leia's decoy mission in Moving Target.",
+   "at": [
+    "c-moving-target"
+   ]
+  },
+  {
    "id": "bastion",
    "n": "Bastion",
    "g": "K-3",
@@ -1053,7 +1406,15 @@ window.SWPLACES = {
     "Vision of the Future"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "force-heretic-i-remnant",
+    "x-wing-mercy-kill",
+    "legacy-broken",
+    "legacy-allies",
+    "legacy-ready-to-die",
+    "legacy-loyalties"
+   ]
   },
   {
    "id": "batuu",
@@ -1073,7 +1434,28 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-eyes-like-stars",
+    "c-tales-galaxys-edge",
+    "c-pirate-s-price",
+    "c-myths-fables",
+    "c-dark-legends"
+   ]
+  },
+  {
+   "id": "batuv",
+   "n": "Batuv",
+   "g": "P-12",
+   "r": "Expansion Region",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Askarian",
+   "note": "Where Kristiss first brings her offer to Lando in Double or Nothing.",
+   "at": [
+    "c-lando-double-or-nothing"
+   ]
   },
   {
    "id": "begamor",
@@ -1090,6 +1472,34 @@ window.SWPLACES = {
    ],
    "v": 1,
    "idxok": 1
+  },
+  {
+   "id": "begeren",
+   "n": "Begeren",
+   "g": "R-4",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Esstran (Sith Worlds)",
+   "note": "A world invaded by the Sith Empire in the web comics that lead into The Old Republic.",
+   "at": [
+    "threat-of-peace-blood-of-the-empire"
+   ]
+  },
+  {
+   "id": "belasco",
+   "n": "Belasco",
+   "g": "O-11",
+   "r": "Expansion Region",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Belasco",
+   "note": "Its waterways carry a mysterious outbreak in Jedi Apprentice: The Dangerous Rescue.",
+   "at": [
+    "the-dangerous-rescue"
+   ]
   },
   {
    "id": "belderone",
@@ -1122,7 +1532,10 @@ window.SWPLACES = {
     "Vector Prime"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "dark-tide-i-onslaught"
+   ]
   },
   {
    "id": "belladoon",
@@ -1232,7 +1645,13 @@ window.SWPLACES = {
     "Empire at War: Forces of Corruption"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "zorba-the-hutt-s-revenge",
+    "trouble-on-cloud-city",
+    "the-unseen-queen",
+    "c-from-a-certain-point-of-view-the-empire-"
+   ]
   },
   {
    "id": "bestine-iv",
@@ -1276,7 +1695,24 @@ window.SWPLACES = {
     "The Last Command"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "agents-of-chaos-i-hero-s-trial"
+   ]
+  },
+  {
+   "id": "bimmiel",
+   "n": "Bimmiel",
+   "g": "N-4",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Kanz",
+   "note": "Corran Horn and Ganner Rhysode go after missing students here in Dark Tide: Onslaught.",
+   "at": [
+    "dark-tide-i-onslaught"
+   ]
   },
   {
    "id": "bimmisaari",
@@ -1335,7 +1771,11 @@ window.SWPLACES = {
    "works": [
     "Star Wars: Dawn of the Jedi"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "force-storm",
+    "prisoner-of-bogan"
+   ]
   },
   {
    "id": "bogano",
@@ -1403,7 +1843,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "star-wars-missions"
+   ]
   },
   {
    "id": "borgo-prime",
@@ -1437,7 +1880,24 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "enemy-lines-i-rebel-dream"
+   ]
+  },
+  {
+   "id": "borosk",
+   "n": "Borosk",
+   "g": "K-5",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Prefsbelt",
+   "note": "Pellaeon's fleet meets the Yuuzhan Vong here in Force Heretic: Remnant.",
+   "at": [
+    "force-heretic-i-remnant"
+   ]
   },
   {
    "id": "botajef",
@@ -1560,6 +2020,33 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "brink-station",
+   "n": "Brink Station",
+   "g": "O-3",
+   "r": "Wild Space",
+   "k": "station",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "A Wild Space station with a cantina, the Red Ronto, in Crucible.",
+   "at": [
+    "crucible"
+   ]
+  },
+  {
+   "id": "bursant",
+   "n": "Bursant",
+   "g": "Q-9",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Taldot",
+   "note": "Yoda and Mace Windu face Count Dooku here in Hyperspace Stories.",
+   "at": [
+    "c-hyperspace-stories"
+   ]
+  },
+  {
    "id": "byblos",
    "n": "Byblos",
    "g": "M-12",
@@ -1606,7 +2093,10 @@ window.SWPLACES = {
     "Coruscant and the Core Worlds",
     "The Essential Atlas"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "legacy-allies"
+   ]
   },
   {
    "id": "cabarria",
@@ -1685,7 +2175,10 @@ window.SWPLACES = {
     "The Last Jedi"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-outlaws"
+   ]
   },
   {
    "id": "caraad",
@@ -1745,7 +2238,40 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "empire-to-the-last-man"
+   ]
+  },
+  {
+   "id": "carnelion-iv",
+   "n": "Carnelion IV",
+   "g": "J-5",
+   "r": "Wild Space",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Obi-Wan and Anakin are stranded in its local war in their 2016 miniseries.",
+   "map": "Carnelion",
+   "at": [
+    "c-obi-wan-anakin-comic"
+   ]
+  },
+  {
+   "id": "carreras-minor",
+   "n": "Carreras Minor",
+   "g": "L-19",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Atravis",
+   "note": "Ania Solo runs a junkyard on its moon in the second Legacy series.",
+   "map": "Carreras",
+   "at": [
+    "legacy-vol-2-prisoner-of-the-floating-wo",
+    "legacy-vol-2-wanted-ania-solo"
+   ]
   },
   {
    "id": "cassander",
@@ -1797,6 +2323,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "cataalda",
+   "n": "Cataalda",
+   "g": "R-15",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Onatos",
+   "note": "Site of an old Rebel outpost in Princess Leia and the Royal Ransom.",
+   "at": [
+    "princess-leia-and-the-royal-ransom"
+   ]
+  },
+  {
    "id": "cathar",
    "n": "Cathar",
    "g": "N-6",
@@ -1830,7 +2370,11 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-force-unleashed-ii-game",
+    "c-brotherhood"
+   ]
   },
   {
    "id": "celanon",
@@ -1886,7 +2430,10 @@ window.SWPLACES = {
     "The Corellian Trilogy",
     "Fury"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "betrayal"
+   ]
   },
   {
    "id": "cerberon",
@@ -1954,6 +2501,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "cerosha",
+   "n": "Cerosha",
+   "g": "R-7",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Jospro",
+   "note": "The setting of the Qui-Gon Jinn volume of Hyperspace Stories.",
+   "at": [
+    "c-hyperspace-stories-qui-gon-jinn"
+   ]
+  },
+  {
    "id": "chaaktil",
    "n": "Chaaktil",
    "g": "N-14",
@@ -1964,6 +2525,20 @@ window.SWPLACES = {
    "note": "Desert world; Bazine Netal trained at its combat academy",
    "idxok": 1,
    "v": 1
+  },
+  {
+   "id": "chad",
+   "n": "Chad",
+   "g": "R-7",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Jospro",
+   "note": "Han and Leia ride out a hurricane here in Queen of the Empire.",
+   "at": [
+    "queen-of-the-empire"
+   ]
   },
   {
    "id": "chadawa",
@@ -2030,7 +2605,12 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-edge-of-the-abyss",
+    "c-the-battle-of-jakku",
+    "c-star-wars-2025"
+   ]
   },
   {
    "id": "chardaan",
@@ -2046,6 +2626,20 @@ window.SWPLACES = {
     "Edge of the Empire / Age of Rebellion / Force and Destiny"
    ],
    "v": 1
+  },
+  {
+   "id": "chashima",
+   "n": "Chashima",
+   "g": "S-6",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Auril",
+   "note": "A Wraith Squadron theft goes wrong here in X-Wing: Mercy Kill.",
+   "at": [
+    "x-wing-mercy-kill"
+   ]
   },
   {
    "id": "chazwa",
@@ -2064,12 +2658,26 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "chelloa",
+   "n": "Chelloa",
+   "g": "M-17",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Grumani",
+   "note": "Kerra Holt is stranded among its oppressed miners in Knight Errant: Aflame.",
+   "at": [
+    "knight-errant-aflame"
+   ]
+  },
+  {
    "id": "christophsis",
    "n": "Christophsis",
    "g": "Q-16",
    "r": "Outer Rim",
    "k": "planet",
-   "cont": "canon",
+   "cont": "both",
    "src": "https://jedipedia.net/wiki/Christophsis",
    "sec": "Savareen",
    "note": "Crystalline world; opening battle of the Clone Wars film and series.",
@@ -2079,7 +2687,38 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-clone-wars-novelization",
+    "shadow-games",
+    "c-clone-wars-film"
+   ]
+  },
+  {
+   "id": "cilpar",
+   "n": "Cilpar",
+   "g": "L-13",
+   "r": "Colonies",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Home of a troubled resistance cell in X-Wing Rogue Squadron: The Rebel Opposition.",
+   "at": [
+    "x-wing-rogue-squadron-the-rebel-oppositi"
+   ]
+  },
+  {
+   "id": "cioran",
+   "n": "Cioran",
+   "g": "L-12",
+   "r": "Core Worlds",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Han Solo comes here to extract the spy Scarlet Hark in Honor Among Thieves.",
+   "at": [
+    "honor-among-thieves"
+   ]
   },
   {
    "id": "ciutric-iv",
@@ -2097,7 +2736,11 @@ window.SWPLACES = {
    "sec": "Ciutric",
    "map": "Ciutric",
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "x-wing-rogue-squadron-masquerade",
+    "x-wing-rogue-squadron-mandatory-retireme"
+   ]
   },
   {
    "id": "clak-dor",
@@ -2139,6 +2782,20 @@ window.SWPLACES = {
    "idxok": 1,
    "note": "Mid Rim world Codia I, first planet of the Codia system around the Codian dwarf star, circled by two moons; Qui-Gon Jinn and Obi-Wan Kenobi answered a distress call on its second moon in 32 BBY.",
    "v": 1
+  },
+  {
+   "id": "cog-hive-seven",
+   "n": "Cog Hive Seven",
+   "g": "S-8",
+   "r": "Outer Rim",
+   "k": "station",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Tharin",
+   "note": "The space prison that Darth Maul enters in Lockdown.",
+   "at": [
+    "maul-lockdown"
+   ]
   },
   {
    "id": "colla-iv",
@@ -2256,7 +2913,18 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "x-wing-rogue-leader",
+    "x-wing-rogue-squadron-family-ties",
+    "i-jedi",
+    "bloodlines",
+    "tempest",
+    "c-the-high-republic-adventures-crash-and-b",
+    "c-most-wanted",
+    "c-crimson-climb",
+    "c-han-solo-and-chewbacca"
+   ]
   },
   {
    "id": "corsin",
@@ -2336,7 +3004,125 @@ window.SWPLACES = {
     "Ylesia"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-freedon-nadd-uprising",
+    "knights-of-the-old-republic-flashpoint-i",
+    "knights-of-the-old-republic-turnabout",
+    "knights-of-the-old-republic-the-reaping",
+    "the-old-republic-deceived",
+    "threat-of-peace-blood-of-the-empire",
+    "the-old-republic-fatal-alliance",
+    "the-old-republic-annihilation",
+    "the-uncertain-path",
+    "the-captive-temple",
+    "the-deadly-hunter",
+    "the-evil-experiment",
+    "the-ties-that-bind",
+    "the-only-witness",
+    "cloak-of-deception",
+    "darth-maul-shadow-hunter",
+    "bounty-hunter-game",
+    "republic-the-hunt-for-aurra-sing",
+    "deceptions",
+    "the-master-of-disguise",
+    "the-false-peace",
+    "republic-honor-and-duty",
+    "aotc-novelization",
+    "clone-wars-wild-space",
+    "the-clone-wars-novelization",
+    "breakout-squad",
+    "guardians-of-the-chiss-key",
+    "legacy-of-the-jedi",
+    "decide-your-destiny-crisis-on-coruscant",
+    "clone-wars-no-prisoners",
+    "republic-commando-triple-zero",
+    "republic-commando-true-colors",
+    "general-grievous-comic",
+    "republic-trackdown",
+    "pursuit",
+    "republic-commando-order-66",
+    "jedi-twilight",
+    "purge-comic",
+    "republic-loyalties",
+    "dark-times-blue-harvest",
+    "underworld",
+    "death-on-naboo",
+    "master-of-deception",
+    "reckoning",
+    "street-of-shadows",
+    "patterns-of-force",
+    "empire-betrayal",
+    "star-wars-dark-horse-2013",
+    "shadows-of-the-empire-evolution",
+    "x-wing-rogue-squadron-masquerade",
+    "x-wing-the-krytos-trap",
+    "i-jedi",
+    "the-third-time-pays-for-all",
+    "union-comic",
+    "the-lost-ones",
+    "the-emperor-s-plague",
+    "edge-of-victory-ii-rebirth",
+    "star-by-star",
+    "traitor",
+    "destiny-s-way",
+    "force-heretic-i-remnant",
+    "betrayal",
+    "bloodlines",
+    "invincible",
+    "millennium-falcon",
+    "outcast",
+    "omen",
+    "abyss",
+    "backlash",
+    "conviction",
+    "ascension",
+    "apocalypse",
+    "x-wing-mercy-kill",
+    "crucible",
+    "legacy-broken",
+    "legacy-claws-of-the-dragon",
+    "legacy-war",
+    "legacy-vol-2-wanted-ania-solo",
+    "legacy-vol-2-empire-of-one",
+    "c-hr-out-of-the-shadows",
+    "c-eye-of-darkness",
+    "c-defy-the-storm",
+    "c-the-high-republic-into-the-light",
+    "c-the-high-republic-a-valiant-vow",
+    "c-the-high-republic-tears-of-the-nameless",
+    "c-the-high-republic-adventures-saber-for-h",
+    "c-the-high-republic-adventures-echoes-of-f",
+    "c-acolyte-wayseeker",
+    "c-padawan",
+    "c-darth-maul-2017",
+    "c-jedi-knights",
+    "c-darth-maul-black-white-red",
+    "c-queens-hope",
+    "c-clone-wars-film",
+    "c-mask-of-fear",
+    "c-forces-of-destiny",
+    "c-han-solo-and-chewbacca",
+    "c-out-among-the-stars",
+    "c-hiding-from-the-dark",
+    "c-target-vader",
+    "c-eyes-like-stars",
+    "c-life-day-treasury"
+   ]
+  },
+  {
+   "id": "corvus",
+   "n": "Corvus",
+   "g": "S-6",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Cronese Mandate",
+   "note": "The world Morgan Elsbeth governs as magistrate, seen in Tales of the Empire.",
+   "at": [
+    "c-tales-of-the-empire"
+   ]
   },
   {
    "id": "cosia",
@@ -2464,7 +3250,10 @@ window.SWPLACES = {
    "mapok": 1,
    "v": 1,
    "idxok": 1,
-   "sec": "Sanbra"
+   "sec": "Sanbra",
+   "at": [
+    "c-cobalt-squadron"
+   ]
   },
   {
    "id": "dagobah",
@@ -2483,7 +3272,17 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-force-unleashed-ii-game",
+    "the-hunger",
+    "mission-from-mount-yoda",
+    "anakin-s-quest",
+    "c-yoda",
+    "c-from-a-certain-point-of-view-the-empire-",
+    "c-from-a-certain-point-of-view-return-of-t",
+    "c-age-of-resistance"
+   ]
   },
   {
    "id": "daiyu",
@@ -2500,7 +3299,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-jango-fett-trail-of-lost-hope"
+   ]
   },
   {
    "id": "dalchon",
@@ -2533,7 +3335,12 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-hr-path-of-vengeance",
+    "c-the-high-republic-mission-to-disaster",
+    "c-the-high-republic-adventures-dispatches-"
+   ]
   },
   {
    "id": "dantooine",
@@ -2554,7 +3361,14 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "knights-of-the-old-republic-kotor",
+    "threat-of-peace-blood-of-the-empire",
+    "star-wars-3-d",
+    "clones",
+    "dark-tide-i-onslaught"
+   ]
   },
   {
    "id": "danzik",
@@ -2568,6 +3382,19 @@ window.SWPLACES = {
    "idxok": 1,
    "sec": "Dalonbian",
    "v": 1
+  },
+  {
+   "id": "dargulli",
+   "n": "Dargulli",
+   "g": "N-14",
+   "r": "Inner Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Darth Vader is sent on a mission here in Empire: Betrayal.",
+   "at": [
+    "empire-betrayal"
+   ]
   },
   {
    "id": "darkknell",
@@ -2652,7 +3479,12 @@ window.SWPLACES = {
     "The Clone Wars: Jedi Alliance"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "backlash",
+    "c-tales-of-the-empire",
+    "c-tales-of-the-underworld"
+   ]
   },
   {
    "id": "daxam",
@@ -2703,6 +3535,33 @@ window.SWPLACES = {
     "Ultimate Star Wars & the encyclopedic guides"
    ],
    "v": 1
+  },
+  {
+   "id": "delrakkin",
+   "n": "Delrakkin",
+   "g": "K-21",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Kallea",
+   "note": "The setting of the third Star Wars Missions book, Attack on Delrakkin.",
+   "at": [
+    "star-wars-missions"
+   ]
+  },
+  {
+   "id": "demir",
+   "n": "Demir",
+   "g": "G-6",
+   "r": "Unknown Regions",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "The setting of the Captain Phasma story in Age of Resistance.",
+   "at": [
+    "c-age-of-resistance"
+   ]
   },
   {
    "id": "denon",
@@ -2881,7 +3740,25 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "outcast"
+   ]
+  },
+  {
+   "id": "dorvalla",
+   "n": "Dorvalla",
+   "g": "M-18",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Videnda",
+   "note": "A mining world whose rival ore companies draw in the Sith and the Trade Federation, in Darth Maul: Saboteur and Cloak of Deception.",
+   "at": [
+    "cloak-of-deception",
+    "darth-maul-saboteur"
+   ]
   },
   {
    "id": "dowut",
@@ -2979,6 +3856,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "drongar",
+   "n": "Drongar",
+   "g": "T-5",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "The war front where the MedStar surgical units work, fought over for its bota plants.",
+   "at": [
+    "medstar-i-battle-surgeons",
+    "medstar-ii-jedi-healer"
+   ]
+  },
+  {
    "id": "druckenwell",
    "n": "Druckenwell",
    "g": "P-15",
@@ -3015,6 +3906,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "durkteel",
+   "n": "Durkteel",
+   "g": "Q-10",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Kastolar",
+   "note": "Where young Mattis Banz is recruited in Join the Resistance.",
+   "at": [
+    "c-join-the-resistance"
+   ]
+  },
+  {
    "id": "duro",
    "n": "Duro",
    "g": "M-11",
@@ -3029,7 +3934,12 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-old-republic-annihilation",
+    "mission-from-mount-yoda",
+    "c-tales-of-the-underworld"
+   ]
   },
   {
    "id": "dxun",
@@ -3044,7 +3954,10 @@ window.SWPLACES = {
    "works": [
     "Star Wars: Knights of the Old Republic II — The Sith Lords"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "the-freedon-nadd-uprising"
+   ]
   },
   {
    "id": "eadu",
@@ -3064,6 +3977,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "ebaq-9",
+   "n": "Ebaq 9",
+   "g": "M-11",
+   "r": "Deep Core",
+   "k": "moon",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "A moon in the Deep Core that decides a battle in Destiny's Way.",
+   "map": "Ebaq",
+   "at": [
+    "destiny-s-way"
+   ]
+  },
+  {
    "id": "eiattu",
    "n": "Eiattu",
    "g": "L-17",
@@ -3074,7 +4001,10 @@ window.SWPLACES = {
    "idxok": 1,
    "sec": "Ado",
    "note": "Mid Rim monarchy in the Ado sector, shaken by the Priamsta rebellion and civil war; homeworld of Princess Isplourrdacartha Estillo, the Rogue Squadron pilot Plourr Ilo.",
-   "v": 1
+   "v": 1,
+   "at": [
+    "x-wing-rogue-squadron-the-warrior-prince"
+   ]
   },
   {
    "id": "eiram",
@@ -3157,7 +4087,18 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "droids-ewoks-cartoons",
+    "star-wars-dark-horse-2013",
+    "ewok-films",
+    "wicket-finds-a-way",
+    "x-wing-rogue-leader",
+    "c-forces-of-destiny",
+    "c-from-a-certain-point-of-view-return-of-t",
+    "c-eyes-like-stars",
+    "c-life-day-treasury"
+   ]
   },
   {
    "id": "endovar",
@@ -3286,7 +4227,16 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "cloak-of-deception",
+    "purge-comic",
+    "edge-of-victory-ii-rebirth",
+    "c-trials-of-the-jedi",
+    "c-the-high-republic-fear-of-the-jedi",
+    "c-the-high-republic-adventures-crash-and-b",
+    "c-the-high-republic-adventures-dispatches-"
+   ]
   },
   {
    "id": "ertegas",
@@ -3335,7 +4285,11 @@ window.SWPLACES = {
     "Star Wars: Squadrons"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "search-for-the-lost-jedi",
+    "the-bartokk-assassins"
+   ]
   },
   {
    "id": "ession",
@@ -3385,6 +4339,20 @@ window.SWPLACES = {
    "sec": "Eucer"
   },
   {
+   "id": "excarga",
+   "n": "Excarga",
+   "g": "T-16",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Herios",
+   "note": "The scene of a Separatist takeover in Crossfire.",
+   "at": [
+    "crossfire"
+   ]
+  },
+  {
    "id": "exegol",
    "n": "Exegol",
    "g": "F-7",
@@ -3397,7 +4365,11 @@ window.SWPLACES = {
     "Episode IX — The Rise of Skywalker"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-tros-novelization",
+    "c-dark-legends"
+   ]
   },
   {
    "id": "exodeen",
@@ -3429,7 +4401,25 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-false-peace",
+    "shadow-games"
+   ]
+  },
+  {
+   "id": "fallowan",
+   "n": "Fallowan",
+   "g": "P-19",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Sujimis",
+   "note": "Han and Leia steal Imperial data here in Princess Leia and the Royal Ransom.",
+   "at": [
+    "princess-leia-and-the-royal-ransom"
+   ]
   },
   {
    "id": "fedalle",
@@ -3511,7 +4501,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "evasive-action"
+   ]
   },
   {
    "id": "ferrix",
@@ -3560,6 +4553,48 @@ window.SWPLACES = {
    ],
    "idxok": 1,
    "v": 1
+  },
+  {
+   "id": "fhost",
+   "n": "Fhost",
+   "g": "H-7",
+   "r": "Wild Space",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "A frontier world where Jaden Korr hires the salvagers Khedryn and Marr in Crosscurrent.",
+   "at": [
+    "crosscurrent",
+    "riptide"
+   ]
+  },
+  {
+   "id": "fikari",
+   "n": "Fikari",
+   "g": "R-6",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Thanium",
+   "note": "Darth Vader confronts figures of the underworld here at the start of Target Vader.",
+   "at": [
+    "c-target-vader"
+   ]
+  },
+  {
+   "id": "flashpoint",
+   "n": "Flashpoint",
+   "g": "O-7",
+   "r": "Outer Rim",
+   "k": "station",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Meerian",
+   "note": "A Mandalorian research station where prisoners are held in Knights of the Old Republic.",
+   "at": [
+    "knights-of-the-old-republic-flashpoint"
+   ]
   },
   {
    "id": "florrum",
@@ -3623,7 +4658,12 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "hunt-the-sun-runner",
+    "star-wars-x-wing-vs-tie-fighter",
+    "destiny-s-way"
+   ]
   },
   {
    "id": "fornax",
@@ -3637,6 +4677,19 @@ window.SWPLACES = {
    "idxok": 1,
    "note": "A world of the Glythe sector, in the Mid Rim region of the galaxy.",
    "v": 1
+  },
+  {
+   "id": "frego",
+   "n": "Frego",
+   "g": "L-13",
+   "r": "Core Worlds",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "The world where the Cobral family holds power in Jedi Apprentice: The Only Witness.",
+   "at": [
+    "the-only-witness"
+   ]
   },
   {
    "id": "g-wenee",
@@ -3668,6 +4721,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "gaftikar",
+   "n": "Gaftikar",
+   "g": "P-5",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Kalamith",
+   "note": "A Republic commando mission goes badly for Fi here in True Colors.",
+   "at": [
+    "republic-commando-true-colors"
+   ]
+  },
+  {
    "id": "gala",
    "n": "Gala",
    "g": "Q-7",
@@ -3683,6 +4750,35 @@ window.SWPLACES = {
    ],
    "v": 1,
    "idxok": 1
+  },
+  {
+   "id": "galantos",
+   "n": "Galantos",
+   "g": "K-10",
+   "r": "Core Worlds",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Farlax",
+   "note": "Han, Leia and Jaina's mission in Force Heretic: Remnant brings them here.",
+   "at": [
+    "force-heretic-i-remnant"
+   ]
+  },
+  {
+   "id": "galator-iii",
+   "n": "Galator III",
+   "g": "O-6",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Belsmuth",
+   "note": "A casino world where Han and Chewbacca pick up a crew.",
+   "map": "Galator",
+   "at": [
+    "c-han-solo-and-chewbacca"
+   ]
   },
   {
    "id": "gall",
@@ -3770,6 +4866,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "gansevor",
+   "n": "Gansevor",
+   "g": "T-14",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Tammuz",
+   "note": "Porter Engle and Barash Silvain answer a plea from its city of Firevale in The Blade.",
+   "at": [
+    "c-the-high-republic-the-blade"
+   ]
+  },
+  {
    "id": "garel",
    "n": "Garel",
    "g": "U-7",
@@ -3835,7 +4945,14 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "aotc-novelization",
+    "jedi-starfighter-game",
+    "the-fight-to-survive",
+    "republic-commando-game",
+    "c-darth-vader-2015"
+   ]
   },
   {
    "id": "gerrard-v",
@@ -3869,6 +4986,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "gerrigon",
+   "n": "Gerrigon",
+   "g": "J-17",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Masla",
+   "note": "The Fifth Brother hunts the Jedi Tensu Run here in Inquisitors.",
+   "at": [
+    "c-inquisitors"
+   ]
+  },
+  {
    "id": "ghorman",
    "n": "Ghorman",
    "g": "L-13",
@@ -3883,7 +5014,24 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-edge-of-the-abyss"
+   ]
+  },
+  {
+   "id": "ghost-moon",
+   "n": "Ghost Moon",
+   "g": "K-16",
+   "r": "Mid Rim",
+   "k": "moon",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Wornal",
+   "note": "A Rebel crash-landing starts a hunt here at the opening of The Last Flight of the Harbinger.",
+   "at": [
+    "c-the-last-flight-of-the-harbinger"
+   ]
   },
   {
    "id": "giju",
@@ -3952,6 +5100,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "gobindi",
+   "n": "Gobindi",
+   "g": "M-6",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Noonian",
+   "note": "The setting of Galaxy of Fear: Planet Plague, where Tash catches something strange.",
+   "at": [
+    "planet-plague"
+   ]
+  },
+  {
    "id": "gorno",
    "n": "Gorno",
    "g": "R-17",
@@ -3977,6 +5139,19 @@ window.SWPLACES = {
    "idxok": 1,
    "note": "Inner Rim planet, homeworld of the Frenk bounty hunters Rumi Paramita and Twazzi.",
    "v": 1
+  },
+  {
+   "id": "gorse",
+   "n": "Gorse",
+   "g": "O-10",
+   "r": "Inner Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "A mining world: Gorse City and its Shaketown district are the setting of A New Dawn.",
+   "at": [
+    "c-a-new-dawn"
+   ]
   },
   {
    "id": "grava",
@@ -4060,6 +5235,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "guata",
+   "n": "Guat'a",
+   "g": "P-19",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Torch Nebula",
+   "note": "Han helps Valance here in exchange for information in Star Wars (2025).",
+   "at": [
+    "c-star-wars-2025"
+   ]
+  },
+  {
    "id": "gyndine",
    "n": "Gyndine",
    "g": "O-12",
@@ -4094,6 +5283,46 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "haariden",
+   "n": "Haariden",
+   "g": "O-9",
+   "r": "Inner Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Scientists have to be brought out of a civil war here in Jedi Quest: The Master of Disguise.",
+   "at": [
+    "the-master-of-disguise"
+   ]
+  },
+  {
+   "id": "had-abbadon",
+   "n": "Had Abbadon",
+   "g": "L-10",
+   "r": "Deep Core",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Darth Krayt is drawn here in the Legacy part of Vector.",
+   "at": [
+    "legacy-vector"
+   ]
+  },
+  {
+   "id": "haileap",
+   "n": "Haileap",
+   "g": "I-19",
+   "r": "Outer Rim",
+   "k": "system",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Tunka (Dalnan)",
+   "note": "Syl Lisbon leaves her copilot at an outpost here in Out of the Shadows.",
+   "at": [
+    "c-hr-out-of-the-shadows"
+   ]
+  },
+  {
    "id": "halais",
    "n": "Halais",
    "g": "N-10",
@@ -4119,7 +5348,10 @@ window.SWPLACES = {
     "X-Wing: Iron Fist",
     "The Essential Atlas"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "c-jango-fett-trail-of-lost-hope"
+   ]
   },
   {
    "id": "hapes",
@@ -4139,7 +5371,12 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "lightsabers",
+    "the-unseen-queen",
+    "tempest"
+   ]
   },
   {
    "id": "harrin",
@@ -4247,6 +5484,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "hissrich",
+   "n": "Hissrich",
+   "g": "R-6",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Spadja",
+   "note": "Mace Windu's team fights a mercenary droid here in Jedi of the Republic: Mace Windu.",
+   "at": [
+    "c-jedi-of-the-republic-mace-windu"
+   ]
+  },
+  {
    "id": "hok",
    "n": "Hok",
    "g": "M-9",
@@ -4260,6 +5511,20 @@ window.SWPLACES = {
     "Visual Dictionaries"
    ],
    "v": 1
+  },
+  {
+   "id": "hologram-fun-world",
+   "n": "Hologram Fun World",
+   "g": "S-7",
+   "r": "Outer Rim",
+   "k": "station",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Phelleem",
+   "note": "An amusement park visited by Han and Leia in Queen of the Empire.",
+   "at": [
+    "queen-of-the-empire"
+   ]
   },
   {
    "id": "honoghr",
@@ -4278,7 +5543,26 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "republic-armor"
+   ]
+  },
+  {
+   "id": "horox-iii",
+   "n": "Horox III",
+   "g": "M-5",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Lahara",
+   "note": "The Rebels keep a temporary outpost here in the Marvel comics around The Screaming Citadel.",
+   "map": "Horox",
+   "at": [
+    "c-the-screaming-citadel",
+    "c-out-among-the-stars"
+   ]
   },
   {
    "id": "hosnian-prime",
@@ -4298,7 +5582,10 @@ window.SWPLACES = {
    "map": "Hosnian Pr.",
    "v": 1,
    "idxok": 1,
-   "sec": "Hosnian"
+   "sec": "Hosnian",
+   "at": [
+    "c-jedi-battle-scars"
+   ]
   },
   {
    "id": "hoth",
@@ -4321,7 +5608,29 @@ window.SWPLACES = {
     "A Valentine Story"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "star-wars-3-d",
+    "xwing-tie-fighter-games",
+    "c-forces-of-destiny",
+    "c-from-a-certain-point-of-view-the-empire-",
+    "c-tales-from-the-rancor-pit"
+   ]
+  },
+  {
+   "id": "hovun-iv",
+   "n": "Hovun IV",
+   "g": "P-13",
+   "r": "Expansion Region",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Sepan",
+   "note": "Beckett's crew runs a con in a cantina here in his one-shot.",
+   "map": "Hovun",
+   "at": [
+    "c-beckett"
+   ]
   },
   {
    "id": "huk",
@@ -4336,6 +5645,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "hurds-moon",
+   "n": "Hurd's Moon",
+   "g": "R-8",
+   "r": "Mid Rim",
+   "k": "moon",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Bortele",
+   "note": "Home of Doc Thrumble's lab, where Guri seeks help in Shadows of the Empire: Evolution.",
+   "at": [
+    "shadows-of-the-empire-evolution"
+   ]
+  },
+  {
    "id": "huwaw",
    "n": "Huwaw",
    "g": "M-5",
@@ -4347,6 +5670,21 @@ window.SWPLACES = {
    "note": "Outer Rim world in the Lahara sector, homeworld of the Huwawan species.",
    "idxok": 1,
    "v": 1
+  },
+  {
+   "id": "hynestia-prime",
+   "n": "Hynestia Prime",
+   "g": "J-13",
+   "r": "Colonies",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Hynestian",
+   "note": "Queen Jin's capital, where Lando is handed a job in Lando's Luck.",
+   "map": "Hynestia",
+   "at": [
+    "c-lando-s-luck"
+   ]
   },
   {
    "id": "hypori",
@@ -4382,7 +5720,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "legacy-loyalties"
+   ]
   },
   {
    "id": "ilum",
@@ -4400,7 +5741,14 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "jedi-quest-comic",
+    "path-to-truth",
+    "dark-warning",
+    "the-life-and-legend-of-obi-wan-kenobi",
+    "c-captain-phasma"
+   ]
   },
   {
    "id": "imynusoph",
@@ -4527,7 +5875,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "spore"
+   ]
   },
   {
    "id": "ivarujar",
@@ -4596,7 +5947,55 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-forces-of-destiny",
+    "c-the-battle-of-jakku",
+    "c-shadow-of-the-sith",
+    "c-tales-from-a-galaxy-far-far-away-aliens"
+   ]
+  },
+  {
+   "id": "jaloria",
+   "n": "Jaloria",
+   "g": "J-7",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Jalor",
+   "note": "A sculpture is stolen during a peace ceremony here in Jango Fett: Trail of Lost Hope.",
+   "at": [
+    "c-jango-fett-trail-of-lost-hope"
+   ]
+  },
+  {
+   "id": "janfathal",
+   "n": "JanFathal",
+   "g": "K-6",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Fath",
+   "note": "A spy has to be brought out of a rebellion here in The Clone Wars: No Prisoners.",
+   "at": [
+    "clone-wars-no-prisoners"
+   ]
+  },
+  {
+   "id": "jaresh",
+   "n": "Jaresh",
+   "g": "P-4",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Corva",
+   "note": "Leia's team stops to defend the local people here in Moving Target.",
+   "at": [
+    "c-moving-target"
+   ]
   },
   {
    "id": "javin",
@@ -4628,7 +6027,16 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-battle-of-jedha",
+    "c-hr-path-of-vengeance",
+    "c-hyperspace-stories-qui-gon-jinn",
+    "c-guardians-whills",
+    "c-rogue-one-chirrut-baze",
+    "c-the-ashes-of-jedha",
+    "c-life-day-treasury"
+   ]
   },
   {
    "id": "jelucan",
@@ -4730,7 +6138,7 @@ window.SWPLACES = {
    "g": "S-4",
    "r": "Wild Space",
    "k": "planet",
-   "cont": "canon",
+   "cont": "both",
    "src": "https://www.jedipedia.net/wiki/Kadavo",
    "note": "Desolate Wild Space world where the Zygerrian Slave Empire ran the slave processing facility that held the enslaved Togruta of Kiros.",
    "works": [
@@ -4738,7 +6146,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "idxok": 1,
-   "v": 1
+   "v": 1,
+   "at": [
+    "the-clone-wars-dark-horse-comic"
+   ]
   },
   {
    "id": "kal-shebbol",
@@ -4791,6 +6202,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "kalist-iv",
+   "n": "Kalist IV",
+   "g": "K-12",
+   "r": "Deep Core",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "An Imperial prison and labor base in the Deep Core, seen in the Empire and Rebellion comics.",
+   "map": "Kalist",
+   "at": [
+    "rebellion-crossroads"
+   ]
+  },
+  {
    "id": "kaller",
    "n": "Kaller",
    "g": "K-5",
@@ -4808,6 +6233,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "kamdon",
+   "n": "Kamdon",
+   "g": "U-7",
+   "r": "Outer Rim",
+   "k": "system",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Calamari",
+   "note": "The Jedi hunt Aurra Sing on a jungle world of this system in the Republic comics.",
+   "at": [
+    "republic-the-hunt-for-aurra-sing"
+   ]
+  },
+  {
    "id": "kamino",
    "n": "Kamino",
    "g": "S-15",
@@ -4821,7 +6260,13 @@ window.SWPLACES = {
     "The Clone Wars",
     "Republic: The Defense of Kamino"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "the-fight-to-survive",
+    "the-force-unleashed-ii-game",
+    "the-force-unleashed-ii-novel",
+    "firefight"
+   ]
   },
   {
    "id": "karfeddion",
@@ -4850,6 +6295,19 @@ window.SWPLACES = {
     "Galaxy Guide 6: Tramp Freighters"
    ],
    "v": 1
+  },
+  {
+   "id": "kariek",
+   "n": "Kariek",
+   "g": "I-6",
+   "r": "Wild Space",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "The 501st assaults a warlord's stronghold here in Fool's Bargain.",
+   "at": [
+    "fool-s-bargain"
+   ]
   },
   {
    "id": "karkaris",
@@ -4920,7 +6378,17 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "knights-of-the-old-republic-kotor",
+    "republic-commando-game",
+    "darkest-knight",
+    "delusions-of-grandeur",
+    "chewbacca-comic",
+    "c-the-high-republic-into-the-light",
+    "c-hyperspace-stories",
+    "c-life-day-treasury"
+   ]
   },
   {
    "id": "katarr",
@@ -4940,6 +6408,19 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "kattada",
+   "n": "Kattada",
+   "g": "M-10",
+   "r": "Colonies",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Princess Leia looks for smugglers to carry aid at its spaceport in Empire: Princess... Warrior.",
+   "at": [
+    "empire-princess-warrior"
+   ]
+  },
+  {
    "id": "kef-bir",
    "n": "Kef Bir",
    "g": "H-16",
@@ -4951,7 +6432,12 @@ window.SWPLACES = {
    "works": [
     "Episode IX — The Rise of Skywalker"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "c-tros-novelization",
+    "c-tales-from-the-death-star",
+    "c-the-last-order"
+   ]
   },
   {
    "id": "kegan",
@@ -4996,6 +6482,30 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "kesh",
+   "n": "Kesh",
+   "g": "U-10",
+   "r": "Wild Space",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "The isolated world where a crashed Sith ship founded the Lost Tribe of the Sith.",
+   "at": [
+    "precipice",
+    "skyborn",
+    "paragon",
+    "savior",
+    "purgatory",
+    "sentinel",
+    "pantheon",
+    "secrets",
+    "pandemonium",
+    "lost-tribe-spiral",
+    "omen",
+    "ascension"
+   ]
+  },
+  {
    "id": "kessar",
    "n": "Kessar",
    "g": "N-17",
@@ -5026,7 +6536,27 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "purge-comic",
+    "the-glove-of-darth-vader",
+    "trouble-on-cloud-city",
+    "crisis-at-crystal-reef",
+    "outcast"
+   ]
+  },
+  {
+   "id": "kestavel",
+   "n": "Kestavel",
+   "g": "K-9",
+   "r": "Colonies",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "The crew seeks out Hudorra at a casino here in Dark Times: A Spark Remains.",
+   "at": [
+    "dark-times-a-spark-remains"
+   ]
   },
   {
    "id": "ketaris",
@@ -5073,6 +6603,48 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "khorm",
+   "n": "Khorm",
+   "g": "P-8",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Halori",
+   "note": "Kit Fisto and Plo Koon fight here in the Clone Wars comics.",
+   "at": [
+    "the-clone-wars-dark-horse-comic",
+    "the-clone-wars-graphic-novellas"
+   ]
+  },
+  {
+   "id": "khorya",
+   "n": "Khorya",
+   "g": "S-9",
+   "r": "Hutt Space",
+   "k": "moon",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "The hollow moon of Han Solo and the Hollow Moon of Khorya.",
+   "at": [
+    "han-solo-and-the-hollow-moon-of-khorya"
+   ]
+  },
+  {
+   "id": "kiamurr",
+   "n": "Kiamurr",
+   "g": "Q-15",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Likasha",
+   "note": "Rebel sympathizers gather here in Honor Among Thieves.",
+   "at": [
+    "honor-among-thieves"
+   ]
+  },
+  {
    "id": "kiffex",
    "n": "Kiffex",
    "g": "L-14",
@@ -5088,7 +6660,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "legacy-storms"
+   ]
   },
   {
    "id": "kiffu",
@@ -5102,7 +6677,10 @@ window.SWPLACES = {
    "works": [
     "Star Wars: Republic – Twilight"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "legacy-storms"
+   ]
   },
   {
    "id": "kijimi",
@@ -5119,7 +6697,12 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-outlaws",
+    "c-poe-free-fall",
+    "c-tros-novelization"
+   ]
   },
   {
    "id": "kinyen",
@@ -5174,7 +6757,7 @@ window.SWPLACES = {
    "g": "L-8",
    "r": "Expansion Region",
    "k": "planet",
-   "cont": "canon",
+   "cont": "both",
    "src": "https://www.jedipedia.net/wiki/Kiros",
    "sec": "Ehosiq",
    "note": "Peaceful Togruta colony of 50,000 whose population is enslaved by the Zygerrians and shipped to the labor camp on Kadavo.",
@@ -5182,7 +6765,10 @@ window.SWPLACES = {
     "The Clone Wars — \"Kidnapped\""
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-clone-wars-dark-horse-comic"
+   ]
   },
   {
    "id": "kirtarkin",
@@ -5214,6 +6800,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "kiva",
+   "n": "Kiva",
+   "g": "O-7",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Venaarian",
+   "note": "Site of Borborygmus Gog's laboratory in Galaxy of Fear: Army of Terror.",
+   "at": [
+    "army-of-terror"
+   ]
+  },
+  {
    "id": "klatooine",
    "n": "Klatooine",
    "g": "S-9",
@@ -5230,7 +6830,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "conviction"
+   ]
   },
   {
    "id": "koboh",
@@ -5295,7 +6898,17 @@ window.SWPLACES = {
    "map": "Moraband",
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "knights-of-the-old-republic-kotor",
+    "threat-of-peace-blood-of-the-empire",
+    "the-final-showdown",
+    "republic-striking-from-the-shadows",
+    "riptide",
+    "ascension",
+    "legacy-storms",
+    "legacy-extremes"
+   ]
   },
   {
    "id": "korrus",
@@ -5327,7 +6940,11 @@ window.SWPLACES = {
     "Shadows of the Empire 5"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "clone-wars-gambit-stealth",
+    "the-clone-wars-graphic-novellas"
+   ]
   },
   {
    "id": "krant",
@@ -5377,6 +6994,34 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "ktathatn",
+   "n": "Ktath'atn",
+   "g": "M-4",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Chopani",
+   "note": "Seat of the Queen whose citadel receives Aphra, Luke and others in The Screaming Citadel.",
+   "at": [
+    "c-the-screaming-citadel"
+   ]
+  },
+  {
+   "id": "kuar",
+   "n": "Kuar",
+   "g": "K-10",
+   "r": "Deep Core",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Koros",
+   "note": "The young Jedi search this empty world for Bornan Thul in Diversity Alliance.",
+   "at": [
+    "diversity-alliance"
+   ]
+  },
+  {
    "id": "kuat",
    "n": "Kuat",
    "g": "M-10",
@@ -5395,7 +7040,12 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "star-wars-tales-comic",
+    "slave-ship",
+    "hard-merchandise"
+   ]
   },
   {
    "id": "kubindi",
@@ -5415,6 +7065,34 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "kudo",
+   "n": "Kudo",
+   "g": "K-14",
+   "r": "Inner Rim",
+   "k": "system",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Corvair",
+   "note": "Shadow Wing comes under attack here in the TIE Fighter miniseries.",
+   "at": [
+    "c-tie-fighter"
+   ]
+  },
+  {
+   "id": "kullgroon",
+   "n": "Kullgroon",
+   "g": "P-12",
+   "r": "Expansion Region",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Authala",
+   "note": "A world under Imperial occupation, with a revolt brewing, in Lando: Double or Nothing.",
+   "at": [
+    "c-lando-double-or-nothing"
+   ]
+  },
+  {
    "id": "kumru",
    "n": "Kumru",
    "g": "K-18",
@@ -5430,15 +7108,28 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "kuratooine",
+   "n": "Kuratooine",
+   "g": "J-5",
+   "r": "Wild Space",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "The Wraiths set a trap here in X-Wing: Mercy Kill.",
+   "at": [
+    "x-wing-mercy-kill"
+   ]
+  },
+  {
    "id": "kwenn",
    "n": "Kwenn",
    "g": "R-10",
    "r": "Mid Rim",
    "k": "planet",
-   "cont": "legends",
+   "cont": "both",
    "src": "https://www.jedipedia.net/wiki/Kwenn",
    "sec": "Kastolar",
-   "note": "Mid Rim world in the Kastolar sector, orbited by Kwenn Space Station, which sat on the Ootmian Pabol at the Coreward edge of Hutt Space and served as the last major resupply and refuelling depot for ships bound for the Outer Rim.",
+   "note": "Mid Rim world in the Kastolar sector. In Legends, Kwenn Space Station sat here on the Ootmian Pabol at the Coreward edge of Hutt Space, the last major resupply depot for ships bound for the Outer Rim. In canon, the Jedi Council visits in The Living Force.",
    "works": [
     "Tatooine Manhunt",
     "Graveyard of Alderaan",
@@ -5447,7 +7138,23 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-the-living-force"
+   ]
+  },
+  {
+   "id": "kynachi",
+   "n": "Kynachi",
+   "g": "J-5",
+   "r": "Wild Space",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "A Republic task force is ambushed over this Separatist-held world in Breakout Squad.",
+   "at": [
+    "breakout-squad"
+   ]
   },
   {
    "id": "lafete",
@@ -5496,6 +7203,21 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "lanteeb",
+   "n": "Lanteeb",
+   "g": "I-17",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Bri'ahl",
+   "note": "A Separatist-held world where Anakin and Obi-Wan go undercover after a bioweapon in the Gambit novels.",
+   "at": [
+    "clone-wars-gambit-stealth",
+    "clone-wars-gambit-siege"
+   ]
+  },
+  {
    "id": "lantillies",
    "n": "Lantillies",
    "g": "P-8",
@@ -5509,6 +7231,19 @@ window.SWPLACES = {
     "The Essential Atlas"
    ],
    "v": 1
+  },
+  {
+   "id": "lanz-carpo",
+   "n": "Lanz Carpo",
+   "g": "M-11",
+   "r": "Core Worlds",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Han and Leia deal with a crime syndicate here in Rebels and Rogues.",
+   "at": [
+    "c-rebels-and-rogues"
+   ]
   },
   {
    "id": "lasan",
@@ -5527,18 +7262,33 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
-   "id": "lehon",
-   "n": "Lehon",
-   "g": "G-11",
-   "r": "Unknown Regions",
+   "id": "lenahra",
+   "n": "Lenahra",
+   "g": "J-5",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Velcar",
+   "note": "The setting of Obi-Wan's solo journey in Padawan.",
+   "at": [
+    "c-padawan"
+   ]
+  },
+  {
+   "id": "lenico-iv",
+   "n": "Lenico IV",
+   "g": "L-6",
+   "r": "Outer Rim",
    "k": "planet",
    "cont": "legends",
-   "src": "https://www.jedipedia.net/wiki/Lehon",
-   "note": "Rakatan homeworld, also called Rakata Prime; site of the Temple of the Ancients and the Star Forge.",
-   "works": [
-    "Star Wars: Knights of the Old Republic"
-   ],
-   "v": 1
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Cademimu",
+   "note": "An orbiting hospital comes down here in the web comic Threat of Peace.",
+   "map": "Lenico",
+   "at": [
+    "threat-of-peace-blood-of-the-empire"
+   ]
   },
   {
    "id": "leria-kerlsil",
@@ -5646,6 +7396,35 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "livno-iii",
+   "n": "Livno III",
+   "g": "J-21",
+   "r": "Wild Space",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "The world the Solstice Globe belongs to in Lando's Luck.",
+   "map": "Livno",
+   "at": [
+    "c-lando-s-luck"
+   ]
+  },
+  {
+   "id": "lokud-7",
+   "n": "Lokud 7",
+   "g": "L-3",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Chopani",
+   "note": "Darth Vader hunts Rebel spies here in Dark Visions.",
+   "map": "Lokud",
+   "at": [
+    "c-vader-dark-visions"
+   ]
+  },
+  {
    "id": "lolnar",
    "n": "Lolnar",
    "g": "M-11",
@@ -5655,6 +7434,20 @@ window.SWPLACES = {
    "src": "https://starwars.archivum.wiki/article/Lolnar",
    "note": "Core Worlds planet on the Corellian Run between the Perma and Rehemsa systems; birthplace of Lesan Ramier, a Moff of the Galactic Empire.",
    "v": 1
+  },
+  {
+   "id": "loreth",
+   "n": "Loreth",
+   "g": "K-20",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Saijo",
+   "note": "A monster attacks a village here in The Monster of Temple Peak, and Ty Yorrick is hired.",
+   "at": [
+    "c-the-high-republic-adventures-the-monster"
+   ]
   },
   {
    "id": "loronar",
@@ -5722,7 +7515,11 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-forces-of-destiny",
+    "c-servants-of-the-empire"
+   ]
   },
   {
    "id": "lotho-min",
@@ -5739,7 +7536,23 @@ window.SWPLACES = {
    ],
    "map": "Lotho Min.",
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "star-wars-dark-horse-2013"
+   ]
+  },
+  {
+   "id": "luprora",
+   "n": "Luprora",
+   "g": "G-7",
+   "r": "Unknown Regions",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Where Captain Phasma's pursuit leads her in her own miniseries.",
+   "at": [
+    "c-captain-phasma"
+   ]
   },
   {
    "id": "lutrillia",
@@ -5773,6 +7586,20 @@ window.SWPLACES = {
    "v": 1,
    "idxok": 1,
    "sec": "Ssi-ruuvi Space*"
+  },
+  {
+   "id": "mhaeli",
+   "n": "M'Haeli",
+   "g": "N-15",
+   "r": "Expansion Region",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Majoor",
+   "note": "The setting of River of Chaos, where an Imperial officer keeps watch on the governor.",
+   "at": [
+    "river-of-chaos"
+   ]
   },
   {
    "id": "makeb",
@@ -5810,6 +7637,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "mako-ta",
+   "n": "Mako-Ta",
+   "g": "M-6",
+   "r": "Outer Rim",
+   "k": "system",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Noonian",
+   "note": "The Rebel fleet gathers here in Hope Dies.",
+   "at": [
+    "c-hope-dies"
+   ]
+  },
+  {
    "id": "malachor",
    "n": "Malachor",
    "g": "S-4",
@@ -5825,7 +7666,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-darth-maul-2017"
+   ]
   },
   {
    "id": "malastare",
@@ -5844,7 +7688,25 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "bounty-hunter-game"
+   ]
+  },
+  {
+   "id": "malicar-3",
+   "n": "Malicar 3",
+   "g": "N-4",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Mieru'kar",
+   "note": "Boba Fett catches up with his quarry here in Agent of Doom.",
+   "map": "Malicar",
+   "at": [
+    "boba-fett-agent-of-doom"
+   ]
   },
   {
    "id": "malrev-iv",
@@ -5859,7 +7721,10 @@ window.SWPLACES = {
    "works": [
     "X-Wing: Rogue Squadron comics"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "x-wing-rogue-squadron-requiem-for-a-rogu"
+   ]
   },
   {
    "id": "manaan",
@@ -5874,7 +7739,10 @@ window.SWPLACES = {
     "Star Wars: Knights of the Old Republic"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "knights-of-the-old-republic-kotor"
+   ]
   },
   {
    "id": "mandalore",
@@ -5894,7 +7762,13 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "republic-commando-true-colors",
+    "republic-commando-order-66",
+    "imperial-commando-501st",
+    "bloodlines"
+   ]
   },
   {
    "id": "manpha",
@@ -5930,6 +7804,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "maramere",
+   "n": "Maramere",
+   "g": "Q-17",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Karthakk",
+   "note": "Two missions of the Jedi Starfighter game are flown here.",
+   "at": [
+    "jedi-starfighter-game"
+   ]
+  },
+  {
    "id": "mardona",
    "n": "Mardona III",
    "g": "N-13",
@@ -5951,16 +7839,19 @@ window.SWPLACES = {
    "g": "Q-6",
    "r": "Outer Rim",
    "k": "planet",
-   "cont": "canon",
+   "cont": "both",
    "src": "https://www.jedipedia.net/wiki/Maridun",
    "sec": "Rolion",
-   "note": "Grassland world sheltering a village of Lurmen refugees; Anakin Skywalker, Ahsoka Tano, Aayla Secura and Captain Rex crash-landed here after the Battle of Quell, and General Lok Durd tested his defoliator on the villagers.",
+   "note": "In canon, a grassland world sheltering Lurmen refugees, where Anakin, Ahsoka, Aayla Secura and Captain Rex crash-landed and General Lok Durd tested his defoliator. In Legends, a jungle world where the Amani attack an Imperial company in Empire: To the Last Man.",
    "works": [
     "The Clone Wars"
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "empire-to-the-last-man"
+   ]
   },
   {
    "id": "marquinn",
@@ -5974,6 +7865,20 @@ window.SWPLACES = {
    "v": 1,
    "works": [
     "Star Wars Adventures (2017) 14"
+   ]
+  },
+  {
+   "id": "maryx-minor",
+   "n": "Maryx Minor",
+   "g": "O-19",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Sujimis",
+   "note": "Site of a hermitage where the hunt ends up in Boba Fett: Enemy of the Empire.",
+   "at": [
+    "boba-fett-enemy-empire"
    ]
   },
   {
@@ -5994,6 +7899,19 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "mawan",
+   "n": "Mawan",
+   "g": "M-11",
+   "r": "Core Worlds",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Three crime lords fight over its surface in Jedi Quest: The Shadow Trap.",
+   "at": [
+    "the-shadow-trap"
+   ]
+  },
+  {
    "id": "mechis",
    "n": "Mechis",
    "g": "L-14",
@@ -6006,7 +7924,39 @@ window.SWPLACES = {
     "Tales of the Bounty Hunters",
     "Dark Droids"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "delusions-of-grandeur"
+   ]
+  },
+  {
+   "id": "megalox-beta",
+   "n": "Megalox Beta",
+   "g": "L-15",
+   "r": "Expansion Region",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Bes Ber Bikade",
+   "note": "Aurra Sing is let out of prison here in Jango Fett: Trail of Lost Hope.",
+   "at": [
+    "c-jango-fett-trail-of-lost-hope"
+   ]
+  },
+  {
+   "id": "melida-daan",
+   "n": "Melida/Daan",
+   "g": "P-17",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Cadavine",
+   "note": "A world so divided by civil war that it has two names, in the Jedi Apprentice novels.",
+   "at": [
+    "the-defenders-of-the-dead",
+    "the-uncertain-path"
+   ]
   },
   {
    "id": "merokia",
@@ -6025,6 +7975,33 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "merson",
+   "n": "Merson",
+   "g": "O-10",
+   "r": "Inner Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Scene of a battle and a Jedi patrol in Republic: Bloodlines.",
+   "at": [
+    "republic-bloodlines"
+   ]
+  },
+  {
+   "id": "metagos",
+   "n": "Metagos",
+   "g": "T-8",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Cadma",
+   "note": "Mace Windu comes here to carry out Qui-Gon's last request in The Glass Abyss.",
+   "at": [
+    "c-mace-windu-glass-abyss"
+   ]
+  },
+  {
    "id": "metellos",
    "n": "Metellos",
    "g": "K-10",
@@ -6040,7 +8017,10 @@ window.SWPLACES = {
     "The Essential Atlas"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "knights-of-the-old-republic-prophet-moti"
+   ]
   },
   {
    "id": "mexeluine",
@@ -6122,6 +8102,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "mina-rau",
+   "n": "Mina-Rau",
+   "g": "O-6",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "D'Astan",
+   "note": "The Jedi look into the death of Fondar Etzis here in Jedi Knights.",
+   "at": [
+    "c-jedi-knights"
+   ]
+  },
+  {
    "id": "mindor",
    "n": "Mindor",
    "g": "M-8",
@@ -6135,7 +8129,10 @@ window.SWPLACES = {
     "The Essential Atlas"
    ],
    "idxok": 1,
-   "v": 1
+   "v": 1,
+   "at": [
+    "luke-skywalker-and-the-shadows-of-mindor"
+   ]
   },
   {
    "id": "minfar",
@@ -6199,7 +8196,17 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-glove-of-darth-vader",
+    "crisis-at-crystal-reef",
+    "destiny-s-way",
+    "legacy-indomitable",
+    "legacy-the-wrath-of-the-dragon",
+    "legacy-fight-another-day",
+    "legacy-the-fate-of-dac",
+    "c-mutiny-at-mon-cala"
+   ]
   },
   {
    "id": "mon-gazza",
@@ -6234,6 +8241,48 @@ window.SWPLACES = {
    "map": "Monsua Neb.",
    "v": 1,
    "idxok": 1
+  },
+  {
+   "id": "monta",
+   "n": "Monta",
+   "g": "Q-16",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Daimar",
+   "note": "The setting of The Spirit of Life Day in the Life Day Treasury.",
+   "at": [
+    "c-life-day-treasury"
+   ]
+  },
+  {
+   "id": "moorjhone",
+   "n": "Moorjhone",
+   "g": "R-7",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Jospro",
+   "note": "The mining world where Darth Maul meets a Jedi party in Death Sentence.",
+   "at": [
+    "darth-maul-death-sentence"
+   ]
+  },
+  {
+   "id": "mrlsst",
+   "n": "Mrlsst",
+   "g": "L-13",
+   "r": "Colonies",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Tapani",
+   "note": "The setting of X-Wing Rogue Squadron: The Phantom Affair.",
+   "at": [
+    "x-wing-rogue-squadron-the-phantom-affair"
+   ]
   },
   {
    "id": "mugaar",
@@ -6271,6 +8320,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "munt-ontdal",
+   "n": "Munt Ontdal",
+   "g": "Q-13",
+   "r": "Mid Rim",
+   "k": "station",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Fei Hu",
+   "note": "A space station where the Cloud-Riders lie in wait in Beckett.",
+   "at": [
+    "c-beckett"
+   ]
+  },
+  {
    "id": "munto-codru",
    "n": "Munto Codru",
    "g": "T-6",
@@ -6285,7 +8348,10 @@ window.SWPLACES = {
     "Star Wars: Legacy"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "legacy-ready-to-die"
+   ]
   },
   {
    "id": "murkhana",
@@ -6303,6 +8369,20 @@ window.SWPLACES = {
    "mapok": 1,
    "v": 1,
    "idxok": 1
+  },
+  {
+   "id": "murninkam",
+   "n": "Murninkam",
+   "g": "O-3",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Corva",
+   "note": "Spinda Caveel's estate stands here in Shadows of the Empire: Evolution.",
+   "at": [
+    "shadows-of-the-empire-evolution"
+   ]
   },
   {
    "id": "mustafar",
@@ -6325,7 +8405,15 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-clone-wars-lightsaber-duels",
+    "c-master-of-evil",
+    "c-inquisitors",
+    "c-vader-immortal",
+    "c-tros-novelization",
+    "c-legacy-of-vader"
+   ]
   },
   {
    "id": "muunilinst",
@@ -6343,7 +8431,10 @@ window.SWPLACES = {
     "Specter of the Past"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "target"
+   ]
   },
   {
    "id": "mygeeto",
@@ -6364,6 +8455,36 @@ window.SWPLACES = {
    "sec": "Albarrio"
   },
   {
+   "id": "mylok",
+   "n": "Mylok",
+   "g": "L-20",
+   "r": "Outer Rim",
+   "k": "system",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Airam",
+   "note": "A battleground of the TIE Fighter and X-Wing vs. TIE Fighter games.",
+   "at": [
+    "xwing-tie-fighter-games",
+    "star-wars-x-wing-vs-tie-fighter"
+   ]
+  },
+  {
+   "id": "mynos-iii",
+   "n": "Mynos III",
+   "g": "R-17",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Dalchon",
+   "note": "A distress call brings the Jedi here in Beware the Nameless.",
+   "map": "Mynos",
+   "at": [
+    "c-the-high-republic-beware-the-nameless"
+   ]
+  },
+  {
    "id": "myrkr",
    "n": "Myrkr",
    "g": "N-7",
@@ -6376,7 +8497,10 @@ window.SWPLACES = {
     "Heir to the Empire"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "star-by-star"
+   ]
   },
   {
    "id": "naboo",
@@ -6399,7 +8523,20 @@ window.SWPLACES = {
     "Obi-Wan (2001 game)"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "tpm-novelization",
+    "aotc-novelization",
+    "clone-wars-wild-space",
+    "republic-the-new-face-of-war",
+    "death-on-naboo",
+    "the-rise-and-fall-of-darth-vader",
+    "star-wars-tales-comic",
+    "c-queens-peril",
+    "c-queens-hope",
+    "c-the-clone-wars-stories-of-light-and-dark",
+    "c-forces-of-destiny"
+   ]
   },
   {
    "id": "nacon",
@@ -6479,7 +8616,13 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-old-republic-fatal-alliance",
+    "boba-fett-twin-engines-of-destruction",
+    "millennium-falcon",
+    "c-mando-grogu-film"
+   ]
   },
   {
    "id": "nam-chorios",
@@ -6495,7 +8638,10 @@ window.SWPLACES = {
     "Planet of Twilight"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "conviction"
+   ]
   },
   {
    "id": "namadii",
@@ -6541,6 +8687,19 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "nar-kaaga",
+   "n": "Nar Kaaga",
+   "g": "S-13",
+   "r": "Hutt Space",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Poe Dameron crash-lands here in Hyperspace Stories: Codebreaker.",
+   "at": [
+    "c-hyperspace-stories-codebreaker"
+   ]
+  },
+  {
    "id": "nar-shaddaa",
    "n": "Nar Shaddaa",
    "g": "S-12",
@@ -6558,7 +8717,13 @@ window.SWPLACES = {
     "Republic: Rite of Passage",
     "Underworld: The Yavin Vassilika"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "the-old-republic-annihilation",
+    "republic-the-devaronian-version",
+    "jedi-quest-comic",
+    "republic-double-blind"
+   ]
   },
   {
    "id": "nathema",
@@ -6576,6 +8741,20 @@ window.SWPLACES = {
    ],
    "v": 1,
    "idxok": 1
+  },
+  {
+   "id": "necropolis",
+   "n": "Necropolis",
+   "g": "H-16",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Zuma (Sugai)",
+   "note": "A world of cemeteries, the setting of Galaxy of Fear: City of the Dead.",
+   "at": [
+    "city-of-the-dead"
+   ]
   },
   {
    "id": "neimoidia",
@@ -6610,6 +8789,21 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "nerals-moon",
+   "n": "Neral's moon",
+   "g": "M-11",
+   "r": "Core Worlds",
+   "k": "moon",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Corellian",
+   "note": "Lando has to stop here over a debt in Lando's Luck.",
+   "map": "Neral",
+   "at": [
+    "c-lando-s-luck"
+   ]
+  },
+  {
    "id": "nevarro",
    "n": "Nevarro",
    "g": "K-20",
@@ -6624,7 +8818,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-mando-grogu-film"
+   ]
   },
   {
    "id": "new-alderaan",
@@ -6643,6 +8840,22 @@ window.SWPLACES = {
    "sec": "Ash Worlds"
   },
   {
+   "id": "new-apsolon",
+   "n": "New Apsolon",
+   "g": "P-10",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Terr'skiar",
+   "note": "Qui-Gon, Obi-Wan and Tahl are drawn into its politics across three Jedi Apprentice novels.",
+   "at": [
+    "the-ties-that-bind",
+    "the-death-of-hope",
+    "the-call-to-vengeance"
+   ]
+  },
+  {
    "id": "new-cov",
    "n": "New Cov",
    "g": "P-14",
@@ -6658,6 +8871,20 @@ window.SWPLACES = {
    "mapok": 1,
    "v": 1,
    "idxok": 1
+  },
+  {
+   "id": "new-holstice",
+   "n": "New Holstice",
+   "g": "R-7",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Maldrood",
+   "note": "T'ra Saa recovers here, with Tholme beside her, in Republic: Show of Force.",
+   "at": [
+    "republic-show-of-force"
+   ]
   },
   {
    "id": "new-plympto",
@@ -6691,7 +8918,10 @@ window.SWPLACES = {
     "Vision of the Future"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "survivor-s-quest"
+   ]
   },
   {
    "id": "nkllon",
@@ -6772,6 +9002,21 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "null",
+   "n": "Null",
+   "g": "N-7",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Trans-Vulta",
+   "note": "Count Dooku meets Lorian Nod here in Legacy of the Jedi, and bounty hunters go after Jedi in Show of Force.",
+   "at": [
+    "legacy-of-the-jedi",
+    "republic-show-of-force"
+   ]
+  },
+  {
    "id": "numidian-pr",
    "n": "Numidian Prime",
    "g": "L-7",
@@ -6820,7 +9065,39 @@ window.SWPLACES = {
     "The Essential Atlas",
     "Tarkin"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "destiny-s-way",
+    "millennium-falcon"
+   ]
+  },
+  {
+   "id": "odacer-faustin",
+   "n": "Odacer-Faustin",
+   "g": "Q-5",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Esstran (Sith Worlds)",
+   "note": "Site of the Sith academy where Red Harvest takes place.",
+   "at": [
+    "the-old-republic-red-harvest"
+   ]
+  },
+  {
+   "id": "odryn",
+   "n": "Odryn",
+   "g": "N-7",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Noonian",
+   "note": "A Feeorin world near a hidden store of Sith artifacts in Knights of the Old Republic: Exalted.",
+   "at": [
+    "knights-of-the-old-republic-exalted"
+   ]
   },
   {
    "id": "oetchi",
@@ -6876,6 +9153,19 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "omonoth",
+   "n": "Omonoth",
+   "g": "M-8",
+   "r": "Inner Rim",
+   "k": "system",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Lord Adasca offers his giant exogorths for sale here in Knights of the Old Republic: Daze of Hate.",
+   "at": [
+    "knights-of-the-old-republic-daze-of-hate"
+   ]
+  },
+  {
    "id": "onderon",
    "n": "Onderon",
    "g": "O-9",
@@ -6892,7 +9182,53 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-freedon-nadd-uprising"
+   ]
+  },
+  {
+   "id": "ontotho",
+   "n": "Ontotho",
+   "g": "P-4",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Nembus",
+   "note": "A Jedi temple is being excavated here amid a local conflict in Jedi: Fallen Order – Dark Temple.",
+   "at": [
+    "c-jedi-fallen-order-dark-temple"
+   ]
+  },
+  {
+   "id": "oosalon",
+   "n": "Oosalon",
+   "g": "U-12",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Baxel",
+   "note": "Jango Fett tears through a gambling den here in Trail of Lost Hope.",
+   "at": [
+    "c-jango-fett-trail-of-lost-hope"
+   ]
+  },
+  {
+   "id": "oovo-iv",
+   "n": "Oovo IV",
+   "g": "S-8",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Tharin",
+   "note": "Site of an asteroid prison that Jango Fett breaks into in the Bounty Hunter game.",
+   "map": "Oovo",
+   "at": [
+    "bounty-hunter-game"
+   ]
   },
   {
    "id": "ord-cestus",
@@ -6930,7 +9266,13 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "star-wars-tales-comic",
+    "return-to-ord-mantell",
+    "agents-of-chaos-i-hero-s-trial",
+    "c-darth-maul-son-of-dathomir"
+   ]
   },
   {
    "id": "ord-trasi",
@@ -7029,6 +9371,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "oseon",
+   "n": "Oseon",
+   "g": "T-8",
+   "r": "Outer Rim",
+   "k": "system",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Centrality",
+   "note": "The system where Lando plays sabacc, and the setting of the Flamewind that names the second Lando Calrissian Adventure.",
+   "at": [
+    "lando-calrissian-and-the-flamewind-of-oseon"
+   ]
+  },
+  {
    "id": "ossus",
    "n": "Ossus",
    "g": "R-6",
@@ -7045,7 +9401,16 @@ window.SWPLACES = {
    ],
    "sec": "Auril",
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-freedon-nadd-uprising",
+    "the-unseen-queen",
+    "apocalypse",
+    "legacy-broken",
+    "legacy-trust-issues",
+    "legacy-the-ghosts-of-ossus",
+    "c-shadow-of-the-sith"
+   ]
   },
   {
    "id": "otor-s-hub",
@@ -7063,6 +9428,20 @@ window.SWPLACES = {
    "map": "Utor's Hub",
    "v": 1,
    "idxok": 1
+  },
+  {
+   "id": "outland-station",
+   "n": "Outland Station",
+   "g": "T-12",
+   "r": "Outer Rim",
+   "k": "station",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Baxel",
+   "note": "Jango Fett picks up a bounty here in the Bounty Hunter game.",
+   "at": [
+    "bounty-hunter-game"
+   ]
   },
   {
    "id": "ozu",
@@ -7093,7 +9472,10 @@ window.SWPLACES = {
     "The Bad Batch"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-sanctuary-a-bad-batch-novel"
+   ]
   },
   {
    "id": "pacara",
@@ -7106,6 +9488,34 @@ window.SWPLACES = {
    "note": "Mid Rim world hosting a clandestine Resistance base; in 34 ABY the First Order intercepted a transport of new recruits flying from Batuu to Pacara.",
    "idxok": 1,
    "v": 1
+  },
+  {
+   "id": "pakuuni",
+   "n": "Pakuuni",
+   "g": "T-6",
+   "r": "Outer Rim",
+   "k": "system",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Pakuuni",
+   "note": "The third tour of duty in the TIE Fighter game is flown here.",
+   "at": [
+    "xwing-tie-fighter-games"
+   ]
+  },
+  {
+   "id": "palagosal",
+   "n": "Palagosal",
+   "g": "R-17",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Arkanis",
+   "note": "An ocean world of islands in The High Republic: Beware the Nameless.",
+   "at": [
+    "c-the-high-republic-beware-the-nameless"
+   ]
   },
   {
    "id": "palanhi",
@@ -7214,6 +9624,34 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "parmel",
+   "n": "Parmel",
+   "g": "O-18",
+   "r": "Outer Rim",
+   "k": "system",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Parmel",
+   "note": "Two tours of duty in the TIE Fighter game are flown here.",
+   "at": [
+    "xwing-tie-fighter-games"
+   ]
+  },
+  {
+   "id": "parmic",
+   "n": "Parmic",
+   "g": "P-19",
+   "r": "Outer Rim",
+   "k": "system",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Parmic",
+   "note": "The sixth tour of duty in the TIE Fighter game is flown here.",
+   "at": [
+    "xwing-tie-fighter-games"
+   ]
+  },
+  {
    "id": "parnassos",
    "n": "Parnassos",
    "g": "H-6",
@@ -7227,6 +9665,21 @@ window.SWPLACES = {
    ],
    "v": 1,
    "idxok": 1
+  },
+  {
+   "id": "pasaana",
+   "n": "Pasaana",
+   "g": "O-13",
+   "r": "Expansion Region",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Ombakond",
+   "note": "A desert world searched for a wayfinder in The Rise of Skywalker, and watched by Lando in Shadow of the Sith.",
+   "at": [
+    "c-shadow-of-the-sith",
+    "c-tros-novelization"
+   ]
   },
   {
    "id": "pax",
@@ -7279,6 +9732,35 @@ window.SWPLACES = {
    "sec": "Bes Ber Bikade",
    "note": "Dim, cloud-shrouded Expansion Region world, ninth planet of its system, and homeworld of the worm-like Grindalid species.",
    "v": 1
+  },
+  {
+   "id": "phaeda",
+   "n": "Phaeda",
+   "g": "L-6",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Cademimu",
+   "note": "A landing here comes early in Crimson Empire.",
+   "at": [
+    "crimson-empire"
+   ]
+  },
+  {
+   "id": "phaegon-iii",
+   "n": "Phaegon III",
+   "g": "N-17",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Grumani",
+   "note": "The Sith mine Lignan ore here in Crosscurrent.",
+   "map": "Phaegon",
+   "at": [
+    "crosscurrent"
+   ]
   },
   {
    "id": "pheryon",
@@ -7514,7 +9996,10 @@ window.SWPLACES = {
     "The Black Fleet Crisis"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "legacy-into-the-core"
+   ]
   },
   {
    "id": "pressylla",
@@ -7526,6 +10011,20 @@ window.SWPLACES = {
    "src": "https://starwars.fandom.com/wiki/Pressylla_system",
    "note": "Outer Rim system of a red dwarf and three inhospitable planets, holding Pressy's Tumble, an artificial asteroid field mined by the First Order.",
    "v": 1
+  },
+  {
+   "id": "prine",
+   "n": "Prine",
+   "g": "O-16",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Vilonis",
+   "note": "Dass Jennir and Ember crash here in Dark Times: Out of the Wilderness.",
+   "at": [
+    "dark-times-out-of-the-wilderness"
+   ]
   },
   {
    "id": "qat-chrystac",
@@ -7557,7 +10056,10 @@ window.SWPLACES = {
     "Republic Commando: Hard Contact"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "republic-commando-true-colors"
+   ]
   },
   {
    "id": "quarzite",
@@ -7671,6 +10173,36 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "rafa-iv",
+   "n": "Rafa IV",
+   "g": "T-8",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Centrality",
+   "note": "Home of the Sharu ruins and the life crystals of the Lando Calrissian Adventures.",
+   "map": "Rafa",
+   "at": [
+    "lando-calrissian-and-the-flamewind-of-oseon"
+   ]
+  },
+  {
+   "id": "ragoon-vi",
+   "n": "Ragoon VI",
+   "g": "K-9",
+   "r": "Core Worlds",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "The Jedi hold a tracking exercise here in both Jedi Apprentice and Jedi Quest.",
+   "map": "Ragoon",
+   "at": [
+    "the-ties-that-bind",
+    "the-trail-of-the-jedi"
+   ]
+  },
+  {
    "id": "raithal",
    "n": "Raithal",
    "g": "M-9",
@@ -7693,11 +10225,14 @@ window.SWPLACES = {
    "k": "planet",
    "cont": "legends",
    "src": "https://www.jedipedia.net/wiki/Lehon",
-   "note": "Hidden Unknown Regions homeworld of the ancient Rakata and the Star Forge.",
+   "note": "Hidden Unknown Regions homeworld of the ancient Rakata, also called Lehon; site of the Temple of the Ancients and the Star Forge.",
    "works": [
     "Star Wars: Knights of the Old Republic"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "knights-of-the-old-republic-kotor"
+   ]
   },
   {
    "id": "ralltiir",
@@ -7716,7 +10251,12 @@ window.SWPLACES = {
     "Knights of the Old Republic: Days of Fear"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "darth-maul-2000",
+    "empire-princess-warrior",
+    "legacy-renegade"
+   ]
   },
   {
    "id": "rattatak",
@@ -7752,7 +10292,13 @@ window.SWPLACES = {
     "Star Wars: The Force Unleashed"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-fight-to-survive",
+    "crossfire",
+    "the-clone-wars-lightsaber-duels",
+    "star-wars-tales-comic"
+   ]
   },
   {
    "id": "recluse-s-neb",
@@ -7904,6 +10450,21 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "rim-3",
+   "n": "Rim 3",
+   "g": "Q-17",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Kibilini",
+   "note": "Boba Fett catches up with a passenger liner here in Enemy of the Empire.",
+   "map": "Rim",
+   "at": [
+    "boba-fett-enemy-empire"
+   ]
+  },
+  {
    "id": "ringo-vinda",
    "n": "Ringo Vinda",
    "g": "R-7",
@@ -7932,6 +10493,20 @@ window.SWPLACES = {
    "sec": "Tamarin",
    "note": "Outer Rim planet on the hyperlane linking Kabal and Sevarcos; homeworld of Loje Nella, a Riorian in Jabba the Hutt's court.",
    "v": 1
+  },
+  {
+   "id": "rishi",
+   "n": "Rishi",
+   "g": "S-15",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Abrion",
+   "note": "Kit Fisto fights over its exonium mines in The Clone Wars: Gauntlet of Death.",
+   "at": [
+    "the-clone-wars-gauntlet-of-death"
+   ]
   },
   {
    "id": "rishi-moon",
@@ -7965,7 +10540,24 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "shadow-games"
+   ]
+  },
+  {
+   "id": "romin",
+   "n": "Romin",
+   "g": "Q-8",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Romintine",
+   "note": "Obi-Wan's team goes undercover here after Jenna Zan Arbor in The Changing of the Guard.",
+   "at": [
+    "the-changing-of-the-guard"
+   ]
   },
   {
    "id": "roon",
@@ -8033,6 +10625,19 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "ruul",
+   "n": "Ruul",
+   "g": "M-10",
+   "r": "Core Worlds",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Mace Windu meets a circle of dissident Jedi here in Jedi: Mace Windu.",
+   "at": [
+    "jedi-mace-windu"
+   ]
+  },
+  {
    "id": "ruuria",
    "n": "Ruuria",
    "g": "Q-3",
@@ -8059,7 +10664,12 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "jedi-vs-sith",
+    "dark-forces-rebel-agent",
+    "dark-forces-jedi-knight"
+   ]
   },
   {
    "id": "rydonni-prime",
@@ -8091,7 +10701,14 @@ window.SWPLACES = {
     "The Clone Wars: Republic Heroes"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "republic-show-of-force",
+    "empire-a-little-piece-of-home",
+    "jedi-bounty",
+    "c-tales-from-the-nightlands",
+    "c-lords-of-the-sith"
+   ]
   },
   {
    "id": "sacorria",
@@ -8110,6 +10727,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "saffalore",
+   "n": "Saffalore",
+   "g": "S-4",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Corporate Sector",
+   "note": "The Wraiths raid the Binring Biomedical works here in X-Wing: Solo Command.",
+   "at": [
+    "x-wing-solo-command"
+   ]
+  },
+  {
    "id": "saleucami",
    "n": "Saleucami",
    "g": "S-8",
@@ -8126,7 +10757,10 @@ window.SWPLACES = {
     "Empire at War: Forces of Corruption"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "republic-trackdown"
+   ]
   },
   {
    "id": "salient",
@@ -8159,6 +10793,19 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "samaria",
+   "n": "Samaria",
+   "g": "M-11",
+   "r": "Core Worlds",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Ferus Olin's posting in The Last of the Jedi: Return of the Dark Side.",
+   "at": [
+    "return-of-the-dark-side"
+   ]
+  },
+  {
    "id": "sarrassia",
    "n": "Sarrassia",
    "g": "N-17",
@@ -8173,6 +10820,20 @@ window.SWPLACES = {
     "Knight Errant"
    ],
    "v": 1
+  },
+  {
+   "id": "sarrish",
+   "n": "Sarrish",
+   "g": "K-16",
+   "r": "Expansion Region",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Vensensor",
+   "note": "Commander Cody's troops fight for a gun emplacement here in Routine Valor.",
+   "at": [
+    "routine-valor"
+   ]
   },
   {
    "id": "sason",
@@ -8225,6 +10886,19 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "sebaddon",
+   "n": "Sebaddon",
+   "g": "Q-11",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "The world that everyone is after in The Old Republic: Fatal Alliance.",
+   "at": [
+    "the-old-republic-fatal-alliance"
+   ]
+  },
+  {
    "id": "sedratis",
    "n": "Sedratis",
    "g": "M-11",
@@ -8237,6 +10911,20 @@ window.SWPLACES = {
     "The Essential Atlas"
    ],
    "v": 1
+  },
+  {
+   "id": "selaggis",
+   "n": "Selaggis",
+   "g": "N-6",
+   "r": "Outer Rim",
+   "k": "system",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Quelii",
+   "note": "Site of an assault on Warlord Zsinj's Iron Fist in X-Wing: Solo Command.",
+   "at": [
+    "x-wing-solo-command"
+   ]
   },
   {
    "id": "selonia",
@@ -8254,6 +10942,20 @@ window.SWPLACES = {
     "Showdown at Centerpoint"
    ],
    "v": 1
+  },
+  {
+   "id": "sepan",
+   "n": "Sepan",
+   "g": "P-13",
+   "r": "Expansion Region",
+   "k": "system",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Sepan",
+   "note": "The Empire steps into a civil war here in the second tour of the TIE Fighter game.",
+   "at": [
+    "xwing-tie-fighter-games"
+   ]
   },
   {
    "id": "serenno",
@@ -8277,6 +10979,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "sergia",
+   "n": "Sergia",
+   "g": "J-15",
+   "r": "Inner Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Kalakan",
+   "note": "Luke and R2-D2 guard a refuelling post here in Rebels and Rogues.",
+   "at": [
+    "c-rebels-and-rogues"
+   ]
+  },
+  {
    "id": "sernpidal",
    "n": "Sernpidal",
    "g": "L-3",
@@ -8291,7 +11007,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "edge-of-victory-ii-rebirth"
+   ]
   },
   {
    "id": "serroco",
@@ -8310,6 +11029,34 @@ window.SWPLACES = {
    "sec": "Ploo"
   },
   {
+   "id": "sesid",
+   "n": "Sesid",
+   "g": "P-4",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Corva",
+   "note": "Leia's team plants a beacon on a volcano here in Moving Target.",
+   "at": [
+    "c-moving-target"
+   ]
+  },
+  {
+   "id": "seymarti-v",
+   "n": "Seymarti V",
+   "g": "M-13",
+   "r": "Colonies",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "A K'kybak temple stands here in Honor Among Thieves.",
+   "map": "Seymarti",
+   "at": [
+    "honor-among-thieves"
+   ]
+  },
+  {
    "id": "shaum-hii",
    "n": "Shaum Hii",
    "g": "N-5",
@@ -8321,6 +11068,21 @@ window.SWPLACES = {
    "idxok": 1,
    "note": "Outer Rim world of the Tragan Cluster and homeworld of the empathic Kian'thar, who ride bentails and herd derlacs.",
    "v": 1
+  },
+  {
+   "id": "shedu-maad",
+   "n": "Shedu Maad",
+   "g": "O-9",
+   "r": "Inner Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Hapes Cluster",
+   "note": "Home of the Jedi Temple in Crucible.",
+   "at": [
+    "invincible",
+    "crucible"
+   ]
   },
   {
    "id": "shili",
@@ -8355,7 +11117,11 @@ window.SWPLACES = {
    ],
    "v": 1,
    "idxok": 1,
-   "sec": "Chaama"
+   "sec": "Chaama",
+   "at": [
+    "c-the-ashes-of-jedha",
+    "c-the-scourging-of-shu-torun"
+   ]
   },
   {
    "id": "shumavar",
@@ -8401,6 +11167,35 @@ window.SWPLACES = {
     "Bloodline"
    ],
    "v": 1
+  },
+  {
+   "id": "simocadia",
+   "n": "Simocadia",
+   "g": "J-13",
+   "r": "Inner Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Mace Windu defends it in the Clone Wars graphic novellas.",
+   "at": [
+    "the-clone-wars-graphic-novellas"
+   ]
+  },
+  {
+   "id": "simpla-12",
+   "n": "Simpla-12",
+   "g": "O-5",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Kalamith",
+   "note": "Qui-Gon is held in Jenna Zan Arbor's laboratory here in Jedi Apprentice.",
+   "map": "Simpla",
+   "at": [
+    "the-evil-experiment",
+    "the-dangerous-rescue"
+   ]
   },
   {
    "id": "skako",
@@ -8488,16 +11283,35 @@ window.SWPLACES = {
    "g": "Q-17",
    "r": "Outer Rim",
    "k": "planet",
-   "cont": "canon",
+   "cont": "both",
    "src": "https://www.jedipedia.net/wiki/Socorro",
    "sec": "Kibilini",
-   "note": "Lando Calrissian's homeworld; an Outer Rim world in the Gold system near asteroid belts rich in doonium ore, and a shadowport on Maz Kanata's smuggling map.",
+   "note": "In canon, Lando Calrissian's homeworld: an Outer Rim world in the Gold system near asteroid belts rich in doonium ore, and a shadowport on Maz Kanata's smuggling map. In Legends, Cade Skywalker's crew does business here in Legacy.",
    "works": [
     "Star Wars: The Smuggler's Guide"
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "legacy-broken",
+    "legacy-the-ghosts-of-ossus",
+    "legacy-loyalties"
+   ]
+  },
+  {
+   "id": "solem",
+   "n": "Solem",
+   "g": "J-19",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Rayter",
+   "note": "Boba Fett hunts Yolan Bren in its city of G'ai Solem in Empire: Sacrifice.",
+   "at": [
+    "empire-sacrifice"
+   ]
   },
   {
    "id": "sorgan",
@@ -8526,6 +11340,21 @@ window.SWPLACES = {
    "sec": "Meridian",
    "note": "Small terrestrial world in the Meridian sector, well off the main trade routes; homeworld of the Paaerduag, a sentient species formed of two joined beings.",
    "v": 1
+  },
+  {
+   "id": "sorrus",
+   "n": "Sorrus",
+   "g": "O-5",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Kalamith",
+   "note": "The trail of the bounty hunter Ona Nobis leads here twice in the Jedi Apprentice novels.",
+   "at": [
+    "the-evil-experiment",
+    "the-dangerous-rescue"
+   ]
   },
   {
    "id": "spirana",
@@ -8571,7 +11400,25 @@ window.SWPLACES = {
    "works": [
     "Star Wars: The High Republic"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "c-tempest-runner",
+    "c-the-high-republic-trail-of-shadows",
+    "c-the-high-republic-starlight-stories"
+   ]
+  },
+  {
+   "id": "starstation-12",
+   "n": "Starstation 12",
+   "g": "O-20",
+   "r": "Wild Space",
+   "k": "station",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "A station visited by Boba Fett in Enemy of the Empire.",
+   "at": [
+    "boba-fett-enemy-empire"
+   ]
   },
   {
    "id": "stennaros",
@@ -8590,6 +11437,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "stenness",
+   "n": "Stenness",
+   "g": "O-10",
+   "r": "Inner Rim",
+   "k": "system",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Airon",
+   "note": "The Sunriders are ambushed at its hyperspace terminal in The Saga of Nomi Sunrider.",
+   "at": [
+    "tales-of-the-jedi-the-saga-of-nomi-sunri"
+   ]
+  },
+  {
    "id": "stobar",
    "n": "Stobar",
    "g": "M-15",
@@ -8604,6 +11465,49 @@ window.SWPLACES = {
     "The Clone Wars"
    ],
    "v": 1
+  },
+  {
+   "id": "stoga",
+   "n": "Stoga",
+   "g": "T-17",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Bitrose",
+   "note": "A desert world where BoShek escorts Rasha Bex in The Bravery of Being Out of Range.",
+   "at": [
+    "empire-the-bravery-of-being-out-of-range"
+   ]
+  },
+  {
+   "id": "strokill-prime",
+   "n": "Strokill Prime",
+   "g": "U-6",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Calamari",
+   "note": "Site of the Imperial prison that holds King Lee-Char in Mutiny at Mon Cala.",
+   "at": [
+    "c-mutiny-at-mon-cala"
+   ]
+  },
+  {
+   "id": "stygeon-prime",
+   "n": "Stygeon Prime",
+   "g": "Q-6",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Nuiri",
+   "note": "Site of the Spire, the prison that holds Darth Maul in Son of Dathomir.",
+   "map": "Stygeon",
+   "at": [
+    "c-darth-maul-son-of-dathomir"
+   ]
   },
   {
    "id": "subterrel",
@@ -8672,6 +11576,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "taklah",
+   "n": "Ta'Klah",
+   "g": "L-18",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Jjannex",
+   "note": "The Jedi help evacuate it in The Edge of Balance.",
+   "at": [
+    "c-the-high-republic-the-edge-of-balance"
+   ]
+  },
+  {
    "id": "taanab",
    "n": "Taanab",
    "g": "O-8",
@@ -8718,7 +11636,38 @@ window.SWPLACES = {
     "Star Wars: The Force Awakens"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-pirate-s-price",
+    "c-tales-from-a-galaxy-far-far-away-aliens"
+   ]
+  },
+  {
+   "id": "talcim-cluster",
+   "n": "Talcim Cluster",
+   "g": "M-20",
+   "r": "Outer Rim",
+   "k": "cluster",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Cegul",
+   "note": "Site of a hidden Imperial base in X-Wing vs. TIE Fighter.",
+   "at": [
+    "star-wars-x-wing-vs-tie-fighter"
+   ]
+  },
+  {
+   "id": "taloraan",
+   "n": "Taloraan",
+   "g": "I-15",
+   "r": "Expansion Region",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "The Jedi negotiate with the Wind Raiders here in a Clone Wars graphic novella.",
+   "at": [
+    "the-clone-wars-graphic-novellas"
+   ]
   },
   {
    "id": "talus",
@@ -8735,6 +11684,35 @@ window.SWPLACES = {
     "Star Wars Galaxies"
    ],
    "v": 1
+  },
+  {
+   "id": "tandun-iii",
+   "n": "Tandun III",
+   "g": "P-5",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Kalamith",
+   "note": "A treasure hunt leads the Solos here in Millennium Falcon.",
+   "map": "Tandun",
+   "at": [
+    "millennium-falcon"
+   ]
+  },
+  {
+   "id": "targyon",
+   "n": "Targyon",
+   "g": "P-5",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Nembus",
+   "note": "The Grand Inquisitor attacks the Diagu people here in Inquisitors.",
+   "at": [
+    "c-inquisitors"
+   ]
   },
   {
    "id": "taris",
@@ -8757,7 +11735,11 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "knights-of-the-old-republic-flashpoint",
+    "knights-of-the-old-republic-kotor"
+   ]
   },
   {
    "id": "tatooine",
@@ -8798,7 +11780,49 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "knights-of-the-old-republic-kotor",
+    "tpm-novelization",
+    "bounty-hunter-game",
+    "episode-i-anakin-skywalker",
+    "episode-i-queen-amidala",
+    "episode-i-qui-gon-jinn",
+    "aotc-novelization",
+    "hunted",
+    "the-clone-wars-novelization",
+    "decide-your-destiny-crisis-on-coruscant",
+    "kenobi",
+    "the-rise-and-fall-of-darth-vader",
+    "the-life-and-legend-of-obi-wan-kenobi",
+    "shadow-games",
+    "anh-novelization",
+    "star-wars-tales-comic",
+    "ghost-of-the-jedi",
+    "the-brain-spiders",
+    "renegade",
+    "star-wars-3-d",
+    "tales-from-mos-eisley",
+    "tales-from-jabba-s-palace",
+    "the-mandalorian-armor",
+    "slave-ship",
+    "zorba-the-hutt-s-revenge",
+    "queen-of-the-empire",
+    "tatooine-ghost",
+    "promises",
+    "x-wing-mercy-kill",
+    "c-queens-peril",
+    "c-queens-hope",
+    "c-clone-wars-film",
+    "c-outlaws",
+    "c-from-a-certain-point-of-view-return-of-t",
+    "c-the-battle-of-jakku",
+    "c-eyes-like-stars",
+    "c-tros-novelization",
+    "c-legacy-of-vader",
+    "c-myths-fables",
+    "c-life-day-treasury"
+   ]
   },
   {
    "id": "tawl",
@@ -8829,6 +11853,21 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "telerath",
+   "n": "Telerath",
+   "g": "N-7",
+   "r": "Inner Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Nouane",
+   "note": "Dass Jennir goes up against a gang of slavers in a town here in Dark Times: Blue Harvest.",
+   "at": [
+    "knights-of-the-old-republic-reunion",
+    "dark-times-blue-harvest"
+   ]
+  },
+  {
    "id": "telos-iv",
    "n": "Telos IV",
    "g": "Q-4",
@@ -8842,7 +11881,24 @@ window.SWPLACES = {
     "Star Wars: Knights of the Old Republic II — The Sith Lords",
     "Jedi: The Dark Side"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "the-day-of-reckoning"
+   ]
+  },
+  {
+   "id": "temeranc",
+   "n": "Temerancé",
+   "g": "Q-19",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Merel",
+   "note": "Villagers ask Ty Yorrick for help here in Saber for Hire.",
+   "at": [
+    "c-the-high-republic-adventures-saber-for-h"
+   ]
   },
   {
    "id": "tenoo",
@@ -8896,6 +11952,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "tergamenion",
+   "n": "Tergamenion",
+   "g": "M-17",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Grumani",
+   "note": "A Grumani sector world seen at the start of Knight Errant: Escape.",
+   "at": [
+    "knight-errant-escape"
+   ]
+  },
+  {
    "id": "terminus",
    "n": "Terminus",
    "g": "K-20",
@@ -8926,7 +11996,12 @@ window.SWPLACES = {
     "The Clone Wars (novelization)"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-clone-wars-novelization",
+    "the-clone-wars-lightsaber-duels",
+    "c-clone-wars-film"
+   ]
   },
   {
    "id": "thaere",
@@ -8955,6 +12030,22 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "the-wheel",
+   "n": "The Wheel",
+   "g": "R-7",
+   "r": "Mid Rim",
+   "k": "station",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Maldrood",
+   "note": "A space station: neutral ground for talks in the Legacy series and a meeting place in the Republic comics.",
+   "map": "Wheel, The",
+   "at": [
+    "republic-sacrifice",
+    "legacy-trust-issues"
+   ]
+  },
+  {
    "id": "tholoth",
    "n": "Tholoth",
    "g": "N-12",
@@ -8968,6 +12059,20 @@ window.SWPLACES = {
    ],
    "idxok": 1,
    "v": 1
+  },
+  {
+   "id": "thune",
+   "n": "Thune",
+   "g": "I-18",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Wazta",
+   "note": "The Graf children head here for help in Adventures in Wild Space: The Snare.",
+   "at": [
+    "c-adventures-in-wild-space-the-snare"
+   ]
   },
   {
    "id": "thustra",
@@ -9000,7 +12105,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "star-wars-missions"
+   ]
   },
   {
    "id": "tibrin",
@@ -9078,6 +12186,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "tisssharl",
+   "n": "Tiss'sharl",
+   "g": "R-4",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Xappyh",
+   "note": "Darth Vader pays its ruling League a visit in Empire: The Price of Power.",
+   "at": [
+    "empire-the-price-of-power"
+   ]
+  },
+  {
    "id": "tlactehon",
    "n": "Tlactehon",
    "g": "O-13",
@@ -9142,7 +12264,24 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-bounty-hunter"
+   ]
+  },
+  {
+   "id": "toshara",
+   "n": "Toshara",
+   "g": "T-8",
+   "r": "Outer Rim",
+   "k": "moon",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Cadma",
+   "note": "A moon of syndicates and Imperials where Kay Vess crash-lands in Star Wars Outlaws.",
+   "at": [
+    "c-outlaws"
+   ]
   },
   {
    "id": "toydaria",
@@ -9235,6 +12374,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "troska",
+   "n": "Troska",
+   "g": "J-6",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Dantus",
+   "note": "Boba Fett is hired into a feud between an Imperial outpost and a local family here in Overkill.",
+   "at": [
+    "boba-fett-overkill"
+   ]
+  },
+  {
    "id": "tund",
    "n": "Tund",
    "g": "U-8",
@@ -9253,6 +12406,35 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "tureen-vii",
+   "n": "Tureen VII",
+   "g": "K-19",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Kriz",
+   "note": "The captured Harbinger tries to run the Imperial blockade of this world in the Marvel series.",
+   "map": "Tureen",
+   "at": [
+    "c-the-last-flight-of-the-harbinger"
+   ]
+  },
+  {
+   "id": "turrak",
+   "n": "Turrak",
+   "g": "N-19",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Tamarin",
+   "note": "Yoda helps its villagers against marauders in his 2022 miniseries.",
+   "at": [
+    "c-yoda"
+   ]
+  },
+  {
    "id": "tython",
    "n": "Tython",
    "g": "L-10",
@@ -9269,7 +12451,13 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "mapg": "K-10",
-   "v": 1
+   "v": 1,
+   "at": [
+    "force-storm",
+    "prisoner-of-bogan",
+    "force-war",
+    "c-legacy"
+   ]
   },
   {
    "id": "uba",
@@ -9332,7 +12520,11 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-zero-company",
+    "c-the-clone-wars-stories-of-light-and-dark"
+   ]
   },
   {
    "id": "utapau",
@@ -9399,6 +12591,63 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "vaal",
+   "n": "Vaal",
+   "g": "P-5",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Gordian Reach",
+   "note": "Darth Vader comes down here after the Battle of Yavin in Empire: The Savage Heart.",
+   "at": [
+    "empire-the-savage-heart"
+   ]
+  },
+  {
+   "id": "vaced",
+   "n": "Vaced",
+   "g": "J-7",
+   "r": "Mid Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Jalor",
+   "note": "Jadak and Poste meet the Solos here in Millennium Falcon.",
+   "at": [
+    "duel-at-shattered-rock",
+    "millennium-falcon"
+   ]
+  },
+  {
+   "id": "vactooine",
+   "n": "Vactooine",
+   "g": "R-16",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Arkanis",
+   "note": "The setting of the twelfth Star Wars Missions book, The Vactooine Disaster.",
+   "at": [
+    "star-wars-missions"
+   ]
+  },
+  {
+   "id": "valahari",
+   "n": "Valahari",
+   "g": "N-5",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "D'Astan (Valahari)",
+   "note": "Anakin befriends Tofen Vane here in the Dark Horse Clone Wars series.",
+   "at": [
+    "the-clone-wars-dark-horse-comic"
+   ]
+  },
+  {
    "id": "valo",
    "n": "Valo",
    "g": "N-19",
@@ -9434,6 +12683,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "vandos",
+   "n": "Vandos",
+   "g": "Q-7",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Nuiri",
+   "note": "General Grievous fights Jedi rescuers here in his own miniseries.",
+   "at": [
+    "general-grievous-comic"
+   ]
+  },
+  {
    "id": "vanqor",
    "n": "Vanqor",
    "g": "R-5",
@@ -9450,6 +12713,20 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "vanquo",
+   "n": "Vanquo",
+   "g": "O-6",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Meerian",
+   "note": "A mining world where the crew runs a con in Knights of the Old Republic: Flashpoint.",
+   "at": [
+    "knights-of-the-old-republic-flashpoint"
+   ]
+  },
+  {
    "id": "vardos",
    "n": "Vardos",
    "g": "L-9",
@@ -9464,6 +12741,20 @@ window.SWPLACES = {
    ],
    "idxok": 1,
    "v": 1
+  },
+  {
+   "id": "vashka",
+   "n": "Vashka",
+   "g": "Q-17",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Kibilini",
+   "note": "Bazine Netal goes after a stormtrooper's case here in The Perfect Weapon.",
+   "at": [
+    "c-the-perfect-weapon"
+   ]
   },
   {
    "id": "vassek",
@@ -9494,6 +12785,20 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "vendaxa",
+   "n": "Vendaxa",
+   "g": "O-14",
+   "r": "Expansion Region",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Chaykin",
+   "note": "Princess Marasiah is hunted here at the start of Legacy.",
+   "at": [
+    "legacy-broken"
+   ]
+  },
+  {
    "id": "vergesso-asteroids",
    "n": "Vergesso Asteroids",
    "g": "P-18",
@@ -9507,6 +12812,34 @@ window.SWPLACES = {
     "Shadows of the Empire"
    ],
    "v": 1
+  },
+  {
+   "id": "vespaara",
+   "n": "Vespaara",
+   "g": "S-8",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Suolriep",
+   "note": "Home of the Arena where hunter teams compete, in Hunters: Battle for the Arena.",
+   "at": [
+    "c-hunters-battle-for-the-arena"
+   ]
+  },
+  {
+   "id": "vestar",
+   "n": "Vestar",
+   "g": "N-20",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Rseik",
+   "note": "The hunt for Karda begins here in Boba Fett: Enemy of the Empire.",
+   "at": [
+    "boba-fett-enemy-empire"
+   ]
   },
   {
    "id": "vetine",
@@ -9578,7 +12911,51 @@ window.SWPLACES = {
     "Battlefront: Elite Squadron"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "vader-s-fortress"
+   ]
+  },
+  {
+   "id": "vodran",
+   "n": "Vodran",
+   "g": "S-9",
+   "r": "Hutt Space",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "A swamp world: the trainees' first mission in Join the Resistance, and the prison they must leave in Escape from Vodran.",
+   "at": [
+    "c-join-the-resistance",
+    "c-join-the-resistance-escape-from-vodran"
+   ]
+  },
+  {
+   "id": "void-station",
+   "n": "Void Station",
+   "g": "R-14",
+   "r": "Mid Rim",
+   "k": "station",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Bothan",
+   "note": "An asteroid city where Darth Vader looks for Jib Kopatha in Empire: Target: Vader.",
+   "at": [
+    "empire-target-vader"
+   ]
+  },
+  {
+   "id": "volgax",
+   "n": "Volgax",
+   "g": "K-10",
+   "r": "Core Worlds",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Zayne Carrick is made to fight in the Crucible's pits here in Knights of the Old Republic: Destroyer.",
+   "at": [
+    "knights-of-the-old-republic-destroyer"
+   ]
   },
   {
    "id": "vondarc",
@@ -9596,6 +12973,21 @@ window.SWPLACES = {
     "The Essential Atlas"
    ],
    "v": 1
+  },
+  {
+   "id": "vorzyd-4",
+   "n": "Vorzyd 4",
+   "g": "R-6",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Vorzyd",
+   "note": "Sabotage troubles this hard-working world in Jedi Apprentice: The Threat Within.",
+   "map": "Vorzyd",
+   "at": [
+    "the-threat-within"
+   ]
   },
   {
    "id": "voss",
@@ -9628,7 +13020,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "c-vader-down"
+   ]
   },
   {
    "id": "vulpter",
@@ -9723,6 +13118,19 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "wecacoe",
+   "n": "Wecacoe",
+   "g": "K-13",
+   "r": "Colonies",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Cassian Andor slips into an Imperial hangar here and meets K-2SO in their one-shot.",
+   "at": [
+    "c-cassian-k-2so"
+   ]
+  },
+  {
    "id": "woostri",
    "n": "Woostri",
    "g": "M-16",
@@ -9753,7 +13161,23 @@ window.SWPLACES = {
     "The Complete Star Wars Encyclopedia",
     "The Essential Atlas"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "knights-of-the-old-republic-masks"
+   ]
+  },
+  {
+   "id": "woteba",
+   "n": "Woteba",
+   "g": "I-8",
+   "r": "Wild Space",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "Luke and Han look into the Fizz here, among the Killiks, in The Unseen Queen.",
+   "at": [
+    "the-unseen-queen"
+   ]
   },
   {
    "id": "wrea",
@@ -9818,7 +13242,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "pursuit"
+   ]
   },
   {
    "id": "xala",
@@ -9878,7 +13305,10 @@ window.SWPLACES = {
     "X-Wing: The Bacta War",
     "The Essential Atlas"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "edge-of-victory-ii-rebirth"
+   ]
   },
   {
    "id": "yaga-minor",
@@ -9915,7 +13345,41 @@ window.SWPLACES = {
     "Underworld: The Yavin Vassilika",
     "Empire at War: Forces of Corruption"
    ],
-   "v": 1
+   "v": 1,
+   "at": [
+    "empire-the-short-happy-life-of-roons-sew",
+    "target",
+    "trapped",
+    "star-wars-3-d",
+    "star-wars-missions",
+    "the-lost-city-of-the-jedi",
+    "prophets-of-the-dark-side",
+    "i-jedi",
+    "the-golden-globe",
+    "vader-s-fortress",
+    "kenobi-s-blade",
+    "heirs-of-the-force",
+    "lightsabers",
+    "jedi-under-siege",
+    "shards-of-alderaan",
+    "jedi-bounty",
+    "crisis-at-crystal-reef",
+    "c-poe-free-fall"
+   ]
+  },
+  {
+   "id": "yavin-8",
+   "n": "Yavin 8",
+   "g": "P-6",
+   "r": "Outer Rim",
+   "k": "moon",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Gordian Reach",
+   "note": "A moon of Yavin and home of the Melodies, in Junior Jedi Knights: Lyric's World.",
+   "at": [
+    "lyric-s-world"
+   ]
   },
   {
    "id": "yavin-prime",
@@ -9947,7 +13411,10 @@ window.SWPLACES = {
     "Legacy: Noob"
    ],
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "crimson-empire"
+   ]
   },
   {
    "id": "ylesia",
@@ -9968,6 +13435,19 @@ window.SWPLACES = {
    "idxok": 1
   },
   {
+   "id": "yorn-skot",
+   "n": "Yorn Skot",
+   "g": "N-14",
+   "r": "Inner Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "A gas giant above which a luxury liner is sinking in Qui-Gon and Obi-Wan: The Aurorient Express.",
+   "at": [
+    "qui-gon-and-obi-wan-the-aurorient-expres"
+   ]
+  },
+  {
    "id": "yuvern",
    "n": "Yuvern",
    "g": "M-5",
@@ -9979,6 +13459,20 @@ window.SWPLACES = {
    "idxok": 1,
    "note": "Outer Rim homeworld of the Yuvernians, long two-headed snakelike aliens; birthplace of Cane Adiss, a spice smuggler for Jabba the Hutt.",
    "v": 1
+  },
+  {
+   "id": "zaadja",
+   "n": "Zaadja",
+   "g": "R-16",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Savareen",
+   "note": "Obi-Wan and Anakin lead a diversion here in Republic: Forever Young.",
+   "at": [
+    "republic-forever-young"
+   ]
   },
   {
    "id": "zardossa-stix",
@@ -10004,7 +13498,24 @@ window.SWPLACES = {
    "cont": "canon",
    "src": "https://starwars.fandom.com/wiki/Zastiga",
    "note": "Outer Rim world of rusting ruins where the Rebel Alliance leadership met in secret after the Battle of Hoth to plan against the second Death Star.",
-   "v": 1
+   "v": 1,
+   "at": [
+    "c-moving-target"
+   ]
+  },
+  {
+   "id": "zayron",
+   "n": "Zayron",
+   "g": "P-3",
+   "r": "Outer Rim",
+   "k": "planet",
+   "cont": "canon",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "sec": "Corva",
+   "note": "Tensu Run visits his old master here in Inquisitors.",
+   "at": [
+    "c-inquisitors"
+   ]
   },
   {
    "id": "zeffo",
@@ -10089,6 +13600,19 @@ window.SWPLACES = {
    "v": 1
   },
   {
+   "id": "zigoola",
+   "n": "Zigoola",
+   "g": "U-6",
+   "r": "Wild Space",
+   "k": "planet",
+   "cont": "legends",
+   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
+   "note": "A Wild Space world with a Sith temple, where Obi-Wan and Bail Organa are stranded in Wild Space.",
+   "at": [
+    "clone-wars-wild-space"
+   ]
+  },
+  {
    "id": "ziost",
    "n": "Ziost",
    "g": "R-4",
@@ -10103,7 +13627,10 @@ window.SWPLACES = {
    ],
    "mapok": 1,
    "v": 1,
-   "idxok": 1
+   "idxok": 1,
+   "at": [
+    "the-old-republic-annihilation"
+   ]
   },
   {
    "id": "zonama-sekot",
@@ -10701,16 +14228,6 @@ window.SWPLACES = {
    "sec": "Tunka"
   },
   {
-   "id": "a-abtin",
-   "n": "Abtin",
-   "g": "N-19",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Danjar"
-  },
-  {
    "id": "a-abyss",
    "n": "Abyss",
    "g": "S-7",
@@ -11061,16 +14578,6 @@ window.SWPLACES = {
    "sec": "Mbandamonte"
   },
   {
-   "id": "a-ahakista",
-   "n": "Ahakista",
-   "g": "K-3",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Myto"
-  },
-  {
    "id": "a-ahn-krantarium",
    "n": "Ahn Krantarium",
    "g": "P-7",
@@ -11167,16 +14674,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Calaron"
-  },
-  {
-   "id": "a-akuria",
-   "n": "Akuria",
-   "g": "M-5",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Oplovis"
   },
   {
    "id": "a-aldoleem",
@@ -11685,16 +15182,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-aloxor",
-   "n": "Aloxor",
-   "g": "R-11",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Kontahr"
-  },
-  {
    "id": "a-alpheridies",
    "n": "Alpheridies",
    "g": "O-8",
@@ -11923,16 +15410,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Allied Tion"
-  },
-  {
-   "id": "a-ambria",
-   "n": "Ambria",
-   "g": "O-10",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Airon"
   },
   {
    "id": "a-amethia-prime",
@@ -12181,15 +15658,6 @@ window.SWPLACES = {
    "sec": "Sarka"
   },
   {
-   "id": "a-angcord",
-   "n": "Angcord",
-   "g": "I-13",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-angeria",
    "n": "Angeria",
    "g": "O-8",
@@ -12326,16 +15794,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Tharin"
-  },
-  {
-   "id": "a-anobis",
-   "n": "Anobis",
-   "g": "L-7",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Bright Jewel"
   },
   {
    "id": "a-anorelga",
@@ -13104,16 +16562,6 @@ window.SWPLACES = {
    "sec": "Ariarch"
   },
   {
-   "id": "a-aricho",
-   "n": "Aricho",
-   "g": "N-18",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Danjar (Siannach)"
-  },
-  {
    "id": "a-aridinia",
    "n": "Aridinia",
    "g": "M-13",
@@ -13243,16 +16691,6 @@ window.SWPLACES = {
    "sec": "Mikaster"
   },
   {
-   "id": "a-arnot-station",
-   "n": "Arnot Station",
-   "g": "P-16",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Far Xandil"
-  },
-  {
    "id": "a-arnt",
    "n": "Arnt",
    "g": "N-8",
@@ -13329,15 +16767,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Kira"
-  },
-  {
-   "id": "a-arrochar",
-   "n": "Arrochar",
-   "g": "S-8",
-   "r": "Hutt Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-arron-prime",
@@ -13419,16 +16848,6 @@ window.SWPLACES = {
    "sec": "Nuon e Safyd"
   },
   {
-   "id": "a-artorias",
-   "n": "Artorias",
-   "g": "K-3",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Myto"
-  },
-  {
    "id": "a-aruza",
    "n": "Aruza",
    "g": "I-14",
@@ -13465,16 +16884,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Quiberon"
-  },
-  {
-   "id": "a-arzid",
-   "n": "Arzid",
-   "g": "T-9",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Calaron"
   },
   {
    "id": "a-asamin",
@@ -13863,16 +17272,6 @@ window.SWPLACES = {
    "sec": "Kalamith"
   },
   {
-   "id": "a-atoa",
-   "n": "Atoa",
-   "g": "P-10",
-   "r": "Expansion Region",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Ghost Nebula"
-  },
-  {
    "id": "a-ator",
    "n": "Ator",
    "g": "M-10",
@@ -13960,25 +17359,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Hook Nebula"
-  },
-  {
-   "id": "a-atzerri",
-   "n": "Atzerri",
-   "g": "M-13",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-aubadas",
-   "n": "Aubadas",
-   "g": "I-19",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Tunka"
   },
   {
    "id": "a-aur",
@@ -14673,16 +18053,6 @@ window.SWPLACES = {
    "sec": "Corporate Sector"
   },
   {
-   "id": "a-banas",
-   "n": "Banas",
-   "g": "O-17",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Sanbra"
-  },
-  {
    "id": "a-banasthau",
    "n": "Banasthau",
    "g": "O-11",
@@ -14702,17 +18072,6 @@ window.SWPLACES = {
    "sec": "Rayter"
   },
   {
-   "id": "a-banchii",
-   "n": "Banchii",
-   "g": "K-19",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Jjannex",
-   "mapok": 1
-  },
-  {
    "id": "a-bandonia",
    "n": "Bandonia",
    "g": "L-10",
@@ -14729,16 +18088,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-bannistar-station",
-   "n": "Bannistar Station",
-   "g": "O-15",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Hevvrol"
   },
   {
    "id": "a-bantoo",
@@ -14792,17 +18141,6 @@ window.SWPLACES = {
    "sec": "Grumani"
   },
   {
-   "id": "a-barab",
-   "n": "Barab",
-   "g": "U-12",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Albanin",
-   "mapok": 1
-  },
-  {
    "id": "a-barabaras",
    "n": "Barabaras",
    "g": "J-15",
@@ -14847,16 +18185,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Varada"
-  },
-  {
-   "id": "a-baramorra",
-   "n": "Baramorra",
-   "g": "J-4",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Carrion"
   },
   {
    "id": "a-barancar",
@@ -14963,16 +18291,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Seitia"
-  },
-  {
-   "id": "a-barlok",
-   "n": "Barlok",
-   "g": "L-8",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Marcol"
   },
   {
    "id": "a-barnaba",
@@ -15202,17 +18520,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-basteel",
-   "n": "Basteel",
-   "g": "P-3",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Corva",
-   "mapok": 1
-  },
-  {
    "id": "a-bastooine",
    "n": "Bastooine",
    "g": "I-17",
@@ -15269,16 +18576,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Serathrace"
-  },
-  {
-   "id": "a-batuv",
-   "n": "Batuv",
-   "g": "P-12",
-   "r": "Expansion Region",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Askarian"
   },
   {
    "id": "a-baummu",
@@ -15419,16 +18716,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-begeren",
-   "n": "Begeren",
-   "g": "R-4",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Esstran (Sith Worlds)"
-  },
-  {
    "id": "a-beheboth",
    "n": "Beheboth",
    "g": "O-17",
@@ -15446,16 +18733,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-belasco",
-   "n": "Belasco",
-   "g": "O-11",
-   "r": "Expansion Region",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Belasco"
   },
   {
    "id": "a-belassar",
@@ -16200,16 +19477,6 @@ window.SWPLACES = {
    "sec": "Majoor"
   },
   {
-   "id": "a-bimmiel",
-   "n": "Bimmiel",
-   "g": "N-4",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Kanz"
-  },
-  {
    "id": "a-binaros",
    "n": "Binaros",
    "g": "M-21",
@@ -16950,16 +20217,6 @@ window.SWPLACES = {
    "sec": "Rseik"
   },
   {
-   "id": "a-borosk",
-   "n": "Borosk",
-   "g": "K-5",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Prefsbelt"
-  },
-  {
    "id": "a-bortele-cluster",
    "n": "Bortele Cluster",
    "g": "R-8",
@@ -17371,15 +20628,6 @@ window.SWPLACES = {
    "mapok": 1
   },
   {
-   "id": "a-brink-station",
-   "n": "Brink Station",
-   "g": "O-3",
-   "r": "Wild Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-brint-wo",
    "n": "Brint-wo",
    "g": "I-18",
@@ -17711,16 +20959,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Dustig"
-  },
-  {
-   "id": "a-bursant",
-   "n": "Bursant",
-   "g": "Q-9",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Taldot"
   },
   {
    "id": "a-burska",
@@ -18508,15 +21746,6 @@ window.SWPLACES = {
    "sec": "Altier"
   },
   {
-   "id": "a-carnelion",
-   "n": "Carnelion",
-   "g": "J-5",
-   "r": "Wild Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-carnovia",
    "n": "Carnovia",
    "g": "S-12",
@@ -18582,16 +21811,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-carreras",
-   "n": "Carreras",
-   "g": "L-19",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Atravis"
   },
   {
    "id": "a-carrivar",
@@ -18699,16 +21918,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Aparo"
-  },
-  {
-   "id": "a-cataalda",
-   "n": "Cataalda",
-   "g": "R-15",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Onatos"
   },
   {
    "id": "a-cataract-of-moons",
@@ -19016,16 +22225,6 @@ window.SWPLACES = {
    "sec": "Nuiri"
   },
   {
-   "id": "a-cerosha",
-   "n": "Cerosha",
-   "g": "R-7",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Jospro"
-  },
-  {
    "id": "a-cerroban",
    "n": "Cerroban",
    "g": "N-18",
@@ -19124,16 +22323,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Lahara"
-  },
-  {
-   "id": "a-chad",
-   "n": "Chad",
-   "g": "R-7",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Jospro"
   },
   {
    "id": "a-chagar",
@@ -19383,16 +22572,6 @@ window.SWPLACES = {
    "sec": "Hapes Cluster"
   },
   {
-   "id": "a-chashima",
-   "n": "Chashima",
-   "g": "S-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Auril"
-  },
-  {
    "id": "a-chasidron-shoals",
    "n": "Chasidron Shoals",
    "g": "R-8",
@@ -19497,16 +22676,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Seswenna"
-  },
-  {
-   "id": "a-chelloa",
-   "n": "Chelloa",
-   "g": "M-17",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Grumani"
   },
   {
    "id": "a-chemvau",
@@ -19961,15 +23130,6 @@ window.SWPLACES = {
    "sec": "Veragi"
   },
   {
-   "id": "a-cilpar",
-   "n": "Cilpar",
-   "g": "L-13",
-   "r": "Colonies",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-cimarosa",
    "n": "Cimarosa",
    "g": "K-17",
@@ -19998,15 +23158,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Chiss Space*"
-  },
-  {
-   "id": "a-cioran",
-   "n": "Cioran",
-   "g": "L-12",
-   "r": "Core Worlds",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-ciratu",
@@ -20232,16 +23383,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-cog-hive-seven",
-   "n": "Cog Hive Seven",
-   "g": "S-8",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Tharin"
   },
   {
    "id": "a-cole-haddon",
@@ -20848,17 +23989,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Ciutric"
-  },
-  {
-   "id": "a-corvus",
-   "n": "Corvus",
-   "g": "S-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Cronese Mandate",
-   "mapok": 1
   },
   {
    "id": "a-corweillia",
@@ -22236,15 +25366,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-dargulli",
-   "n": "Dargulli",
-   "g": "N-14",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-darie",
    "n": "Darie",
    "g": "Q-14",
@@ -22718,16 +25839,6 @@ window.SWPLACES = {
    "sec": "Javin (Anoat)"
   },
   {
-   "id": "a-delrakkin",
-   "n": "Delrakkin",
-   "g": "K-21",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Kallea"
-  },
-  {
    "id": "a-delrian",
    "n": "Delrian",
    "g": "O-9",
@@ -22824,15 +25935,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Juvex"
-  },
-  {
-   "id": "a-demir",
-   "n": "Demir",
-   "g": "G-6",
-   "r": "Unknown Regions",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-demnadi",
@@ -24187,16 +27289,6 @@ window.SWPLACES = {
    "sec": "Corellian"
   },
   {
-   "id": "a-dorvalla",
-   "n": "Dorvalla",
-   "g": "M-18",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Videnda"
-  },
-  {
    "id": "a-doshan",
    "n": "Doshan",
    "g": "K-8",
@@ -24702,15 +27794,6 @@ window.SWPLACES = {
    "sec": "Steniplis"
   },
   {
-   "id": "a-drongar",
-   "n": "Drongar",
-   "g": "T-5",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-dronseen",
    "n": "Dronseen",
    "g": "P-6",
@@ -25014,17 +28097,6 @@ window.SWPLACES = {
    "sec": "Galov"
   },
   {
-   "id": "a-durkteel",
-   "n": "Durkteel",
-   "g": "Q-10",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Kastolar",
-   "mapok": 1
-  },
-  {
    "id": "a-durollia",
    "n": "Durollia",
    "g": "P-5",
@@ -25197,15 +28269,6 @@ window.SWPLACES = {
    "n": "Eamus",
    "g": "L-13",
    "r": "Core Worlds",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-ebaq",
-   "n": "Ebaq",
-   "g": "M-11",
-   "r": "Deep Core",
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
@@ -26600,16 +29663,6 @@ window.SWPLACES = {
    "sec": "Belshar"
   },
   {
-   "id": "a-excarga",
-   "n": "Excarga",
-   "g": "T-16",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Herios"
-  },
-  {
    "id": "a-exigar",
    "n": "Exigar",
    "g": "N-6",
@@ -26872,16 +29925,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Belderone"
-  },
-  {
-   "id": "a-fallowan",
-   "n": "Fallowan",
-   "g": "P-19",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Sujimis"
   },
   {
    "id": "a-fangol",
@@ -27587,15 +30630,6 @@ window.SWPLACES = {
    "mapok": 1
   },
   {
-   "id": "a-fhost",
-   "n": "Fhost",
-   "g": "H-7",
-   "r": "Wild Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-fial",
    "n": "Fial",
    "g": "S-6",
@@ -27614,16 +30648,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Trianii Space*"
-  },
-  {
-   "id": "a-fikari",
-   "n": "Fikari",
-   "g": "R-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Thanium"
   },
   {
    "id": "a-fikzwaa",
@@ -27820,16 +30844,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Fakir"
-  },
-  {
-   "id": "a-flashpoint",
-   "n": "Flashpoint",
-   "g": "O-7",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Meerian"
   },
   {
    "id": "a-flax",
@@ -28161,15 +31175,6 @@ window.SWPLACES = {
    "n": "Freerock",
    "g": "H-13",
    "r": "Wild Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-frego",
-   "n": "Frego",
-   "g": "L-13",
-   "r": "Core Worlds",
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
@@ -28534,16 +31539,6 @@ window.SWPLACES = {
    "sec": "Cronese Mandate"
   },
   {
-   "id": "a-gaftikar",
-   "n": "Gaftikar",
-   "g": "P-5",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Kalamith"
-  },
-  {
    "id": "a-gagrew-station",
    "n": "Gagrew Station",
    "g": "S-9",
@@ -28621,16 +31616,6 @@ window.SWPLACES = {
    "sec": "Torranix"
   },
   {
-   "id": "a-galantos",
-   "n": "Galantos",
-   "g": "K-10",
-   "r": "Core Worlds",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Farlax"
-  },
-  {
    "id": "a-galara",
    "n": "Galara",
    "g": "Q-8",
@@ -28639,16 +31624,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Roche"
-  },
-  {
-   "id": "a-galator",
-   "n": "Galator",
-   "g": "O-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Belsmuth"
   },
   {
    "id": "a-galboron",
@@ -29091,17 +32066,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Manda"
-  },
-  {
-   "id": "a-gansevor",
-   "n": "Gansevor",
-   "g": "T-14",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Tammuz",
-   "mapok": 1
   },
   {
    "id": "a-ganthel",
@@ -29802,17 +32766,6 @@ window.SWPLACES = {
    "sec": "Primtara"
   },
   {
-   "id": "a-gerrigon",
-   "n": "Gerrigon",
-   "g": "J-17",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Masla",
-   "mapok": 1
-  },
-  {
    "id": "a-gertafuu",
    "n": "Gertafuu",
    "g": "S-18",
@@ -30008,16 +32961,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Tharin (Karstaxon)"
-  },
-  {
-   "id": "a-ghost-moon",
-   "n": "Ghost Moon",
-   "g": "K-16",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Wornal"
   },
   {
    "id": "a-ghost-nebula",
@@ -30284,16 +33227,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Bes Ber Bikade"
-  },
-  {
-   "id": "a-gobindi",
-   "n": "Gobindi",
-   "g": "M-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Noonian"
   },
   {
    "id": "a-gobreton",
@@ -30600,16 +33533,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Trans-Nebular"
-  },
-  {
-   "id": "a-gorse",
-   "n": "Gorse",
-   "g": "O-10",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "mapok": 1
   },
   {
    "id": "a-gorsh",
@@ -31135,17 +34058,6 @@ window.SWPLACES = {
    "sec": "Guagenian"
   },
   {
-   "id": "a-guata",
-   "n": "Guat'a",
-   "g": "P-19",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Torch Nebula",
-   "mapok": 1
-  },
-  {
    "id": "a-guavian-drift",
    "n": "Guavian Drift",
    "g": "P-4",
@@ -31379,15 +34291,6 @@ window.SWPLACES = {
    "sec": "Aparo"
   },
   {
-   "id": "a-haariden",
-   "n": "Haariden",
-   "g": "O-9",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-haaridin",
    "n": "Haaridin",
    "g": "P-4",
@@ -31416,15 +34319,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Herdessa"
-  },
-  {
-   "id": "a-had-abbadon",
-   "n": "Had Abbadon",
-   "g": "L-10",
-   "r": "Deep Core",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-hadi",
@@ -31493,16 +34387,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Kastolar"
-  },
-  {
-   "id": "a-haileap",
-   "n": "Haileap",
-   "g": "I-19",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Tunka (Dalnan)"
   },
   {
    "id": "a-hakara",
@@ -32681,16 +35565,6 @@ window.SWPLACES = {
    "sec": "Yucrales"
   },
   {
-   "id": "a-hissrich",
-   "n": "Hissrich",
-   "g": "R-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Spadja"
-  },
-  {
    "id": "a-hitaka",
    "n": "Hitaka",
    "g": "M-6",
@@ -32787,16 +35661,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-hologram-fun-world",
-   "n": "Hologram Fun World",
-   "g": "S-7",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Phelleem"
   },
   {
    "id": "a-holpern",
@@ -32898,16 +35762,6 @@ window.SWPLACES = {
    "sec": "Lambda"
   },
   {
-   "id": "a-horox",
-   "n": "Horox",
-   "g": "M-5",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Lahara"
-  },
-  {
    "id": "a-horska",
    "n": "Horska",
    "g": "J-9",
@@ -33003,16 +35857,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-hovun",
-   "n": "Hovun",
-   "g": "P-13",
-   "r": "Expansion Region",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Sepan"
   },
   {
    "id": "a-hoxim",
@@ -33151,16 +35995,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Humbarine"
-  },
-  {
-   "id": "a-hurds-moon",
-   "n": "Hurd's Moon",
-   "g": "R-8",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Bortele"
   },
   {
    "id": "a-hurikane",
@@ -33328,16 +36162,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Kalamith"
-  },
-  {
-   "id": "a-hynestia",
-   "n": "Hynestia",
-   "g": "J-13",
-   "r": "Colonies",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Hynestian"
   },
   {
    "id": "a-hyperkarn",
@@ -34588,16 +37412,6 @@ window.SWPLACES = {
    "mapok": 1
   },
   {
-   "id": "a-jaloria",
-   "n": "Jaloria",
-   "g": "J-7",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Jalor"
-  },
-  {
    "id": "a-jalucaz",
    "n": "Jalucaz",
    "g": "L-20",
@@ -34694,16 +37508,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-janfathal",
-   "n": "JanFathal",
-   "g": "K-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Fath"
   },
   {
    "id": "a-jangelle",
@@ -34814,16 +37618,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Trans-Jardeen"
-  },
-  {
-   "id": "a-jaresh",
-   "n": "Jaresh",
-   "g": "P-4",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Corva"
   },
   {
    "id": "a-jargridia",
@@ -35990,15 +38784,6 @@ window.SWPLACES = {
    "sec": "Sombure"
   },
   {
-   "id": "a-kalist",
-   "n": "Kalist",
-   "g": "K-12",
-   "r": "Deep Core",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-kalki-nebula",
    "n": "Kalki Nebula",
    "g": "L-5",
@@ -36107,16 +38892,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Grumani"
-  },
-  {
-   "id": "a-kamdon",
-   "n": "Kamdon",
-   "g": "U-7",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Calamari"
   },
   {
    "id": "a-kamgeddon",
@@ -36380,15 +39155,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Dustig"
-  },
-  {
-   "id": "a-kariek",
-   "n": "Kariek",
-   "g": "I-6",
-   "r": "Wild Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-karinda",
@@ -36667,15 +39433,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Belsmuth"
-  },
-  {
-   "id": "a-kattada",
-   "n": "Kattada",
-   "g": "M-10",
-   "r": "Colonies",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-kaump",
@@ -37123,16 +39880,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-kesh",
-   "n": "Kesh",
-   "g": "U-10",
-   "r": "Wild Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "mapok": 1
-  },
-  {
    "id": "a-keshi",
    "n": "Keshi",
    "g": "U-10",
@@ -37181,15 +39928,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Dimean"
-  },
-  {
-   "id": "a-kestavel",
-   "n": "Kestavel",
-   "g": "K-9",
-   "r": "Colonies",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-kestel",
@@ -37409,25 +40147,6 @@ window.SWPLACES = {
    "sec": "Prefsbelt"
   },
   {
-   "id": "a-khorm",
-   "n": "Khorm",
-   "g": "P-8",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Halori"
-  },
-  {
-   "id": "a-khorya",
-   "n": "Khorya",
-   "g": "S-9",
-   "r": "Hutt Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-khramboa",
    "n": "Khramboa",
    "g": "M-9",
@@ -37465,16 +40184,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Thanium"
-  },
-  {
-   "id": "a-kiamurr",
-   "n": "Kiamurr",
-   "g": "Q-15",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Likasha"
   },
   {
    "id": "a-kidiet-olgo",
@@ -37881,16 +40590,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Prefsbelt"
-  },
-  {
-   "id": "a-kiva",
-   "n": "Kiva",
-   "g": "O-7",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Venaarian"
   },
   {
    "id": "a-kizan",
@@ -39111,16 +41810,6 @@ window.SWPLACES = {
    "sec": "Yucrales"
   },
   {
-   "id": "a-ktathatn",
-   "n": "Ktath'atn",
-   "g": "M-4",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Chopani"
-  },
-  {
    "id": "a-ktil",
    "n": "Ktil",
    "g": "N-9",
@@ -39131,26 +41820,6 @@ window.SWPLACES = {
    "sec": "Ktilac Regions"
   },
   {
-   "id": "a-kuar",
-   "n": "Kuar",
-   "g": "K-10",
-   "r": "Deep Core",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Koros"
-  },
-  {
-   "id": "a-kudo",
-   "n": "Kudo",
-   "g": "K-14",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Corvair"
-  },
-  {
    "id": "a-kuliquo",
    "n": "Kuliquo",
    "g": "L-14",
@@ -39158,17 +41827,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-kullgroon",
-   "n": "Kullgroon",
-   "g": "P-12",
-   "r": "Expansion Region",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Authala",
-   "mapok": 1
   },
   {
    "id": "a-kunas-eye",
@@ -39270,15 +41928,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Elrood"
-  },
-  {
-   "id": "a-kuratooine",
-   "n": "Kuratooine",
-   "g": "J-5",
-   "r": "Wild Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-kuratow",
@@ -39417,15 +42066,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Bes Ber Bikade"
-  },
-  {
-   "id": "a-kynachi",
-   "n": "Kynachi",
-   "g": "J-5",
-   "r": "Wild Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-kyoloria",
@@ -39796,16 +42436,6 @@ window.SWPLACES = {
    "sec": "Tharin (Periphery)"
   },
   {
-   "id": "a-lanteeb",
-   "n": "Lanteeb",
-   "g": "I-17",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Bri'ahl"
-  },
-  {
    "id": "a-lanthe",
    "n": "Lanthe",
    "g": "M-16",
@@ -39824,15 +42454,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Elrood"
-  },
-  {
-   "id": "a-lanz-carpo",
-   "n": "Lanz Carpo",
-   "g": "M-11",
-   "r": "Core Worlds",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-lapez",
@@ -40033,16 +42654,6 @@ window.SWPLACES = {
    "sec": "Hapes Cluster"
   },
   {
-   "id": "a-lenahra",
-   "n": "Lenahra",
-   "g": "J-5",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Velcar"
-  },
-  {
    "id": "a-lengil",
    "n": "Lengil",
    "g": "L-15",
@@ -40051,16 +42662,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Bes Ber Bikade"
-  },
-  {
-   "id": "a-lenico",
-   "n": "Lenico",
-   "g": "L-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Cademimu"
   },
   {
    "id": "a-lenniera",
@@ -40537,15 +43138,6 @@ window.SWPLACES = {
    "sec": "Tion Hegemony"
   },
   {
-   "id": "a-livno",
-   "n": "Livno",
-   "g": "J-21",
-   "r": "Wild Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-livorno",
    "n": "Livorno",
    "g": "R-6",
@@ -40741,16 +43333,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Karthakk"
-  },
-  {
-   "id": "a-lokud",
-   "n": "Lokud",
-   "g": "L-3",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Chopani"
   },
   {
    "id": "a-lol",
@@ -40997,16 +43579,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Tapani"
-  },
-  {
-   "id": "a-loreth",
-   "n": "Loreth",
-   "g": "K-20",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Saijo"
   },
   {
    "id": "a-loretto",
@@ -41290,15 +43862,6 @@ window.SWPLACES = {
    "sec": "Tapani"
   },
   {
-   "id": "a-luprora",
-   "n": "Luprora",
-   "g": "G-7",
-   "r": "Unknown Regions",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-luptoom",
    "n": "Luptoom",
    "g": "M-18",
@@ -41532,16 +44095,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-mhaeli",
-   "n": "M'haeli",
-   "g": "N-15",
-   "r": "Expansion Region",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Majoor"
   },
   {
    "id": "a-mhanna",
@@ -41857,16 +44410,6 @@ window.SWPLACES = {
    "sec": "Uoti"
   },
   {
-   "id": "a-mako-ta",
-   "n": "Mako-Ta",
-   "g": "M-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Noonian"
-  },
-  {
    "id": "a-makthierse",
    "n": "Makthierse",
    "g": "L-20",
@@ -42022,16 +44565,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-malicar",
-   "n": "Malicar",
-   "g": "N-4",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Mieru'kar"
   },
   {
    "id": "a-malkii",
@@ -42428,16 +44961,6 @@ window.SWPLACES = {
    "sec": "Oktos"
   },
   {
-   "id": "a-maramere",
-   "n": "Maramere",
-   "g": "Q-17",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Karthakk"
-  },
-  {
    "id": "a-marasai",
    "n": "Marasai",
    "g": "O-10",
@@ -42652,16 +45175,6 @@ window.SWPLACES = {
    "sec": "Corporate Sector"
   },
   {
-   "id": "a-maryx-minor",
-   "n": "Maryx Minor",
-   "g": "O-19",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Sujimis"
-  },
-  {
    "id": "a-marzoon",
    "n": "Marzoon",
    "g": "I-16",
@@ -42843,15 +45356,6 @@ window.SWPLACES = {
    "sec": "Kessel"
   },
   {
-   "id": "a-mawan",
-   "n": "Mawan",
-   "g": "M-11",
-   "r": "Core Worlds",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-maxca",
    "n": "Maxca",
    "g": "O-14",
@@ -43009,16 +45513,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-megalox-beta",
-   "n": "Megalox Beta",
-   "g": "L-15",
-   "r": "Expansion Region",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Bes Ber Bikade"
-  },
-  {
    "id": "a-megaria",
    "n": "Megaria",
    "g": "M-8",
@@ -43124,16 +45618,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Immalia"
-  },
-  {
-   "id": "a-melida-daan",
-   "n": "Melida/Daan",
-   "g": "P-17",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Cadavine"
   },
   {
    "id": "a-meligin",
@@ -43391,16 +45875,6 @@ window.SWPLACES = {
    "sec": "Chaykin"
   },
   {
-   "id": "a-merson",
-   "n": "Merson",
-   "g": "O-10",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "mapok": 1
-  },
-  {
    "id": "a-merthia",
    "n": "Merthia",
    "g": "N-13",
@@ -43507,17 +45981,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Eidoloni"
-  },
-  {
-   "id": "a-metagos",
-   "n": "Metagos",
-   "g": "T-8",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Cadma",
-   "mapok": 1
   },
   {
    "id": "a-metalorn",
@@ -43766,17 +46229,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "D'Aelgoth"
-  },
-  {
-   "id": "a-mina-rau",
-   "n": "Mina-Rau",
-   "g": "O-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "D'Astan",
-   "mapok": 1
   },
   {
    "id": "a-minashee",
@@ -44253,16 +46705,6 @@ window.SWPLACES = {
    "sec": "Doldur"
   },
   {
-   "id": "a-monta",
-   "n": "Monta",
-   "g": "Q-16",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Daimar"
-  },
-  {
    "id": "a-montalsia",
    "n": "Montalsia",
    "g": "M-11",
@@ -44351,16 +46793,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-moorjhone",
-   "n": "Moorjhone",
-   "g": "R-7",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Jospro"
   },
   {
    "id": "a-mooshie-cluster",
@@ -44670,16 +47102,6 @@ window.SWPLACES = {
    "sec": "Fakir"
   },
   {
-   "id": "a-mrlsst",
-   "n": "Mrlsst",
-   "g": "L-13",
-   "r": "Colonies",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Tapani"
-  },
-  {
    "id": "a-msst",
    "n": "Msst",
    "g": "P-7",
@@ -44735,17 +47157,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-munt-ontdal",
-   "n": "Munt Ontdal",
-   "g": "Q-13",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Fei Hu",
-   "mapok": 1
   },
   {
    "id": "a-muntro",
@@ -44814,16 +47225,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Zuma (Moddell)"
-  },
-  {
-   "id": "a-murninkam",
-   "n": "Murninkam",
-   "g": "O-3",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Corva"
   },
   {
    "id": "a-musca",
@@ -44926,16 +47327,6 @@ window.SWPLACES = {
    "mapok": 1
   },
   {
-   "id": "a-mylok",
-   "n": "Mylok",
-   "g": "L-20",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Airam"
-  },
-  {
    "id": "a-mynock-7-station",
    "n": "Mynock 7 Station",
    "g": "M-18",
@@ -44944,17 +47335,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Mayagil"
-  },
-  {
-   "id": "a-mynos",
-   "n": "Mynos",
-   "g": "R-17",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Dalchon",
-   "mapok": 1
   },
   {
    "id": "a-myomar",
@@ -45361,16 +47741,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-nar-kaaga",
-   "n": "Nar Kaaga",
-   "g": "S-13",
-   "r": "Hutt Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "mapok": 1
-  },
-  {
    "id": "a-nar-kanji",
    "n": "Nar Kanji",
    "g": "S-9",
@@ -45657,16 +48027,6 @@ window.SWPLACES = {
    "sec": "Chommell"
   },
   {
-   "id": "a-necropolis",
-   "n": "Necropolis",
-   "g": "H-16",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Zuma (Sugai)"
-  },
-  {
    "id": "a-nedij",
    "n": "Nedij",
    "g": "Q-19",
@@ -45886,16 +48246,6 @@ window.SWPLACES = {
    "sec": "Senex"
   },
   {
-   "id": "a-neral",
-   "n": "Neral",
-   "g": "M-11",
-   "r": "Core Worlds",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Corellian"
-  },
-  {
    "id": "a-neree",
    "n": "Neree",
    "g": "S-9",
@@ -46024,16 +48374,6 @@ window.SWPLACES = {
    "sec": "Sprizen"
   },
   {
-   "id": "a-new-apsolon",
-   "n": "New Apsolon",
-   "g": "P-10",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Terr'skiar"
-  },
-  {
    "id": "a-new-ator",
    "n": "New Ator",
    "g": "R-16",
@@ -46141,16 +48481,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Ciutric"
-  },
-  {
-   "id": "a-new-holstice",
-   "n": "New Holstice",
-   "g": "R-7",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Maldrood"
   },
   {
    "id": "a-new-javis",
@@ -47167,16 +49497,6 @@ window.SWPLACES = {
    "sec": "Hook Nebula"
   },
   {
-   "id": "a-null",
-   "n": "Null",
-   "g": "N-7",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Trans-Vulta"
-  },
-  {
    "id": "a-numatra",
    "n": "Numatra",
    "g": "L-12",
@@ -47570,16 +49890,6 @@ window.SWPLACES = {
    "mapok": 1
   },
   {
-   "id": "a-odacer-faustin",
-   "n": "Odacer-Faustin",
-   "g": "Q-5",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Esstran (Sith Worlds)"
-  },
-  {
    "id": "a-odessen",
    "n": "Odessen",
    "g": "G-13",
@@ -47616,16 +49926,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Meridian"
-  },
-  {
-   "id": "a-odryn",
-   "n": "Odryn",
-   "g": "N-7",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Noonian"
   },
   {
    "id": "a-odynnia-gavo",
@@ -47925,15 +50225,6 @@ window.SWPLACES = {
    "sec": "Kibilini"
   },
   {
-   "id": "a-omonoth",
-   "n": "Omonoth",
-   "g": "M-8",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-ompersan",
    "n": "Ompersan",
    "g": "K-5",
@@ -48048,16 +50339,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Irnaj"
-  },
-  {
-   "id": "a-ontotho",
-   "n": "Ontotho",
-   "g": "P-4",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Nembus"
   },
   {
    "id": "a-ookbat",
@@ -48180,17 +50461,6 @@ window.SWPLACES = {
    "sec": "Lahara"
   },
   {
-   "id": "a-oosalon",
-   "n": "Oosalon",
-   "g": "U-12",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Baxel",
-   "mapok": 1
-  },
-  {
    "id": "a-ootoo-prime",
    "n": "Ootoo Prime",
    "g": "K-18",
@@ -48209,16 +50479,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Morshdine"
-  },
-  {
-   "id": "a-oovo",
-   "n": "Oovo",
-   "g": "S-8",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Tharin"
   },
   {
    "id": "a-oovri",
@@ -49248,17 +51508,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-oseon",
-   "n": "Oseon",
-   "g": "T-8",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Centrality",
-   "mapok": 1
-  },
-  {
    "id": "a-oshetti",
    "n": "Oshetti",
    "g": "R-3",
@@ -49532,16 +51781,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-outland-station",
-   "n": "Outland Station",
-   "g": "T-12",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Baxel"
-  },
-  {
    "id": "a-ova",
    "n": "Ova",
    "g": "O-6",
@@ -49741,16 +51980,6 @@ window.SWPLACES = {
    "sec": "Kanchen"
   },
   {
-   "id": "a-pakuuni",
-   "n": "Pakuuni",
-   "g": "T-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Pakuuni"
-  },
-  {
    "id": "a-pal-goral",
    "n": "Pal Goral",
    "g": "R-4",
@@ -49759,17 +51988,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Mortex"
-  },
-  {
-   "id": "a-palagosal",
-   "n": "Palagosal",
-   "g": "R-17",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Arkanis",
-   "mapok": 1
   },
   {
    "id": "a-palawa",
@@ -50114,26 +52332,6 @@ window.SWPLACES = {
    "sec": "Ariarch"
   },
   {
-   "id": "a-parmel",
-   "n": "Parmel",
-   "g": "O-18",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Parmel"
-  },
-  {
-   "id": "a-parmic",
-   "n": "Parmic",
-   "g": "P-19",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Parmic"
-  },
-  {
    "id": "a-parozha",
    "n": "Parozha",
    "g": "M-16",
@@ -50201,17 +52399,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Onatos"
-  },
-  {
-   "id": "a-pasaana",
-   "n": "Pasaana",
-   "g": "O-13",
-   "r": "Expansion Region",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Ombakond",
-   "mapok": 1
   },
   {
    "id": "a-pasher",
@@ -50850,26 +53037,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Nuon e Safyd"
-  },
-  {
-   "id": "a-phaeda",
-   "n": "Phaeda",
-   "g": "L-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Cademimu"
-  },
-  {
-   "id": "a-phaegon",
-   "n": "Phaegon",
-   "g": "N-17",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Grumani"
   },
   {
    "id": "a-phandas",
@@ -52130,16 +54297,6 @@ window.SWPLACES = {
    "sec": "Allied Tion"
   },
   {
-   "id": "a-prine",
-   "n": "Prine",
-   "g": "O-16",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Vilonis"
-  },
-  {
    "id": "a-priole-danna",
    "n": "Priole Danna",
    "g": "O-5",
@@ -53071,16 +55228,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-rafa",
-   "n": "Rafa",
-   "g": "T-8",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Centrality"
-  },
-  {
    "id": "a-rafft",
    "n": "Rafft",
    "g": "J-8",
@@ -53144,15 +55291,6 @@ window.SWPLACES = {
    "n": "Rago",
    "g": "I-7",
    "r": "Wild Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-ragoon",
-   "n": "Ragoon",
-   "g": "K-9",
-   "r": "Core Worlds",
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
@@ -54664,16 +56802,6 @@ window.SWPLACES = {
    "mapok": 1
   },
   {
-   "id": "a-rim",
-   "n": "Rim",
-   "g": "Q-17",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Kibilini"
-  },
-  {
    "id": "a-rimbaux",
    "n": "Rimbaux",
    "g": "M-6",
@@ -54870,17 +56998,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Tion Hegemony"
-  },
-  {
-   "id": "a-rishi",
-   "n": "Rishi",
-   "g": "S-15",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Abrion",
-   "mapok": 1
   },
   {
    "id": "a-risso",
@@ -55082,16 +57199,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Quelii"
-  },
-  {
-   "id": "a-romin",
-   "n": "Romin",
-   "g": "Q-8",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Romintine"
   },
   {
    "id": "a-romossobar",
@@ -55505,15 +57612,6 @@ window.SWPLACES = {
    "sec": "Altier"
   },
   {
-   "id": "a-ruul",
-   "n": "Ruul",
-   "g": "M-10",
-   "r": "Core Worlds",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-ruweln",
    "n": "Ruweln",
    "g": "R-14",
@@ -55760,16 +57858,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Halla"
-  },
-  {
-   "id": "a-saffalore",
-   "n": "Saffalore",
-   "g": "S-4",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Corporate Sector"
   },
   {
    "id": "a-safrifa",
@@ -56029,15 +58117,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Tennuutta"
-  },
-  {
-   "id": "a-samaria",
-   "n": "Samaria",
-   "g": "M-11",
-   "r": "Core Worlds",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-samarine",
@@ -56420,16 +58499,6 @@ window.SWPLACES = {
    "sec": "Brevost"
   },
   {
-   "id": "a-sarrish",
-   "n": "Sarrish",
-   "g": "K-16",
-   "r": "Expansion Region",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Vensensor"
-  },
-  {
    "id": "a-sartoy",
    "n": "Sartoy",
    "g": "N-3",
@@ -56570,15 +58639,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Sluis",
    "mapok": 1
-  },
-  {
-   "id": "a-sebaddon",
-   "n": "Sebaddon",
-   "g": "Q-11",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-sebiris",
@@ -56737,16 +58797,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Hapes Cluster"
-  },
-  {
-   "id": "a-selaggis",
-   "n": "Selaggis",
-   "g": "N-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Quelii"
   },
   {
    "id": "a-selavia",
@@ -56954,17 +59004,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-sepan",
-   "n": "Sepan",
-   "g": "P-13",
-   "r": "Expansion Region",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Sepan",
-   "mapok": 1
-  },
-  {
    "id": "a-septevorres",
    "n": "Septevorres",
    "g": "R-7",
@@ -57046,16 +59085,6 @@ window.SWPLACES = {
    "sec": "Tashtor"
   },
   {
-   "id": "a-sergia",
-   "n": "Sergia",
-   "g": "J-15",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Kalakan"
-  },
-  {
    "id": "a-serianan",
    "n": "Serianan",
    "g": "P-2",
@@ -57123,17 +59152,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-sesid",
-   "n": "Sesid",
-   "g": "P-4",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Corva",
-   "mapok": 1
   },
   {
    "id": "a-sespe",
@@ -57283,15 +59301,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Sarin"
-  },
-  {
-   "id": "a-seymarti",
-   "n": "Seymarti",
-   "g": "M-13",
-   "r": "Colonies",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-seyugi",
@@ -57556,16 +59565,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Immerian Outback"
-  },
-  {
-   "id": "a-shedu-maad",
-   "n": "Shedu Maad",
-   "g": "O-9",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Hapes Cluster"
   },
   {
    "id": "a-sheela",
@@ -58228,15 +60227,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-simocadia",
-   "n": "Simocadia",
-   "g": "J-13",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-simoom",
    "n": "Simoom",
    "g": "L-18",
@@ -58255,16 +60245,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Mortex"
-  },
-  {
-   "id": "a-simpla",
-   "n": "Simpla",
-   "g": "O-5",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Kalamith"
   },
   {
    "id": "a-simra",
@@ -58908,16 +60888,6 @@ window.SWPLACES = {
    "sec": "Lothal"
   },
   {
-   "id": "a-solem",
-   "n": "Solem",
-   "g": "J-19",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Rayter"
-  },
-  {
    "id": "a-solibus",
    "n": "Solibus",
    "g": "K-15",
@@ -59162,16 +61132,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Yushan"
-  },
-  {
-   "id": "a-sorrus",
-   "n": "Sorrus",
-   "g": "O-5",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Kalamith"
   },
   {
    "id": "a-sortuvia",
@@ -59638,15 +61598,6 @@ window.SWPLACES = {
    "sec": "Oricho"
   },
   {
-   "id": "a-starstation-12",
-   "n": "StarStation 12",
-   "g": "O-20",
-   "r": "Wild Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-starswarm-cluster",
    "n": "Starswarm Cluster",
    "g": "L-10",
@@ -59725,16 +61676,6 @@ window.SWPLACES = {
    "sec": "Juris"
   },
   {
-   "id": "a-stenness",
-   "n": "Stenness",
-   "g": "O-10",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Airon"
-  },
-  {
    "id": "a-stenos",
    "n": "Stenos",
    "g": "R-5",
@@ -59805,16 +61746,6 @@ window.SWPLACES = {
    "sec": "Garwian Unity*"
   },
   {
-   "id": "a-stoga",
-   "n": "Stoga",
-   "g": "T-17",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Bitrose"
-  },
-  {
    "id": "a-storinal",
    "n": "Storinal",
    "g": "N-6",
@@ -59870,27 +61801,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-strokill-prime",
-   "n": "Strokill Prime",
-   "g": "U-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Calamari"
-  },
-  {
-   "id": "a-stygeon",
-   "n": "Stygeon",
-   "g": "Q-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Nuiri",
-   "mapok": 1
   },
   {
    "id": "a-stygian-caldera",
@@ -60403,16 +62313,6 @@ window.SWPLACES = {
    "sec": "Nuon e Safyd"
   },
   {
-   "id": "a-taklah",
-   "n": "Ta'klah",
-   "g": "L-18",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Jjannex"
-  },
-  {
    "id": "a-tabiid",
    "n": "Tabiid",
    "g": "Q-7",
@@ -60571,16 +62471,6 @@ window.SWPLACES = {
    "sec": "Hapes Cluster"
   },
   {
-   "id": "a-talcim-cluster",
-   "n": "Talcim Cluster",
-   "g": "M-20",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Cegul"
-  },
-  {
    "id": "a-taldorrah",
    "n": "Taldorrah",
    "g": "N-14",
@@ -60708,15 +62598,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Varada"
-  },
-  {
-   "id": "a-taloraan",
-   "n": "Taloraan",
-   "g": "I-15",
-   "r": "Expansion Region",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-taloron",
@@ -60944,16 +62825,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-tandun",
-   "n": "Tandun",
-   "g": "P-5",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Kalamith"
   },
   {
    "id": "a-tangar",
@@ -61278,16 +63149,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Rayter"
-  },
-  {
-   "id": "a-targyon",
-   "n": "Targyon",
-   "g": "P-5",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Nembus"
   },
   {
    "id": "a-tarhassan",
@@ -61853,16 +63714,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-telerath",
-   "n": "Telerath",
-   "g": "N-7",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Nouane"
-  },
-  {
    "id": "a-teljkon",
    "n": "Teljkon",
    "g": "O-11",
@@ -61968,16 +63819,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Antemeridian"
-  },
-  {
-   "id": "a-temeranc",
-   "n": "Temerancé",
-   "g": "Q-19",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Merel"
   },
   {
    "id": "a-temesher",
@@ -62103,16 +63944,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Farrfin"
-  },
-  {
-   "id": "a-tergamenion",
-   "n": "Tergamenion",
-   "g": "M-17",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Grumani"
   },
   {
    "id": "a-teriona",
@@ -63123,16 +64954,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-thune",
-   "n": "Thune",
-   "g": "I-18",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Wazta"
-  },
-  {
    "id": "a-thurhanna-minor",
    "n": "Thurhanna Minor",
    "g": "R-4",
@@ -63436,16 +65257,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-tisssharl",
-   "n": "Tiss'sharl",
-   "g": "R-4",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Xappyh"
   },
   {
    "id": "a-tizon",
@@ -63872,17 +65683,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Brak"
-  },
-  {
-   "id": "a-toshara",
-   "n": "Toshara",
-   "g": "T-8",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Cadma",
-   "mapok": 1
   },
   {
    "id": "a-toskhowwl",
@@ -64519,16 +66319,6 @@ window.SWPLACES = {
    "sec": "Cegul"
   },
   {
-   "id": "a-troska",
-   "n": "Troska",
-   "g": "J-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Dantus"
-  },
-  {
    "id": "a-troxar",
    "n": "Troxar",
    "g": "L-15",
@@ -64824,16 +66614,6 @@ window.SWPLACES = {
    "mapok": 1
   },
   {
-   "id": "a-tureen",
-   "n": "Tureen",
-   "g": "K-19",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Kriz"
-  },
-  {
    "id": "a-turkana",
    "n": "Turkana",
    "g": "T-6",
@@ -64842,17 +66622,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Pakuuni"
-  },
-  {
-   "id": "a-turrak",
-   "n": "Turrak",
-   "g": "N-19",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Tamarin",
-   "mapok": 1
   },
   {
    "id": "a-turrani",
@@ -65979,16 +67748,6 @@ window.SWPLACES = {
    "sec": "Roche"
   },
   {
-   "id": "a-vaal",
-   "n": "Vaal",
-   "g": "P-5",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Gordian Reach"
-  },
-  {
    "id": "a-vaathkree",
    "n": "Vaathkree",
    "g": "S-8",
@@ -65997,26 +67756,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Tharin (Periphery)"
-  },
-  {
-   "id": "a-vaced",
-   "n": "Vaced",
-   "g": "J-7",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Jalor"
-  },
-  {
-   "id": "a-vactooine",
-   "n": "Vactooine",
-   "g": "R-16",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Arkanis"
   },
   {
    "id": "a-vadnay",
@@ -66123,16 +67862,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-valahari",
-   "n": "Valahari",
-   "g": "N-5",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "D'Astan (Valahari)"
   },
   {
    "id": "a-valashar",
@@ -66373,16 +68102,6 @@ window.SWPLACES = {
    "mapok": 1
   },
   {
-   "id": "a-vandos",
-   "n": "Vandos",
-   "g": "Q-7",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Nuiri"
-  },
-  {
    "id": "a-vandron",
    "n": "Vandron",
    "g": "L-17",
@@ -66457,16 +68176,6 @@ window.SWPLACES = {
    "k": "system",
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-vanquo",
-   "n": "Vanquo",
-   "g": "O-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Meerian"
   },
   {
    "id": "a-vantillia",
@@ -66686,16 +68395,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Zuma (Moddell)"
-  },
-  {
-   "id": "a-vashka",
-   "n": "Vashka",
-   "g": "Q-17",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Kibilini"
   },
   {
    "id": "a-vastrip",
@@ -66953,16 +68652,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Kwymar"
-  },
-  {
-   "id": "a-vendaxa",
-   "n": "Vendaxa",
-   "g": "O-14",
-   "r": "Expansion Region",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Chaykin"
   },
   {
    "id": "a-vendrak",
@@ -67384,16 +69073,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-vespaara",
-   "n": "Vespaara",
-   "g": "S-8",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Suolriep"
-  },
-  {
    "id": "a-vessitoar",
    "n": "Vessitoar",
    "g": "M-6",
@@ -67402,16 +69081,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Ottega"
-  },
-  {
-   "id": "a-vestar",
-   "n": "Vestar",
-   "g": "N-20",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Rseik"
   },
   {
    "id": "a-vestor-nebula",
@@ -67807,15 +69476,6 @@ window.SWPLACES = {
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
-   "id": "a-vodran",
-   "n": "Vodran",
-   "g": "S-9",
-   "r": "Hutt Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-vogel",
    "n": "Vogel",
    "g": "M-16",
@@ -67855,16 +69515,6 @@ window.SWPLACES = {
    "sec": "Chopani"
   },
   {
-   "id": "a-void-station",
-   "n": "Void Station",
-   "g": "R-14",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Bothan"
-  },
-  {
    "id": "a-voidfire-nebula",
    "n": "Voidfire Nebula",
    "g": "N-13",
@@ -67878,15 +69528,6 @@ window.SWPLACES = {
    "id": "a-voktunma",
    "n": "Voktunma",
    "g": "M-11",
-   "r": "Core Worlds",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
-   "id": "a-volgax",
-   "n": "Volgax",
-   "g": "K-10",
    "r": "Core Worlds",
    "k": "system",
    "cont": "unknown",
@@ -68113,17 +69754,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Juris"
-  },
-  {
-   "id": "a-vorzyd",
-   "n": "Vorzyd",
-   "g": "R-6",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Vorzyd",
-   "mapok": 1
   },
   {
    "id": "a-vosch-cluster",
@@ -68520,15 +70150,6 @@ window.SWPLACES = {
    "sec": "Wazta"
   },
   {
-   "id": "a-wecacoe",
-   "n": "Wecacoe",
-   "g": "K-13",
-   "r": "Colonies",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-weerden",
    "n": "Weerden",
    "g": "K-9",
@@ -68695,16 +70316,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Perkell"
-  },
-  {
-   "id": "a-wheel-the",
-   "n": "Wheel, The",
-   "g": "R-7",
-   "r": "Mid Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Maldrood"
   },
   {
    "id": "a-whelori",
@@ -68949,15 +70560,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Elrood"
-  },
-  {
-   "id": "a-woteba",
-   "n": "Woteba",
-   "g": "I-8",
-   "r": "Wild Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-wranag",
@@ -70049,15 +71651,6 @@ window.SWPLACES = {
    "sec": "Tharin"
   },
   {
-   "id": "a-yorn-skot",
-   "n": "Yorn Skot",
-   "g": "N-14",
-   "r": "Inner Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
-  },
-  {
    "id": "a-yoturba",
    "n": "Yoturba",
    "g": "I-7",
@@ -70234,16 +71827,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Tamarin"
-  },
-  {
-   "id": "a-zaadja",
-   "n": "Zaadja",
-   "g": "R-16",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Savareen"
   },
   {
    "id": "a-zabba",
@@ -70464,17 +72047,6 @@ window.SWPLACES = {
    "sec": "Gomar"
   },
   {
-   "id": "a-zayron",
-   "n": "Zayron",
-   "g": "P-3",
-   "r": "Outer Rim",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
-   "sec": "Corva",
-   "mapok": 1
-  },
-  {
    "id": "a-zchtek",
    "n": "Zchtek",
    "g": "R-8",
@@ -70678,15 +72250,6 @@ window.SWPLACES = {
    "cont": "unknown",
    "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf",
    "sec": "Kallea"
-  },
-  {
-   "id": "a-zigoola",
-   "n": "Zigoola",
-   "g": "U-6",
-   "r": "Wild Space",
-   "k": "system",
-   "cont": "unknown",
-   "src": "https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf"
   },
   {
    "id": "a-zimara",

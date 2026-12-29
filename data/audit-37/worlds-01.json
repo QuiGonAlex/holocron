@@ -1,0 +1,348 @@
+[
+ {
+  "id": "c-a-new-dawn",
+  "worlds": [
+   {
+    "n": "Gorse",
+    "detail": "mining world; Gorse City, Shaketown",
+    "src": "https://starwars.archivum.wiki/article/A_New_Dawn_(novel)"
+   },
+   {
+    "n": "Cynda",
+    "detail": "mined moon of Gorse that Vidian plans to destroy",
+    "src": "https://starwars.archivum.wiki/article/A_New_Dawn_(novel)"
+   },
+   {
+    "n": "Calcoraan Depot",
+    "detail": "Imperial supply base the rebels sabotage",
+    "src": "https://starwars.archivum.wiki/article/A_New_Dawn_(novel)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Kanan and Hera join against Count Vidian in the Gorse system",
+  "src": "https://starwars.archivum.wiki/article/A_New_Dawn_(novel)",
+  "doubt": ""
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-snare",
+  "worlds": [
+   {
+    "n": "Thune",
+    "detail": "destination in search of help; Korda trap",
+    "src": "https://starwarscanontimeline.com/book/adventures-in-wild-space-the-snare/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Children head to Thune for help; their search leads to a frontier world where Korda set a trap",
+  "src": "https://starwarscanontimeline.com/book/adventures-in-wild-space-the-snare/",
+  "doubt": "Page names Thune as destination and describes the trap on an unnamed ancient frontier world; that they are the same is an inference"
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-nest",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Lead takes them to an unnamed jungle planet",
+  "src": "https://starwars.archivum.wiki/article/Adventures_in_Wild_Space:_The_Nest",
+  "doubt": "No page read names the planet"
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-dark",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Shade's ship is attacked by an unknown species while taking the children to Korda",
+  "src": "https://penguinrandomhouse.com/books/815761/star-wars-adventures-in-wild-space-books-4-6-by-disney-lucasfilm-press",
+  "doubt": "Publisher titles book 4 'The Darkness'; action is aboard a ship, no world named"
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-escape",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Parents seized on an unnamed planet; children escape and set off for Thune",
+  "src": "https://starwars.archivum.wiki/article/Adventures_in_Wild_Space:_The_Escape",
+  "doubt": "Starting planet not named; Thune is only a destination"
+ },
+ {
+  "id": "c-alphabet-squadron",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Five New Republic pilots in different fighters hunt Shadow Wing",
+  "src": "https://starwars.archivum.wiki/article/Alphabet_Squadron_(novel)",
+  "doubt": ""
+ },
+ {
+  "id": "c-alphabet-victorys-price",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Trilogy finale against Shadow Wing",
+  "src": "https://starwars.archivum.wiki/article/Victory%27s_Price",
+  "doubt": ""
+ },
+ {
+  "id": "c-battlefront-twilight",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rebel 61st Mobile Infantry ground campaigns",
+  "src": "https://starwars.archivum.wiki/article/Battlefront:_Twilight_Company",
+  "doubt": ""
+ },
+ {
+  "id": "c-beckett",
+  "worlds": [
+   {
+    "n": "Hovun IV",
+    "detail": "cantina con and chip theft from Dvorad",
+    "src": "https://starwars.archivum.wiki/article/Beckett_1"
+   },
+   {
+    "n": "Munt Ontdal",
+    "detail": "space station where the Cloud-Riders ambush them",
+    "src": "https://starwars.archivum.wiki/article/Beckett_1"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Beckett crew chases ID chips; Enfys Nest ambush",
+  "src": "https://starwars.archivum.wiki/article/Beckett_1",
+  "doubt": ""
+ },
+ {
+  "id": "c-before-the-awakening",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Finn, Rey and Poe stories before The Force Awakens",
+  "src": "https://starwars.archivum.wiki/article/Before_the_Awakening",
+  "doubt": ""
+ },
+ {
+  "id": "c-bounty-hunters-comic",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ethan Sacks series; Valance, Boba Fett, Bossk",
+  "src": "https://www.starwars.com/news/marvel-bounty-hunters",
+  "doubt": "Launch announcement does not mention the syndicate war"
+ },
+ {
+  "id": "c-brotherhood",
+  "worlds": [
+   {
+    "n": "Cato Neimoidia",
+    "detail": "explosion investigation, main setting",
+    "src": "https://starwars.archivum.wiki/article/Brotherhood"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Obi-Wan investigates an explosion on Cato Neimoidia; Anakin joins",
+  "src": "https://starwars.archivum.wiki/article/Brotherhood",
+  "doubt": ""
+ },
+ {
+  "id": "c-c-3po-the-phantom-limb",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Droids crash on a hostile world and seek a beacon",
+  "src": "https://retrozap.com/c-3p0-the-phantom-limb-review/",
+  "doubt": "Planet is unnamed"
+ },
+ {
+  "id": "c-captain-phasma",
+  "worlds": [
+   {
+    "n": "Starkiller Base",
+    "detail": "her escape during its destruction",
+    "src": "https://en.wikipedia.org/wiki/Captain_Phasma"
+   },
+   {
+    "n": "Luprora",
+    "detail": "where her pursuit leads",
+    "src": "https://en.wikipedia.org/wiki/Captain_Phasma"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "She escapes Starkiller Base and pursues loose ends to Luprora",
+  "src": "https://en.wikipedia.org/wiki/Captain_Phasma",
+  "doubt": ""
+ },
+ {
+  "id": "c-cassian-k-2so",
+  "worlds": [
+   {
+    "n": "Wecacoe",
+    "detail": "Imperial hangar infiltration, meets K-2SO",
+    "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-cassian-k-2so"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Cassian meets K-2SO on a mission on Wecacoe",
+  "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-cassian-k-2so",
+  "doubt": ""
+ },
+ {
+  "id": "c-catalyst",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Krennic uses Galen Erso for the battle station",
+  "src": "https://en.wikipedia.org/wiki/Catalyst:_A_Rogue_One_Novel",
+  "doubt": ""
+ },
+ {
+  "id": "c-cobalt-squadron",
+  "worlds": [
+   {
+    "n": "Attera Bravo",
+    "detail": "First Order blockade and siege, supply drops",
+    "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/CobaltSquadron"
+   },
+   {
+    "n": "D'Qar",
+    "detail": "Resistance base",
+    "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/CobaltSquadron"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Supply missions to besieged Attera Bravo",
+  "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/CobaltSquadron",
+  "doubt": ""
+ },
+ {
+  "id": "c-crimson-climb",
+  "worlds": [
+   {
+    "n": "Corellia",
+    "detail": "Coronet City tunnels, White Worms",
+    "src": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Qi'ra returns to the White Worms, is sold, joins Crimson Dawn",
+  "src": "https://kirkusreviews.com/book-reviews/ek-johnston/crimson-climb",
+  "doubt": "Review names only Corellia; later settings unknown"
+ },
+ {
+  "id": "c-dark-disciple",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Council pairs Vos with Ventress to kill Dooku",
+  "src": "https://starwars.archivum.wiki/article/Dark_Disciple",
+  "doubt": "Publisher calls Vos a Jedi Knight; 'rogue Jedi' in the synopsis is debatable"
+ },
+ {
+  "id": "c-dark-droids",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "The Scourge corrupts droids and cyborgs",
+  "src": "https://www.marvel.com/articles/comics/star-wars-dark-droids-announcement",
+  "doubt": ""
+ },
+ {
+  "id": "c-dark-legends",
+  "worlds": [
+   {
+    "n": "Batuu",
+    "detail": "cursed mask sold at Dok-Ondar's Den of Antiquities",
+    "src": "https://www.laughingplace.com/w/articles/2020/07/27/book-review-star-wars-dark-legends/"
+   },
+   {
+    "n": "Exegol",
+    "detail": "setting of the final chapter",
+    "src": "https://www.laughingplace.com/w/articles/2020/07/27/book-review-star-wars-dark-legends/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Spooky tales anthology",
+  "src": "https://www.laughingplace.com/w/articles/2020/07/27/book-review-star-wars-dark-legends/",
+  "doubt": "Most tales have no named setting; 'six tales' count not confirmed"
+ },
+ {
+  "id": "c-darth-maul-2017",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Maul stalks targets",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/DarthMaul"
+   },
+   {
+    "n": "Malachor",
+    "detail": "visit with Sidious, issue 2",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/DarthMaul"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Maul defies Sidious to pursue captured Padawan Eldra Kaitis",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/DarthMaul",
+  "doubt": "Auction site and hunting moon not named"
+ },
+ {
+  "id": "c-darth-maul-black-white-red",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Prison ship cult, mining colony, ancient world missions",
+  "src": "https://www.penguinrandomhouse.com/books/777669/star-wars-darth-maul---black-white-and-red-by-benjamin-percy",
+  "doubt": "No worlds named. Publisher credits Percy and Mark Russell; input note lists Percy, Pak, Schultz"
+ },
+ {
+  "id": "c-darth-maul-son-of-dathomir",
+  "worlds": [
+   {
+    "n": "Stygeon Prime",
+    "detail": "Spire prison and escape",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/DarthMaulSonOfDathomir"
+   },
+   {
+    "n": "Ord Mantell",
+    "detail": "Maul's forces nearly wiped out",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/DarthMaulSonOfDathomir"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Maul escapes the Spire and fights Dooku with the Shadow Collective",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/DarthMaulSonOfDathomir",
+  "doubt": "Page does not list Dathomir itself"
+ },
+ {
+  "id": "c-darth-vader-2015",
+  "worlds": [
+   {
+    "n": "Geonosis",
+    "detail": "Vader goes to build an army",
+    "src": "https://fantasyliterature.com/?p=74035"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vader after the Death Star, recruits Aphra",
+  "src": "https://fantasyliterature.com/?p=74035",
+  "doubt": "Review covers the first volume only"
+ },
+ {
+  "id": "c-vader-comic",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Suit, lightsaber, hunting Jedi, Mustafar fortress",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Darth_Vader",
+  "doubt": ""
+ }
+]

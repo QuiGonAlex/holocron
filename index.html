@@ -745,6 +745,12 @@
     if(row){try{row.scrollIntoView({block:"center"});}catch(e){}
       var t=row.querySelector(".title");if(t)t.focus({preventScroll:true});}
   }
+  function gotoWorld(id){
+    view="map";mapSel=id;mapWork=null;mapRegion=null;laneSel=null;showControls();
+    document.querySelectorAll(".vtab").forEach(function(x){
+      x.setAttribute("aria-selected",String(x.dataset.v==="map"));});
+    savePrefs();render();
+    var f=document.querySelector(".map-bar");if(f){try{f.scrollIntoView({block:"start"});}catch(e){}}}
   function editionByKey(k){for(var i=0;i<EDITIONS.length;i++){if(EDITIONS[i].key===k)return EDITIONS[i];}return EDITIONS[0];}
   function plain(x){return x&&typeof x==="object"&&!Array.isArray(x)?x:null;}
   function ensureSchema(){
@@ -1433,9 +1439,14 @@
         if(!cands){miss++;unresolved[t]=(unresolved[t]||0)+1;return;}
         var plainOnes=cands.filter(function(it){return !it.lay;});   /* a place cites the story, not its game or comic version */
         if(plainOnes.length)cands=plainOnes;
+        /* "The Clone Wars" cites the series, never the novel of the film */
+        if(!/noveli[sz]ation/i.test(t)){cands=cands.filter(function(it){return !/\(noveli[sz]ation\)/i.test(it.t);});
+          if(!cands.length){miss++;unresolved[t]=(unresolved[t]||0)+1;return;}}
         var want=mtkind(t);
         if(want&&cands.length>1){var narrowed=cands.filter(function(it){return it.k===want;});
           if(narrowed.length)cands=narrowed;}
+        else if(!want&&cands.length>1&&cands.some(function(it){return it.k==="tv";}))   /* and not the film of the same name */
+          cands=cands.filter(function(it){return it.k!=="film";});
         hit++;
         cands.forEach(function(it){
           if(!p2e[pl.id])p2e[pl.id]=[];
@@ -1444,6 +1455,13 @@
           if(e2p[it.id].indexOf(pl)<0)e2p[it.id].push(pl);
         });
       });});
+    /* `at` names the stories set on a world by id, so two works that share a
+       title, or one that stands in both editions, can never be confused. */
+    var byId={},ord={};ents.forEach(function(it,i){byId[it.id]=it;ord[it.id]=i;});
+    mplaces().forEach(function(pl){(pl.at||[]).forEach(function(id){var it=byId[id];if(!it)return;
+      var a=p2e[pl.id]=p2e[pl.id]||[],b=e2p[id]=e2p[id]||[];
+      if(a.indexOf(it)<0)a.push(it);if(b.indexOf(pl)<0)b.push(pl);});});
+    for(var pk in p2e)p2e[pk].sort(function(x,y){return ord[x.id]-ord[y.id];});
     mapLinks={key:activeKey,p2e:p2e,e2p:e2p,p2s:p2s,s2p:s2p,
               miss:miss,hit:hit,sbhit:sbhit,ents:ents,unresolved:unresolved};
     return mapLinks;
@@ -1620,11 +1638,7 @@
           worlds.slice().sort(function(x,y){return x.n.localeCompare(y.n);}).forEach(function(pl){
             var c=document.createElement("span");c.className="chip";
             c.textContent=pl.n+" · "+pl.g;
-            c.addEventListener("click",function(){
-              view="map";mapSel=pl.id;mapWork=null;laneSel=null;
-              document.querySelectorAll(".vtab").forEach(function(x){
-                x.setAttribute("aria-selected",String(x.dataset.v==="map"));});
-              savePrefs();render();scrollSafe(0,0);});
+            c.addEventListener("click",function(){gotoWorld(pl.id);});
             wr.appendChild(c);});
           row.querySelector(".src-body").appendChild(wr);
         }
@@ -2287,6 +2301,11 @@
         syn.appendChild(d);};
       line(it.lay==="other"?"Plays on":"Retells",originalsOf(it));
       if(vers.length<=6)line("Also told as",vers);
+      var worlds=(mapLinkTable().e2p[it.id]||[]).slice().sort(function(x,y){return x.n.localeCompare(y.n);});
+      if(worlds.length){var wl=document.createElement("div");wl.className="versline worldline";wl.innerHTML="<b>On the map</b>";
+        worlds.forEach(function(pl){var c=document.createElement("span");c.className="chip";c.textContent=pl.n;c.title=pl.g+" · "+pl.r;
+          c.addEventListener("click",function(x){x.stopPropagation();gotoWorld(pl.id);});wl.appendChild(c);});
+        syn.appendChild(wl);}
       if(hasQuiz(it))syn.appendChild(quizPanel(it));
       if(vers.length>6){                  /* A New Hope has dozens: folded, and sorted by medium */
         var box=document.createElement("details");box.className="versbox";box.open=!!versOpen[it.id];

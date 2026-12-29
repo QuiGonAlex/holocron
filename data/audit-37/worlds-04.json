@@ -1,0 +1,377 @@
+[
+ {
+  "id": "c-obi-wan-anakin-comic",
+  "worlds": [
+   {
+    "n": "Carnelion IV",
+    "detail": "stranded in a local war",
+    "src": "https://retrozap.com/obi-wan-anakin-1-review/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi answer a distress call and are stranded on war-torn Carnelion IV.",
+  "src": "https://retrozap.com/obi-wan-anakin-1-review/",
+  "doubt": "Issue #1 review only."
+ },
+ {
+  "id": "c-outlaws-low-red-moon",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Empire frames the family; Jaylen survives a droid attack, takes the Vrax name with ND-5; a job may reveal who sent the droid.",
+  "src": "https://www.penguinrandomhouse.com/books/761127/star-wars-outlaws-low-red-moon-by-mike-chen/9780593874516",
+  "doubt": "No page read names a world."
+ },
+ {
+  "id": "c-padawan",
+  "worlds": [
+   {
+    "n": "Lenahra",
+    "detail": "main setting of Obi-Wan's solo trip",
+    "src": "https://youtini.com/article/padawan-review"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "story opens in the Jedi Temple",
+    "src": "https://youtini.com/article/padawan-review"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Obi-Wan travels alone to Lenahra and meets feral Force-using teens.",
+  "src": "https://penguinrandomhouse.com/books/727601/star-wars-padawan-by-kiersten-white",
+  "doubt": ""
+ },
+ {
+  "id": "c-pirate-s-price",
+  "worlds": [
+   {
+    "n": "Batuu",
+    "detail": "framing story in a cantina",
+    "src": "https://www.theforce.net/story/front/Star_Wars_Pirates_Price_Review_182900.asp"
+   },
+   {
+    "n": "Takodana",
+    "detail": "Hondo tries to steal the Falcon",
+    "src": "https://www.theforce.net/story/front/Star_Wars_Pirates_Price_Review_182900.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Hondo tells Bazine three Falcon stories involving Han and Chewbacca.",
+  "src": "https://www.theforce.net/story/front/Star_Wars_Pirates_Price_Review_182900.asp",
+  "doubt": ""
+ },
+ {
+  "id": "c-poe-free-fall",
+  "worlds": [
+   {
+    "n": "Yavin 4",
+    "detail": "Poe chafes at home before leaving",
+    "src": "https://www.denofgeek.com/books/star-wars-poe-dameron-free-fall-review"
+   },
+   {
+    "n": "Kijimi",
+    "detail": "home of the Spice Runners he joins",
+    "src": "https://www.denofgeek.com/books/star-wars-poe-dameron-free-fall-review"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Teenage Poe joins the Spice Runners of Kijimi and weighs a criminal life.",
+  "src": "https://www.denofgeek.com/books/star-wars-poe-dameron-free-fall-review",
+  "doubt": ""
+ },
+ {
+  "id": "c-poe-dameron-comic",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Starts shortly before The Force Awakens; later arc reaches past The Last Jedi. tvtropes: Leia recruited Poe to build the Resistance.",
+  "src": "https://starwars.com/news/charles-soule-on-the-resistances-best-pilot-and-whats-next-in-marvel-poe-dameron",
+  "doubt": "\"Months\" before and after is not supported; the interview calls the pre-film window small and the later bookends come moments after The Last Jedi."
+ },
+ {
+  "id": "c-queens-peril",
+  "worlds": [
+   {
+    "n": "Naboo",
+    "detail": "Padme's election, reign and the invasion",
+    "src": "https://www.theforce.net/story/front/Star_Wars_Queens_Peril_Review_187103.asp"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "book checks in on Shmi and Anakin",
+    "src": "https://www.theforce.net/story/front/Star_Wars_Queens_Peril_Review_187103.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Padme is elected and faces the Trade Federation invasion.",
+  "src": "https://www.theforce.net/story/front/Star_Wars_Queens_Peril_Review_187103.asp",
+  "doubt": ""
+ },
+ {
+  "id": "c-queens-hope",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Sabe and allies fight slavery",
+    "src": "https://youtini.com/article/queens-hope-review"
+   }
+  ],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "https://youtini.com/article/queens-hope-review",
+  "doubt": "Review names Naboo without clearly placing a scene there; Coruscant not named. Synopsis not checked."
+ },
+ {
+  "id": "c-mask-of-fear",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Senate and back-alley storylines",
+    "src": "https://youtini.com/article/reign-of-the-empire-the-mask-of-fear-review"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Mon Mothma, Bail Organa and Saw Gerrera work toward rebellion as Palpatine consolidates power.",
+  "src": "https://youtini.com/article/reign-of-the-empire-the-mask-of-fear-review",
+  "doubt": ""
+ },
+ {
+  "id": "c-edge-of-the-abyss",
+  "worlds": [
+   {
+    "n": "Ghorman",
+    "detail": "student group infiltrated by an ISB agent",
+    "src": "https://penguinrandomhouse.com/books/755774/star-wars-edge-of-the-abyss-reign-of-the-empire-by-rebecca-roanhorse"
+   },
+   {
+    "n": "Chandrila",
+    "detail": "Mon Mothma's family life at her estate",
+    "src": "https://vulkk.com/2026/09/01/star-wars-edge-of-the-abyss-review-reign-of-the-empire/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Mothma and Organa lose Senate influence, rebel factions feud, a captured partisan is a risk.",
+  "src": "https://penguinrandomhouse.com/books/755774/star-wars-edge-of-the-abyss-reign-of-the-empire-by-rebecca-roanhorse",
+  "doubt": "Review does not say which scenes are on Chandrila; it also names Alderaan (left out)."
+ },
+ {
+  "id": "c-return-of-the-jedi-one-shots-2023",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "A plot against Jabba in his palace; Ewoks share tales round a fire on Endor.",
+  "src": "https://www.space.com/return-of-the-jedi-jabba-ewoks-40th-anniversary-comics",
+  "doubt": ""
+ },
+ {
+  "id": "c-revelations-2023",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Seven stories including Vader, Jango Fett and Mace Windu; marvel.com adds Mustafar and Aphra.",
+  "src": "https://aiptcomics.com/2023/12/20/star-wars-revelations-2023-1-mainly-serves-as-a-launchpad-for-other-books/",
+  "doubt": "48 pages and Devshi not confirmed by either page."
+ },
+ {
+  "id": "c-rogue-one-chirrut-baze",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Covert sabotage of a kyber mine; planet not named.",
+  "src": "https://bleedingcool.com/comics/star-wars-rogue-one-one-shots-from-marvel-comics-in-2026",
+  "doubt": "Solicitation lists it for August 2026; entry says released 14 Oct 2026 (not checked)."
+ },
+ {
+  "id": "c-rogue-one-darth-vader",
+  "worlds": [
+   {
+    "n": "Harreld",
+    "detail": "kyber talks stall; Vader is sent",
+    "src": "https://bleedingcool.com/comics/star-wars-rogue-one-one-shots-from-marvel-comics-in-2026"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Krennic negotiations with Harreld stall; the Emperor sends Vader for the kyber.",
+  "src": "https://bleedingcool.com/comics/star-wars-rogue-one-one-shots-from-marvel-comics-in-2026",
+  "doubt": "Solicitation lists September 2026; entry says 28 Oct 2026 (not checked)."
+ },
+ {
+  "id": "c-ffg-rpg",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Three core lines with different protagonist types.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Roleplaying_Game_(Fantasy_Flight_Games)",
+  "doubt": "Page does not address canon status, so the canon / 2014-reset sentence is unverified."
+ },
+ {
+  "id": "c-sanctuary-a-bad-batch-novel",
+  "worlds": [
+   {
+    "n": "Pabu",
+    "detail": "island community the crew raises funds for",
+    "src": "https://www.penguinrandomhouse.com/books/761124/star-wars-sanctuary-a-bad-batch-novel-by-lamar-giles/9780593874479/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Crew takes jobs from Phee to help Pabu; missions bring ISB trouble.",
+  "src": "https://www.penguinrandomhouse.com/books/761124/star-wars-sanctuary-a-bad-batch-novel-by-lamar-giles/9780593874479/",
+  "doubt": "Pabu is the only world named; how much action happens there is not stated."
+ },
+ {
+  "id": "c-servants-of-the-empire",
+  "worlds": [
+   {
+    "n": "Lothal",
+    "detail": "families live there at the start",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/ServantsOfTheEmpire"
+   },
+   {
+    "n": "Arkanis",
+    "detail": "Imperial academy Zare attends later",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/ServantsOfTheEmpire"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Zare works to find his sister from inside the Imperial academy system; four Jason Fry books tied to Rebels.",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/ServantsOfTheEmpire",
+  "doubt": "Page speaks of the Arkanis academy; it does not itself mention the Lothal academy."
+ },
+ {
+  "id": "c-shadow-of-maul",
+  "worlds": [
+   {
+    "n": "Janix",
+    "detail": "neon-lit setting of the series",
+    "src": "https://www.marvel.com/articles/comics/star-wars-shadow-of-maul-prequel-comic-maul-shadow-lord-animated-series"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Set on Janix, a planet the Empire has not touched.",
+  "src": "https://www.marvel.com/articles/comics/star-wars-shadow-of-maul-prequel-comic-maul-shadow-lord-animated-series",
+  "doubt": ""
+ },
+ {
+  "id": "c-shadow-of-the-sith",
+  "worlds": [
+   {
+    "n": "Ossus",
+    "detail": "Luke's Jedi temple",
+    "src": "https://vulkk.com/2022/07/13/star-wars-shadow-of-the-sith-review/"
+   },
+   {
+    "n": "Jakku",
+    "detail": "Rey's parents hide and are hunted",
+    "src": "https://vulkk.com/2022/07/13/star-wars-shadow-of-the-sith-review/"
+   },
+   {
+    "n": "Pasaana",
+    "detail": "Lando sets up watch on Ochi's ship",
+    "src": "https://vulkk.com/2022/07/13/star-wars-shadow-of-the-sith-review/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke and Lando act against a hunt for Rey's family; Ochi and a cultist seek Exegol.",
+  "src": "https://vulkk.com/2022/07/13/star-wars-shadow-of-the-sith-review/",
+  "doubt": "Single review; it mentions the parents' deaths, so check how central Ossus and Jakku scenes are."
+ },
+ {
+  "id": "c-shattered-empire",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Follows Shara Bey, mother of Poe, right after Endor.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Shattered_Empire",
+  "doubt": ""
+ },
+ {
+  "id": "c-smuggler-s-run",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Han and Chewbacca take a Rebel job between Episodes IV and V, hunted alongside their target by the ISB.",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/SmugglersRun",
+  "doubt": "No page read names a world. Has a framing story set in The Force Awakens era."
+ },
+ {
+  "id": "c-solo-a-star-wars-story-tales-from-vandor",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Replica journal kept at Fort Ypso on snowy Vandor profiling smugglers and gangsters, Han and Lando included.",
+  "src": "https://jedi-bibliothek.de/?p=108518",
+  "doubt": "Page gives no in-universe date for 10 BBY."
+ },
+ {
+  "id": "c-star-pilots",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Wedge Antilles narrates a history of pilots running through the Battle of Exegol.",
+  "src": "https://vulkk.com/2026/10/27/review-star-wars-star-pilots-by-dr-chris-kempshall-is-a-highly-immersive-read-textual-worldbuilding-at-its-best/",
+  "doubt": ""
+ },
+ {
+  "id": "c-vader-down",
+  "worlds": [
+   {
+    "n": "Vrogas Vas",
+    "detail": "Vader stranded and attacked at the Jedi temple",
+    "src": "https://marvel.com/articles/comics/star-wars-spotlight-vader-down"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke crashes into Vader on Vrogas Vas and the Rebels send troops.",
+  "src": "https://marvel.com/articles/comics/star-wars-spotlight-vader-down",
+  "doubt": ""
+ },
+ {
+  "id": "c-rebel-jail",
+  "worlds": [
+   {
+    "n": "Sunspot Prison",
+    "detail": "secret Rebel prison station near a star",
+    "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-rebel-jail"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Leia and Sana take Aphra to Sunspot; former Rebel spy Eneb Ray starts a riot.",
+  "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-rebel-jail",
+  "doubt": "\"Execute the inmates\": marvel.com says Ray frees criminals to test whether Leia will kill them. Worth rechecking the wording."
+ },
+ {
+  "id": "c-the-last-flight-of-the-harbinger",
+  "worlds": [
+   {
+    "n": "Tureen VII",
+    "detail": "Harbinger runs the blockade; battle in orbit and on moon bases",
+    "src": "https://retrozap.com/star-wars-25-review/"
+   },
+   {
+    "n": "Ghost Moon",
+    "detail": "opening hunt after a Rebel crash-landing",
+    "src": "https://www.banthaskull.com/story/news_star_wars_volume_4_last_flight_of_the_harbinger_part_i"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rebels seize a Star Destroyer and SCAR Squad boards to retake it.",
+  "src": "https://www.banthaskull.com/story/news_star_wars_volume_4_last_flight_of_the_harbinger_part_i",
+  "doubt": ""
+ }
+]

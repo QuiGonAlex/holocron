@@ -1,0 +1,292 @@
+[
+ {
+  "id": "empire-alone-together",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Fleet scatters; Han, Chewie, Leia and Deena Shan answer a distress call from a jungle moon.",
+  "src": "https://youtini.com/book/empire-22-alone-together",
+  "doubt": "Moon unnamed. Youtini calls Deena a young soldier, not a supply officer."
+ },
+ {
+  "id": "empire-general-skywalker",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Red Squadron escorts Intelligence to an uncharted jungle planet, gets pinned by stormtroopers, finds a Clone Wars trooper.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_empire27.asp",
+  "doubt": "Planet unnamed on both issue reviews."
+ },
+ {
+  "id": "empire-idiot-s-array",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Odala leads Han to crime boss Jib Kopatha; her change of heart and Chewbacca save him.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_empire25.asp",
+  "doubt": "No planet named. Torture not mentioned on the pages opened."
+ },
+ {
+  "id": "empire-the-short-happy-life-of-roons-sew",
+  "worlds": [
+   {
+    "n": "Yavin 4",
+    "detail": "Rebels set up their base; Dodonna and Sewell clash",
+    "src": "https://youtini.com/book/empire-11-the-short-happy-life-of-roons-sewell-part-2"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Sewell, a former actor, dies in 1 BBY covering Dodonna's escape; rivalry over the Yavin base.",
+  "src": "https://starwars.archivum.wiki/article/Roons_Sewell",
+  "doubt": "Synopsis states Sewell's death, which may be the story's end if it is not told as a framing tribute (framing not confirmed). archivum dates it 1 BBY; entry says 0 BBY."
+ },
+ {
+  "id": "empire-wreckage",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Boba Fett reaches a wrecked Star Destroyer on a lifeless moon to recover a hologram for a retired captain.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_empire28.asp",
+  "doubt": "Moon unnamed; reviewer only guesses the other setting is Coruscant."
+ },
+ {
+  "id": "rescue-in-the-core",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jar Jar releases zoo wildlife into the Core, is sent to the Quarry, and is caught in an underwater storm.",
+  "src": "https://www.theforce.net/books/reviews/ep1adventures-9.asp",
+  "doubt": "No page opened names Naboo (only Otoh Gunga, the Core, the Quarry). Game-book blurbs stress the Quarry trip and do not mention rounding up animals."
+ },
+ {
+  "id": "the-bartokk-assassins",
+  "worlds": [
+   {
+    "n": "Esseles",
+    "detail": "Jedi hunt the missing droid starfighters",
+    "src": "https://starwars.archivum.wiki/article/Episode_I_Adventures_2:_The_Bartokk_Assassins"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Bartokks seize starfighters and a hostage; Obi-Wan pursues.",
+  "src": "https://starwars.archivum.wiki/article/Episode_I_Adventures_2:_The_Bartokk_Assassins",
+  "doubt": ""
+ },
+ {
+  "id": "the-fury-of-darth-maul",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Sidious sends Maul to kill the Bartokks and recover stolen droid starfighters.",
+  "src": "https://www.theforce.net/books/reviews/ep1adventures-3.asp",
+  "doubt": "Bartokk hideout planet unnamed."
+ },
+ {
+  "id": "the-essential-guide-to-vehicles-and-vessels",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Reference book covering 100 vehicles and spacecraft.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Essential_Guide_to_Vehicles_and_Vessels",
+  "doubt": "Reference work, no setting. Two-page spread format not confirmed."
+ },
+ {
+  "id": "hard-currency",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Kanos as Kenix Kil goes after Massimo, who betrayed Mirith Sinn; no bounty on him.",
+  "src": "https://reviewsfrommycouch.com/?p=2849",
+  "doubt": "No planet named. Youtini says Kanos is hired for a job that is a trap by Massimo."
+ },
+ {
+  "id": "jabba-the-hutt-the-art-of-the-deal",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Four deal-making stories among gangsters, a princess and traitors.",
+  "src": "https://jedi-bibliothek.de/?p=103466",
+  "doubt": "No planet named on collection, review or Dynasty Trap publisher page."
+ },
+ {
+  "id": "planet-plague",
+  "worlds": [
+   {
+    "n": "Gobindi",
+    "detail": "Tash develops a spreading bump after a shot",
+    "src": "https://reactormag.com/star-wars-galaxy-of-fear-horror-series-goosebumps/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Tash gets a growth on her arm on Gobindi.",
+  "src": "https://reactormag.com/star-wars-galaxy-of-fear-horror-series-goosebumps/",
+  "doubt": "Suspicion of Hoole not covered by the page."
+ },
+ {
+  "id": "spore",
+  "worlds": [
+   {
+    "n": "Ithor",
+    "detail": "emergency landing; planet threatened by the Spore",
+    "src": "https://www.theforce.net/books/reviews/r_swgof9.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Spore is found in an asteroid crypt near Ithor; Jerec comes for it.",
+  "src": "https://www.theforce.net/books/reviews/r_swgof9.asp",
+  "doubt": "The mining asteroid is unnamed."
+ },
+ {
+  "id": "the-doomsday-ship",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "No plot page opened.",
+  "src": "",
+  "doubt": "Aboard a liner; no world found. theforce.net/books/reviews/swgof10.asp was listed by search but not opened (fetch limit)."
+ },
+ {
+  "id": "the-nightmare-machine",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "At Hologram Fun World the Nightmare Machine finds people's deepest fears.",
+  "src": "https://www.theforce.net/books/reviews/r_swgof4.asp",
+  "doubt": "Page names no planet for Hologram Fun World."
+ },
+ {
+  "id": "the-school-of-fear",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Anakin and Ferus go undercover at an exclusive school after a senator's son is kidnapped.",
+  "src": "https://www.theforce.net/books/reviews/r_jedi-quest-5.asp",
+  "doubt": "Pages opened name no planet; Andara not confirmed as a world."
+ },
+ {
+  "id": "jedi-vs-sith",
+  "worlds": [
+   {
+    "n": "Ruusan",
+    "detail": "Battle of Ruusan between Jedi and Sith",
+    "src": "https://en.wikipedia.org/wiki/Jedi_vs._Sith"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Battle of Ruusan; three children from a backwater world, one becomes Bane's apprentice.",
+  "src": "https://en.wikipedia.org/wiki/Jedi_vs._Sith",
+  "doubt": ""
+ },
+ {
+  "id": "kenobi",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Pika Oasis and Dannar's Claim; Tusken conflict; Bestine, Anchorhead",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsKenobi"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Set mainly on Tatooine around Dannar's Claim.",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/StarWarsKenobi",
+  "doubt": ""
+ },
+ {
+  "id": "knight-errant-escape",
+  "worlds": [
+   {
+    "n": "Tergamenion",
+    "detail": "Grumani Sector location in issue #1",
+    "src": "https://farawaypress.com/comics/starwarsknighterrantescape/starwarsknighterrantescape1/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Kerra hunts a relic with Sith troops while her past and parents surface.",
+  "src": "https://farawaypress.com/?p=19076",
+  "doubt": "Tergamenion comes from the author's notes, which do not say clearly which scenes occur there. Only issues #1-2 read."
+ },
+ {
+  "id": "knights-of-the-old-republic-crossroads",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "On Taris, Padawan Zayne's chase goes wrong and Squint, a Jedi war recruiter, saves him.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_kotor00.asp",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-days-of-fear",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Crew splits on Ralltiir; Zayne ends up with Karath's fleet and tries to warn of the strike on Serroco.",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_knights_of_the_old_republic_(comic_series)",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-daze-of-hate",
+  "worlds": [
+   {
+    "n": "Omonoth system",
+    "detail": "Adasca bargains with his exogorths; battle",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_knights_of_the_old_republic_(comic_series)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Adasca lures Jedi, Republic and Mandalore to Omonoth.",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_knights_of_the_old_republic_(comic_series)",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-destroyer",
+  "worlds": [
+   {
+    "n": "Volgax",
+    "detail": "captured Zayne fights in the Crucible's gladiator pits",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_knights_of_the_old_republic_(comic_series)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Zayne gets himself captured by the Crucible; Chantique works against him and Jarael.",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_knights_of_the_old_republic_(comic_series)",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-faithful-exe",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Crew boards the derelict liner Chancellor Fillorean and finds everyone dead.",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_knights_of_the_old_republic_(comic_series)",
+  "doubt": "Set aboard a ship; no world named."
+ },
+ {
+  "id": "knights-of-the-old-republic-flashpoint",
+  "worlds": [
+   {
+    "n": "Vanquo",
+    "detail": "mining colony con; Jarael captured",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_kotor08.asp"
+   },
+   {
+    "n": "Flashpoint",
+    "detail": "Mandalorian research station where prisoners are held and freed",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_kotor10.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Crew cons Vanquo, then infiltrates Flashpoint station.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_kotor10.asp",
+  "doubt": ""
+ }
+]

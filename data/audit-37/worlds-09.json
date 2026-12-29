@@ -1,0 +1,424 @@
+[
+ {
+  "id": "crimson-empire",
+  "worlds": [
+   {
+    "n": "Phaeda",
+    "detail": "a landing there is shown in #1",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_crimemp1.asp"
+   },
+   {
+    "n": "Yinchorr",
+    "detail": "a squall scene in #1",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_crimemp1.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Kanos hunts Jax, who betrayed the cloned Emperor; grows close to Mirith Sinn.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Crimson_Empire",
+  "doubt": "Worlds come from a review of issue #1 only; it does not say whether Yinchorr is a flashback."
+ },
+ {
+  "id": "crosscurrent",
+  "worlds": [
+   {
+    "n": "Phaegon III",
+    "detail": "Sith mine Lignan; its moon is destroyed",
+    "src": "https://starwars.archivum.wiki/article/crosscurrent"
+   },
+   {
+    "n": "Fhost",
+    "detail": "Jaden recruits salvagers Khedryn and Marr",
+    "src": "https://starwars.archivum.wiki/article/crosscurrent"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Sith ship Harbinger jumps 5,000 years ahead; Jaden Korr confronts it.",
+  "src": "https://starwars.archivum.wiki/article/crosscurrent",
+  "doubt": "The cloning-facility moon is unnamed and left out."
+ },
+ {
+  "id": "crucible",
+  "worlds": [
+   {
+    "n": "Brink Station",
+    "detail": "Red Ronto cantina meeting",
+    "src": "https://starwars.archivum.wiki/article/crucible_(novel)"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Luke investigates; Senator Wuul assassinated",
+    "src": "https://starwars.archivum.wiki/article/crucible_(novel)"
+   },
+   {
+    "n": "Shedu Maad",
+    "detail": "Jedi Temple receives Han's report",
+    "src": "https://starwars.archivum.wiki/article/crucible_(novel)"
+   },
+   {
+    "n": "Base Prime",
+    "detail": "Qreph hideout in the Chiloon Rift",
+    "src": "https://starwars.archivum.wiki/article/crucible_(novel)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Han, Leia and Luke take on the Qreph brothers in the Chiloon Rift.",
+  "src": "https://starwars.archivum.wiki/article/crucible_(novel)",
+  "doubt": "Chiloon Rift is a nebula region, so not listed separately."
+ },
+ {
+  "id": "dark-forces-rebel-agent",
+  "worlds": [
+   {
+    "n": "Ruusan",
+    "detail": "Kyle travels to the Valley of the Jedi",
+    "src": "https://www.youtini.com/book/dark-forces-rebel-agent"
+   }
+  ],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Pages opened say only that Kyle learns of the Valley and races Jerec; the droid broker holodisc is not covered.",
+  "src": "https://www.darkhorse.com/books/95-345/star-wars-dark-forces-rebel-agent-gsa-hc/",
+  "doubt": "Youtini calls it a novelization by Dietz; Ruusan may belong mainly to the next volume."
+ },
+ {
+  "id": "dark-forces-jedi-knight",
+  "worlds": [
+   {
+    "n": "Ruusan",
+    "detail": "Kyle confronts Jerec at the Valley of the Jedi",
+    "src": "https://www.darkhorse.com/books/95-348/star-wars-dark-forces-jedi-knight-gsa-hc/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Third volume: Kyle arrives on Ruusan to stop Jerec.",
+  "src": "https://www.darkhorse.com/books/95-348/star-wars-dark-forces-jedi-knight-gsa-hc/",
+  "doubt": ""
+ },
+ {
+  "id": "the-unseen-queen",
+  "worlds": [
+   {
+    "n": "Woteba",
+    "detail": "Luke and Han investigate the Fizz among Killiks",
+    "src": "https://starwars.archivum.wiki/article/dark_nest_ii:_the_unseen_queen"
+   },
+   {
+    "n": "Bespin",
+    "detail": "Jaina and Zekk chase Tibanna thieves",
+    "src": "https://starwars.archivum.wiki/article/dark_nest_ii:_the_unseen_queen"
+   },
+   {
+    "n": "Ossus",
+    "detail": "Cilghal analyzes the Fizz at the Jedi temple",
+    "src": "https://starwars.archivum.wiki/article/dark_nest_ii:_the_unseen_queen"
+   },
+   {
+    "n": "Hapes",
+    "detail": "Dark Nest attacks Tenel Ka's palace",
+    "src": "https://starwars.archivum.wiki/article/dark_nest_ii:_the_unseen_queen"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Killik conflict grows; Lomi Plo is behind the Dark Nest.",
+  "src": "https://starwars.archivum.wiki/article/dark_nest_ii:_the_unseen_queen",
+  "doubt": ""
+ },
+ {
+  "id": "the-swarm-war",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke gathers the Order to face a Chiss-Killik border war.",
+  "src": "https://www.theforce.net/books/reviews/r_dn3-swarmwar.asp",
+  "doubt": "Review does not address Luke taking firm control of the Order; no planets named."
+ },
+ {
+  "id": "dark-times-vector",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vader captures the crew, interrogates Janks, opens the box and wakes Celeste Morne.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_darktimes11.asp",
+  "doubt": "Page does not name the meeting planet (Aridus is only nearby/possible; Jebble is backstory)."
+ },
+ {
+  "id": "dark-times-blue-harvest",
+  "worlds": [
+   {
+    "n": "Telerath",
+    "detail": "Jennir infiltrates a slaver gang in town",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_darktimes13.asp"
+   },
+   {
+    "n": "Bandomeer",
+    "detail": "Vader sent against a miners' rebellion",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_darktimes13.asp"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Vader reports to Palpatine",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_darktimes13.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jennir, an outlaw, takes a mysterious woman's job against slavers.",
+  "src": "https://www.darkhorse.com/books/15-953/star-wars-dark-times-volume-4blue-harvest-tpb/",
+  "doubt": "Worlds from the #13 review only."
+ },
+ {
+  "id": "dark-times-out-of-the-wilderness",
+  "worlds": [
+   {
+    "n": "Prine",
+    "detail": "Jennir and Ember crash; pirates and hunters",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Times"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Matches the arc summary.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Times",
+  "doubt": ""
+ },
+ {
+  "id": "dark-times-a-spark-remains",
+  "worlds": [
+   {
+    "n": "Kestavel",
+    "detail": "crew recruits Hudorra at a casino; fight with Vader",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Times"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Sahdett's assassination plan and Hudorra recruitment match.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Dark_Times",
+  "doubt": ""
+ },
+ {
+  "id": "darth-maul-2000",
+  "worlds": [
+   {
+    "n": "Ralltiir",
+    "detail": "Maul storms the Black Sun fortress",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_darthmaul4.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Sidious sends Maul against the Black Sun leadership before the Naboo battle.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_darthmaul1.asp",
+  "doubt": "#2 is set on an unnamed space station."
+ },
+ {
+  "id": "darth-maul-saboteur",
+  "worlds": [
+   {
+    "n": "Dorvalla",
+    "detail": "rival ore-mining companies that the story centres on",
+    "src": "https://www.penguinrandomhouse.com/books/104273/saboteur-star-wars-legends-darth-maul-short-story-by-james-luceno"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ore on Dorvalla is mined by two rivals, Lommite Limited and InterGalactic Ore.",
+  "src": "https://www.penguinrandomhouse.com/books/104273/saboteur-star-wars-legends-darth-maul-short-story-by-james-luceno",
+  "doubt": "The fetched summary did not itself mention Maul's sabotage mission."
+ },
+ {
+  "id": "darth-maul-shadow-hunter",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Maul hunts Monchar and Lorn Pavan",
+    "src": "https://starwars.archivum.wiki/article/darth_maul:_shadow_hunter"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Maul tracks a Neimoidian and an information broker who holds the secret.",
+  "src": "https://starwars.archivum.wiki/article/darth_maul:_shadow_hunter",
+  "doubt": ""
+ },
+ {
+  "id": "darth-maul-death-sentence",
+  "worlds": [
+   {
+    "n": "Moorjhone",
+    "detail": "Ja'Boag's mine; Sith and Jedi fight",
+    "src": "https://geeksofdoom.com/2013/05/16/comic-review-star-wars-darth-maul-death-sentence"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Crime boss Ja'Boag puts a bounty on the brothers; they go to kill him while Jedi are sent there.",
+  "src": "https://geeksofdoom.com/2013/05/16/comic-review-star-wars-darth-maul-death-sentence",
+  "doubt": "Review does not mention hired mercenaries."
+ },
+ {
+  "id": "darth-vader-and-the-lost-command",
+  "worlds": [
+   {
+    "n": "Atoa",
+    "detail": "Vader and Shale search the Atoan system",
+    "src": "https://geeksofdoom.com/2011/11/23/comic-review-star-wars-darth-vader-and-the-lost-command"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vader and Captain Shale seek Tarkin's missing son in the Ghost Nebula.",
+  "src": "https://geeksofdoom.com/2011/11/23/comic-review-star-wars-darth-vader-and-the-lost-command",
+  "doubt": "Page speaks of the Atoan system, not clearly a planet."
+ },
+ {
+  "id": "darth-vader-and-the-ninth-assassin",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "No plot page opened (fetch limit reached).",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "darth-vader-and-the-cry-of-shadows",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "No plot page opened (fetch limit reached).",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "force-storm",
+  "worlds": [
+   {
+    "n": "Tython",
+    "detail": "Xesh arrives among the Je'daii",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Dawn_of_the_Jedi"
+   },
+   {
+    "n": "Bogan",
+    "detail": "Xesh is sent to the moon",
+    "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-dawn-of-the-jedi-prisoner-of-bogan"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Recap: Rakatan Force Hound Xesh crashes, joins the Je'daii, is sent to Bogan.",
+  "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-dawn-of-the-jedi-prisoner-of-bogan",
+  "doubt": "Based on a recap in the sequel's spotlight article."
+ },
+ {
+  "id": "prisoner-of-bogan",
+  "worlds": [
+   {
+    "n": "Bogan",
+    "detail": "Lok and Xesh meet and escape",
+    "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-dawn-of-the-jedi-prisoner-of-bogan"
+   },
+   {
+    "n": "Krev Coeur",
+    "detail": "they gather crystals",
+    "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-dawn-of-the-jedi-prisoner-of-bogan"
+   },
+   {
+    "n": "Nox",
+    "detail": "they build the hilt",
+    "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-dawn-of-the-jedi-prisoner-of-bogan"
+   },
+   {
+    "n": "Shikaakwa",
+    "detail": "Lok seeks an army",
+    "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-dawn-of-the-jedi-prisoner-of-bogan"
+   },
+   {
+    "n": "Tython",
+    "detail": "the pair return; the Council responds",
+    "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-dawn-of-the-jedi-prisoner-of-bogan"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Lok and Xesh build Forcesabers, are pursued, and Trill tracks Xesh.",
+  "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-dawn-of-the-jedi-prisoner-of-bogan",
+  "doubt": "Marvel summary spells it Shikaawa; Wikipedia has Shikaakwa."
+ },
+ {
+  "id": "force-war",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Only a lead-in: the Empire sets course for Tython.",
+  "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-dawn-of-the-jedi-prisoner-of-bogan",
+  "doubt": "Tython is very likely, but no page describing Force War was read."
+ },
+ {
+  "id": "death-star",
+  "worlds": [
+   {
+    "n": "Death Star",
+    "detail": "station where the personnel serve",
+    "src": "https://starwars.archivum.wiki/article/death_star_(novel)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Blurb: varied station personnel over three years, to the Battle of Yavin.",
+  "src": "https://starwars.archivum.wiki/article/death_star_(novel)",
+  "doubt": "Synopsis says \"right up until\" Alderaan, but the book runs on to Yavin."
+ },
+ {
+  "id": "death-troopers",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Prison barge Purge finds derelict Star Destroyer Vector; plague raises the dead; Han and Chewie aboard.",
+  "src": "https://en.wikipedia.org/wiki/Death_Troopers",
+  "doubt": "Action is on ships; no named world."
+ },
+ {
+  "id": "decide-your-destiny-crisis-on-coruscant",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "underlevels; rescue of Palpatine",
+    "src": "https://www.youtini.com/book/the-clone-wars-decide-your-destiny-crisis-on-coruscant"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "Jabba's palace",
+    "src": "https://www.youtini.com/book/the-clone-wars-decide-your-destiny-crisis-on-coruscant"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Shaak Ti's Padawan must rescue the Chancellor.",
+  "src": "https://www.youtini.com/book/the-clone-wars-decide-your-destiny-crisis-on-coruscant",
+  "doubt": ""
+ },
+ {
+  "id": "decide-your-destiny-dooku-s-secret-army",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Plo Koon's apprentice seeks Dooku's army training ground across different planets.",
+  "src": "https://www.youtini.com/book/the-clone-wars-decide-your-destiny-dookus-secret-army",
+  "doubt": "No planets named."
+ },
+ {
+  "id": "droids-marvel-comic",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "No plot page opened.",
+  "src": "",
+  "doubt": ""
+ }
+]

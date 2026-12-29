@@ -158,7 +158,7 @@ ok('official index present (data/gazetteer-pdf/systems.json)',
    fs.existsSync(path.join(root,'data/gazetteer-pdf/systems.json')));
 ok('poster transcription present (data/map-transcription.json)',
    fs.existsSync(path.join(root,'data/map-transcription.json')));
-ok('atlas layer populated',(G.atlas||[]).length>6000,(G.atlas||[]).length+' systems');
+ok('atlas layer populated',(G.atlas||[]).length+G.places.length>6750,(G.atlas||[]).length+' systems');
 
 
 /* 17. Every entry sits inside the era it is filed under. entry-apply enforces

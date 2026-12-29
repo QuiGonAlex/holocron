@@ -1,0 +1,378 @@
+[
+ {
+  "id": "city-of-the-dead",
+  "worlds": [
+   {
+    "n": "Necropolis",
+    "detail": "main setting; cemetery, zombies, Zak buried alive",
+    "src": "https://starwars.archivum.wiki/article/Galaxy_of_Fear:_City_of_the_Dead"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Evazan reanimates the dead on Necropolis, injects and buries Zak; Fett kills Evazan",
+  "src": "https://starwars.archivum.wiki/article/Galaxy_of_Fear:_City_of_the_Dead",
+  "doubt": ""
+ },
+ {
+  "id": "planet-plague",
+  "worlds": [
+   {
+    "n": "Gobindi",
+    "detail": "Tash's spreading bump; Imperial virus",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/GalaxyOfFear"
+   }
+  ],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Reactor and TV Tropes: virus tested on Gobindi, Tash develops a bump",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/GalaxyOfFear",
+  "doubt": ""
+ },
+ {
+  "id": "the-nightmare-machine",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Kids left at Hologram Fun World, where the Nightmare Machine uses their deepest fears",
+  "src": "https://www.theforce.net/books/reviews/r_swgof4.asp",
+  "doubt": "Review does not name the planet or station of Hologram Fun World"
+ },
+ {
+  "id": "ghost-of-the-jedi",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "visit to Jabba's palace to ask about the Rebellion",
+    "src": "https://theforce.net/books/reviews/r_swgof7.asp"
+   },
+   {
+    "n": "Nespis 8",
+    "detail": "abandoned station with cursed Jedi library",
+    "src": "https://jedi-bibliothek.de/?p=105614"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Fleeing Gog, they reach Nespis 8 and meet a Jedi ghost",
+  "src": "https://www.theforce.net/books/reviews/r_swgof5.asp",
+  "doubt": "Ghost review says Jabba's palace; Tatooine as its planet is from the Brain Spiders review. Review spells it Nepsis 8"
+ },
+ {
+  "id": "army-of-terror",
+  "worlds": [
+   {
+    "n": "Kiva",
+    "detail": "Gog's lab, Project Starscream, Eppon, shadows",
+    "src": "https://starwars.archivum.wiki/article/Galaxy_of_Fear:_Army_of_Terror"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "On Kiva they meet shadow entities and the infant Eppon; Luke, Leia, Han appear",
+  "src": "https://starwars.archivum.wiki/article/Galaxy_of_Fear:_Army_of_Terror",
+  "doubt": ""
+ },
+ {
+  "id": "the-brain-spiders",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Jabba's palace and B'omarr monks",
+    "src": "https://theforce.net/books/reviews/r_swgof7.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Tash's brain is moved to a spider droid at Jabba's palace",
+  "src": "https://theforce.net/books/reviews/r_swgof7.asp",
+  "doubt": "Review does not confirm the murderer or the sand warning"
+ },
+ {
+  "id": "the-swarm",
+  "worlds": [
+   {
+    "n": "S'krrr",
+    "detail": "Sikadian Garden overrun by beetles",
+    "src": "https://theforce.net/books/reviews/r_swgof8.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Zak kills a shreev, beetles swarm; Captain Thrawn investigates",
+  "src": "https://theforce.net/books/reviews/r_swgof8.asp",
+  "doubt": "Review spells it Sk'rrr and calls the creature birdlike; synopsis says batlike"
+ },
+ {
+  "id": "spore",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Mining colony in an asteroid belt; mind-controlling entity infects people",
+  "src": "https://reactormag.com/star-wars-galaxy-of-fear-horror-series-goosebumps/",
+  "doubt": "No page names the asteroid belt or colony; Jerec not confirmed"
+ },
+ {
+  "id": "the-doomsday-ship",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Aboard liner Star of the Empire, SIM takes over; Dash Rendar aboard",
+  "src": "https://www.theforce.net/books/reviews/swgof10.asp",
+  "doubt": "Action is aboard a ship; Dantooine is only the destination"
+ },
+ {
+  "id": "clones",
+  "worlds": [
+   {
+    "n": "Dantooine",
+    "detail": "abandoned base, ruins with cloning facility",
+    "src": "https://www.goodreads.com/en/book/show/799501"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Set on Dantooine; Tash sees dead parents and Vader",
+  "src": "https://www.goodreads.com/en/book/show/799501",
+  "doubt": ""
+ },
+ {
+  "id": "the-hunger",
+  "worlds": [
+   {
+    "n": "Dagobah",
+    "detail": "hiding place; the Children; Yoda",
+    "src": "https://www.theforce.net/books/reviews/swgof12.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "They hide on Dagobah, meet the Children, who are cannibals",
+  "src": "https://www.theforce.net/books/reviews/swgof12.asp",
+  "doubt": "Review says they chose Dagobah to hide; does not confirm Fett wrecking the ship (TV Tropes does)"
+ },
+ {
+  "id": "general-grievous-comic",
+  "worlds": [
+   {
+    "n": "Vandos",
+    "detail": "rescue mission where Grievous kills D'oon",
+    "src": "https://www.darkhorse.com/books/10-580/star-wars-general-grievous-tpb/"
+   },
+   {
+    "n": "Gentes",
+    "detail": "battle and duel at an Ugnaught geothermal plant",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_generalgrievous4.asp"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "closing scene",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_generalgrievous4.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Kybo defies the Council to stop Grievous, who targets Gentes",
+  "src": "https://www.darkhorse.com/books/10-580/star-wars-general-grievous-tpb/",
+  "doubt": ""
+ },
+ {
+  "id": "hard-currency",
+  "worlds": [],
+  "syn": "wrong",
+  "newSyn": "Short of money, Kir Kanos, working as the bounty hunter Kenix Kil, takes a job targeting Massimo, a former New Republic soldier he had believed dead on the planet Xo.",
+  "why": "Kil takes a job on Massimo to earn money fast; the bounty is not real, a lure",
+  "src": "https://jedipedia.net/wiki/Hard_Currency",
+  "doubt": "Jedipedia does not mention Mirith Sinn. Synopsis implies Kil knows there is no bounty. Page names no setting of the action (Xo is backstory)"
+ },
+ {
+  "id": "i-jedi",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Mirax disappears",
+    "src": "https://starwars.archivum.wiki/article/I,_Jedi"
+   },
+   {
+    "n": "Yavin 4",
+    "detail": "Luke's Jedi academy",
+    "src": "https://starwars.archivum.wiki/article/I,_Jedi"
+   },
+   {
+    "n": "Corellia",
+    "detail": "visit to Booster Terrik and Rostek Horn",
+    "src": "https://starwars.archivum.wiki/article/I,_Jedi"
+   },
+   {
+    "n": "Courkrus",
+    "detail": "pirate base where Corran goes undercover",
+    "src": "https://starwars.archivum.wiki/article/I,_Jedi"
+   },
+   {
+    "n": "Susevfi",
+    "detail": "hidden community where Mirax is held",
+    "src": "https://starwars.archivum.wiki/article/I,_Jedi"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Corran trains at Yavin, infiltrates pirates to find Mirax",
+  "src": "https://starwars.archivum.wiki/article/I,_Jedi",
+  "doubt": ""
+ },
+ {
+  "id": "imperial-commando-501st",
+  "worlds": [
+   {
+    "n": "Mandalore",
+    "detail": "Skirata's stronghold sheltering deserters",
+    "src": "https://www.theforce.net/books/reviews/r_501.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Commandos split between Skirata's clan on Mandalore and Vader's 501st",
+  "src": "https://www.theforce.net/books/reviews/r_501.asp",
+  "doubt": ""
+ },
+ {
+  "id": "the-jedi-path",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi manual with notes by Yoda, Luke, Dooku, Sidious and others",
+  "src": "https://www.chroniclebooks.com/products/the-jedi-path",
+  "doubt": ""
+ },
+ {
+  "id": "book-of-sith",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Sith texts by Syn, Malgus, Bane, Talzin, Plagueis, Sidious; annotators include Vader, Yoda, Luke",
+  "src": "https://gamesradar.com/blog-star-wars-book-of-sith-review",
+  "doubt": "Review says the Jedi acquired the texts; Palpatine as gatherer not confirmed"
+ },
+ {
+  "id": "bounty-hunter-code",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Guild handbook plus Death Watch booklet, with former owners' notes",
+  "src": "https://chroniclebooks.com/products/bounty-hunter-code",
+  "doubt": "Page does not name Fett as binder or Fett, Dengar, Bossk as annotators"
+ },
+ {
+  "id": "imperial-handbook",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Imperial commanders' manual, intercepted after Endor, with Rebel margin notes",
+  "src": "https://starwars.com/news/star-wars-the-imperial-handbook-brings-you-inside-the-empire",
+  "doubt": "starwars.com names Leia, Han and Wedge as annotators; Luke passing it on and Palpatine's closing note not confirmed"
+ },
+ {
+  "id": "invasion-refugees",
+  "worlds": [
+   {
+    "n": "Artorias",
+    "detail": "Yuuzhan Vong invasion",
+    "src": "https://theslingsandarrows.com/?p=110972"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vong attack Artorias; the Galfridians are separated",
+  "src": "https://theslingsandarrows.com/?p=110972",
+  "doubt": ""
+ },
+ {
+  "id": "invasion-rescues",
+  "worlds": [
+   {
+    "n": "Artorias",
+    "detail": "King Caled's underground resistance",
+    "src": "https://theslingsandarrows.com/star-wars-invasion-2-rescues/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Caled resists on Artorias; daughter takes a ship; Finn plans a rescue",
+  "src": "https://theslingsandarrows.com/star-wars-invasion-2-rescues/",
+  "doubt": "Page does not confirm Jacen and Jaina flying with Finn"
+ },
+ {
+  "id": "jabba-the-hutt-the-art-of-the-deal",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Publisher blurb and review: Jabba's deals, gangsters, a hungry princess, betrayals",
+  "src": "https://jedi-bibliothek.de/?p=103466",
+  "doubt": "No page opened names any world"
+ },
+ {
+  "id": "the-dark-rival",
+  "worlds": [
+   {
+    "n": "Bandomeer",
+    "detail": "mining dispute, offshore platform, deep mine",
+    "src": "https://www.theforce.net/books/reviews/r_ja-thedarkrival.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Xanatos draws Qui-Gon to Bandomeer and abducts Obi-Wan to a platform",
+  "src": "https://www.theforce.net/books/reviews/r_ja-thedarkrival.asp",
+  "doubt": ""
+ },
+ {
+  "id": "the-defenders-of-the-dead",
+  "worlds": [
+   {
+    "n": "Melida/Daan",
+    "detail": "civil war, Tahl held hostage, the Young",
+    "src": "https://www.theforce.net/books/reviews/r_ja-dod.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rescue of Tahl; Obi-Wan joins the Young",
+  "src": "https://www.theforce.net/books/reviews/r_ja-dod.asp",
+  "doubt": ""
+ },
+ {
+  "id": "the-uncertain-path",
+  "worlds": [
+   {
+    "n": "Melida/Daan",
+    "detail": "war and rebuilding with the Young",
+    "src": "https://www.theforce.net/books/reviews/r_ja-uncertainpath.asp"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Qui-Gon hunts the Temple thief",
+    "src": "https://www.theforce.net/books/reviews/r_ja-uncertainpath.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Obi-Wan with the Young; Qui-Gon investigates Temple thefts",
+  "src": "https://www.theforce.net/books/reviews/r_ja-uncertainpath.asp",
+  "doubt": ""
+ },
+ {
+  "id": "the-captive-temple",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "sabotage at the Jedi Temple",
+    "src": "https://www.theforce.net/books/reviews/r_ja-uncertainpath.asp"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Sabotage and a bomb meant for Yoda shake the Jedi Temple. Qui-Gon returns to investigate with Obi-Wan, who must win back the trust he lost by leaving the Order.",
+  "why": "Temple sabotage and bomb aimed at Yoda; synopsis gives the final outcome",
+  "src": "https://theforce.net/books/reviews/r_ja-captivetemple.asp",
+  "doubt": "Captive Temple review names only the Temple; Coruscant placement comes from the Uncertain Path review"
+ }
+]

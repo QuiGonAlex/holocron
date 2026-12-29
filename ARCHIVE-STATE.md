@@ -30,9 +30,9 @@ reasoning from audits 1–22 survives only in the state docs' distilled rules.
 - `paths.js` — 26 curated journeys, 280 annotated stops. **The heart**, and
   as of audit-24 fully audited (17 defects) and gated by `path-apply.js`.
 - `flow.js` — 23 saga nodes, the continuity map; every entry sits in exactly one node (test 24).
-- `planets.js` — the gazetteer: **621 curated places**, a **6,168-system atlas
-  base layer**, **91 citation aliases**, 7 hyperlanes. Prose is 100% marked
-  verified, but audit-24 re-audited 306 of those records adversarially and
+- `planets.js` — the gazetteer: **819 curated places**, a **5,970-system atlas
+  base layer**, **91 citation aliases**, 7 hyperlanes. The 621 records from
+  before audit 37 are all marked verified, but audit-24 re-audited 306 of those records adversarially and
   found 33 defects — read `v:1` as "a reviewer signed it off", not "true". Anaxes is a deliberate continuity split: canon at
   R-7/Outer Rim, legends at L-9/Core (`mapg` marks the override).
 - `sources.js` — **280 sourcebooks across 12 lines**, outside the timeline by
@@ -583,7 +583,7 @@ by hand. Evidence is in `data/audit-34/`.
 - **Found but not added:** works with no sourced year or plot are in
   `data/forthcoming.json`. Retellings and LEGO films were left out until Alex
   decided; he said yes on 29 December (audit 36).
-- **Still open:** 213 synopses with no plot page read (`syn-open.json`); 39
+- **Still open:** ~~213 synopses with no plot page read~~ done at audit 37; 39
   audiobook statuses; places the gazetteer lacks (Aargonar in Legends, Vodran,
   Artorias, Corbos and others in the round-2 files); doubts to follow up: Mace
   Windu (2017), Legacy: Loyalties, Rebel Mission to Ord Mantell, Assault at
@@ -640,3 +640,41 @@ user selects", and add the era for *Starfighter*.
   hour opened almost no pages; the same round at 07:00 read about 400.
 - **Doubts left:** the gags from *Star Wars Tales* #16 and #20 have titles and
   plots from one wiki only; *Problem Solvers* may be set two years after Endor.
+
+## Audit 37 (29 December 2026): the stories go on the map
+
+486 of the 898 main-story works stood nowhere on the Map: only places cited
+works, and nobody had gone the other way. 28 agent batches read plot pages for
+571 entries and answered two questions at once: where does it happen, and is
+our synopsis right?
+
+- **`at` on a place** lists the ids of stories set there, from a page that
+  describes the story. `works` still documents the place. Ids, not titles, so
+  same-named works and the two editions cannot mix. 707 placements, 402 works;
+  93 main-story works remain unplaced (13 of them reference books). Verify
+  checks every id; `scripts/at-apply.js` applies findings, `names.json` holds
+  the hand decisions on names.
+- **198 worlds joined the gazetteer, 621 -> 819**, promoted from the atlas, so
+  every square, region and sector is the official index's. Their notes say what
+  happens there and come from the same findings; they are NOT adversarially
+  reviewed (`v` is absent). Worlds the index lacks are not placed, whatever a
+  story says: 77 names, printed by `at-apply.js --dry`.
+- **App:** an open entry shows "On the map" with its worlds; each jumps to the
+  Map. A world lists its stories in timeline order.
+- **Fault fixed:** citations of *The Clone Wars* series also credited the 2008
+  film and, in Legends, the film's novelization with some 40 worlds each. Lehon
+  and Rakata Prime were one world twice.
+- **Synopses:** the 213 open ones are done but for 6 with no plot page. 66
+  entries changed: 27 gave away the ending, the rest had something wrong; a few
+  were fixed by hand. Left alone on purpose: *Princess... Warrior* and *Boba
+  Fett Is Dead*, where the publisher supports the old text.
+- **Years:** The Savage Heart is 0 ABY, straight after Yavin, and moved to the
+  Rebellion era. Target Vader and Tales from the Empire now show ranges.
+- **Doubts left:** Purgatory (3,960 or about 3,860 BBY), Secrets of the Jedi
+  (39–22 or 20 BBY), The Cavern of Screaming Skulls and its series (23 or 22
+  BBY), Roons Sewell (0 or 1 BBY). One source each, so unchanged.
+- **Rebuild order:** `places.py`, `place-apply.js places.json`, `sides.js`,
+  `at-apply.js data/audit-37`, `syn.py`, `syn-apply.js syn-1.json`,
+  `redate.js`, then `reorder.js` for the two ranges.
+- **Agents:** three stopped on a site that asks for permission; stop such an
+  agent, keep its `out.json`, and give the rest to a new one.

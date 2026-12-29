@@ -1,0 +1,62 @@
+[
+ {
+  "id": "c-clone-wars-film",
+  "worlds": [
+   {
+    "n": "Christophsis",
+    "detail": "opening battle",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(film)"
+   },
+   {
+    "n": "Teth",
+    "detail": "the monastery where Rotta is held",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(film)"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Padmé confronts Ziro",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(film)"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "Rotta is returned to Jabba",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(film)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "by hand: the film's four planets; the novelization tells the same plot",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(film)",
+  "doubt": ""
+ },
+ {
+  "id": "the-clone-wars-novelization",
+  "worlds": [
+   {
+    "n": "Christophsis",
+    "detail": "opening battle",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(film)"
+   },
+   {
+    "n": "Teth",
+    "detail": "the monastery where Rotta is held",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(film)"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Padmé confronts Ziro",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(film)"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "Rotta is returned to Jabba",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(film)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "by hand: the film's four planets; the novelization tells the same plot",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars_(film)",
+  "doubt": ""
+ }
+]

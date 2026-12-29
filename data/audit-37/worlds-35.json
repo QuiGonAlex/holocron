@@ -1,0 +1,386 @@
+[
+ {
+  "id": "knights-of-the-old-republic-flashpoint-i",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Jedi Council hears Lucien Draay and seers",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_kotor09.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Draay and his four seers face the Council and plot to hunt Zayne; flashbacks trace Draay's past",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_kotor09.asp",
+  "doubt": "Page does not spell out the seer-training premise in the synopsis (presumably flashback). Draay estate's planet not named; Dantooine appears only as holograms"
+ },
+ {
+  "id": "knights-of-the-old-republic-kotor",
+  "worlds": [
+   {
+    "n": "Taris",
+    "detail": "crash, search for Bastila",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(video_game)"
+   },
+   {
+    "n": "Dantooine",
+    "detail": "Jedi training, first Star Map",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(video_game)"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "Star Map search",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(video_game)"
+   },
+   {
+    "n": "Kashyyyk",
+    "detail": "Star Map search",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(video_game)"
+   },
+   {
+    "n": "Manaan",
+    "detail": "Star Map search",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(video_game)"
+   },
+   {
+    "n": "Korriban",
+    "detail": "Star Map search",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(video_game)"
+   },
+   {
+    "n": "Rakata Prime",
+    "detail": "late-game playable location",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(video_game)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Party escapes Taris, trains on Dantooine, searches worlds for the Star Forge",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(video_game)",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-masks",
+  "worlds": [
+   {
+    "n": "Wor Tandell",
+    "detail": "group resting; Malak comes to recruit Jarael",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_kotor42.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Zayne confronts Jarael; Malak tries to recruit her; Rohlan fights him",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_kotor42.asp",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-the-reaping",
+  "worlds": [
+   {
+    "n": "Sungrazer Cooperative",
+    "detail": "comet mine in the Koornacht Cluster; slaves freed",
+    "src": "https://theforce.net/comics/darkhorse/cp_kotor43.asp"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Demagol wakes, end of #44",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_kotor44.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Zayne and Jarael pose as slavers to free miners; cover is blown",
+  "src": "https://theforce.net/comics/darkhorse/cp_kotor43.asp",
+  "doubt": "Sungrazer is a mining operation rather than a planet"
+ },
+ {
+  "id": "knights-of-the-old-republic-turnabout",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Zayne runs the blockade; Jedi Temple and underworld meeting",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_kotor31.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Zayne tries to bring Covenant evidence to the Jedi Council",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_kotor31.asp",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-demon",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Publisher: truth about Jarael and Rohlan; a companion's past brings danger",
+  "src": "https://www.darkhorse.com/books/16-646/star-wars-knights-of-the-old-republic-volume-9-demon-tpb/",
+  "doubt": "Second try (publisher, author notes #47/#48/#50) found no clearly placed scenes"
+ },
+ {
+  "id": "legacy-divided-loyalties",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Alliance, Fel's Imperials and Jedi fight the Sith; traitor aboard; sides reconsider",
+  "src": "https://www.darkhorse.com/comics/16-141/star-wars-legacy-42-divided-loyalties/",
+  "doubt": "No world found on a second try"
+ },
+ {
+  "id": "legacy-rogue-s-end",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rogue Squadron rescues Mon Calamari refugees; Sith and Mandalorian bounty hunter; centres on Hondo Karr",
+  "src": "https://starwars.archivum.wiki/article/Legacy_(2006)_41",
+  "doubt": "No world found on a second try"
+ },
+ {
+  "id": "war",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Zayne on the front line; review of #2 says he and Phaedran conscripts are captured",
+  "src": "https://theslingsandarrows.com/?p=55414",
+  "doubt": "No page names a battle world; Phaeda is only mentioned as a client world"
+ },
+ {
+  "id": "agents-of-chaos-i-hero-s-trial",
+  "worlds": [
+   {
+    "n": "Ord Mantell",
+    "detail": "Jubilee Wheel meeting; Vong attack",
+    "src": "https://ipfs.ssi.eecc.de/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Agents_of_Chaos%3A_Hero's_Trial.html"
+   },
+   {
+    "n": "Bilbringi",
+    "detail": "Peace Brigade seizes the yacht; battle",
+    "src": "https://ipfs.ssi.eecc.de/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Agents_of_Chaos%3A_Hero's_Trial.html"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Han's grief; Elan sent to infiltrate Jedi; Peace Brigade",
+  "src": "https://ipfs.ssi.eecc.de/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Agents_of_Chaos%3A_Hero's_Trial.html",
+  "doubt": ""
+ },
+ {
+  "id": "dark-tide-i-onslaught",
+  "worlds": [
+   {
+    "n": "Belkadan",
+    "detail": "Luke and Jacen investigate",
+    "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Dark_Tide%3A_Onslaught"
+   },
+   {
+    "n": "Dantooine",
+    "detail": "battle and evacuation",
+    "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Dark_Tide%3A_Onslaught"
+   },
+   {
+    "n": "Bimmiel",
+    "detail": "Corran and Ganner rescue students",
+    "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Dark_Tide%3A_Onslaught"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi on Belkadan, Dantooine and Bimmiel against the Vong",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Dark_Tide%3A_Onslaught",
+  "doubt": ""
+ },
+ {
+  "id": "edge-of-victory-ii-rebirth",
+  "worlds": [
+   {
+    "n": "Yag'Dhul",
+    "detail": "battle and Anakin's duel",
+    "src": "https://starwars.archivum.wiki/article/the_new_jedi_order:_edge_of_victory_ii:_rebirth"
+   },
+   {
+    "n": "Eriadu",
+    "detail": "supply stop, arrest and escape",
+    "src": "https://starwars.archivum.wiki/article/the_new_jedi_order:_edge_of_victory_ii:_rebirth"
+   },
+   {
+    "n": "Sernpidal",
+    "detail": "Kyp's strike on the shipyard",
+    "src": "https://starwars.archivum.wiki/article/the_new_jedi_order:_edge_of_victory_ii:_rebirth"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Luke and Mara flee",
+    "src": "https://starwars.archivum.wiki/article/the_new_jedi_order:_edge_of_victory_ii:_rebirth"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Defence of Yag'Dhul and Kyp's shipyard attack",
+  "src": "https://starwars.archivum.wiki/article/the_new_jedi_order:_edge_of_victory_ii:_rebirth",
+  "doubt": ""
+ },
+ {
+  "id": "enemy-lines-i-rebel-dream",
+  "worlds": [
+   {
+    "n": "Borleias",
+    "detail": "New Republic remnants regroup and resist",
+    "src": "https://www.theforce.net/books/reviews/r_rebel-dream.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Remnants hold Borleias and plan resistance",
+  "src": "https://www.theforce.net/books/reviews/r_rebel-dream.asp",
+  "doubt": "Coruscant is named as occupied, but page does not clearly place scenes there"
+ },
+ {
+  "id": "legacy-of-the-jedi",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Jedi Temple, Dooku's youth; final report",
+    "src": "https://starwars.archivum.wiki/article/Legacy_of_the_Jedi"
+   },
+   {
+    "n": "Null",
+    "detail": "Separatist leaders' meeting",
+    "src": "https://starwars.archivum.wiki/article/Legacy_of_the_Jedi"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Linked episodes across generations from Dooku to Anakin",
+  "src": "https://starwars.archivum.wiki/article/Legacy_of_the_Jedi",
+  "doubt": ""
+ },
+ {
+  "id": "mara-jade-by-the-emperor-s-hand",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Mara, after failing to kill Luke, is sent on a new mission",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_mj1.asp",
+  "doubt": "Page covers #1 only; no world found"
+ },
+ {
+  "id": "masters-of-ter-s-k-si",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Emperor hires Arden Lyn to kill Rebel leaders after the Death Star",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Masters_of_Ter%C3%A4s_K%C3%A4si",
+  "doubt": "No stage worlds named. Page says LucasArts places it between ESB and ROTJ"
+ },
+ {
+  "id": "maul-lockdown",
+  "worlds": [
+   {
+    "n": "Cog Hive Seven",
+    "detail": "prison space station, Outer Rim",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/MaulLockdown"
+   }
+  ],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Page confirmed the prison station; plot was not checked",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/MaulLockdown",
+  "doubt": ""
+ },
+ {
+  "id": "medstar-i-battle-surgeons",
+  "worlds": [
+   {
+    "n": "Drongar",
+    "detail": "surgeons treat clone troopers",
+    "src": "https://www.theforce.net/books/reviews/r_medstar1.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Surgeons and Barriss Offee on Drongar; black market in a rare plant",
+  "src": "https://www.theforce.net/books/reviews/r_medstar1.asp",
+  "doubt": ""
+ },
+ {
+  "id": "millennium-falcon",
+  "worlds": [
+   {
+    "n": "Tandun III",
+    "detail": "treasure hunt ends here",
+    "src": "https://en.wikipedia.org/wiki/Millennium_Falcon_(novel)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Solos trace the Falcon's history",
+  "src": "https://en.wikipedia.org/wiki/Millennium_Falcon_(novel)",
+  "doubt": "Other locations not named; Coruscant scene cited is a 19 BBY backstory"
+ },
+ {
+  "id": "star-by-star",
+  "worlds": [
+   {
+    "n": "Myrkr",
+    "detail": "strike team destroys voxyn facility on worldship",
+    "src": "https://starwars.archivum.wiki/article/the_new_jedi_order:_star_by_star"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Yuuzhan Vong invasion and fall",
+    "src": "https://starwars.archivum.wiki/article/the_new_jedi_order:_star_by_star"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Strike mission to Myrkr and battle for Coruscant",
+  "src": "https://starwars.archivum.wiki/article/the_new_jedi_order:_star_by_star",
+  "doubt": ""
+ },
+ {
+  "id": "emergency-in-escape-pod-four",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "No plot text reached",
+  "src": "",
+  "doubt": "Untried: theforce.net/books/reviews/swsa-emergency.asp and swsa-planetx.asp (fetch limit of 45 used)"
+ },
+ {
+  "id": "journey-across-planet-x",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "No plot text reached",
+  "src": "",
+  "doubt": "Untried: theforce.net/books/reviews/swsa-emergency.asp and swsa-planetx.asp (fetch limit of 45 used)"
+ },
+ {
+  "id": "republic-dead-ends",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Valorum helps Organa see Palpatine's manipulations",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_sw61.asp",
+  "doubt": "Review does not mention the pirate attack; no world named"
+ },
+ {
+  "id": "republic-starcrash",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Yoshi crash-lands, village under droids, meets a princess",
+  "src": "https://www.darkhorse.com/pressrelease/a-stranded-jedi-battles-killer-droids-in-star-wars-star-crash",
+  "doubt": "The planned marriage is not on the page; world is unnamed there"
+ },
+ {
+  "id": "secrets-of-the-jedi",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi protect Taly from bounty hunter plot; Obi-Wan/Siri romance; reunion with Anakin and Padme",
+  "src": "https://theforce.net/books/reviews/r_secretsofthejedi.asp",
+  "doubt": "No planets named; boy's family not mentioned"
+ }
+]

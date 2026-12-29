@@ -1,0 +1,352 @@
+[
+ {
+  "id": "c-adventures-in-wild-space-the-nest",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Graf children follow a lead to an unnamed jungle planet to save their parents.",
+  "src": "https://starwars.archivum.wiki/article/Adventures_in_Wild_Space:_The_Nest",
+  "doubt": "Jungle planet not named on the page."
+ },
+ {
+  "id": "c-c-3po-the-phantom-limb",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Droids crash on an unknown planet and trek to a beacon; prisoner Omri knows where Ackbar is held.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_C-3PO",
+  "doubt": "Planet unnamed on Wikipedia."
+ },
+ {
+  "id": "c-darth-maul-black-white-red",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Maul fights droids; Palpatine scenes",
+    "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/comic-review-darth-maul-black-white-red-3/"
+   },
+   {
+    "n": "Dawk",
+    "detail": "moon where Maul kills his target",
+    "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/comic-review-darth-maul-black-white-red-3/"
+   },
+   {
+    "n": "Ah Re Won",
+    "detail": "Maul sent to meditate, fights pirates",
+    "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/comic-review-darth-maul-black-white-red-4"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Reviews of the issues: missing prisoner transport with a cult, mining colony, assassination, meditation exile.",
+  "src": "https://www.fanthatracks.com/?p=162192",
+  "doubt": "Issues 1 and 2 worlds are unnamed."
+ },
+ {
+  "id": "c-doctor-aphra-chaos-agent",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Aphra, a New Republic agent, works with Luke, Han and Chewbacca; artifact, artwork, diplomatic mission.",
+  "src": "https://www.penguinrandomhouse.com/books/777673/star-wars-doctor-aphra---chaos-agent-by-cherish-chen",
+  "doubt": "No world named (desert kingdom unnamed)."
+ },
+ {
+  "id": "c-halcyon-legacy",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Crimson Jack attacks the Halcyon; D3-O9 tells of past incidents, including a High Republic fight with the Nihil.",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsTheHalcyonLegacy",
+  "doubt": "Action is aboard the starcruiser Halcyon; no planets named."
+ },
+ {
+  "id": "c-hyperspace-stories-mace",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Young Mace guards an alien king whose kidnapping draws him into a conspiracy.",
+  "src": "https://jedi-bibliothek.de/datenbank/ausgabe/mace-9781506739861",
+  "doubt": "Planet unnamed."
+ },
+ {
+  "id": "c-hyperspace-stories-codebreaker",
+  "worlds": [
+   {
+    "n": "Nar Kaaga",
+    "detail": "Poe crash-lands, reaches Nar Kaaga City",
+    "src": "https://www.laughingplace.com/disney-entertainment/star-wars-hyperspace-stories-codebreaker-1-comic-review/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Poe and BB-8 seek a codebreaking machine and find it is a child, Cheka.",
+  "src": "https://www.laughingplace.com/disney-entertainment/star-wars-hyperspace-stories-codebreaker-1-comic-review/",
+  "doubt": "Synopsis spells the species 'Munn'; a review (mynockmanor miniseries review) has 'Muun', so likely a typo."
+ },
+ {
+  "id": "c-life-day-treasury",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "A Coruscant Solstice",
+    "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/book-review-star-wars-life-day-treasury-holiday-stories-from-a-galaxy-far-far-away/"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "An Old Hope, Mos Gofti",
+    "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/book-review-star-wars-life-day-treasury-holiday-stories-from-a-galaxy-far-far-away/"
+   },
+   {
+    "n": "Endor",
+    "detail": "Ewoks hunt a beast",
+    "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/book-review-star-wars-life-day-treasury-holiday-stories-from-a-galaxy-far-far-away/"
+   },
+   {
+    "n": "Jedha",
+    "detail": "Reflection Day",
+    "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/book-review-star-wars-life-day-treasury-holiday-stories-from-a-galaxy-far-far-away/"
+   },
+   {
+    "n": "Kashyyyk",
+    "detail": "The Tree of Life",
+    "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/book-review-star-wars-life-day-treasury-holiday-stories-from-a-galaxy-far-far-away/"
+   },
+   {
+    "n": "Monta",
+    "detail": "The Spirit of Life Day, Odes Town",
+    "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/book-review-star-wars-life-day-treasury-holiday-stories-from-a-galaxy-far-far-away/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Eight myths and fables with Jedi, Ewoks, Wookiees and droids.",
+  "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/book-review-star-wars-life-day-treasury-holiday-stories-from-a-galaxy-far-far-away/",
+  "doubt": "Also Tovio (The Kindling), left out to keep six; Alderaan only implied."
+ },
+ {
+  "id": "c-outlaws-low-red-moon",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jaylen's family is sabotaged and exiled; he allies with ND-5 and turns outlaw.",
+  "src": "https://youtini.com/article/star-wars-outlaws-low-red-moon-review",
+  "doubt": "Neither review opened confirms 'the Empire' and 'false charges' (one says an unknown party sabotaged the family) or the closing clue/choice. No world named."
+ },
+ {
+  "id": "c-queens-hope",
+  "worlds": [
+   {
+    "n": "Naboo",
+    "detail": "diplomatic dispute and wedding",
+    "src": "https://laughingplace.com/w/?p=1846032"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Sabe stands in in the Senate",
+    "src": "https://laughingplace.com/w/?p=1846032"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "Sabe works to end slavery",
+    "src": "https://youtini.com/article/queens-hope-review"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Padme and Anakin marry; Sabe stands in as senator while Padme goes on a secret mission.",
+  "src": "https://laughingplace.com/w/?p=1846032",
+  "doubt": ""
+ },
+ {
+  "id": "c-rogue-one-chirrut-baze",
+  "worlds": [
+   {
+    "n": "Jedha",
+    "detail": "sabotage at a kyber mine",
+    "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/comic-review-star-wars-rogue-one-chirrut-baze-1/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Chirrut and Baze sabotage a kyber mine the Empire is stripping.",
+  "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/comic-review-star-wars-rogue-one-chirrut-baze-1/",
+  "doubt": ""
+ },
+ {
+  "id": "c-smuggler-s-run",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Han and Chewie rescue Rebel agent Ematt between A New Hope and Empire.",
+  "src": "https://starwarsreport.com/?p=13905",
+  "doubt": "No planet named on any of five pages tried."
+ },
+ {
+  "id": "c-age-of-rebellion",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "No plot page opened.",
+  "src": "",
+  "doubt": "No worlds found; fetch limit reached."
+ },
+ {
+  "id": "c-age-of-republic",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Miniseries review opened names no planets and gives no usable plot.",
+  "src": "https://mynockmanor.com/canon-comic-miniseries-review-age-of-republic",
+  "doubt": "No worlds found."
+ },
+ {
+  "id": "c-age-of-resistance",
+  "worlds": [
+   {
+    "n": "Hays Minor",
+    "detail": "Rose Tico's issue",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsAgeOfResistance"
+   },
+   {
+    "n": "Demir",
+    "detail": "Phasma's issue",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsAgeOfResistance"
+   },
+   {
+    "n": "Dagobah",
+    "detail": "Snoke's issue, Snoke strikes Kylo",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsAgeOfResistance"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Character issues for Rey, Finn, Poe, Kylo, Phasma and others.",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsAgeOfResistance",
+  "doubt": ""
+ },
+ {
+  "id": "c-star-wars-2020",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Battered Rebels rebuild a fleet and plan Han's rescue between Empire and Jedi.",
+  "src": "https://starwars.com/news/marvels-star-wars-comic-relaunch",
+  "doubt": "Announcement mentions Tatooine as a meeting point but not clearly as series action; no worlds listed."
+ },
+ {
+  "id": "c-star-wars-adventures",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "No plot page opened.",
+  "src": "",
+  "doubt": "Fetch limit reached."
+ },
+ {
+  "id": "c-the-acolyte-kelnacca",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dying Yarzion Vell recalls training under Kelnacca; Ordea worries about her training.",
+  "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-acolyte-kelnacca-one-shot-comic-review/",
+  "doubt": "Mission locations unnamed; Starlight Beacon only appears as his old master's death."
+ },
+ {
+  "id": "c-the-bad-batch-rogue-agents",
+  "worlds": [
+   {
+    "n": "Tesselate system",
+    "detail": "Lazlo's experiment",
+    "src": "https://www.fanthatracks.com/?p=193975"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Clone Force 99 and a rogue clone squad both hunt Separatist scientist Lazlo.",
+  "src": "https://www.fanthatracks.com/?p=193975",
+  "doubt": "Synopsis says 'Aurra Sing and her rogue agents'; reviews of #1 and #3 show a rogue clone squad under Sergeant Cole and Sing as a separate enemy, with no page tying them to her. Worth checking."
+ },
+ {
+  "id": "c-the-fall-of-kylo-ren",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Kylo hardens as Supreme Leader while Hux and Pryde feud.",
+  "src": "https://vulkk.com/2026/12/05/star-wars-the-fall-of-kylo-ren-review/",
+  "doubt": "No world named. 'Claims the throne' is loose: he already holds the title."
+ },
+ {
+  "id": "c-the-high-republic-the-battle-for-starlig",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "No plot page opened.",
+  "src": "",
+  "doubt": "Fetch limit reached."
+ },
+ {
+  "id": "c-the-high-republic-a-valiant-vow",
+  "worlds": [
+   {
+    "n": "Aricho",
+    "detail": "Imri Cantaros faces scav droids",
+    "src": "https://www.kirkusreviews.com/book-reviews/justina-ireland/star-wars-the-high-republic-2/print"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Zenny and Tep Tep answer a distress call from here",
+    "src": "https://www.kirkusreviews.com/book-reviews/justina-ireland/star-wars-the-high-republic-2/print"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Padawans and younglings fight a blight and scav droids.",
+  "src": "https://www.kirkusreviews.com/book-reviews/justina-ireland/star-wars-the-high-republic-2/print",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-adventures-crash-and-b",
+  "worlds": [
+   {
+    "n": "Corellia",
+    "detail": "Crash searches her clan's ruined home",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-high-republic-adventures-crash-burn-comic-review/"
+   },
+   {
+    "n": "Eriadu",
+    "detail": "crew delivers supplies",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-high-republic-adventures-crash-burn-comic-review/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Crash and Krix move against Marchion Ro.",
+  "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-high-republic-adventures-crash-burn-comic-review/",
+  "doubt": "Review frames Krix's aim as assassinating Ro, not just tracking him down."
+ },
+ {
+  "id": "c-the-high-republic-adventures-echoes-of-f",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Jedi Archives research",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-high-republic-adventures-echoes-fear-1-comic-review/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Reath and Amadeo research the Echo Stones and learn of Darth Ravi's puzzle.",
+  "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-high-republic-adventures-echoes-fear-1-comic-review/",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-adventures-pathfinders",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Pathfinders investigate a Jedi Master's strange death in a distant corner of the galaxy.",
+  "src": "https://www.darkhorse.com/newsfeed/return-to-the-high-republic-as-george-mann-and-par/",
+  "doubt": "No world named."
+ }
+]

@@ -1,0 +1,394 @@
+[
+ {
+  "id": "bloodlines",
+  "worlds": [
+   {
+    "n": "Corellia",
+    "detail": "Solos aid Corellians; coup against Sal-Solo",
+    "src": "https://bigshinyrobot.com/books/review-star-wars-legacy-of-the-force-book-2"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Jacen and Ben run Guard raids",
+    "src": "https://bigshinyrobot.com/books/review-star-wars-legacy-of-the-force-book-2"
+   },
+   {
+    "n": "Mandalore",
+    "detail": "Fett returns there after Ailyn's death",
+    "src": "https://www.theforce.net/books/reviews/r_bloodlines.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Fett is dying and hunting Taun We; Jacen runs the Guard; families split",
+  "src": "https://bigshinyrobot.com/books/review-star-wars-legacy-of-the-force-book-2",
+  "doubt": "'in search of an heir' not supported: opened review says Fett is dying and hunts Taun We to prolong his life"
+ },
+ {
+  "id": "tempest",
+  "worlds": [
+   {
+    "n": "Hapes",
+    "detail": "Assassination plot; Solos visit; fleet battle",
+    "src": "https://www.youtini.com/book/tempest"
+   },
+   {
+    "n": "Corellia",
+    "detail": "Jacen commands Rogue Squadron in the blockade",
+    "src": "https://en.wikipedia.org/wiki/Legacy_of_the_Force"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Solos side against Jacen over Corellia and Hapes",
+  "src": "https://www.youtini.com/book/tempest",
+  "doubt": ""
+ },
+ {
+  "id": "invincible",
+  "worlds": [
+   {
+    "n": "Nickel One",
+    "detail": "Jacen's fight with Jaina; assassination attempt",
+    "src": "https://www.theforce.net/books/reviews/r_invincible.asp"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Ben captured and interrogated",
+    "src": "https://www.theforce.net/books/reviews/r_invincible.asp"
+   },
+   {
+    "n": "Shedu Maad",
+    "detail": "Ben stops Tahiri's bomb at a Jedi base",
+    "src": "https://www.theforce.net/books/reviews/r_invincible.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jaina confronts and kills Caedus; synopsis does not say who dies",
+  "src": "https://en.wikipedia.org/wiki/Legacy_of_the_Force",
+  "doubt": "'reaches its tragic conclusion' hints at the outcome but does not state it"
+ },
+ {
+  "id": "legacy-of-the-jedi",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Dooku's youth at the Jedi Temple",
+    "src": "https://starwars.archivum.wiki/article/Legacy_of_the_Jedi"
+   },
+   {
+    "n": "Null",
+    "detail": "Meeting where Dooku confronts Lorian Nod",
+    "src": "https://starwars.archivum.wiki/article/Legacy_of_the_Jedi"
+   }
+  ],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Only planets were returned from the page; synopsis not checked",
+  "src": "https://starwars.archivum.wiki/article/Legacy_of_the_Jedi",
+  "doubt": "The extract says Dooku kills Nod on Null; not cross-checked"
+ },
+ {
+  "id": "precipice",
+  "worlds": [
+   {
+    "n": "Kesh",
+    "detail": "Omen crashes; Korsin and Devore fight",
+    "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Precipice"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Carrying Lignan crystals to a war zone, the Sith ship Omen is ambushed and crashes on an unknown world, where Captain Yaru Korsin must hold a sick and divided crew together.",
+  "why": "Devore's death in the duel is the climax",
+  "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Precipice",
+  "doubt": "Page also has the ships departing Phaegon III; not listed"
+ },
+ {
+  "id": "skyborn",
+  "worlds": [
+   {
+    "n": "Kesh",
+    "detail": "Tahv trial; Cetajan Mountains crash site",
+    "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Skyborn"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "On Kesh, geologist Adari Vaal is branded a heretic for denying the sacred account of how the land was made. Fleeing her town, she comes upon the survivors of a crashed Sith ship.",
+  "why": "Gives away Adari bringing the Sith to power",
+  "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Skyborn",
+  "doubt": ""
+ },
+ {
+  "id": "paragon",
+  "worlds": [
+   {
+    "n": "Kesh",
+    "detail": "Tetsubal plague; purge in Tahv",
+    "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Paragon"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Fifteen years after the crash, a sudden plague wipes out the Keshiri of Tetsubal and spreads, while Seelah Korsin's rivalry with the Red Sith leader Ravilan comes to a head.",
+  "why": "Gives away the culprit and the purge of the Red Sith",
+  "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Paragon",
+  "doubt": ""
+ },
+ {
+  "id": "savior",
+  "worlds": [
+   {
+    "n": "Kesh",
+    "detail": "Coup and battle at Tahv's temple",
+    "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Savior"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Twenty-five years into Sith rule of Kesh, Grand Lord Yaru Korsin faces two secret enemies: Keshiri resistance leader Adari Vaal and his own wife Seelah, who still wants revenge.",
+  "why": "Gives away Korsin's death and successor",
+  "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Savior",
+  "doubt": ""
+ },
+ {
+  "id": "purgatory",
+  "worlds": [
+   {
+    "n": "Kesh",
+    "detail": "Tahv games; Jelph's farm",
+    "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Purgatory"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Official description: sentenced to slavery after a failed regicide; finds her means of revenge at a dirt farmer's home",
+  "src": "https://www.theforce.net/books/reviews/r_purgatory.asp",
+  "doubt": "'condemned to slavery on a farm' is slightly loose: the farm is where she ends up, not stated as her sentence"
+ },
+ {
+  "id": "sentinel",
+  "worlds": [
+   {
+    "n": "Kesh",
+    "detail": "Tahv; explosion at Jelph's farm",
+    "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Sentinel"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Ori Kitai finds a working starship on the farm of Jelph Marrian, an undercover Jedi who sheltered her. When word reaches the Grand Lord, Jelph must keep the Tribe from leaving Kesh.",
+  "why": "Gives away the blast that kills Venn",
+  "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Sentinel",
+  "doubt": ""
+ },
+ {
+  "id": "pantheon",
+  "worlds": [
+   {
+    "n": "Kesh",
+    "detail": "Tahv archives; temple over the Omen",
+    "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Pantheon"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Aged archivist Varner Hilts is pressed by the Sisters of Seelah as Testament Day nears, and what he finds in the Lost Tribe's records threatens to upend everything on Kesh.",
+  "why": "Gives away the late reveal and the uprising it causes",
+  "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Pantheon",
+  "doubt": ""
+ },
+ {
+  "id": "secrets",
+  "worlds": [
+   {
+    "n": "Kesh",
+    "detail": "Ruined temple and wrecked Omen",
+    "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Secrets"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Hilts explores temple and Omen wreck for knowledge to save the Tribe",
+  "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Secrets",
+  "doubt": "Page does not call the temple forbidden"
+ },
+ {
+  "id": "pandemonium",
+  "worlds": [
+   {
+    "n": "Kesh",
+    "detail": "Invasion of Alanciar; scenes in Tahv",
+    "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Pandemonium"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Chief Engineer Edell Vrai leads three airships to Alanciar, a Keshiri continent long armed against the Sith. Forced down, he strikes a wary bargain with his captor, Quarra Thayn.",
+  "why": "Gives away Hilts's ruse winning Alanciar",
+  "src": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Pandemonium",
+  "doubt": ""
+ },
+ {
+  "id": "lost-tribe-spiral",
+  "worlds": [
+   {
+    "n": "Kesh",
+    "detail": "Exiles' voyage and fight with Dreypa",
+    "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-lost-tribe-of-the-sith-spiral"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Spinner from a cast-out family, Takara the Grand Lord's daughter; they end up opposing Dreypa",
+  "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-lost-tribe-of-the-sith-spiral",
+  "doubt": "'turned gangster' not on any opened page (one review calls Spinner a slave); they first meet Dreypa as Spinner's ally"
+ },
+ {
+  "id": "luke-skywalker-and-the-shadows-of-mindor",
+  "worlds": [
+   {
+    "n": "Mindor",
+    "detail": "Battle at Shadowspawn's base",
+    "src": "https://www.theforce.net/books/reviews/r_ShadowsOfMindor.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke leads the New Republic against Shadowspawn on Mindor",
+  "src": "https://www.theforce.net/books/reviews/r_ShadowsOfMindor.asp",
+  "doubt": ""
+ },
+ {
+  "id": "mara-jade-by-the-emperor-s-hand",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Sent after Dequc, who is reviving Black Sun, after failing to kill Luke; no planet of action named",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_mj1.asp",
+  "doubt": "Page is a short blurb; the Emperor's death is not mentioned"
+ },
+ {
+  "id": "masters-of-ter-s-k-si",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Archivum page is an empty placeholder",
+  "src": "",
+  "doubt": "Not finished: fetch limit reached"
+ },
+ {
+  "id": "maul-lockdown",
+  "worlds": [
+   {
+    "n": "Cog Hive Seven",
+    "detail": "Space prison, main setting",
+    "src": "https://starwars.archivum.wiki/article/Maul:_Lockdown"
+   }
+  ],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Only the locations were returned from the page; synopsis not checked",
+  "src": "https://starwars.archivum.wiki/article/Maul:_Lockdown",
+  "doubt": ""
+ },
+ {
+  "id": "medstar-i-battle-surgeons",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "No plot page read; only Jedi Healer's page was opened",
+  "src": "",
+  "doubt": "Not finished: fetch limit reached"
+ },
+ {
+  "id": "medstar-ii-jedi-healer",
+  "worlds": [
+   {
+    "n": "Drongar",
+    "detail": "Surgical units treat troops; fight over bota",
+    "src": "https://www.youtini.com/book/medstar-ii-jedi-healer"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Bota fight on Drongar; Barriss faces dilemmas",
+  "src": "https://www.youtini.com/book/medstar-ii-jedi-healer",
+  "doubt": "Spy hunt not mentioned on the page"
+ },
+ {
+  "id": "millennium-falcon",
+  "worlds": [
+   {
+    "n": "Nal Hutta",
+    "detail": "Jadak's jump and crash",
+    "src": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)"
+   },
+   {
+    "n": "Obroa-skai",
+    "detail": "Jadak wakes from coma",
+    "src": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)"
+   },
+   {
+    "n": "Vaced",
+    "detail": "Jadak and Poste meet the Solos",
+    "src": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)"
+   },
+   {
+    "n": "Tandun III",
+    "detail": "Fake artifact found; planet collapses",
+    "src": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Battle of Coruscant; Republic Group meeting",
+    "src": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)"
+   }
+  ],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Only the locations were returned from the page; synopsis not checked",
+  "src": "https://starwars.archivum.wiki/article/Millennium_Falcon_(novel)",
+  "doubt": "Coruscant and Nal Hutta scenes may belong to the older Jadak storyline; Toprawa also named as a destination"
+ },
+ {
+  "id": "dark-tide-i-onslaught",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Archivum page is an empty placeholder",
+  "src": "",
+  "doubt": "Not finished: fetch limit reached"
+ },
+ {
+  "id": "agents-of-chaos-i-hero-s-trial",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Archivum page is an empty placeholder",
+  "src": "",
+  "doubt": "Not finished: fetch limit reached"
+ },
+ {
+  "id": "edge-of-victory-ii-rebirth",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Archivum page is an empty placeholder",
+  "src": "",
+  "doubt": "Not finished: fetch limit reached"
+ },
+ {
+  "id": "star-by-star",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Archivum page is an empty placeholder",
+  "src": "",
+  "doubt": "Not finished: fetch limit reached"
+ },
+ {
+  "id": "enemy-lines-i-rebel-dream",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Archivum page is an empty placeholder",
+  "src": "",
+  "doubt": "Not finished: fetch limit reached"
+ }
+]

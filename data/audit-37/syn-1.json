@@ -1,0 +1,398 @@
+[
+ {
+  "id": "c-tpm",
+  "newSyn": "Sent to negotiate over a trade blockade of Naboo, two Jedi come to the young queen's aid, meet a gifted slave boy on Tatooine and learn that the Sith have returned.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace",
+  "basis": "Audit-37 (wrong): The Jedi do not uncover the blockade; they are sent to negotiate over it"
+ },
+ {
+  "id": "c-han-solo-and-chewbacca",
+  "newSyn": "A few years before A New Hope, Han Solo and Chewbacca take a theft job from Jabba the Hutt, with Greedo joining them and a new bounty hunter on their trail.",
+  "source": "https://starwars.com/news/marvel-han-solo-chewbacca",
+  "basis": "Audit-37 (wrong): A continuing story: a theft job for Jabba set up in #1, the urn still being pursued in #8"
+ },
+ {
+  "id": "c-jar-jar",
+  "newSyn": "Summoned by Jedi Kelleran Beq to the mining world Urubai, Jar Jar Binks confronts what Palpatine's emergency powers, which he voted for, have set loose.",
+  "source": "https://mynockmanor.com/canon-comic-review-jar-jar-1/",
+  "basis": "Audit-37 (wrong): Beq summons Jar Jar to Urubai (he is not taken there); forced mining labour under emergency powers"
+ },
+ {
+  "id": "c-mace-windu",
+  "newSyn": "Before joining the Council, Mace Windu breaks out of an underwater prison on Devshi, then heads to Ro Mira to find Azita Cruuz, who is offering a dangerous fuel formula.",
+  "source": "https://www.laughingplace.com/w/disney-entertainment/star-wars-mace-windu-1-comic-review/",
+  "basis": "Audit-37 (wrong): Mace escapes an underwater prison on Devshi, chases thieving droids, then seeks Azita Cruuz (a smuggler), who offers a fuel formula; no pirate"
+ },
+ {
+  "id": "c-master-of-evil",
+  "newSyn": "Newly made Darth Vader chases the power to conquer death, and the Emperor, strangely supportive, sends him to the Diso system after a shaman said to raise the dead.",
+  "source": "https://www.penguinrandomhouse.com/books/762382/star-wars-master-of-evil-by-adam-christopher/",
+  "basis": "Audit-37 (wrong): The Mustafar ritual builds his lightsaber; the hunt to conquer death leads to the Diso system"
+ },
+ {
+  "id": "c-mutiny-at-mon-cala",
+  "newSyn": "Leia wants the Mon Calamari fleet, but the Empire holds King Lee-Char. Winning Mon Cala over means reaching him in an Imperial prison on Strokill Prime.",
+  "source": "https://mynockmanor.com/canon-comic-review-star-wars-mutiny-at-mon-cala-arc-issues-44-49/",
+  "basis": "Audit-37 (wrong): Prison is on Strokill Prime, called a water world; no page calls it a moon"
+ },
+ {
+  "id": "maze-of-deception",
+  "newSyn": "Aurra Sing brings young Boba Fett to the banking world Aargau to reach Jango's hidden fortune, which only Boba can unlock, and Boba plans to shake her off there.",
+  "source": "https://starwars.archivum.wiki/article/Boba_Fett_3:_Maze_of_Deception",
+  "basis": "Audit-37 (ending): Nuri, posing as a Bimm, is revealed as a Clawdite who tries to drain the account; Boba stops him and secures the rest."
+ },
+ {
+  "id": "hunted",
+  "newSyn": "Young Boba Fett seeks out Jabba the Hutt and is hired, alongside the hunter Durge, to catch Gilramos Libkath, a thief who tortured children on Tatooine.",
+  "source": "https://starwars.archivum.wiki/article/boba_fett:_hunted",
+  "basis": "Audit-37 (ending): Jabba hires Boba with Durge to catch Gilramos Libkath; the old text reveals who survives."
+ },
+ {
+  "id": "a-new-threat",
+  "newSyn": "Jabba the Hutt sends Boba Fett into the thick of the Clone Wars, where his newest bounty hunter has to prove himself and runs into General Grievous.",
+  "source": "https://bobafettfanclub.com/bounty/id/93",
+  "basis": "Audit-37 (ending): Fan club blurb: Jabba sends Boba into the Clone Wars, where he meets Grievous. Pursuit's summary opens with Boba paralysed by the toxin he used to escape Grievous, i.e. where this book leaves off."
+ },
+ {
+  "id": "clone-wars-gambit-stealth",
+  "newSyn": "After a costly clash with Grievous on Kothlis, Anakin and Obi-Wan go undercover on Lanteeb, where an enslaved scientist is making a bioweapon for General Lok Durd.",
+  "source": "https://theforce.net/books/reviews/r_gstealth.asp",
+  "basis": "Audit-37 (ending): Anakin and Obi-Wan go undercover on Lanteeb; scientist enslaved by Durd; cover is blown."
+ },
+ {
+  "id": "clone-wars-gambit-siege",
+  "newSyn": "Stranded on Separatist-held Lanteeb and hunted by General Lok Durd's droid army, Obi-Wan and Anakin take refuge in a remote village that is soon surrounded.",
+  "source": "https://www.penguin.co.uk/books/405169/star-wars-clone-wars-gambit---siege-by-karen-miller/9781446474372",
+  "basis": "Audit-37 (wrong): Publisher: Jedi stranded on Lanteeb, hunted by Durd, lose their groundcar and are surrounded in a village."
+ },
+ {
+  "id": "empire-to-the-last-man",
+  "newSyn": "On the jungle world Maridun, an Imperial company finds a mining outpost destroyed, and young Lieutenant Janek Sunber faces wave after wave of Amani attackers.",
+  "source": "https://www.jedipedia.net/wiki/Bis_zum_letzten_Mann",
+  "basis": "Audit-37 (wrong): The company is under General Ziering; Lt. Sunber is one of its officers and does not lead it at the outset"
+ },
+ {
+  "id": "episode-i-queen-amidala",
+  "newSyn": "Just before the podrace, a flying creature steals a part from Anakin's racer, and Padmé goes with Jar Jar on the chase, hoping to keep slavers from seizing him.",
+  "source": "https://www.marvel.com/articles/comics/star-wars-spotlight-episode-i-queen-amidala",
+  "basis": "Audit-37 (wrong): Jar Jar is fleeing a flying creature that stole a podracer part, not slavers; Padme follows to keep slavers from taking him"
+ },
+ {
+  "id": "episode-iv-a-new-hope",
+  "newSyn": "Stolen plans hidden in R2-D2 draw farm boy Luke, old Obi-Wan and smuggler Han into a mission to save Princess Leia from the Empire and its planet-killing Death Star.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+  "basis": "Audit-37 (wrong): Galaxy is already in civil war at the start; droids and Luke meet on Tatooine, not the Death Star"
+ },
+ {
+  "id": "episode-v-the-empire-strikes-back",
+  "newSyn": "While Luke Skywalker trains with a reluctant Yoda on Dagobah, Han and Leia face Vader's trap on Cloud City, and Luke must decide whether to leave his lessons to help them.",
+  "source": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back",
+  "basis": "Audit-37 (wrong): Han is frozen on Cloud City and Leia confesses love; the Skywalker revelation comes in Luke's duel with Vader. Synopsis blends these and points at the climax twist"
+ },
+ {
+  "id": "the-essential-guide-to-weapons-and-technology",
+  "newSyn": "About a hundred items, from blasters and thermal detonators to cloaking devices and medical gear, grouped by type, with a guide to the major manufacturers.",
+  "source": "https://starwars.archivum.wiki/article/the_essential_guide_to_weapons_and_technology",
+  "basis": "Audit-37 (wrong): About 100 items arranged in six sections by type, not by maker; there is also a manufacturer guide"
+ },
+ {
+  "id": "hard-currency",
+  "newSyn": "Short of money, Kir Kanos, working as the bounty hunter Kenix Kil, takes a job targeting Massimo, a former New Republic soldier he had believed dead on the planet Xo.",
+  "source": "https://jedipedia.net/wiki/Hard_Currency",
+  "basis": "Audit-37 (wrong): Kil takes a job on Massimo to earn money fast; the bounty is not real, a lure"
+ },
+ {
+  "id": "the-captive-temple",
+  "newSyn": "Sabotage and a bomb meant for Yoda shake the Jedi Temple. Qui-Gon returns to investigate with Obi-Wan, who must win back the trust he lost by leaving the Order.",
+  "source": "https://theforce.net/books/reviews/r_ja-captivetemple.asp",
+  "basis": "Audit-37 (ending): Temple sabotage and bomb aimed at Yoda; synopsis gives the final outcome"
+ },
+ {
+  "id": "the-day-of-reckoning",
+  "newSyn": "On Telos, Qui-Gon and Obi-Wan confront Xanatos, Qui-Gon's former apprentice, whose schemes are plundering the planet, including the land around its Sacred Pools.",
+  "source": "https://starwars.archivum.wiki/article/jedi_apprentice:_the_day_of_reckoning",
+  "basis": "Audit-37 (ending): Synopsis states Xanatos's death at the climax."
+ },
+ {
+  "id": "the-glove-of-darth-vader",
+  "newSyn": "Trioculus, claiming to be Palpatine's son, hunts for Darth Vader's glove to prove his right to rule, while Luke and Admiral Ackbar follow the trail to Mon Calamari.",
+  "source": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/The_Glove_of_Darth_Vader.html",
+  "basis": "Audit-37 (wrong): Plot ends with Trioculus taking the glove; Luke finding the Lost City belongs to book 2."
+ },
+ {
+  "id": "mission-from-mount-yoda",
+  "newSyn": "A Duro native brings word to the Rebels on Dagobah that stormtroopers are looting his world's artifacts, while a prophecy says the Empire's next leader is waiting on Duro.",
+  "source": "https://starwars.archivum.wiki/article/mission_from_mount_yoda",
+  "basis": "Audit-37 (ending): Finding Triclops is the late-book payoff; the page does not call the Duro trip a rescue."
+ },
+ {
+  "id": "prophets-of-the-dark-side",
+  "newSyn": "Kadann, Supreme Prophet of the Dark Side, works to make his prophecies come true, while a tooth implant turns the sleepwalking Triclops into an unwitting leak of Rebel secrets.",
+  "source": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Prophets_of_the_Dark_Side",
+  "basis": "Audit-37 (wrong): Ken gives up the city because Kadann threatens Luke and offers to name his father, not through false word from Triclops."
+ },
+ {
+  "id": "the-shadow-trap",
+  "newSyn": "Troubled by a vision he cannot explain, Anakin goes with Obi-Wan and Yaddle to war-torn Mawan, where three crime lords loot the surface and civilians hide underground.",
+  "source": "https://www.theforce.net/books/reviews/r_jedi-quest-6.asp",
+  "basis": "Audit-37 (ending): Synopsis gives Yaddle's death and how the battle is won."
+ },
+ {
+  "id": "vader-s-fortress",
+  "newSyn": "Following a rumor that Vader hid Obi-Wan Kenobi's lightsaber in his abandoned fortress on Vjun, Anakin, Tahiri and their companions go to search it.",
+  "source": "https://starwars.archivum.wiki/article/junior_jedi_knights:_vader's_fortress",
+  "basis": "Audit-37 (wrong): Plot is a hunt for Obi-Wan's lightsaber at Bast Castle; no boyhood hologram of Luke appears (youtini agrees on the quest)."
+ },
+ {
+  "id": "kenobi-s-blade",
+  "newSyn": "Frustrated with the Force, Uldir takes Obi-Wan's lightsaber and a Holocron to Exis Station, seeking training from the Mage Orloc. Anakin and Tahiri follow him.",
+  "source": "https://starwars.archivum.wiki/article/junior_jedi_knights:_kenobi's_blade",
+  "basis": "Audit-37 (ending): Synopsis reveals that the mage is exposed as a fraud, which is the climax."
+ },
+ {
+  "id": "legacy-into-the-core",
+  "newSyn": "Darth Wyyrlok braves the Deep Core for Andeddu's fortress on Prakith, seeking the secret of surviving death as Darth Krayt's body fails him.",
+  "source": "https://www.theforce.net/comics/darkhorse/cp_legacy27.asp",
+  "basis": "Audit-37 (wrong): #27: Wyyrlok seeks how to preserve a body after death at Andeddu's resting place on Prakith, not his birthplace."
+ },
+ {
+  "id": "precipice",
+  "newSyn": "Carrying Lignan crystals to a war zone, the Sith ship Omen is ambushed and crashes on an unknown world, where Captain Yaru Korsin must hold a sick and divided crew together.",
+  "source": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Precipice",
+  "basis": "Audit-37 (ending): Devore's death in the duel is the climax"
+ },
+ {
+  "id": "skyborn",
+  "newSyn": "On Kesh, geologist Adari Vaal is branded a heretic for denying the sacred account of how the land was made. Fleeing her town, she comes upon the survivors of a crashed Sith ship.",
+  "source": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Skyborn",
+  "basis": "Audit-37 (ending): Gives away Adari bringing the Sith to power"
+ },
+ {
+  "id": "paragon",
+  "newSyn": "Fifteen years after the crash, a sudden plague wipes out the Keshiri of Tetsubal and spreads, while Seelah Korsin's rivalry with the Red Sith leader Ravilan comes to a head.",
+  "source": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Paragon",
+  "basis": "Audit-37 (ending): Gives away the culprit and the purge of the Red Sith"
+ },
+ {
+  "id": "savior",
+  "newSyn": "Twenty-five years into Sith rule of Kesh, Grand Lord Yaru Korsin faces two secret enemies: Keshiri resistance leader Adari Vaal and his own wife Seelah, who still wants revenge.",
+  "source": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Savior",
+  "basis": "Audit-37 (ending): Gives away Korsin's death and successor"
+ },
+ {
+  "id": "sentinel",
+  "newSyn": "Ori Kitai finds a working starship on the farm of Jelph Marrian, an undercover Jedi who sheltered her. When word reaches the Grand Lord, Jelph must keep the Tribe from leaving Kesh.",
+  "source": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Sentinel",
+  "basis": "Audit-37 (ending): Gives away the blast that kills Venn"
+ },
+ {
+  "id": "pantheon",
+  "newSyn": "Aged archivist Varner Hilts is pressed by the Sisters of Seelah as Testament Day nears, and what he finds in the Lost Tribe's records threatens to upend everything on Kesh.",
+  "source": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Pantheon",
+  "basis": "Audit-37 (ending): Gives away the late reveal and the uprising it causes"
+ },
+ {
+  "id": "pandemonium",
+  "newSyn": "Chief Engineer Edell Vrai leads three airships to Alanciar, a Keshiri continent long armed against the Sith. Forced down, he strikes a wary bargain with his captor, Quarra Thayn.",
+  "source": "https://starwars.archivum.wiki/article/Lost_Tribe_of_the_Sith:_Pandemonium",
+  "basis": "Audit-37 (ending): Gives away Hilts's ruse winning Alanciar"
+ },
+ {
+  "id": "ffg-rpg",
+  "newSyn": "Fantasy Flight's three interlocking lines: Edge of the Empire for fringe scoundrels, Age of Rebellion for Rebel fighters, Force and Destiny for Force users under the Empire.",
+  "source": "https://starwars.archivum.wiki/article/WP:FFG",
+  "basis": "Audit-37 (wrong): Wikipedia gives the three lines and their protagonists; the Wookieepedia canon-policy mirror lists only certain books as canon and marks line books that apply to both continuities as BOTH."
+ },
+ {
+  "id": "scourge",
+  "newSyn": "Jedi archivist Mander Zuma looks into his former apprentice's death, a trail that leads to Hutt Space, the Tempest spice and a tangle of smugglers and crime lords.",
+  "source": "https://mikevangerpen.blogspot.com/2012/05/book-review-star-wars-scourge-spoilers.html",
+  "basis": "Audit-37 (wrong): Mander Zuma investigates his former apprentice's death; the spice is Tempest; no page connects it to the Sith."
+ },
+ {
+  "id": "tales-from-the-empire",
+  "newSyn": "Ten stories from the Star Wars Adventure Journal, edited by Peter Schweighofer, ranging from before the Battle of Yavin to years into the New Republic era.",
+  "source": "https://en.wikipedia.org/wiki/Tales_from_the_Empire",
+  "basis": "Audit-37 (wrong): Ten Adventure Journal stories dated 11 BBY to 11 ABY, so not all Imperial-era."
+ },
+ {
+  "id": "tales-of-the-jedi-the-saga-of-nomi-sunri",
+  "newSyn": "Bogga the Hutt sends his gang after the Adegan crystals that Jedi apprentice Andur Sunrider is carrying to Master Thon, with his wife Nomi and their daughter Vima alongside.",
+  "source": "https://starwars.archivum.wiki/article/tales_of_the_jedi:_the_saga_of_nomi_sunrider",
+  "basis": "Audit-37 (wrong): Page calls Andur a Jedi apprentice, not a Knight."
+ },
+ {
+  "id": "lando-calrissian-and-the-flamewind-of-oseon",
+  "newSyn": "Invited to a sabacc game in the Oseon, Lando kills attackers and faces death for using a weapon. His way out: catch a drug-addicted millionaire amid the Flamewinds.",
+  "source": "https://mynockmanor.com/legendary-adventures-lando-calrissian-and-the-flamewinds-of-oseon",
+  "basis": "Audit-37 (wrong): Deal is to capture millionaire Bohhuah Mutdah, not a smuggling run"
+ },
+ {
+  "id": "slave-ship",
+  "newSyn": "Out of the Sarlacc, Boba Fett tricks Bossk with a fake bomb and takes his ship so rumors of Fett's death last, while Kuat of Kuat battles rivals for his shipyards.",
+  "source": "https://starwars.archivum.wiki/article/slave_ship",
+  "basis": "Audit-37 (wrong): Fett fakes a bomb threat, strands Bossk and takes his ship to keep death rumours alive; the joint hunt is a separate flashback thread"
+ },
+ {
+  "id": "hard-merchandise",
+  "newSyn": "Boba Fett holds evidence tying Prince Xizor to the killing of Luke's aunt and uncle, and works through Xizor's enemies with the amnesiac Neelah, who may be a key or a trap.",
+  "source": "https://starwars.fandom.com/wiki/Hard_Merchandise",
+  "basis": "Audit-37 (ending): Synopsis reveals Neelah's identity and that the evidence is fabricated"
+ },
+ {
+  "id": "the-bounty-hunters-scoundrel-s-wages",
+  "newSyn": "On a mission for the Rebellion, Lando Calrissian falls foul of Quaffug the Hutt, who turns bounty hunters including Bossk and Dengar loose on him on Xokhal.",
+  "source": "https://starwars.archivum.wiki/article/The_Bounty_Hunters:_Scoundrel%27s_Wages",
+  "basis": "Audit-37 (wrong): Hutt is spelled Quaffug (also jedi-bibliothek, theforce.net)"
+ },
+ {
+  "id": "clone-wars-wild-space",
+  "newSyn": "Bail Organa learns of a Sith holocron on Zigoola and recruits Obi-Wan to retrieve it. Stranded there, they face a world whose dark side preys on Obi-Wan's mind.",
+  "source": "https://starwars.fandom.com/wiki/The_Clone_Wars:_Wild_Space",
+  "basis": "Audit-37 (ending): Synopsis reveals Obi-Wan destroys the holocron"
+ },
+ {
+  "id": "the-keeper-s-world-the-kingdom-of-ice",
+  "newSyn": "After Yavin, a faulty ship throws Luke, Leia and the droids off course into an Imperial fleet. Later, on icy Akuria II, TIE fighters ambush them and Akurians appear.",
+  "source": "https://starwars.archivum.wiki/article/the_keeper's_world",
+  "basis": "Audit-37 (wrong): No droid quarrel or search of a frozen world: the ship malfunctions, and on Akuria II they are ambushed"
+ },
+ {
+  "id": "underworld",
+  "newSyn": "Ferus Olin and Trever Flume return to Coruscant to free Jedi said to be held in the desecrated Temple, and seek allies in the city's underlevels.",
+  "source": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_underworld",
+  "basis": "Audit-37 (ending): Synopsis reveals the closing events (bomb disarmed, Ferus captured)."
+ },
+ {
+  "id": "death-on-naboo",
+  "newSyn": "Ferus Olin escapes Dontamo Prison on the day set for his execution and races to Naboo, where Inquisitor Malorum is digging for a secret about Padmé Amidala's child.",
+  "source": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_death_on_naboo",
+  "basis": "Audit-37 (ending): Synopsis gives Malorum's death; page says he kills Ryoo Thule, not that he read the secret from her reaction."
+ },
+ {
+  "id": "return-of-the-dark-side",
+  "newSyn": "Ferus Olin serves as Palpatine's double agent on Samaria while friends at a hidden asteroid base weigh an approach from a resistance operative called Flame.",
+  "source": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_return_of_the_dark_side",
+  "basis": "Audit-37 (ending): Synopsis reveals the no-confidence vote, Larker's death and the Rosha ambush outcome."
+ },
+ {
+  "id": "against-the-empire",
+  "newSyn": "Bent on revenge, Ferus Olin plants an informant in a Coruscant hospital to watch Vader, who has hired Jenna Zan Arbor to erase memories, and Lune becomes her test subject.",
+  "source": "https://starwars.archivum.wiki/article/The_Last_of_the_Jedi:_Against_the_Empire",
+  "basis": "Audit-37 (ending): Page: Vader hires Zan Arbor to erase memories; Lune is experimented on; Trever tries to rescue him."
+ },
+ {
+  "id": "reckoning",
+  "newSyn": "Ferus Olin learns that Darth Vader is his old rival Anakin Skywalker and vows to kill him, while Clive and Astri uncover the truth about their ally Flame.",
+  "source": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_reckoning",
+  "basis": "Audit-37 (ending): Synopsis narrates the deaths and the final assignment."
+ },
+ {
+  "id": "jedi-dawn",
+  "newSyn": "Teenage orphan Havet Storm finds his Jedi grandfather's lightsaber hidden in a droid, travels from Korphir to militarized Toprawa and is drawn into a plot to steal the Death Star plans.",
+  "source": "https://gamebookreviews.blogspot.com/p/star-wars-lost-jedi.html?m=1",
+  "basis": "Audit-37 (ending): Review: lightsaber found in droid Arf; Korphir to Toprawa; synopsis states the winning outcome (plans sent)."
+ },
+ {
+  "id": "threat-of-peace-blood-of-the-empire",
+  "newSyn": "Two web comics tied to the MMO: the uneasy treaty between Republic and Sith Empire, and, during the earlier war, disgraced apprentice Teneb Kel's hunt for the Emperor's runaway apprentice.",
+  "source": "https://vulkk.com/2026/12/14/anniversary-revisit-of-dark-horses-star-wars-the-old-republic-comics/",
+  "basis": "Audit-37 (wrong): Kel is sent by Darth Marr and the Dark Council, not on a mission for the Emperor, to kill Exal Kressh."
+ },
+ {
+  "id": "vaders-quest",
+  "newSyn": "After the Death Star's loss, Vader tortures a captured Rebel pilot and learns the name Skywalker, while resentful pilot Jal Te Gniev leaks word that Luke will be on Jazbina.",
+  "source": "https://en.wikipedia.org/wiki/Vader%27s_Quest",
+  "basis": "Audit-37 (ending): Synopsis reveals Jal's death at the climax; page confirms Skywalker name and Jazbina confrontation."
+ },
+ {
+  "id": "wicket-finds-a-way",
+  "newSyn": "Turned down as Logray's apprentice for being too impetuous, Wicket rides his bordok Baga into the snowy night forest to find the plant needed to heal his sick friend Latara.",
+  "source": "https://transparentasawindow.blogspot.com/2024/11/return-of-jedi-wicket-finds-way-ewok.html",
+  "basis": "Audit-37 (wrong): Logray refuses him for being impetuous, not too young."
+ },
+ {
+  "id": "diversity-alliance",
+  "newSyn": "Jacen, Jaina and friends search the empty world Kuar for Raynar's missing father, Bornan Thul, and are attacked by combat arachnids and assassin droids.",
+  "source": "https://reactormag.com/space-arachnophobia-star-wars-young-jedi-knights-diversity-alliance/",
+  "basis": "Audit-37 (wrong): Bornan Thul is missing, not kidnapped (the later book's review says so too); the one kidnapped here is Tyko Thul."
+ },
+ {
+  "id": "the-emperor-s-plague",
+  "newSyn": "Jacen, Jaina and their friends follow Zekk's tracking beacon to Bornan Thul's ship, while others also want the location of the Emperor's hidden plague storehouse.",
+  "source": "https://reactormag.com/life-as-a-plague-storehouse-star-wars-young-jedi-knights-the-emperors-plague/",
+  "basis": "Audit-37 (ending): Synopsis gives away the rescue and Thul's fatal infection; review says Bornan dies."
+ },
+ {
+  "id": "republic-commando-order-66",
+  "newSyn": "Skirata means to get his clan out of the Grand Army and home to Mandalore, but the war's last days and Palpatine's Order 66 throw every plan into danger.",
+  "source": "https://reviewsfrommycouch.com/?p=2471",
+  "basis": "Audit-37 (ending): Order 66 falls while Skirata gets his clan to Mandalore; synopsis states the escape's outcome"
+ },
+ {
+  "id": "force-war",
+  "newSyn": "A year into the Rakatan invasion of the Tython system, the Je'daii join the Settled Worlds and take up dark-side Forcesabers to fight the Infinite Empire.",
+  "source": "https://starwars.archivum.wiki/article/Star_Wars:_Dawn_of_the_Jedi:_Force_War",
+  "basis": "Audit-37 (wrong): Story opens a year after the invasion; Je'daii unite under General Rajivari."
+ },
+ {
+  "id": "insider-short-fiction",
+  "newSyn": "Short Star Wars stories from Star Wars Insider, Gamer and ebook releases, published over many years and not gathered into a single collection.",
+  "source": "https://callumscantina.com/sweu-resources/short-stories/",
+  "basis": "Audit-37 (wrong): A list of Insider, Gamer and ebook stories dates many well before Restraint (27/12/2011), e.g. Gamer stories from 2000, and says Restraint appeared in an edition of Darth Maul: Shadow Hunter."
+ },
+ {
+  "id": "shards-of-alderaan",
+  "newSyn": "Jacen and Jaina comb Alderaan's wreckage for a birthday gift for Leia, while a bounty hunter in Boba Fett's armor closes in on them.",
+  "source": "https://reactormag.com/jedi-study-abroad-credits-star-wars-young-jedi-knights-shards-of-alderaan/",
+  "basis": "Audit-37, by hand: the page: the hunter only claims to be Boba Fett"
+ },
+ {
+  "id": "boba-fett-death-lies-treachery",
+  "newSyn": "Three jobs for the lovesick Gorga the Hutt: Boba Fett must bring in a space pirate with a stage magician's help, win back a kidnapped bride, and take a contract on his client's father-in-law.",
+  "source": "https://www.howtolovecomics.com/2019/11/26/boba-fett-comics/",
+  "basis": "Audit-37, by hand: the client is Gorga, not Jabba (howtolovecomics, TV Tropes, countzeroor); the old text followed a wrong blurb"
+ },
+ {
+  "id": "c-rebel-jail",
+  "newSyn": "Leia and Sana Starros deliver Doctor Aphra to the Alliance's secret Sunspot Prison, where an intruder takes over and puts Leia's principles to the test.",
+  "source": "https://www.marvel.com/articles/comics/star-wars-spotlight-rebel-jail",
+  "basis": "Audit-37, by hand: marvel.com: the intruder frees criminals to see whether Leia will kill them"
+ },
+ {
+  "id": "c-jedi-battle-scars",
+  "newSyn": "An Imperial deserter buys the Mantis crew’s help with word of a powerful Imperial technology, and the chase drags Cal, Cere, Merrin, Greez, and BD-1 across the Fifth Brother’s path.",
+  "source": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Battle_Scars",
+  "basis": "Audit-37, by hand: the Shroud is an Imperial cloaking technology, not a weapon against the Empire"
+ },
+ {
+  "id": "c-tales-from-the-rancor-pit",
+  "newSyn": "A prisoner dangling over Jabba's rancor pit tries to buy his life with scary stories: clanking ghost droids, a monster in the wampa caves of Hoth, and a monster hunter on the trail of the supernatural.",
+  "source": "https://www.laughingplace.com/w/articles/2022/11/28/comic-review-star-wars-tales-from-the-rancor-pit-delivers-more-spooky-stories-from-a-galaxy-far-far-away/",
+  "basis": "Audit-37, by hand: the review calls Ty Yorrick a monster hunter"
+ },
+ {
+  "id": "c-the-high-republic-tales-of-light-and-lif",
+  "newSyn": "Nine short stories, ten in one bookseller's edition, reach across the era from the early Jedi to their darkest year behind the Stormwall. The anthology that bridges the phases.",
+  "source": "https://spacewizardbooks.substack.com/p/swbc-tales-of-light-and-life-review",
+  "basis": "Audit-37, by hand: the standard edition holds nine stories, the Barnes & Noble one ten"
+ },
+ {
+  "id": "death-star",
+  "newSyn": "An ensemble of officers, gunners, doctors, and prisoners aboard the first Death Star live ordinary lives in the shadow of a planet-killer, from its building to the Battle of Yavin.",
+  "source": "https://starwars.archivum.wiki/article/death_star_(novel)",
+  "basis": "Audit-37, by hand: the blurb runs the book to the Battle of Yavin"
+ },
+ {
+  "id": "breakout-squad",
+  "newSyn": "When a Republic task force is ambushed at Kynachi, the young Chiss Padawan Nuru is cut off from his Master and leads a handful of untested clone troopers in a prison break.",
+  "source": "https://starwars.archivum.wiki/article/The_Clone_Wars:_Secret_Missions_1:_Breakout_Squad",
+  "basis": "Audit-37, by hand: the summary has the Master taken away and the squad formed around a prison break, not a mission to free him"
+ },
+ {
+  "id": "c-hyperspace-stories-codebreaker",
+  "newSyn": "Poe Dameron and BB-8 hunt a rumoured First Order code-breaking device, find it is a captive Muun girl, and flee with her from an infamous TIE pilot.",
+  "source": "https://www.laughingplace.com/disney-entertainment/star-wars-hyperspace-stories-codebreaker-1-comic-review/",
+  "basis": "Audit-37, by hand: the species is spelled Muun"
+ }
+]

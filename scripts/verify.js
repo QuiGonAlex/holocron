@@ -261,6 +261,15 @@ const mismatch=PL.filter(p=>{
 ok('every name matches its source article (or says why)',mismatch.length===0,
    mismatch.length+' unexplained: '+mismatch.slice(0,6).map(p=>p.n+' -> '+artOf(p)).join(', '));
 
+/* `at` places a story on a world by id; a wrong id, or a world the story's
+   edition never shows, would vanish from the map without a sign. */
+const edOf={},layOf={};D.editions.forEach(e=>e.eras.forEach(r=>r.items.forEach(i=>{edOf[i.id]=e.key;layOf[i.id]=i.lay;})));
+const badAt=[];PL.forEach(p=>{if(p.at&&(!p.at.length||new Set(p.at).size!==p.at.length))badAt.push(p.n+': empty or repeated');
+  (p.at||[]).forEach(id=>{if(!edOf[id])badAt.push(p.n+': no entry '+id);
+    else if(p.cont!=='both'&&p.cont!==edOf[id])badAt.push(p.n+' ('+p.cont+'): '+id);
+    else if(layOf[id])badAt.push(p.n+': '+id+' is not a main-story work');});});
+ok('every story set on a world exists and shows in that world\'s edition',badAt.length===0,badAt.slice(0,6).join('; '));
+
 /* --- how much of the PROSE has actually been checked -----------------------
    The applier has always demanded a source URL for a coordinate, and the
    coordinates are consequently in good shape — 99.5% against the poster. It

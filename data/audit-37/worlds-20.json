@@ -1,0 +1,457 @@
+[
+ {
+  "id": "the-freedon-nadd-uprising",
+  "worlds": [
+   {
+    "n": "Onderon",
+    "detail": "Naddists attack; fighting in Iziz",
+    "src": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+   },
+   {
+    "n": "Dxun",
+    "detail": "sarcophagi of Nadd and Amanoa interred",
+    "src": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+   },
+   {
+    "n": "Ossus",
+    "detail": "Jedi task force chosen",
+    "src": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Keto siblings find a Sith book",
+    "src": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Naddist rising on Onderon answered by Jedi",
+  "src": "https://en.wikipedia.org/wiki/Tales_of_the_Jedi_(comics)",
+  "doubt": ""
+ },
+ {
+  "id": "tatooine-ghost",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "auction and chase for Killik Twilight",
+    "src": "https://en.wikipedia.org/wiki/Tatooine_Ghost"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Han and Leia recover a code-bearing painting on Tatooine",
+  "src": "https://en.wikipedia.org/wiki/Tatooine_Ghost",
+  "doubt": ""
+ },
+ {
+  "id": "lando-calrissian-and-the-flamewind-of-oseon",
+  "worlds": [
+   {
+    "n": "Oseon",
+    "detail": "sabacc game, attack, Flamewinds pursuit",
+    "src": "https://mynockmanor.com/legendary-adventures-lando-calrissian-and-the-flamewinds-of-oseon"
+   },
+   {
+    "n": "Rafa IV",
+    "detail": "Sharu give Lando life crystals",
+    "src": "https://mynockmanor.com/legendary-adventures-lando-calrissian-and-the-flamewinds-of-oseon"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Invited to a sabacc game in the Oseon, Lando kills attackers and faces death for using a weapon. His way out: catch a drug-addicted millionaire amid the Flamewinds.",
+  "why": "Deal is to capture millionaire Bohhuah Mutdah, not a smuggling run",
+  "src": "https://mynockmanor.com/legendary-adventures-lando-calrissian-and-the-flamewinds-of-oseon",
+  "doubt": "single blog source"
+ },
+ {
+  "id": "lando-calrissian-and-the-starcave-of-thonboka",
+  "worlds": [
+   {
+    "n": "ThonBoka",
+    "detail": "nebula of the Oswaft, under attack",
+    "src": "https://www.theforce.net/books/reviews/tlca_lcatsot.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Gepta plans to wipe out life in the Oswaft nebula; Lando and Vuffi Raa help",
+  "src": "https://www.theforce.net/books/reviews/tlca_lcatsot.asp",
+  "doubt": "review names no planet and calls the nebula only 'giant nebula'; foe is the Centrality, the synopsis says Empire (review equates them)"
+ },
+ {
+  "id": "the-mandalorian-armor",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dengar helps Fett recover; flashbacks on Xizor's plot against the Guild",
+  "src": "https://reactormag.com/back-from-the-dead-assholes-the-mandalorian-armor/",
+  "doubt": "pages name Pit of Carkoon and Dune Sea but no planet"
+ },
+ {
+  "id": "slave-ship",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Bossk marooned in an escape pod",
+    "src": "https://starwars.archivum.wiki/article/slave_ship"
+   },
+   {
+    "n": "Kuat",
+    "detail": "Kuat of Kuat fights rival families",
+    "src": "https://starwars.archivum.wiki/article/slave_ship"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Out of the Sarlacc, Boba Fett tricks Bossk with a fake bomb and takes his ship so rumors of Fett's death last, while Kuat of Kuat battles rivals for his shipyards.",
+  "why": "Fett fakes a bomb threat, strands Bossk and takes his ship to keep death rumours alive; the joint hunt is a separate flashback thread",
+  "src": "https://starwars.archivum.wiki/article/slave_ship",
+  "doubt": ""
+ },
+ {
+  "id": "hard-merchandise",
+  "worlds": [
+   {
+    "n": "Kuat",
+    "detail": "trilogy ends at Kuat Drive Yards",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheBountyHunterWars"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Boba Fett holds evidence tying Prince Xizor to the killing of Luke's aunt and uncle, and works through Xizor's enemies with the amnesiac Neelah, who may be a key or a trap.",
+  "why": "Synopsis reveals Neelah's identity and that the evidence is fabricated",
+  "src": "https://starwars.fandom.com/wiki/Hard_Merchandise",
+  "doubt": "page has only the publisher premise"
+ },
+ {
+  "id": "the-bounty-hunters-scoundrel-s-wages",
+  "worlds": [
+   {
+    "n": "Xokhal",
+    "detail": "Quaffug hunts Lando",
+    "src": "https://starwars.archivum.wiki/article/The_Bounty_Hunters:_Scoundrel%27s_Wages"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "On a mission for the Rebellion, Lando Calrissian falls foul of Quaffug the Hutt, who turns bounty hunters including Bossk and Dengar loose on him on Xokhal.",
+  "why": "Hutt is spelled Quaffug (also jedi-bibliothek, theforce.net)",
+  "src": "https://starwars.archivum.wiki/article/The_Bounty_Hunters:_Scoundrel%27s_Wages",
+  "doubt": "theforce.net places it in the Blimph system (Quaffug's base on its third moon) without naming Xokhal"
+ },
+ {
+  "id": "the-bounty-hunters-kenix-kil",
+  "worlds": [
+   {
+    "n": "Baramorra",
+    "detail": "Kanos infiltrates crime syndicate as Kenix Kil",
+    "src": "https://theforce.net/comics/darkhorse/cp_bh3.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Kanos poses as hunter Kenix Kil",
+  "src": "https://theforce.net/comics/darkhorse/cp_bh3.asp",
+  "doubt": ""
+ },
+ {
+  "id": "the-clone-wars-dark-horse-comic",
+  "worlds": [
+   {
+    "n": "Kiros",
+    "detail": "issue 1: Jedi free the colony from Separatists",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_clonewars01.asp"
+   },
+   {
+    "n": "Kadavo",
+    "detail": "issue 6: Togruta slaves rescued",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_clonewars06.asp"
+   },
+   {
+    "n": "Khorm",
+    "detail": "issues 7-9: Fisto and Plo Koon mission",
+    "src": "https://reviewsfrommycouch.com/?p=2184"
+   },
+   {
+    "n": "Valahari",
+    "detail": "issues 10-12: Anakin befriends Tofen Vane",
+    "src": "https://reviewsfrommycouch.com/?p=2184"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi sent to free Kiros; Togruta missing, slavery suspected",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_clonewars01.asp",
+  "doubt": ""
+ },
+ {
+  "id": "the-clone-wars-graphic-novellas",
+  "worlds": [
+   {
+    "n": "Taloraan",
+    "detail": "Jedi negotiate; Wind Raiders fight Separatists",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_clonewarsvol03.asp"
+   },
+   {
+    "n": "Kothlis",
+    "detail": "Bothan talks, The Wind Raiders of Taloraan",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_clonewarsvol03.asp"
+   },
+   {
+    "n": "Khorm",
+    "detail": "Fisto and Plo Koon free the Khormai",
+    "src": "https://margins.app/star-wars-the-clone-wars-graphic-novellas-series/s/d3dd16ef23fd46a0830a27431448fc31"
+   },
+   {
+    "n": "Simocadia",
+    "detail": "Mace Windu defends it",
+    "src": "https://margins.app/star-wars-the-clone-wars-graphic-novellas-series/s/d3dd16ef23fd46a0830a27431448fc31"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Volume 1: Anakin, Obi-Wan, Ahsoka infiltrate shipyards",
+  "src": "https://margins.app/star-wars-the-clone-wars-graphic-novellas-series/s/d3dd16ef23fd46a0830a27431448fc31",
+  "doubt": ""
+ },
+ {
+  "id": "breakout-squad",
+  "worlds": [
+   {
+    "n": "Kynachi",
+    "detail": "task force ambushed; prison break",
+    "src": "https://starwars.archivum.wiki/article/The_Clone_Wars:_Secret_Missions_1:_Breakout_Squad"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Ambase briefed by Palpatine",
+    "src": "https://starwars.archivum.wiki/article/The_Clone_Wars:_Secret_Missions_1:_Breakout_Squad"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Nuru separated from Ambase, forms Breakout Squad",
+  "src": "https://starwars.archivum.wiki/article/The_Clone_Wars:_Secret_Missions_1:_Breakout_Squad",
+  "doubt": "archivum: Ambase is taken by Cad Bane; the squad's next mission is meeting a Chiss ambassador, not freeing him (theforce.net review says they rescue him), so the synopsis may need checking"
+ },
+ {
+  "id": "curse-of-the-black-hole-pirates",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Squad ends up orbiting a black hole with pirates",
+  "src": "https://www.theforce.net/books/reviews/r_secretmiss-2.asp",
+  "doubt": "no planet named"
+ },
+ {
+  "id": "duel-at-shattered-rock",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Escort of new allies to Coruscant attacked by Death Watch assassin",
+  "src": "https://www.theforce.net/books/reviews/r_secretmiss-3.asp",
+  "doubt": "Coruscant is only the destination; saboteur not mentioned in review"
+ },
+ {
+  "id": "guardians-of-the-chiss-key",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Nuru at Jedi Temple; pod vanishes from Archives",
+    "src": "https://youtini.com/media/the-clone-wars-secret-missions-4-guardians-of-the-chiss-key"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Matches synopsis",
+  "src": "https://youtini.com/media/the-clone-wars-secret-missions-4-guardians-of-the-chiss-key",
+  "doubt": ""
+ },
+ {
+  "id": "clone-wars-wild-space",
+  "worlds": [
+   {
+    "n": "Zigoola",
+    "detail": "Obi-Wan and Bail crash; Sith temple",
+    "src": "https://starwars.fandom.com/wiki/The_Clone_Wars:_Wild_Space"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Separatist attack wounds Obi-Wan",
+    "src": "https://starwars.fandom.com/wiki/The_Clone_Wars:_Wild_Space"
+   },
+   {
+    "n": "Naboo",
+    "detail": "Anakin escorts Padmé home; they marry",
+    "src": "https://starwars.fandom.com/wiki/The_Clone_Wars:_Wild_Space"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Bail Organa learns of a Sith holocron on Zigoola and recruits Obi-Wan to retrieve it. Stranded there, they face a world whose dark side preys on Obi-Wan's mind.",
+  "why": "Synopsis reveals Obi-Wan destroys the holocron",
+  "src": "https://starwars.fandom.com/wiki/The_Clone_Wars:_Wild_Space",
+  "doubt": ""
+ },
+ {
+  "id": "clone-wars-no-prisoners",
+  "worlds": [
+   {
+    "n": "JanFathal",
+    "detail": "rescue of spy Hallena Devis amid rebellion",
+    "src": "https://starwars.archivum.wiki/article/The_Clone_Wars:_No_Prisoners"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Anakin sets out from here to help",
+    "src": "https://starwars.archivum.wiki/article/The_Clone_Wars:_No_Prisoners"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rex, Ahsoka, Pellaeon and Altis rescue a spy on JanFathal",
+  "src": "https://starwars.archivum.wiki/article/The_Clone_Wars:_No_Prisoners",
+  "doubt": ""
+ },
+ {
+  "id": "the-clone-wars-gauntlet-of-death",
+  "worlds": [
+   {
+    "n": "Rishi",
+    "detail": "Kit Fisto retakes exonium mines",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_fcbd2009.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Fisto fights Geonosians on Rishi",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_fcbd2009.asp",
+  "doubt": ""
+ },
+ {
+  "id": "the-clone-wars-lightsaber-duels",
+  "worlds": [
+   {
+    "n": "Teth",
+    "detail": "castle duels with Ventress",
+    "src": "https://swgames.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Lightsaber_Duels"
+   },
+   {
+    "n": "Raxus Prime",
+    "detail": "duel arena",
+    "src": "https://swgames.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Lightsaber_Duels"
+   },
+   {
+    "n": "Mustafar",
+    "detail": "duel arena",
+    "src": "https://swgames.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Lightsaber_Duels"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Film and episode duels, then EG-5 droid lab mission",
+  "src": "https://swgames.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Lightsaber_Duels",
+  "doubt": "Raxus Prime and Mustafar are arenas, not confirmed campaign levels"
+ },
+ {
+  "id": "ewok-films",
+  "worlds": [
+   {
+    "n": "Endor",
+    "detail": "forest moon; Marauder raid and castle",
+    "src": "https://en.wikipedia.org/wiki/King_Terak"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Page covers Battle for Endor: Marauders, Cindel, Terak",
+  "src": "https://en.wikipedia.org/wiki/King_Terak",
+  "doubt": "first film's plot page not opened"
+ },
+ {
+  "id": "the-force-unleashed-novel",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Apprentice hunts Jedi and turns against Palpatine",
+  "src": "https://www.theforce.net/books/reviews/r_tfu.asp",
+  "doubt": "review is brief; 'spark of rebellion' not stated"
+ },
+ {
+  "id": "the-force-unleashed-ii-game",
+  "worlds": [
+   {
+    "n": "Kamino",
+    "detail": "clone escapes; final assault",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed_II"
+   },
+   {
+    "n": "Cato Neimoidia",
+    "detail": "rescue of Rahm Kota",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed_II"
+   },
+   {
+    "n": "Dagobah",
+    "detail": "meets Yoda, vision of Juno",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed_II"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Starkiller, possibly a clone, searches for Juno",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Force_Unleashed_II",
+  "doubt": ""
+ },
+ {
+  "id": "the-force-unleashed-ii-novel",
+  "worlds": [
+   {
+    "n": "Kamino",
+    "detail": "final section of the novel",
+    "src": "https://fantasybookreview.co.uk/Sean-Williams/The-Force-Unleashed-II.html"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Clone Starkiller escapes and reunites with Juno",
+  "src": "https://fantasybookreview.co.uk/Sean-Williams/The-Force-Unleashed-II.html",
+  "doubt": ""
+ },
+ {
+  "id": "rebel-dawn",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Han wins the Falcon; Bria's Rebels offer a Ylesia job",
+  "src": "https://www.penguinrandomhouse.com/books/33590/rebel-dawn-star-wars-legends-the-han-solo-trilogy-by-ac-crispin/paperback",
+  "doubt": "Kessel Run not in blurb"
+ },
+ {
+  "id": "the-keeper-s-world-the-kingdom-of-ice",
+  "worlds": [
+   {
+    "n": "Akuria II",
+    "detail": "frozen world; snow fortress, ice worm",
+    "src": "https://starwars.archivum.wiki/article/the_kingdom_of_ice"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "After Yavin, a faulty ship throws Luke, Leia and the droids off course into an Imperial fleet. Later, on icy Akuria II, TIE fighters ambush them and Akurians appear.",
+  "why": "No droid quarrel or search of a frozen world: the ship malfunctions, and on Akuria II they are ambushed",
+  "src": "https://starwars.archivum.wiki/article/the_keeper's_world",
+  "doubt": "Keeper's World planet is unnamed"
+ },
+ {
+  "id": "dark-warning",
+  "worlds": [
+   {
+    "n": "Ilum",
+    "detail": "surviving Jedi hides in its caves",
+    "src": "https://penguinrandomhouse.com/books/809315/star-wars-the-last-of-the-jedi-dark-warning-by-jude-watson"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Obi-Wan, Ferus and Trever hunted by Boba Fett; a Jedi hides in the Caves of Ilum",
+  "src": "https://penguinrandomhouse.com/books/809315/star-wars-the-last-of-the-jedi-dark-warning-by-jude-watson",
+  "doubt": "blurb does not show scenes on Ilum explicitly; fandom mentions an unnamed war-torn world"
+ }
+]

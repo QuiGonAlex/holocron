@@ -1,0 +1,353 @@
+[
+ {
+  "id": "c-the-high-republic-a-valiant-vow",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Padawans and younglings team up against the blight and scav droids; no planet named",
+  "src": "https://www.penguinrandomhouse.com/books/764050/star-wars-the-high-republic-a-valiant-vow-by-justina-ireland/9781368114912",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-beware-the-nameless",
+  "worlds": [
+   {
+    "n": "Mynos III",
+    "detail": "distress call mission",
+    "src": "https://goodreads.com/book/show/200488126"
+   },
+   {
+    "n": "Palagosal",
+    "detail": "ocean archipelago setting",
+    "src": "https://goodreads.com/book/show/200488126"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Young Jedi face the Nameless; relief mission answers a distress call",
+  "src": "https://goodreads.com/book/show/200488126",
+  "doubt": "world names come from Goodreads reader review text; stowaways not confirmed"
+ },
+ {
+  "id": "c-the-high-republic-tears-of-the-nameless",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Reath leads inquiry into Blight and Nameless, helped by Amadeo",
+  "src": "https://youtini.com/article/the-high-republic-tears-of-the-nameless-review",
+  "doubt": "'over a year after Starlight' not stated on page"
+ },
+ {
+  "id": "c-the-high-republic-tempest-breaker",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi offer Lourna Dee a clean slate to help find Baron Boolan, who may know about the blight",
+  "src": "https://www.penguin.co.uk/books/459732/star-wars-tempest-breaker-by-scott-cavan/9781804948224",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-fear-of-the-jedi",
+  "worlds": [
+   {
+    "n": "Eriadu",
+    "detail": "blockade and space battle",
+    "src": "https://youtini.com/article/comic-review-fear-of-the-jedi-3-a-jedi-space-battle"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Keeve commands the Stormwall Defense Fleet against the Nihil over Eriadu",
+  "src": "https://youtini.com/article/comic-review-fear-of-the-jedi-3-a-jedi-space-battle",
+  "doubt": "judged from issue reviews only; no series premise page"
+ },
+ {
+  "id": "c-the-high-republic-adventures-saber-for-h",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ty Yorrick meets a Nameless and rescues Force-sensitive children; no planet named",
+  "src": "https://www.darkhorse.com/books/3014-618/star-wars-the-high-republic-adventures-phase-iii-saber-for-hire-tpb/",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-adventures-echoes-of-f",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Reath and Amadeo research Echo Stones; tale of Sith Lord Darth Ravi",
+  "src": "https://youtini.com/article/comic-review-the-high-republic-adventures-echoes-of-fear-trade-paperback",
+  "doubt": "Sith Lord's puzzle quest not confirmed"
+ },
+ {
+  "id": "c-the-high-republic-adventures-crash-and-b",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Crash frees Krix Kamerat to hunt Marchion Ro; no planet named",
+  "src": "https://youtini.com/media/the-high-republic-adventures-crash-and-burn",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-adventures-dispatches-",
+  "worlds": [
+   {
+    "n": "Eriadu",
+    "detail": "Qort prepares for war",
+    "src": "https://www.darkhorse.com/books/3016-094/star-wars-the-high-republic-adventures-phase-iii-dispatches-from-the-occlusion-zone-tpb/"
+   },
+   {
+    "n": "Dalna",
+    "detail": "Ty Yorrick hunts Nihil",
+    "src": "https://www.darkhorse.com/books/3016-094/star-wars-the-high-republic-adventures-phase-iii-dispatches-from-the-occlusion-zone-tpb/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi send messages into the Occlusion Zone by old-fashioned means",
+  "src": "https://www.darkhorse.com/books/3016-094/star-wars-the-high-republic-adventures-phase-iii-dispatches-from-the-occlusion-zone-tpb/",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-the-edge-of-balance--2",
+  "worlds": [
+   {
+    "n": "Banchii",
+    "detail": "Jedi defend the temple",
+    "src": "https://youtini.com/media/the-high-republic-the-edge-of-balance-premonition"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi defend Banchii temple; Yoda protects younglings from Ro's weapon",
+  "src": "https://youtini.com/media/the-high-republic-the-edge-of-balance-premonition",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-high-republic-adventures-pathfinders",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Pathfinders investigate a Jedi Master's death; no planet named",
+  "src": "https://www.darkhorse.com/Blog/4567/return-to-the-high-republic-as-george-mann-and-par",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-last-order",
+  "worlds": [
+   {
+    "n": "Ajan Kloss",
+    "detail": "present-day mission begins",
+    "src": "https://youtini.com/article/star-wars-the-last-order-review"
+   }
+  ],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Review: present-day frame plus FN-2187 and TZ-1719 flashbacks",
+  "src": "https://youtini.com/article/star-wars-the-last-order-review",
+  "doubt": "kidnapping and officer hunt not mentioned on page"
+ },
+ {
+  "id": "c-the-living-force",
+  "worlds": [
+   {
+    "n": "Kwenn",
+    "detail": "Council visits outpost due to close",
+    "src": "https://youtini.com/article/the-living-force-review"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Council goes to Kwenn before its outpost is decommissioned; a pirate plot",
+  "src": "https://youtini.com/article/the-living-force-review",
+  "doubt": "'one year before blockade' not stated"
+ },
+ {
+  "id": "c-mando-grogu-film",
+  "worlds": [
+   {
+    "n": "Shakari",
+    "detail": "Mando rescues Rotta from a fighting pit",
+    "src": "https://en.wikipedia.org/wiki/The_Mandalorian_and_Grogu"
+   },
+   {
+    "n": "Nevarro",
+    "detail": "Razor Crest refit; Mando captured",
+    "src": "https://en.wikipedia.org/wiki/The_Mandalorian_and_Grogu"
+   },
+   {
+    "n": "Nal Hutta",
+    "detail": "Twins' palace confrontation",
+    "src": "https://en.wikipedia.org/wiki/The_Mandalorian_and_Grogu"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Plot section follows Din and Grogu's mission for Rotta",
+  "src": "https://en.wikipedia.org/wiki/The_Mandalorian_and_Grogu",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-mighty-chewbacca-in-the-forest-of-fe",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Blue forest with fear-causing mist; Chewbacca, bounty hunter librarian and K-2SO seek a sacred book",
+  "src": "https://www.starwars.com/news/solo-a-star-wars-story-books-and-comics-revealed",
+  "doubt": "tooka ferrying and saving Han not confirmed; planet not named"
+ },
+ {
+  "id": "c-the-perfect-weapon",
+  "worlds": [
+   {
+    "n": "Vashka",
+    "detail": "retrieval of stormtrooper's case",
+    "src": "https://starwars.archivum.wiki/article/bazine_netal"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Netal hired to retrieve ex-stormtrooper's case on Vashka with trainee Orri Tenro",
+  "src": "https://starwars.archivum.wiki/article/bazine_netal",
+  "doubt": "page lists the story as her debut but does not explicitly tie the Vashka job to it; verify"
+ },
+ {
+  "id": "c-rise-of-kylo-ren",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ben's fall: temple burns, Snoke encourages him; series shows him becoming Kylo Ren",
+  "src": "https://www.marvel.com/articles/comics/uncovering-the-shocking-events-of-star-wars-the-rise-of-kylo-ren-1",
+  "doubt": "synopsis names temple destruction, which happens in issue 1, so not treated as ending"
+ },
+ {
+  "id": "c-thrawn-treason",
+  "worlds": [
+   {
+    "n": "Aloxor",
+    "detail": "fact-finding at Tiquwe Spaceport",
+    "src": "https://www.theforce.net/story/bookreviews/Star_Wars_Thrawn_Treason_Review_184742.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "TIE Defender funding at stake; Grysk threat; Krennic rivalry",
+  "src": "https://www.theforce.net/story/bookreviews/Star_Wars_Thrawn_Treason_Review_184742.asp",
+  "doubt": ""
+ },
+ {
+  "id": "c-tie-fighter",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Shadow Wing, elite TIE squadron, 4 ABY; no planet named",
+  "src": "https://youtini.com/media/tie-fighter-1",
+  "doubt": ""
+ },
+ {
+  "id": "c-ultimate-star-wars",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Encyclopedia; 2019 New Edition adds The Last Jedi, Solo, Resistance",
+  "src": "https://www.penguinrandomhouse.com/books/608236/ultimate-star-wars-new-edition-by-adam-bray-cole-horton-tricia-barr-daniel-wallace-ryder-windham/",
+  "doubt": "page does not mention Force Awakens, Clone Wars or Rebels, and lists Solo, which the synopsis omits"
+ },
+ {
+  "id": "c-vader-immortal",
+  "worlds": [
+   {
+    "n": "Mustafar",
+    "detail": "smuggler seeks the Bright Star",
+    "src": "https://en.wikipedia.org/wiki/Vader_Immortal"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Smuggler on Mustafar pursues the Bright Star for Vader",
+  "src": "https://en.wikipedia.org/wiki/Vader_Immortal",
+  "doubt": ""
+ },
+ {
+  "id": "c-vader-dark-visions",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Five standalone Vader stories told by those who meet him; planets unnamed",
+  "src": "https://www.goodreads.com/en/book/show/43387277",
+  "doubt": ""
+ },
+ {
+  "id": "c-visual-dictionaries",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "1,500+ images; updated through The Last Jedi",
+  "src": "https://www.penguinrandomhouse.com/books/586309/star-wars-the-complete-visual-dictionary-new-edition-by-pablo-hidalgo/9781465475473/",
+  "doubt": ""
+ },
+ {
+  "id": "c-war-bounty-hunters",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Announcement only: Qi'ra and Crimson Dawn, between ESB and ROTJ",
+  "src": "https://youtini.com/article/charles-soules-star-wars-comics-trilogy-fully-announced",
+  "doubt": "carbonite and Sith claims not checked"
+ },
+ {
+  "id": "c-yoda",
+  "worlds": [
+   {
+    "n": "Dagobah",
+    "detail": "exile frame, Yoda reflects",
+    "src": "https://www.marvel.com/articles/comics/star-wars-yoda-comics-series-explores-epic-history"
+   },
+   {
+    "n": "Turrak",
+    "detail": "Yoda defends villagers from marauders",
+    "src": "https://www.starwars.com/news/marvel-star-wars-yoda-2-exclusive-preview"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Yoda in exile recalls past adventures",
+  "src": "https://www.marvel.com/articles/comics/star-wars-yoda-comics-series-explores-epic-history",
+  "doubt": ""
+ },
+ {
+  "id": "c-zero-company",
+  "worlds": [
+   {
+    "n": "Kafrene",
+    "detail": "home of the Den",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Zero_Company"
+   },
+   {
+    "n": "Serolonus",
+    "detail": "company mission",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Zero_Company"
+   },
+   {
+    "n": "Luunata",
+    "detail": "occupied by the Coil",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Zero_Company"
+   },
+   {
+    "n": "Umbara",
+    "detail": "Imperial-occupied mission",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Zero_Company"
+   },
+   {
+    "n": "Cineurore",
+    "detail": "orbital shipbreaking yard",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Zero_Company"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Hawks leads Zero Company",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Zero_Company",
+  "doubt": ""
+ }
+]

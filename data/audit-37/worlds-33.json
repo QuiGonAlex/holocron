@@ -1,0 +1,316 @@
+[
+ {
+  "id": "c-the-high-republic-adventures-saber-for-h",
+  "worlds": [
+   {
+    "n": "Abtin",
+    "detail": "Nihil threaten the Chancellor's son; beach and cave fight",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-high-republic-adventures-saber-hire-4-comic-review/"
+   },
+   {
+    "n": "Temerancé",
+    "detail": "Ty and Drewen land; villagers ask for help",
+    "src": "https://www.starwarsnewsnet.com/?p=159850"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "return to the Jedi Temple",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-high-republic-adventures-saber-hire-4-comic-review/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ty and apprentice Drewen face the Nihil and a Nameless.",
+  "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-high-republic-adventures-saber-hire-4-comic-review/",
+  "doubt": "Coruscant appears only at the close"
+ },
+ {
+  "id": "c-the-high-republic-tears-of-the-nameless",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Jedi Temple research; Blight beneath the Temple",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-high-republic-tears-nameless-book-review/"
+   },
+   {
+    "n": "Tolis",
+    "detail": "Reath and Cohmac explore ruins",
+    "src": "https://daisy-is-lame.neocities.org/tearsofthenamelessreview"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Reath and Amadeo investigate the Nameless and the Blight.",
+  "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-high-republic-tears-nameless-book-review/",
+  "doubt": "'Over a year' not confirmed; Tolis rests on one fan review"
+ },
+ {
+  "id": "c-the-high-republic-tempest-breaker",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi team with Lourna Dee to find Baron Boolan, who may know how to stop the blight.",
+  "src": "https://starwars.archivum.wiki/article/the_high_republic:_tempest_breaker",
+  "doubt": "Only Valo named (vulkk review, flashback attack that may be recap of an earlier book); left out"
+ },
+ {
+  "id": "c-the-last-order",
+  "worlds": [
+   {
+    "n": "Ajan Kloss",
+    "detail": "Resistance base where the ship of children arrives",
+    "src": "https://www.kirkusreviews.com/book-reviews/kwame-mbalia/star-wars-3/print"
+   },
+   {
+    "n": "Kef Bir",
+    "detail": "Jannah rides orbaks",
+    "src": "https://mynockmanor.com/novel-review-the-last-order/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Finn and Jannah trace a ship of children and confront their pasts with the First Order and Major Gohl.",
+  "src": "https://www.kirkusreviews.com/book-reviews/kwame-mbalia/star-wars-3/print",
+  "doubt": "Kef Bir thinly described; Ansett Island is a main flashback site but its planet is not named"
+ },
+ {
+  "id": "c-the-mighty-chewbacca-in-the-forest-of-fe",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Tooka-cat job turns into a hunt for a sacred book in a blue forest, with K-2SO.",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheMightyChewbacca",
+  "doubt": "No page names the forest planet. TVTropes places it after Solo, so the 1 BBY year may be worth checking"
+ },
+ {
+  "id": "c-tie-fighter",
+  "worlds": [
+   {
+    "n": "Kudo",
+    "detail": "Shadow Wing attacked in the system; pilots go to a mining facility",
+    "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/comic-review-star-wars-tie-fighter-2"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Shadow Wing escorts the Star Destroyer Celerity in the Kudo system.",
+  "src": "https://www.starwarsnewsnet.com/?p=89303",
+  "doubt": ""
+ },
+ {
+  "id": "c-vader-dark-visions",
+  "worlds": [
+   {
+    "n": "Lokud 7",
+    "detail": "issue 5: Vader hunts rebel spies",
+    "src": "https://www.starwarsnewsnet.com/?p=90490"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Each issue shows Vader through a different person's eyes.",
+  "src": "https://aiptcomics.com/2019/08/30/star-wars-vader-dark-visions-tpb-review/",
+  "doubt": "Issues 1-4 worlds not named"
+ },
+ {
+  "id": "c-war-bounty-hunters",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": "No plot page opened (fetch limit)"
+ },
+ {
+  "id": "agent-of-the-empire-iron-eclipse",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": "Second try found no readable plot page (Goodreads empty); Corporate Sector is a region, not a world"
+ },
+ {
+  "id": "blood-ties-a-tale-of-jango-and-boba-fett",
+  "worlds": [
+   {
+    "n": "Atzerri",
+    "detail": "Jango destroys a sentry ship",
+    "src": "https://reviewsfrommycouch.com/?p=2563"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dooku hires Jango to kill a helmeted target; the story later jumps to adult Boba.",
+  "src": "https://theslingsandarrows.com/?p=66250",
+  "doubt": "The Atzerri review covers both series; placed here because Jango is alive"
+ },
+ {
+  "id": "blood-ties-boba-fett-is-dead",
+  "worlds": [],
+  "syn": "wrong",
+  "newSyn": "After word spreads that Boba Fett is dead, Connor Freeman, who owes him a debt, sets out alone to take revenge on everyone held responsible.",
+  "why": "Review: Freeman himself runs a one-man campaign against those behind Fett's death; no separate unknown avenger.",
+  "src": "https://theslingsandarrows.com/star-wars-blood-ties-volume-2-boba-fett-is-dead/",
+  "doubt": "Rests on one review; no world named"
+ },
+ {
+  "id": "boba-fett-death-lies-treachery",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Fett pursues a magician who may hold the key to the Hutt's future.",
+  "src": "https://www.darkhorse.com/books/47-309/star-wars-boba-fett-death-lies-treachery-tpb/",
+  "doubt": "Pages seen do not confirm the Hutt is Jabba; the Bar-Kooda review names Groda as Fett's client there. Synopsis also covers only one of three stories. No world named"
+ },
+ {
+  "id": "boba-fett-overkill",
+  "worlds": [
+   {
+    "n": "Troska",
+    "detail": "Fett is hired into a feud between an Imperial outpost and the Kyber family",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_boba5.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "A contract sets Fett against one side of a fragile peace.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_boba5.asp",
+  "doubt": "Fetched summary of the theforce page did not restate the title; confirm it is Overkill. jedi-bibliothek lists Jeremy Barlow as author while its blurb credits Thomas Andrews"
+ },
+ {
+  "id": "chewbacca-comic",
+  "worlds": [
+   {
+    "n": "Kashyyyk",
+    "detail": "family members' remembered stories of Chewbacca",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_chewie1.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "R2-D2 and C-3PO record memories of Chewbacca.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_chewie1.asp",
+  "doubt": "Review covers issue 1 only"
+ },
+ {
+  "id": "clone-wars-adventures",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": "Wikipedia page at that title is the online game; comic line page not found"
+ },
+ {
+  "id": "dark-forces-rebel-agent",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": "Not fetched (limit)"
+ },
+ {
+  "id": "dark-times-vector",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": "Not fetched (limit)"
+ },
+ {
+  "id": "darth-vader-and-the-cry-of-shadows",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": "Not fetched (limit)"
+ },
+ {
+  "id": "darth-vader-and-the-ninth-assassin",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "A businessman hires a ninth assassin after eight failures.",
+  "src": "https://theslingsandarrows.com/darth-vader-and-the-ninth-assassin/",
+  "doubt": "Jungle setting, planet not named"
+ },
+ {
+  "id": "death-troopers",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "A prison barge meets a derelict Star Destroyer carrying a plague.",
+  "src": "https://en.wikipedia.org/wiki/Death_Troopers",
+  "doubt": "Action is aboard ships; no world named"
+ },
+ {
+  "id": "decide-your-destiny-dooku-s-secret-army",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Plo Koon's apprentice searches several planets for the training ground.",
+  "src": "https://youtini.com/book/the-clone-wars-decide-your-destiny-dookus-secret-army",
+  "doubt": "Planets not named"
+ },
+ {
+  "id": "droids-marvel-comic",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": "Not fetched (limit)"
+ },
+ {
+  "id": "force-war",
+  "worlds": [
+   {
+    "n": "Tython",
+    "detail": "main battleground",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Dawn_of_the_Jedi:_Force_War"
+   },
+   {
+    "n": "Ska Gora",
+    "detail": "Je'daii assault on the Rakatan base",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Dawn_of_the_Jedi:_Force_War"
+   },
+   {
+    "n": "Shikaakwa",
+    "detail": "Flesh Raiders attack Ryo Fortress",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Dawn_of_the_Jedi:_Force_War"
+   },
+   {
+    "n": "Ashla",
+    "detail": "moon where a hidden strike force is destroyed",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Dawn_of_the_Jedi:_Force_War"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "A year into the Rakatan invasion of the Tython system, the Je'daii join the Settled Worlds and take up dark-side Forcesabers to fight the Infinite Empire.",
+  "why": "Story opens a year after the invasion; Je'daii unite under General Rajivari.",
+  "src": "https://starwars.archivum.wiki/article/Star_Wars:_Dawn_of_the_Jedi:_Force_War",
+  "doubt": "Synopsis says the invasion happens a year later and Daegen Lok leads; page says otherwise on timing and names Rajivari"
+ },
+ {
+  "id": "the-swarm-war",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Three-way war of Chiss, Killiks and Alliance; Luke leads an assault on the Dark Nest.",
+  "src": "https://en.wikipedia.org/wiki/The_Swarm_War",
+  "doubt": "No world named for this volume"
+ },
+ {
+  "id": "capture-arawynne",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": "archivum.wiki page was only a landing page; nothing else opened"
+ }
+]

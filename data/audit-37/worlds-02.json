@@ -1,0 +1,419 @@
+[
+ {
+  "id": "c-doctor-aphra-chaos-agent",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Aphra, now a New Republic agent, works with Luke (artifact), Han and Chewie (diplomatic mission)",
+  "src": "https://www.penguinrandomhouse.com/books/777673/star-wars-doctor-aphra---chaos-agent-by-cherish-chen",
+  "doubt": "No planet named; only an unnamed desert kingdom"
+ },
+ {
+  "id": "c-empire-ascendant",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rebels dig in on Hoth, Vader searches, Aphra lives as a rebel, Valance on a mission",
+  "src": "https://youtini.com/book/empire-ascendant",
+  "doubt": ""
+ },
+ {
+  "id": "c-tpm",
+  "worlds": [],
+  "syn": "wrong",
+  "newSyn": "Sent to negotiate over a trade blockade of Naboo, two Jedi come to the young queen's aid, meet a gifted slave boy on Tatooine and learn that the Sith have returned.",
+  "why": "The Jedi do not uncover the blockade; they are sent to negotiate over it",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_I_%E2%80%93_The_Phantom_Menace",
+  "doubt": "Minor: only the verb 'uncover' is off"
+ },
+ {
+  "id": "c-aotc",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Assassination attempt, clone army, Clone Wars begin, Anakin and Padme",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Episode_II_%E2%80%93_Attack_of_the_Clones",
+  "doubt": ""
+ },
+ {
+  "id": "c-anh",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke, Han and Leia against the Death Star",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+  "doubt": ""
+ },
+ {
+  "id": "c-eyes-like-stars",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Ardent meets Sian; First Order hunt",
+    "src": "https://ursummary.com/eyes-like-stars-summary-ashley-poston/"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "rescue of sold droids, Mos Espa",
+    "src": "https://ursummary.com/eyes-like-stars-summary-ashley-poston/"
+   },
+   {
+    "n": "Alakor",
+    "detail": "low on fuel, temple, First Order confrontation",
+    "src": "https://ursummary.com/eyes-like-stars-summary-ashley-poston/"
+   },
+   {
+    "n": "Endor",
+    "detail": "Resistance rescue",
+    "src": "https://ursummary.com/eyes-like-stars-summary-ashley-poston/"
+   },
+   {
+    "n": "Batuu",
+    "detail": "final destination",
+    "src": "https://ursummary.com/eyes-like-stars-summary-ashley-poston/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ardent smuggles a hunted stranger onto her family's tour ship Starfarer",
+  "src": "https://ursummary.com/eyes-like-stars-summary-ashley-poston/",
+  "doubt": "Worlds come from a third-party summary site of uncertain reliability; only Coruscant is corroborated (jedi-bibliothek). An Alderaan space station also appears there"
+ },
+ {
+  "id": "c-ezra-s-gamble",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ezra, 14, lives alone on Lothal; teams with Bossk",
+  "src": "https://penguinrandomhouse.com/books/809226/star-wars-rebels-ezras-gamble-by-ryder-windham",
+  "doubt": ""
+ },
+ {
+  "id": "c-solo-novelization",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Expanded Edition adds scenes from alternate scripts: Imperial Navy, Qi'ra's past, start of the rebellion",
+  "src": "https://www.penguinrandomhouse.com/books/574532/solo-a-star-wars-story-expanded-edition-by-mur-lafferty",
+  "doubt": "Page does not mention Han's tribunal or name the Kasdans"
+ },
+ {
+  "id": "c-r1-novelization",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Freed adaptation with new and expanded scenes; Jyn and Cassian's team steal the plans",
+  "src": "https://penguinrandomhouse.com/books/549622/rogue-one-a-star-wars-story-by-alexander-freed/",
+  "doubt": ""
+ },
+ {
+  "id": "c-tros-novelization",
+  "worlds": [
+   {
+    "n": "Exegol",
+    "detail": "final battle",
+    "src": "https://www.gamesradar.com/star-wars-rise-of-skywalker-novelisation-expanded-edition-changes"
+   },
+   {
+    "n": "Mustafar",
+    "detail": "Kylo Ren seeks the wayfinder",
+    "src": "https://www.gamesradar.com/star-wars-rise-of-skywalker-novelisation-expanded-edition-changes"
+   },
+   {
+    "n": "Pasaana",
+    "detail": "search for the wayfinder clue",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker"
+   },
+   {
+    "n": "Kijimi",
+    "detail": "wayfinder coordinates extracted",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker"
+   },
+   {
+    "n": "Kef Bir",
+    "detail": "Death Star wreckage on an Endor-system moon",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "Luke's old homestead",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Rise_of_Skywalker"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Novel adds material to the film; Palpatine has returned",
+  "src": "https://www.gamesradar.com/star-wars-rise-of-skywalker-novelisation-expanded-edition-changes",
+  "doubt": "Pasaana, Kijimi, Kef Bir, Tatooine are sourced from the film's plot page, not a page on the novel"
+ },
+ {
+  "id": "c-forces-of-destiny",
+  "worlds": [
+   {
+    "n": "Jakku",
+    "detail": "Rey and BB-8 shorts",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+   },
+   {
+    "n": "Endor",
+    "detail": "Leia and Ewok shorts",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Ahsoka and Padme shorts",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+   },
+   {
+    "n": "Lothal",
+    "detail": "Jyn, Leia, Sabine shorts",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+   },
+   {
+    "n": "Hoth",
+    "detail": "Echo Base short",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+   },
+   {
+    "n": "Naboo",
+    "detail": "Padme and the sando aqua monster",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "2D shorts of 2-3 minutes, 2017-18, with the named heroines and voices",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Forces_of_Destiny",
+  "doubt": ""
+ },
+ {
+  "id": "c-from-certain-pov",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "40 stories following background characters through A New Hope",
+  "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/FromACertainPointOfView",
+  "doubt": ""
+ },
+ {
+  "id": "c-from-a-certain-point-of-view-the-empire-",
+  "worlds": [
+   {
+    "n": "Hoth",
+    "detail": "most stories; Echo Base and the battle",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/FromACertainPointOfVIewTheEmpireStrikesBack"
+   },
+   {
+    "n": "Dagobah",
+    "detail": "Yoda and Luke stories",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/FromACertainPointOfVIewTheEmpireStrikesBack"
+   },
+   {
+    "n": "Bespin",
+    "detail": "Cloud City stories",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/FromACertainPointOfVIewTheEmpireStrikesBack"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "40 stories by peripheral characters of The Empire Strikes Back",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/FromACertainPointOfVIewTheEmpireStrikesBack",
+  "doubt": ""
+ },
+ {
+  "id": "c-from-a-certain-point-of-view-return-of-t",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Jabba's palace, sail barge, Sarlacc",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/FromACertainPointOfViewReturnOfTheJedi"
+   },
+   {
+    "n": "Endor",
+    "detail": "the battle; Ewok and Rebel stories",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/FromACertainPointOfViewReturnOfTheJedi"
+   },
+   {
+    "n": "Dagobah",
+    "detail": "'The Light That Falls'",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/FromACertainPointOfViewReturnOfTheJedi"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "40 stories incl. rancor keeper, Sarlacc, Mon Mothma, Wicket, Palpatine",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/FromACertainPointOfViewReturnOfTheJedi",
+  "doubt": "Several stories are also set on the second Death Star"
+ },
+ {
+  "id": "c-galaxy-s-edge",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dok-Ondar, antiquities dealer at Black Spire Outpost on Batuu; relics with stories",
+  "src": "https://www.marvel.com/comics/issue/75139/star_wars_galaxys_edge_2019_1",
+  "doubt": "The bounty hunter crew casing the shop was not confirmed on any page opened"
+ },
+ {
+  "id": "c-guardians-whills",
+  "worlds": [
+   {
+    "n": "Jedha",
+    "detail": "the Guardians resist the Empire; Saw Gerrera arrives",
+    "src": "https://www.penguinrandomhouse.com/books/809415/star-wars-guardians-of-the-whills-by-greg-rucka/9781484786840"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Chirrut and Baze resist the Empire on occupied Jedha",
+  "src": "https://www.penguinrandomhouse.com/books/809415/star-wars-guardians-of-the-whills-by-greg-rucka/9781484786840",
+  "doubt": "Page mentions temple destruction, not strip-mining as such"
+ },
+ {
+  "id": "c-halcyon-legacy",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Crimson Jack attacks the Halcyon; D3-O9 tells of Jedi against the Nihil",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsTheHalcyonLegacy",
+  "doubt": "Action is aboard the starcruiser Halcyon; no planet, moon or station confirmed"
+ },
+ {
+  "id": "c-han-solo-and-chewbacca",
+  "worlds": [
+   {
+    "n": "Corellia",
+    "detail": "the heist sends Han back",
+    "src": "https://laughingplace.com/w/?p=1857604"
+   },
+   {
+    "n": "Galator III",
+    "detail": "casino planet where they pick up crew",
+    "src": "https://laughingplace.com/w/?p=1857604"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "the urn has been moved there (issue 8)",
+    "src": "https://www.impulsegamer.com/star-wars-han-solo-chewbacca-8-review/"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "A few years before A New Hope, Han Solo and Chewbacca take a theft job from Jabba the Hutt, with Greedo joining them and a new bounty hunter on their trail.",
+  "why": "A continuing story: a theft job for Jabba set up in #1, the urn still being pursued in #8",
+  "src": "https://starwars.com/news/marvel-han-solo-chewbacca",
+  "doubt": "'Separate adventures' is contradicted by inference from the premise and the #8 review"
+ },
+ {
+  "id": "c-han-solo-hunt-for-the-falcon",
+  "worlds": [
+   {
+    "n": "Oskatoon",
+    "detail": "warehouse raid; they find Ducain (issue 2)",
+    "src": "https://youtini.com/article/comic-review-han-solo-hunt-for-the-falcon-2-dealing-with-ducain"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Han and a reluctant Chewbacca hunt the Falcon; Ducain stole it",
+  "src": "https://www.penguin.com.au/books/star-wars-han-solo-hunt-for-the-falcon-9781302963194",
+  "doubt": "Review names Oskatoon as a location without saying it is a planet. Marvel #3 blurb says the Irving Boys stole the Falcon"
+ },
+ {
+  "id": "c-heir-to-the-jedi",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "First-person Luke after Yavin, on a rescue mission, developing his Force link",
+  "src": "https://www.penguinrandomhouse.com/books/225265/heir-to-the-jedi-star-wars-by-kevin-hearne/9780804191760",
+  "doubt": ""
+ },
+ {
+  "id": "c-hiding-from-the-dark",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Bia's home; intruders attack and she flees",
+    "src": "https://www.kirkusreviews.com/book-reviews/kiersten-white/hiding-from-the-dark/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Bia, 12, on Coruscant; mother missing on a trip; intruders and a living shadow",
+  "src": "https://www.kirkusreviews.com/book-reviews/kiersten-white/hiding-from-the-dark/",
+  "doubt": ""
+ },
+ {
+  "id": "c-hunters-battle-for-the-arena",
+  "worlds": [
+   {
+    "n": "Vespaara",
+    "detail": "team fights in the Arena",
+    "src": "https://www.penguinrandomhouse.com/books/728421/star-wars-hunters-battle-for-the-arena-by-mark-oshiro/9781368083829"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rieve joins Hunters on Vespaara; a stranger stalks the Arena",
+  "src": "https://www.penguinrandomhouse.com/books/728421/star-wars-hunters-battle-for-the-arena-by-mark-oshiro/9781368083829",
+  "doubt": ""
+ },
+ {
+  "id": "c-hyperspace-stories-mace",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Mace protects an alien king who is kidnapped; conspiracy",
+  "src": "https://www.darkhorse.com/books/3012-788/star-wars-hyperspace-stories-mace-tpb/",
+  "doubt": "Planet is not named"
+ },
+ {
+  "id": "c-hyperspace-stories-qui-gon-jinn",
+  "worlds": [
+   {
+    "n": "Jedha",
+    "detail": "Qui-Gon as a Padawan",
+    "src": "https://gamesradar.com/qui-gon-jinn-kicks-off-a-new-line-of-star-wars-graphic-novels-in-a-prequel-to-the-prequels"
+   },
+   {
+    "n": "Cerosha",
+    "detail": "Qui-Gon as a Jedi Knight",
+    "src": "https://gamesradar.com/qui-gon-jinn-kicks-off-a-new-line-of-star-wars-graphic-novels-in-a-prequel-to-the-prequels"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Three points in Qui-Gon's life, hunting the Brotherhood of the Ninth Door",
+  "src": "https://gamesradar.com/qui-gon-jinn-kicks-off-a-new-line-of-star-wars-graphic-novels-in-a-prequel-to-the-prequels",
+  "doubt": "Third part is inside an ancient shipwreck on an unnamed world"
+ },
+ {
+  "id": "c-hyperspace-stories-tides-of-terror",
+  "worlds": [
+   {
+    "n": "Tordus",
+    "detail": "ocean planet; flooded research station",
+    "src": "https://www.darkhorse.com/books/3012-773/star-wars-hyperspace-stories-tides-of-terror-tpb"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi at an underwater research station on Tordus",
+  "src": "https://www.darkhorse.com/books/3012-773/star-wars-hyperspace-stories-tides-of-terror-tpb",
+  "doubt": ""
+ },
+ {
+  "id": "c-hyperspace-stories-grievous",
+  "worlds": [
+   {
+    "n": "Katou",
+    "detail": "jungle world Grievous invades",
+    "src": "https://www.darkhorse.com/newsfeed/star-wars-hyperspace-stories-grievous"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Grievous sent to conquer Katou; Cardiff Baye arrives",
+  "src": "https://www.darkhorse.com/newsfeed/star-wars-hyperspace-stories-grievous",
+  "doubt": ""
+ }
+]

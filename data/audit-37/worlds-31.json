@@ -1,0 +1,363 @@
+[
+ {
+  "id": "outbound-flight",
+  "worlds": [
+   {
+    "n": "Barlok",
+    "detail": "Jedi trade negotiations",
+    "src": "https://thecosmiccircus.com/review-star-wars-outbound-flight-joins-the-essential-legends-collection/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi colony expedition into Unknown Regions meets Thrawn; Sidious means it to fail",
+  "src": "https://www.theforce.net/books/reviews/r_outboundflight.asp",
+  "doubt": "Chiss-space scenes have no named world on either page"
+ },
+ {
+  "id": "podracing-tales",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Eight short stories about Boonta Eve Classic podracers",
+  "src": "https://starwars.archivum.wiki/article/podracing_tales",
+  "doubt": ""
+ },
+ {
+  "id": "purge-comic",
+  "worlds": [
+   {
+    "n": "Kessel",
+    "detail": "Jedi gathering and Vader's fight",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Purge"
+   },
+   {
+    "n": "Eriadu",
+    "detail": "Clone troopers hunt Tsui Choi",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Purge"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Vader kills Dama Montalvo",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Purge"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Potkin lures Vader to a Jedi gathering on Kessel with a rumour of Obi-Wan",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Purge",
+  "doubt": ""
+ },
+ {
+  "id": "qui-gon-and-obi-wan-the-aurorient-expres",
+  "worlds": [
+   {
+    "n": "Yorn Skot",
+    "detail": "liner sinking in the gas giant's atmosphere",
+    "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-qui-gon-obi-wan-the-aurorient-express"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi board a cruise liner sinking into Yorn Skot",
+  "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-qui-gon-obi-wan-the-aurorient-express",
+  "doubt": "Action is aboard the liner inside the planet's atmosphere"
+ },
+ {
+  "id": "target",
+  "worlds": [
+   {
+    "n": "Muunilinst",
+    "detail": "mission to reach secret Alliance accounts",
+    "src": "https://www.theforce.net/books/reviews/r_rebelforce-1.asp"
+   },
+   {
+    "n": "Yavin 4",
+    "detail": "assassin infiltrates the Rebels",
+    "src": "https://www.theforce.net/books/reviews/r_rebelforce-1.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Assassin infiltrates Rebels and joins the Muunilinst funds trip",
+  "src": "https://www.theforce.net/books/reviews/r_rebelforce-1.asp",
+  "doubt": "Page does not confirm the alias Tobin Elad or the suspicion about Luke"
+ },
+ {
+  "id": "hostage",
+  "worlds": [
+   {
+    "n": "Delaya",
+    "detail": "conflict between its government and Alderaan survivors",
+    "src": "https://www.theforce.net/books/reviews/r_rebelforce-2.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "X-7 has Leia's trust, needs information, uses her trip home",
+  "src": "https://www.theforce.net/books/reviews/r_rebelforce-2.asp",
+  "doubt": ""
+ },
+ {
+  "id": "renegade",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Luke mourns Biggs; Bossk stalks him",
+    "src": "https://www.theforce.net/books/reviews/r_rebelforce-3.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke returns to Tatooine for Biggs; Bossk stalks him",
+  "src": "https://www.theforce.net/books/reviews/r_rebelforce-3.asp",
+  "doubt": "Other plot threads may be set elsewhere; review names only Tatooine"
+ },
+ {
+  "id": "firefight",
+  "worlds": [
+   {
+    "n": "Kamino",
+    "detail": "Rebel mission against an Imperial superweapon project",
+    "src": "https://www.theforce.net/books/reviews/r_rebelforce-4.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Unmasked X-7 hires six mercenary pilots against Red Squadron",
+  "src": "https://www.theforce.net/books/reviews/r_rebelforce-4.asp",
+  "doubt": ""
+ },
+ {
+  "id": "trapped",
+  "worlds": [
+   {
+    "n": "Yavin 4",
+    "detail": "Div vanishes from his cell",
+    "src": "https://www.theforce.net/books/review/r_rebelforce-5.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke hunts escaped Div, the link to X-7, who struggles with identity",
+  "src": "https://www.theforce.net/books/review/r_rebelforce-5.asp",
+  "doubt": "Only Yavin 4 named; the showdown location is not given"
+ },
+ {
+  "id": "rebel-heist",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Four heroes each play one part of a plan, seen through others' eyes",
+  "src": "https://starwars.com/news/rebel-heist-seeing-star-wars-icons-from-a-certain-point-of-view",
+  "doubt": "No page opened names a planet (two tries: starwars.com, slingsandarrows)"
+ },
+ {
+  "id": "rebel-mission-to-ord-mantell",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Leia plans to steal Imperial funds on Ord Mantell; contact is a bounty hunter",
+  "src": "https://www.thelogbook.com/?p=53638",
+  "doubt": "Catalogue kind is 'novel' but it is an audio drama"
+ },
+ {
+  "id": "rebellion-crossroads",
+  "worlds": [
+   {
+    "n": "Kalist IV",
+    "detail": "Tal Hesz finds enslaved Jabiimites and is captured",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_rebellion00.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "youtini: follows Luke, Jorin Sol and Sunber before ESB",
+  "src": "https://youtini.com/book/rebellion-0-crossroads",
+  "doubt": "theforce review describes the issue as centred on Tal Hesz of Jabiim and mentions Sol only as a hint; synopsis may miss the real plot. Jabiim left out as it reads as recap"
+ },
+ {
+  "id": "rebellion-my-brother-my-enemy",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Sunber goes to Vader; captive Jorin Sol turns violent aboard the flagship",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Rebellion_(comics)",
+  "doubt": "Page names no planet; action is aboard ships"
+ },
+ {
+  "id": "rebellion-the-ahakista-gambit",
+  "worlds": [
+   {
+    "n": "Ahakista",
+    "detail": "infiltration of Imperial stronghold",
+    "src": "https://www.darkhorse.com/Books/14-956/Star-Wars-Rebellion-Volume-2-The-Ahakista-Gambit-TPB"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Informer Wyl Tarson, bomb in skull, leads misfits to Ahakista",
+  "src": "https://www.darkhorse.com/Books/14-956/Star-Wars-Rebellion-Volume-2-The-Ahakista-Gambit-TPB",
+  "doubt": ""
+ },
+ {
+  "id": "rebellion-small-victories",
+  "worlds": [
+   {
+    "n": "Bannistar Station",
+    "detail": "Rebel raid on Imperial fuel depot; captives escape",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_rebellion11.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Deena Shan wants to leave; joins the Bannistar raid and later helps captives escape",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_rebellion11.asp",
+  "doubt": "A station, not a planet"
+ },
+ {
+  "id": "rebellion-vector",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vader's false intelligence lures the heroes to a moon with Celeste Morne and Rakghouls",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_rebellion15.asp",
+  "doubt": "Page says the moon is unnamed"
+ },
+ {
+  "id": "recovery",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Leia badly wounded; planets refuse help as Jedi are blamed; risky trip to Coruscant",
+  "src": "https://www.penguinrandomhouse.com/books/39516/recovery-star-wars-legends-short-story-by-troy-denning/9780345452146",
+  "doubt": "'torture' not stated on page"
+ },
+ {
+  "id": "the-old-republic-red-harvest",
+  "worlds": [
+   {
+    "n": "Odacer-Faustin",
+    "detail": "Sith academy overrun by the reanimated dead",
+    "src": "https://thegeeksattic.com/star-wars-red-harvest-book-review"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Darth Scabrous's experiment on Odacer-Faustin raises the dead",
+  "src": "https://thegeeksattic.com/star-wars-red-harvest-book-review",
+  "doubt": ""
+ },
+ {
+  "id": "republic-commando-game",
+  "worlds": [
+   {
+    "n": "Geonosis",
+    "detail": "Sun Fac assassination and factory sabotage",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Republic_Commando"
+   },
+   {
+    "n": "Kashyyyk",
+    "detail": "rescue of Tarfful and the battle",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Republic_Commando"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Delta Squad: Geonosis, derelict ship Prosecutor, Kashyyyk",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Republic_Commando",
+  "doubt": ""
+ },
+ {
+  "id": "republic-commando-triple-zero",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "operation against terrorist bombers",
+    "src": "https://www.theforce.net/books/reviews/r_triplezero.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Omega joins Skirata, Vau and Delta against a bomber cell on Coruscant",
+  "src": "https://www.theforce.net/books/reviews/r_triplezero.asp",
+  "doubt": ""
+ },
+ {
+  "id": "republic-commando-true-colors",
+  "worlds": [
+   {
+    "n": "Gaftikar",
+    "detail": "Fi is injured on a mission",
+    "src": "https://reviewsfrommycouch.com/?p=2483"
+   },
+   {
+    "n": "Qiilura",
+    "detail": "Etain oversees removal of farmers",
+    "src": "https://reviewsfrommycouch.com/?p=2483"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Besany and Obrim get Fi out of hospital",
+    "src": "https://reviewsfrommycouch.com/?p=2483"
+   },
+   {
+    "n": "Mandalore",
+    "detail": "Fi is hidden there",
+    "src": "https://reviewsfrommycouch.com/?p=2483"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Hunt for Ko Sai, missions, doubts about the war",
+  "src": "https://www.theforce.net/books/reviews/r_truecolors.asp",
+  "doubt": "theforce review also says much of it takes place in the Cularin system; not listed (a system, only one source). Page spells Qiilura 'Qillura'"
+ },
+ {
+  "id": "republic-commando-order-66",
+  "worlds": [
+   {
+    "n": "Mandalore",
+    "detail": "Skirata clan's backcountry hideout",
+    "src": "https://reviewsfrommycouch.com/?p=2471"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "assault disrupts the desertion plan",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/RepublicCommando"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Skirata means to get his clan out of the Grand Army and home to Mandalore, but the war's last days and Palpatine's Order 66 throw every plan into danger.",
+  "why": "Order 66 falls while Skirata gets his clan to Mandalore; synopsis states the escape's outcome",
+  "src": "https://reviewsfrommycouch.com/?p=2471",
+  "doubt": "Mild spoiler: says they escape, at a cost"
+ },
+ {
+  "id": "republic-vow-of-justice",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ki-Adi-Mundi returns to Cerea and goes after the raiders who terrorised his community",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_republic:_vow_of_justice",
+  "doubt": ""
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-dark",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Shade takes the Graf children to Korda; a mysterious species attacks",
+  "src": "https://penguinrandomhouse.com/books/815761/star-wars-adventures-in-wild-space-books-4-6-by-disney-lucasfilm-press",
+  "doubt": "No named world on the page"
+ },
+ {
+  "id": "c-adventures-in-wild-space-the-escape",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Parents seized by Korda; children set out to rescue them",
+  "src": "https://mynockmanor.com/canon-junior-novel-review-by-chris-adventures-in-wild-space-the-escape-prelude/",
+  "doubt": "The world where it happens is unnamed (checked mynockmanor, PRH, tvtropes)"
+ }
+]

@@ -1,0 +1,400 @@
+[
+ {
+  "id": "episode-i-qui-gon-jinn",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Mos Espa: hangar, Watto's shop, arena",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_e1quigon.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Qui-Gon gets Watto to deactivate Anakin's transmitter; Watto hires a goon; podracer sold to Sebulba",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_e1quigon.asp",
+  "doubt": ""
+ },
+ {
+  "id": "episode-iv-a-new-hope",
+  "worlds": [],
+  "syn": "wrong",
+  "newSyn": "Stolen plans hidden in R2-D2 draw farm boy Luke, old Obi-Wan and smuggler Han into a mission to save Princess Leia from the Empire and its planet-killing Death Star.",
+  "why": "Galaxy is already in civil war at the start; droids and Luke meet on Tatooine, not the Death Star",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+  "doubt": ""
+ },
+ {
+  "id": "episode-v-the-empire-strikes-back",
+  "worlds": [],
+  "syn": "wrong",
+  "newSyn": "While Luke Skywalker trains with a reluctant Yoda on Dagobah, Han and Leia face Vader's trap on Cloud City, and Luke must decide whether to leave his lessons to help them.",
+  "why": "Han is frozen on Cloud City and Leia confesses love; the Skywalker revelation comes in Luke's duel with Vader. Synopsis blends these and points at the climax twist",
+  "src": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back",
+  "doubt": "Original wording is figurative; caller may prefer to keep it or classify as ending"
+ },
+ {
+  "id": "episode-vi-return-of-the-jedi",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rebels attack the second Death Star; Luke confronts Vader and the Emperor",
+  "src": "https://en.wikipedia.org/wiki/Return_of_the_Jedi",
+  "doubt": "\"triumphant, bittersweet finale\" hints at the outcome without stating it"
+ },
+ {
+  "id": "the-essential-guide-to-characters",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Alphabetical character entries with stats, allegiance and biography",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Essential_Guide_to_Characters",
+  "doubt": "Page does not confirm the film/novel/comic scope. Reference book, no scene worlds"
+ },
+ {
+  "id": "the-essential-guide-to-vehicles-and-vessels",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": "Reference book, no scene worlds; synopsis not requested and not checked"
+ },
+ {
+  "id": "the-essential-guide-to-planets-and-moons",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "100 planets, moons and asteroids, two pages each",
+  "src": "https://starwars.archivum.wiki/article/The_Essential_Guide_to_Planets_and_Moons",
+  "doubt": ""
+ },
+ {
+  "id": "the-essential-guide-to-droids",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "About 100 droids, each with history, manufacture, size and art",
+  "src": "https://www.theforce.net/books/reviews/guidedroids.asp",
+  "doubt": "Two pages per entry not confirmed. Reference book, no scene worlds"
+ },
+ {
+  "id": "the-essential-guide-to-weapons-and-technology",
+  "worlds": [],
+  "syn": "wrong",
+  "newSyn": "About a hundred items, from blasters and thermal detonators to cloaking devices and medical gear, grouped by type, with a guide to the major manufacturers.",
+  "why": "About 100 items arranged in six sections by type, not by maker; there is also a manufacturer guide",
+  "src": "https://starwars.archivum.wiki/article/the_essential_guide_to_weapons_and_technology",
+  "doubt": "Reference book, no scene worlds"
+ },
+ {
+  "id": "the-essential-guide-to-alien-species",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "In-universe data comes from Mammon Hoole's research; 2001 book by Ann Margaret Lewis",
+  "src": "https://starwars.archivum.wiki/article/The_Essential_Guide_to_Alien_Species",
+  "doubt": "\"Over 150 species\" not confirmed by any page opened (PRH New Essential Guide page says more than 100, a different edition)"
+ },
+ {
+  "id": "the-essential-guide-to-warfare",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Units, weapons development, warship classes, leader biographies, eyewitness trooper accounts",
+  "src": "https://www.penguinrandomhouse.com/books/180097/the-essential-guide-to-warfare-star-wars-by-jason-fry-with-paul-r-urquhart/9780345477620",
+  "doubt": "\"Entire timeline\" not stated outright"
+ },
+ {
+  "id": "the-essential-reader-s-companion",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Eight era chapters, 100+ paintings, chronological summaries, continuity notes",
+  "src": "https://starwars.archivum.wiki/article/The_Essential_Reader's_Companion",
+  "doubt": "Reference book, no scene worlds"
+ },
+ {
+  "id": "evasive-action",
+  "worlds": [
+   {
+    "n": "Felucia",
+    "detail": "Opening arc, final year of the Clone Wars",
+    "src": "https://www.starwarstimeline.net/Evasive%20Action%20webstrips.htm"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Final year of Clone Wars on Felucia; runs into Order 66 aftermath and Orman Tagge's origins",
+  "src": "https://www.starwarstimeline.net/Evasive%20Action%20webstrips.htm",
+  "doubt": "Only Felucia is named; later arcs' worlds not found"
+ },
+ {
+  "id": "outcast",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Summit, Luke's arrest, Jedi crisis",
+    "src": "https://www.theforce.net/books/reviews/r_outcast.asp"
+   },
+   {
+    "n": "Dorin",
+    "detail": "Luke and Ben visit the Baran Do Sages",
+    "src": "https://www.theforce.net/books/reviews/r_outcast.asp"
+   },
+   {
+    "n": "Kessel",
+    "detail": "Han and Leia probe quakes in the spice mines",
+    "src": "https://www.theforce.net/books/reviews/r_outcast.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke exiled, investigates Jacen's fall with Ben",
+  "src": "https://www.theforce.net/books/reviews/r_outcast.asp",
+  "doubt": ""
+ },
+ {
+  "id": "omen",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Jedi Temple, madness cases, Daala's crackdown",
+    "src": "https://www.theforce.net/books/reviews/r_omen.asp"
+   },
+   {
+    "n": "Kesh",
+    "detail": "Stranded Sith Lost Tribe plans its return",
+    "src": "https://www.theforce.net/books/reviews/r_omen.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke and Ben meet the Aing-Tii; hidden Sith stir",
+  "src": "https://www.theforce.net/books/reviews/r_omen.asp",
+  "doubt": "Luke and Ben's scenes are in the Kathol Rift, a region, so not listed"
+ },
+ {
+  "id": "abyss",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Jedi clash with Daala",
+    "src": "https://www.theforce.net/books/reviews/r_abyss.asp"
+   },
+   {
+    "n": "The Maw",
+    "detail": "Luke and Ben seek the Mind Walkers at a station",
+    "src": "https://www.theforce.net/books/reviews/r_abyss.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke and Ben in the Maw; Lost Tribe chases the Sith sphere to a jungle world",
+  "src": "https://www.theforce.net/books/reviews/r_abyss.asp",
+  "doubt": "The Maw is a black hole cluster; the jungle world is unnamed"
+ },
+ {
+  "id": "backlash",
+  "worlds": [
+   {
+    "n": "Dathomir",
+    "detail": "Luke and Ben chase Vestara among the witches",
+    "src": "https://www.theforce.net/books/reviews/r_backlash.asp"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Jedi madness and Daala's pressure",
+    "src": "https://www.theforce.net/books/reviews/r_backlash.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Hunt for Vestara Khai leads to Dathomir witches",
+  "src": "https://www.theforce.net/books/reviews/r_backlash.asp",
+  "doubt": "Transitory Mists (a region) also serves as Jedi haven"
+ },
+ {
+  "id": "conviction",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Jedi act against Daala; Tahiri's trial",
+    "src": "https://www.theforce.net/books/reviews/r_conviction.asp"
+   },
+   {
+    "n": "Nam Chorios",
+    "detail": "Luke, Ben and Vestara hunt Abeloth",
+    "src": "https://www.theforce.net/books/reviews/r_conviction.asp"
+   },
+   {
+    "n": "Klatooine",
+    "detail": "Han and Leia negotiate Alliance membership",
+    "src": "https://www.theforce.net/books/reviews/r_conviction.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Daala overthrown, Luke chases Abeloth",
+  "src": "https://www.theforce.net/books/reviews/r_conviction.asp",
+  "doubt": ""
+ },
+ {
+  "id": "ascension",
+  "worlds": [
+   {
+    "n": "Kesh",
+    "detail": "Opening chapters with the Lost Tribe",
+    "src": "https://www.theforce.net/books/reviews/r_ascension.asp"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Power struggle over the Galactic Alliance",
+    "src": "https://www.theforce.net/books/reviews/r_ascension.asp"
+   },
+   {
+    "n": "Korriban",
+    "detail": "Luke's party searches for the Sith",
+    "src": "https://www.theforce.net/books/reviews/r_ascension.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Political vacuum on Coruscant, Sith and Abeloth threats",
+  "src": "https://www.penguinrandomhouse.com/books/68770/ascension-star-wars-legends-fate-of-the-jedi-by-christie-golden/9780345519597",
+  "doubt": "\"Populace turning against\" the Jedi not stated by the pages"
+ },
+ {
+  "id": "apocalypse",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Main Jedi-Sith battle, Jedi Temple",
+    "src": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Apocalypse"
+   },
+   {
+    "n": "Ossus",
+    "detail": "Sith invade; students evacuated",
+    "src": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Apocalypse"
+   },
+   {
+    "n": "Hagamoor 3",
+    "detail": "Tahiri and Boba Fett confront an Abeloth avatar",
+    "src": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Apocalypse"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi fight Sith and Abeloth in the finale",
+  "src": "https://starwars.archivum.wiki/article/Fate_of_the_Jedi:_Apocalypse",
+  "doubt": ""
+ },
+ {
+  "id": "tpm-novelization",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Anakin's life as a slave, podracing",
+    "src": "https://www.theforce.net/books/reviews/r_tpm.asp"
+   },
+   {
+    "n": "Naboo",
+    "detail": "Trade Federation siege; Jedi go to protect the queen",
+    "src": "https://www.theforce.net/books/reviews/r_tpm.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Novel expands Anakin's Tatooine life, opening with a podrace",
+  "src": "https://reactormag.com/the-star-wars-episode-i-novelization-explains-all-the-things-the-movie-does-not/",
+  "doubt": "No opened page confirmed Coruscant scenes for the novel"
+ },
+ {
+  "id": "aotc-novelization",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Attempt on Padme, Senate crisis",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Episode_II_Attack_of_the_Clones_(novelization)"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "Shmi's life with the Larses and her abduction",
+    "src": "https://www.theforce.net/books/reviews/r_aotc.asp"
+   },
+   {
+    "n": "Naboo",
+    "detail": "Padme with her family; time with Anakin",
+    "src": "https://www.theforce.net/books/reviews/r_aotc.asp"
+   },
+   {
+    "n": "Geonosis",
+    "detail": "Arena battle and duel with Dooku",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars:_Episode_II_Attack_of_the_Clones_(novelization)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Adds Shmi's life and makes her loss more painful",
+  "src": "https://www.theforce.net/books/reviews/r_aotc.asp",
+  "doubt": "Pages do not describe the vengeance scene; Shmi's death is mid-story, not the ending"
+ },
+ {
+  "id": "rots-novelization",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Temple murders shown directly; Qui-Gon's spirit talks with Yoda; very well received",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Episode_III:_Revenge_of_the_Sith_(novel)",
+  "doubt": "Mentions late-book events (Temple massacre, Yoda and Qui-Gon); caller may treat as spoiler"
+ },
+ {
+  "id": "anh-novelization",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Tosche Station and Mos Eisley",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker"
+   },
+   {
+    "n": "Death Star",
+    "detail": "Station assault and final dogfight",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ghostwritten by Foster, published Nov 1976 before the film, differs in several ways",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_From_the_Adventures_of_Luke_Skywalker",
+  "doubt": "Yavin not named on the page"
+ },
+ {
+  "id": "fool-s-bargain",
+  "worlds": [
+   {
+    "n": "Kariek",
+    "detail": "501st assault to capture the Warlord",
+    "src": "https://www.penguinrandomhouse.com/books/195396/fools-bargain-star-wars-legends-novella-by-timothy-zahn/9780345470904/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Empire of the Hand sends 501st to aid Eickarie revolt",
+  "src": "https://www.penguinrandomhouse.com/books/195396/fools-bargain-star-wars-legends-novella-by-timothy-zahn/9780345470904/",
+  "doubt": ""
+ },
+ {
+  "id": "eaten-alive",
+  "worlds": [
+   {
+    "n": "D'vouran",
+    "detail": "Crash, vanishing people, living planet",
+    "src": "https://starwars.archivum.wiki/article/Galaxy_of_Fear:_Eaten_Alive"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Family stranded among friendly Enzeen as people vanish",
+  "src": "https://starwars.archivum.wiki/article/Galaxy_of_Fear:_Eaten_Alive",
+  "doubt": ""
+ }
+]

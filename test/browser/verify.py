@@ -55,7 +55,7 @@ def two_tabs():
 def map_edit():
     p=fresh();p.fill('#search','The Essential Atlas');p.locator('.title').first.click();p.locator('.row-tools button').first.click();p.fill('#f-syn','MINE');p.click('#editorSave')
     view(p,'map');p.locator('.map-panel .chip').first.click();p.locator('.map-panel .chip.on').nth(1).click()
-    r=p.locator('.map-panel .row').first;assert 'MINE' in r.inner_text(),r.inner_text();r.locator('.row-tools button').first.click();p.click('#editorSave');assert A.ls()['editions']['legends']['overrides']['essential-atlas']['syn']=='MINE'
+    r=p.locator('.map-panel .row[data-id=essential-atlas]');assert 'MINE' in r.inner_text(),r.inner_text();r.locator('.row-tools button').first.click();p.click('#editorSave');assert A.ls()['editions']['legends']['overrides']['essential-atlas']['syn']=='MINE'
 @t
 def ref_type():
     p=fresh();p.fill('#search','Imperial Handbook');p.locator('.title').first.click();p.locator('.row-tools button').first.click();p.fill('#f-n','x');p.click('#editorSave');assert p.locator('.row').count()==1,'row vanished';assert A.ls()['editions']['legends']['overrides']=={'imperial-handbook':{'n':'x'}}
@@ -137,6 +137,12 @@ def layer_search():
 def announced_era():
     p=fresh();ed(p,'canon');s=p.locator('.soon-row',has_text='Starfighter').first;assert s.count()==1 and 'DUE 28 MAY 2027' in s.inner_text().upper(),s.inner_text()
     assert s.locator('.cb').count()==0
+@t
+def story_worlds():
+    p=fresh();p.fill('#search','heir to the empire');p.locator('.row .title').first.click()
+    c=p.locator('.worldline .chip',has_text='Myrkr');assert c.count()==1;c.click();p.wait_for_timeout(200)
+    assert p.locator('.map-panel h3').first.inner_text().upper()=='MYRKR' and p.locator('.map-panel .row[data-id]',has_text='Heir to the Empire').count()>=1
+    assert p.get_attribute('.vtab[data-v=map]','aria-selected')=='true' and not A.errs,A.errs
 @t
 def map_crash():
     p=fresh();view(p,'map');p.click('.atlas-chip')

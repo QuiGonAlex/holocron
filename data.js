@@ -67,7 +67,7 @@ window.SWDATA = {
        "series": "Dawn of the Jedi",
        "k": "comic",
        "audio": "na",
-       "syn": "A year later the Rakatan Infinite Empire invades the Tython system, and the Je'daii — Daegen Lok now leading them — must take up the dark-side Forcesabers they feared in order to survive.",
+       "syn": "A year into the Rakatan invasion of the Tython system, the Je'daii join the Settled Worlds and take up dark-side Forcesabers to fight the Infinite Empire.",
        "sn": 3,
        "st": 3,
        "qid": "forcewar"
@@ -88,7 +88,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "lostribe",
-       "syn": "Hauling Lignan crystals for Naga Sadow, the Sith ship Omen crashes on remote Kesh; captain Yaru Korsin duels his vengeful half-brother Devore, casts him into the abyss, and faces a stranded crew.",
+       "syn": "Carrying Lignan crystals to a war zone, the Sith ship Omen is ambushed and crashes on an unknown world, where Captain Yaru Korsin must hold a sick and divided crew together.",
        "asrc": "https://www.goodreads.com/work/editions/6697592?per_page=100"
       },
       {
@@ -101,7 +101,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "lostribe",
-       "syn": "Adari Vaal, geologist branded heretic by the Neshtovar priesthood, flees to the crashed Omen and presents the Sith to the Keshiri as their Skyborn gods — handing Korsin’s castaways rule of Tahv.",
+       "syn": "On Kesh, geologist Adari Vaal is branded a heretic for denying the sacred account of how the land was made. Fleeing her town, she comes upon the survivors of a crashed Sith ship.",
        "asrc": "https://www.goodreads.com/work/editions/6826128?per_page=100"
       },
       {
@@ -134,7 +134,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "lostribe",
-       "syn": "After Ravilan’s Fifty-Seven taint Tetsubal’s water, Seelah Korsin poisons more Keshiri cities to damn all the Red Sith; Yaru orders their overnight purge, leaving a purely human Tribe.",
+       "syn": "Fifteen years after the crash, a sudden plague wipes out the Keshiri of Tetsubal and spreads, while Seelah Korsin's rivalry with the Red Sith leader Ravilan comes to a head.",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=John+Jackson+Miller&num_results=50&response_groups=product_desc,contributors,media,product_attrs"
       },
       {
@@ -147,7 +147,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "lostribe",
-       "syn": "Yaru Korsin dies fending off stepson Jariad’s coup, and daughter Nida succeeds him as Grand Lord.",
+       "syn": "Twenty-five years into Sith rule of Kesh, Grand Lord Yaru Korsin faces two secret enemies: Keshiri resistance leader Adari Vaal and his own wife Seelah, who still wants revenge.",
        "asrc": "https://www.goodreads.com/work/editions/12877560?per_page=100"
       },
       {
@@ -177,7 +177,7 @@ window.SWDATA = {
        "t": "Tales of the Jedi: The Saga of Nomi Sunrider",
        "k": "comic",
        "audio": "na",
-       "syn": "Bogga the Hutt wants Adegan crystals, and a travelling family with a Jedi Knight among them stands in his way.",
+       "syn": "Bogga the Hutt sends his gang after the Adegan crystals that Jedi apprentice Andur Sunrider is carrying to Master Thon, with his wife Nomi and their daughter Vima alongside.",
        "series": "Tales of the Jedi",
        "n": "Dark Horse, Tales of the Jedi #3–5 (1993), by Tom Veitch"
       },
@@ -538,7 +538,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "lostribe",
-       "syn": "Jelph Marrian reveals himself as a Jedi and rigs an explosion that kills Grand Lord Lillia Venn.",
+       "syn": "Ori Kitai finds a working starship on the farm of Jelph Marrian, an undercover Jedi who sheltered her. When word reaches the Grand Lord, Jelph must keep the Tribe from leaving Kesh.",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=John+Jackson+Miller&num_results=50&response_groups=product_desc,contributors,media,product_attrs"
       },
       {
@@ -592,7 +592,7 @@ window.SWDATA = {
        "series": "The Old Republic — comics",
        "k": "comic",
        "audio": "na",
-       "syn": "Two web-comic series tied to the MMO: the fragile treaty that paused the war between Republic and Sith Empire, and Sith apprentice Teneb Kel’s secret mission for the Emperor.",
+       "syn": "Two web comics tied to the MMO: the uneasy treaty between Republic and Sith Empire, and, during the earlier war, disgraced apprentice Teneb Kel's hunt for the Emperor's runaway apprentice.",
        "qid": "threatofpeace",
        "sn": 1,
        "st": 2
@@ -666,7 +666,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "lostribe",
-       "syn": "Archivist Varner Hilts learns the Tribe’s founders were slaves, not conquerors, and Kesh erupts into riots.",
+       "syn": "Aged archivist Varner Hilts is pressed by the Sisters of Seelah as Testament Day nears, and what he finds in the Lost Tribe's records threatens to upend everything on Kesh.",
        "asrc": "https://www.goodreads.com/work/editions/17044581?per_page=100"
       },
       {
@@ -692,7 +692,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "lostribe",
-       "syn": "Edell Vrai’s airships probe Alanciar, a Keshiri continent armed against Sith return; captive Quarra Thayn guides him, Korsin Bentado’s invasion turns renegade, and Grand Lord Hilts’s ruse wins the land.",
+       "syn": "Chief Engineer Edell Vrai leads three airships to Alanciar, a Keshiri continent long armed against the Sith. Forced down, he strikes a wary bargain with his captor, Quarra Thayn.",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=John+Jackson+Miller&num_results=50&response_groups=product_desc,contributors,media,product_attrs"
       },
       {
@@ -942,7 +942,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "jediapprentice",
-       "syn": "After an attempt on Yoda’s life, Obi-Wan and Qui-Gon trace the Temple intruder to Xanatos, who plots to blow the reactor core; Bruck Chun falls to his death and Xanatos slips away toward Telos.",
+       "syn": "Sabotage and a bomb meant for Yoda shake the Jedi Temple. Qui-Gon returns to investigate with Obi-Wan, who must win back the trust he lost by leaving the Order.",
        "asrc": "https://www.librarything.com/work/109314"
       },
       {
@@ -955,7 +955,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "jediapprentice",
-       "syn": "On Telos, Qui-Gon and Obi-Wan corner Xanatos, who leaps to his death in the acid pools rather than yield.",
+       "syn": "On Telos, Qui-Gon and Obi-Wan confront Xanatos, Qui-Gon's former apprentice, whose schemes are plundering the planet, including the land around its Sacred Pools.",
        "asrc": "https://www.librarything.com/work/49869"
       },
       {
@@ -1613,7 +1613,7 @@ window.SWDATA = {
        "t": "Episode I: Queen Amidala",
        "k": "comic",
        "audio": "na",
-       "syn": "Just before the podrace, Padmé wanders Mos Espa alone and runs into Jar Jar, who is fleeing slavers. She goes along to keep him from being caught.",
+       "syn": "Just before the podrace, a flying creature steals a part from Anakin's racer, and Padmé goes with Jar Jar on the chase, hoping to keep slavers from seizing him.",
        "series": "Episode I one-shots",
        "n": "Dark Horse (1999), by Mark Schultz, art by Galen Showman and P. Craig Russell"
       },
@@ -1904,7 +1904,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "jediquest",
-       "syn": "A diplomatic mission to clear Mawan’s crime lords proves an engineered trap; Yaddle is killed, Anakin shoulders the blame, and it takes Yoda, Obi-Wan and Anakin together to win the battle.",
+       "syn": "Troubled by a vision he cannot explain, Anakin goes with Obi-Wan and Yaddle to war-torn Mawan, where three crime lords loot the surface and civilians hide underground.",
        "asrc": "https://starwars.archivum.wiki/article/Jedi_Quest:_The_Shadow_Trap"
       },
       {
@@ -2120,7 +2120,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "bobafettseries",
-       "syn": "A Clawdite shapeshifter on Aargau tries to steal Jango Fett’s fortune before Boba turns the tables.",
+       "syn": "Aurra Sing brings young Boba Fett to the banking world Aargau to reach Jango's hidden fortune, which only Boba can unlock, and Boba plans to shake her off there.",
        "asrc": "https://books.disney.com/book/maze-of-deception-book-3/"
       },
       {
@@ -2133,7 +2133,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "bobafettseries",
-       "syn": "Paired with the bounty hunter Durge to hunt a child-torturing fugitive, Boba alone walks away alive.",
+       "syn": "Young Boba Fett seeks out Jabba the Hutt and is hired, alongside the hunter Durge, to catch Gilramos Libkath, a thief who tortured children on Tatooine.",
        "asrc": "https://starwars.archivum.wiki/article/Boba_Fett:_Hunted"
       },
       {
@@ -2178,7 +2178,7 @@ window.SWDATA = {
        "t": "The Clone Wars: Wild Space",
        "k": "novel",
        "audio": "orig",
-       "syn": "Acting on word of a Sith holocron, Bail and Obi-Wan crash on Zigoola and trek its dark side-poisoned wastes to a Sith temple, where Obi-Wan, wracked by illusions, destroys the relic.",
+       "syn": "Bail Organa learns of a Sith holocron on Zigoola and recruits Obi-Wan to retrieve it. Stranded there, they face a world whose dark side preys on Obi-Wan's mind.",
        "qid": "wildspace",
        "asrc": "https://www.penguinrandomhouse.com/books/114726/wild-space-star-wars-legends-the-clone-wars-by-karen-miller/"
       },
@@ -2299,7 +2299,7 @@ window.SWDATA = {
        "t": "Breakout Squad",
        "k": "novel",
        "audio": "none",
-       "syn": "Stranded in Wild Space after his Jedi Master vanishes, the young Chiss Padawan Nuru leads a squad of untested clone troopers on a secret mission to free his captured Master.",
+       "syn": "When a Republic task force is ambushed at Kynachi, the young Chiss Padawan Nuru is cut off from his Master and leads a handful of untested clone troopers in a prison break.",
        "series": "The Clone Wars: Secret Missions",
        "sn": 1,
        "st": 4,
@@ -2544,7 +2544,7 @@ window.SWDATA = {
        "t": "Clone Wars Gambit: Stealth",
        "k": "novel",
        "audio": "orig",
-       "syn": "Posing as returning laborers, the Jedi find General Lok Durd forcing scientist Bant’ena Fhernan — her family held hostage — to build the weapon, then flee her betrayal into a mining village.",
+       "syn": "After a costly clash with Grievous on Kothlis, Anakin and Obi-Wan go undercover on Lanteeb, where an enslaved scientist is making a bioweapon for General Lok Durd.",
        "series": "Clone Wars Gambit",
        "sn": 1,
        "st": 2,
@@ -2557,7 +2557,7 @@ window.SWDATA = {
        "t": "Clone Wars Gambit: Siege",
        "k": "novel",
        "audio": "orig",
-       "syn": "The sequel to Stealth: Anakin and Obi-Wan are still trying to stop a Separatist scientist from completing a devastating bioweapon, in the close of the two-part story.",
+       "syn": "Stranded on Separatist-held Lanteeb and hunted by General Lok Durd's droid army, Obi-Wan and Anakin take refuge in a remote village that is soon surrounded.",
        "series": "Clone Wars Gambit",
        "sn": 2,
        "st": 2,
@@ -2864,7 +2864,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "bobafettseries",
-       "syn": "Sent to kill Wat Tambor, Boba is wounded by Grievous and feigns death using paralyzing fungus.",
+       "syn": "Jabba the Hutt sends Boba Fett into the thick of the Clone Wars, where his newest bounty hunter has to prove himself and runs into General Grievous.",
        "asrc": "https://www.penguinrandomhouse.com/books/809294/star-wars-boba-fett-new-threat-by-elizabeth-hand/"
       },
       {
@@ -2928,7 +2928,7 @@ window.SWDATA = {
        "st": 5,
        "k": "novel",
        "audio": "none",
-       "syn": "Skirata's plan to spirit his clan away from the Grand Army comes due at the worst possible moment — the firing of Order 66. Escape to Mandalore is bought at a cost.",
+       "syn": "Skirata means to get his clan out of the Grand Army and home to Mandalore, but the war's last days and Palpatine's Order 66 throw every plan into danger.",
        "qid": "rcorder66",
        "asrc": "https://www.penguinrandomhouse.com/books/180089/order-66-star-wars-legends-republic-commando-by-karen-traviss/"
       },
@@ -3415,7 +3415,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "lastofthejedi",
-       "syn": "Ferus finds an Imperial bomb rigged to level the Jedi Temple and is captured after disabling it.",
+       "syn": "Ferus Olin and Trever Flume return to Coruscant to free Jedi said to be held in the desecrated Temple, and seek allies in the city's underlevels.",
        "asrc": "https://www.penguinrandomhouse.com/books/809316/star-wars-the-last-of-the-jedi-underworld-by-jude-watson"
       },
       {
@@ -3428,7 +3428,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "lastofthejedi",
-       "syn": "Escaped from Dontamo Prison, Ferus hunts Malorum on Naboo — the Inquisitor has read Padmé’s secret in her grandmother’s reaction — and sends him into the abyss where Qui-Gon fell.",
+       "syn": "Ferus Olin escapes Dontamo Prison on the day set for his execution and races to Naboo, where Inquisitor Malorum is digging for a secret about Padmé Amidala's child.",
        "asrc": "https://www.penguinrandomhouse.com/books/809317/star-wars-the-last-of-the-jedi-death-on-naboo-by-jude-watson/"
       },
       {
@@ -3454,7 +3454,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "lastofthejedi",
-       "syn": "Playing Palpatine’s double agent, Ferus watches Bog Divinian seize Samaria by no-confidence vote as Vader kills ousted leader Larker — and an ambush at Rosha convinces Trever that Ferus betrayed him.",
+       "syn": "Ferus Olin serves as Palpatine's double agent on Samaria while friends at a hidden asteroid base weigh an approach from a resistance operative called Flame.",
        "asrc": "https://www.penguinrandomhouse.com/books/809319/star-wars-the-last-of-the-jedi-return-of-the-dark-side-by-jude-watson/"
       },
       {
@@ -3480,7 +3480,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "lastofthejedi",
-       "syn": "Ferus infiltrates the lab erasing Vader’s memories of Padmé, choosing to save Lune over his own revenge.",
+       "syn": "Bent on revenge, Ferus Olin plants an informant in a Coruscant hospital to watch Vader, who has hired Jenna Zan Arbor to erase memories, and Lune becomes her test subject.",
        "asrc": "https://www.penguinrandomhouse.com/books/809321/star-wars-the-last-of-the-jedi-against-the-empire-by-jude-watson/"
       },
       {
@@ -3506,7 +3506,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "lastofthejedi",
-       "syn": "The asteroid refuge falls — Solace, Ry-Gaul, Garen Muln and Oryon die — and Ferus confronts Vader in the Jedi Temple, surviving to take Obi-Wan’s final charge: secretly watching over Leia on Alderaan.",
+       "syn": "Ferus Olin learns that Darth Vader is his old rival Anakin Skywalker and vows to kill him, while Clive and Astri uncover the truth about their ally Flame.",
        "asrc": "https://www.penguinrandomhouse.com/books/809323/star-wars-the-last-of-the-jedi-reckoning-by-jude-watson/"
       },
       {
@@ -3633,7 +3633,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "landoadv",
-       "syn": "Invited to a sabacc tournament on Oseon, Lando is assaulted mid-game, put on trial for carrying a weapon, and offered a smuggling run as his only alternative to execution — while the sorcerer of Tund circles.",
+       "syn": "Invited to a sabacc game in the Oseon, Lando kills attackers and faces death for using a weapon. His way out: catch a drug-addicted millionaire amid the Flamewinds.",
        "asrc": "https://openlibrary.org/works/OL546236W/editions.json?limit=100"
       },
       {
@@ -3773,15 +3773,6 @@ window.SWDATA = {
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Joe%20Schreiber&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
       {
-       "id": "tales-from-the-empire",
-       "y": "1 BBY",
-       "t": "Tales from the Empire",
-       "k": "novel",
-       "audio": "none",
-       "syn": "Ten short stories from West End Games' Adventure Journal, collected by Peter Schweighofer — Imperial-era lives from both sides of the war.",
-       "asrc": "https://www.goodreads.com/work/editions/214981?per_page=100"
-      },
-      {
        "id": "star-wars-galactic-battlegrounds",
        "y": "39 BBY–4 ABY",
        "t": "Star Wars: Galactic Battlegrounds",
@@ -3796,7 +3787,7 @@ window.SWDATA = {
        "t": "Jedi Dawn",
        "k": "novel",
        "audio": "none",
-       "syn": "Havet Storm inherits his murdered grandfather's lightsaber, runs from the agents who took it, and on Toprawa infiltrates the Imperial research station to transmit the Death Star plans.",
+       "syn": "Teenage orphan Havet Storm finds his Jedi grandfather's lightsaber hidden in a droid, travels from Korphir to militarized Toprawa and is drawn into a plot to steal the Death Star plans.",
        "series": "The Lost Jedi",
        "sn": 1,
        "n": "Solo gamebook (Boxtree, 1993, UK only) — the year follows the only stated value, though the Battle of Toprawa it depicts is itself dated 0 BBY; unrelated to Rebel Dawn or Dawn of the Jedi",
@@ -4087,24 +4078,12 @@ window.SWDATA = {
        "n": "Dark Horse, Empire #13 (2003)"
       },
       {
-       "id": "empire-the-savage-heart",
-       "y": "1 BBY–0 ABY",
-       "t": "Empire: The Savage Heart",
-       "k": "comic",
-       "audio": "na",
-       "syn": "Darth Vader crash-lands on Vaal, where he must face a pack of hunting beasts and make his way to an Imperial communications outpost and its crew.",
-       "series": "Empire",
-       "sn": 7,
-       "st": 19,
-       "n": "Dark Horse, Empire #14 (2003). No source dates this arc; the span is the series’ own"
-      },
-      {
        "id": "empire-to-the-last-man",
        "y": "1 BBY–0 ABY",
        "t": "Empire: To the Last Man",
        "k": "comic",
        "audio": "na",
-       "syn": "A young Imperial lieutenant leading a small company of stormtroopers comes under attack from thousands of angry aliens.",
+       "syn": "On the jungle world Maridun, an Imperial company finds a mining outpost destroyed, and young Lieutenant Janek Sunber faces wave after wave of Amani attackers.",
        "series": "Empire",
        "sn": 8,
        "st": 19,
@@ -4116,7 +4095,7 @@ window.SWDATA = {
        "t": "Death Star",
        "k": "novel",
        "audio": "none",
-       "syn": "An ensemble of officers, gunners, doctors, and prisoners aboard the first Death Star live ordinary lives in the shadow of a planet-killer — right up until the order to fire on Alderaan.",
+       "syn": "An ensemble of officers, gunners, doctors, and prisoners aboard the first Death Star live ordinary lives in the shadow of a planet-killer, from its building to the Battle of Yavin.",
        "qid": "deathstar",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Michael%20Reaves&response_groups=product_desc,product_attrs,contributors,media&num_results=50&products_sort_by=-ReleaseDate"
       },
@@ -4529,6 +4508,15 @@ window.SWDATA = {
        "n": "Scholastic (2020), by Amy Ignatow and Jarrett J. Krosoczka",
        "lay": "other",
        "form": "Comedy"
+      },
+      {
+       "id": "tales-from-the-empire",
+       "y": "11 BBY–11 ABY",
+       "t": "Tales from the Empire",
+       "k": "novel",
+       "audio": "none",
+       "syn": "Ten stories from the Star Wars Adventure Journal, edited by Peter Schweighofer, ranging from before the Battle of Yavin to years into the New Republic era.",
+       "asrc": "https://www.goodreads.com/work/editions/214981?per_page=100"
       }
      ]
     },
@@ -4543,7 +4531,7 @@ window.SWDATA = {
        "k": "film",
        "audio": "na",
        "qid": "anh",
-       "syn": "A farm boy, a smuggler, a princess, and two droids collide aboard the Death Star and light the spark of galactic rebellion. The film that started it all.",
+       "syn": "Stolen plans hidden in R2-D2 draw farm boy Luke, old Obi-Wan and smuggler Han into a mission to save Princess Leia from the Empire and its planet-killing Death Star.",
        "shared": "film-ep4"
       },
       {
@@ -4846,7 +4834,7 @@ window.SWDATA = {
        "t": "Vader’s Quest",
        "k": "comic",
        "audio": "na",
-       "syn": "Torturing a captured Rebel yields Vader a name — Skywalker — and a trap on Jazbina, where jealous pilot Jal Te Gniev dies flying Luke's X-wing into the Dark Lord's cruiser.",
+       "syn": "After the Death Star's loss, Vader tortures a captured Rebel pilot and learns the name Skywalker, while resentful pilot Jal Te Gniev leaks word that Luke will be on Jazbina.",
        "qid": "vadersquest"
       },
       {
@@ -4964,6 +4952,18 @@ window.SWDATA = {
        "syn": "An anthology series exploring the era around A New Hope from many angles — including stories told from inside the Empire. It humanizes troopers, officers, and rebels alike.",
        "n": "Dark Horse series, #1–40 (2002–06); each arc has its own row",
        "qid": "empirecomic"
+      },
+      {
+       "id": "empire-the-savage-heart",
+       "y": "0 ABY",
+       "t": "Empire: The Savage Heart",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Darth Vader crash-lands on Vaal, where he must face a pack of hunting beasts and make his way to an Imperial communications outpost and its crew.",
+       "series": "Empire",
+       "sn": 7,
+       "st": 19,
+       "n": "Dark Horse, Empire #14 (2003). Directly after the Battle of Yavin"
       },
       {
        "id": "empire-sacrifice",
@@ -5208,7 +5208,7 @@ window.SWDATA = {
        "t": "The Keeper’s World / The Kingdom of Ice",
        "k": "comic",
        "audio": "na",
-       "syn": "After A New Hope, Artoo and Threepio quarrel and the party drops out of hyperspace into an Imperial fleet; later the rebels search a frozen world.",
+       "syn": "After Yavin, a faulty ship throws Luke, Leia and the droids off course into an Imperial fleet. Later, on icy Akuria II, TIE fighters ambush them and Akurians appear.",
        "n": "Marvel serial in Pizzazz magazine (1977–79), by Roy Thomas and Archie Goodwin"
       },
       {
@@ -5646,7 +5646,7 @@ window.SWDATA = {
        "k": "film",
        "audio": "na",
        "qid": "esb",
-       "syn": "The Rebellion reels, Luke seeks out a strange old master in a swamp, and a frozen confession on Cloud City rewrites everyone's understanding of the Skywalkers.",
+       "syn": "While Luke Skywalker trains with a reluctant Yoda on Dagobah, Han and Leia face Vader's trap on Cloud City, and Luke must decide whether to leave his lessons to help them.",
        "shared": "film-ep5"
       },
       {
@@ -5707,7 +5707,7 @@ window.SWDATA = {
        "t": "The Bounty Hunters: Scoundrel's Wages",
        "k": "comic",
        "audio": "na",
-       "syn": "On a mission for the Rebellion, Lando Calrissian crosses the Hutt Quaffag and finds bounty hunters, Bossk and Dengar among them, after him on Xokhal.",
+       "syn": "On a mission for the Rebellion, Lando Calrissian falls foul of Quaffug the Hutt, who turns bounty hunters including Bossk and Dengar loose on him on Xokhal.",
        "n": "Dark Horse one-shot (1999), by Mark Schultz"
       },
       {
@@ -5794,7 +5794,7 @@ window.SWDATA = {
        "t": "Wicket Finds a Way",
        "k": "novel",
        "audio": "unverified",
-       "syn": "Judged too young to be Logray’s apprentice, Wicket slips into the snowy forest with his bordok Baga to find the plant needed to cure the sick Latara.",
+       "syn": "Turned down as Logray's apprentice for being too impetuous, Wicket rides his bordok Baga into the snowy night forest to find the plant needed to heal his sick friend Latara.",
        "n": "Children’s storybook, by Melinda Luke"
       },
       {
@@ -6165,7 +6165,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "abridged",
        "qid": "bhw",
-       "syn": "Fett betrays Bossk after their joint hunt, stealing his ship to replace the abandoned Slave I.",
+       "syn": "Out of the Sarlacc, Boba Fett tricks Bossk with a fake bomb and takes his ship so rumors of Fett's death last, while Kuat of Kuat battles rivals for his shipyards.",
        "asrc": "https://www.penguinrandomhouse.com/books/87312/slave-ship-star-wars-legends-the-bounty-hunter-wars-by-kw-jeter/"
       },
       {
@@ -6178,7 +6178,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "abridged",
        "qid": "bhw",
-       "syn": "Neelah proves to be a daughter of Kuat’s elite, Kuat of Kuat’s fabricated evidence framing Xizor for the Lars murders surfaces, and Fett brings the trilogy to its reckoning.",
+       "syn": "Boba Fett holds evidence tying Prince Xizor to the killing of Luke's aunt and uncle, and works through Xizor's enemies with the amnesiac Neelah, who may be a key or a trap.",
        "asrc": "https://api.audible.com/1.0/catalog/products?title=Hard+Merchandise&num_results=20&response_groups=product_desc,contributors,media,product_attrs"
       },
       {
@@ -7204,7 +7204,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "jediprince",
-       "syn": "A three-eyed pretender claims the Empire, and needs a relic to prove it: Trioculus, styling himself Palpatine’s son, seizes Vader’s glove to fulfill Kadann’s prophecy as Luke finds the Lost City of the Jedi.",
+       "syn": "Trioculus, claiming to be Palpatine's son, hunts for Darth Vader's glove to prove his right to rule, while Luke and Admiral Ackbar follow the trail to Mon Calamari.",
        "asrc": "https://www.goodreads.com/work/editions/1135653?per_page=100"
       },
       {
@@ -7243,7 +7243,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "jediprince",
-       "syn": "A rescue mission to plundered Duro uncovers Triclops, Emperor Palpatine’s hidden true son.",
+       "syn": "A Duro native brings word to the Rebels on Dagobah that stormtroopers are looting his world's artifacts, while a prophecy says the Empire's next leader is waiting on Duro.",
        "asrc": "https://www.goodreads.com/work/editions/1177868?per_page=100"
       },
       {
@@ -7269,7 +7269,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "jediprince",
-       "syn": "Kadann, Supreme Prophet of the Dark Side, works to make his own prophecies come true, and uses false word from Triclops to lure Ken into giving away the Lost City.",
+       "syn": "Kadann, Supreme Prophet of the Dark Side, works to make his prophecies come true, while a tooth implant turns the sleepwalking Triclops into an unwitting leak of Rebel secrets.",
        "asrc": "https://www.goodreads.com/work/editions/186435?per_page=100"
       },
       {
@@ -7600,7 +7600,7 @@ window.SWDATA = {
        "t": "Boba Fett: Death, Lies & Treachery",
        "k": "comic",
        "audio": "na",
-       "syn": "Jabba the Hutt hires Boba Fett to capture an intergalactic magician who is said to hold the key to Jabba’s future.",
+       "syn": "Three jobs for the lovesick Gorga the Hutt: Boba Fett must bring in a space pirate with a stage magician's help, win back a kidnapped bride, and take a contract on his client's father-in-law.",
        "n": "Three Dark Horse one-shots (1995–97), by John Wagner and Cam Kennedy; collected 1998"
       },
       {
@@ -7734,7 +7734,7 @@ window.SWDATA = {
        "t": "Hard Currency",
        "k": "comic",
        "audio": "na",
-       "syn": "Kir Kanos, working as the bounty hunter Kenix Kil, goes after Massimo, who betrayed New Republic officer Mirith Sinn, although there is no bounty to collect.",
+       "syn": "Short of money, Kir Kanos, working as the bounty hunter Kenix Kil, takes a job targeting Massimo, a former New Republic soldier he had believed dead on the planet Xo.",
        "n": "Strip in Dark Horse Extra #21–24 (2000), by Randy Stradley"
       },
       {
@@ -8014,7 +8014,7 @@ window.SWDATA = {
        "t": "Scourge",
        "k": "novel",
        "audio": "none",
-       "syn": "A mild Jedi archivist follows a spice trail into Hutt country and finds Sith poison at the end of it.",
+       "syn": "Jedi archivist Mander Zuma looks into his former apprentice's death, a trail that leads to Hutt Space, the Tempest spice and a tangle of smugglers and crime lords.",
        "qid": "scourge",
        "asrc": "https://www.penguinrandomhouse.com/books/7866/scourge-star-wars-legends-by-jeff-grubb/"
       },
@@ -8101,7 +8101,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "juniorjedi",
-       "syn": "In Vader’s abandoned fortress on Vjun, Anakin discovers a boyhood hologram of his uncle Luke.",
+       "syn": "Following a rumor that Vader hid Obi-Wan Kenobi's lightsaber in his abandoned fortress on Vjun, Anakin, Tahiri and their companions go to search it.",
        "asrc": "https://www.goodreads.com/work/editions/379697?per_page=100"
       },
       {
@@ -8114,7 +8114,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "juniorjedi",
-       "syn": "Uldir steals Obi-Wan’s lightsaber and a holocron, seeking real training from the fraudulent Mage Orloc on Exis Station — until Anakin, Tahiri and Ikrit expose the mage’s staged powers.",
+       "syn": "Frustrated with the Force, Uldir takes Obi-Wan's lightsaber and a Holocron to Exis Station, seeking training from the Mage Orloc. Anakin and Tahiri follow him.",
        "asrc": "https://www.goodreads.com/work/editions/1558754?per_page=100"
       },
       {
@@ -8215,7 +8215,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "youngjediknights",
-       "syn": "Jacen and Jaina comb Alderaan’s wreckage for a birthday gift for Leia — trailed by Boba Fett.",
+       "syn": "Jacen and Jaina comb Alderaan's wreckage for a birthday gift for Leia, while a bounty hunter in Boba Fett's armor closes in on them.",
        "asrc": "https://www.goodreads.com/work/editions/379675?per_page=100"
       },
       {
@@ -8228,7 +8228,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "youngjediknights",
-       "syn": "Hunting Raynar’s kidnapped father, Jacen and Jaina find their friend Raaba alive — serving the Diversity Alliance.",
+       "syn": "Jacen, Jaina and friends search the empty world Kuar for Raynar's missing father, Bornan Thul, and are attacked by combat arachnids and assassin droids.",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Rebecca+Moesta&num_results=50&response_groups=product_desc,contributors,media,product_attrs"
       },
       {
@@ -8267,7 +8267,7 @@ window.SWDATA = {
        "k": "novel",
        "audio": "none",
        "qid": "youngjediknights",
-       "syn": "The young Jedi rescue Bornan Thul, but a raid on the Emperor’s plague warehouse exposes him to a fatal virus.",
+       "syn": "Jacen, Jaina and their friends follow Zekk's tracking beacon to Bornan Thul's ship, while others also want the location of the Emperor's hidden plague storehouse.",
        "asrc": "https://api.audible.com/1.0/catalog/products?author=Rebecca+Moesta&num_results=50&response_groups=product_desc,contributors,media,product_attrs"
       },
       {
@@ -9117,7 +9117,7 @@ window.SWDATA = {
        "t": "Legacy: Into the Core",
        "k": "comic",
        "audio": "na",
-       "syn": "Darth Wyyrlok sees Darth Krayt weakening from Yuuzhan Vong bioforms and braves the Deep Core, seeking a cure at the birthplace of the ancient Sith Lord Andeddu.",
+       "syn": "Darth Wyyrlok braves the Deep Core for Andeddu's fortress on Prakith, seeking the secret of surviving death as Darth Krayt's body fails him.",
        "series": "Legacy — Cade Skywalker",
        "sn": 12,
        "st": 23,
@@ -9366,7 +9366,7 @@ window.SWDATA = {
        "k": "ref",
        "audio": "na",
        "qid": "essentialguides",
-       "syn": "A hundred devices of war and engineering, thermal detonators to cloaking tech, cataloged by maker."
+       "syn": "About a hundred items, from blasters and thermal detonators to cloaking devices and medical gear, grouped by type, with a guide to the major manufacturers."
       },
       {
        "id": "the-essential-guide-to-alien-species",
@@ -9439,7 +9439,7 @@ window.SWDATA = {
        "t": "Edge of the Empire / Age of Rebellion / Force and Destiny",
        "k": "ref",
        "audio": "na",
-       "syn": "Fantasy Flight's three interlocking lines, each built around a different kind of protagonist. Age of Rebellion and Force and Destiny are canon throughout; Edge of the Empire crosses the 2014 reset.",
+       "syn": "Fantasy Flight's three interlocking lines: Edge of the Empire for fringe scoundrels, Age of Rebellion for Rebel fighters, Force and Destiny for Force users under the Empire.",
        "series": "Roleplaying games",
        "qid": "ffgrpg",
        "shared": "ffg-rpg"
@@ -9450,7 +9450,7 @@ window.SWDATA = {
        "t": "Uncollected short fiction",
        "k": "novel",
        "audio": "na",
-       "syn": "Short stories scattered across Star Wars Insider, Gamer, and ebooks — from Luceno’s “Restraint” onward.",
+       "syn": "Short Star Wars stories from Star Wars Insider, Gamer and ebook releases, published over many years and not gathered into a single collection.",
        "qid": "insidershorts",
        "n": "Placeholder for short stories published in Star Wars Insider and similar magazines and never collected. Not a volume with an edition history, so the audiobook question does not apply to it — filed na rather than none, because no catalogue could ever confirm or refute an absence here."
       },
@@ -9865,7 +9865,7 @@ window.SWDATA = {
        "t": "The High Republic: Tales of Light and Life",
        "k": "novel",
        "audio": "orig",
-       "syn": "Ten short stories reach across the era, from a student's night on Reena to the Jedi's darkest year behind the Stormwall. The anthology that bridges the phases.",
+       "syn": "Nine short stories, ten in one bookseller's edition, reach across the era from the early Jedi to their darkest year behind the Stormwall. The anthology that bridges the phases.",
        "series": "The High Republic — Phase III",
        "asrc": "https://thunder.api.overdrive.com/v2/libraries/lapl/media?query=Tales%20of%20Light%20and%20Life&format=audiobook-overdrive,audiobook-mp3&perPage=12"
       },
@@ -10155,7 +10155,7 @@ window.SWDATA = {
        "t": "Mace Windu",
        "k": "comic",
        "audio": "na",
-       "syn": "Years before the Council, Mace Windu escapes an ocean prison on Devshi and tracks a pirate whose fuel formula the Hutts and the Republic both want. Bernardin's Marvel miniseries.",
+       "syn": "Before joining the Council, Mace Windu breaks out of an underwater prison on Devshi, then heads to Ro Mira to find Azita Cruuz, who is offering a dangerous fuel formula.",
        "n": "Marvel miniseries (2024) — distinct from the 2017 Jedi of the Republic series"
       },
       {
@@ -10211,7 +10211,7 @@ window.SWDATA = {
        "t": "Episode I — The Phantom Menace",
        "k": "film",
        "audio": "na",
-       "syn": "Two Jedi uncover a trade blockade of Naboo, a gifted boy on Tatooine, and the return of the Sith. The opening movement of the prequel saga.",
+       "syn": "Sent to negotiate over a trade blockade of Naboo, two Jedi come to the young queen's aid, meet a gifted slave boy on Tatooine and learn that the Sith have returned.",
        "shared": "film-ep1",
        "qid": "tpm"
       },
@@ -10423,7 +10423,7 @@ window.SWDATA = {
        "t": "Jar Jar",
        "k": "comic",
        "audio": "na",
-       "syn": "Facing what Palpatine's emergency powers have set loose, Jar Jar Binks is taken by Jedi Kelleran Beq to Urubai, a mining world where laborers are worked to exhaustion.",
+       "syn": "Summoned by Jedi Kelleran Beq to the mining world Urubai, Jar Jar Binks confronts what Palpatine's emergency powers, which he voted for, have set loose.",
        "n": "Marvel one-shot (2026) by Marc Guggenheim and Ahmed Best, art by Kieran McKeown and Laura Braga; released 11 Feb 2026"
       },
       {
@@ -10823,7 +10823,7 @@ window.SWDATA = {
        "t": "Master of Evil",
        "k": "novel",
        "audio": "orig",
-       "syn": "Newly made Darth Vader, watched by the Emperor, hunts for a way to conquer death, a quest that pulls him toward a dark ritual on Mustafar and a Force-wielding shaman on Diso.",
+       "syn": "Newly made Darth Vader chases the power to conquer death, and the Emperor, strangely supportive, sends him to the Diso system after a shaman said to raise the dead.",
        "n": "Adult novel by Adam Christopher (November 2025)",
        "asrc": "https://www.audible.com/pd/Star-Wars-Master-of-Evil-Audiobook/B0F8VZTJVZ"
       },
@@ -11078,7 +11078,7 @@ window.SWDATA = {
        "t": "Star Wars Jedi: Battle Scars",
        "k": "novel",
        "audio": "orig",
-       "syn": "An Imperial deserter buys the Mantis crew’s help with intelligence on a weapon against the Empire — and the chase drags Cal, Cere, Merrin, Greez, and BD-1 across the Fifth Brother’s path.",
+       "syn": "An Imperial deserter buys the Mantis crew’s help with word of a powerful Imperial technology, and the chase drags Cal, Cere, Merrin, Greez, and BD-1 across the Fifth Brother’s path.",
        "series": "Star Wars Jedi",
        "qid": "battlescars",
        "sn": 2,
@@ -11536,7 +11536,7 @@ window.SWDATA = {
        "t": "Han Solo and Chewbacca",
        "k": "comic",
        "audio": "na",
-       "syn": "Han Solo and Chewbacca work as a pair through a run of separate adventures that begin a few years before A New Hope.",
+       "syn": "A few years before A New Hope, Han Solo and Chewbacca take a theft job from Jabba the Hutt, with Greedo joining them and a new bounty hunter on their trail.",
        "n": "Marvel series (2022–23), ten issues, by Marc Guggenheim"
       },
       {
@@ -11649,15 +11649,6 @@ window.SWDATA = {
        "audio": "na",
        "syn": "In his last days on Tatooine, old Ben Kenobi writes in leather journals, recalling his life from a perilous childhood adventure on Coruscant through the Clone Wars and beyond.",
        "n": "Marvel miniseries (2022), five issues, by Christopher Cantwell. Filed on the frame (1 BBY, weeks before A New Hope); the rest is recollection from his childhood onward"
-      },
-      {
-       "id": "c-target-vader",
-       "y": "1 BBY",
-       "t": "Target Vader",
-       "k": "comic",
-       "audio": "na",
-       "syn": "Fallen Imperial officer Beilert Valance leads a band of bounty hunters against Darth Vader, who is himself hunting a criminal syndicate that operates beyond the Empire's rule.",
-       "n": "Marvel miniseries (2019), six issues, by Robbie Thompson; art attributed to Marc Laming"
       },
       {
        "id": "c-the-mighty-chewbacca-in-the-forest-of-fe",
@@ -11839,7 +11830,7 @@ window.SWDATA = {
        "t": "Rebel Jail",
        "k": "comic",
        "audio": "na",
-       "syn": "Leia and Sana Starros deliver Doctor Aphra to the Alliance's secret Sunspot Prison, where a rebel spy breaks in to execute the inmates.",
+       "syn": "Leia and Sana Starros deliver Doctor Aphra to the Alliance's secret Sunspot Prison, where an intruder takes over and puts Leia's principles to the test.",
        "series": "Star Wars (2015)",
        "sn": 4,
        "st": 14,
@@ -12044,7 +12035,7 @@ window.SWDATA = {
        "t": "Mutiny at Mon Cala",
        "k": "comic",
        "audio": "na",
-       "syn": "Leia needs Mon Cala's shipyards to build a real fleet, which means getting a king off a prison moon and a world back into the war.",
+       "syn": "Leia wants the Mon Calamari fleet, but the Empire holds King Lee-Char. Winning Mon Cala over means reaching him in an Imperial prison on Strokill Prime.",
        "series": "Star Wars (2015)",
        "sn": 10,
        "st": 14,
@@ -12306,6 +12297,15 @@ window.SWDATA = {
        "form": "Photo comic"
       },
       {
+       "id": "c-target-vader",
+       "y": "1 BBY–3 ABY",
+       "t": "Target Vader",
+       "k": "comic",
+       "audio": "na",
+       "syn": "Fallen Imperial officer Beilert Valance leads a band of bounty hunters against Darth Vader, who is himself hunting a criminal syndicate that operates beyond the Empire's rule.",
+       "n": "Marvel miniseries (2019), six issues, by Robbie Thompson; art attributed to Marc Laming. Sources disagree on the year: youtini 1 BBY, Wikipedia before 3 ABY"
+      },
+      {
        "id": "c-rotj",
        "y": "4 ABY",
        "t": "Episode VI — Return of the Jedi",
@@ -12349,7 +12349,7 @@ window.SWDATA = {
        "t": "Tales from the Rancor Pit",
        "k": "comic",
        "audio": "na",
-       "syn": "A prisoner dangling over Jabba's rancor pit tries to buy his life with scary stories: clanking ghost droids, a monster in the wampa caves of Hoth, and a bounty hunter who stalks the supernatural.",
+       "syn": "A prisoner dangling over Jabba's rancor pit tries to buy his life with scary stories: clanking ghost droids, a monster in the wampa caves of Hoth, and a monster hunter on the trail of the supernatural.",
        "n": "Dark Horse original graphic novel (Cavan Scott), one-shot; three tales inside a Jabba's Palace frame, which is set while Han is frozen in carbonite. Year: youtini 4 ABY, jedi-bibliothek 3 ABY; set while Han is in carbonite"
       },
       {
@@ -13420,7 +13420,7 @@ window.SWDATA = {
        "t": "Hyperspace Stories: Codebreaker",
        "k": "comic",
        "audio": "na",
-       "syn": "Poe Dameron and BB-8 hunt a rumoured First Order code-breaking device, find it is a captive Munn girl, and flee with her from an infamous TIE pilot.",
+       "syn": "Poe Dameron and BB-8 hunt a rumoured First Order code-breaking device, find it is a captive Muun girl, and flee with her from an infamous TIE pilot.",
        "n": "Dark Horse miniseries (2025), four issues, by Ethan Sacks and Marc Yarza"
       },
       {

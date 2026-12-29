@@ -49,7 +49,7 @@ rolls back with everything else and would certify the rolled-back state.
 
 - `git log` tops out at an old commit, or there is no `.git` at all
 - `scripts/verify.js` is missing (`MODULE_NOT_FOUND`)
-- fewer than 621 places, an atlas other than 6,168, fewer than 1175 entries,
+- fewer than 819 places, an atlas other than 5,970, fewer than 1175 entries,
   fewer than 280 sourcebooks
 
 Git does not help: the reflog rolls back with the tree and `git fsck
@@ -58,13 +58,13 @@ upload must be backed up, not re-derived.
 
 ## What is backed up, and what it is for
 
-Counts are of the current archive (2026-12-28), as on GitHub. The snapshot is
+Counts are of the current archive (2026-12-29), as on GitHub. The snapshot is
 older and holds less: a catalogue of 691 (454 + 237), a shelf of 230, and 20
 paths with 195 stops.
 
 | Project doc | What it is |
 |---|---|
-| `claude/backup/planets-noatlas.js` | The gazetteer with the atlas stripped: 621 places, 98 aliases, 7 hyperlanes. **Rebuild the atlas after restoring it** (below). |
+| `claude/backup/planets-noatlas.js` | The gazetteer with the atlas stripped: 819 places, 98 aliases, 7 hyperlanes. **Rebuild the atlas after restoring it** (below). |
 | `claude/backup/data.js` | The catalogue: 1175 entries (781 Legends, 394 Canon) with synopses and audio flags. |
 | `claude/backup/quizzes.js` | 354 trial banks, 3,540 questions. |
 | `claude/backup/sources.js` | 280 sourcebooks across 12 lines. |
@@ -94,7 +94,7 @@ output: `npm run build`.
 2. `cp planets-noatlas.js planets.js`, put `systems.json` at
    `data/gazetteer-pdf/systems.json` and the transcription at
    `data/map-transcription.json`, then `node scripts/atlas-rebuild.js --write`.
-   Without this the map paints 621 worlds instead of 6,789 and looks fine doing it.
+   Without this the map paints 819 worlds instead of 6,789 and looks fine doing it.
 3. `node scripts/mirror-bundle.js unpack <script-bundle.txt>` rebuilds every
    script, test and doc. `python3 scripts/make-icons.py` rebuilds the icons.
 4. `npm run build && npm test && node scripts/verify.js && node scripts/linkcheck.js`.

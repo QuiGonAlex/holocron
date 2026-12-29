@@ -1,0 +1,380 @@
+[
+ {
+  "id": "underworld",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Jedi Temple infiltration and underlevels",
+    "src": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_underworld"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Ferus Olin and Trever Flume return to Coruscant to free Jedi said to be held in the desecrated Temple, and seek allies in the city's underlevels.",
+  "why": "Synopsis reveals the closing events (bomb disarmed, Ferus captured).",
+  "src": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_underworld",
+  "doubt": ""
+ },
+ {
+  "id": "death-on-naboo",
+  "worlds": [
+   {
+    "n": "Naboo",
+    "detail": "Ferus hunts Malorum",
+    "src": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_death_on_naboo"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Solace's underground base is attacked",
+    "src": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_death_on_naboo"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Ferus Olin escapes Dontamo Prison on the day set for his execution and races to Naboo, where Inquisitor Malorum is digging for a secret about Padmé Amidala's child.",
+  "why": "Synopsis gives Malorum's death; page says he kills Ryoo Thule, not that he read the secret from her reaction.",
+  "src": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_death_on_naboo",
+  "doubt": "Coruscant rests on the page's summary of the attack on Solace's base."
+ },
+ {
+  "id": "return-of-the-dark-side",
+  "worlds": [
+   {
+    "n": "Samaria",
+    "detail": "Ferus's posting; Trever meets Flame",
+    "src": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_return_of_the_dark_side"
+   },
+   {
+    "n": "Rosha",
+    "detail": "site of the ambush",
+    "src": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_return_of_the_dark_side"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Ferus Olin serves as Palpatine's double agent on Samaria while friends at a hidden asteroid base weigh an approach from a resistance operative called Flame.",
+  "why": "Synopsis reveals the no-confidence vote, Larker's death and the Rosha ambush outcome.",
+  "src": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_return_of_the_dark_side",
+  "doubt": "Page does not say whether Rosha is a planet."
+ },
+ {
+  "id": "against-the-empire",
+  "worlds": [],
+  "syn": "ending",
+  "newSyn": "Bent on revenge, Ferus Olin plants an informant in a Coruscant hospital to watch Vader, who has hired Jenna Zan Arbor to erase memories, and Lune becomes her test subject.",
+  "why": "Page: Vader hires Zan Arbor to erase memories; Lune is experimented on; Trever tries to rescue him.",
+  "src": "https://starwars.archivum.wiki/article/The_Last_of_the_Jedi:_Against_the_Empire",
+  "doubt": "Ending verdict is judgement: 'choosing to save Lune over revenge' reads as the climax, but the page stops mid-story and does not confirm that choice or a lab infiltration."
+ },
+ {
+  "id": "master-of-deception",
+  "worlds": [
+   {
+    "n": "Alderaan",
+    "detail": "Ferus checks a child for Force sensitivity",
+    "src": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_master_of_deception"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "allies investigate Ferus's past and Flame",
+    "src": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_master_of_deception"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Page and publisher description support it.",
+  "src": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_master_of_deception",
+  "doubt": "Page also names Mustafar but shows only that it is pointed to; omitted."
+ },
+ {
+  "id": "reckoning",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Ferus confronts Vader in the Jedi Temple",
+    "src": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_reckoning"
+   },
+   {
+    "n": "Alderaan",
+    "detail": "Ferus goes to watch over Leia",
+    "src": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_reckoning"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Ferus Olin learns that Darth Vader is his old rival Anakin Skywalker and vows to kill him, while Clive and Astri uncover the truth about their ally Flame.",
+  "why": "Synopsis narrates the deaths and the final assignment.",
+  "src": "https://starwars.archivum.wiki/article/the_last_of_the_jedi:_reckoning",
+  "doubt": "Page names the Jedi Temple, not Coruscant; Temple's planet per https://starwars.archivum.wiki/article/the_last_of_the_jedi:_underworld . Alderaan appears only in the closing move."
+ },
+ {
+  "id": "the-life-and-legend-of-obi-wan-kenobi",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Luke reads the journals in Obi-Wan's home",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheLifeAndLegendOfObiWanKenobi"
+   },
+   {
+    "n": "Ilum",
+    "detail": "young Obi-Wan builds his first lightsaber",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheLifeAndLegendOfObiWanKenobi"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "TV Tropes: Luke builds his second lightsaber on Tatooine reading journals; flashbacks start at 13.",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheLifeAndLegendOfObiWanKenobi",
+  "doubt": "Archivum describes the book as a retelling of the six films with Luke interludes. World list likely incomplete."
+ },
+ {
+  "id": "jedi-dawn",
+  "worlds": [],
+  "syn": "ending",
+  "newSyn": "Teenage orphan Havet Storm finds his Jedi grandfather's lightsaber hidden in a droid, travels from Korphir to militarized Toprawa and is drawn into a plot to steal the Death Star plans.",
+  "why": "Review: lightsaber found in droid Arf; Korphir to Toprawa; synopsis states the winning outcome (plans sent).",
+  "src": "https://gamebookreviews.blogspot.com/p/star-wars-lost-jedi.html?m=1",
+  "doubt": "Page does not mention a murdered grandfather or agents who took him or the saber."
+ },
+ {
+  "id": "the-bounty-hunter",
+  "worlds": [
+   {
+    "n": "Toprawa",
+    "detail": "Havet hides and tries to leave",
+    "src": "https://gamebookreviews.blogspot.com/p/star-wars-lost-jedi.html?m=1"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Two years later Havet wants off Toprawa; Boba Fett forces him to help hunt Han Solo.",
+  "src": "https://gamebookreviews.blogspot.com/p/star-wars-lost-jedi.html?m=1",
+  "doubt": "The 'warning meant for Han Solo' is not on the page. Solo's desert hideout planet is unnamed."
+ },
+ {
+  "id": "threat-of-peace-blood-of-the-empire",
+  "worlds": [
+   {
+    "n": "Alderaan",
+    "detail": "peace talks",
+    "src": "https://vulkk.com/2026/12/14/anniversary-revisit-of-dark-horses-star-wars-the-old-republic-comics/"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Sith surprise attack",
+    "src": "https://vulkk.com/2026/12/14/anniversary-revisit-of-dark-horses-star-wars-the-old-republic-comics/"
+   },
+   {
+    "n": "Dantooine",
+    "detail": "crystal cave confrontation",
+    "src": "https://vulkk.com/2026/12/14/anniversary-revisit-of-dark-horses-star-wars-the-old-republic-comics/"
+   },
+   {
+    "n": "Begeren",
+    "detail": "Imperial invasion",
+    "src": "https://vulkk.com/2026/12/14/anniversary-revisit-of-dark-horses-star-wars-the-old-republic-comics/"
+   },
+   {
+    "n": "Lenico IV",
+    "detail": "hospital station crashes here",
+    "src": "https://vulkk.com/2026/12/14/anniversary-revisit-of-dark-horses-star-wars-the-old-republic-comics/"
+   },
+   {
+    "n": "Korriban",
+    "detail": "Sith Academy",
+    "src": "https://vulkk.com/2026/12/14/anniversary-revisit-of-dark-horses-star-wars-the-old-republic-comics/"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Two web comics tied to the MMO: the uneasy treaty between Republic and Sith Empire, and, during the earlier war, disgraced apprentice Teneb Kel's hunt for the Emperor's runaway apprentice.",
+  "why": "Kel is sent by Darth Marr and the Dark Council, not on a mission for the Emperor, to kill Exal Kressh.",
+  "src": "https://vulkk.com/2026/12/14/anniversary-revisit-of-dark-horses-star-wars-the-old-republic-comics/",
+  "doubt": "Page also lists Balmorra and Nar Shaddaa for Threat of Peace."
+ },
+ {
+  "id": "the-old-republic-deceived",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Sack of the Jedi Temple and occupation",
+    "src": "https://starwars.archivum.wiki/article/the_old_republic:_deceived"
+   },
+   {
+    "n": "Alderaan",
+    "detail": "peace negotiations",
+    "src": "https://starwars.archivum.wiki/article/the_old_republic:_deceived"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Malgus sacks the Temple; Jedi Aryn Leneer and smuggler Zeerid Korr follow.",
+  "src": "https://starwars.archivum.wiki/article/the_old_republic:_deceived",
+  "doubt": ""
+ },
+ {
+  "id": "the-old-republic-fatal-alliance",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Wikipedia page at that title describes Revan, not this book; no usable plot page.",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "the-old-republic-annihilation",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Archivum page is an empty placeholder.",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "the-rise-and-fall-of-darth-vader",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Anakin's childhood",
+    "src": "https://starwars.archivum.wiki/article/rise_and_fall_of_darth_vader"
+   },
+   {
+    "n": "Naboo",
+    "detail": "Battle of Naboo",
+    "src": "https://starwars.archivum.wiki/article/rise_and_fall_of_darth_vader"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Retells Anakin's life from early childhood on Tatooine, framed around the time of Return of the Jedi.",
+  "src": "https://starwars.archivum.wiki/article/rise_and_fall_of_darth_vader",
+  "doubt": "Archivum says the story is a dream Vader has aboard the Executor, told from his perspective; 'third person' not confirmed. Page names the Battle of Endor but no scene on Endor's surface."
+ },
+ {
+  "id": "the-third-time-pays-for-all",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Sinn and Leia discuss whether Kanos is a threat",
+    "src": "https://starwars.archivum.wiki/article/the_third_time_pays_for_all"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Kanos hunts murderer Lem Krarr for a bounty and learns the extent of his crime.",
+  "src": "https://starwars.archivum.wiki/article/the_third_time_pays_for_all",
+  "doubt": "10,000-credit figure not on page. Capture location unnamed."
+ },
+ {
+  "id": "insider-short-fiction",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "union-comic",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke and Mara plan a wedding; an Imperial splinter cell moves to strike.",
+  "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsUnion",
+  "doubt": "Page names no planets and confirms neither New Republic plotters nor Moff Derran Takkar."
+ },
+ {
+  "id": "unknown-soldier-the-story-of-general-gri",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "vaders-quest",
+  "worlds": [],
+  "syn": "ending",
+  "newSyn": "After the Death Star's loss, Vader tortures a captured Rebel pilot and learns the name Skywalker, while resentful pilot Jal Te Gniev leaks word that Luke will be on Jazbina.",
+  "why": "Synopsis reveals Jal's death at the climax; page confirms Skywalker name and Jazbina confrontation.",
+  "src": "https://en.wikipedia.org/wiki/Vader%27s_Quest",
+  "doubt": "Page summary does not mention Jal dying or flying into Vader's cruiser."
+ },
+ {
+  "id": "visual-dictionaries-legends",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "wicket-finds-a-way",
+  "worlds": [
+   {
+    "n": "Endor",
+    "detail": "winter forest where Wicket seeks fuzzynettles",
+    "src": "https://transparentasawindow.blogspot.com/2024/11/return-of-jedi-wicket-finds-way-ewok.html"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Turned down as Logray's apprentice for being too impetuous, Wicket rides his bordok Baga into the snowy night forest to find the plant needed to heal his sick friend Latara.",
+  "why": "Logray refuses him for being impetuous, not too young.",
+  "src": "https://transparentasawindow.blogspot.com/2024/11/return-of-jedi-wicket-finds-way-ewok.html",
+  "doubt": "Small discrepancy."
+ },
+ {
+  "id": "winner-lose-all",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Lando's card tournament for a sculpture; twins Bink and Tavia Kitik suspect a fake.",
+  "src": "https://www.jedipedia.net/wiki/Winner_Lose_All",
+  "doubt": "Page names no planet."
+ },
+ {
+  "id": "x-wing-rogue-squadron-the-rebel-oppositi",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "TV Tropes mentions Cilpar only as where Elscol leads a resistance; does not place the arc's action there.",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/XwingSeries",
+  "doubt": "Cilpar is very likely (the synopsis says so) but no opened page confirms it."
+ },
+ {
+  "id": "x-wing-rogue-squadron-the-phantom-affair",
+  "worlds": [
+   {
+    "n": "Mrlsst",
+    "detail": "the story's setting; Endor deniers active",
+    "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-the-phantom-affair"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Marvel: set on Mrlsst; the Ante-Endor Association are Endor deniers.",
+  "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-the-phantom-affair",
+  "doubt": ""
+ },
+ {
+  "id": "x-wing-rogue-squadron-battleground-tatoo",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "TV Tropes summary describes Ryloth events and does not mention Jabba's cache.",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/XwingSeries",
+  "doubt": ""
+ },
+ {
+  "id": "x-wing-rogue-squadron-the-warrior-prince",
+  "worlds": [
+   {
+    "n": "Eiattu",
+    "detail": "Plourr returns to claim the throne",
+    "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/XwingSeries"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Plourr is heir of Eiattu's royal family and returns there after a revolution.",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/XwingSeries",
+  "doubt": ""
+ }
+]

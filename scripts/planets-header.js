@@ -19,6 +19,10 @@ module.exports=`/* Star Wars galactic gazetteer. Two tiers and a lookup table.
             the name), mapg (the poster's square, where we deliberately store
             a different one — requires a note saying why).
 
+            at: ids of the stories set there, each from a page that describes
+            the story (evidence in data/audit-37). \`works\` documents the
+            place; \`at\` places the story.
+
    atlas    the BASE LAYER — every system in the official Star Systems index
             the archive does not cover. k is always "system" and cont always
             "unknown", because the index lists systems and states no

@@ -1,0 +1,436 @@
+[
+ {
+  "id": "c-the-screaming-citadel",
+  "worlds": [
+   {
+    "n": "Ktath'atn",
+    "detail": "the Queen's citadel reception",
+    "src": "https://starwars.archivum.wiki/article/The_Screaming_Citadel_1"
+   },
+   {
+    "n": "Horox III",
+    "detail": "cantina and temporary Rebel outpost",
+    "src": "https://starwars.archivum.wiki/article/The_Screaming_Citadel_1"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke and Aphra take a crystal to the Queen, who plans to feed on him",
+  "src": "https://starwars.archivum.wiki/article/The_Screaming_Citadel_1",
+  "doubt": "Page covers part 1 only"
+ },
+ {
+  "id": "c-out-among-the-stars",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Sana and Lando run a swindle",
+    "src": "https://www.marvel.com/comics/collection/62226/star_wars_vol_6_out_among_the_stars_trade_paperback"
+   },
+   {
+    "n": "Horox III",
+    "detail": "SCAR Squadron finds the Rebel outpost (#37)",
+    "src": "https://www.banthaskull.com/story/news_comic_review_out_among_the_stars"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Separate stories: stranded Luke and Leia, Sana and Lando heist, Han smuggling, droid rescue",
+  "src": "https://www.banthaskull.com/story/news_comic_review_out_among_the_stars",
+  "doubt": "Water world of #33 is unnamed. Annual 3 (Odona) is outside #33-37"
+ },
+ {
+  "id": "c-the-ashes-of-jedha",
+  "worlds": [
+   {
+    "n": "Jedha",
+    "detail": "Rebels and Partisans fight the Imperial mining",
+    "src": "https://mynockmanor.com/canon-comic-review-star-wars-the-ashes-of-jedha-arc-issues-38-43/"
+   },
+   {
+    "n": "Shu-Torun",
+    "detail": "Queen Trios's side of the plot; the Leviathan based there",
+    "src": "https://mynockmanor.com/canon-comic-review-star-wars-the-ashes-of-jedha-arc-issues-38-43/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Empire strips Jedha of remaining kyber",
+  "src": "https://mynockmanor.com/canon-comic-review-star-wars-the-ashes-of-jedha-arc-issues-38-43/",
+  "doubt": ""
+ },
+ {
+  "id": "c-mutiny-at-mon-cala",
+  "worlds": [
+   {
+    "n": "Mon Cala",
+    "detail": "talks, ceremony and uprising",
+    "src": "https://mynockmanor.com/canon-comic-review-star-wars-mutiny-at-mon-cala-arc-issues-44-49/"
+   },
+   {
+    "n": "Strokill Prime",
+    "detail": "Imperial prison holding Lee-Char",
+    "src": "https://mynockmanor.com/canon-comic-review-star-wars-mutiny-at-mon-cala-arc-issues-44-49/"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Leia wants the Mon Calamari fleet, but the Empire holds King Lee-Char. Winning Mon Cala over means reaching him in an Imperial prison on Strokill Prime.",
+  "why": "Prison is on Strokill Prime, called a water world; no page calls it a moon",
+  "src": "https://mynockmanor.com/canon-comic-review-star-wars-mutiny-at-mon-cala-arc-issues-44-49/",
+  "doubt": "Minor: only the word \"moon\" is in question; the archivum page does not say moon or planet. \"Water world\" comes from a review summary"
+ },
+ {
+  "id": "c-hope-dies",
+  "worlds": [
+   {
+    "n": "Mako-Ta",
+    "detail": "Rebel fleet gathering attacked",
+    "src": "https://mynockmanor.com/canon-comic-review-star-wars-hope-dies-arc-issues-50-55"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Fleet masses at Mako-Ta; Trios betrays it under Vader",
+  "src": "https://mynockmanor.com/canon-comic-review-star-wars-hope-dies-arc-issues-50-55",
+  "doubt": "Synopsis states the betrayal, which is a twist early in the arc"
+ },
+ {
+  "id": "c-the-escape",
+  "worlds": [
+   {
+    "n": "Hubin",
+    "detail": "hideout among Clan Markona",
+    "src": "https://starwars.archivum.wiki/article/Hubin"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Heroes hide on Hubin, tracked by SCAR Squadron; Hubin is a forested moon",
+  "src": "https://thefutureoftheforce.com/2019/09/04/comics-review-star-wars-vol-10-the-escape/",
+  "doubt": ""
+ },
+ {
+  "id": "c-the-scourging-of-shu-torun",
+  "worlds": [
+   {
+    "n": "Shu-Torun",
+    "detail": "Leia strikes back at Queen Trios",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_(2015_comic_book)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Leia retaliates against Trios with the Partisans",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_(2015_comic_book)",
+  "doubt": ""
+ },
+ {
+  "id": "c-rebels-and-rogues",
+  "worlds": [
+   {
+    "n": "K43",
+    "detail": "Chewbacca and Threepio set a trap",
+    "src": "https://www.banthaskull.com/story/news-review-star-wars-volume-12-rebels-and-rogues"
+   },
+   {
+    "n": "Sergia",
+    "detail": "Luke and Artoo protect a refuelling station",
+    "src": "https://www.banthaskull.com/story/news-review-star-wars-volume-12-rebels-and-rogues"
+   },
+   {
+    "n": "Lanz Carpo",
+    "detail": "Han and Leia infiltrate a crime syndicate",
+    "src": "https://www.banthaskull.com/story/news-review-star-wars-volume-12-rebels-and-rogues"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Three teams sent on decoy missions",
+  "src": "https://www.banthaskull.com/story/news-review-star-wars-volume-12-rebels-and-rogues",
+  "doubt": "K43 is called an asteroid by one review, a volcanic world by another"
+ },
+ {
+  "id": "c-star-wars-2020",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Post-Hoth regrouping and the question of rescuing Han",
+  "src": "https://starwars.com/news/marvels-star-wars-comic-relaunch",
+  "doubt": "No opened page lists where the series takes place; the second Death Star claim was not checked"
+ },
+ {
+  "id": "c-star-wars-2025",
+  "worlds": [
+   {
+    "n": "Chandrila",
+    "detail": "Leia and Mon Mothma meet Pirros envoys (#1)",
+    "src": "https://www.laughingplace.com/disney-entertainment/star-wars-2025-1-comic-review/"
+   },
+   {
+    "n": "Guat'a",
+    "detail": "Han helps Valance for information (#1)",
+    "src": "https://www.laughingplace.com/disney-entertainment/star-wars-2025-1-comic-review/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke vs raiders, Han underworld mystery, Leia vs Pirros; official synopsis says mercenaries (starwars.com/news/marvel-star-wars-issue-1-announce)",
+  "src": "https://www.laughingplace.com/disney-entertainment/star-wars-2025-1-comic-review/",
+  "doubt": "Worlds come from issue #1 only"
+ },
+ {
+  "id": "c-star-wars-adventures",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Only a disambiguation page and a general comics page were reached",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "c-jedi-battle-scars",
+  "worlds": [
+   {
+    "n": "Hosnian Prime",
+    "detail": "crew meets the wealthy entrepreneur",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Battle_Scars"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Apparent defector draws the crew into a hunt for the Shroud; Fifth Brother also after it",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Jedi:_Battle_Scars",
+  "doubt": "Page calls the Shroud an Imperial cloaking technology, while synopsis says \"a weapon against the Empire\". Other worlds not listed"
+ },
+ {
+  "id": "c-outlaws",
+  "worlds": [
+   {
+    "n": "Toshara",
+    "detail": "Kay crash-lands; open world",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Outlaws"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "explorable planet",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Outlaws"
+   },
+   {
+    "n": "Kijimi",
+    "detail": "explorable planet",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Outlaws"
+   },
+   {
+    "n": "Akiva",
+    "detail": "explorable planet",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Outlaws"
+   },
+   {
+    "n": "Cantonica",
+    "detail": "Kay's start; story missions",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Outlaws"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Kay Vess heist and syndicates",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Outlaws",
+  "doubt": ""
+ },
+ {
+  "id": "c-age-of-republic",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Review opened names no issue plots or planets",
+  "src": "",
+  "doubt": "No page with settings read"
+ },
+ {
+  "id": "c-age-of-rebellion",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Marvel trade page: spotlights on original-trilogy heroes and villains",
+  "src": "https://www.marvel.com/comics/collection/74354/star_wars_age_of_rebellion_trade_paperback",
+  "doubt": "No page with settings read"
+ },
+ {
+  "id": "c-age-of-resistance",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "No page with plots or settings read",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "c-timelines",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Publisher: seven eras; lightsaber, TIE, Death Star plans",
+  "src": "https://www.penguinrandomhouse.com/books/709165/star-wars-timelines-by-kristin-baver/9780744060874",
+  "doubt": "Reference book, no scene locations"
+ },
+ {
+  "id": "c-tales-from-a-galaxy-far-far-away-aliens",
+  "worlds": [
+   {
+    "n": "Jakku",
+    "detail": "Zuvio and Niima-area stories",
+    "src": "https://www.laughingplace.com/w/articles/2016/04/12/book-review-star-wars-tales-galaxy-far-far-away-aliens-volume-1/"
+   },
+   {
+    "n": "Takodana",
+    "detail": "surgery story in Maz Kanata's castle",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_From_a_Galaxy_Far,_Far_Away:_Aliens:_Volume_I"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Six tales incl. Zuvio bank robbery and Dooku treasure race",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Tales_From_a_Galaxy_Far,_Far_Away:_Aliens:_Volume_I",
+  "doubt": "The Dooku treasure planet is unnamed"
+ },
+ {
+  "id": "c-tales-from-the-death-star",
+  "worlds": [
+   {
+    "n": "Kef Bir",
+    "detail": "frame story by the wreck",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/comic-review-star-wars-tales-from-the-death-star-collects-five-spooky-new-short-stories-from-cavan-scott/"
+   },
+   {
+    "n": "Death Star",
+    "detail": "tales set aboard the station and during the second one's construction",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/comic-review-star-wars-tales-from-the-death-star-collects-five-spooky-new-short-stories-from-cavan-scott/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Hooded stranger tells spooky Death Star tales",
+  "src": "https://www.laughingplace.com/w/disney-entertainment/comic-review-star-wars-tales-from-the-death-star-collects-five-spooky-new-short-stories-from-cavan-scott/",
+  "doubt": ""
+ },
+ {
+  "id": "c-tales-galaxys-edge",
+  "worlds": [
+   {
+    "n": "Batuu",
+    "detail": "Black Spire Outpost, the cantina and the wilds",
+    "src": "https://starwars.com/games-apps/star-wars-tales-from-the-galaxy-s-edge"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Batuu; crashed cargo and cantina stories",
+  "src": "https://starwars.com/games-apps/star-wars-tales-from-the-galaxy-s-edge",
+  "doubt": ""
+ },
+ {
+  "id": "c-tales-from-the-nightlands",
+  "worlds": [
+   {
+    "n": "Ryloth",
+    "detail": "Anakin and Obi-Wan unleash the Nightlander (#1)",
+    "src": "https://mynockmanor.com/review-tales-from-the-nightlands-1/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Nightlander spirit on Ryloth; returns for Luke and Leia",
+  "src": "https://mynockmanor.com/review-tales-from-the-nightlands-1/",
+  "doubt": "Only issue #1 read"
+ },
+ {
+  "id": "c-tales-from-the-rancor-pit",
+  "worlds": [
+   {
+    "n": "Hoth",
+    "detail": "dragon slug story at Echo Base",
+    "src": "https://www.laughingplace.com/w/articles/2022/11/28/comic-review-star-wars-tales-from-the-rancor-pit-delivers-more-spooky-stories-from-a-galaxy-far-far-away/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Smuggler tells Jabba three stories to save his life",
+  "src": "https://www.laughingplace.com/w/articles/2022/11/28/comic-review-star-wars-tales-from-the-rancor-pit-delivers-more-spooky-stories-from-a-galaxy-far-far-away/",
+  "doubt": "Frame is in Jabba's Palace but the page names no planet. Ty Yorrick is called a monster hunter, synopsis says bounty hunter"
+ },
+ {
+  "id": "c-tales-of-the-empire",
+  "worlds": [
+   {
+    "n": "Dathomir",
+    "detail": "Nightsister massacre",
+    "src": "https://en.wikipedia.org/wiki/Tales_of_the_Underworld"
+   },
+   {
+    "n": "Corvus",
+    "detail": "Morgan as magistrate",
+    "src": "https://en.wikipedia.org/wiki/Tales_of_the_Underworld"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Morgan Elsbeth and Barriss Offee shorts",
+  "src": "https://en.wikipedia.org/wiki/Tales_of_the_Underworld",
+  "doubt": ""
+ },
+ {
+  "id": "c-tales-of-the-underworld",
+  "worlds": [
+   {
+    "n": "Dathomir",
+    "detail": "Ventress is revived",
+    "src": "https://en.wikipedia.org/wiki/Tales_of_the_Underworld"
+   },
+   {
+    "n": "Duro",
+    "detail": "young Cad Bane's episodes",
+    "src": "https://en.wikipedia.org/wiki/Tales_of_the_Underworld"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ventress and Cad Bane shorts",
+  "src": "https://en.wikipedia.org/wiki/Tales_of_the_Underworld",
+  "doubt": ""
+ },
+ {
+  "id": "c-target-vader",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Valance recruited in level 1313 (#1)",
+    "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/comic-review-star-wars-target-vader-1/"
+   },
+   {
+    "n": "Fikari",
+    "detail": "Vader confronts underworld figures (#1)",
+    "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/comic-review-star-wars-target-vader-1/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Valance leads hunters after Vader, who hunts the Hidden Hand",
+  "src": "https://www.fanthatracks.com/reviews/literature-art-reviews/comic-review-star-wars-target-vader-1/",
+  "doubt": "Year: entry says 1 BBY, but banthaskull review places it just before the Battle of Hoth (about 3 ABY)"
+ },
+ {
+  "id": "c-acolyte-wayseeker",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Vernestra summoned; politics and crime plot",
+    "src": "https://www.penguinrandomhouse.com/books/761123/star-wars-the-acolyte-wayseeker-by-justina-ireland/9780593874448"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Senator asks for Vernestra; dangerous weapons",
+  "src": "https://www.penguinrandomhouse.com/books/761123/star-wars-the-acolyte-wayseeker-by-justina-ireland/9780593874448",
+  "doubt": ""
+ }
+]

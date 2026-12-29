@@ -1,0 +1,471 @@
+[
+ {
+  "id": "c-hyperspace-stories",
+  "worlds": [
+   {
+    "n": "Banas",
+    "detail": "issue 2: Luke and Leia evade Imperials",
+    "src": "https://www.laughingplace.com/w/articles/2022/09/22/comic-review-luke-and-leia-seek-out-a-new-planet-for-the-rebellion-in-star-wars-hyperspace-stories-2/"
+   },
+   {
+    "n": "Kashyyyk",
+    "detail": "issue 4: Rey and Chewbacca, Life Day",
+    "src": "https://www.laughingplace.com/w/articles/2023/03/06/comic-review-rey-and-chewbacca-celebrate-life-day-on-kashyyyk-in-star-wars-hyperspace-stories-4/"
+   },
+   {
+    "n": "Bursant",
+    "detail": "issue 11: Yoda and Windu fight Dooku",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/comic-review-mace-windu-and-master-yoda-confront-a-mysterious-enemy-in-star-wars-hyperspace-stories-11/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Library edition blurb matches the three stories cited",
+  "src": "https://www.penguinrandomhouse.com/books/792143/star-wars-hyperspace-stories-library-edition-volume-1-by-michael-moreci-cecil-castellucci-amanda-deibert-lucas-marangon-megan-huang-riccardo-faccini/9781506750972/",
+  "doubt": "Worlds cover only issues 2, 4, 11. Kashyyyk is from the review headline shown in search, page not opened."
+ },
+ {
+  "id": "c-hyperspace-stories-codebreaker",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Poe and BB-8 infiltrate a First Order base; the codebreaker is an alien child, Cheka; base planet not named",
+  "src": "https://youtini.com/article/comic-review-hyperspace-stories-codebreaker-2-poe-and-bb-8-on-the-run",
+  "doubt": "\"Munn\" not confirmed on the pages opened."
+ },
+ {
+  "id": "c-inquisitors",
+  "worlds": [
+   {
+    "n": "Targyon",
+    "detail": "Grand Inquisitor massacres the Diagu",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-inquisitors-1-comic-review/"
+   },
+   {
+    "n": "Zayron",
+    "detail": "Tensu Run visits his master",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-inquisitors-1-comic-review/"
+   },
+   {
+    "n": "Gerrigon",
+    "detail": "Fifth Brother hunts Run",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-inquisitors-2-comic-review/"
+   },
+   {
+    "n": "Mustafar",
+    "detail": "Vader debriefs the Grand Inquisitor",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-inquisitors-2-comic-review/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vader sends Inquisitors after Jedi Knight Tensu Run",
+  "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-inquisitors-1-comic-review/",
+  "doubt": "\"Has faced them and Vader before\" not supported by issues 1-2 reviews."
+ },
+ {
+  "id": "c-jango-fett-trail-of-lost-hope",
+  "worlds": [
+   {
+    "n": "Oosalon",
+    "detail": "Jango wrecks a gambling den",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-jango-fett-1-comic-review/"
+   },
+   {
+    "n": "Jaloria",
+    "detail": "peace ceremony, sculpture stolen",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-jango-fett-1-comic-review/"
+   },
+   {
+    "n": "Halmad",
+    "detail": "Jango gets the job",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-jango-fett-1-comic-review/"
+   },
+   {
+    "n": "Megalox Beta",
+    "detail": "Aurra Sing released from prison",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-jango-fett-1-comic-review/"
+   },
+   {
+    "n": "Daiyu",
+    "detail": "other hunters at work",
+    "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-jango-fett-1-comic-review/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jango hired to recover the stolen Hope of Glee Anselm; Aurra Sing introduced",
+  "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-jango-fett-1-comic-review/",
+  "doubt": "Issue 1 only; \"planetwide war\" not confirmed."
+ },
+ {
+  "id": "c-jar-jar",
+  "worlds": [
+   {
+    "n": "Urubai",
+    "detail": "mining world; bounty hunters chase Jar Jar",
+    "src": "https://aiptcomics.com/2026/02/11/star-wars-jar-jar-1-review/"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Summoned by Jedi Kelleran Beq to the mining world Urubai, Jar Jar Binks confronts what Palpatine's emergency powers, which he voted for, have set loose.",
+  "why": "Beq summons Jar Jar to Urubai (he is not taken there); forced mining labour under emergency powers",
+  "src": "https://mynockmanor.com/canon-comic-review-jar-jar-1/",
+  "doubt": "Only the \"is taken by\" wording conflicts."
+ },
+ {
+  "id": "c-jedi-knights",
+  "worlds": [
+   {
+    "n": "Syrinx Prime",
+    "detail": "most of the fighting, weapons forge",
+    "src": "https://www.fanthatracks.com/?p=177650"
+   },
+   {
+    "n": "Vekura",
+    "detail": "Qui-Gon negotiates and is ambushed",
+    "src": "https://www.fanthatracks.com/?p=177650"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Jedi Council meetings",
+    "src": "https://www.fanthatracks.com/?p=177650"
+   },
+   {
+    "n": "Mina-Rau",
+    "detail": "Jedi investigate Fondar Etzis's death",
+    "src": "https://youtini.com/article/comic-review-jedi-knights-6-murder-mystery"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi Knight missions with a new villain targeting Qui-Gon",
+  "src": "https://www.penguinrandomhouse.com/series/20Q/star-wars-jedi-knights/",
+  "doubt": ""
+ },
+ {
+  "id": "c-jedi-of-the-republic-mace-windu",
+  "worlds": [
+   {
+    "n": "Hissrich",
+    "detail": "Windu's team fights a mercenary droid",
+    "src": "https://readysteadycut.com/2018/01/05/jedi-of-the-republic-mace-windu-1-5/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Windu sent to the jungle world Hissrich against Separatists",
+  "src": "https://readysteadycut.com/2018/01/05/jedi-of-the-republic-mace-windu-1-5/",
+  "doubt": ""
+ },
+ {
+  "id": "c-jedi-fallen-order-dark-temple",
+  "worlds": [
+   {
+    "n": "Ontotho",
+    "detail": "temple dig amid local conflict",
+    "src": "https://www.starwars.com/news/star-wars-jedi-fallen-order-comic"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Matches the announcement",
+  "src": "https://www.starwars.com/news/star-wars-jedi-fallen-order-comic",
+  "doubt": ""
+ },
+ {
+  "id": "c-join-the-resistance",
+  "worlds": [
+   {
+    "n": "Durkteel",
+    "detail": "Mattis is recruited",
+    "src": "https://www.slj.com/review/join-the-resistance"
+   },
+   {
+    "n": "Vodran",
+    "detail": "trainees' first mission in the swamps",
+    "src": "https://www.slj.com/review/join-the-resistance"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Orphan Mattis Banz recruited; first mission to Vodran",
+  "src": "https://www.slj.com/review/join-the-resistance",
+  "doubt": "Age 14 not stated on the pages opened."
+ },
+ {
+  "id": "c-join-the-resistance-escape-from-vodran",
+  "worlds": [
+   {
+    "n": "Vodran",
+    "detail": "squadron captured; escape attempt",
+    "src": "https://youtini.com/book/join-the-resistance-escape-from-vodran"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Mattis and Lorica captured on Vodran and must escape",
+  "src": "https://youtini.com/book/join-the-resistance-escape-from-vodran",
+  "doubt": "Dec and Sari also land on an unnamed moon."
+ },
+ {
+  "id": "c-the-weapon-of-a-jedi-a-luke-skywalker-ad",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke finds a ruined temple on Devaron, is betrayed by guide Sarco, trains",
+  "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/TheWeaponOfAJedi",
+  "doubt": "Page calls Sarco a guide, not a scavenger, and does not mention a vision."
+ },
+ {
+  "id": "c-lando-s-luck",
+  "worlds": [
+   {
+    "n": "Hynestia Prime",
+    "detail": "Queen Jin's base; Lando gets the job",
+    "src": "https://starwars.archivum.wiki/article/lando's_luck"
+   },
+   {
+    "n": "Neral's moon",
+    "detail": "detour over a debt",
+    "src": "https://starwars.archivum.wiki/article/lando's_luck"
+   },
+   {
+    "n": "Livno III",
+    "detail": "the Solstice Globe is restored",
+    "src": "https://starwars.archivum.wiki/article/lando's_luck"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Lando and L3-37 carry an orb in the Falcon",
+  "src": "https://starwars.archivum.wiki/article/lando's_luck",
+  "doubt": "Flight of the Falcon membership not checked."
+ },
+ {
+  "id": "c-lando-double-or-nothing",
+  "worlds": [
+   {
+    "n": "Kullgroon",
+    "detail": "Imperial occupation and planned revolt",
+    "src": "https://starwars.archivum.wiki/article/lando_-_double_or_nothing_1"
+   },
+   {
+    "n": "Batuv",
+    "detail": "Kristiss first approaches Lando",
+    "src": "https://starwars.archivum.wiki/article/lando_-_double_or_nothing_1"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Lando and L3-37 asked to smuggle weapons to rebels",
+  "src": "https://starwars.archivum.wiki/article/lando_-_double_or_nothing_1",
+  "doubt": "Issue 1 only; verify the spelling \"Batuv\"."
+ },
+ {
+  "id": "c-last-shot",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Two timelines: Han and Lando against Fyzen Gor and his device",
+  "src": "https://www.penguinrandomhouse.com/books/568276/last-shot-star-wars-by-daniel-jose-older/",
+  "doubt": ""
+ },
+ {
+  "id": "c-legacy-of-vader",
+  "worlds": [
+   {
+    "n": "Mustafar",
+    "detail": "Kylo descends into Fortress Vader",
+    "src": "https://www.starwars.com/news/marvel-legacy-of-vader"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "Mos Espa: Gardulla and a rancor",
+    "src": "https://www.starwars.com/news/marvel-legacy-of-vader"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Supreme Leader Kylo Ren retraces Vader: Mustafar, then Mos Espa on Tatooine",
+  "src": "https://www.penguinrandomhouse.com/series/03B/star-wars-the-legacy-of-vader/",
+  "doubt": "Volume 2 is on an unnamed snow planet."
+ },
+ {
+  "id": "c-legacy",
+  "worlds": [
+   {
+    "n": "Tython",
+    "detail": "Rey and Leia at the Jedi temple",
+    "src": "https://www.starwars.com/news/star-wars-legacy"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rey and Leia travel to a forgotten temple to repair the saber",
+  "src": "https://www.starwars.com/news/star-wars-legacy",
+  "doubt": ""
+ },
+ {
+  "id": "c-leia-princess-alderaan",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Leia uncovers her parents' rebel conspiracy and is brought into it",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Leia,_Princess_of_Alderaan",
+  "doubt": ""
+ },
+ {
+  "id": "c-life-day-treasury",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Eight midwinter myths with feasts, apparitions, snow; no planets named",
+  "src": "https://books.disney.com/book/star-wars-life-day-treasury/",
+  "doubt": ""
+ },
+ {
+  "id": "c-lords-of-the-sith",
+  "worlds": [
+   {
+    "n": "Ryloth",
+    "detail": "Vader and Palpatine crash and are hunted",
+    "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/LordsOfTheSith"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ambush strands the Sith on Ryloth against Cham Syndulla",
+  "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/LordsOfTheSith",
+  "doubt": ""
+ },
+ {
+  "id": "c-mace-windu",
+  "worlds": [],
+  "syn": "wrong",
+  "newSyn": "Before joining the Council, Mace Windu breaks out of an underwater prison on Devshi, then heads to Ro Mira to find Azita Cruuz, who is offering a dangerous fuel formula.",
+  "why": "Mace escapes an underwater prison on Devshi, chases thieving droids, then seeks Azita Cruuz (a smuggler), who offers a fuel formula; no pirate",
+  "src": "https://www.laughingplace.com/w/disney-entertainment/star-wars-mace-windu-1-comic-review/",
+  "doubt": "Issue 1 review plus the collection blurb (https://www.penguinrandomhouse.com/books/746627/star-wars-mace-windu---the-twilight-run-by-marc-bernardin/); later issues not checked for a pirate."
+ },
+ {
+  "id": "c-mace-windu-glass-abyss",
+  "worlds": [
+   {
+    "n": "Metagos",
+    "detail": "Windu fulfils Qui-Gon's request against crime lords",
+    "src": "https://www.penguinrandomhouse.com/books/735099/star-wars-mace-windu-the-glass-abyss-by-steven-barnes/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Mission to Metagos after Qui-Gon's death",
+  "src": "https://www.penguinrandomhouse.com/books/735099/star-wars-mace-windu-the-glass-abyss-by-steven-barnes/",
+  "doubt": ""
+ },
+ {
+  "id": "c-master-of-evil",
+  "worlds": [
+   {
+    "n": "Mustafar",
+    "detail": "Vader performs a ritual to build his lightsaber",
+    "src": "https://www.penguinrandomhouse.com/books/762382/star-wars-master-of-evil-by-adam-christopher/"
+   },
+   {
+    "n": "Diso system",
+    "detail": "Vader sent after a shaman who raises the dead",
+    "src": "https://www.penguinrandomhouse.com/books/762382/star-wars-master-of-evil-by-adam-christopher/"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Newly made Darth Vader chases the power to conquer death, and the Emperor, strangely supportive, sends him to the Diso system after a shaman said to raise the dead.",
+  "why": "The Mustafar ritual builds his lightsaber; the hunt to conquer death leads to the Diso system",
+  "src": "https://www.penguinrandomhouse.com/books/762382/star-wars-master-of-evil-by-adam-christopher/",
+  "doubt": "Mild error: the synopsis says the death quest leads to the Mustafar ritual."
+ },
+ {
+  "id": "c-maul-shadow-lord",
+  "worlds": [
+   {
+    "n": "Janix",
+    "detail": "Maul rebuilds his syndicate, seeks apprentice",
+    "src": "https://www.starwars.com/news/star-wars-maul-shadow-lord-cast"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Maul on Janix rebuilding his syndicate; Devon Izara as possible apprentice",
+  "src": "https://www.starwars.com/news/star-wars-maul-shadow-lord-cast",
+  "doubt": ""
+ },
+ {
+  "id": "c-most-wanted",
+  "worlds": [
+   {
+    "n": "Corellia",
+    "detail": "Han and Qi'ra flee the White Worms",
+    "src": "https://retrozap.com/star-wars-most-wanted-review/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Gang missions go wrong on Corellia and the pair run",
+  "src": "https://retrozap.com/star-wars-most-wanted-review/",
+  "doubt": ""
+ },
+ {
+  "id": "c-moving-target",
+  "worlds": [
+   {
+    "n": "Zastiga",
+    "detail": "rebel leadership meeting",
+    "src": "https://starwars.archivum.wiki/article/moving_target:_a_princess_leia_adventure"
+   },
+   {
+    "n": "Basteel",
+    "detail": "first beacon drop",
+    "src": "https://starwars.archivum.wiki/article/moving_target:_a_princess_leia_adventure"
+   },
+   {
+    "n": "Sesid",
+    "detail": "beacon planted on a volcano",
+    "src": "https://starwars.archivum.wiki/article/moving_target:_a_princess_leia_adventure"
+   },
+   {
+    "n": "Jaresh",
+    "detail": "team defends locals",
+    "src": "https://starwars.archivum.wiki/article/moving_target:_a_princess_leia_adventure"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Older Leia records a memoir of a decoy mission",
+  "src": "https://starwars.archivum.wiki/article/moving_target:_a_princess_leia_adventure",
+  "doubt": "Also a rendezvous at Yellow Moon (Corva system)."
+ },
+ {
+  "id": "c-myths-fables",
+  "worlds": [
+   {
+    "n": "Batuu",
+    "detail": "two tales, incl. The Black Spire",
+    "src": "https://www.theforce.net/story/bookreviews/Star_Wars_Myths_Fables_Review_184841.asp"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "Obi-Wan in The Knight & the Dragon",
+    "src": "https://www.theforce.net/story/bookreviews/Star_Wars_Myths_Fables_Review_184841.asp"
+   },
+   {
+    "n": "Jhas Krill",
+    "detail": "moon in The Witch and the Wookiee",
+    "src": "https://www.theforce.net/story/bookreviews/Star_Wars_Myths_Fables_Review_184841.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Nine tales, two set on Batuu",
+  "src": "https://www.theforce.net/story/bookreviews/Star_Wars_Myths_Fables_Review_184841.asp",
+  "doubt": ""
+ }
+]

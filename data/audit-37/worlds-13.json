@@ -1,0 +1,471 @@
+[
+ {
+  "id": "the-day-of-reckoning",
+  "worlds": [
+   {
+    "n": "Telos",
+    "detail": "Xanatos's mining scheme and the Sacred Pools",
+    "src": "https://starwars.archivum.wiki/article/jedi_apprentice:_the_day_of_reckoning"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "On Telos, Qui-Gon and Obi-Wan confront Xanatos, Qui-Gon's former apprentice, whose schemes are plundering the planet, including the land around its Sacred Pools.",
+  "why": "Synopsis states Xanatos's death at the climax.",
+  "src": "https://starwars.archivum.wiki/article/jedi_apprentice:_the_day_of_reckoning",
+  "doubt": "Former-apprentice fact from en.wikipedia.org/wiki/Jedi_Apprentice."
+ },
+ {
+  "id": "the-deadly-hunter",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Ona Nobis hunts Didi and then the Jedi",
+    "src": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/The_Deadly_Hunter.html"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Bounty hunter Ona Nobis targets Qui-Gon's friend Didi on Coruscant.",
+  "src": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/The_Deadly_Hunter.html",
+  "doubt": "Senator and Trade Federation trail not mentioned on the page."
+ },
+ {
+  "id": "the-evil-experiment",
+  "worlds": [
+   {
+    "n": "Simpla-12",
+    "detail": "Obi-Wan follows the clues and plans the rescue",
+    "src": "https://kaweah.freedombox.rocks/kiwix/wikipedia_en_all_maxi_2023-10/The_Evil_Experiment"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Obi-Wan deals with local security",
+    "src": "https://www.theforce.net/books/reviews/r_ja-evil-experiment.asp"
+   },
+   {
+    "n": "Sorrus",
+    "detail": "trail of Ona Nobis starts",
+    "src": "https://kaweah.freedombox.rocks/kiwix/wikipedia_en_all_maxi_2023-10/The_Evil_Experiment"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Zan Arbor holds Qui-Gon and takes his blood; Obi-Wan and Astri search.",
+  "src": "https://www.theforce.net/books/reviews/r_ja-evil-experiment.asp",
+  "doubt": "Sorrus: page calls it Nobis's home where the trail begins; on-page action there is not explicit."
+ },
+ {
+  "id": "the-dangerous-rescue",
+  "worlds": [
+   {
+    "n": "Simpla-12",
+    "detail": "raid on Zan Arbor's lab",
+    "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/The_Dangerous_Rescue.html"
+   },
+   {
+    "n": "Sorrus",
+    "detail": "Ona Nobis's trap in a desert cave",
+    "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/The_Dangerous_Rescue.html"
+   },
+   {
+    "n": "Belasco",
+    "detail": "water-borne outbreak and final confrontation",
+    "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/The_Dangerous_Rescue.html"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rescue raid, then an outbreak on Belasco that Zan Arbor is suspected of engineering.",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/The_Dangerous_Rescue.html",
+  "doubt": ""
+ },
+ {
+  "id": "the-ties-that-bind",
+  "worlds": [
+   {
+    "n": "Ragoon VI",
+    "detail": "opening training exercise",
+    "src": "https://starwars.archivum.wiki/article/jedi_apprentice:_the_ties_that_bind"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Tahl reports to the Council",
+    "src": "https://starwars.archivum.wiki/article/jedi_apprentice:_the_ties_that_bind"
+   },
+   {
+    "n": "New Apsolon",
+    "detail": "the twins and the Absolutes",
+    "src": "https://starwars.archivum.wiki/article/jedi_apprentice:_the_ties_that_bind"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "TheForce.net review confirms Tahl goes secretly and is late returning.",
+  "src": "https://www.theforce.net/books/reviews/r_ja-ties.asp",
+  "doubt": ""
+ },
+ {
+  "id": "the-death-of-hope",
+  "worlds": [
+   {
+    "n": "New Apsolon",
+    "detail": "search for the captured Tahl",
+    "src": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/The_Death_of_Hope.html"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Qui-Gon searches for Tahl on New Apsolon.",
+  "src": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/The_Death_of_Hope.html",
+  "doubt": ""
+ },
+ {
+  "id": "the-call-to-vengeance",
+  "worlds": [
+   {
+    "n": "New Apsolon",
+    "detail": "Qui-Gon hunts the rogue faction's leader",
+    "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/The_Call_to_Vengeance.html"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vengeful Qui-Gon pursues the faction leader after Tahl's death.",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/The_Call_to_Vengeance.html",
+  "doubt": "The starwars.archivum.wiki page for this title appears to describe The Only Witness."
+ },
+ {
+  "id": "the-only-witness",
+  "worlds": [
+   {
+    "n": "Frego",
+    "detail": "the Cobral family holds power",
+    "src": "https://ipfs.ssi.eecc.de/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/The_Only_Witness.html"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "the witness testifies",
+    "src": "https://ipfs.ssi.eecc.de/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/The_Only_Witness.html"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi protect a witness testifying against the Cobral crime family.",
+  "src": "https://ipfs.ssi.eecc.de/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/The_Only_Witness.html",
+  "doubt": "Murdered husband and hidden evidence not confirmed by the page."
+ },
+ {
+  "id": "the-threat-within",
+  "worlds": [
+   {
+    "n": "Vorzyd 4",
+    "detail": "sabotage and the Freelies gang",
+    "src": "https://starwars.archivum.wiki/article/jedi_apprentice:_the_threat_within"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Sabotage blamed on Vorzyd 5; youth gang Freelies is behind it.",
+  "src": "https://starwars.archivum.wiki/article/jedi_apprentice:_the_threat_within",
+  "doubt": ""
+ },
+ {
+  "id": "deceptions",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "inquiry into Bruck's death and sabotage",
+    "src": "https://kaweah.freedombox.rocks/kiwix/wikipedia_en_all_maxi_2023-10/Jedi_Apprentice_Deceptions"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Two time frames; Bruck's brother leads a bioship colony.",
+  "src": "https://www.theforce.net/books/reviews/r_ja-deceptions.asp",
+  "doubt": "Bioship and the planets it stops at are unnamed."
+ },
+ {
+  "id": "jedi-mace-windu",
+  "worlds": [
+   {
+    "n": "Ruul",
+    "detail": "Mace meets the dissident Jedi; duel with Sora Bulq",
+    "src": "https://starwars.archivum.wiki/article/mission_to_ruul_(clone_wars)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dissident Jedi meet Mace on Ruul; Ventress intervenes.",
+  "src": "https://starwars.archivum.wiki/article/mission_to_ruul_(clone_wars)",
+  "doubt": "Ruul page is a mission article that does not name the comic; TheForce.net comic page matches the plot but names no place."
+ },
+ {
+  "id": "the-glove-of-darth-vader",
+  "worlds": [
+   {
+    "n": "Kessel",
+    "detail": "Trioculus is presented as heir",
+    "src": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/The_Glove_of_Darth_Vader.html"
+   },
+   {
+    "n": "Mon Calamari",
+    "detail": "the glove is recovered from the ocean",
+    "src": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/The_Glove_of_Darth_Vader.html"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Trioculus, claiming to be Palpatine's son, hunts for Darth Vader's glove to prove his right to rule, while Luke and Admiral Ackbar follow the trail to Mon Calamari.",
+  "why": "Plot ends with Trioculus taking the glove; Luke finding the Lost City belongs to book 2.",
+  "src": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/The_Glove_of_Darth_Vader.html",
+  "doubt": "Lost City in book 2: https://starwars.archivum.wiki/article/the_lost_city_of_the_jedi"
+ },
+ {
+  "id": "the-lost-city-of-the-jedi",
+  "worlds": [
+   {
+    "n": "Yavin 4",
+    "detail": "hidden city beneath the rain forest; forest fires",
+    "src": "https://starwars.archivum.wiki/article/the_lost_city_of_the_jedi"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Kenobi's vision points Luke to the city where Ken lives with droids.",
+  "src": "https://starwars.archivum.wiki/article/the_lost_city_of_the_jedi",
+  "doubt": ""
+ },
+ {
+  "id": "zorba-the-hutt-s-revenge",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Droidfest",
+    "src": "https://starwars.archivum.wiki/article/zorba_the_hutt's_revenge"
+   },
+   {
+    "n": "Bespin",
+    "detail": "Cloud City sabacc game",
+    "src": "https://starwars.archivum.wiki/article/zorba_the_hutt's_revenge"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Zorba wins Cloud City from Lando with marked cards.",
+  "src": "https://starwars.archivum.wiki/article/zorba_the_hutt's_revenge",
+  "doubt": ""
+ },
+ {
+  "id": "mission-from-mount-yoda",
+  "worlds": [
+   {
+    "n": "Dagobah",
+    "detail": "DRAPAC base on Mount Yoda",
+    "src": "https://starwars.archivum.wiki/article/mission_from_mount_yoda"
+   },
+   {
+    "n": "Duro",
+    "detail": "looted artifacts and a hidden cavern",
+    "src": "https://starwars.archivum.wiki/article/mission_from_mount_yoda"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "A Duro native brings word to the Rebels on Dagobah that stormtroopers are looting his world's artifacts, while a prophecy says the Empire's next leader is waiting on Duro.",
+  "why": "Finding Triclops is the late-book payoff; the page does not call the Duro trip a rescue.",
+  "src": "https://starwars.archivum.wiki/article/mission_from_mount_yoda",
+  "doubt": "Judgment call on whether revealing Triclops counts as the ending."
+ },
+ {
+  "id": "queen-of-the-empire",
+  "worlds": [
+   {
+    "n": "Chad",
+    "detail": "hurricane and hospital, Han proposes",
+    "src": "https://starwars.archivum.wiki/article/queen_of_the_empire"
+   },
+   {
+    "n": "Hologram Fun World",
+    "detail": "Leia is abducted during a magic show",
+    "src": "https://starwars.archivum.wiki/article/queen_of_the_empire"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "Zorba is thrown into the Pit of Carkoon",
+    "src": "https://en.wikipedia.org/wiki/Jedi_Prince"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Proposal, planned secret wedding, Zorba's spy reports Leia alive.",
+  "src": "https://starwars.archivum.wiki/article/queen_of_the_empire",
+  "doubt": "Tatooine relies on the series article placing the Pit of Carkoon there."
+ },
+ {
+  "id": "prophets-of-the-dark-side",
+  "worlds": [
+   {
+    "n": "Yavin 4",
+    "detail": "Lost City and Rebel base",
+    "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Prophets_of_the_Dark_Side"
+   },
+   {
+    "n": "Arzid",
+    "detail": "Luke and Ken are captured",
+    "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Prophets_of_the_Dark_Side"
+   },
+   {
+    "n": "Scardia",
+    "detail": "the Prophets' space station",
+    "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Prophets_of_the_Dark_Side"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Kadann, Supreme Prophet of the Dark Side, works to make his prophecies come true, while a tooth implant turns the sleepwalking Triclops into an unwitting leak of Rebel secrets.",
+  "why": "Ken gives up the city because Kadann threatens Luke and offers to name his father, not through false word from Triclops.",
+  "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Prophets_of_the_Dark_Side",
+  "doubt": ""
+ },
+ {
+  "id": "jedi-quest-comic",
+  "worlds": [
+   {
+    "n": "Ilum",
+    "detail": "Anakin gets his lightsaber crystal",
+    "src": "https://reviewsfrommycouch.com/?p=3340"
+   },
+   {
+    "n": "Nar Shaddaa",
+    "detail": "captured Anakin works in spice factories",
+    "src": "https://www.darkhorse.com/comics/99-321/star-wars-jedi-quest-3-of-4"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dark Horse issue 1 text mentions Anakin's fears including Darth Maul.",
+  "src": "https://darkhorse.com/Comics/99-309/Star-Wars-Jedi-Quest-1-of-4",
+  "doubt": "The comic appears to tell the same Krayn story as Path to Truth; synopsis omits Krayn."
+ },
+ {
+  "id": "path-to-truth",
+  "worlds": [
+   {
+    "n": "Ilum",
+    "detail": "Anakin builds his lightsaber",
+    "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Path_to_Truth.html"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Lightsaber on Ilum, then a mission against the slaver Krayn.",
+  "src": "https://bafybeiemxf5abjwjbikoz4mc3a3dla6ual3jsgpdr4cjr3oz3evfyavhwq.ipfs.4everland.io/wiki/Path_to_Truth.html",
+  "doubt": "Mos Espa raid on Tatooine looks like a flashback, so left out."
+ },
+ {
+  "id": "the-trail-of-the-jedi",
+  "worlds": [
+   {
+    "n": "Ragoon VI",
+    "detail": "training exercise hunted by bounty hunters",
+    "src": "https://en.wikipedia.org/wiki/Jedi_Quest"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Bounty hunters hired by Granta Omega go after the Jedi.",
+  "src": "https://en.wikipedia.org/wiki/Jedi_Quest",
+  "doubt": ""
+ },
+ {
+  "id": "the-master-of-disguise",
+  "worlds": [
+   {
+    "n": "Haariden",
+    "detail": "rescue of scientists in a civil war",
+    "src": "https://www.theforce.net/books/reviews/r_jedi-quest-4.asp"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "hunt for Omega and Anakin's training",
+    "src": "https://www.theforce.net/books/reviews/r_jedi-quest-4.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Haariden rescue, Omega behind the conflict.",
+  "src": "https://www.theforce.net/books/reviews/r_jedi-quest-4.asp",
+  "doubt": "Volcanic eruption and disguise to bait Anakin not mentioned on the page."
+ },
+ {
+  "id": "the-school-of-fear",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Anakin and Ferus go undercover at a school to find a senator's son.",
+  "src": "https://www.theforce.net/books/reviews/r_jedi-quest-5.asp",
+  "doubt": "Andara is not named on the page; no world listed."
+ },
+ {
+  "id": "the-shadow-trap",
+  "worlds": [
+   {
+    "n": "Mawan",
+    "detail": "war among three crime lords",
+    "src": "https://www.theforce.net/books/reviews/r_jedi-quest-6.asp"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Troubled by a vision he cannot explain, Anakin goes with Obi-Wan and Yaddle to war-torn Mawan, where three crime lords loot the surface and civilians hide underground.",
+  "why": "Synopsis gives Yaddle's death and how the battle is won.",
+  "src": "https://www.theforce.net/books/reviews/r_jedi-quest-6.asp",
+  "doubt": ""
+ },
+ {
+  "id": "the-moment-of-truth",
+  "worlds": [
+   {
+    "n": "Uziel system",
+    "detail": "civil war, capture and prison camp",
+    "src": "https://www.theforce.net/books/reviews/r_jedi-quest-7.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Anakin is captured and drugged by a scientist tied to Qui-Gon's past.",
+  "src": "https://www.theforce.net/books/reviews/r_jedi-quest-7.asp",
+  "doubt": "Vanqor is not named on the page (it names only the Uziel system); verify."
+ },
+ {
+  "id": "the-changing-of-the-guard",
+  "worlds": [
+   {
+    "n": "Romin",
+    "detail": "undercover hunt for Zan Arbor",
+    "src": "https://www.theforce.net/books/reviews/r_jedi-quest-8.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi pose as thieves on Romin.",
+  "src": "https://www.theforce.net/books/reviews/r_jedi-quest-8.asp",
+  "doubt": ""
+ },
+ {
+  "id": "the-false-peace",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Senate fight over the Jedi Order",
+    "src": "https://theforce.net/books/reviews/r_jedi-quest-9.asp"
+   },
+   {
+    "n": "Falleen",
+    "detail": "opening of the story",
+    "src": "https://theforce.net/books/reviews/r_jedi-quest-9.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Senate weighs dropping the Jedi; Palpatine takes Anakin under his wing.",
+  "src": "https://theforce.net/books/reviews/r_jedi-quest-9.asp",
+  "doubt": "Falleen rests on a single summarized review."
+ }
+]

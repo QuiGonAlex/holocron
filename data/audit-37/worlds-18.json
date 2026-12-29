@@ -1,0 +1,399 @@
+[
+ {
+  "id": "republic-starcrash",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Raph-Elan crashes on an unnamed planetoid; droid-held village, Princess Lourdes due to marry Lord Gar-oth.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_sw27.asp",
+  "doubt": "No world is named."
+ },
+ {
+  "id": "republic-the-hunt-for-aurra-sing",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Sing's attack; aftermath at the Temple",
+    "src": "https://starwars.archivum.wiki/article/Hunt_for_Aurra_Sing"
+   },
+   {
+    "n": "Kamdon system",
+    "detail": "ambush and hunt on an unnamed jungle planet",
+    "src": "https://starwars.archivum.wiki/article/Hunt_for_Aurra_Sing"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ki-Adi-Mundi, Hett and Gallia are sent after Sing.",
+  "src": "https://starwars.archivum.wiki/article/Hunt_for_Aurra_Sing",
+  "doubt": ""
+ },
+ {
+  "id": "republic-the-devaronian-version",
+  "worlds": [
+   {
+    "n": "Nar Shaddaa",
+    "detail": "cantina where Villie tells his story",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars_(1998)_40"
+   },
+   {
+    "n": "Golden Nyss Shipyards",
+    "detail": "Yinchorri raid on the station",
+    "src": "https://starwars.archivum.wiki/article/Star_Wars_(1998)_40"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Villie narrates his own account of provoking the Yinchorri.",
+  "src": "https://starwars.archivum.wiki/article/Star_Wars_(1998)_40",
+  "doubt": "Yinchorri world and Temple planet not named on the page."
+ },
+ {
+  "id": "republic-honor-and-duty",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "murder case around the Senate and 500 Republica",
+    "src": "https://starwars.archivum.wiki/article/Sagoro_Autem"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Autem investigates a senator's murder; Obi-Wan and Anakin guard the successor.",
+  "src": "https://starwars.archivum.wiki/article/Sagoro_Autem",
+  "doubt": "Page does not name the planet for the case; Coruscant follows from the Senate Building and 500 Republica. 'Fourth of his family' not checked."
+ },
+ {
+  "id": "republic-sacrifice",
+  "worlds": [
+   {
+    "n": "The Wheel",
+    "detail": "Secura finds Vos; data disc theft",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw49.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Secura goes to The Wheel; Vos undercover as a mercenary; disc on an attack on Kamino.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_sw49.asp",
+  "doubt": ""
+ },
+ {
+  "id": "republic-the-new-face-of-war",
+  "worlds": [
+   {
+    "n": "Ohma-D'Un",
+    "detail": "gassed Gungan colony, fight with Durge",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw51.asp"
+   },
+   {
+    "n": "Naboo",
+    "detail": "Jedi summoned and briefed",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw51.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Gas massacre at a Gungan colony on a Naboo moon; Durge and Ventress.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_sw51.asp",
+  "doubt": ""
+ },
+ {
+  "id": "republic-double-blind",
+  "worlds": [
+   {
+    "n": "Nar Shaddaa",
+    "detail": "Vos's spy work; Kolar confronts him",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw54.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vos spies on Nar Shaddaa; Kolar arrives to arrest him as fallen.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_sw54.asp",
+  "doubt": ""
+ },
+ {
+  "id": "republic-enemy-lines",
+  "worlds": [
+   {
+    "n": "Aargonar",
+    "detail": "crash, desert and cavern crossing",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw59.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Anakin and A'Sharad Hett cross Aargonar to reach their lines.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_sw59.asp",
+  "doubt": ""
+ },
+ {
+  "id": "republic-dead-ends",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Pirates attack Organa's ship; Valorum warns of treachery in the Senate.",
+  "src": "https://www.darkhorse.com/Comics/13-075/Star-Wars-Republic-61",
+  "doubt": "No planet named on the Dark Horse or TheForce.net pages."
+ },
+ {
+  "id": "republic-striking-from-the-shadows",
+  "worlds": [
+   {
+    "n": "Korriban",
+    "detail": "Vos retrieves a Sith holocron",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw63.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vos serves Dooku, takes a holocron and assassinates a senator.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_sw63.asp",
+  "doubt": ""
+ },
+ {
+  "id": "republic-bloodlines",
+  "worlds": [
+   {
+    "n": "Merson",
+    "detail": "battle and Jedi patrol",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw64.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Palpatine mourns Ronhar Kim; their bond told in reverse.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_sw64.asp",
+  "doubt": "Review gives little on the 'powerful enemy' framing; Naboo not clearly a scene."
+ },
+ {
+  "id": "republic-show-of-force",
+  "worlds": [
+   {
+    "n": "Null",
+    "detail": "bounty hunters attack Jedi",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw65.asp"
+   },
+   {
+    "n": "The Rig",
+    "detail": "Crimson Nova station, Windu's confrontation",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw65.asp"
+   },
+   {
+    "n": "New Holstice",
+    "detail": "Tholme with injured T'ra Saa",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw65.asp"
+   },
+   {
+    "n": "Ryloth",
+    "detail": "Jedi find Vos's recording",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw66.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Bounty on Jedi; Windu takes a team to the Crimson Nova headquarters.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_sw65.asp",
+  "doubt": ""
+ },
+ {
+  "id": "republic-forever-young",
+  "worlds": [
+   {
+    "n": "Zaadja",
+    "detail": "diversion led by Obi-Wan and Anakin",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw67.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Diversion on Zaadja lets Tohno attack a droid-making hive.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_sw67.asp",
+  "doubt": "Hive's planet not stated."
+ },
+ {
+  "id": "republic-armor",
+  "worlds": [
+   {
+    "n": "Honoghr",
+    "detail": "temple where Aayla meets Vos",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw68.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Aayla and Bly retrieve a Separatist package on Honoghr; Vos is there.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_sw68.asp",
+  "doubt": "Marvel says 'lost plans for a Separatist secret weapon'; TheForce.net describes a toxin and instrument package. 'Superweapon' may overstate."
+ },
+ {
+  "id": "republic-trackdown",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Vos follows clues about the Sith",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw73.asp"
+   },
+   {
+    "n": "Anzat",
+    "detail": "Tholme and Aayla search for Sora Bulq",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw72.asp"
+   },
+   {
+    "n": "Saleucami",
+    "detail": "Tholme finds the Morgukai clone army",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw73.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vos hunts the Sith master; Tholme tracks Sora Bulq.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_sw72.asp",
+  "doubt": ""
+ },
+ {
+  "id": "republic-loyalties",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Autem hides in the lower levels",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_sw78.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Autem, pressed into the Imperial navy, flees Vader.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_sw78.asp",
+  "doubt": ""
+ },
+ {
+  "id": "riptide",
+  "worlds": [
+   {
+    "n": "Fhost",
+    "detail": "Junker finds the clones; Farpoint city",
+    "src": "https://starwars.archivum.wiki/article/Riptide_(novel)"
+   },
+   {
+    "n": "Korriban",
+    "detail": "One Sith plot against Jaden",
+    "src": "https://starwars.archivum.wiki/article/Riptide_(novel)"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jaden tracks escaped Jedi-Sith clones to a Rakatan station.",
+  "src": "https://starwars.archivum.wiki/article/Riptide_(novel)",
+  "doubt": "Station and its planet are unnamed."
+ },
+ {
+  "id": "river-of-chaos",
+  "worlds": [
+   {
+    "n": "M'Haeli",
+    "detail": "Imperial officer watches the governor; Rebels, Leia",
+    "src": "https://www.darkhorse.com/Comics/94-200/Star-Wars-River-of-Chaos-1-of-4"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Palpatine sends an Imperial pilot to spy on M'Haeli's governor.",
+  "src": "https://www.darkhorse.com/Comics/94-200/Star-Wars-River-of-Chaos-1-of-4",
+  "doubt": ""
+ },
+ {
+  "id": "weg-d6-rpg",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "West End Games, 1987-1999; its books laid groundwork for the Expanded Universe and were given to Zahn.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_The_Roleplaying_Game",
+  "doubt": ""
+ },
+ {
+  "id": "wotc-d20-rpg",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "2000 core, 2002 Revised, 2007 Saga; KOTOR and Legacy guides; license ended May 2010.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars_Roleplaying_Game_(Wizards_of_the_Coast)",
+  "doubt": ""
+ },
+ {
+  "id": "ffg-rpg",
+  "worlds": [
+   {
+    "n": "Corellia",
+    "detail": "adventure Under a Black Sun",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Roleplaying_Game_(Fantasy_Flight_Games)"
+   },
+   {
+    "n": "Saleucami",
+    "detail": "adventure Mask of the Pirate Queen",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Roleplaying_Game_(Fantasy_Flight_Games)"
+   },
+   {
+    "n": "Xorrrn",
+    "detail": "adventure Friends Like These",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars_Roleplaying_Game_(Fantasy_Flight_Games)"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Fantasy Flight's three interlocking lines: Edge of the Empire for fringe scoundrels, Age of Rebellion for Rebel fighters, Force and Destiny for Force users under the Empire.",
+  "why": "Wikipedia gives the three lines and their protagonists; the Wookieepedia canon-policy mirror lists only certain books as canon and marks line books that apply to both continuities as BOTH.",
+  "src": "https://starwars.archivum.wiki/article/WP:FFG",
+  "doubt": "'Canon throughout' claim for AoR and F&D is not supported; the per-book lists were blank in the capture, so check by hand. Worlds are single published adventures, not main settings."
+ },
+ {
+  "id": "routine-valor",
+  "worlds": [
+   {
+    "n": "Sarrish",
+    "detail": "Cody's troops fight for an anti-aircraft gun",
+    "src": "https://theforce.net/comics/darkhorse/cp_fcbd2006.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Gunship shot down on Sarrish; Cody leads clones up to a droid-held gun. Publisher summary matches the synopsis.",
+  "src": "https://theforce.net/comics/darkhorse/cp_fcbd2006.asp",
+  "doubt": ""
+ },
+ {
+  "id": "emergency-in-escape-pod-four",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Stuart, the droids and Forbee-X flee in a pod past asteroids and land on an unnamed planet.",
+  "src": "https://theforce.net/books/reviews/swsa-emergency.asp",
+  "doubt": "Only planet is unnamed."
+ },
+ {
+  "id": "journey-across-planet-x",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Stranded on an unnamed planet, the group must reach a Rebel camp within 48 hours.",
+  "src": "https://theforce.net/books/reviews/swsa-planetx.asp",
+  "doubt": "Only planet is unnamed."
+ },
+ {
+  "id": "scourge",
+  "worlds": [],
+  "syn": "wrong",
+  "newSyn": "Jedi archivist Mander Zuma looks into his former apprentice's death, a trail that leads to Hutt Space, the Tempest spice and a tangle of smugglers and crime lords.",
+  "why": "Mander Zuma investigates his former apprentice's death; the spice is Tempest; no page connects it to the Sith.",
+  "src": "https://mikevangerpen.blogspot.com/2012/05/book-review-star-wars-scourge-spoilers.html",
+  "doubt": "'Sith poison' rests on absence: two reviews, the publisher page, Youtini and a TheForce.net interview never mention Sith."
+ },
+ {
+  "id": "secrets-of-the-jedi",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jedi protect young Taly from bounty hunters; reunion during the Clone Wars.",
+  "src": "https://theforce.net/books/reviews/r_secretsofthejedi.asp",
+  "doubt": "No page opened names where scenes occur."
+ }
+]

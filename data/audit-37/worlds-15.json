@@ -1,0 +1,458 @@
+[
+ {
+  "id": "knights-of-the-old-republic-demon",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Youtini summary matches.",
+  "src": "https://youtini.com/book/knights-of-the-old-republic-volume-9-demon-graphic-novel",
+  "doubt": "Author commentary mentions an Osadia lab, but not clearly as a present-day scene; left out."
+ },
+ {
+  "id": "war",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Youtini: Zayne drafted to the front and captured.",
+  "src": "https://youtini.com/book/knights-of-the-old-republic-volume-10-war-graphic-novel",
+  "doubt": "No page names the worlds; Phaeda, Essien, Halthor are only mentioned in author commentary."
+ },
+ {
+  "id": "legacy-vol-2-prisoner-of-the-floating-wo",
+  "worlds": [
+   {
+    "n": "Carreras Minor",
+    "detail": "Ania's junkyard on its moon",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_legacy:_prisoner_of_the_floating_world"
+   },
+   {
+    "n": "Mala",
+    "detail": "floating world in the Surd Nebula; Val held, climax",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_legacy:_prisoner_of_the_floating_world"
+   },
+   {
+    "n": "Carreras Major",
+    "detail": "chase and communications array",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_legacy:_prisoner_of_the_floating_world"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ania finds droid and lightsaber; Darth Wredd poses as an Imperial Knight.",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_legacy:_prisoner_of_the_floating_world",
+  "doubt": ""
+ },
+ {
+  "id": "legacy-vol-2-wanted-ania-solo",
+  "worlds": [
+   {
+    "n": "Carreras Minor",
+    "detail": "Ania's junkyard moon; bounty hunter attacks",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_legacy_volume_ii_book_3%E2%80%94wanted:_ania_solo"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "bounty ordered, tribunal, Jao jailed",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_legacy_volume_ii_book_3%E2%80%94wanted:_ania_solo"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ania accused of killing Knight Teemen Alton and hunted.",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_legacy_volume_ii_book_3%E2%80%94wanted:_ania_solo",
+  "doubt": "Much of the chase is on an unnamed world. Note lists #11-15; not checked."
+ },
+ {
+  "id": "legacy-vol-2-empire-of-one",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Jao imprisoned; Ania meets the Empress",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_legacy_volume_ii_book_4%E2%80%94empire_of_one"
+   },
+   {
+    "n": "Mala",
+    "detail": "Sith trap and final duel",
+    "src": "https://starwars.archivum.wiki/article/star_wars:_legacy_volume_ii_book_4%E2%80%94empire_of_one"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Ania gets a rescue mission for Jao; Wredd's trap on Mala.",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_legacy_volume_ii_book_4%E2%80%94empire_of_one",
+  "doubt": ""
+ },
+ {
+  "id": "legacy-broken",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Jedi Temple destroyed, Krayt takes the throne",
+    "src": "https://theforce.net/comics/darkhorse/cp_legacy01.asp"
+   },
+   {
+    "n": "Ossus",
+    "detail": "Sith attack the Jedi Academy",
+    "src": "https://theforce.net/comics/darkhorse/cp_legacy01.asp"
+   },
+   {
+    "n": "Socorro",
+    "detail": "Cade delivers bounties to Rav",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy03.asp"
+   },
+   {
+    "n": "Vendaxa",
+    "detail": "rescue of Princess Marasiah; fight with Darth Talon",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy07.asp"
+   },
+   {
+    "n": "Bastion",
+    "detail": "Roan Fel's refuge",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy07.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#1: Temple destroyed, Emperor's double killed, Sith rise.",
+  "src": "https://theforce.net/comics/darkhorse/cp_legacy01.asp",
+  "doubt": ""
+ },
+ {
+  "id": "legacy-allies",
+  "worlds": [
+   {
+    "n": "Bastion",
+    "detail": "Fel and Calixte's politics; Fel's escape",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy08.asp"
+   },
+   {
+    "n": "Caamas",
+    "detail": "battle where the Alliance surrenders",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy08.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#8: set seven years before #1; Calixte, Maladi and Veed plot against Fel.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_legacy08.asp",
+  "doubt": "Issue is wholly a prequel set seven years before #1."
+ },
+ {
+  "id": "legacy-trust-issues",
+  "worlds": [
+   {
+    "n": "The Wheel",
+    "detail": "station; Alliance-Fel talks and shuttle attack",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy10.asp"
+   },
+   {
+    "n": "Ossus",
+    "detail": "Corde and Torlin search for Cade; jungle chase",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy10.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#10: Alliance-Imperial talks on the Wheel station sabotaged by Sith spy's droids; Corde protects Cade.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_legacy10.asp",
+  "doubt": "Only part 2 (#10) read; the Wheel station is also a scene. Waking a spy is from part 1, unverified."
+ },
+ {
+  "id": "legacy-the-ghosts-of-ossus",
+  "worlds": [
+   {
+    "n": "Ossus",
+    "detail": "Cade hides in the Jedi Temple ruins and trains",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy11.asp"
+   },
+   {
+    "n": "Socorro",
+    "detail": "Rav betrays Syn and Blue",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy11.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#11: Cade on Ossus; Rav hands Deliah and Jariah to Moff Calixte on Socorro.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_legacy11.asp",
+  "doubt": ""
+ },
+ {
+  "id": "legacy-ready-to-die",
+  "worlds": [
+   {
+    "n": "Munto Codru",
+    "detail": "Sith crush clan resistance",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy13.asp"
+   },
+   {
+    "n": "Bastion",
+    "detail": "assassination attempt on Roan Fel",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy13.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#13: Sith move on Munto Codru and send Darth Kruhl to kill Fel on Bastion.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_legacy13.asp",
+  "doubt": ""
+ },
+ {
+  "id": "legacy-claws-of-the-dragon",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Cade goes into the Sith Temple to rescue Hosk Trey'lis",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy14.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#14 and collection review: Cade goes to a Sith-held world to rescue a Jedi; Krayt wants him alive.",
+  "src": "https://theslingsandarrows.com/?p=3998",
+  "doubt": "Only #14 of #14-19 read for scenes."
+ },
+ {
+  "id": "legacy-indomitable",
+  "worlds": [
+   {
+    "n": "Mon Calamari",
+    "detail": "orbital shipyards where the Imperious is seized",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy20.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#20: Stazi takes the bait of the Imperious at Mon Calamari.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_legacy20.asp",
+  "doubt": ""
+ },
+ {
+  "id": "legacy-the-wrath-of-the-dragon",
+  "worlds": [
+   {
+    "n": "Dac",
+    "detail": "Krayt's massacre of the Mon Calamari; Imperial Knights rescue Monia",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy22.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#22: Krayt punishes Dac after the Imperious is stolen.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_legacy22.asp",
+  "doubt": "Synopsis says effects reach the Outer Rim; the review does not say this."
+ },
+ {
+  "id": "legacy-loyalties",
+  "worlds": [
+   {
+    "n": "Socorro",
+    "detail": "Cade's crew takes back the Grinning Liar from Rav",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy23.asp"
+   },
+   {
+    "n": "Bastion",
+    "detail": "Roan Fel and his Imperial Knights",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy23.asp"
+   },
+   {
+    "n": "Iego",
+    "detail": "crew defends Rawk's Nest from Black Sun",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy23.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#23 covers part 1 only.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_legacy23.asp",
+  "doubt": "Part 1 shows Cade beating Rav's hunters and recovering a ship; 'goes after Rav himself' only partly checked."
+ },
+ {
+  "id": "legacy-the-hidden-temple",
+  "worlds": [
+   {
+    "n": "Taivas",
+    "detail": "hidden Jedi temple where Cade pitches killing Krayt",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy25.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#25: Cade and Bantha Rawk seek the Jedi on Taivas; Imperial Knights follow a beacon.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_legacy25.asp",
+  "doubt": ""
+ },
+ {
+  "id": "legacy-into-the-core",
+  "worlds": [
+   {
+    "n": "Prakith",
+    "detail": "Andeddu's fortress and true tomb",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy27.asp"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Darth Wyyrlok braves the Deep Core for Andeddu's fortress on Prakith, seeking the secret of surviving death as Darth Krayt's body fails him.",
+  "why": "#27: Wyyrlok seeks how to preserve a body after death at Andeddu's resting place on Prakith, not his birthplace.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_legacy27.asp",
+  "doubt": "Only the 'birthplace' claim conflicts: the page calls Prakith Andeddu's true resting place."
+ },
+ {
+  "id": "legacy-vector",
+  "worlds": [
+   {
+    "n": "Had Abbadon",
+    "detail": "Muur's trap for Darth Krayt and battle",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy30.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#28 and #30: Celeste Morne and Muur join the story; trap on Had Abbadon.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_legacy28.asp",
+  "doubt": ""
+ },
+ {
+  "id": "legacy-fight-another-day",
+  "worlds": [
+   {
+    "n": "Dac",
+    "detail": "Mon Cal Rangers protect survivors from the extermination",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy32.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#32: Rangers guard refugees; Sith wake a Leviathan.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_legacy32.asp",
+  "doubt": "Part 1 only; the unlikely source of help not checked."
+ },
+ {
+  "id": "legacy-storms",
+  "worlds": [
+   {
+    "n": "Kiffex",
+    "detail": "Azlyn brought to Droo and Bantha Rawk",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy34.asp"
+   },
+   {
+    "n": "Kiffu",
+    "detail": "Rawk fits Azlyn with a cybernetic suit",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy34.asp"
+   },
+   {
+    "n": "Korriban",
+    "detail": "Wyyrlok conceals Krayt's body",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy34.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#34: Cade brings the dying Azlyn to Rawk on Kiffex and Kiffu.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_legacy34.asp",
+  "doubt": "Part 1 does not show the lightning-storm flight in detail."
+ },
+ {
+  "id": "legacy-renegade",
+  "worlds": [
+   {
+    "n": "Ralltiir",
+    "detail": "Alliance and Fel fleets fight the Third Imperial Fleet",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_legacy36.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#36: joint battle at Ralltiir; Stazi stops Fenel firing on lifepods.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_legacy36.asp",
+  "doubt": ""
+ },
+ {
+  "id": "legacy-rogue-s-end",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rogue Squadron rescues Mon Cal refugees; Sith and a Mandalorian hunter interfere; Karr central.",
+  "src": "https://starwars.archivum.wiki/article/legacy_(2006)_41",
+  "doubt": ""
+ },
+ {
+  "id": "legacy-divided-loyalties",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dark Horse: Alliance, Fel Imperials and hidden Jedi fight the Sith; suspected traitor.",
+  "src": "https://www.darkhorse.com/comics/16-141/star-wars-legacy-42-divided-loyalties/",
+  "doubt": ""
+ },
+ {
+  "id": "legacy-the-fate-of-dac",
+  "worlds": [
+   {
+    "n": "Dac",
+    "detail": "Stazi tries to evacuate the Mon Calamari",
+    "src": "https://starwars.archivum.wiki/article/legacy_(2006)_47"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Sith poison Dac's seas; Stazi races to evacuate.",
+  "src": "https://starwars.archivum.wiki/article/legacy_(2006)_47",
+  "doubt": ""
+ },
+ {
+  "id": "legacy-extremes",
+  "worlds": [
+   {
+    "n": "Korriban",
+    "detail": "captured Princess Marasiah is taken there",
+    "src": "https://www.darkhorse.com/comics/16-989/star-wars-legacy-48-extremes-part-1/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dark Horse #48: Cade wars on the Sith as the galaxy nears all-out war.",
+  "src": "https://www.darkhorse.com/comics/16-989/star-wars-legacy-48-extremes-part-1/",
+  "doubt": ""
+ },
+ {
+  "id": "legacy-war",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "final fight with Krayt",
+    "src": "https://reviewsfrommycouch.com/?p=3007"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Review of War: alliance fights the Sith; Cade faces Krayt.",
+  "src": "https://reviewsfrommycouch.com/?p=3007",
+  "doubt": ""
+ },
+ {
+  "id": "betrayal",
+  "worlds": [
+   {
+    "n": "Adumar",
+    "detail": "Jacen and Ben's mission",
+    "src": "https://en.wikipedia.org/wiki/Legacy_of_the_Force:_Betrayal"
+   },
+   {
+    "n": "Centerpoint Station",
+    "detail": "Jacen and Ben disable it",
+    "src": "https://en.wikipedia.org/wiki/Legacy_of_the_Force:_Betrayal"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Jacen and Ben return there",
+    "src": "https://en.wikipedia.org/wiki/Legacy_of_the_Force:_Betrayal"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Series article, Betrayal section: Jacen's turn toward Lumiya.",
+  "src": "https://en.wikipedia.org/wiki/Legacy_of_the_Force:_Betrayal",
+  "doubt": ""
+ }
+]

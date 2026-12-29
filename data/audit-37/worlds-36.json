@@ -1,0 +1,369 @@
+[
+ {
+  "id": "boba-fett-and-the-ship-of-fear",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Map to the wrecked liner Reverie, relic, two rival brothers, something lurking.",
+  "src": "https://www.darkhorse.com/books/16-619/star-wars-adventures-boba-fett-and-the-ship-of-fear/",
+  "doubt": "No page read names a planet or system; the only setting given is the ship Reverie."
+ },
+ {
+  "id": "jango-fett-vs-the-razor-eaters",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Dooku finds a conspiracy and turns to Jango Fett.",
+  "src": "https://youtini.com/book/star-wars-adventures-game-book-4-jango-fett-vs-the-razor-eaters",
+  "doubt": "Only a short premise found; no page names a planet."
+ },
+ {
+  "id": "shadow-games",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Charn hires Dash in Mos Eisley, later Han",
+    "src": "https://starwars.archivum.wiki/article/javul_charn"
+   },
+   {
+    "n": "Rodia",
+    "detail": "concert in Equator City, stage sabotage",
+    "src": "https://starwars.archivum.wiki/article/javul_charn"
+   },
+   {
+    "n": "Christophsis",
+    "detail": "concerts in Chaleydonia",
+    "src": "https://starwars.archivum.wiki/article/javul_charn"
+   },
+   {
+    "n": "Falleen",
+    "detail": "concerts and an assassin attack",
+    "src": "https://starwars.archivum.wiki/article/javul_charn"
+   },
+   {
+    "n": "Bannistar Station",
+    "detail": "station concert, assassin strikes again",
+    "src": "https://starwars.archivum.wiki/article/javul_charn"
+   },
+   {
+    "n": "Alderaan",
+    "detail": "cargo delivered in Aldera",
+    "src": "https://starwars.archivum.wiki/article/javul_charn"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Broke Dash guards Javul Charn's tour; Black Sun threat; Han joins.",
+  "src": "https://www.theforce.net/books/reviews/r_shadowgames.asp",
+  "doubt": "World list cut to 6; the article also has Coruscant (before the tour), the Circarpous system and Commenor."
+ },
+ {
+  "id": "the-will-of-darth-vader",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vader must work with captured smuggler Luca to reach a base in a shifting asteroid field.",
+  "src": "https://youtini.com/media/will-of-darth-vader",
+  "doubt": "Archivum says they crash on a planet hiding the base, but it is unnamed."
+ },
+ {
+  "id": "curse-of-the-black-hole-pirates",
+  "worlds": [
+   {
+    "n": "Defense Force Station Ifpe'a",
+    "detail": "Chiss station attacked by Separatists",
+    "src": "https://starwars.archivum.wiki/article/nuru_kungurama"
+   },
+   {
+    "n": "Plundermoon",
+    "detail": "Nuru activates the Infinity Gate",
+    "src": "https://starwars.archivum.wiki/article/nuru_kungurama"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Diplomatic mission to the Unknown Regions; black hole; Black Hole Pirates.",
+  "src": "https://www.theforce.net/books/reviews/r_secretmiss-2.asp",
+  "doubt": "The archivum page does not label sections by book; assignment to this volume is inferred from matching events (station attack, black hole)."
+ },
+ {
+  "id": "duel-at-shattered-rock",
+  "worlds": [
+   {
+    "n": "Vaced",
+    "detail": "landing, swoop chase, duel at Shattered Rock canyon",
+    "src": "https://starwars.archivum.wiki/article/nuru_kungurama"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Palpatine orders Breakout Squad to escort new allies to Coruscant; a Mandalorian assassin arrives.",
+  "src": "https://www.theforce.net/books/reviews/r_secretmiss-3.asp",
+  "doubt": "Saboteur claim not confirmed by the page. Book assignment of the archivum section is inferred (swoop chase, Mandalorian duel)."
+ },
+ {
+  "id": "the-mandalorian-armor",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Dengar and Neelah rescue Fett in the Dune Sea",
+    "src": "https://www.theforce.net/books/reviews/tbhw_tma.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Fett survives the Sarlacc; flashbacks show the plot to break the Bounty Hunters Guild.",
+  "src": "https://www.theforce.net/books/reviews/tbhw_tma.asp",
+  "doubt": "The text returned named the Dune Sea and Sarlacc, not the word Tatooine. Other worlds not found."
+ },
+ {
+  "id": "insider-short-fiction",
+  "worlds": [],
+  "syn": "wrong",
+  "newSyn": "Short Star Wars stories from Star Wars Insider, Gamer and ebook releases, published over many years and not gathered into a single collection.",
+  "why": "A list of Insider, Gamer and ebook stories dates many well before Restraint (27/12/2011), e.g. Gamer stories from 2000, and says Restraint appeared in an edition of Darth Maul: Shadow Hunter.",
+  "src": "https://callumscantina.com/sweu-resources/short-stories/",
+  "doubt": "If 'onward' means in-universe order this needs another check. Restraint was printed in a Shadow Hunter edition, so it may not count as uncollected."
+ },
+ {
+  "id": "the-old-republic-annihilation",
+  "worlds": [
+   {
+    "n": "Nar Shaddaa",
+    "detail": "Theron infiltrates a Hutt palace",
+    "src": "https://thehydianway.com/2018/07/31/legends-of-the-hydian-way-the-old-republic-annihilation/"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Theron gets his assignment",
+    "src": "https://thehydianway.com/2018/07/31/legends-of-the-hydian-way-the-old-republic-annihilation/"
+   },
+   {
+    "n": "Ziost",
+    "detail": "theft of an Imperial cipher",
+    "src": "https://thehydianway.com/2018/07/31/legends-of-the-hydian-way-the-old-republic-annihilation/"
+   },
+   {
+    "n": "Duro",
+    "detail": "final battle with the Ascendant Spear",
+    "src": "https://thehydianway.com/2018/07/31/legends-of-the-hydian-way-the-old-republic-annihilation/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Theron Shan moves against the Sith dreadnought Ascendant Spear.",
+  "src": "https://thehydianway.com/2018/07/31/legends-of-the-hydian-way-the-old-republic-annihilation/",
+  "doubt": ""
+ },
+ {
+  "id": "the-old-republic-fatal-alliance",
+  "worlds": [
+   {
+    "n": "Hutta",
+    "detail": "the auction and vault break-in",
+    "src": "https://thehydianway.com/2018/07/24/legends-of-the-hydian-way-the-old-republic-fatal-alliance/"
+   },
+   {
+    "n": "Sebaddon",
+    "detail": "climactic battle",
+    "src": "https://thehydianway.com/2018/07/24/legends-of-the-hydian-way-the-old-republic-fatal-alliance/"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Shigar and Larin pick up the trail",
+    "src": "https://thehydianway.com/2018/07/24/legends-of-the-hydian-way-the-old-republic-fatal-alliance/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Hutt auction draws Republic, Sith and others.",
+  "src": "https://thehydianway.com/2018/07/24/legends-of-the-hydian-way-the-old-republic-fatal-alliance/",
+  "doubt": ""
+ },
+ {
+  "id": "union-comic",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "wedding preparations and ceremony",
+    "src": "https://www.darkhorse.com/comics/98-437/star-wars-union-2-of-4/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Luke and Mara's wedding; Imperial saboteurs target it.",
+  "src": "https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/StarWarsUnion",
+  "doubt": "New Republic schemers and Moff Takkar not confirmed by the pages read."
+ },
+ {
+  "id": "unknown-soldier-the-story-of-general-gri",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Biography of Grievous from the Huk War on Kalee through becoming a cyborg, by Abel Pena.",
+  "src": "https://www.jedipedia.net/wiki/Unbekannter_Krieger_%E2%80%93_Die_Geschichte_des_General_Grievous",
+  "doubt": "Jedipedia calls it a six-page, mostly biographical short story (so 'not a narrative work' is debatable) and says it goes on to the war and his death. Geonosians not mentioned."
+ },
+ {
+  "id": "visual-dictionaries-legends",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Reference line with no plot; no page opened.",
+  "src": "",
+  "doubt": "No story setting, so no worlds."
+ },
+ {
+  "id": "winner-lose-all",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Lando enters a card tournament for a rare sculpture.",
+  "src": "https://www.jedipedia.net/wiki/Winner_Lose_All",
+  "doubt": "Four pages (jedipedia, two blogs and search) give no planet. The Kitik twins and the fake suspicion were not confirmed."
+ },
+ {
+  "id": "x-wing-rogue-squadron-battleground-tatoo",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Twi'lek Firith Olan alone knows Jabba's cache of stolen Imperial weapons.",
+  "src": "https://armchairsquid.blogspot.com/2021/06/star-wars-comics-x-wing-rogue-squadron.html",
+  "doubt": "Wikipedia's series article instead says Sate Pestage hid the cache on the Darklighter farm; sources conflict."
+ },
+ {
+  "id": "x-wing-rogue-squadron-the-rebel-oppositi",
+  "worlds": [
+   {
+    "n": "Cilpar",
+    "detail": "ambushes and showdown with the Imperial garrison",
+    "src": "https://countzeroor.com/2018/11/10/comic-review-star-wars-rogue-squadron-the-rebel-opposition/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Rogues escort food convoys on Cilpar, face ambushes and a distrustful resistance.",
+  "src": "https://countzeroor.com/2018/11/10/comic-review-star-wars-rogue-squadron-the-rebel-opposition/",
+  "doubt": ""
+ },
+ {
+  "id": "return-to-ord-mantell",
+  "worlds": [
+   {
+    "n": "Ord Mantell",
+    "detail": "Blockade Runners' Derby, meeting Anja",
+    "src": "https://reactormag.com/never-too-late-for-your-first-space-derby-star-wars-young-jedi-knights-return-to-ord-mantell/"
+   },
+   {
+    "n": "Anobis",
+    "detail": "war between farmers and miners",
+    "src": "https://reactormag.com/never-too-late-for-your-first-space-derby-star-wars-young-jedi-knights-return-to-ord-mantell/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Derby on Ord Mantell; Anja blames Han for her father's death.",
+  "src": "https://reactormag.com/never-too-late-for-your-first-space-derby-star-wars-young-jedi-knights-return-to-ord-mantell/",
+  "doubt": ""
+ },
+ {
+  "id": "shards-of-alderaan",
+  "worlds": [
+   {
+    "n": "Yavin 4",
+    "detail": "Jedi Praxeum, Leia's birthday gathering",
+    "src": "https://reactormag.com/jedi-study-abroad-credits-star-wars-young-jedi-knights-shards-of-alderaan/"
+   },
+   {
+    "n": "Alderaan",
+    "detail": "twins search the debris field",
+    "src": "https://reactormag.com/jedi-study-abroad-credits-star-wars-young-jedi-knights-shards-of-alderaan/"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Jacen and Jaina comb Alderaan's wreckage for a birthday gift for Leia, while a bounty hunter going by the name of Boba Fett closes in on them.",
+  "why": "The hunter claiming to be Boba Fett is someone else, so Boba does not trail them.",
+  "src": "https://reactormag.com/jedi-study-abroad-credits-star-wars-young-jedi-knights-shards-of-alderaan/",
+  "doubt": ""
+ },
+ {
+  "id": "trouble-on-cloud-city",
+  "worlds": [
+   {
+    "n": "Bespin",
+    "detail": "holiday at Lando's new theme park",
+    "src": "https://youngjediknights.club/13-trouble-on-cloud-city"
+   },
+   {
+    "n": "Kessel",
+    "detail": "the young Jedi follow Anja there",
+    "src": "https://en.wikipedia.org/wiki/Young_Jedi_Knights"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Holiday at Lando's Cloud City park; Anja's own scheme.",
+  "src": "https://en.wikipedia.org/wiki/Young_Jedi_Knights",
+  "doubt": "Partner's death not confirmed. Wikipedia section does not name the book title."
+ },
+ {
+  "id": "x-wing-mercy-kill",
+  "worlds": [
+   {
+    "n": "Chashima",
+    "detail": "mission to steal comm equipment turns into a fight",
+    "src": "https://www.jedipedia.net/wiki/Gnadentod"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "diversion and clash with Alliance troops",
+    "src": "https://www.jedipedia.net/wiki/Gnadentod"
+   },
+   {
+    "n": "Vandor-3",
+    "detail": "infiltration and a siege at Mount Lyss",
+    "src": "https://www.jedipedia.net/wiki/Gnadentod"
+   },
+   {
+    "n": "Bastion",
+    "detail": "destination of a hijack operation aboard a liner",
+    "src": "https://www.jedipedia.net/wiki/Gnadentod"
+   },
+   {
+    "n": "Kuratooine",
+    "detail": "trap that exposes Thaal",
+    "src": "https://www.jedipedia.net/wiki/Gnadentod"
+   },
+   {
+    "n": "Tatooine",
+    "detail": "the Wraiths sell a TIE interceptor",
+    "src": "https://www.jedipedia.net/wiki/Gnadentod"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "New Wraiths gather evidence against General Thaal.",
+  "src": "https://www.jedipedia.net/wiki/Gnadentod",
+  "doubt": "World list cut to 6; also Gagrew station."
+ },
+ {
+  "id": "x-wing-rogue-squadron-masquerade",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Pestage offers it to the New Republic",
+    "src": "https://youtini.com/media/x-wing-rogue-squadron-28-masquerade-part-1"
+   },
+   {
+    "n": "Ciutric",
+    "detail": "Pestage flees there; Rogues sent to rescue him",
+    "src": "https://youtini.com/media/x-wing-rogue-squadron-28-masquerade-part-1"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Pestage offers Coruscant; Isard finds out; he flees to the Ciutric Hegemony.",
+  "src": "https://youtini.com/media/x-wing-rogue-squadron-28-masquerade-part-1",
+  "doubt": ""
+ }
+]

@@ -1,0 +1,375 @@
+[
+ {
+  "id": "agent-of-the-empire-iron-eclipse",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Only the issue 5 blurb (Cross learns the truth about the Iron Eclipse project) and a brief TV Tropes note were read; neither gives the premise.",
+  "src": "https://www.darkhorse.com/comics/19-038/star-wars-agent-of-the-empireiron-eclipse-5/",
+  "doubt": "Stolen droid technology and IN-GA 44 not confirmed. Corporate Sector is a region, not a world, so not listed. TV Tropes names Serenno but does not tie it to this arc."
+ },
+ {
+  "id": "shield-of-lies",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Leia faces a threat to unity, Lando is stuck on a runaway alien ship, Luke explores the Fallanassi, Han heads into Yevethan space.",
+  "src": "https://starwars.archivum.wiki/article/shield_of_lies",
+  "doubt": "This blurb does not mention the genocide; a Tyrant's Test review refers to it."
+ },
+ {
+  "id": "tyrant-s-test",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Review: Han captured and beaten by Nil Spaar; Leia pushes for war over Yevethan genocide.",
+  "src": "https://reviewsfrommycouch.com/2014/05/books/star-wars-flashback-tyrants-test-1997/",
+  "doubt": "\"commanding a task force\" and \"unites the New Republic\" not confirmed."
+ },
+ {
+  "id": "blood-ties-a-tale-of-jango-and-boba-fett",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jango and Boba hunt a masked man tied to Dooku, who is a Jango clone; years later Boba is hired to catch the clone's son.",
+  "src": "https://www.marvel.com/articles/comics/star-wars-spotlight-blood-ties",
+  "doubt": "Fetch summary was muddled on who sends whom (Dooku/Jango). Cilare (Tayand HQ) is named but no action is explicitly placed there, so not listed."
+ },
+ {
+  "id": "blood-ties-boba-fett-is-dead",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Fett reported dead, an avenger picks off his killers, Connor Freeman is drawn in.",
+  "src": "https://youtini.com/book/blood-ties-volume-2",
+  "doubt": "No page read names a world."
+ },
+ {
+  "id": "the-fight-to-survive",
+  "worlds": [
+   {
+    "n": "Kamino",
+    "detail": "Jango and Boba at home, Obi-Wan arrives",
+    "src": "https://starwars.archivum.wiki/article/boba_fett:_the_fight_to_survive"
+   },
+   {
+    "n": "Geonosis",
+    "detail": "arena battle, Jango dies",
+    "src": "https://starwars.archivum.wiki/article/boba_fett:_the_fight_to_survive"
+   },
+   {
+    "n": "Bogg 4",
+    "detail": "Boba seeks Dooku, is robbed by Aia",
+    "src": "https://starwars.archivum.wiki/article/boba_fett:_the_fight_to_survive"
+   },
+   {
+    "n": "Raxus Prime",
+    "detail": "left by Aurra Sing, finds Dooku base",
+    "src": "https://starwars.archivum.wiki/article/boba_fett:_the_fight_to_survive"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Summary follows Boba from Kamino to Raxus Prime.",
+  "src": "https://starwars.archivum.wiki/article/boba_fett:_the_fight_to_survive",
+  "doubt": ""
+ },
+ {
+  "id": "crossfire",
+  "worlds": [
+   {
+    "n": "Raxus Prime",
+    "detail": "Dooku's base, clone assault",
+    "src": "https://starwars.archivum.wiki/article/boba_fett:_crossfire"
+   },
+   {
+    "n": "Excarga",
+    "detail": "Separatist takeover subplot",
+    "src": "https://starwars.archivum.wiki/article/boba_fett:_crossfire"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Boba, alias Teff, escapes a Republic ship to get Slave I back from Aurra Sing.",
+  "src": "https://starwars.archivum.wiki/article/boba_fett:_crossfire",
+  "doubt": "He also escapes at Cloud City; page does not name Bespin, so not listed. Meeting moon unnamed."
+ },
+ {
+  "id": "maze-of-deception",
+  "worlds": [
+   {
+    "n": "Aargau",
+    "detail": "Boba goes after Jango's fortune",
+    "src": "https://starwars.archivum.wiki/article/Boba_Fett_3:_Maze_of_Deception"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Aurra Sing brings young Boba Fett to the banking world Aargau to reach Jango's hidden fortune, which only Boba can unlock, and Boba plans to shake her off there.",
+  "why": "Nuri, posing as a Bimm, is revealed as a Clawdite who tries to drain the account; Boba stops him and secures the rest.",
+  "src": "https://starwars.archivum.wiki/article/Boba_Fett_3:_Maze_of_Deception",
+  "doubt": "Mild spoiler: old text gives away the disguised thief and that Boba beats him."
+ },
+ {
+  "id": "hunted",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Boba hunts Libkath for Jabba",
+    "src": "https://starwars.archivum.wiki/article/boba_fett:_hunted"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Young Boba Fett seeks out Jabba the Hutt and is hired, alongside the hunter Durge, to catch Gilramos Libkath, a thief who tortured children on Tatooine.",
+  "why": "Jabba hires Boba with Durge to catch Gilramos Libkath; the old text reveals who survives.",
+  "src": "https://starwars.archivum.wiki/article/boba_fett:_hunted",
+  "doubt": ""
+ },
+ {
+  "id": "a-new-threat",
+  "worlds": [],
+  "syn": "ending",
+  "newSyn": "Jabba the Hutt sends Boba Fett into the thick of the Clone Wars, where his newest bounty hunter has to prove himself and runs into General Grievous.",
+  "why": "Fan club blurb: Jabba sends Boba into the Clone Wars, where he meets Grievous. Pursuit's summary opens with Boba paralysed by the toxin he used to escape Grievous, i.e. where this book leaves off.",
+  "src": "https://bobafettfanclub.com/bounty/id/93",
+  "doubt": "No plot page for this book; ending inferred from https://starwars.archivum.wiki/article/boba_fett:_pursuit"
+ },
+ {
+  "id": "pursuit",
+  "worlds": [
+   {
+    "n": "Xagobah",
+    "detail": "Separatist fortress, Boba escapes",
+    "src": "https://starwars.archivum.wiki/article/boba_fett:_pursuit"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Boba goes after Mace Windu",
+    "src": "https://starwars.archivum.wiki/article/boba_fett:_pursuit"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Boba escapes Xagobah, saves Anakin from a space slug, pursues Windu on Coruscant.",
+  "src": "https://starwars.archivum.wiki/article/boba_fett:_pursuit",
+  "doubt": "Moon with the slug is unnamed."
+ },
+ {
+  "id": "boba-fett-enemy-empire",
+  "worlds": [
+   {
+    "n": "Vestar",
+    "detail": "where the pursuit of Karda begins",
+    "src": "https://www.youtini.com/book/boba-fett-enemy-of-the-empire"
+   },
+   {
+    "n": "Rim 3",
+    "detail": "Fett catches up with the liner Orramas",
+    "src": "https://www.youtini.com/book/boba-fett-enemy-of-the-empire"
+   },
+   {
+    "n": "Starstation 12",
+    "detail": "Fett kills an assassin",
+    "src": "https://www.youtini.com/book/boba-fett-enemy-of-the-empire"
+   },
+   {
+    "n": "Maryx Minor",
+    "detail": "hermitage, showdown with Karda and Vader",
+    "src": "https://www.youtini.com/book/boba-fett-enemy-of-the-empire"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Vader hires Fett to find Karda and the head of Selestrine, and sends assassins after him.",
+  "src": "https://www.youtini.com/book/boba-fett-enemy-of-the-empire",
+  "doubt": ""
+ },
+ {
+  "id": "boba-fett-overkill",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Publisher blurb: dangerous contract between two warring factions, then a bigger shared threat.",
+  "src": "https://jedi-bibliothek.de/?p=103450",
+  "doubt": "\"proves deadly for everyone involved\" is only loosely supported. No world named."
+ },
+ {
+  "id": "boba-fett-agent-of-doom",
+  "worlds": [
+   {
+    "n": "Malicar 3",
+    "detail": "Fett catches up with Tork and Murth",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_boba4.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Slique Brighteyes hires Fett against Tork and Murth; Fett frees prisoners on the Azgoghk and tracks them to Malicar 3.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_boba4.asp",
+  "doubt": "Old text puts the targets aboard the Azgoghk; review has Fett catching them at Malicar 3. Page spells it Murth."
+ },
+ {
+  "id": "boba-fett-twin-engines-of-destruction",
+  "worlds": [
+   {
+    "n": "Nal Hutta",
+    "detail": "Kast goes to collect; Fett confronts him",
+    "src": "https://www.theforce.net/comics/darkhorse/cp_bobated.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Fett deals with impostor Jodo Kast.",
+  "src": "https://www.theforce.net/comics/darkhorse/cp_bobated.asp",
+  "doubt": ""
+ },
+ {
+  "id": "boba-fett-death-lies-treachery",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Publisher summary: Fett hunts a magician who may hold the key to the Hutts' destiny.",
+  "src": "https://starwars.archivum.wiki/article/Boba_Fett:_Death,_Lies,_%26_Treachery",
+  "doubt": "No world named. Year 10 ABY looks wrong if Jabba is alive (from memory, he dies in 4 ABY)."
+ },
+ {
+  "id": "chewbacca-comic",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "R2-D2 and C-3PO gather stories about Chewbacca, including from Han's Imperial days.",
+  "src": "https://starwars.archivum.wiki/article/star_wars:_chewbacca_(dark_horse)",
+  "doubt": "Only Sernpidal named, as place of death, not a scene."
+ },
+ {
+  "id": "cloak-of-deception",
+  "worlds": [
+   {
+    "n": "Dorvalla",
+    "detail": "aurodium heist and crash",
+    "src": "https://starwars.archivum.wiki/article/cloak_of_deception"
+   },
+   {
+    "n": "Coruscant",
+    "detail": "Senate and Valorum intrigue",
+    "src": "https://starwars.archivum.wiki/article/cloak_of_deception"
+   },
+   {
+    "n": "Eriadu",
+    "detail": "trade summit and assassination plot",
+    "src": "https://starwars.archivum.wiki/article/cloak_of_deception"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Assassination plot and Eriadu summit manipulated by Sidious.",
+  "src": "https://starwars.archivum.wiki/article/cloak_of_deception",
+  "doubt": "Naboo is only planned, not listed."
+ },
+ {
+  "id": "clone-wars-adventures",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "Wikipedia page fetched is about the online game, not the comics.",
+  "src": "",
+  "doubt": "No plot or series page read."
+ },
+ {
+  "id": "clone-wars-gambit-stealth",
+  "worlds": [
+   {
+    "n": "Kothlis",
+    "detail": "opening battle with Grievous",
+    "src": "https://theforce.net/books/reviews/r_gstealth.asp"
+   },
+   {
+    "n": "Lanteeb",
+    "detail": "undercover mission against the bioweapon",
+    "src": "https://theforce.net/books/reviews/r_gstealth.asp"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "After a costly clash with Grievous on Kothlis, Anakin and Obi-Wan go undercover on Lanteeb, where an enslaved scientist is making a bioweapon for General Lok Durd.",
+  "why": "Anakin and Obi-Wan go undercover on Lanteeb; scientist enslaved by Durd; cover is blown.",
+  "src": "https://theforce.net/books/reviews/r_gstealth.asp",
+  "doubt": "Flight to the village is inferred as the end of book 1 because the Siege blurb continues from it."
+ },
+ {
+  "id": "clone-wars-gambit-siege",
+  "worlds": [
+   {
+    "n": "Lanteeb",
+    "detail": "Jedi on the run, village besieged",
+    "src": "https://www.penguin.co.uk/books/405169/star-wars-clone-wars-gambit---siege-by-karen-miller/9781446474372"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Stranded on Separatist-held Lanteeb and hunted by General Lok Durd's droid army, Obi-Wan and Anakin take refuge in a remote village that is soon surrounded.",
+  "why": "Publisher: Jedi stranded on Lanteeb, hunted by Durd, lose their groundcar and are surrounded in a village.",
+  "src": "https://www.penguin.co.uk/books/405169/star-wars-clone-wars-gambit---siege-by-karen-miller/9781446474372",
+  "doubt": "Soft: main issue is \"Separatist scientist\"; the Stealth review says the scientist is enslaved by Durd."
+ },
+ {
+  "id": "assault-at-selonia",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Thrackan's Human League holds Han; Leia escapes with Mara's help; Selonia's repulsor comes online.",
+  "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/TheCorellianTrilogy",
+  "doubt": "Leia and Mara negotiating with the Selonians not confirmed."
+ },
+ {
+  "id": "showdown-at-centerpoint",
+  "worlds": [],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Centerpoint is the Starbuster; Bakuran fleet fights; Sacorrian Triad is behind it.",
+  "src": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/TheCorellianTrilogy",
+  "doubt": "Old text names the Triad, which the page presents as a reveal; consider trimming."
+ },
+ {
+  "id": "jedi-twilight",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "underlevel slums; whole novel",
+    "src": "https://www.theforce.net/books/reviews/r_jeditwilight.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jax works as an investigator until news of his father and a mission arrive; Vader looms.",
+  "src": "https://www.theforce.net/books/reviews/r_jeditwilight.asp",
+  "doubt": ""
+ },
+ {
+  "id": "street-of-shadows",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "Jax investigates an artist's murder",
+    "src": "https://www.theforce.net/books/reviews/r_streetshadows.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jax investigates the murder of Caamasi light-sculptor Volette while a hunter stalks him.",
+  "src": "https://www.theforce.net/books/reviews/r_streetshadows.asp",
+  "doubt": "Review does not name Aurra Sing."
+ },
+ {
+  "id": "patterns-of-force",
+  "worlds": [
+   {
+    "n": "Coruscant",
+    "detail": "underground slums",
+    "src": "https://www.theforce.net/books/reviews/r_patternsforce.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Jax and allies shelter a Force-strong youth as Vader closes in.",
+  "src": "https://www.theforce.net/books/reviews/r_patternsforce.asp",
+  "doubt": "Whiplash not mentioned."
+ }
+]

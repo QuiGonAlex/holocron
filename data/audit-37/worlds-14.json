@@ -1,0 +1,324 @@
+[
+ {
+  "id": "the-final-showdown",
+  "worlds": [
+   {
+    "n": "Korriban",
+    "detail": "Jedi team hunts Granta Omega among the tombs",
+    "src": "https://www.theforce.net/books/reviews/r_jedi-quest-10.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Review: Jedi track Omega to Korriban; Anakin resents rival Ferus.",
+  "src": "https://www.theforce.net/books/reviews/r_jedi-quest-10.asp",
+  "doubt": ""
+ },
+ {
+  "id": "jedi-vs-sith",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "the-golden-globe",
+  "worlds": [
+   {
+    "n": "Yavin 4",
+    "detail": "Anakin and Tahiri at the Jedi Temple, share dreams and sneak out",
+    "src": "https://www.youtini.com/book/junior-jedi-knights-1-the-golden-globe"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Anakin starts at the academy, shares nightmares with Tahiri, finds an ancient Jedi Master.",
+  "src": "https://www.youtini.com/book/junior-jedi-knights-1-the-golden-globe",
+  "doubt": "Page is brief: globe, Woolamander temple and Massassi children not all confirmed there."
+ },
+ {
+  "id": "lyric-s-world",
+  "worlds": [
+   {
+    "n": "Yavin 8",
+    "detail": "Anakin and Tahiri escort Lyric home and guard her people through the change",
+    "src": "https://www.theforce.net/books/reviews/r_jjk2.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Lyric, a Melody of Yavin 8, changes into a water-living adult while Anakin and Tahiri protect her.",
+  "src": "https://www.theforce.net/books/reviews/r_jjk2.asp",
+  "doubt": ""
+ },
+ {
+  "id": "promises",
+  "worlds": [
+   {
+    "n": "Tatooine",
+    "detail": "Tahiri's solo rite of passage across the Dune Sea",
+    "src": "https://www.theforce.net/books/reviews/r_jjk3.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Tahiri returns to the Sand People for a desert trek, facing krayt dragons.",
+  "src": "https://www.theforce.net/books/reviews/r_jjk3.asp",
+  "doubt": "Review does not mention Sliven or the parents' names."
+ },
+ {
+  "id": "anakin-s-quest",
+  "worlds": [
+   {
+    "n": "Dagobah",
+    "detail": "Anakin and party search the cave and Yoda's hut",
+    "src": "https://www.theforce.net/books/reviews/r_jjk4.asp"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Anakin goes to the Dagobah cave with Tahiri, R2-D2, Ikrit, Peckhum and Uldir.",
+  "src": "https://www.theforce.net/books/reviews/r_jjk4.asp",
+  "doubt": ""
+ },
+ {
+  "id": "vader-s-fortress",
+  "worlds": [
+   {
+    "n": "Vjun",
+    "detail": "Search of Bast Castle for Obi-Wan's lightsaber",
+    "src": "https://starwars.archivum.wiki/article/junior_jedi_knights:_vader's_fortress"
+   },
+   {
+    "n": "Yavin 4",
+    "detail": "Story starts and ends at the academy",
+    "src": "https://starwars.archivum.wiki/article/junior_jedi_knights:_vader's_fortress"
+   }
+  ],
+  "syn": "wrong",
+  "newSyn": "Following a rumor that Vader hid Obi-Wan Kenobi's lightsaber in his abandoned fortress on Vjun, Anakin, Tahiri and their companions go to search it.",
+  "why": "Plot is a hunt for Obi-Wan's lightsaber at Bast Castle; no boyhood hologram of Luke appears (youtini agrees on the quest).",
+  "src": "https://starwars.archivum.wiki/article/junior_jedi_knights:_vader's_fortress",
+  "doubt": "Hologram claim is absent from both summaries rather than directly contradicted."
+ },
+ {
+  "id": "kenobi-s-blade",
+  "worlds": [
+   {
+    "n": "Exis Station",
+    "detail": "Orloc's base, where his tricks are exposed",
+    "src": "https://starwars.archivum.wiki/article/junior_jedi_knights:_kenobi's_blade"
+   },
+   {
+    "n": "Yavin 4",
+    "detail": "Uldir takes the lightsaber and Holocron from the academy",
+    "src": "https://starwars.archivum.wiki/article/junior_jedi_knights:_kenobi's_blade"
+   }
+  ],
+  "syn": "ending",
+  "newSyn": "Frustrated with the Force, Uldir takes Obi-Wan's lightsaber and a Holocron to Exis Station, seeking training from the Mage Orloc. Anakin and Tahiri follow him.",
+  "why": "Synopsis reveals that the mage is exposed as a fraud, which is the climax.",
+  "src": "https://starwars.archivum.wiki/article/junior_jedi_knights:_kenobi's_blade",
+  "doubt": ""
+ },
+ {
+  "id": "kenobi",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "knight-errant-aflame",
+  "worlds": [
+   {
+    "n": "Chelloa",
+    "detail": "Kerra, stranded, helps oppressed miners as two Sith brothers go to war",
+    "src": "https://en.wikipedia.org/wiki/Star_Wars:_Knight_Errant"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Kerra is alone on Chelloa behind Sith lines and a war between brother Sith Lords follows.",
+  "src": "https://en.wikipedia.org/wiki/Star_Wars:_Knight_Errant",
+  "doubt": ""
+ },
+ {
+  "id": "knight-errant-deluge",
+  "worlds": [
+   {
+    "n": "Aquilaris",
+    "detail": "Kerra's Sith-held homeworld; rescue and Hutt ambush",
+    "src": "https://farawaypress.com/comics/starwarsknighterrantdeluge/starwarsknighterrantdeluge1/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "Kerra answers a distress call to her Sith-ruled homeworld; a Hutt mastermind ambushes.",
+  "src": "https://farawaypress.com/comics/starwarsknighterrantdeluge/starwarsknighterrantdeluge1/",
+  "doubt": ""
+ },
+ {
+  "id": "knight-errant-escape",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-kotor",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-crossroads",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-flashpoint",
+  "worlds": [
+   {
+    "n": "Taris",
+    "detail": "Zayne's flight starts in the Lower City",
+    "src": "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic7/"
+   }
+  ],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "#7: fugitive Zayne leaves Taris for the Mandalorian front; a mining camp is not named.",
+  "src": "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic7/",
+  "doubt": "Only the opening world is named; #8 and #10 not opened."
+ },
+ {
+  "id": "knights-of-the-old-republic-flashpoint-i",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-reunion",
+  "worlds": [
+   {
+    "n": "Telerath",
+    "detail": "Banking world targeted as the crew looks for money",
+    "src": "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic11/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#11: the crew plans to get badly needed money, unaware the bounty is catching up.",
+  "src": "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic11/",
+  "doubt": "Moomo Brothers not confirmed in the page answer."
+ },
+ {
+  "id": "knights-of-the-old-republic-days-of-fear",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-daze-of-hate",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-exalted",
+  "worlds": [
+   {
+    "n": "Odryn",
+    "detail": "Feeorin world near the hidden Sith artifact storehouse",
+    "src": "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic29/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#29: Zayne seeks a secret storehouse of Sith artifacts; Odryn is a closed Feeorin society.",
+  "src": "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic29/",
+  "doubt": "Page does not describe action on Odryn in detail."
+ },
+ {
+  "id": "knights-of-the-old-republic-turnabout",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-prophet-moti",
+  "worlds": [
+   {
+    "n": "Metellos 3",
+    "detail": "Financial swindle over traded promises",
+    "src": "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic36/"
+   }
+  ],
+  "syn": "ok",
+  "newSyn": "",
+  "why": "#36: high-finance scheme on Metellos 3 with Gryph, Jarael and Rohlan.",
+  "src": "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic36/",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-faithful-exe",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-masks",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-the-reaping",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "",
+  "src": "",
+  "doubt": ""
+ },
+ {
+  "id": "knights-of-the-old-republic-destroyer",
+  "worlds": [],
+  "syn": "unread",
+  "newSyn": "",
+  "why": "#45: Zayne's plan against the Crucible goes wrong; no plot detail on capture or facility yet.",
+  "src": "https://farawaypress.com/comics/starwarsknightsoftheoldrepublic/starwarsknightsoftheoldrepublic45/",
+  "doubt": ""
+ }
+]
